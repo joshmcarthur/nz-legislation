@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 8 December 1998
 
@@ -3231,7 +3231,7 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 <a id="DLM434636"></a>
 
-#### 31 Contravention of sections 5(1)(a), 5(1)(b), 5(4), 30(2), 30(3), or 30(4A)
+#### 31 Contravention of section 5(1)(a) or (b) or (4) or 30(2), (3), (3A), (4A), or (4B)
 
 (1) A person commits an offence if the person—
 
@@ -3240,7 +3240,9 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
   - (ii) without an appropriate driver licence; or
 - (b) drives a motor vehicle contrary to the conditions of his or her driver licence; or
 - (c) is the driver of a motor vehicle and fails to produce his or her driver licence for inspection without delay after being required to do so by an enforcement officer; or
-- (d) fails to return his or her driver licence to the Agency, a person appointed by the Agency, or a constable when required to do so by subsection (2) or subsection (3) or subsection (4A) of [section 30](#DLM434583).
+- (d) fails to surrender or return his or her driver licence to—
+  - (i) the Agency, a person appointed by the Agency, a court, a constable, or an enforcement officer when required to do so by [section 30(2), (3), (3A), or (4A)](#DLM434583):
+  - (ii) an employee or agent of the Ministry of Justice, or an enforcement officer, when required to do so by [section 30(4B)(b)](#DLM434583).
 
 (2) The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $1,000.
 
@@ -3248,12 +3250,9 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 <details><summary>Amendment history</summary>
 
-- Section 31 heading: amended, on 22 June 2005, by [section 20(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 31 heading: amended, on 14 November 2018, by [section 148(1)](../2018/50-courts-matters-act-2018.md#DLM7371867) of the Courts Matters Act 2018 (2018 No 50).
 - Section 31(1)(a): substituted, on 22 June 2005, by [section 20(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 31(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 31(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 31(1)(d): amended, on 22 June 2005, by [section 20(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 31(1)(d): amended, on 22 June 2005, by [section 20(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352547) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 31(1)(d): replaced, on 14 November 2018, by [section 148(2)](../2018/50-courts-matters-act-2018.md#DLM7371867) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -6645,9 +6644,9 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 
 <a id="DLM5706322"></a>
 
-#### 91B Ways in which warning notice or driver licence stop order must be served
+#### 91B Ways in which warning notice or driver licence stop order or details of related fines must be served
 
-(1) A warning notice or a driver licence stop order must be served on a defendant in 1 of the following ways:
+(1) A warning notice or a driver licence stop order, or notice of details of the fines to which that order relates, must be served on a defendant in 1 of the following ways:
 
 - (a) by an employee or agent of the Ministry of Justice or an enforcement officer delivering it to the defendant personally or bringing it to the defendant's notice if the defendant refuses to accept it:
 - (b) by an employee or agent of the Ministry of Justice or an enforcement officer leaving it for the defendant, at his or her place of residence, with another person who appears to be of or over the age of 14 years:
@@ -6655,13 +6654,26 @@ In this section and in [sections 91C to 91H](#DLM5706323), unless the context ot
 - (d) by the chief executive of the Ministry of Justice sending it to the defendant by prepaid post addressed to the defendant at the defendant's last known place of residence or business or place of work:
 - (e) if the defendant has a known electronic address, by the chief executive of the Ministry of Justice sending it to the defendant at that address in electronic form.
 
-(2) An endorsement on a copy of a warning notice or a driver licence stop order, or, where applicable, on a printout that records an electronic document, stating the fact, mode, date and time of service and purporting to be signed by an employee or agent of the Ministry of Justice or by an enforcement officer is, in the absence of evidence to the contrary, sufficient proof of service of the notice or order.
+(2) An endorsement on a copy of a warning notice or a driver licence stop order, or notice of details of the fines to which that order relates, or, where applicable, on a printout that records an electronic document, stating the fact, mode, date and time of service and purporting to be signed by an employee or agent of the Ministry of Justice or by an enforcement officer is, in the absence of evidence to the contrary, sufficient proof of service of the notice or order.
 
-(3) If a warning notice or driver licence stop order is served in the way described in subsection (1)(d), then, unless the contrary is shown, the notice or order is served when it would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the letter concerned was properly addressed and posted.
+(3) If a warning notice or driver licence stop order, or notice of details of the fines to which that order relates, is served in the way described in subsection (1)(d), then, unless the contrary is shown, the notice or order is served when it would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the letter concerned was properly addressed and posted.
+
+(4) If a warning notice or driver licence stop order, or notice of details of the fines to which that order relates, is served in electronic form under subsection (1)(e), then, unless the contrary is shown,—
+
+- (a) the notice or order, or notice of details, is served at the time the electronic communication containing the notice or order, or notice of details, first enters an information system outside the control of its originator; and
+- (b) in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
+
+(5) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 <details><summary>Amendment history</summary>
 
 - Section 91B: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91B heading: amended, on 14 November 2018, by [section 149(1)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(1): amended, on 14 November 2018, by [section 149(2)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(2): amended, on 14 November 2018, by [section 149(3)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(3): amended, on 14 November 2018, by [section 149(4)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(4): inserted, on 14 November 2018, by [section 149(5)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91B(5): inserted, on 14 November 2018, by [section 149(5)](../2018/50-courts-matters-act-2018.md#DLM7371868) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -6708,16 +6720,18 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (2) The chief executive of the Ministry of Justice may, on 1 or more occasions, reissue a driver licence stop order that has previously been issued or reissued for service but that is not yet in effect.
 
-(3) An order imposed under subsection (1) must be in a form approved by the chief executive of the Ministry of Justice and must state—
+(2A) An enforcement officer may also impose an order and issue it for service in the circumstances described in subsection (1) (whether or not the person has received the order from the chief executive of the Ministry of Justice).
+
+(3) An order imposed under subsection (1) or (2A) must be in a form approved by the chief executive of the Ministry of Justice and must state—
 
 - (a) the name of the defendant; and
-- (b) the traffic fine in respect of which the order is imposed and the amount owing on that fine; and
+- (b) that the notice of details of the traffic fine in respect of which the order is imposed and the amount owing on that fine will be served on the defendant either at the same time as the order is served or as soon as practicable after the order is served; and
 - (c) that the order will stay in effect until the defendant's obligation to pay the traffic fine is discharged by payment in full or remission in full, or until it is resolved; and
 - (d) that, immediately after the order takes effect, any driver licence held by the defendant, including any limited licence issued under [section 105](#DLM435080), is suspended until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with [section 91H](#DLM5706328); and
-- (e) that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer, the defendant must surrender any driver licence held by the defendant to that employee or agent or to that enforcement officer; and
+- (e) that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer (including at the roadside), the defendant must surrender any driver licence held by the defendant to that employee, agent, or enforcement officer; and
 - (f) that if the order is served, but is not served personally, the defendant must post or deliver any driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court; and
 - (g) if the defendant does not hold a current driver licence when the order takes effect, that—
-  - (i) the defendant is disqualified from holding or obtaining a driver licence (including any limited licence) until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with section 91H; and
+  - (i) the defendant is disqualified from holding or obtaining a driver licence (including any limited licence) until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with [section 91H](#DLM5706328); and
   - (ii) if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Agency until the driver licence stop order is so cancelled or terminated.
 
 (4) When the order is issued for service, the defendant becomes liable to pay a single fee for the order, and that single fee—
@@ -6731,6 +6745,10 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 <details><summary>Amendment history</summary>
 
 - Section 91E: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91E(2A): inserted, on 14 November 2018, by [section 150(1)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91E(3): amended, on 14 November 2018, by [section 150(2)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91E(3)(b): replaced, on 14 November 2018, by [section 150(3)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
+- Section 91E(3)(e): replaced, on 14 November 2018, by [section 150(4)](../2018/50-courts-matters-act-2018.md#DLM7371870) of the Courts Matters Act 2018 (2018 No 50).
 - Section 91E(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -13371,6 +13389,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 9](../2018/50-courts-matters-act-2018.md#DLM7371864)
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 8](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24694)
 
