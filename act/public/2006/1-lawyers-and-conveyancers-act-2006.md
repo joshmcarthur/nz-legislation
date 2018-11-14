@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 20 March 2006
 
@@ -3767,7 +3767,7 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 (1) A Standards Committee must, on receiving any money or any records or documents or postal articles or email communications under any provision of [sections 164](#DLM366707), [169](#DLM366712), [170](#DLM366713), and [172](#DLM366715), forthwith serve a notice on—
 
 - (a) the practitioner or former practitioner or related person or entity concerned; and
-- (b) if the practitioner or former practitioner concerned is a partner in a firm of practitioners, on each partner in the firm; and
+- (b) if the practitioner or former practitioner concerned is a partner in a firm of practitioners, each partner in the firm; and
 - (c) if the practitioner or former practitioner concerned is or was an employee, his or her employer; and
 - (d) if the practitioner or former practitioner concerned is, or has been, providing regulated services to the public in his or her capacity as a shareholder or director of a body corporate, every director of that body corporate.
 
@@ -3776,12 +3776,19 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 - (a) in relation to any money received, the amount of that money and the date of receipt; or
 - (b) in relation to any records, documents, postal articles, and emails received, both particulars of each item and the date of receipt of each item.
 
-(3) The notice—
+(3) The notice may be served by—
 
-- (a) may be served personally on the practitioner, former practitioner, related person or entity, partner, employer, or director; or
-- (b) may be sent to the practitioner, former practitioner, related person or entity, partner, employer, or director by registered letter addressed to the practitioner's, former practitioner's, related person's or entity's, partner's, employer's, or director's last known place of business or residence.
+- (a) delivering it personally to the practitioner, former practitioner, related person or entity, partner, employer, or director or, if he or she refuses to accept it, bringing it to his or her attention; or
+- (b) delivering it to any of those persons at his or her usual place of residence or business by any form of prepaid delivery service that requires an acknowledgement of receipt of delivery from the person named in the notice.
 
 1982 No 123 [s 84(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 179(1)(b): amended, on 14 November 2018, by [section 116(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374343) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 179(3): replaced, on 14 November 2018, by [section 116(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374343) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM366723"></a>
 
@@ -3823,13 +3830,22 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 - (a) the practitioner or former practitioner or his or her personal representatives; or
 - (b) the incorporated firm or former incorporated firm.
 
-(3) A notice under subsection (2)(a) may be served personally on the practitioner or former practitioner or any such representative, or may be forwarded to the practitioner or former practitioner or any such representative by registered letter addressed to his or her last known place of business or residence.
+(3) The notice may be served on a practitioner or former practitioner or his or her representative by—
+
+- (a) delivering it personally to the practitioner or former practitioner or, if he or she refuses to accept it, bringing it to his or her attention; or
+- (b) delivering it to any of those persons at his or her usual place of residence or business by any form of prepaid delivery service that requires an acknowledgement of receipt of delivery from the person named in the notice.
 
 (4) A notice under subsection (2)(b) may be served on the incorporated firm or former incorporated firm in accordance with [section 387(1)](../1993/105-companies-act-1993.md#DLM323270) of the Companies Act 1993.
 
 (5) Within 14 days after a notice has been served or posted in accordance with subsection (3) or subsection (4), the practitioner or former practitioner or his or her personal representatives or the incorporated firm or former incorporated firm may apply to the High Court for a review of the expenses claimed; and on hearing any such application the High Court may make such order as it thinks fit.
 
 1982 No 123 [s 86(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 182(3): replaced, on 14 November 2018, by [section 117](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374344) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### General provisions in relation to Standards Committees
 
@@ -3993,6 +4009,21 @@ The functions of the Legal Complaints Review Officer are—
   - (i) complaints; or
   - (ii) such issues relating to complaints as the Legal Complaints Review Officer specifies:
 - (c) to provide advice to the New Zealand Law Society and the New Zealand Society of Conveyancers and the Minister on any issue that the Legal Complaints Review Officer identifies in the course of carrying out reviews (being an issue that relates to the manner in which complaints are received and dealt with under this Act or any rules made under this Act).
+
+<a id="LMS138112"></a>
+
+#### 192A Orderly and efficient operation
+
+The Legal Complaints Review Officer is responsible for making such arrangements as are practicable to ensure that he or she and any Deputy Legal Complaints Review Officer performs his or her functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 192A: inserted, on 14 November 2018, by [section 118](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374345) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM366740"></a>
 
@@ -4162,9 +4193,26 @@ The Legal Complaints Review Officer may—
 
 <a id="DLM366753"></a>
 
-#### 205 Power to decline to make further inquiry or investigation
+#### 205 Legal Complaints Review Officer may strike out, determine, or adjourn application for review
 
-The Legal Complaints Review Officer may, in conducting a review of a determination made in relation to a complaint or matter, decline to make any further inquiry or any further investigation into the complaint or matter or any reinvestigation of the complaint or matter.
+(1) The Legal Complaints Review Officer may strike out, in whole or in part, an application for review if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of an application for review, the Legal Complaints Review Officer may,—
+
+- (a) if the party is required to be present, strike out the application; or
+- (b) determine the application in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 205: replaced, on 14 November 2018, by [section 120](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374348) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Procedure
 
@@ -4174,20 +4222,60 @@ The Legal Complaints Review Officer may, in conducting a review of a determinati
 
 (1) Every review conducted by the Legal Complaints Review Officer under this Act must be conducted in private.
 
-(2) If—
+(2) Despite anything in this Act to the contrary, if it appears to the Legal Complaints Review Officer that a review can be adequately determined on the papers, he or she may, without the consent of the parties, do so on the basis of the information available, including any information obtained under [section 204(b)](#DLM366752).
 
-- (a) it appears to the Legal Complaints Review Officer that a review can be adequately determined in the absence of the parties, their representatives, and witnesses; and
-- (b) the parties consent to the review being determined in the absence of the parties, their representatives, and witnesses,—
+(2A) Before doing so, he or she must give the parties a reasonable opportunity to comment on whether the review should be dealt with in that manner.
 
-the Legal Complaints Review Officer may conduct the review on the basis of such information, records, reports, or documents as are available to the Legal Complaints Review Officer (including any obtained by the Legal Complaints Review Officer as a result of a request made under [section 204(b)](#DLM366752)).
+(2B) The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Legal Complaints Review Officer considers it appropriate and the necessary facilities are available.
 
 (3) Subject to subsection (2) and to [sections 205](#DLM366753), [207](#DLM366756), and [208](#DLM366757), the Legal Complaints Review Officer must perform his or her functions and duties and exercise his or her powers in a way that is consistent with the rules of natural justice.
 
-(4) The Legal Complaints Review Officer may, subject to subsection (3), direct such publication of his or her decisions as he or she considers necessary or desirable in the public interest.
+(3A) The Legal Complaints Review Officer’s powers to determine a review are not affected by the failure of any party to—
 
-(5) Subject to this Act and to any rules made under this Act, the Legal Complaints Review Officer may regulate his or her procedure in such manner as he or she thinks fit.
+- (a) make a submission or comment within the time allowed; or
+- (b) give specified information within the time allowed; or
+- (c) attend, or participate in, a hearing called by the Legal Complaints Review Officer; or
+- (d) do any other thing the Legal Complaints Review Officer asks for or directs.
+
+(3B) If any failure of the kind referred to in subsection (3A) occurs in review proceedings, the Legal Complaints Review Officer may—
+
+- (a) draw from the failure any reasonable inferences he or she thinks fit; and
+- (b) determine the review concerned on the basis of the information available to him or her or strike out the application for review under [section 205](#DLM366753); and
+- (c) give any weight he or she thinks fit to information—
+  - (i) that he or she asked for, or directed to be provided; but
+  - (ii) that was provided later than requested or directed.
+
+(4) The Legal Complaints Review Officer may, subject to subsection (3) and [section 206A](#LMS138140), direct such publication of his or her decisions as he or she considers necessary or desirable in the public interest.
+
+(5) Subject to this Act, any rules made under this Act, and any practice notes issued under [section 215A](#LMS138285), the Legal Complaints Review Officer may regulate his or her procedure in such manner as he or she thinks fit.
 
 1988 No 2 [s 23(2), (3)(b), (c), (4)](../1988/2-police-complaints-authority-act-1988.md#DLM126296)
+
+<details><summary>Amendment history</summary>
+
+- Section 206(2): replaced, on 14 November 2018, by [section 121(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(2A): inserted, on 14 November 2018, by [section 121(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(2B): inserted, on 14 November 2018, by [section 121(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(3A): inserted, on 14 November 2018, by [section 121(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(3B): inserted, on 14 November 2018, by [section 121(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(4): amended, on 14 November 2018, by [section 121(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 206(5): amended, on 14 November 2018, by [section 121(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374350) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138140"></a>
+
+#### 206A Suppression orders
+
+(1) The Legal Complaints Review Officer may order that any part of any evidence given or the name of any witness not be published.
+
+(2) An order may be made subject to any conditions that the Legal Complaints Review Officer considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 206A: inserted, on 14 November 2018, by [section 122](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374351) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM366756"></a>
 
@@ -4332,20 +4420,45 @@ The Legal Complaints Review Officer may not, in any decision, direction, or orde
 
 <a id="DLM366765"></a>
 
-#### 215 Enforcement of orders for costs or expenses
+#### 215 Enforcement of orders for payment of money
 
-(1) For the purpose of enforcing any order of the Legal Complaints Review Officer for the payment of costs or expenses or both, a duplicate of the order may be filed by the person to whom the costs or expenses or both are payable in the office of the court named in the order and thereupon becomes enforceable in all respects as a final judgment of that court in its civil jurisdiction.
+(1) For the purpose of enforcing any order of the Legal Complaints Review Officer for the payment of money (whether compensation, the refund of a fee, a fine, or costs or expenses), a duplicate of the order may be filed by the person to whom the money (whether compensation, the refund of a fee, a fine, or costs or expenses) are payable in the office of the court named in the order and thereupon becomes enforceable in all respects as a final judgment of that court in its civil jurisdiction.
 
-(2) In every case where an order for costs or expenses or both is made by the Legal Complaints Review Officer, the order must name the court in which the order may, if necessary, be enforced.
+(2) In every case where an order for money (whether compensation, the refund of a fee, a fine, or costs or expenses) is made by the Legal Complaints Review Officer, the order must name the court in which the order may, if necessary, be enforced.
 
-(3) The court so named must,—
+(3) The court so named must be—
 
-- (a) where the amount recoverable under the order does not exceed $12,000, be the District Court; and
-- (b) in every other case, be the High Court.
+- (a) the District Court, if the amount recoverable does not exceed $350,000 or any higher amount from time to time specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016 as the upper limit of the general civil jurisdiction of the District Court; or
+- (b) in every other case, the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 215(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 215 heading: amended, on 14 November 2018, by [section 123(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374353) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 215(1): amended, on 14 November 2018, by [section 123(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374353) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 215(2): amended, on 14 November 2018, by [section 123(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374353) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 215(3): replaced, on 14 November 2018, by [section 123(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374353) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+### Practice notes, procedural information, and publication of decisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 November 2018, by [section 124](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374354) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138285"></a>
+
+#### 215A Practice notes
+
+(1) The Legal Complaints Review Officer may issue practice notes as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it and are for the guidance of Deputy Legal Complaints Review Officers, persons making complaints, persons who are the subject of complaints, and parties before the Legal Complaints Review Officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 215A: inserted, on 14 November 2018, by [section 124](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374354) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -4621,6 +4734,30 @@ the Minister may appoint a suitable person to act for the deputy chairperson for
 
 1982 No 123 [ss 108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md), [109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
+<a id="LMS138179"></a>
+
+#### 233A Appointment of temporary acting member
+
+(1) If a member of the Disciplinary Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if a member considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister, may appoint a suitable person as an acting member for the period or purpose stated in the appointment.
+
+(2) The Minister must not make a recommendation under subsection (1) unless the Minister has consulted—
+
+- (a) the chairperson of the Disciplinary Tribunal; and
+- (b) the New Zealand Law Society; and
+- (c) the New Zealand Society of Conveyancers.
+
+(3) No person may be appointed as an acting member unless he or she is eligible for appointment as a member.
+
+(4) An acting member is, while acting in the position, to be treated as a member of the Tribunal.
+
+(5) No appointment of an acting member, no act done by an acting member, and no act done by the Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 233A: inserted, on 14 November 2018, by [section 126](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374359) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM366787"></a>
 
 #### 234 Constitution for proceedings
@@ -4716,6 +4853,20 @@ The Disciplinary Tribunal must, in performing and exercising its functions and p
 
 1982 No 123 [s 111(1), (2)(a), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
+<a id="LMS138235"></a>
+
+#### 238A Hearing on papers
+
+(1) Despite anything in this Act to the contrary, the Disciplinary Tribunal may determine a proceeding on the papers if the Tribunal considers it appropriate.
+
+(2) Before doing so, the Tribunal must give the parties a reasonable opportunity to comment on whether the proceeding should be dealt with in that manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 238A: inserted, on 14 November 2018, by [section 127](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374361) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM366793"></a>
 
 #### 239 Evidence
@@ -4774,6 +4925,29 @@ The Disciplinary Tribunal must, in performing and exercising its functions and p
 - Section 240(1)(c): amended, on 20 November 2012, by [section 16(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872810) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 240(2A): inserted, on 20 November 2012, by [section 16(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872810) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 240(4): inserted, on 20 November 2012, by [section 16(3)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM4872810) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+
+</details>
+
+<a id="LMS138244"></a>
+
+#### 240A Disciplinary Tribunal may strike out, determine, or adjourn proceeding
+
+(1) The Disciplinary Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of a proceeding, the Disciplinary Tribunal may,—
+
+- (a) if the party is required to attend, strike out the proceeding; or
+- (b) determine the proceeding in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 240A: inserted, on 14 November 2018, by [section 129](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34414) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -4988,6 +5162,20 @@ make an order that the practitioner be suspended from practice as a barrister or
 
 1982 No 123 [s 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
+<a id="LMS138247"></a>
+
+#### 249A Practice notes
+
+(1) The chairperson of the Disciplinary Tribunal may issue practice notes as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it and are for the guidance of other members of the Disciplinary Tribunal, officers of the Disciplinary Tribunal, and parties before the Disciplinary Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 249A: inserted, on 14 November 2018, by [section 130](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374363) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM367306"></a>
 
 #### 250 Rules of procedure
@@ -5002,7 +5190,7 @@ The Disciplinary Tribunal may, from time to time, make rules, not inconsistent w
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
 
-- (a) assaults, threatens, intimidates, or wilfully insults any person, being a member of the Disciplinary Tribunal, an officer of the Disciplinary Tribunal, or any witness, during that person's sitting or attendance in the Disciplinary Tribunal, or in going to or returning from the Disciplinary Tribunal; or
+- (a) threatens, intimidates, or wilfully insults any person, being a member of the Disciplinary Tribunal, an officer of the Disciplinary Tribunal, or any witness, during that person's sitting or attendance in the Disciplinary Tribunal, or in going to or returning from the Disciplinary Tribunal; or
 - (b) wilfully interrupts or obstructs the proceedings of the Disciplinary Tribunal or otherwise misbehaves in the Disciplinary Tribunal; or
 - (c) wilfully and without lawful excuse disobeys any order or direction of the Disciplinary Tribunal in the course of the hearing of any proceedings.
 
@@ -5011,6 +5199,7 @@ The Disciplinary Tribunal may, from time to time, make rules, not inconsistent w
 <details><summary>Amendment history</summary>
 
 - Section 251(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 251(1)(a): amended, on 14 November 2018, by [section 131](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS28544) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 251(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -5195,11 +5384,21 @@ the chairperson of the Disciplinary Tribunal must forthwith cause a notice stati
 
 (2) If the Disciplinary Tribunal, acting in accordance with this Act or any rules made under this Act, orders any person who is or was a practitioner or an incorporated firm or an employee of a practitioner or an incorporated firm to pay a fine, expenses, or other monetary amount to the New Zealand Law Society or the New Zealand Society of Conveyancers, that amount is recoverable from that person by the society to which it is ordered to be paid as a debt due to that society, whether or not that person remains a practitioner or an incorporated firm or an employee of a practitioner or an incorporated firm.
 
-(3) If the Disciplinary Tribunal makes an order under this Part, not being an order to which [section 255](#DLM367312) applies, the order may be filed in an office of the High Court.
+(2A) If the Disciplinary Tribunal, acting in accordance with this Act or any rules made under this Act, orders the New Zealand Law Society or the New Zealand Society of Conveyancers or any person to pay a fine, expenses, or other monetary amount to any other person, that amount is recoverable in any court of competent jurisdiction from that society or person by that other person as a debt due to that person.
 
-(4) On the filing of the order it takes effect as if it were an order of the High Court to the like effect made within its jurisdiction.
+(3) If the Disciplinary Tribunal makes an order under this Part, not being an order to which [section 255](#DLM367312) applies, the order may be filed in an office of the High Court or, in the case of an order to pay any amount referred to in subsection (2) or (2A), in the office of any court of competent jurisdiction.
+
+(4) On the filing of the order it takes effect as if it were an order of the court in which it was filed to the like effect made within its jurisdiction.
 
 1982 No 123 [s 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); 1996 No 39 [s 13](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391413)
+
+<details><summary>Amendment history</summary>
+
+- Section 258(2A): inserted, on 14 November 2018, by [section 132(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374369) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 258(3): amended, on 14 November 2018, by [section 132(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374369) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 258(4): amended, on 14 November 2018, by [section 132(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374369) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM367317"></a>
 
@@ -5256,6 +5455,18 @@ The provisions of [Schedule 4](#DLM368163) have effect in relation to the Discip
 <details><summary>Amendment history</summary>
 
 - Section 262(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS138254"></a>
+
+#### 262A Offence of breaching suppression order
+
+A person who breaches an order made under [section 206A](#LMS138140) is liable on conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 262A: inserted, on 14 November 2018, by [section 133](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374370) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -7786,13 +7997,28 @@ Nothing in this schedule prevents the New Zealand Law Society or the New Zealand
 
 #### 1 Term of office of Legal Complaints Review Officer
 
-(1) Every person appointed as the Legal Complaints Review Officer is to be appointed for a term of 3 years, and may be reappointed for one further term of 3 years.
+(1) A person appointed as the Legal Complaints Review Officer must be appointed for a term of up to 5 years and may be reappointed.
 
 (2) Every person appointed as the Legal Complaints Review Officer, unless he or she sooner vacates office under [clause 2](#DLM368153), is to continue to hold office, despite the expiry of that person's term of appointment, until—
 
 - (a) the person's reappointment as the Legal Complaints Review Officer; or
 - (b) the appointment of a successor; or
 - (c) the person is informed in writing by the Minister that the person is not to be reappointed and is not to hold office until a successor is appointed.
+
+(3) A person who continues in office for any period under subclause (2) may act as the Legal Complaints Review Officer during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by him or her before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(4) A person who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(1): replaced, on 14 November 2018, by [section 134(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374372) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 1(3): inserted, on 14 November 2018, by [section 134(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374372) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 1(4): inserted, on 14 November 2018, by [section 134(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374372) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM368153"></a>
 
@@ -7814,7 +8040,7 @@ Nothing in this schedule prevents the New Zealand Law Society or the New Zealand
 
 #### 3 Deputy Legal Complaints Review Officers
 
-(1) There may, from time to time, be appointed 2 deputies to the person appointed as the Legal Complaints Review Officer.
+(1) Deputies to the person appointed as the Legal Complaints Review Officer may be appointed from time to time.
 
 (2) Subject to the control of the Legal Complaints Review Officer, a Deputy Legal Complaints Review Officer has and may exercise and perform all the powers, duties, and functions of the Legal Complaints Review Officer under this Act (including the power of delegation conferred by [clause 6](#DLM368157)).
 
@@ -7829,7 +8055,7 @@ Nothing in this schedule prevents the New Zealand Law Society or the New Zealand
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 3 heading: amended, on 12 December 2012, by [section 6(1)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
-- Schedule 3 clause 3(1): amended, on 12 December 2012, by [section 6(2)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 3(1): replaced, on 14 November 2018, by [section 134(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374372) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Schedule 3 clause 3(2): amended, on 12 December 2012, by [section 6(3)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
 - Schedule 3 clause 3(3): replaced, on 12 December 2012, by [section 6(4)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
 - Schedule 3 clause 3(4): amended, on 12 December 2012, by [section 6(5)](../2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md#DLM4990625) of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
@@ -7993,7 +8219,7 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 
 #### 2 Term of office
 
-(1) Every member of the Disciplinary Tribunal is to be appointed for a term not exceeding 3 years.
+(1) Every member of the Disciplinary Tribunal is to be appointed for a term of up to 5 years.
 
 (2) A member of the Disciplinary Tribunal is eligible for reappointment from time to time.
 
@@ -8003,7 +8229,22 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 - (b) a successor to that member is appointed; or
 - (c) that member is informed in writing by the Minister or the council that appointed that member that he or she is not to be reappointed and is not to hold office until a successor is appointed.
 
+(4) A member who continues in office for any period under subclause (3) may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(5) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
 1982 No 123 [s 120(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2(1): amended, on 14 November 2018, by [section 135(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374373) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 4 clause 2(4): inserted, on 14 November 2018, by [section 135(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374373) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 4 clause 2(5): inserted, on 14 November 2018, by [section 135(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374373) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM368166"></a>
 
@@ -8051,31 +8292,35 @@ No person holding office as the chairperson or deputy chairperson of the Discipl
 
 1982 No 123 [s 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
-<a id="DLM368169"></a>
+<a id="LMS138270"></a>
 
 #### 6 Power to summon witnesses
 
-(1) A District Court Judge may, on the application of a party to proceedings before the Disciplinary Tribunal, give a certificate authorising the Disciplinary Tribunal to issue a summons under this section.
+(1) For the purposes of its proceedings, the Disciplinary Tribunal may, on its own initiative or at the request of a party, issue in writing a summons requiring any person—
 
-(2) A District Court Judge may not give a certificate under subclause (1) unless satisfied that—
+- (a) to attend at the time and place specified in the summons and to give evidence; and
+- (b) to produce any papers, documents, records, or things in that person's possession or under that person's control that are relevant to the proceedings.
 
-- (a) the evidence of the witness is or may be material to the hearing of the matter before the Disciplinary Tribunal; and
-- (b) it is necessary or desirable that the summons be issued to compel the attendance of the witness at the hearing.
+(2) The Tribunal may require a person producing any of the things listed in subclause (1)(b) to do so under oath or affirmation, by statutory declaration, or by other means.
 
-(3) The Disciplinary Tribunal must, on production of a certificate referred to in subclause (1), issue a summons in writing, signed by a member of the Disciplinary Tribunal, requiring a person specified in the summons to attend a hearing of the Disciplinary Tribunal at the time and place specified in the summons and do all or any of the following at the hearing:
+(3) The power to issue a witness summons may be exercised by the Tribunal, the chairperson, the deputy chairperson, the chairperson of a division, or any officer of the Tribunal purporting to act at the direction or with the authority of the Tribunal or any of those persons.
 
-- (a) give evidence:
-- (b) give evidence under oath:
-- (c) produce documents, things, or information or any specified documents, things, or information in the possession or control of that person that are relevant to the hearing.
+(4) The Tribunal may—
 
-(4) The Disciplinary Tribunal may require that any documents or information produced under this section be verified by oath, statutory declaration, or otherwise.
+- (a) require a copy of anything that is produced to be provided to any person appearing at the hearing; and
+- (b) impose any terms and conditions on the provision of copies and the use that can be made of them.
 
-(5) The Disciplinary Tribunal may—
+(5) For the purposes of subclause (1), **writing** includes—
 
-- (a) require that copies of any documents or information produced under this clause must also be provided to any person appearing at the hearing; and
-- (b) impose any terms and conditions in respect of the provision of copies of any documents or information to a person appearing at the hearing and the use that may be made of them.
+- (a) the recording of words in a permanent and legible form; and
+- (b) the recording of words by electronic means that can be retrieved and read; and
+- (c) the display of words by any form of electronic or other means of communication that is subsequently recorded by electronic means and that can, by any means, be retrieved and read.
 
-1996 No 39 [s 11(1)–(5)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391411)
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6: replaced, on 14 November 2018, by [section 135(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374373) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM368170"></a>
 
@@ -8151,6 +8396,23 @@ Neither the Disciplinary Tribunal, nor any member, officer, agent, or employee o
 unless the Disciplinary Tribunal or person has acted in bad faith.
 
 1995 No 95 s 135(1)
+
+<a id="LMS138271"></a>
+
+#### 12 Decisions to be in writing and state reasons
+
+(1) Every decision of the Disciplinary Tribunal must be in writing and must state the reasons for the decision.
+
+(2) Despite subclause (1), the Tribunal—
+
+- (a) may give interim decisions on matters requiring urgent decisions, without stating the reasons for the decision; but
+- (b) must subsequently set out the reasons for the decision in a written decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 12: inserted, on 14 November 2018, by [section 135(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374373) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM368175"></a>
 
@@ -8754,6 +9016,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 10](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374340)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
