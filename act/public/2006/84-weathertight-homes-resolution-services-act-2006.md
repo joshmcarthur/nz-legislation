@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 18 December 2006
 
@@ -42,7 +42,7 @@ This Act is the Weathertight Homes Resolution Services Act 2006.
 
 OIC 2007/21 2007-04-01
 
-Weathertight Homes Resolution Services Act 2006
+[Weathertight Homes Resolution Services Act 2006](#DLM403529)
 
 <details><summary>Amendment history</summary>
 
@@ -2027,6 +2027,26 @@ The duties, functions, and powers of the tribunal are performed and exercised by
 
 2002 No 47 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
 
+<a id="LMS138895"></a>
+
+#### 103A Appointment of temporary acting chair or member
+
+(1) If the chair or a member of the tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the chair or a member considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister of Justice made after consultation with the Minister, may appoint a suitable person as an acting chair or acting member for the period or purpose stated in the appointment.
+
+(2) Before making a recommendation, the Minister of Justice must consult with the Minister.
+
+(3) No person may be appointed as an acting chair or acting member unless he or she is eligible for appointment to the relevant position.
+
+(4) An acting chair or acting member is, while acting in the position, to be treated as the chair or a member of the tribunal.
+
+(5) No appointment of an acting chair or acting member, no act done by an acting chair or acting member, and no act done by the tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 14 November 2018, by [section 326](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374702) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM404155"></a>
 
 #### 104 Conflicts of interest
@@ -2065,6 +2085,21 @@ A member may not be required to give evidence in any civil proceedings on anythi
 (3) Subsection (2) does not limit subsection (1).
 
 2002 No 47 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<a id="LMS138898"></a>
+
+#### 106A Orderly and efficient operation
+
+The chair of the tribunal is responsible for making such arrangements as are practicable to ensure that he or she and each member performs his or her functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: inserted, on 14 November 2018, by [section 327](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374704) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM404158"></a>
 
@@ -2116,6 +2151,18 @@ A member may not be required to give evidence in any civil proceedings on anythi
 
 ### Tribunal's powers, etc, relating to adjudication proceedings
 
+<a id="LMS138900"></a>
+
+#### 109AA Procedure
+
+The tribunal may regulate its procedures as it sees fit, subject to this Act and any regulations made under it and any practice directions made under [section 114](#DLM404166).
+
+<details><summary>Amendment history</summary>
+
+- Section 109AA: inserted, on 14 November 2018, by [section 329](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374707) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM404161"></a>
 
 #### 109 Termination of proceedings by tribunal
@@ -2123,6 +2170,29 @@ A member may not be required to give evidence in any civil proceedings on anythi
 The tribunal must terminate adjudication proceedings if it considers, on reasonable grounds, that they should not have been commenced, or should not be continued, in terms of [section 60(5)](#DLM404100) or [61(1)](#DLM404102).
 
 2002 No 47 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<a id="LMS138902"></a>
+
+#### 109A Tribunal may strike out, determine, or adjourn proceeding
+
+(1) The tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of a proceeding, the tribunal may,—
+
+- (a) if the party is required to be present, strike out the proceeding; or
+- (b) determine the proceeding in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 14 November 2018, by [section 330](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374709) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM404162"></a>
 
@@ -2181,7 +2251,13 @@ If 2 or more adjudication proceedings are pending, the tribunal may, with the wr
 
 #### 114 Practice directions
 
-The chair may issue practice directions, not inconsistent with this Act, relating to the making of applications to the tribunal or the hearing and determination of adjudication proceedings by the tribunal.
+For the purpose of guiding the members and officers of the tribunal, and parties before the tribunal, the chair may issue practice directions, not inconsistent with this Act, relating to the making of applications to the tribunal or the hearing and determination of adjudication proceedings by the tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 114: amended, on 14 November 2018, by [section 331](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS12066) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Offences, and contempt of tribunal
 
@@ -2191,7 +2267,7 @@ The chair may issue practice directions, not inconsistent with this Act, relatin
 
 Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
 
-- (a) assaults, threatens, or intimidates, or intentionally insults, the tribunal or any member, or any officer of the tribunal, during a sitting of the tribunal, or in going to, or returning from, any sitting; or
+- (a) threatens, or intimidates, or intentionally insults, the tribunal or any member, or any witness or officer of the tribunal, during a sitting of the tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the tribunal or otherwise misbehaves while the tribunal is sitting; or
 - (c) intentionally and without lawful excuse disobeys an order or direction of the tribunal in the course of any proceedings before the tribunal; or
 - (d) fails or refuses to comply with a witness summons issued by the tribunal.
@@ -2199,6 +2275,20 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 <details><summary>Amendment history</summary>
 
 - Section 115: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 115(a): amended, on 14 November 2018, by [section 333(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS12067) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 115(a): amended, on 14 November 2018, by [section 333(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS12067) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138907"></a>
+
+#### 115A Offence of breaching suppression order
+
+A person who breaches an order made under [section 69(3)](#DLM404112) or [clause 14](#DLM404448) of Schedule 3 is liable on conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 14 November 2018, by [section 334](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374716) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2206,9 +2296,15 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 #### 116 Person in contempt of tribunal may be excluded from proceedings
 
-(1) The tribunal may order the exclusion from a sitting of the tribunal of any person whose behaviour, in the tribunal's opinion, constitutes an offence against paragraph (a), (b), or (c) of [section 115](#DLM404168); and any member of the police may take any steps reasonably necessary to enforce the person's exclusion.
+(1) The tribunal may order the exclusion from a sitting of the tribunal of any person whose behaviour, in the tribunal's opinion, constitutes an offence against paragraph (a), (b), or (c) of [section 115](#DLM404168); and any member of the police or an officer of the tribunal may take any steps reasonably necessary to enforce the person's exclusion.
 
 (2) Subsection (1) applies whether or not the person whose exclusion is ordered is charged with the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 116(1): amended, on 14 November 2018, by [section 335](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374718) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM404170"></a>
 
@@ -2218,14 +2314,33 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 #### 117 Service of notices
 
-Any notice or any other document required to be served on, or given to, any person under this Act, or under any regulation made under this Act, is sufficiently served or given if—
+(1) Any notice or any other document required to be served on, or given to, any person under this Act, or under any regulation made under this Act, is sufficiently served or given if—
 
 - (a) the notice or document is delivered to that person; or
 - (b) the notice or document is left at that person's usual or last known place of residence or business in New Zealand; or
 - (c) the notice or document is posted in a letter addressed to the person at that person's usual or last known place of residence or business in New Zealand; or
+- (ca) the notice or document is sent electronically; or
 - (d) the notice or document is sent in any manner approved for the purpose by the chair.
 
+(2) The notice or other document is treated as having been served, under subsection (1)(c), 5 working days after it was posted if it is proved that it was addressed to the recipient at the recipient’s address for service and dispatched by post.
+
+(3) If a notice or any other document is served in electronic form under subsection (1)(ca), then, unless the contrary is shown,—
+
+- (a) the notice or other document is served at the time the electronic communication containing the notice or document first enters an information system outside the control of its originator; and
+- (b) in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
+
+(4) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
+
 2002 No 47 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 117(1)(ca): inserted, on 14 November 2018, by [section 336(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374719) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 117(2): inserted, on 14 November 2018, by [section 336(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374719) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 117(3): inserted, on 14 November 2018, by [section 336(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374719) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 117(4): inserted, on 14 November 2018, by [section 336(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374719) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM404172"></a>
 
@@ -3500,10 +3615,33 @@ In [section 166](#DLM6786335), **affected claimant** means a person to whom the 
 
 (1) Except as otherwise provided in this schedule, a member—
 
-- (a) holds office for a term not exceeding 3 years; and
+- (a) holds office for a term of up to 5 years; and
 - (b) may be reappointed.
 
 (2) A member's term of office referred to in subclause (1)(a) must be stated in the notice of appointment.
+
+(3) A member continues in office despite the expiry of his or her term of office until—
+
+- (a) the member is reappointed; or
+- (b) the member’s successor is appointed; or
+- (c) the member is notified that a replacement member will not be appointed; or
+- (d) the member vacates or is removed from office.
+
+(4) A member who continues in office for any period under subclause (3), unless he or she was removed from office, may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(5) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(1)(a): amended, on 14 November 2018, by [section 337(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 2(3): inserted, on 14 November 2018, by [section 337(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 2(4): inserted, on 14 November 2018, by [section 337(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 2(5): inserted, on 14 November 2018, by [section 337(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM404435"></a>
 
@@ -3564,11 +3702,20 @@ Any party to an adjudication may give and call evidence.
 
 #### 9 Witness summons
 
-(1) For the purposes of any adjudication, the tribunal may, on the application of any party to the adjudication, or of the tribunal's own volition, issue a summons to any person requiring that person to attend the adjudication and give evidence at the hearing of those proceedings.
+(1) For the purposes of any matter before the tribunal, the tribunal may, on its own initiative or at the request of a party, issue a summons to any person requiring that person to attend before the tribunal and give evidence.
+
+(1A) The power to issue a witness summons may be exercised by the tribunal or the chair, or by any officer of the tribunal purporting to act by the direction or with the authority of the tribunal or the chair.
 
 (2) No summons under subclause (1) may be issued to a member.
 
 (3) The summons must be in a form (if any) approved for the purpose by the chair, and may require the person to produce before the tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the adjudication.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9(1): replaced, on 14 November 2018, by [section 337(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 9(1A): inserted, on 14 November 2018, by [section 337(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM404444"></a>
 
@@ -3590,15 +3737,17 @@ Any party to an adjudication may give and call evidence.
 
 <a id="DLM404445"></a>
 
-#### 11 Power to take evidence on oath
+#### 11 Power to take evidence on oath or by other means
 
-(1) The tribunal may take evidence on oath, and for that purpose any member, or any other person acting under the express or implied direction of the tribunal, may administer an oath.
+(1) The tribunal may take evidence on oath or affirmation and, for that purpose, the tribunal or any other person acting under the express or implied direction of the tribunal may administer the oath.
 
-(2) On any charge of perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+(2) The tribunal may require that any documents or information be verified by oath or affirmation, statutory declaration, affidavit, or another means.
+
+(3) On any charge of perjury, it is sufficient to prove that the oath or affirmation was administered, or the documents or information were verified, in accordance with this clause.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 11(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule 3 clause 11: replaced, on 14 November 2018, by [section 337(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3847,6 +3996,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 subpart 22 (except [sections 324](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374700), [325](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374701), [328](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374706), [332](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374711), and [337(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374720))
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
