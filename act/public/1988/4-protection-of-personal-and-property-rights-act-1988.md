@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 12 March 1988
 
@@ -106,6 +106,18 @@ This Act shall bind the Crown.
 #### 4 Legal capacity of persons subject to orders under this Act
 
 Except as provided by or under this Act or any other enactment, the rights, privileges, powers, capacities, duties, and liabilities of any person subject to an order under this Act whether in a personal, official, representative, or fiduciary capacity, shall, for all the purposes of the law of New Zealand (whether substantive, procedural, evidential, or otherwise), be the same as those of any other person.
+
+<a id="LMS135666"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS135716) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 14 November 2018, by [section 152](../2018/50-courts-matters-act-2018.md#DLM7371874) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM126575"></a>
 
@@ -266,7 +278,9 @@ the court may, subject to subsection (2), by order, appoint any person (but only
 - (c) that there is unlikely to be any conflict between the interests of the proposed appointee and those of the person in respect of whom the application is made; and
 - (d) the proposed appointee consents to the appointment.
 
-(6) The court shall not appoint more than 1 welfare guardian for any person unless, in the exceptional circumstances of the case, the court is satisfied that it would be in the interests of that person to do so.
+(6) The court must not appoint more than 1 welfare guardian for any person unless the court is satisfied that it would be in the best interests of the person to do so.
+
+(6A) If the court appoints more than 1 welfare guardian for the same person, those welfare guardians must regularly consult each other.
 
 (7) So far as is practicable in the circumstances, a court shall ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian under this section.
 
@@ -275,6 +289,8 @@ the court may, subject to subsection (2), by order, appoint any person (but only
 <details><summary>Amendment history</summary>
 
 - Section 12(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 12(6): replaced, on 14 November 2018, by [section 153](../2018/50-courts-matters-act-2018.md#DLM7371876) of the Courts Matters Act 2018 (2018 No 50).
+- Section 12(6A): inserted, on 14 November 2018, by [section 153](../2018/50-courts-matters-act-2018.md#DLM7371876) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -887,7 +903,7 @@ Where a property order is made in respect of any person subject to a personal or
 
 (1) For the purposes of this section the term **year**, in relation to a manager, means a period of 12 months commencing with the date on which his or her managership begins or with an anniversary of that date.
 
-(2) Every manager shall prepare a statement, in the prescribed form and containing the prescribed particulars, and file it in a court together with 2 copies, as follows:
+(2) Every manager shall prepare a statement, in the prescribed form and containing the prescribed particulars, and file it in a court together with 2 copies (or together with only 1 copy if, under [section 46(1)](#DLM127049), it is not necessary to send a copy to the person for whom the manager is acting because the court has previously dispensed with service under [section 63(2)](#DLM127084)), as follows:
 
 - (a) within 3 months after the date of the commencement of his or her managership, a statement of the property, as at that date, of the person for whom the manager is acting:
 - (b) within 30 days after the expiry of each year during which his or her managership continues, a statement relating to the property, as at the expiry of that year, of the person for whom the manager is acting and to the management of that property by the manager during that year:
@@ -901,6 +917,7 @@ Where a property order is made in respect of any person subject to a personal or
 
 <details><summary>Amendment history</summary>
 
+- Section 45(2): amended, on 14 November 2018, by [section 154](../2018/50-courts-matters-act-2018.md#DLM7371877) of the Courts Matters Act 2018 (2018 No 50).
 - Section 45(2A): inserted, on 1 July 1994, by section 5 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 45(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -911,7 +928,7 @@ Where a property order is made in respect of any person subject to a personal or
 
 #### 46 Statement to be examined by or on behalf of Public Trust
 
-(1) Where any statement is filed in a court under [section 45](#DLM127046) by any manager who is not a trustee corporation, the Registrar of the court shall forthwith transmit 1 copy of the statement to Public Trust, and send the other copy to the person for whom the manager is acting.
+(1) Where any statement is filed in a court under [section 45](#DLM127046) by any manager who is not a trustee corporation, the Registrar of the court shall forthwith transmit 1 copy of the statement to Public Trust, and (except where the court has previously dispensed with service under [section 63(2)](#DLM127084)) send 1 copy to the person for whom the manager is acting.
 
 (2) Public Trust, or a qualified auditor appointed by Public Trust for the purposes of this section, shall examine a statement transmitted to Public Trust under subsection (1), and shall prepare a report as to whether the statement is correct and, if not, in what respects it is deficient.
 
@@ -932,6 +949,7 @@ Where a property order is made in respect of any person subject to a personal or
 <details><summary>Amendment history</summary>
 
 - Section 46 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 46(1): amended, on 14 November 2018, by [section 155](../2018/50-courts-matters-act-2018.md#DLM7371878) of the Courts Matters Act 2018 (2018 No 50).
 - Section 46(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 46(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 46(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -957,11 +975,17 @@ Any person may, by leave of the court or of the Registrar, inspect or make a cop
 
 #### 48 Enforcement of manager's duty to prepare and file statements
 
-(1) Where a manager fails to file a statement in a court when required to do so by [section 45(2)](#DLM127046), the Registrar of the court shall draw the matter to the attention of a Judge, who may make an order directing the manager to remedy the default within such time as may be specified in the order.
+(1) Where a manager fails to file a statement in a court when required to do so by [section 45(2)](#DLM127046), the Registrar of the court shall draw the matter to the attention of a Judge, who must, unless the Judge considers it inappropriate to do so, make an order directing the manager to remedy the default within such time as may be specified in the order.
 
 (2) An order made under subsection (1) may provide that all costs of and incidental to the application shall be borne by the manager.
 
 (3) Nothing in this section shall limit or affect [section 45(4)](#DLM127046).
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): amended, on 14 November 2018, by [section 156](../2018/50-courts-matters-act-2018.md#DLM7371879) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM127054"></a>
 
@@ -1484,7 +1508,10 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 (1) The person in respect of whom an application for the exercise of the court's jurisdiction under this Act is made shall be present throughout the hearing unless excused or excluded by the court under subsection (2) or subsection (3).
 
-(2) The court may excuse the person if it is satisfied that the person wholly lacks the capacity to understand the nature and purpose of the proceedings, or that attendance or continued attendance is likely to cause that person serious mental, emotional, or physical harm.
+(2) The court may excuse the person if it is satisfied that—
+
+- (a) the person wholly lacks the capacity to understand the nature and purpose of the proceedings; or
+- (b) attendance or continued attendance is likely to cause the person serious mental, emotional, or physical harm.
 
 (3) The court may exclude the person if it is satisfied that the person is causing such a disturbance that it is not practicable to continue with the hearing in the presence of that person.
 
@@ -1494,6 +1521,12 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 - (a) the person has been excused or excluded under subsection (2) or subsection (3); or
 - (b) there are exceptional circumstances justifying the court making an order in the absence of the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2): replaced, on 14 November 2018, by [section 157](../2018/50-courts-matters-act-2018.md#DLM7371880) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM127503"></a>
 
@@ -1754,15 +1787,26 @@ a party to the proceedings or the person in respect of whom the application was 
 - (c) extend the order for a further period; or
 - (d) make any order, whether in addition to or instead of the order under review, that it could have made on the original application.
 
+(5A) The power to vary an order under subsection (5)(a) or to make an order under subsection (5)(d) includes the power to substitute a new welfare guardian in place of the welfare guardian named in the original or any subsequent order.
+
 (6) On any application to which subsection (2) applies, the court shall not make any order that would extend the effect of the original order beyond the date on which it would otherwise expire unless the court is satisfied, having regard to the relevant provisions of [Part 1](#DLM126575), that the order continues to be necessary in the interests of the person in respect of whom it was made.
 
 (7) If the court does make an order that extends the effect of the original order beyond the date on which it would otherwise have expired, the following provisions shall apply:
 
-- (a) in the case of an order made under [section 11](#DLM126585), the court shall specify a date, being not later than 3 years after the date of the new order, by which the person appointed to administer the property is to apply to the court for a further review of the original order:
-- (b) in the case of an order made under [section 12](#DLM126587), the court shall specify a date, being not later than 3 years after the date of the new order, by which the welfare guardian is to apply to the court for a further review of the original order:
+- (a) in the case of an order made under [section 11](#DLM126585), the court shall specify a date, being 5 years, or if the court considers it appropriate, a lesser period after the date of the new order, by which the person appointed to administer the property is to apply to the court for a further review of the original order:
+- (b) in the case of an order made under [section 12](#DLM126587), the court shall specify a date, being 5 years, or if the court considers it appropriate, a lesser period after the date of the new order, by which the welfare guardian is to apply to the court for a further review of the original order:
 - (c) in any other case, the court may specify a date by which the original order is to be further reviewed by the court and, if it does so, the court shall also specify the person or persons who is or are to be responsible for applying to the court for a further review of the original order before the specified date.
 
-(8) Notwithstanding anything in paragraph (a) or paragraph (b) of subsection (7), the court may specify a date, for a further review of the original order, later than 3 years but not later than 5 years after the date of the new order if it is satisfied, in the exceptional circumstances of the case, that an earlier review is not necessary in the interests of the person to whom the order relates.
+(8) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 86(5A): inserted, on 14 November 2018, by [section 158(1)](../2018/50-courts-matters-act-2018.md#DLM7371881) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86(7)(a): amended, on 14 November 2018, by [section 158(2)](../2018/50-courts-matters-act-2018.md#DLM7371881) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86(7)(b): amended, on 14 November 2018, by [section 158(2)](../2018/50-courts-matters-act-2018.md#DLM7371881) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86(8): repealed, on 14 November 2018, by [section 158(3)](../2018/50-courts-matters-act-2018.md#DLM7371881) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM127528"></a>
 
@@ -1836,11 +1880,11 @@ the court may order that the order be discharged.
 
 (7) On any application to which subsection (3) applies, the court shall not make any order that would extend the original order beyond the date on which it would otherwise expire unless the court is satisfied, having regard to the relevant provisions of [Part 3](#DLM127002), that the order continues to be necessary in the interests of the person in respect of whom it was made.
 
-(8) If the court does make an order that extends the effect of the original order beyond the date on which it would otherwise have expired, the court shall specify a date, being not later than 3 years after the date of the new order, by which the manager is to apply to the court for a further review of the original order.
+(8) If the court does make an order that extends the effect of the original order beyond the date on which it would otherwise have expired, the court shall specify a date, being 5 years or, if the court considers it appropriate, a lesser period after the date of the new order, by which the manager is to apply to the court for a further review of the original order.
 
-(9) Notwithstanding anything in subsection (8), the court may specify a date, for a further review of the original order, later than 3 years but not later than 5 years after the date of the new order if it is satisfied, in the exceptional circumstances of the case, that an earlier review is not necessary in the interests of the person to whom the order relates.
+(9) *\[Repealed\]*
 
-(10) No order to which subsection (8) or subsection (9) applies shall automatically expire by reason only of the fact that the date specified for the first review or any further review has been reached.
+(10) No order to which subsection (8) applies shall automatically expire by reason only of the fact that the date specified for the first review or any further review has been reached.
 
 <details><summary>Amendment history</summary>
 
@@ -1857,7 +1901,10 @@ the court may order that the order be discharged.
 - Section 87(1H): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 87(2): amended, on 1 July 1994, by section 9(2) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 87(3): amended, on 1 July 1994, by section 9(3) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(8): amended, on 14 November 2018, by [section 159(1)](../2018/50-courts-matters-act-2018.md#DLM7371882) of the Courts Matters Act 2018 (2018 No 50).
+- Section 87(9): repealed, on 14 November 2018, by [section 159(2)](../2018/50-courts-matters-act-2018.md#DLM7371882) of the Courts Matters Act 2018 (2018 No 50).
 - Section 87(10): added, on 1 July 1994, by section 9(4) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(10): amended, on 14 November 2018, by [section 159(3)](../2018/50-courts-matters-act-2018.md#DLM7371882) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -3067,6 +3114,57 @@ The enactments specified in [Schedule 4](#DLM128137) are hereby repealed.
 
 </details>
 
+<a id="LMS135716"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#LMS135666)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 14 November 2018, by [section 160](../2018/50-courts-matters-act-2018.md#DLM7371883) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135721"></a>
+
+### Part 1 Provision relating to subpart 10 of Part 4 of Courts Matters Act 2018
+
+<a id="LMS135717"></a>
+
+#### 1 Appointment of welfare guardian or guardians
+
+[Section 12(6)](#DLM126587) (as substituted by [section 153](../2018/50-courts-matters-act-2018.md#DLM7371876) of subpart 10 of Part 4 of the Courts Matters Act 2018 (the **2018 Act**)) applies in relation to—
+
+- (a) all appointments of 1 or more welfare guardians or the renewal of any such appointments, that occurs on or after the commencement of [section 12(6)](#DLM126587); and
+- (b) any application for the appointment of 1 or more welfare guardians that has been filed but not determined before the commencement of [section 12(6)](#DLM126587).
+
+<a id="LMS135718"></a>
+
+#### 2 Statements by managers
+
+[Sections 45(2)](#DLM127046) and [46(1)](#DLM127049) (as amended by [sections 154](../2018/50-courts-matters-act-2018.md#DLM7371877) and [155](../2018/50-courts-matters-act-2018.md#DLM7371878) of the 2018 Act) apply in relation to—
+
+- (a) any orders made on or after the commencement of [sections 154](../2018/50-courts-matters-act-2018.md#DLM7371877) and [155](../2018/50-courts-matters-act-2018.md#DLM7371878) of the 2018 Act; and
+- (b) any application made for an order that has been filed but not determined, before the commencement of [sections 154](../2018/50-courts-matters-act-2018.md#DLM7371877) and [155](../2018/50-courts-matters-act-2018.md#DLM7371878) of that Act.
+
+<a id="LMS135719"></a>
+
+#### 3 Manager’s duty to prepare and file statements
+
+[Section 48(1)](#DLM127053) (as amended by [section 156](../2018/50-courts-matters-act-2018.md#DLM7371879) of the 2018 Act) applies, on and after the commencement of section 156 of the 2018 Act, in respect of the enforcement of a manager’s duty to prepare and file statements and any related order or application for an order in existence on the commencement of section 156 of that Act.
+
+<a id="LMS135720"></a>
+
+#### 4 Personal order and property order
+
+(1) [Sections 86](#DLM127527) and [87](#DLM127528) (as amended by [sections 158](../2018/50-courts-matters-act-2018.md#DLM7371881) and [159](../2018/50-courts-matters-act-2018.md#DLM7371882) of the 2018 Act) apply, on and after the commencement of sections 158 and 159 of that Act, in relation to—
+
+- (a) personal orders and property orders in force on the commencement of [sections 158](../2018/50-courts-matters-act-2018.md#DLM7371881) and [159](../2018/50-courts-matters-act-2018.md#DLM7371882) and personal orders and property orders made after that commencement:
+- (b) applications for a personal order or a property order which have been made but not determined on that commencement date.
+
+(2) However, if on the commencement of [sections 158](../2018/50-courts-matters-act-2018.md#DLM7371881) and [159](../2018/50-courts-matters-act-2018.md#DLM7371882) of the 2018 Act, a personal order or a property order has been in force for 3 or more years but less than 5 years, the review required by [section 86](#DLM127527) or [87](#DLM127528) must take place in accordance with the directions of the Judge who set the review period.
+
 <a id="DLM128110"></a>
 
 ## Schedule 1 Powers of managers
@@ -3348,6 +3446,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 10](../2018/50-courts-matters-act-2018.md#DLM7371871)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 25](../2018/27-statutes-amendment-act-2018.md#DLM7227166)
 
