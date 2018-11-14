@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 3 September 1981
 
@@ -39,9 +39,14 @@ An Act to consolidate and reform the law relating to juries
 
 #### 2 Interpretation
 
-In this Act, unless the context otherwise requires,—
+(1) In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry of Justice
+
+**co-extensive jury districts** means 2 jury districts that comprise the same area and that are—
+
+- (a) a High Court Jury District constituted under [section 5(1)](#DLM44660):
+- (b) a District Court Jury District constituted under [section 5(2)](#DLM44660)
 
 **disability** includes visual or aural impairment
 
@@ -90,31 +95,35 @@ In this Act, unless the context otherwise requires,—
 
 **view** means a visual inspection by jurors of any place or premises, a view of which is considered by the court to be proper or necessary for the better understanding of the evidence that may be given at the trial before the jurors, or material to the proper determination of the question in dispute.
 
+(2) For the purpose of issuing a summons under [section 13](#DLM44801) or for any applications made under any or all of [sections 14A](#DLM1782611), [14AB](#DLM5165352), [14B](#DLM3297211), [14C](#DLM3297212), [15](#DLM44805), [15A](#DLM5165316), and [29A](#DLM1782647), any requirement that the applications be made by writing or in the form of a document is satisfied by an electronic communication that, subject to any rules made under [section 35](#DLM44843), is in a form acceptable to the Registrar.
+
 1908 No 90 s 2; 1951 No 39 s 2(2); 1961 No 43 [s 411(1)](../1961/43-crimes-act-1961.md#DLM332400); 1962 No 35 s 2(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **chief executive**: inserted, on 30 July 2000, by [section 3(1)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 2 **chief executive**: amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 2 **Chief Registrar of Electors**: repealed, on 1 July 2012, by [section 57(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 2 **disability**: inserted, on 10 September 2008, by [section 5(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 2 **Electoral Commission**: inserted, on 1 July 2012, by [section 57(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 2 **General electoral district** and **Maori electoral district**: repealed, on 30 July 2000, by [section 3(2)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 2 **intellectual disability**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 2 **jury list information**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 2 **litigant in person**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 2 **mental disorder**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 2 **mentally disordered**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 2 **panel information**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 2 **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 2 **physical disability**: repealed, on 10 September 2008, by [section 5(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 2 **pre-release hostel**: repealed, on 1 October 1985, by section 23(1) of the Penal Institutions Amendment Act 1985 (1985 No 123).
-- Section 2 **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 2 **probation officer**: repealed, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
-- Section 2 **protected particulars**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 2 **public prosecution**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
-- Section 2 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 2 **traffic officer**: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) **chief executive**: inserted, on 30 July 2000, by [section 3(1)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 2(1) **chief executive**: amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 2(1) **Chief Registrar of Electors**: repealed, on 1 July 2012, by [section 57(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 2(1) **co-extensive jury districts**: inserted, on 14 November 2018, by [section 141(1)](../2018/50-courts-matters-act-2018.md#DLM7371856) of the Courts Matters Act 2018 (2018 No 50).
+- Section 2(1) **disability**: inserted, on 10 September 2008, by [section 5(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 2(1) **Electoral Commission**: inserted, on 1 July 2012, by [section 57(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367689) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 2(1) **General electoral district** and **Maori electoral district**: repealed, on 30 July 2000, by [section 3(2)](../2000/2-juries-amendment-act-2000.md#DLM53417) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 2(1) **intellectual disability**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2(1) **jury list information**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2(1) **litigant in person**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2(1) **mental disorder**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2(1) **mentally disordered**: repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 2(1) **panel information**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) **physical disability**: repealed, on 10 September 2008, by [section 5(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 2(1) **pre-release hostel**: repealed, on 1 October 1985, by section 23(1) of the Penal Institutions Amendment Act 1985 (1985 No 123).
+- Section 2(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) **probation officer**: repealed, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
+- Section 2(1) **protected particulars**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2(1) **public prosecution**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(1) **traffic officer**: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(2): inserted, on 14 November 2018, by [section 141(2)](../2018/50-courts-matters-act-2018.md#DLM7371856) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -156,11 +165,17 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 - (a) no place is included in 2 or more jury districts; and
 - (b) no place included in a jury district for a court town is more than 45 km by the most practicable route from the courthouse in that town.
 
-(5) In considering what advice he should give for the purposes of subsection (4) in respect of any place to which that subsection applies, the Minister of the Crown who is responsible for the Ministry of Justice shall have regard to—
+(5) In considering what advice he or she should give for the purposes of subsection (4) in respect of any place to which that subsection applies, the Minister of the Crown who is responsible for the Ministry of Justice shall have regard to—
 
 - (a) the convenience of the residents in getting to and from a court for jury service; and
 - (b) the principle in criminal cases that, so far as practicable, the jury should be drawn from the community in which the alleged offence occurred; and
 - (c) the desirability of ensuring that, so far as practicable, the number of persons on the respective jury lists for different districts is roughly equal.
+
+(6) If jury districts for the relevant High Court and District Court Registries are co-extensive jury districts, the same jury list can be used—
+
+- (a) to compile jury lists for trials in both the High Court and the District Court held within the jury district; and
+- (b) to create a jury panel and to summon and empanel jurors; and
+- (c) for any related purpose.
 
 1908 No 90 s 12; 1966 No 36 s 2(1); 1976 No 48 s 3
 
@@ -171,8 +186,10 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 - Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(3)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(5): amended, on 14 November 2018, by [section 142(1)](../2018/50-courts-matters-act-2018.md#DLM7371859) of the Courts Matters Act 2018 (2018 No 50).
 - Section 5(5): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 5(5): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 5(6): inserted, on 14 November 2018, by [section 142(2)](../2018/50-courts-matters-act-2018.md#DLM7371859) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -535,7 +552,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 - (a) must, after a bill for them is submitted, be determined by the Registrar in accordance with any currently in force relevant general directions under subsection (5); and
 - (b) are payable out of public money appropriated by Parliament for the purpose.
 
-(5) The chief executive may from time to time give written general directions as to how the Registrar must determine under subsection (4)(a) the fees and expenses.
+(5) The chief executive may from time to time give written general directions (including in electronic form) as to how the Registrar must determine under subsection (4)(a) the fees and expenses.
 
 (6) The general directions are in force until revoked or revoked and replaced in writing, and may (without limitation) require the Registrar, unless satisfied in a particular case that a specified exception applies, to determine the fees and expenses using specified, or specified ranges of, rates or amounts.
 
@@ -549,6 +566,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 <details><summary>Amendment history</summary>
 
 - Section 14AC: inserted, on 29 April 2013, by [section 18](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608441) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 14AC(5): amended, on 14 November 2018, by [section 143](../2018/50-courts-matters-act-2018.md#DLM7371860) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -564,19 +582,22 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 (2) However, the Registrar may exercise that power—
 
-- (a) only in respect of a summons that is not a replacement summons under [section 14C(1)(d)](#DLM3297212); and
+- (a) only in respect of a summons that is not a replacement summons under [section 14C(1)(c)](#DLM3297212); and
 - (b) only once for each summons of that kind; and
 - (c) only if satisfied, on a written application for the purpose made by or on behalf of that person, that, because of 1 or more matters specified in subsection (3), attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
 
 (3) The matters referred to in subsection (2)(c) (and in [section 15(1A)(a) and (c)](#DLM44805)) are—
 
 - (a) the nature of that person's occupation or business, or of any special and pressing commitment arising in the course of that person's occupation or business:
+- (aa) that the person has difficulties in understanding or communicating in the English language, so that they are not capable of acting effectively as a juror:
 - (b) that person's disability:
 - (c) that person's state of health, or family commitments, or other personal circumstances.
 
 <details><summary>Amendment history</summary>
 
 - Section 14B: inserted, on 4 October 2010, by [section 11(1)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14B(2)(a): amended, on 14 November 2018, by [section 144(1)](../2018/50-courts-matters-act-2018.md#DLM7371861) of the Courts Matters Act 2018 (2018 No 50).
+- Section 14B(3)(aa): inserted, on 14 November 2018, by [section 144(2)](../2018/50-courts-matters-act-2018.md#DLM7371861) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -595,13 +616,14 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 (2) If the Registrar declines an application under [section 14B](#DLM3297211), the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
 
-(3) The acceptance of an application under [section 14B](#DLM3297211) in respect of a summons does not prevent an application under [section 15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) in respect of a replacement summons under subsection (1)(d) of this section.
+(3) The acceptance of an application under [section 14B](#DLM3297211) in respect of a summons does not prevent an application under [section 15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) in respect of a replacement summons under subsection (1)(c) of this section.
 
 (4) The Registrar may, if the Registrar thinks fit, treat an application under [section 14B](#DLM3297211) as if it were an application for excusal under [section 15(1)](#DLM44805) and, if the Registrar does so, the application must be determined accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 14C: inserted, on 4 October 2010, by [section 11(1)](../2008/40-juries-amendment-act-2008.md#DLM1379226) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 14C(3): amended, on 14 November 2018, by [section 145](../2018/50-courts-matters-act-2018.md#DLM7371862) of the Courts Matters Act 2018 (2018 No 50).
 - Section 14C(3): amended, on 29 April 2013, by [section 8](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM4639100) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 
 </details>
@@ -719,11 +741,11 @@ A jury list remains current until it is replaced by a new list provided by the E
 
 <a id="DLM44810"></a>
 
-#### 16AA Judge may discharge summons of person with disability or language difficulty
+#### 16AA Judge may cancel summons of person with disability or language difficulty
 
-(1) On application in accordance with subsection (3), or on his or her own motion, a Judge may discharge the summons of a person if the Judge is satisfied that, because of disability or difficulties in understanding or communicating in the English language, the person is not capable of acting effectively as a juror.
+(1) On application in accordance with subsection (3), or on his or her own motion, a Judge may cancel the summons of a person if the Judge is satisfied that, because of disability or difficulties in understanding or communicating in the English language, the person is not capable of acting effectively as a juror.
 
-(2) A discharge may apply to the whole period for which the person is summoned, or to a particular proceeding.
+(2) A cancellation may apply to the whole period for which the person is summoned, or to a particular proceeding.
 
 (3) An application under this section must be made—
 
@@ -735,10 +757,13 @@ A jury list remains current until it is replaced by a new list provided by the E
 <details><summary>Amendment history</summary>
 
 - Section 16AA: inserted, on 30 July 2000, by [section 10](../2000/2-juries-amendment-act-2000.md#DLM53434) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 16AA heading: amended, on 14 November 2018, by [section 146(1)](../2018/50-courts-matters-act-2018.md#DLM7371863) of the Courts Matters Act 2018 (2018 No 50).
 - Section 16AA heading: amended, on 25 December 2008, by [section 13(1)](../2008/40-juries-amendment-act-2008.md#DLM1379230) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 16AA heading: amended, on 10 September 2008, by [section 5(6)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 16AA(1): amended, on 14 November 2018, by [section 146(2)](../2018/50-courts-matters-act-2018.md#DLM7371863) of the Courts Matters Act 2018 (2018 No 50).
 - Section 16AA(1): amended, on 25 December 2008, by [section 13(2)](../2008/40-juries-amendment-act-2008.md#DLM1379230) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 16AA(1): amended, on 10 September 2008, by [section 5(7)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404032) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 16AA(2): amended, on 14 November 2018, by [section 146(3)](../2018/50-courts-matters-act-2018.md#DLM7371863) of the Courts Matters Act 2018 (2018 No 50).
 - Section 16AA(3)(b): amended, on 25 December 2008, by [section 13(3)](../2008/40-juries-amendment-act-2008.md#DLM1379230) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
@@ -1546,6 +1571,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 8](../2018/50-courts-matters-act-2018.md#DLM7371853)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
