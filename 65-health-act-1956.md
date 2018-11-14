@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 25 October 1956
 
@@ -1639,7 +1639,7 @@ A local authority may make advances to any owner upon whom an order or notice is
 
 (1) No person shall establish any offensive trade within the district of any local authority, or erect or extend any premises for the purposes of or in connection with any offensive trade, except with the prior consent in writing of the local authority and of the medical officer of health and subject to such conditions as the local authority or the medical officer of health may impose. For the purposes of this subsection a person who recommences an offensive trade in any premises after not less than 2 years' disuse of those premises for the purposes of any such trade shall be deemed to establish an offensive trade.
 
-(2) Where any local authority consents to the establishment of any offensive trade under this section, and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, the consenting local authority shall forthwith give notice in writing to that other local authority of the fact that the consent has been given. In any such case, the consent shall not take effect until after the expiry of 3 months from the date of the notice or, if within that period that other local authority gives notice of appeal under [section 55](#DLM307030), until the appeal is heard and the consent is confirmed by the Board of Appeal:
+(2) Where any local authority consents to the establishment of any offensive trade under this section, and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, the consenting local authority shall forthwith give notice in writing to that other local authority of the fact that the consent has been given. In any such case, the consent shall not take effect until after the expiry of 3 months from the date of the notice or, if within that period that other local authority gives notice of appeal under [section 55](#DLM307030), until the appeal is heard and the consent is confirmed by the District Court:
 
 provided that if within the said period of 3 months that other local authority notifies the consenting local authority that it does not intend to appeal against the consent, the consent shall thereupon take effect.
 
@@ -1657,6 +1657,7 @@ provided that if within the said period of 3 months that other local authority n
 
 <details><summary>Amendment history</summary>
 
+- Section 54(2): amended, on 14 November 2018, by [section 72](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374278) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 54(2): amended, on 23 November 1973, by section 4(1) of the Health Amendment Act 1973 (1973 No 111).
 - Section 54(5) proviso: repealed, on 1 April 1974, by section 4(2) of the Health Amendment Act 1973 (1973 No 111).
 - Section 54(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1667,17 +1668,22 @@ provided that if within the said period of 3 months that other local authority n
 
 <a id="DLM307030"></a>
 
-#### 55 Appeal against decision of local authority or medical officer of health
+#### 55 Appeal against decision refusing consent for offensive trade or refusing registration of premises for offensive trade
 
-(1) Any person who is aggrieved by the refusal of any local authority or of the medical officer of health to consent to the establishment of any offensive trade or to the erection or extension of any premises, or by the refusal of any local authority to register or renew the registration of any premises, under [section 54](#DLM307023), may, within 3 months after being notified of the refusal, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a board of appeal under [section 124](#DLM308459), and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the local authority or, as the case may require, the Director-General, and the other on the recommendation of the appellant.
+(1) This section applies if—
 
-(2) Where any local authority consents to the establishment of any offensive trade under [section 54](#DLM307023), and the premises or proposed premises on which the offensive trade is to be carried on are or will be situated within 8 kilometres of any part of the boundary of the district of any other local authority, that other local authority may, within 3 months after the date of the notice given to it under subsection (2) of that section, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a board of appeal under [section 124](#DLM308459), and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the consenting local authority and the other on the recommendation of the appellant.
+- (a) consent to establish, or to erect or extend premises for, an offensive trade under [section 54(1)](#DLM307023) is refused by a local authority or the medical officer of health; or
+- (b) a local authority refuses to register or renew the registration of premises for an offensive trade under [section 54(5)](#DLM307023).
 
-1920 No 45 ss 54(1), 55(3), (4); 1940 No 17 s 7
+(2) A person who is refused consent, or registration or renewal of registration, may appeal to the District Court.
+
+(3) If a local authority consents to the establishment of an offensive trade that will be located within 8 kilometres of the boundary of the district of any other local authority, that other local authority may appeal the decision to the District Court.
+
+(4) An appeal under this section must be brought within 3 months after the date on which the person or the other local authority is notified of the decision.
 
 <details><summary>Amendment history</summary>
 
-- Section 55(2): amended, on 23 November 1973, by section 4(1) of the Health Amendment Act 1973 (1973 No 111).
+- Section 55: replaced, on 14 November 2018, by [section 73](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374279) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1735,11 +1741,22 @@ provided that if within the said period of 3 months that other local authority n
 
 <a id="DLM307040"></a>
 
-#### 59 Appeal against decision of local authority or medical officer of health
+#### 59 Appeal against decision refusing consent for stock saleyard or refusing registration of premises for stock saleyard
 
-Any person who is aggrieved by the refusal of any local authority or of the medical officer of health to consent to the establishment or extension of any stock saleyard, or by the refusal of any local authority to register or renew the registration of any premises, under [section 58](#DLM307037) may, within 3 months after being notified of the refusal, give notice of appeal, in writing, to the Minister, who shall take all steps necessary to constitute a board of appeal under [section 124](#DLM308459), and the provisions of that section shall apply accordingly. One of the assessors under that section shall be appointed on the recommendation of the local authority or, as the case may require, the Director-General, and the other on the recommendation of the appellant.
+(1) This section applies if—
 
-1920 No 45 s 59(2)
+- (a) consent to establish or extend a stock saleyard under [section 58(1)](#DLM307037) is refused by a local authority or the medical officer of health; or
+- (b) registration or renewal of registration of premises for a stock saleyard under [section 58(3)](#DLM307037) is refused by a local authority.
+
+(2) A person who is refused consent, or registration or renewal of registration, may appeal to the District Court.
+
+(3) An appeal under this section must be brought within 3 months after the date on which the person is notified of the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 59: replaced, on 14 November 2018, by [section 74](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374281) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Pollution of watercourses, etc
 
@@ -8258,34 +8275,13 @@ The Minister may apply to the High Court for a writ of mandamus to compel a loca
 
 #### 124 Constitution and powers of boards of appeal
 
-(1) Every board of appeal under this Act shall consist of a District Court Judge, who shall be the chairman of the board, and 2 assessors.
-
-(2) Subject to the provisions of this Act, the assessors shall be appointed by the Minister.
-
-(3) No member or officer of any local authority or of the Ministry shall be appointed to be an assessor.
-
-(4) The board of appeal may allow or dismiss any appeal wholly or in part, and may make such modifications in any requisition, determination, decision, or condition appealed against as it thinks fit, and may make or impose any new determination, decision, or condition in substitution for or in addition to the one appealed against.
-
-(5) The decision of not less than 2 members of the board of appeal (including the chairman) shall be the decision of that board, and that decision shall be final.
-
-(6) The board of appeal shall, within the scope of its jurisdiction, be deemed to be a commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and, subject to the provisions of this Act, all the provisions of that Act shall apply accordingly.
-
-(7) The chairman of the board of appeal may exercise the powers of the board in respect of summoning witnesses, and may do any other act preliminary or incidental to the hearing or consideration of any matter by the board.
-
-(8) The board of appeal may regulate its own procedure:
-
-provided that no meeting of the board shall be held unless all the members of the board are present.
-
-(9) There shall be paid to the assessors out of money appropriated by Parliament for the purpose remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the assessors were members of a statutory board within the meaning of that Act.
-
-1920 No 45 ss 8, 23(1), (2), (4)–(7), 55(3), (5); 1951 No 44 s 5(2); 1951 No 79 s 10(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 124(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 124(3): replaced, on 1 July 1993, by [section 34(1)](../1993/24-health-amendment-act-1993.md#DLM296633) of the Health Amendment Act 1993 (1993 No 24).
+- Section 124: repealed, on 14 November 2018, by [section 75](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374283) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM308462"></a>
 
@@ -9674,6 +9670,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 6](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374275)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
