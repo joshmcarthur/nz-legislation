@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 21 November 2004
 
@@ -1330,7 +1330,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 - (a) is in response to an application that another party to the proceedings has made for an order under [section 46R](#DLM6027395) or [48](#DLM317610); or
 - (b) is without notice; or
 - (c) is for a consent order; or
-- (d) seeks the enforcement of an existing order; or
+- (d) *\[Repealed\]*
 - (e) relates to a child who is the subject of proceedings already begun under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
 - (f) is accompanied by an affidavit that provides evidence of either of the following matters:
   - (i) that at least 1 of the parties to the family dispute is unable to participate effectively in family dispute resolution:
@@ -1343,6 +1343,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 <details><summary>Amendment history</summary>
 
 - Section 46E: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46E(4)(d): repealed, on 14 November 2018, by [section 103](../2018/50-courts-matters-act-2018.md#DLM7371811) of the Courts Matters Act 2018 (2018 No 50).
 - Section 46E(4)(e): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -1662,20 +1663,30 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 - (a) an application for a parenting order under [section 48](#DLM317610):
 - (b) an application to vary a parenting order under [section 56](#DLM317622).
 
-(2) The application must include a statement made by or on behalf of the applicant for the order—
+(2) The application must include—
 
-- (a) that the applicant has undertaken a parenting information programme within the preceding 2 years; or
-- (b) that the applicant is not required to undertake a parenting information programme because—
+- (a) a statement, made by or on behalf of the applicant for the order, that the applicant has undertaken a parenting information programme within the preceding 2 years; and
+- (b) evidence in support of that statement.
+
+(3) However, subsection (2) does not apply to an application that—
+
+- (a) is made in response to an application that another party to the proceedings has made for an order under [section 48](#DLM317610) or [56](#DLM317622); or
+- (b) is made without notice; or
+- (c) is for a consent order; or
+- (d) relates to a child who is the subject of proceedings already begun under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
+- (e) is brought by a person, who is not the parent or guardian of the child, and is brought by that person in response to the chief executive of Oranga Tamariki—Ministry for Children exercising a power or carrying out a function in relation to that child under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of the Oranga Tamariki Act 1989; or
+- (f) is accompanied by an affidavit providing evidence that—
   - (i) the applicant is unable to participate effectively in a parenting information programme; or
-  - (ii) the applicant is making the application without notice.
+  - (ii) at least 1 of the parties to the proceedings, or a child of one of the parties, has been subject to domestic violence by one of the other parties to the application.
 
-(3) Evidence in support of a statement made under subsection (2)(a) or (b)(i) must be included in the application.
-
-(4) A Registrar may refuse to accept an application if the Registrar considers that the evidence provided does not adequately support the statement.
+(4) A Registrar may refuse to accept an application if the Registrar considers that the evidence provided under subsection (2)(b) or (3)(f) is insufficient.
 
 <details><summary>Amendment history</summary>
 
 - Section 47B: inserted, on 31 March 2014, by [section 11](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897319) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 47B(2): replaced, on 14 November 2018, by [section 104](../2018/50-courts-matters-act-2018.md#DLM7371812) of the Courts Matters Act 2018 (2018 No 50).
+- Section 47B(3): replaced, on 14 November 2018, by [section 104](../2018/50-courts-matters-act-2018.md#DLM7371812) of the Courts Matters Act 2018 (2018 No 50).
+- Section 47B(4): replaced, on 14 November 2018, by [section 104](../2018/50-courts-matters-act-2018.md#DLM7371812) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -1742,7 +1753,17 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 - (b) the parents of the child in respect of whom the interim parenting order is made are parties to the order; and
 - (c) under the interim parenting order, one of the parents has neither the role of providing day-to-day care for nor contact with the child.
 
-(2) If this section applies, the court must, as soon as practicable, assign a hearing date that is not more than 3 months after the date of the interim parenting order, and at the hearing on that date the court may replace the interim order with—
+(2) If the interim order was made on an application without notice, the parent who has neither the role of providing day-to-day care for nor contact with the child may give notice to the court that he or she wishes to be heard and, if he or she does so, the Registrar of the court must assign a hearing date that is—
+
+- (a) as soon as practicable; and
+- (b) not more than 42 days after the notice is received, unless there are special circumstances.
+
+(3) In any other case, the court must assign a hearing date that is—
+
+- (a) as soon as practicable; and
+- (b) not more than 3 months after the date on which the interim parenting order was made.
+
+(4) At the hearing on the date assigned under subsection (2) or (3), the court may replace the interim order with—
 
 - (a) a further interim order; or
 - (b) a final parenting order.
@@ -1750,6 +1771,9 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 31 March 2014, by [section 13](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897323) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 49A(2): replaced, on 14 November 2018, by [section 105](../2018/50-courts-matters-act-2018.md#DLM7371813) of the Courts Matters Act 2018 (2018 No 50).
+- Section 49A(3): inserted, on 14 November 2018, by [section 105](../2018/50-courts-matters-act-2018.md#DLM7371813) of the Courts Matters Act 2018 (2018 No 50).
+- Section 49A(4): inserted, on 14 November 2018, by [section 105](../2018/50-courts-matters-act-2018.md#DLM7371813) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -3636,11 +3660,18 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (12) A party who obtains the approval of the court for the preparation and presentation of a second opinion is liable for the costs of that opinion.
 
-(13) If the court gives approval, it may permit disclosure of the materials to the psychologist preparing the second opinion.
+(13) If the court gives approval, it may permit disclosure of the materials to the psychologist preparing the second opinion subject to any terms and conditions that the court considers appropriate.
 
 (14) If the court declines to give approval to a party, or if a party does not seek approval, the court may permit disclosure of the materials to a psychologist who is employed by the party and who is not the report writer.
 
-(15) The court may permit disclosure under subsection (14) only if the court is satisfied that the psychologist requires the materials to assist the party to prepare the party's cross-examination.
+(15) The court may—
+
+- (a) permit disclosure, under subsection (14), of the psychological report prepared by the report writer only if the court is satisfied that the psychologist requires the report to assist the party to prepare the party’s cross-examination; and
+- (b) permit disclosure, under subsection (14), of the report writer’s notes and other materials that the report writer used in preparing the psychological report only if the court is satisfied that—
+  - (i) the psychologist requires those notes and other materials to assist the party to prepare the party’s cross-examination; and
+  - (ii) the notes and other materials to be released comprise information solely about the party who is seeking their release; and
+  - (iii) there are exceptional circumstances; and
+- (c) if the court permits disclosure under paragraph (a) or (b), the disclosure is subject to any terms and conditions that the court considers appropriate.
 
 <details><summary>Amendment history</summary>
 
@@ -3649,6 +3680,8 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 - Section 133(1A): inserted, on 14 August 2018, by [section 23(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25391) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 133(1B): inserted, on 14 August 2018, by [section 23(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25391) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 133(4A): inserted, on 14 August 2018, by [section 23(3)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25391) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 133(13): amended, on 14 November 2018, by [section 106(1)](../2018/50-courts-matters-act-2018.md#DLM7371814) of the Courts Matters Act 2018 (2018 No 50).
+- Section 133(15): replaced, on 14 November 2018, by [section 106(2)](../2018/50-courts-matters-act-2018.md#DLM7371814) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4961,6 +4994,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 2](../2018/50-courts-matters-act-2018.md#DLM7371808)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 4](../2018/27-statutes-amendment-act-2018.md#DLM7227061)
 
