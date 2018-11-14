@@ -9,17 +9,17 @@ assent: "2003-10-30"
 
 # Criminal Procedure (Mentally Impaired Persons) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 14 November 2018
 
 **Assent:** 30 October 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -43,7 +43,7 @@ This Act is the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Criminal Procedure (Mentally Impaired Persons) Act 2003 brought into force, on 1 September 2004, by the [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
+- Section 2(1): Criminal Procedure (Mentally Impaired Persons) Act 2003 brought into force, on 1 September 2004, by [clause 2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) of the Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
 
 </details>
 
@@ -54,8 +54,14 @@ This Act is the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 The purpose of this Act is to restate the law formerly set out in [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 and to make a number of changes to that law, including changes to—
 
 - (a) provide the courts with appropriate options for the detention, assessment, and care of defendants and offenders with an intellectual disability:
-- (b) provide that a defendant may not be found unfit to stand trial for an offence unless the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence:
+- (b) provide that a defendant found unfit to stand trial for an offence must be the subject of an inquiry to determine whether the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence:
 - (c) provide for a number of related matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(b): replaced, on 14 November 2018, by [section 121](../2018/50-courts-matters-act-2018.md#DLM7371829) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM223825"></a>
 
@@ -111,8 +117,6 @@ The purpose of this Act is to restate the law formerly set out in [Part 7](https
 >
 > **psychologist** means a psychologist registered under the Psychologists Act 1981
 
-.
-
 1985 No 120 [ss 2(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
@@ -131,6 +135,18 @@ The purpose of this Act is to restate the law formerly set out in [Part 7](https
 
 1985 No 120 [s 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<a id="LMS135452"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS135502) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 14 November 2018, by [section 122](../2018/50-courts-matters-act-2018.md#DLM7371830) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM223866"></a>
 
 #### 6 Act binds the Crown
@@ -143,7 +159,13 @@ This Act binds the Crown.
 
 <a id="DLM223868"></a>
 
-### Subpart 1 Findings of unfitness to stand trial
+### Subpart 1 Findings of unfitness to stand trial and involvement in offence
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 14 November 2018, by [section 123](../2018/50-courts-matters-act-2018.md#DLM7371832) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM223869"></a>
 
@@ -151,9 +173,15 @@ This Act binds the Crown.
 
 (1) A court may make a finding under this subpart that a defendant is unfit to stand trial at any stage after the commencement of the proceedings and until all the evidence is concluded.
 
-(2) Subsection (1) is subject to [section 9](#DLM223871).
+(2) *\[Repealed\]*
 
 1985 No 120 [s 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): repealed, on 14 November 2018, by [section 124](../2018/50-courts-matters-act-2018.md#DLM7371834) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM223870"></a>
 
@@ -177,96 +205,11 @@ This Act binds the Crown.
 
 </details>
 
-<a id="DLM223871"></a>
+<a id="LMS135457"></a>
 
-#### 9 Court must be satisfied of defendant's involvement in offence
+#### 8A Determining if defendant unfit to stand trial
 
-A court may not make a finding as to whether a defendant is unfit to stand trial unless the court is satisfied, on the balance of probabilities, that the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged.
-
-<a id="DLM223872"></a>
-
-#### 10 Inquiry before trial into defendant's involvement in the offence
-
-(1) This section applies if the question whether the defendant is unfit to stand trial arises before the trial.
-
-(2) The court must ascertain whether the court is satisfied of the matter specified in [section 9](#DLM223871).
-
-(3) For the purposes of subsection (2), the court may consider—
-
-- (a) any formal statements that have been filed under [section 85](../2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011:
-- (b) any oral evidence that has been taken in accordance with an order made under [section 92](../2011/81-criminal-procedure-act-2011.md#DLM2568016) of the Criminal Procedure Act 2011:
-- (c) any other evidence that is submitted by the prosecutor or defendant.
-
-<details><summary>Amendment history</summary>
-
-- Section 10: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
-
-</details>
-
-<a id="DLM223873"></a>
-
-#### 11 Inquiry during Judge-alone trial into defendant's involvement
-
-(1) This section applies if the question whether the defendant is unfit to stand trial is to be determined during a Judge-alone trial.
-
-(2) The court must ascertain whether it is satisfied of the matter specified in [section 9](#DLM223871).
-
-(3) For the purposes of subsection (2), the court may (whether on the application of a party or on the court's own initiative) do either or both of the following:
-
-- (a) consider any evidence presented at the trial:
-- (b) hear any new evidence.
-
-<details><summary>Amendment history</summary>
-
-- Section 11: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
-
-</details>
-
-<a id="DLM223874"></a>
-
-#### 12 Inquiry during jury trial into defendant's involvement
-
-(1) This section applies if the question whether the defendant is unfit to stand trial is to be determined during a jury trial.
-
-(2) The court must ascertain whether it is satisfied of the matter specified in [section 9](#DLM223871).
-
-(3) For the purposes of subsection (2), the court may do 1 or more of the following:
-
-- (a) consider any formal statements that have been filed under [section 85](../2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011:
-- (b) consider any oral evidence that has been taken in accordance with an order made under [section 92](../2011/81-criminal-procedure-act-2011.md#DLM2568016) of the Criminal Procedure Act 2011:
-- (c) consider any evidence presented at the trial:
-- (d) hear any new evidence at any stage before the commencement of the closing addresses.
-
-<details><summary>Amendment history</summary>
-
-- Section 12: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
-
-</details>
-
-<a id="DLM223875"></a>
-
-#### 13 Outcome of consideration of defendant's involvement
-
-(1) When the court has ascertained, in accordance with any of [sections 10 to 12](#DLM223872), whether the court is satisfied of the matter specified in [section 9](#DLM223871), the court must record its finding on the matter.
-
-(2) If the court is not satisfied of the matter specified in [section 9](#DLM223871), the court must dismiss the charge against the defendant under [section 147](../2011/81-criminal-procedure-act-2011.md#DLM3360237) of the Criminal Procedure Act 2011.
-
-(3) *\[Repealed\]*
-
-(4) If the court is satisfied of the matter specified in [section 9](#DLM223871), the court must proceed to determine the matters specified in [section 14](#DLM223876).
-
-<details><summary>Amendment history</summary>
-
-- Section 13(2): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
-- Section 13(3): repealed, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
-
-</details>
-
-<a id="DLM223876"></a>
-
-#### 14 Determining if defendant unfit to stand trial
-
-(1) If the court records a finding of the kind specified in [section 13(4)](#DLM223875), the court must receive the evidence of 2 health assessors as to whether the defendant is mentally impaired.
+(1) The court must receive the evidence of 2 health assessors as to whether the defendant is mentally impaired.
 
 (2) If the court is satisfied on the evidence given under subsection (1) that the defendant is mentally impaired, the court must record a finding to that effect and—
 
@@ -278,30 +221,153 @@ A court may not make a finding as to whether a defendant is unfit to stand trial
 
 (4) If the court records a finding under subsection (2) that the defendant is fit to stand trial, the court must continue the proceedings.
 
-1985 No 120 [s 111(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+(5) If the court records a finding under subsection (2) that the defendant is unfit to stand trial, the court must inquire into the defendant’s involvement in the offence under [section 10](#DLM223872), [11](#DLM223873), or [12](#DLM223874), as the case requires.
 
 <details><summary>Amendment history</summary>
 
-- Section 14(4): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 8A: inserted, on 14 November 2018, by [section 125](../2018/50-courts-matters-act-2018.md#DLM7371835) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
+
+<a id="DLM223871"></a>
+
+#### 9 Court must be satisfied of defendant's involvement in offence
+
+<details><summary>Amendment history</summary>
+
+- Section 9: repealed, on 14 November 2018, by [section 126](../2018/50-courts-matters-act-2018.md#DLM7371837) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM223872"></a>
+
+#### 10 Inquiry before trial into defendant's involvement in the offence
+
+(1) This section applies if, before trial, the defendant is found unfit to stand trial.
+
+(2) The court must decide whether the court is satisfied, on the balance of probabilities, that the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged.
+
+(3) For the purposes of subsection (2), the court may consider—
+
+- (a) any formal statements that have been filed under [section 85](../2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011:
+- (b) any oral evidence that has been taken in accordance with an order made under [section 92](../2011/81-criminal-procedure-act-2011.md#DLM2568016) of the Criminal Procedure Act 2011:
+- (c) any other evidence that is submitted by the prosecutor or defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 10(1): replaced, on 14 November 2018, by [section 127](../2018/50-courts-matters-act-2018.md#DLM7371838) of the Courts Matters Act 2018 (2018 No 50).
+- Section 10(2): replaced, on 14 November 2018, by [section 127](../2018/50-courts-matters-act-2018.md#DLM7371838) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="DLM223873"></a>
+
+#### 11 Inquiry during Judge-alone trial into defendant's involvement in offence
+
+(1) This section applies if, during a Judge-alone trial, the defendant is found unfit to stand trial.
+
+(2) The court must decide whether the court is satisfied, on the balance of probabilities, that the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged.
+
+(3) For the purposes of subsection (2), the court may (whether on the application of a party or on the court's own initiative) do either or both of the following:
+
+- (a) consider any evidence presented at the trial:
+- (b) hear any new evidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 11 heading: amended, on 14 November 2018, by [section 128(1)](../2018/50-courts-matters-act-2018.md#DLM7371839) of the Courts Matters Act 2018 (2018 No 50).
+- Section 11(1): replaced, on 14 November 2018, by [section 128(2)](../2018/50-courts-matters-act-2018.md#DLM7371839) of the Courts Matters Act 2018 (2018 No 50).
+- Section 11(2): replaced, on 14 November 2018, by [section 128(2)](../2018/50-courts-matters-act-2018.md#DLM7371839) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="DLM223874"></a>
+
+#### 12 Inquiry during jury trial into defendant's involvement in offence
+
+(1) This section applies if, during a jury trial, the defendant is found unfit to stand trial.
+
+(2) The court must decide whether the court is satisfied, on the balance of probabilities, that the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged.
+
+(3) For the purposes of subsection (2), the court may do 1 or more of the following:
+
+- (a) consider any formal statements that have been filed under [section 85](../2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Criminal Procedure Act 2011:
+- (b) consider any oral evidence that has been taken in accordance with an order made under [section 92](../2011/81-criminal-procedure-act-2011.md#DLM2568016) of the Criminal Procedure Act 2011:
+- (c) consider any evidence presented at the trial:
+- (d) hear any new evidence at any stage before the commencement of the closing addresses.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 12 heading: amended, on 14 November 2018, by [section 129(1)](../2018/50-courts-matters-act-2018.md#DLM7371840) of the Courts Matters Act 2018 (2018 No 50).
+- Section 12(1): replaced, on 14 November 2018, by [section 129(2)](../2018/50-courts-matters-act-2018.md#DLM7371840) of the Courts Matters Act 2018 (2018 No 50).
+- Section 12(2): replaced, on 14 November 2018, by [section 129(2)](../2018/50-courts-matters-act-2018.md#DLM7371840) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="DLM223875"></a>
+
+#### 13 Outcome of consideration of defendant's involvement in offence
+
+(1) When the court has ascertained, in accordance with any of [sections 10 to 12](#DLM223872), whether the court is satisfied of the matter specified in [section 10(2)](#DLM223872), [11(2)](#DLM223873), or [12(2)](#DLM223874), as the case requires, the court must record its finding on the matter.
+
+(2) If the court is not satisfied of the matter specified in [section 10(2)](#DLM223872), [11(2)](#DLM223873), or [12(2)](#DLM223874),—
+
+- (a) the court must dismiss the charge against the defendant under [section 147](../2011/81-criminal-procedure-act-2011.md#DLM3360237) of the Criminal Procedure Act 2011; and
+- (b) the finding that the defendant is unfit to stand trial is deemed, for all legal purposes, to have been quashed; and
+- (c) the court must not deal with the defendant under [subpart 3](#DLM223886).
+
+(3) *\[Repealed\]*
+
+(4) If the court is satisfied of the matter specified in [section 10(2)](#DLM223872), [11(2)](#DLM223873), or [12(2)](#DLM223874), as the case requires, the court must deal with the defendant under [subpart 3](#DLM223886).
+
+<details><summary>Amendment history</summary>
+
+- Section 13 heading: amended, on 14 November 2018, by [section 130(1)](../2018/50-courts-matters-act-2018.md#DLM7371841) of the Courts Matters Act 2018 (2018 No 50).
+- Section 13(1): amended, on 14 November 2018, by [section 130(2)](../2018/50-courts-matters-act-2018.md#DLM7371841) of the Courts Matters Act 2018 (2018 No 50).
+- Section 13(2): replaced, on 14 November 2018, by [section 130(3)](../2018/50-courts-matters-act-2018.md#DLM7371841) of the Courts Matters Act 2018 (2018 No 50).
+- Section 13(3): repealed, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 13(4): replaced, on 14 November 2018, by [section 130(4)](../2018/50-courts-matters-act-2018.md#DLM7371841) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="DLM223876"></a>
+
+#### 14 Determining if defendant unfit to stand trial
+
+<details><summary>Amendment history</summary>
+
+- Section 14: repealed, on 14 November 2018, by [section 131](../2018/50-courts-matters-act-2018.md#DLM7371842) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM223877"></a>
 
 #### 15 Jurisdiction may be exercised in absence of defendant
 
-The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised in the absence of the defendant if the court is satisfied that the defendant is too mentally impaired to come to court.
+The jurisdiction under any of sections [8A](#LMS135457) and [10 to 13](#DLM223872) may be exercised in the absence of the defendant if the court is satisfied that the defendant is too mentally impaired to come to court.
 
 1985 No 120 [s 111(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 14 November 2018, by [section 132](../2018/50-courts-matters-act-2018.md#DLM7371843) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM223878"></a>
 
-#### 16 Appeal by defendant against finding relating to fitness to stand trial
+#### 16 Appeal by defendant against finding relating to fitness to stand trial or sufficiency of evidence
 
-(1) A defendant about whom a finding under [section 14(2)(b)](#DLM223876) has been made may appeal against one or both of the following findings:
+(1) A defendant may appeal against the finding under [section 8A(2)(b)](#LMS135457) that the defendant is unfit to stand trial or, as the case may be, fit to stand trial.
 
-- (a) that the evidence against the defendant is sufficient to establish that the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged:
-- (b) that the defendant is unfit to stand trial or, as the case may be, fit to stand trial.
+(1A) A defendant may appeal against a finding under [section 10(2)](#DLM223872), [11(2)](#DLM223873), or [12(2)](#DLM223874) that there is sufficient evidence to establish that the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged.
 
 (2) For the purposes of an appeal under this section,—
 
@@ -312,6 +378,9 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 
 <details><summary>Amendment history</summary>
 
+- Section 16 heading: amended, on 14 November 2018, by [section 133(1)](../2018/50-courts-matters-act-2018.md#DLM7371844) of the Courts Matters Act 2018 (2018 No 50).
+- Section 16(1): replaced, on 14 November 2018, by [section 133(2)](../2018/50-courts-matters-act-2018.md#DLM7371844) of the Courts Matters Act 2018 (2018 No 50).
+- Section 16(1A): inserted, on 14 November 2018, by [section 133(2)](../2018/50-courts-matters-act-2018.md#DLM7371844) of the Courts Matters Act 2018 (2018 No 50).
 - Section 16(2)(b): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
 
 </details>
@@ -320,11 +389,11 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 
 #### 17 Matters for appellate court on appeal under section 16
 
-(1) If, on an appeal under [section 16](#DLM223878), the court is satisfied that the evidence against the defendant is not sufficient to establish that the appellant caused the act or omission that forms the basis of the offence with which the appellant is charged, the court must quash the finding appealed against and dismiss the charge against the appellant.
+(1) If, on an appeal under [section 16(1A)](#DLM223878), the court is satisfied that the evidence against the defendant is not sufficient to establish that the appellant caused the act or omission that forms the basis of the offence with which the appellant is charged, the court must quash the finding appealed against and dismiss the charge against the appellant.
 
 (2) *\[Repealed\]*
 
-(3) In the case of an appeal against a finding relating to the appellant's fitness to stand trial, the court must (except where the charge against the appellant has been dismissed under subsection (1)) consider the evidence of 2 health assessors, and confirm or quash the finding relating to the appellant's mental impairment.
+(3) In the case of an appeal under [section 16(1)](#DLM223878) against a finding relating to the appellant's fitness to stand trial, the court must (except where the charge against the appellant has been dismissed under subsection (1)) consider the evidence of 2 health assessors, and confirm or quash the finding relating to the appellant's mental impairment.
 
 (4) If the court is satisfied that the appellant is mentally impaired, the court must—
 
@@ -337,8 +406,10 @@ The jurisdiction under any of [sections 10 to 14](#DLM223872) may be exercised i
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 14 November 2018, by [section 134(1)](../2018/50-courts-matters-act-2018.md#DLM7371845) of the Courts Matters Act 2018 (2018 No 50).
 - Section 17(1): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
 - Section 17(2): repealed, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
+- Section 17(3): amended, on 14 November 2018, by [section 134(2)](../2018/50-courts-matters-act-2018.md#DLM7371845) of the Courts Matters Act 2018 (2018 No 50).
 - Section 17(3): amended, on 1 July 2013, by [section 4](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058207) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 (2011 No 87).
 
 </details>
@@ -1010,9 +1081,35 @@ An order under [section 34(1)(b)(ii)](#DLM224504) is to be regarded as a compuls
 
 The Acts specified in the [Schedule](#DLM224535) are amended in the manner indicated in that schedule.
 
+<a id="LMS135502"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS135452)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 14 November 2018, by [section 135](../2018/50-courts-matters-act-2018.md#DLM7371846) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135501"></a>
+
+## Part 1 Provision relating to subpart 6 of Part 4 of Courts Matters Act 2018
+
+<a id="LMS135500"></a>
+
+#### 1 Proceedings part heard at commencement
+
+(1) If, at the commencement of this schedule, criminal proceedings have been commenced against a defendant but the court has not held any hearing to determine, in accordance with section 9 of the principal Act (as it read before the commencement of this schedule), the nature of the defendant’s involvement with the offence, the court may direct that criminal proceedings against the defendant be continued under the provisions of this Act (as amended by [subpart 6](../2018/50-courts-matters-act-2018.md#DLM7371826) of Part 4 of the Courts Matters Act 2018 (the **2018 Act**)).
+
+(2) The court may give a direction under subclause (1) only if it is satisfied that it is in the interests of justice to do so.
+
+(3) If, however, before the commencement of this schedule, the court has begun proceedings to determine under section 9 of the principal Act (as it was before the commencement of this schedule) whether the defendant caused the act or omission that forms the basis of the offence with which the defendant is charged, or the court has made a determination under that section that proceedings against the defendant must be continued as if the 2018 Act had not been passed.
+
 <a id="DLM224535"></a>
 
-## Schedule Consequential amendments to other enactments
+## Schedule 1 Consequential amendments to other enactments
 
 [s 51](#DLM224534)
 
@@ -1126,7 +1223,7 @@ This Act comes into force on the day that is 2 years after the date on which thi
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act brought into force, on 1 July 2013, by the [Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/163-criminal-procedure-mentally-impaired-persons-amendment-act-2011-commencement.md#DLM5193520) (SR 2013/163).
+- Section 2: this Act brought into force, on 1 July 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/163-criminal-procedure-mentally-impaired-persons-amendment-act-2011-commencement.md#DLM5193525) of the Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011 Commencement Order 2013 (SR 2013/163).
 
 </details>
 
@@ -1136,54 +1233,25 @@ This Act comes into force on the day that is 2 years after the date on which thi
 
 The amendments made by section 4 apply in relation to a proceeding for an offence that was commenced before section 4 came into force in accordance with the provisions of sections 397 and 399 to 401 of the Criminal Procedure Act 2011.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Procedure (Mentally Impaired Persons) Act 2003. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Procedure (Mentally Impaired Persons) Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 6](../2018/50-courts-matters-act-2018.md#DLM7371826)
 
 [Criminal Procedure (Mentally Impaired Persons) Amendment Act 2011](../2011/87-criminal-procedure-mentally-impaired-persons-amendment-act-2011.md#DLM4058203) (2011 No 87)
-
-Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
