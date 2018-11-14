@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 10 August 1993
 
@@ -1710,7 +1710,7 @@ Equal Opportunity Act 1984 s 28(5) (Vic)
 (1) It shall be unlawful for any person—
 
 - (a) to publish or distribute written matter which is threatening, abusive, or insulting, or to broadcast by means of radio or television or other electronic communication words which are threatening, abusive, or insulting; or
-- (b) to use in any public place as defined in section 2(1) of the Summary Offences Act 1981, or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting; or
+- (b) to use in any public place as defined in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981, or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting; or
 - (c) to use in any place words which are threatening, abusive, or insulting if the person using the words knew or ought to have known that the words were reasonably likely to be published in a newspaper, magazine, or periodical or broadcast by means of radio or television,—
 
 being matter or words likely to excite hostility against or bring into contempt any group of persons in or who may be coming to New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons.
@@ -2534,23 +2534,28 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 
 <a id="DLM304927"></a>
 
-#### 92D Tribunal may refer complaint back to Commission, or adjourn proceedings to seek resolution by settlement
+#### 92D Tribunal or Chairperson or Deputy Chairperson may refer complaint back to Commission, or adjourn proceedings to seek resolution by settlement
 
-(1) When proceedings under [section 92B](#DLM304921) are brought, the Tribunal—
+(1) When proceedings under [section 92B](#DLM304921) are brought, the Tribunal or the Chairperson or a Deputy Chairperson—
 
 - (a) must (whether through a member or officer) first consider whether an attempt has been made to resolve the complaint (whether through mediation or otherwise); and
-- (b) must refer the complaint under [section 76(2)(a)](#DLM304679) to which the proceedings relate back to the Commission unless the Tribunal is satisfied that attempts at resolution, or further attempts at resolution, of the complaint by the parties and the Commission—
+- (b) must refer the complaint under [section 76(2)(a)](#DLM304679) to which the proceedings relate back to the Commission unless the Tribunal or the Chairperson or a Deputy Chairperson is satisfied that attempts at resolution, or further attempts at resolution, of the complaint by the parties and the Commission—
   - (i) will not contribute constructively to resolving the complaint; or
   - (ii) will not, in the circumstances, be in the public interest; or
   - (iii) will undermine the urgent or interim nature of the proceedings.
 
-(2) The Tribunal may, at any time before, during, or after the hearing of proceedings, refer a complaint under [section 76(2)(a)](#DLM304679) back to the Commission if it appears to the Tribunal, from what is known to it about the complaint, that the complaint may yet be able to be resolved by the parties and the Commission (for example, by mediation).
+(2) The Tribunal or the Chairperson or a Deputy Chairperson may, at any time before, during, or after the hearing of proceedings, refer a complaint under [section 76(2)(a)](#DLM304679) back to the Commission if it appears to the Tribunal or the Chairperson or a Deputy Chairperson, from what is known to it about the complaint, that the complaint may yet be able to be resolved by the parties and the Commission (for example, by mediation).
 
-(3) The Tribunal may, instead of exercising the power conferred by subsection (2), adjourn any proceedings relating to a complaint under [section 76(2)(a)](#DLM304679) for a specified period if it appears to the Tribunal, from what is known about the complaint, that the complaint may yet be able to be resolved by the parties.
+(3) The Tribunal or the Chairperson or a Deputy Chairperson may, instead of exercising the power conferred by subsection (2), adjourn any proceedings relating to a complaint under [section 76(2)(a)](#DLM304679) for a specified period if it appears to the Tribunal or the Chairperson or a Deputy Chairperson, from what is known about the complaint, that the complaint may yet be able to be resolved by the parties.
 
 <details><summary>Amendment history</summary>
 
 - Section 92D: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 92D heading: amended, on 14 November 2018, by [section 78(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 92D(1): amended, on 14 November 2018, by [section 78(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 92D(1)(b): amended, on 14 November 2018, by [section 78(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 92D(2): amended, on 14 November 2018, by [section 78(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 92D(3): amended, on 14 November 2018, by [section 78(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3064,7 +3069,7 @@ The functions of the Tribunal shall be—
 
 #### 95 Power to make interim order
 
-(1) In respect of any matter in which the Tribunal has jurisdiction under this Act to make any final determination, the Chairperson of the Tribunal shall have power to make an interim order if he or she is satisfied that it is necessary in the interests of justice to make the order to preserve the position of the parties pending a final determination of the proceedings.
+(1) In respect of any matter in which the Tribunal has jurisdiction under this Act to make any final determination, the Chairperson or a Deputy Chairperson of the Tribunal shall have power to make an interim order if he or she is satisfied that it is necessary in the interests of justice to make the order to preserve the position of the parties pending a final determination of the proceedings.
 
 (2) An application for an interim order may be made,—
 
@@ -3077,6 +3082,7 @@ The functions of the Tribunal shall be—
 
 <details><summary>Amendment history</summary>
 
+- Section 95(1): amended, on 14 November 2018, by [section 79](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18397) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 95(2): substituted, on 1 January 2002, by [section 13](../2001/96-human-rights-amendment-act-2001.md#DLM122152) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
@@ -3117,42 +3123,61 @@ Where an interim order has been made, the defendant may, with the leave of the T
 
 The Tribunal shall consist of—
 
-- (a) a Chairperson; and
+- (a) the Chairperson or a Deputy Chairperson or, if [section 103B](#LMS136588) applies, the Chairperson and a Deputy Chairperson; and
 - (b) 2 other persons appointed by the Chairperson for the purposes of each hearing from a panel maintained by the Minister under [section 101](#DLM305402).
 
 1977 No 49 s 47; 1993 No 35 s 5(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 98(a): replaced, on 14 November 2018, by [section 80](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11266) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM304997"></a>
 
-#### 99 Chairpersons of Tribunal
+#### 99 Chairperson of Tribunal
 
-(1) Every Chairperson of the Tribunal shall be appointed by the Governor-General on the recommendation of the Minister.
+The Chairperson of the Tribunal must be appointed by the Governor-General, on the recommendation of the Minister.
 
-(2) Where the Governor-General on the recommendation of the Minister considers it necessary, the Governor-General may appoint 2 persons to the office of Chairperson of the Tribunal.
+<details><summary>Amendment history</summary>
 
-(3) Where there are 2 Chairpersons of the Tribunal, each Chairperson shall exercise principally those parts of the Tribunal's jurisdiction that are specified from time to time in his or her warrant of appointment but nothing shall prevent each Chairperson from exercising any other part of the Tribunal's jurisdiction.
+- Section 99: replaced, on 14 November 2018, by [section 81](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18414) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-(4) Where a second Chairperson of the Tribunal is appointed, a new warrant of appointment may be issued to the existing Chairperson specifying the parts of the Tribunal's jurisdiction that the existing Chairperson is principally to exercise.
+</details>
 
-(5) In this Part, a reference to the Chairperson or the Chairperson of the Tribunal shall be read as a reference to either Chairperson where there are 2 Chairpersons of the Tribunal.
+<a id="LMS136404"></a>
 
-1977 No 49 s 47A; 1993 No 35 s 5(1)
+#### 99AA Deputy Chairpersons of Tribunal
+
+One or more Deputy Chairpersons of the Tribunal may be appointed by the Governor-General, on the recommendation of the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 99AA: inserted, on 14 November 2018, by [section 81](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18414) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM304998"></a>
 
-#### 99A Criteria and requirement for appointment of Chairpersons
+#### 99A Criteria and requirement for appointment of Chairperson and Deputy Chairperson
 
-(1) In recommending a person for appointment as a Chairperson of the Tribunal, the Minister must have regard not only to the matters stated in [section 101(2)](#DLM305402) but also to the person's—
+(1) In recommending a person for appointment as the Chairperson or a Deputy Chairperson of the Tribunal, the Minister must have regard not only to the matters stated in [section 101(2)](#DLM305402) but also to the person's—
 
 - (a) experience in dispute resolution:
-- (b) experience as a Chairperson and in other leadership roles:
-- (c) ability to perform the functions of a Chairperson of the Tribunal.
+- (b) experience as a Chairperson or a Deputy Chairperson and in other leadership roles:
+- (c) ability to perform the functions of the Chairperson or a Deputy Chairperson of the Tribunal.
 
-(2) Every person appointed as a Chairperson of the Tribunal must be a barrister or solicitor of the High Court of not less than 5 years' practice.
+(2) Every person appointed as the Chairperson or a Deputy Chairperson of the Tribunal must be a barrister or solicitor of the High Court of not less than 5 years' practice.
 
 <details><summary>Amendment history</summary>
 
 - Section 99A: inserted, on 1 January 2002, by [section 15](../2001/96-human-rights-amendment-act-2001.md#DLM122155) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 99A heading: amended, on 14 November 2018, by [section 82(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18473) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 99A(1): amended, on 14 November 2018, by [section 82(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18473) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 99A(1)(b): amended, on 14 November 2018, by [section 82(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18473) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 99A(1)(c): amended, on 14 November 2018, by [section 82(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18473) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 99A(2): amended, on 14 November 2018, by [section 82(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18473) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3162,21 +3187,34 @@ The Tribunal shall consist of—
 
 (1) *\[Repealed\]*
 
-(2) Except as otherwise provided in [section 103](#DLM305405), every person appointed as a Chairperson of the Tribunal shall hold office for such term, not exceeding 5 years, as the Governor-General on the recommendation of the Minister shall specify in the instrument appointing that Chairperson.
+(2) Except as otherwise provided in [section 103](#DLM305405), every person appointed as the Chairperson or a Deputy Chairperson of the Tribunal shall hold office for such term, not exceeding 5 years, as the Governor-General on the recommendation of the Minister shall specify in the instrument appointing the Chairperson or Deputy Chairperson.
 
-(3) Any person appointed as a Chairperson may hold that office concurrently with any other office held by him or her and may from time to time be reappointed.
+(3) Any person appointed as the Chairperson or a Deputy Chairperson may hold that office concurrently with any other office held by him or her and may from time to time be reappointed.
 
-(4) Where the term for which a Chairperson has been appointed expires, that Chairperson, unless sooner vacating or removed from office under [section 103](#DLM305405), shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+(4) Where the term for which the Chairperson or a Deputy Chairperson expires, the Chairperson or that Deputy Chairperson, unless sooner vacating or removed from office under [section 103](#DLM305405), continues to hold office, by virtue of the appointment for the term that has expired until—
 
-- (a) that Chairperson is reappointed; or
-- (b) a successor to that Chairperson is appointed; or
-- (c) that Chairperson is informed in writing by the Minister that that Chairperson is not to be reappointed and that a successor to that Chairperson is not to be appointed.
+- (a) the Chairperson or that Deputy Chairperson is reappointed; or
+- (b) a successor to the Chairperson or that Deputy Chairperson is appointed; or
+- (c) in the case of a Deputy Chairperson, that Deputy Chairperson is informed in writing by the Minister that the Deputy Chairperson is not to be reappointed and that a successor to that Deputy Chairperson is not to be appointed.
+
+(5) The Chairperson or a Deputy Chairperson who continues in office for any period under subsection (4) may act as the Chairperson or a Deputy Chairperson during and after that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the Chairperson or the Deputy Chairperson ceased to hold office under subsection (4):
+- (b) hearing any other proceedings commenced before the Chairperson or the Deputy Chairperson ceased to hold office under subsection (4).
+
+(6) The Chairperson or a Deputy Chairperson who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
 
 1977 No 49 s 47B; 1993 No 35 s 5(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 100(1): repealed, on 1 January 2002, by [section 16](../2001/96-human-rights-amendment-act-2001.md#DLM122157) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 100(2): amended, on 14 November 2018, by [section 83(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 100(2): amended, on 14 November 2018, by [section 83(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 100(3): amended, on 14 November 2018, by [section 83(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 100(4): replaced, on 14 November 2018, by [section 83(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 100(5): inserted, on 14 November 2018, by [section 83(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 100(6): inserted, on 14 November 2018, by [section 83(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3184,7 +3222,14 @@ The Tribunal shall consist of—
 
 #### 101 Panel
 
-(1) The Minister shall maintain a panel of not more than 20 persons who may be appointed pursuant to [section 98](#DLM304996).
+(1) The Minister must maintain a panel of any number of persons that may be required to ensure—
+
+- (a) the efficient and expeditious exercise of the jurisdiction of the Tribunal throughout New Zealand; and
+- (b) the performance of other functions under this Act or any other enactment requiring the participation of members of the panel.
+
+(1A) The Minister must specify a period of up to 5 years for which a person is approved as a member of the panel.
+
+(1B) The Minister may approve the inclusion of a person on the panel for further periods of up to 5 years.
 
 (2) In considering the suitability of persons for inclusion on the panel, the Minister must have regard to the need for persons included on the panel to have between them knowledge of, or experience in,—
 
@@ -3200,50 +3245,155 @@ The Tribunal shall consist of—
 
 - (a) the person dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 - (b) the Minister directs that the name of the person be removed from the panel for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Minister; or
-- (c) a period of 5 years has elapsed since the date on which the Minister last approved the entry of the person's name; or
+- (c) a period of up to 5 years has elapsed since the date on which the Minister last approved the entry of the person's name; or
 - (d) the person requests by writing addressed to the Minister that his or her name be removed.
 
-(4) Where subsection (3)(c) or subsection (3)(d) applies, the name of the person shall not be removed from the panel until any hearings in respect of which that person was appointed to the Tribunal have concluded.
+(4) If subsection (3)(c) or (d) applies, or the period for which a person is approved as a member of the panel expires, the person may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
 
 1977 No 49 s 47C; 1993 No 35 s 5(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 101(1): replaced, on 14 November 2018, by [section 84(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374289) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 101(1A): inserted, on 14 November 2018, by [section 84(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374289) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 101(1B): inserted, on 14 November 2018, by [section 84(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374289) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 101(2): substituted, on 1 January 2002, by [section 17](../2001/96-human-rights-amendment-act-2001.md#DLM122158) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 101(2A): inserted, on 1 January 2002, by [section 17](../2001/96-human-rights-amendment-act-2001.md#DLM122158) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 101(3)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 101(3)(c): amended, on 14 November 2018, by [section 84(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374289) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 101(4): replaced, on 14 November 2018, by [section 84(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374289) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136438"></a>
+
+#### 101A Functions, duties, and powers of Deputy Chairpersons
+
+Subject to any directions issued by the Chairperson, a Deputy Chairperson of the Tribunal has all the functions, duties, and powers of the Chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Section 101A: inserted, on 14 November 2018, by [section 85](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374290) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136586"></a>
+
+#### 101B Delegation by Chairperson of Tribunal
+
+(1) The Chairperson of the Tribunal may delegate any of the Chairperson’s functions, duties, and powers to a member of the panel who—
+
+- (a) the Chairperson is satisfied has the necessary capability, skills, and experience to perform or exercise those functions, duties, and powers; and
+- (b) satisfies the criteria set out in [section 99A](#DLM304998) for appointment as the Chairperson.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) must be to a named person; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the Chairperson.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+(5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [section 119](#DLM305433) for work undertaken in that capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 101B: inserted, on 14 November 2018, by [section 85](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374290) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136587"></a>
+
+#### 101C References to Chairpersons include deputies and delegates and temporary acting Chairperson
+
+Unless the context otherwise requires, a reference in this Act or regulations made under this Act to the Chairperson includes—
+
+- (a) a Deputy Chairperson appointed under [section 99AA](#LMS136404); or
+- (b) a person to whom the functions, powers, and duties of the Chairperson are delegated under [section 101B](#LMS136586); or
+- (c) a temporary acting Chairperson appointed under [section 102](#DLM305404).
+
+<details><summary>Amendment history</summary>
+
+- Section 101C: inserted, on 14 November 2018, by [section 85](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374290) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
 <a id="DLM305404"></a>
 
-#### 102 Deputy Chairperson
+#### 102 Appointment of temporary acting Chairperson
 
-(1) In any case in which a Chairperson of the Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if a Chairperson deems it not proper or desirable that he or she should adjudicate on any specified matter, the Governor-General, on the recommendation of the Minister, may appoint a suitable person to be the deputy of that Chairperson to act for that Chairperson for the period or purpose stated in the appointment.
+(1) If the Chairperson of the Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the Chairperson considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister, may appoint a suitable person as the acting Chairperson for the period or purpose stated in the appointment.
 
-(2) No person shall be appointed as a Deputy Chairperson unless he or she is eligible for appointment as a Chairperson.
+(2) No person may be appointed as the acting Chairperson unless he or she is eligible for appointment as the Chairperson.
 
-(3) Every Deputy Chairperson appointed under this section shall, while acting for a Chairperson, be deemed to be a Chairperson of the Tribunal.
+(3) The acting Chairperson is, while acting in the position, to be treated as the Chairperson of the Tribunal.
 
-(4) No appointment of a Deputy Chairperson, and no act done by a Deputy Chairperson as such, and no act done by the Tribunal while he or she is acting as such, shall in any proceedings be questioned on the ground that the occasion for the appointment had not arisen or had ceased.
+(4) No appointment of the acting Chairperson, no act done by the acting Chairperson, and no act done by the Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
 
-1977 No 49 s 48; 1993 No 35 s 5(1)
+<details><summary>Amendment history</summary>
+
+- Section 102: replaced, on 14 November 2018, by [section 86](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374292) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM305405"></a>
 
-#### 103 Vacation of office by Chairperson and Deputy Chairperson
+#### 103 Vacation of office by Chairperson, temporary acting Chairperson, and Deputy Chairperson
 
-(1) A Chairperson and any Deputy Chairperson of the Tribunal may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
+(1) The Chairperson, a temporary acting Chairperson, and any Deputy Chairperson of the Tribunal may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-(2) A Chairperson and any Deputy Chairperson of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
+(2) The Chairperson, a temporary acting Chairperson, and any Deputy Chairperson of the Tribunal shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
-(3) A Chairperson and any Deputy Chairperson of the Tribunal may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+(3) The Chairperson, a temporary acting Chairperson, and any Deputy Chairperson of the Tribunal may at any time be removed from office by the Governor-General for disability affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 1977 No 49 s 49; 1993 No 35 s 5(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 103 heading: amended, on 14 November 2018, by [section 87(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS35558) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 103(1): amended, on 14 November 2018, by [section 87(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS35558) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 103(2): amended, on 14 November 2018, by [section 87(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS35558) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 103(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 103(3): amended, on 14 November 2018, by [section 87(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS35558) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136533"></a>
+
+#### 103A Orderly and efficient operation
+
+The Chairperson of the Tribunal is responsible for making such arrangements as are practicable to ensure that, in relation to the work of the Tribunal, the Chairperson, each Deputy Chairperson and each member of the panel performs their functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 14 November 2018, by [section 88](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374295) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136588"></a>
+
+#### 103B Powers of Chairperson to direct constitution of Tribunal
+
+(1) The Chairperson of the Tribunal may direct, for the purposes of any particular proceedings, that the Tribunal be constituted by—
+
+- (a) the Chairperson; and
+- (b) a Deputy Chairperson; and
+- (c) two panel members.
+
+(2) The Chairperson of the Tribunal may give a direction under subsection (1) if he or she is satisfied that—
+
+- (a) the proceedings are unusually complex or difficult; or
+- (b) it is desirable for training purposes that the Tribunal be constituted in this way.
+
+<details><summary>Amendment history</summary>
+
+- Section 103B: inserted, on 14 November 2018, by [section 88](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374295) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3253,17 +3403,35 @@ The Tribunal shall consist of—
 
 #### 104 Sittings of Tribunal
 
-(1) Sittings of the Tribunal shall be held at such times and places as the Tribunal or Chairperson from time to time appoints.
+(1) Sittings of the Tribunal shall be held at such times and places as the Tribunal, the Chairperson, or a Deputy Chairperson from time to time appoints.
 
-(2) Any sitting may be adjourned from time to time and from place to place by the Tribunal or a Chairperson or by the Secretary to the Tribunal.
+(2) Any sitting may be adjourned from time to time and from place to place by the Tribunal or the Chairperson or a Deputy Chairperson or by the Secretary to the Tribunal.
 
 (3) No sitting of the Tribunal shall take place unless all the members are present, but the decision of a majority of the members shall be the decision of the Tribunal.
 
-(4) A Chairperson shall preside at all sittings of the Tribunal.
+(4) The Chairperson or a Deputy Chairperson shall preside at all sittings of the Tribunal.
 
-(5) Subject to the provisions of this Act and of any regulations made under this Act, the Tribunal may regulate its procedure in such manner as the Tribunal thinks fit and may prescribe or approve forms for the purposes of this Act.
+(4A) Despite anything in this Act to the contrary, the Tribunal or the Chairperson or a Deputy Chairperson may determine a proceeding on the papers if the Tribunal or the Chairperson or a Deputy Chairperson considers it appropriate.
+
+(4B) Before doing so, the Tribunal or the Chairperson or a Deputy Chairperson must give the parties a reasonable opportunity to comment on whether the proceeding should be dealt with in that manner.
+
+(4C) The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Tribunal or the Chairperson or a Deputy Chairperson considers it appropriate and the necessary facilities are available.
+
+(5) The Tribunal may regulate its procedure as it thinks fit, subject to this Act and any regulations made under it, and any practice notes issued under [section 121A](#LMS136566).
 
 1977 No 49 s 50; 1993 No 35 s 5(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 104(1): amended, on 14 November 2018, by [section 89(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 104(2): amended, on 14 November 2018, by [section 89(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 104(4): amended, on 14 November 2018, by [section 89(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 104(4A): inserted, on 14 November 2018, by [section 89(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 104(4B): inserted, on 14 November 2018, by [section 89(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 104(4C): inserted, on 14 November 2018, by [section 89(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 104(5): replaced, on 14 November 2018, by [section 89(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374297) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM305408"></a>
 
@@ -3392,11 +3560,12 @@ The Tribunal must notify the Attorney-General promptly of the bringing of procee
 - (d) the entitlement to be tendered or paid a sum in respect of allowances and travelling expenses; and
 - (e) the penalty for failing to attend.
 
-(3) The power to issue a witness summons may be exercised by the Tribunal or a Chairperson, or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal or a Chairperson.
+(3) The power to issue a witness summons may be exercised by the Tribunal or the Chairperson or a Deputy Chairperson, or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal or the Chairperson or a Deputy Chairperson.
 
 <details><summary>Amendment history</summary>
 
 - Section 109(1): amended, on 1 January 2002, by [section 22](../2001/96-human-rights-amendment-act-2001.md#DLM122166) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 109(3): amended, on 14 November 2018, by [section 90](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18534) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3404,17 +3573,25 @@ The Tribunal must notify the Attorney-General promptly of the bringing of procee
 
 #### 110 Service of summons
 
-(1) A witness summons may be served—
+(1) A witness summons may be served by—
 
-- (a) by delivering it personally to the person summoned; or
-- (b) by posting it by registered letter addressed to the person summoned at that person's usual place of residence.
+- (a) delivering the summons personally to the witness or, if he or she refuses to accept it, bringing it to his or her attention; or
+- (b) delivering the summons to the witness at his or her usual place of residence by any form of prepaid delivery service that requires an acknowledgement of receipt of delivery from the witness.
 
 (2) The summons shall,—
 
 - (a) where it is served under subsection (1)(a), be served at least 24 hours before the attendance of the witness is required; or
-- (b) where it is served under subsection (1)(b), be served at least 10 days before the date on which the attendance of the witness is required.
+- (b) where it is served under subsection (1)(b), be served at least 8 working days before the date on which the attendance of the witness is required.
 
-(3) If the summons is posted by registered letter, it shall be deemed for the purposes of subsection (2)(b) to have been served at the time when the letter would be delivered in the ordinary course of post.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 110(1): replaced, on 14 November 2018, by [section 91(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374298) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 110(2)(b): amended, on 14 November 2018, by [section 91(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374298) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 110(3): repealed, on 14 November 2018, by [section 91(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374298) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM305423"></a>
 
@@ -3477,16 +3654,18 @@ Witnesses and counsel appearing before the Tribunal shall have the same privileg
 
 (1) If any person—
 
-- (a) assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
+- (a) threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 - (c) intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any proceedings before the Tribunal,—
 
-any officer of the Tribunal, with or without the assistance of any constable or other person, may, in accordance with any order given by a member of the Tribunal, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the Tribunal, and the Chairperson may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
+any officer of the Tribunal, with or without the assistance of any constable or other person, may, in accordance with any order given by a member of the Tribunal, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the Tribunal, and the Chairperson or a Deputy Chairperson may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
 
 (2) A warrant under subsection (1) may be filed in the District Court and shall then be enforceable as an order made by that court.
 
 <details><summary>Amendment history</summary>
 
+- Section 114(1): amended, on 14 November 2018, by [section 92(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 114(1)(a): amended, on 14 November 2018, by [section 92(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 114(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 114(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -3503,6 +3682,29 @@ The Tribunal may at any time dismiss any proceedings brought under [section 92B]
 <details><summary>Amendment history</summary>
 
 - Section 115: amended, on 1 January 2002, by [section 23](../2001/96-human-rights-amendment-act-2001.md#DLM122167) of the Human Rights Amendment Act 2001 (2001 No 96).
+
+</details>
+
+<a id="LMS136564"></a>
+
+#### 115A Tribunal may strike out, determine, or adjourn proceedings
+
+(1) The Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of a proceeding, the Tribunal may,—
+
+- (a) if the party is required to be present, strike out the proceeding; or
+- (b) determine the proceeding in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 14 November 2018, by [section 93](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374299) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3602,6 +3804,20 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 </details>
 
+<a id="LMS136566"></a>
+
+#### 121A Practice notes
+
+(1) The Chairperson of the Tribunal may issue practice notes as he or she considers appropriate.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it, and are for the guidance of the other members of the Tribunal, officers of the Tribunal, and parties before the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 121A: inserted, on 14 November 2018, by [section 94](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374301) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM305441"></a>
 
 #### 122 Stating case for High Court
@@ -3678,7 +3894,7 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 #### 123 Appeals to High Court
 
-(1) Where any party is dissatisfied with any interim order made by the Chairperson under section [95](#DLM304990), that party may appeal to the High Court against the whole or part of that order.
+(1) Where any party is dissatisfied with any interim order made by the Chairperson or a Deputy Chairperson under section [95](#DLM304990), that party may appeal to the High Court against the whole or part of that order.
 
 (2) A party to a proceeding under [section 92B](#DLM304921) or [section 92E](#DLM304929) may appeal to the High Court against all or any part of a decision of the Tribunal—
 
@@ -3695,7 +3911,7 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 (3) Where any party is dissatisfied with any decision of the Tribunal making a declaration under [section 97](#DLM304993), that party may appeal to the High Court against the whole or any part of that decision.
 
-(4) Every appeal under this section shall be made by giving notice of appeal within 30 days after the date of the giving by the Tribunal in writing of the decision to which the appeal relates.
+(4) Every appeal under this section shall be made by giving notice of appeal within 22 working days after the date of the giving by the Tribunal in writing of the decision to which the appeal relates.
 
 (5) In determining any appeal under this section the High Court shall have the powers conferred on the Tribunal by [sections 105](#DLM305408) and [106](#DLM305410), and those sections shall apply accordingly with such modifications as are necessary.
 
@@ -3714,8 +3930,10 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 <details><summary>Amendment history</summary>
 
+- Section 123(1): amended, on 14 November 2018, by [section 96(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40343) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 123(2): substituted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 123(2A): inserted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 123(4): amended, on 14 November 2018, by [section 96(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40343) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3727,9 +3945,9 @@ No member of the Tribunal shall be personally liable for any act done or omitted
 
 provided that, if the High Court refuses to grant leave to appeal to the Court of Appeal, the Court of Appeal may grant special leave to appeal.
 
-(2) A party desiring to appeal to the Court of Appeal under this section shall, within 21 days after the determination of the High Court, or within such further time as that court may allow, give notice of his or her application for leave to appeal in such manner as may be directed by the rules of that court, and the High Court may grant leave accordingly if in the opinion of that court the question of law involved in the appeal is one which, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for decision.
+(2) A party desiring to appeal to the Court of Appeal under this section shall, within 15 working days after the determination of the High Court, or within such further time as that court may allow, give notice of his or her application for leave to appeal in such manner as may be directed by the rules of that court, and the High Court may grant leave accordingly if in the opinion of that court the question of law involved in the appeal is one which, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for decision.
 
-(3) Where the High Court refuses leave to any party to appeal to the Court of Appeal under this section, that party may, within 21 days after the refusal of the High Court or within such further time as the Court of Appeal may allow, apply to the Court of Appeal, in such manner as may be directed by the rules of that court, for special leave to appeal to that court, and the Court of Appeal may grant leave accordingly if, in the opinion of that court, the question of law involved in the appeal is one which, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for decision.
+(3) Where the High Court refuses leave to any party to appeal to the Court of Appeal under this section, that party may, within 15 working days after the refusal of the High Court or within such further time as the Court of Appeal may allow, apply to the Court of Appeal, in such manner as may be directed by the rules of that court, for special leave to appeal to that court, and the Court of Appeal may grant leave accordingly if, in the opinion of that court, the question of law involved in the appeal is one which, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for decision.
 
 (4) On any appeal to the Court of Appeal under this section, the Court of Appeal shall have the same power to adjudicate on the proceedings as the High Court had.
 
@@ -3741,6 +3959,8 @@ provided that, if the High Court refuses to grant leave to appeal to the Court o
 
 <details><summary>Amendment history</summary>
 
+- Section 124(2): amended, on 14 November 2018, by [section 97(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40345) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 124(3): amended, on 14 November 2018, by [section 97(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40345) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 124(5): substituted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -3946,7 +4166,7 @@ the Commission shall not require the information to be given, or, as the case ma
 (1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $7,000 who, with intent to excite hostility or ill-will against, or bring into contempt or ridicule, any group of persons in New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons,—
 
 - (a) publishes or distributes written matter which is threatening, abusive, or insulting, or broadcasts by means of radio or television words which are threatening, abusive, or insulting; or
-- (b) uses in any public place (as defined in section 2(1) of the Summary Offences Act 1981), or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting,—
+- (b) uses in any public place (as defined in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981), or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting,—
 
 being matter or words likely to excite hostility or ill-will against, or bring into contempt or ridicule, any such group of persons in New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons.
 
@@ -4616,9 +4836,17 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 
 </details>
 
-### Human Rights Amendment Act 2016: transitional provisions
+<a id="LMS136578"></a>
 
-<a id="DLM6874763"></a>
+## Part 1 Provision relating to Human Rights Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 heading: replaced, on 14 November 2018, by [section 98(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS37546) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136580"></a>
 
 #### 1 Human Rights Amendment Act 2016: transitional provisions
 
@@ -4637,6 +4865,28 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 - (b) does apply to any reappointment of the first person appointed, or any extension of his or her appointment.
 
 (5) A reference in any instrument, document, or notice to the Equal Employment Opportunities Commissioner or the Race Relations Commissioner must be read as a reference, respectively, to the person leading the work of the Commission in the priority area of equal employment opportunities (including pay equity) or the person leading the work of the Commission in the priority area of race relations, as the case may be.
+
+<a id="LMS136583"></a>
+
+## Part 2 Provision relating to Tribunals Powers and Procedures Legislation Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 14 November 2018, by [section 98(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS37546) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136582"></a>
+
+#### 2 Chairpersons of Human Rights Review Tribunal
+
+(1) A person who holds the office of Chairperson immediately before the commencement date continues in office for the balance of his or her term, despite [sections 81](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS18414) and [83](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018, even if the consequence is that the Tribunal continues to have 2 Chairpersons until (at the latest) 31 December 2019.
+
+(2) Each of those Chairpersons may, in consultation with the other Chairperson, exercise the powers of the Chairperson of the Tribunal under the Human Rights Act 1993, as amended by [subpart 7 of Part 1](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374284) of the Tribunals Powers and Procedures Legislation Act 2018.
+
+(3) While 2 Chairpersons are appointed, they must act together in issuing practice notes under [section 121A](#LMS136566).
+
+(4) For the purpose of this clause, **commencement date** means the date on which [section 83](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374288) of the Tribunals Powers and Procedures Legislation Act 2018 comes into force.
 
 <a id="DLM305766"></a>
 
@@ -5037,11 +5287,15 @@ The address for service of the Director and of the Office is the address of the 
 
 9 December 1994
 
+<a id="LMS136310"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Human Rights Amendment Act 1994](../1994/138-human-rights-amendment-act-1994.md#DLM345299), and shall be read together with and deemed part of the Human Rights Act 1993 (hereinafter referred to as “the principal Act”).
 
 ### Application of principal Act and Human Rights Commission Act 1977 to superannuation schemes
+
+<a id="LMS136312"></a>
 
 #### 2 Application of principal Act to superannuation schemes providing benefits on account of marital status
 
@@ -5074,6 +5328,8 @@ without providing a similar or corresponding or equivalent benefit on the death 
 
 </details>
 
+<a id="LMS136313"></a>
+
 #### 3 Application of principal Act to superannuation schemes providing benefits for children and dependants
 
 (1) For the avoidance of doubt, it is hereby declared that nothing in section 22 or section 44 or section 70 of the principal Act shall prevent, or be taken ever to have prevented, the provisions of a superannuation scheme, or the trustees of the scheme, from providing, on the death of a member of the scheme, a benefit for a child or dependant of that member's family, including a child or dependant belonging to a particular class determined by reference to age, disability, or employment status without providing a similar or corresponding or equivalent benefit on the death of other members of the scheme.
@@ -5081,6 +5337,8 @@ without providing a similar or corresponding or equivalent benefit on the death 
 (2) This section applies in respect of superannuation schemes established before or after the commencement of this Act.
 
 (3) This section applies notwithstanding any judgment, decision, or order of any court or tribunal given or made before or after the commencement of this Act in proceedings commenced before the commencement of this Act.
+
+<a id="LMS136314"></a>
 
 #### 4 Savings in respect of certain superannuation schemes
 
@@ -5090,6 +5348,8 @@ without providing a similar or corresponding or equivalent benefit on the death 
 - (b) a superannuation scheme established as an alternative to making amendments of the kind referred to in subsection (4) of section 88 of the Human Rights Commission Act 1977 to an existing scheme, except in respect of a person who became a member of the scheme by virtue of subsections (4) and (5) of that section.
 
 (2) For the avoidance of doubt, it is hereby further declared that where any superannuation scheme was amended for the purpose of ensuring that its operation did not involve a breach of section 15(1) or section 24(1) of the Human Rights Commission Act 1977, nothing in the principal Act, and nothing in those amendments, shall deprive, or be taken ever to have deprived, any person who joined the scheme before the date on which those amendments came into force of any right or option to retire at a particular age or on a particular date or to become entitled under the scheme to a pension or other benefit, unless that person relinquishes that right or option.
+
+<a id="LMS136315"></a>
 
 #### 5 Application of Human Rights Commission Act 1977 to superannuation schemes
 
@@ -5128,6 +5388,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 7](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374284)
+
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
@@ -5154,7 +5416,7 @@ Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-20
 
 [Human Rights Amendment Act 2007](../2007/64-human-rights-amendment-act-2007.md#DLM968347) (2007 No 64)
 
-[Human Rights (Women in Armed Forces) Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/5-coroners-act-1988-amendment-act-2007.md) (2007 No 16)
+[Human Rights (Women in Armed Forces) Amendment Act 2007](../2007/16-human-rights-women-in-armed-forces-amendment-act-2007.md#DLM407633) (2007 No 16)
 
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
 
