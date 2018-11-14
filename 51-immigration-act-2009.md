@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 16 November 2009
 
@@ -5300,7 +5300,7 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 (2) The chair of the Tribunal is appointed by the Governor-General on the advice of the Attorney-General, given after consultation with the Minister of Justice and the Minister.
 
-(3) The members of the Tribunal are appointed by the Governor-General on the recommendation of the Minister of Justice made in consultation with the Minister.
+(3) The other members of the Tribunal are appointed by the Governor-General on the recommendation of the Minister of Justice made in consultation with the Minister.
 
 (4) None of the following persons may be appointed as a member of the Tribunal:
 
@@ -5310,6 +5310,33 @@ If the Tribunal decides that an appeal against liability for deportation should 
   - (i) an immigration officer; or
   - (ii) a refugee and protection officer; or
   - (iii) an immigration officer, a visa officer, or a refugee status officer under the former Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 219(3): amended, on 14 November 2018, by [section 100](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374310) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136705"></a>
+
+#### 219A Appointment of temporary acting chair or member of Tribunal
+
+(1) If the chair or another member of the Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if another member appointed under [section 219(1)(b)](#DLM1440937) considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General,—
+
+- (a) on the recommendation of the Attorney-General, after consultation with the Minister of Justice and the Minister, may appoint a suitable person as the acting chair for the period or purpose stated in the appointment:
+- (b) on the recommendation of the Minister of Justice, after consultation with the Minister, may appoint a suitable person as an acting member for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as an acting chair or acting member unless he or she is eligible for appointment to the relevant position.
+
+(3) An acting chair or other member, while acting in that position, is to be treated as the chair or other member.
+
+(4) No appointment of an acting chair or other member, no act done by an acting chair or other member, and no act done by the Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 219A: inserted, on 14 November 2018, by [section 101](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34368) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1440938"></a>
 
@@ -5325,9 +5352,15 @@ If the Tribunal decides that an appeal against liability for deportation should 
 
 (2) Without limiting subsection (1), the chair of the Tribunal may—
 
-- (a) issue practice notes (not inconsistent with this Act or any regulations made under it) for the purposes of regulating the practice and procedure of the Tribunal:
+- (a) issue practice notes (not inconsistent with this Act or any regulations made under it) for the purposes of regulating the practice and procedure of the Tribunal and for the guidance of other members of the Tribunal, officers of the Tribunal, and parties before the Tribunal:
 - (b) develop a code of conduct for members of the Tribunal:
 - (c) require particular members of the Tribunal to determine particular appeals.
+
+<details><summary>Amendment history</summary>
+
+- Section 220(2)(a): amended, on 14 November 2018, by [section 102](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34370) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1440939"></a>
 
@@ -5388,6 +5421,29 @@ If the Tribunal decides that an appeal against liability for deportation should 
 #### 224 Tribunal may dismiss frivolous or vexatious appeal
 
 The Tribunal may at any time dismiss an appeal that it is satisfied is frivolous or vexatious.
+
+<a id="LMS138892"></a>
+
+#### 224AA Tribunal may strike out, determine, or adjourn appeal
+
+(1) The Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of a proceeding, the Tribunal may,—
+
+- (a) if the party is required to be present, strike out the proceeding; or
+- (b) determine the proceeding in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 224AA: inserted, on 14 November 2018, by [section 103](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34234) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6471306"></a>
 
@@ -9135,11 +9191,19 @@ Every person commits an offence against this Act who, not being an immigration o
 
 - (a) intentionally obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things under [clause 10(1)(a) of Schedule 2](#DLM1441524); or
 - (b) without sufficient cause, fails to comply with any requirement of the Tribunal or any authorised person made under [clause 10(1)(b) or (c)](#DLM1441524) of Schedule 2; or
-- (c) without sufficient cause, acts in contravention of or fails to comply with any order made by the Tribunal under [clause 10(3) of Schedule 2](#DLM1441524) or any term or condition of the order.
+- (c) without sufficient cause, contravenes or fails to comply with any order made by the Tribunal under [clause 10(3)](#DLM1441524) of Schedule 2 or any term or condition of the order; or
+- (d) breaches an order made under [clause 18(4)](#DLM1441532) of Schedule 2.
 
 (3) No person summoned to attend before the Tribunal may be convicted of an offence against subsection (1) unless at the time of the service of the summons, or at some other reasonable time before the date on which the person was required to attend, there was made to the person a payment or tender of the amount determined under [clause 16 of Schedule 2](#DLM1441530).
 
 1908 No 25[s 9](../1908/25-commissions-of-inquiry-act-1908.md#DLM139167)
+
+<details><summary>Amendment history</summary>
+
+- Section 353(2)(c): replaced, on 14 November 2018, by [section 104](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374311) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 353(2)(d): inserted, on 14 November 2018, by [section 104](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374311) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1441162"></a>
 
@@ -9166,6 +9230,8 @@ Every person commits an offence who, without reasonable excuse,—
 
 (4) A person convicted of an offence against [section 346](#DLM1441153) is liable to imprisonment for a term not exceeding 12 months, a fine not exceeding $15,000, or both.
 
+(4A) A person convicted of an offence against [section 353(2)(d)](#DLM1441161) is liable to a fine not exceeding $3,000.
+
 (5) A person convicted of an offence against this Act, or against any regulations made under this Act, for which no specific penalty is provided in the Act or regulations is liable to a fine not exceeding $5,000.
 
 (6) Where any person is convicted of an offence against [section 343(1)(d)](#DLM1441147) in respect of any person who is or was unlawfully in New Zealand, the court may, instead of or in addition to any other sentence that it may impose in respect of the offence, order that the offender pay the whole or any specified portion of the costs incurred or likely to be incurred in deporting the person in relation to whom the offence was committed.
@@ -9180,6 +9246,7 @@ Every person commits an offence who, without reasonable excuse,—
 
 <details><summary>Amendment history</summary>
 
+- Section 355(4A): inserted, on 14 November 2018, by [section 105](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374312) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 355(5): replaced, on 7 May 2015, by [section 87](../2015/48-immigration-amendment-act-2015.md#DLM5655171) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -12176,7 +12243,27 @@ A copy of the present Protocol, of which the Chinese, English, French, Russian a
 
 (4) A member of the Tribunal may at any time resign the office by notice in writing to the Governor-General.
 
-(5) Despite the expiry of the term of office of a member of the Tribunal, or the member’s resignation, the member is deemed to continue as a member of the Tribunal for the purpose of deciding any matter that was wholly heard before the expiry of the term of office or before the resignation took effect.
+(5) A member of the Tribunal continues in office despite the expiry of his or her term of office until—
+
+- (a) the member is reappointed; or
+- (b) a successor to the member is appointed; or
+- (c) the member is notified that a replacement member will not be appointed; or
+- (d) the member vacates or is removed from office.
+
+(6) A member who continues in office for any period under subclause (5), unless he or she was removed from office, may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(7) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(5): replaced, on 14 November 2018, by [section 106(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 2 clause 1(6): inserted, on 14 November 2018, by [section 106(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 2 clause 1(7): inserted, on 14 November 2018, by [section 106(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1441514"></a>
 
@@ -12218,7 +12305,7 @@ Each member of the Tribunal must, before entering on the performance of any of h
 
 No member of the Tribunal is personally liable for any act done or omitted to be done by the Tribunal or any member of it in good faith in pursuance or intended pursuance of the powers and functions of the Tribunal.
 
-1987 No 74 [Schedule 3C cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+1987 No 74 Schedule 3C [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
 <a id="DLM1441520"></a>
 
@@ -12268,11 +12355,18 @@ No member of the Tribunal is personally liable for any act done or omitted to be
 
 (1) For the purposes of its proceedings, the Tribunal may of its own motion, or on application, issue in writing a summons in the prescribed form requiring any person to attend at the time and place specified in the summons and to give evidence, and to produce any papers, documents, records, or things in that person’s possession or under that person’s control that are relevant to the subject of the proceedings.
 
-(2) For the purposes of this Act, the power to issue summonses, or to do any other act preliminary or incidental to the hearing of any matter by the Tribunal, may be exercised by the Tribunal, or by an officer of the Tribunal purporting to act by direction or with the authority of the Tribunal.
+(2) For the purposes of this Act, the power to issue summonses, or to do any other act preliminary or incidental to the hearing of any matter by the Tribunal, may be exercised by the Tribunal, by the chair or deputy chair of the Tribunal, or by an officer of the Tribunal purporting to act by direction or with the authority of the Tribunal or the chair or deputy chair of the Tribunal.
 
 (3) If a summons is issued by the Tribunal in respect of a person detained in custody, the manager or other person in charge of the relevant prison or other premises, or the other person having custody of the detained person, must produce or allow the production of the person as directed in the summons.
 
 (4) This clause is subject to [section 35(3)](#DLM1440634).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11(2): amended, on 14 November 2018, by [section 106(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 2 clause 11(2): amended, on 14 November 2018, by [section 106(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1441526"></a>
 
@@ -12356,11 +12450,23 @@ Any document relating to proceedings before the Tribunal may be served outside N
 
 (5) This clause is subject to [section 259](#DLM1440994).
 
+<a id="LMS136742"></a>
+
+#### 18A Use of electronic facilities to hear matters
+
+The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Tribunal or the chair of the Tribunal considers it appropriate and the necessary facilities are available.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18A: inserted, on 14 November 2018, by [section 106(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1441533"></a>
 
 #### 19 Publication of decisions
 
-(1) Subject to subclauses (2) and (4), the Tribunal must publish its decisions.
+(1) Subject to subclauses (2) and (4) and [clause 18(4)](#DLM1441532), the Tribunal must publish its decisions.
 
 (2) Any publication for research purposes by the Tribunal of a decision made by it in relation to refugee or protection appeals or matters, other than publication to persons described in subclause (3), must be edited in a way so as to remove—
 
@@ -12371,11 +12477,17 @@ Any document relating to proceedings before the Tribunal may be served outside N
 
 - (a) to persons involved in the appeal or matter; or
 - (b) to persons involved in the administration of this Act; or
-- (c) permitted under section 151.
+- (c) permitted under [section 151](#DLM1440836).
 
 (4) The Tribunal may, in any other case, edit the decision in such a way as to remove the name of the appellant or any other person, and any particulars likely to lead to the identification of the appellant or other person, before publishing it to persons other than persons involved in the appeal or involved in the administration of this Act.
 
 (5) This clause is subject to [section 259](#DLM1440994).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 19(1): amended, on 14 November 2018, by [section 106(7)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374313) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1441534"></a>
 
@@ -13593,6 +13705,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 8](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374307) (except section 106(2) and (6))
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
