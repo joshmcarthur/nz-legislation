@@ -9,9 +9,9 @@ assent: "2010-07-06"
 
 # Courts (Remote Participation) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 6 July 2010
 
@@ -166,9 +166,14 @@ A judicial officer or Registrar must also consider, when he or she is required t
 
 <a id="DLM2600760"></a>
 
-#### 8 Use of audio-visual links in criminal procedural matters
+#### 8 Use of audio-visual links in criminal procedural or sentencing matters
 
 (1) AVL must be used for the appearance of a participant in a criminal procedural matter if AVL is available and the participant is in custody, unless a judicial officer or a Registrar determines that the use of AVL is contrary to the interests of justice.
+
+(1A) AVL may be used for the appearance of a participant in a criminal procedural matter—
+
+- (a) if AVL is available; and
+- (b) unless a judicial officer or a Registrar determines that the use of AVL is contrary to the interests of justice.
 
 (2) AVL may be used for the appearance of a participant in a sentencing matter if—
 
@@ -176,13 +181,16 @@ A judicial officer or Registrar must also consider, when he or she is required t
 - (b) the participant is in custody; and
 - (c) a judicial officer determines that the use of AVL is not contrary to the interests of justice.
 
-(3) Before making a determination under subsection (1) or (2), the judicial officer or Registrar (as the case may be) must take into account the criteria specified in [sections 5](#DLM2600757) and [6](#DLM2600758).
+(3) Before making a determination under subsection (1), (1A), or (2), the judicial officer or Registrar (as the case may be) must take into account the criteria specified in [sections 5](#DLM2600757) and [6](#DLM2600758).
 
 (4) To avoid doubt, a motion to determine whether AVL is contrary to the interests of justice may be made by the participant or the judicial officer or Registrar (as the case may be).
 
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 1 March 2017, by [section 4](../2016/60-courts-remote-participation-amendment-act-2016.md#DLM6944408) of the Courts (Remote Participation) Amendment Act 2016 (2016 No 60).
+- Section 8 heading: amended, on 14 November 2018, by [section 108(1)](../2018/50-courts-matters-act-2018.md#LMS26054) of the Courts Matters Act 2018 (2018 No 50).
+- Section 8(1A): inserted, on 14 November 2018, by [section 108(2)](../2018/50-courts-matters-act-2018.md#LMS26054) of the Courts Matters Act 2018 (2018 No 50).
+- Section 8(3): amended, on 14 November 2018, by [section 108(3)](../2018/50-courts-matters-act-2018.md#LMS26054) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -314,6 +322,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 3](../2018/50-courts-matters-act-2018.md#LMS38671)
 
 [Courts (Remote Participation) Amendment Act 2016](../2016/60-courts-remote-participation-amendment-act-2016.md#DLM6944400) (2016 No 60)
 
