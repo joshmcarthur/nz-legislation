@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Extradition Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 20 May 1999
 
@@ -1121,7 +1121,7 @@ Fugitive Offenders Act 1881 s 16 (Imp); Extradition Act 1988 s 29 (Aust)
 
 (3) Despite [section 168](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011, and [section 27(2)](../2000/38-bail-act-2000.md#DLM68940) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
 
-(4) [Sections 167 to 169](../2011/81-criminal-procedure-act-2011.md#DLM3360287) of the Criminal Procedure Act 2011 and [sections 28](../2000/38-bail-act-2000.md#DLM68942), [30 to 33](../2000/38-bail-act-2000.md#DLM68944), [35](../2000/38-bail-act-2000.md#DLM68957), [37 to 39](../2000/38-bail-act-2000.md#DLM68959), [44](../2000/38-bail-act-2000.md#DLM68977), [45](../2000/38-bail-act-2000.md#DLM68979), and [52](../2000/38-bail-act-2000.md#DLM68993) of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under any of [sections 46](#DLM26287), [53](#DLM26706), or [54](#DLM26710).
+(4) [Sections 167 to 169](../2011/81-criminal-procedure-act-2011.md#DLM3360287) of the Criminal Procedure Act 2011 and [sections 28](../2000/38-bail-act-2000.md#DLM68942), [30 to 33](../2000/38-bail-act-2000.md#DLM68944), [35](../2000/38-bail-act-2000.md#DLM68957), [37 to 39](../2000/38-bail-act-2000.md#DLM68959), [41 to 43](../2000/38-bail-act-2000.md#DLM68973) and [52](../2000/38-bail-act-2000.md#DLM68993) of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under any of [sections 46](#DLM26287), [53](#DLM26706), or [54](#DLM26710).
 
 Fugitive Offenders Act 1881 s 5 (Imp)
 
@@ -1129,6 +1129,7 @@ Fugitive Offenders Act 1881 s 5 (Imp)
 
 - Section 43: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 43(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(4): amended, on 14 November 2018, by [section 100](../2018/50-courts-matters-act-2018.md#LMS29362) of the Courts Matters Act 2018 (2018 No 50)
 
 </details>
 
@@ -1865,7 +1866,7 @@ Without limiting [section 28](#DLM26241) or [section 53](#DLM26706), a person wh
 (4) Without limiting [section 72](#DLM26757), if the appeal is against a determination that a person is not eligible for surrender, and the court determines that the determination includes an error of law, the court may,—
 
 - (a) if the proceedings are under [Part 3](#DLM26201), exercise the powers of the District Court under subsections (1) to (3) of [section 26](#DLM26233) as if it were the District Court, though paragraph (d) of section 26(1) does not apply:
-- (b) if the proceedings are under [Part 4](#DLM26265), exercise the powers of the District Court under subsections (1) to (3) of [section 46](#DLM26233) as if it were the District Court, though paragraph (b) of section 46(1) does not apply and, if the court makes a surrender order under [section 47(1)](#DLM26291), subsections (2) and (3) of section 47 do not apply:
+- (b) if the proceedings are under [Part 4](#DLM26265), exercise the powers of the District Court under subsections (1) to (3) of [section 46](#DLM26287) as if it were the District Court, though paragraph (b) of section 46(1) does not apply and, if the court makes a surrender order under [section 47(1)](#DLM26291), subsections (2) and (3) of section 47 do not apply:
 - (c) if it remits the determination to the District Court, issue a warrant for the arrest and detention of the person pending the District Court's reconsideration of the determination or rehearing of the proceedings to determine whether the person is eligible for surrender; and [section 70(3)](#DLM26755) applies to any warrant issued under this paragraph as if the warrant were issued under section 70.
 
 <details><summary>Amendment history</summary>
@@ -2427,7 +2428,7 @@ An extradition treaty made between New Zealand and another country after the com
 
 <details><summary>Amendment history</summary>
 
-- Section 101B: inserted, by [section 6](../2002/21-extradition-amendment-act-2002.md#DLM145469) of the Extradition Amendment Act 2002 (2002 No 21).
+- Section 101B: inserted, by [section 6](../2002/21-extradition-amendment-act-2002.md#DLM145470) of the Extradition Amendment Act 2002 (2002 No 21).
 - Section 101B: brought into force, so far as it implements the TOC convention, on 29 September 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211103) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 - Section 101B: brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211104) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 - Section 101B(1)(a): amended, on 5 December 2013, by [section 4](../2013/116-extradition-amendment-act-2013.md#DLM5621907) of the Extradition Amendment Act 2013 (2013 No 116).
@@ -3041,6 +3042,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Courts Matters Act 2018 (2018 No 50): [section 100](../2018/50-courts-matters-act-2018.md#LMS29362)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -3073,7 +3076,7 @@ Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): [
 
 Mercenary Activities (Prohibition) Act 2004 (2004 No 69): [section 22](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304871)
 
-Visiting Forces Act 2004 (2004 No 59): [section 26](../2004/59-visiting-forces-act-2004.md#DLM302847)
+Visiting Forces Act 2004 (2004 No 59): [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
