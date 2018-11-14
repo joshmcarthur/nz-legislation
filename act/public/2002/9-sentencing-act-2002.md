@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 5 May 2002
 
@@ -3670,7 +3670,7 @@ When an offender performs any service or does any work or attends any course or 
 
 #### 80MA Registrar must notify controlling officer and offender of resumption of sentence
 
-If the outcome of an offender's appeal against a sentence of home detention is unsuccessful and the offender has been granted bail under [section 53](../2000/38-bail-act-2000.md#DLM68994), [54](../2000/38-bail-act-2000.md#DLM68995), or [55](../2000/38-bail-act-2000.md#DLM68996) of the Bail Act 2000, the Registrar of the appeal court must—
+If the outcome of an offender's appeal against a sentence of home detention is unsuccessful and the offender has been granted bail under [section 53](../2000/38-bail-act-2000.md#DLM68994), or [54](../2000/38-bail-act-2000.md#DLM68995) of the Bail Act 2000, the Registrar of the appeal court must—
 
 - (a) notify the controlling officer (within the meaning of [section 27](../2004/50-corrections-act-2004.md#DLM295428) of the Corrections Act 2004) of the probation area in which the sentence is to be served of the date on which the sentence is to resume; and
 - (b) notify the offender of that date if he or she is not present in court at the time the appeal is disposed of.
@@ -3678,6 +3678,7 @@ If the outcome of an offender's appeal against a sentence of home detention is u
 <details><summary>Amendment history</summary>
 
 - Section 80MA: inserted, on 23 October 2013, by [section 38](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825722) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80MA: amended, on 14 November 2018, by [section 99(1)](../2018/50-courts-matters-act-2018.md#LMS25357) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4250,7 +4251,7 @@ No period during which a sentence of home detention is suspended under section 8
   - (i) a sentence of home detention imposed before or after that commencement; or
   - (ii) the conviction on which that sentence is based; or
   - (iii) both; and
-- (b) the offender has been granted bail under [section 53](../2000/38-bail-act-2000.md#DLM68994), [54](../2000/38-bail-act-2000.md#DLM68995), or [55](../2000/38-bail-act-2000.md#DLM68996) of the Bail Act 2000; and
+- (b) the offender has been granted bail under [section 53](../2000/38-bail-act-2000.md#DLM68994), or [54](../2000/38-bail-act-2000.md#DLM68995) of the Bail Act 2000; and
 - (c) the outcome of the appeal is that—
   - (i) the appeal is dismissed; or
   - (ii) the appeal is deemed pursuant to rules of court to be dismissed; or
@@ -4274,6 +4275,7 @@ No period during which a sentence of home detention is suspended under section 8
 <details><summary>Amendment history</summary>
 
 - Section 80ZGD: inserted, on 23 October 2013, by [section 43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80ZGD(1)(b): amended, on 14 November 2018, by [section 99(2)](../2018/50-courts-matters-act-2018.md#LMS25357) of the Courts Matters Act 2018 (2018 No 50).
 - Section 80ZGD(3)(a): amended, on 17 December 2016, by [section 100](../2016/104-statutes-amendment-act-2016.md#DLM6623894) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
@@ -6968,7 +6970,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 - (a) if the motor vehicle has been impounded under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), in paying any impoundment costs:
 - (b) in payment of the costs of the sale (including all costs incurred in seizing the motor vehicle, towing and storing the vehicle, and complying with the provisions of this subpart preliminary to sale):
-- (c) if 1 or more security agreements have been brought to the notice of the Registrar before the proceeds of sale are fully applied, and have been established to the Registrar's satisfaction, in payment to each secured party of the amount to which the secured party would, but for the extinguishment of the security interest concerned, have been entitled under that agreement:
+- (c) if 1 or more security agreements have been brought to the notice of the Registrar before the proceeds of sale are fully applied, and have been established to the Registrar's satisfaction, in payment to each secured party of the amount to which the secured party would, but for the extinguishment of the security interest concerned, have been entitled under that agreement (and which has not already been recovered):
 - (d) in payment of any sentence or order of reparation payable by the offender:
 - (e) in payment of any levy payable by the offender under [section 105B](#DLM3051112) of this Act:
 - (f) in payment of any fine or court costs payable by the offender:
@@ -6998,6 +7000,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 - Section 137(2): repealed, on 18 December 2013, by [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557) of the Auctioneers Act 2013 (2013 No 148).
 - Section 137(3): replaced, on 1 December 2009, by [section 15(2)](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470235) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 137(3)(c): replaced, on 1 August 2012, by [section 27(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 137(3)(c): amended, on 14 November 2018, by [section 164](../2018/50-courts-matters-act-2018.md#DLM7371887) of the Courts Matters Act 2018 (2018 No 50).
 - Section 137(3)(e): amended, on 1 August 2012, by [section 27(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(3)(fa): inserted, on 1 August 2012, by [section 27(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 137(3)(fb): inserted, on 1 August 2012, by [section 27(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558569) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -7256,7 +7259,8 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 - (a) account to the Registrar for the proceeds of the sale:
 - (b) pay into court the proceeds of the sale, less—
   - (i) any costs paid under [section 141A](#DLM2603010); and
-  - (ii) the amount of the costs and expenses of, and incidental to, the sale.
+  - (ii) the amount of the costs and expenses of, and incidental to, the sale; and
+  - (iii) the amount to which the secured party would, but for the extinguishment of the security interest concerned, have been entitled under the relevant security agreement (and that has not already been recovered).
 
 (2) The Registrar must then apply the balance remaining in accordance with [section 137(3)(c) to (g) and (3A)](#DLM136866) with all necessary modifications.
 
@@ -7264,6 +7268,8 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 - Section 141B: inserted, on 1 December 2009, by [section 19](../2009/37-sentencing-vehicle-confiscation-amendment-act-2009.md#DLM2470243) of the Sentencing (Vehicle Confiscation) Amendment Act 2009 (2009 No 37).
 - Section 141B(1)(b): replaced, on 1 August 2012, by [section 37(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558546) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 141B(1)(b)(ii): amended, on 14 November 2018, by [section 165(1)](../2018/50-courts-matters-act-2018.md#DLM7371888) of the Courts Matters Act 2018 (2018 No 50).
+- Section 141B(1)(b)(iii): inserted, on 14 November 2018, by [section 165(2)](../2018/50-courts-matters-act-2018.md#DLM7371888) of the Courts Matters Act 2018 (2018 No 50).
 - Section 141B(2): amended, on 1 August 2012, by [section 37(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558546) of the Sentencing Amendment Act 2011 (2011 No 47).
 
 </details>
@@ -8895,6 +8901,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): [section 99](../2018/50-courts-matters-act-2018.md#LMS25357), Part 4 [subpart 12](../2018/50-courts-matters-act-2018.md#DLM7371884)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
