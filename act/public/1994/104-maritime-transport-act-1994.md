@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 17 November 1994
 
@@ -3320,16 +3320,13 @@ For the purposes of granting or renewing maritime documents in respect of person
 - (a) lift the suspension, with or without conditions, or extend the period of the suspension by a specified further period:
 - (b) allow the person to return to work, subject to any conditions imposed by the Director, during the suspension or specified further period of suspension.
 
-(2B) If the Director proposes to suspend any person under subsection (1), the Director must give the person notice in accordance with [section 51](#DLM335720), which applies as if—
-
-- (a) the proposed suspension were a proposed adverse decision under this Act; and
-- (b) the reference to the person's right of appeal under [section 424](#DLM338389) were a reference to the person's right of appeal to the Maritime Appeal Authority continued by [section 82](#DLM335787).
+(2B) If the Director proposes to suspend a person, the Director must give the person notice under [section 51](#DLM335720), which applies as if the proposed suspension were a proposed adverse decision under that section.
 
 (3) The Director may suspend a person under this section for any period the Director thinks fit and may impose such conditions on that person's return to work as the Director thinks fit.
 
 (4) The Director shall maintain a list of persons suspended under this section, and employers of seafarers or potential employers of seafarers may ask the Director to ascertain whether a particular person is a suspended person and the Director shall advise that employer or potential employer accordingly.
 
-(5) Any person in respect of whom any decision is taken under this section may appeal against that decision to the Maritime Appeal Authority continued by [section 82](#DLM335787).
+(5) A person who is the subject of a decision under this section may appeal the decision to the District Court under [section 424](#DLM338389).
 
 <details><summary>Amendment history</summary>
 
@@ -3337,8 +3334,9 @@ For the purposes of granting or renewing maritime documents in respect of person
 - Section 52(1): amended, on 23 October 2013, by [section 16(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 52(2): replaced, on 23 October 2013, by [section 16(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 52(2A): inserted, on 23 October 2013, by [section 16(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 52(2B): inserted, on 23 October 2013, by [section 16(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(2B): replaced, on 14 November 2018, by [section 154(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374412) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 52(3): amended, on 23 October 2013, by [section 16(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698813) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 52(5): replaced, on 14 November 2018, by [section 154(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374412) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -4128,21 +4126,37 @@ Where a court makes an order under [section 73](#DLM335774) or [section 77](#DLM
 
 ### Maritime Appeal Authority
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 14 November 2018, by [section 155](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374413) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM335787"></a>
 
 #### 82 Continuation of Maritime Appeal Authority
 
-(1) There shall continue to be an authority called the Maritime Appeal Authority.
+<details><summary>Amendment history</summary>
 
-(2) The person appointed as the Maritime Appeal Authority under the Shipping and Seamen Act 1952 is hereby appointed as the first Maritime Appeal Authority under this Act.
+- Section 82: repealed, on 14 November 2018, by [section 155](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374413) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-(3) Every subsequent Maritime Appeal Authority shall be appointed by the Minister after consultation with the Minister of Justice.
+</details>
 
-(4) The functions of the Maritime Appeal Authority shall be to consider and determine applications made to the Authority pursuant to [section 52](#DLM335730).
+*\[Repealed\]*
 
-(5) In making its determinations the Maritime Appeal Authority shall have regard to the potential effect on the risk to maritime safety of the suspended person being employed as a seafarer.
+<a id="LMS136821"></a>
 
-(6) The provisions of [Schedule 2](#DLM339530) shall apply in relation to the office of the Maritime Appeal Authority.
+#### 82A Maritime Appeal Authority disestablished
+
+(1) The Maritime Appeal Authority is disestablished.
+
+(2) No compensation is payable to a person who ceases to hold office as a result of the Maritime Appeal Authority being disestablished.
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 14 November 2018, by [section 156](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374414) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM335788"></a>
 
@@ -5917,7 +5931,7 @@ the means required by the Authority, its employees, the Director, or their respe
   - (ii) distress and safety radio services:
   - (iii) marine safety information:
   - (iv) other services related to the safety of shipping:
-- (b) any services provided, or any regulatory services or activities undertaken, by the Authority, the Director, the Maritime Appeal Authority, or the Crown in the performance or exercise of functions, duties, or powers under this Act.
+- (b) any services provided, or any regulatory services or activities undertaken, by the Authority, the Director, or the Crown in the performance or exercise of functions, duties, or powers under this Act.
 
 (3) Any such regulations may—
 
@@ -5939,6 +5953,7 @@ whether or not persons levied use, or the ship in respect of which the levy aris
 - Section 191 heading: replaced, on 23 October 2013, by [section 35(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(1): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(2): replaced, on 23 October 2013, by [section 35(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 191(2)(b): amended, on 14 November 2018, by [section 157](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374416) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 191(3)(a): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)(b): amended, on 23 October 2013, by [section 35(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 191(3)(c): amended, on 23 October 2013, by [section 35(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698848) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -6478,9 +6493,15 @@ The Director may, if he or she thinks fit, and subject to such conditions as he 
 - (a) the Marine Council:
 - (b) the Marine Advisory Committee:
 - (c) the Mercantile Marine Office:
-- (d) every other body established by or under the Shipping and Seamen Act 1952 other than the Maritime Appeal Authority.
+- (d) every other body established by or under the Shipping and Seamen Act 1952, including the Maritime Appeal Authority (which is disestablished under [section 82A](#LMS136821)).
 
 (2) Every member of a body abolished by subsection (1) shall vacate office on the commencement of this Act, and shall not be entitled to any compensation in respect of such loss of office.
+
+<details><summary>Amendment history</summary>
+
+- Section 207(1)(d): replaced, on 14 November 2018, by [section 158](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374417) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM336927"></a>
 
@@ -11574,6 +11595,8 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
   - (i) confirm, reverse, or modify the decision appealed against, and make such orders and give such directions to the Authority, the Director, or the harbourmaster, as the case may require, as may be necessary to give effect to the court’s decision; or
   - (ii) refer the matter back to the Authority, the Director, or the harbourmaster, as the case may require, with directions to reconsider the whole or any specified part of the matter.
 
+(2A) When deciding an appeal under [section 52](#DLM335730), the District Court must have regard to the potential effect on the risk to maritime safety of the suspended person being employed as a seafarer.
+
 (3) Any appeal under this section shall be by way of rehearing.
 
 (4) Subject to this section, every such appeal shall be made and determined in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of court made under that Act.
@@ -11586,6 +11609,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 - Section 425(2)(b)(i): amended, on 23 October 2013, by [section 73](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039331) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 425(2)(b)(ii): amended, on 23 October 2013, by [section 73](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039331) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 425(2A): inserted, on 14 November 2018, by [section 159](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374418) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 425(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -11594,16 +11618,18 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 #### 426 Decision of Director or harbourmaster to continue in force pending appeal
 
-(1) Every decision of the Director or the harbourmaster that is appealed against under [section 52](#DLM335730) or [section 424](#DLM338389) shall continue in force pending the determination of the appeal, and no person shall be excused from complying with any of the provisions of the Act or the decision on the ground that any appeal is pending.
+(1) Every decision of the Director or the harbourmaster that is appealed against under [section 424](#DLM338389) shall continue in force pending the determination of the appeal, and no person shall be excused from complying with any of the provisions of the Act or the decision on the ground that any appeal is pending.
 
-(2) Notwithstanding that any appeal under [section 52](#DLM335730) or [section 424](#DLM338389) may have been determined in favour of the appellant, the Director may, subject to the same right of appeal, refuse to grant, revoke, suspend, disqualify, or otherwise deal with in accordance with the provisions of this Act any maritime document or marine protection document or any permit, any person to which or to whom the appeal related, or any maritime document or marine protection document or any permit or approval granted or restored in compliance with the decision of the District Court on the appeal, on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
+(2) Notwithstanding that any appeal under [section 424](#DLM338389) may have been determined in favour of the appellant, the Director may, subject to the same right of appeal, refuse to grant, revoke, suspend, disqualify, or otherwise deal with in accordance with the provisions of this Act any maritime document or marine protection document or any permit, any person to which or to whom the appeal related, or any maritime document or marine protection document or any permit or approval granted or restored in compliance with the decision of the District Court on the appeal, on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
 
 1990 No 98 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 426 heading: amended, on 23 October 2013, by [section 74(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039332) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 426(1): amended, on 14 November 2018, by [section 160](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374419) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 426(1): amended, on 23 October 2013, by [section 74(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039332) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 426(2): amended, on 14 November 2018, by [section 160](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374419) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -12092,7 +12118,7 @@ whether the direction has been given or the appointment has been made before the
 (1) Without limiting the power to make regulations conferred by any other section of this Act, but subject to the provisions of this Act, the Governor-General may from time to time make regulations prescribing, or providing for the fixing of, fees or charges, or both, for the following purposes:
 
 - (a) to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under this Act:
-- (b) to meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, the Maritime Appeal Authority, or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under this Act:
+- (b) to meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under this Act:
 - (c) to meet, or assist in meeting, the costs and expenses incurred by the Authority, the Director, or the Crown in providing goods, services, facilities, or works for maritime purposes or for the purposes of protecting the marine environment.
 
 (2) Different rates of fees or charges, or both, may be so prescribed or fixed in respect of different classes of persons, ships, offshore installations, pipelines, maritime products, marine protection products, or any other property or item, or on the basis of different times of use, or on any other differential basis.
@@ -12111,6 +12137,7 @@ whether the direction has been given or the appointment has been made before the
 
 <details><summary>Amendment history</summary>
 
+- Section 445(1)(b): amended, on 14 November 2018, by [section 161](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374420) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 445(3)(d): amended, on 23 October 2013, by [section 76(1)(a)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)(d): amended, on 23 October 2013, by [section 76(1)(b)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 445(3)(e): amended, on 23 October 2013, by [section 76(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698950) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -13552,150 +13579,239 @@ In making any payment under [clause 44](#DLM339526), the Director must have rega
 
 [s 82(6)](#DLM335787)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM339531"></a>
 
 #### 1
 
-The person appointed as the Maritime Appeal Authority shall be a barrister or solicitor of not less than 7 years’ practice of the High Court, whether that person holds or has held any judicial office.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339532"></a>
 
 #### 2
 
-The Minister may appoint a person, being a person qualified for appointment as the Maritime Appeal Authority, to be a deputy for, and to act in the absence from whatever cause of, the Maritime Appeal Authority.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339533"></a>
 
 #### 3
 
-The person appointed as the Maritime Appeal Authority shall be appointed for a term of 3 years, but may from time to time be reappointed.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339534"></a>
 
 #### 4
 
-The person appointed as the Maritime Appeal Authority shall cease to hold office if that person—
-
-- (a) is adjudged bankrupt; or
-- (b) is convicted of any offence punishable by imprisonment,—
-- (c) *\[Repealed\]*
-
-and, if by reason of disability that person becomes incapable of performing the functions of the office, that person may be removed from office by the Minister.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4(b): amended, on 10 September 2008, by [section 9(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Schedule 2 clause 4(c): repealed, on 10 September 2008, by [section 9(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Schedule 2 clause 4: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1603535"></a>
 
 #### 4A
 
-For the purposes of [clause 4](#DLM339534), **disability** has the meaning given by [section 21(1)(h)](../1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 4A: inserted, on 10 September 2008, by [section 9(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Schedule 2 clause 4A: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM339535"></a>
 
 #### 5
 
-The person appointed as the Maritime Appeal Authority may at any time resign by notice in writing to the Minister.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339536"></a>
 
 #### 6
 
-Any deputy of the Maritime Appeal Authority shall hold office during the pleasure of the Minister.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339537"></a>
 
 #### 7
 
-Meetings of the Maritime Appeal Authority shall be held at such times and places as the Authority considers necessary.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339538"></a>
 
 #### 8
 
-The Maritime Appeal Authority may receive as evidence any statement, document, information, or matter that may, in the opinion of the Authority, assist the Authority to deal effectually with the application being considered, whether or not the evidence would be otherwise admissible in a court of law.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339539"></a>
 
 #### 9
 
-Subject to [clause 8](#DLM339538), the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) shall apply to the Maritime Appeal Authority, and to all applications before the Authority, in the same manner as if the Maritime Appeal Authority were a court within the meaning of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 9: amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
+- Schedule 2 clause 9: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM339541"></a>
 
 #### 10
 
-The Maritime Appeal Authority shall, within the scope of the Authority’s jurisdiction, be deemed to be a commission of inquiry under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130); and, subject to the provisions of this Act, all the provisions of that Act, except [sections 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140) and [4A](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150), shall apply accordingly.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339542"></a>
 
 #### 11
 
-Every application to the Maritime Appeal Authority shall be considered at such place and at such time as the Authority considers convenient having regard to the nature of the matters to be decided, and may be adjourned from time to time and place to place.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339543"></a>
 
 #### 12
 
-The applicant shall be entitled to appear before the Maritime Appeal Authority in support of the application or be represented by counsel or a solicitor or an agent.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339544"></a>
 
 #### 13
 
-Except as otherwise provided by this clause, the Maritime Appeal Authority may determine the Authority’s own procedure, but shall follow the rules of natural justice.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339545"></a>
 
 #### 14
 
-Every application heard by the Maritime Appeal Authority shall be determined by the decision in writing of the Maritime Appeal Authority alone, and shall be final.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339546"></a>
 
 #### 15
 
-Every application to the Maritime Appeal Authority shall be in writing specifying the grounds thereof, and shall be lodged with the Director, who shall forthwith refer it to the Maritime Appeal Authority.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 15: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339547"></a>
 
 #### 16
 
-The Maritime Appeal Authority is hereby declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339548"></a>
 
 #### 17
 
-There shall be paid to the Maritime Appeal Authority by Maritime New Zealand remuneration by way of fees or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 17: amended, on 1 July 2005, by [section 11(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Schedule 2 clause 17: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM339550"></a>
 
 #### 18
 
-Notwithstanding [clause 16](#DLM339547), any money received under that clause by the Maritime Appeal Authority who is an employee of the Public Service shall be subject to the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18: repealed, on 14 November 2018, by [section 162](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374421) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM339551"></a>
 
@@ -15419,6 +15535,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 12](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374409)
+
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Maritime Transport Amendment Act 2017](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028200) (2017 No 48)
@@ -15458,10 +15576,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Trans-Tasman Proceedings Act 2010 (2010 No 108): [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii), (vii), (d)](../2008/72-policing-act-2008.md#DLM1102349)
-
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 9](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404042)
-
-Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
 
 [Maritime Transport Amendment Act (No 2) 2005](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362215) (2005 No 108)
 
