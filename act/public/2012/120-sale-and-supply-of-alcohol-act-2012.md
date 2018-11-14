@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 18 December 2012
 
@@ -380,7 +380,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (c) a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
-(2) Any term or expression that is defined in the [Local Electoral Act 2001](../2002/84-local-government-act-2002.md#DLM170872) and used in any of [sections 300 to 396](#DLM3339829) (which relate to licensing trusts and community trusts), but not defined in this Act, has the same meaning as in the Local Electoral Act 2001.
+(2) Any term or expression that is defined in the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and used in any of [sections 300 to 396](#DLM3339829) (which relate to licensing trusts and community trusts), but not defined in this Act, has the same meaning as in the Local Electoral Act 2001.
 
 1989 No 63 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
 
@@ -3183,6 +3183,39 @@ A person who is in doubt as to the appropriate licensing committee to apply to m
 
 (2) No person is employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by virtue only of appointment to the licensing authority.
 
+<a id="LMS137808"></a>
+
+#### 179A Appointment of temporary acting chairperson, deputy chairperson, or member
+
+(1) If the chairperson, a deputy chairperson, or a member of the licensing authority becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the chairperson, a deputy chairperson, or a member of the licensing authority considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister, may appoint a suitable person as the acting chairperson, an acting deputy chairperson, or an acting member for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as the acting chairperson, an acting deputy chairperson, or an acting member unless he or she is eligible for appointment to the relevant position.
+
+(3) An acting chairperson, acting deputy chairperson, or acting member is, while acting in the position, to be treated as the chairperson, a deputy chairperson, or a member of the licensing authority.
+
+(4) No appointment of an acting chairperson, acting deputy chairperson, or acting member, no act done by an acting chairperson, acting deputy chairperson, or acting member, and no act done by the licensing authority may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 179A: inserted, on 14 November 2018, by [section 268](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374590) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS137810"></a>
+
+#### 179B Orderly and efficient operation
+
+The chairperson of the licensing authority is responsible for making any arrangements that are practicable to ensure that he or she and each member perform their functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 179B: inserted, on 14 November 2018, by [section 268](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374590) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM3339669"></a>
 
 #### 180 Chairperson and deputy chairperson
@@ -3203,11 +3236,30 @@ A person who is in doubt as to the appropriate licensing committee to apply to m
 
 #### 181 Term of office of members
 
-(1) A member of the licensing authority holds office for a term, stated when the member is appointed, of up to 5 years.
+(1) A member of the licensing authority holds office for a term, stated when the member is appointed, of up to 5 years and may be reappointed for further terms of up to 5 years.
 
-(2) But unless he or she sooner resigns or is removed from office, the chairperson of the licensing authority continues in office as a member until another member is appointed chairperson.
+(2) A member continues in office despite the expiry of his or her term of office until—
 
-(3) A member may be reappointed.
+- (a) the member is reappointed; or
+- (b) the member’s successor is appointed; or
+- (c) the member is notified that a replacement member will not be appointed; or
+- (d) the member vacates or is removed from office.
+
+(3) A member who continues in office for any period under subsection (2), unless he or she was removed from office, may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the licensing authority before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(4) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Section 181(1): amended, on 14 November 2018, by [section 269(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374593) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 181(2): replaced, on 14 November 2018, by [section 269(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374593) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 181(3): replaced, on 14 November 2018, by [section 269(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374593) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 181(4): inserted, on 14 November 2018, by [section 269(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374593) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3339671"></a>
 
@@ -3482,7 +3534,15 @@ For the purposes of this Act, the chief executive of the territorial authority i
 - (b) each objector; and
 - (c) the constable, the inspector, and the Medical Officer of Health, to whom a copy of the application has been sent in accordance with this Act.
 
+(5) The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the licensing authority or the chairperson considers it appropriate and the necessary facilities are available.
+
 1989 No 63 [s 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 202(5): inserted, on 14 November 2018, by [section 270](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374594) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3339694"></a>
 
@@ -3657,6 +3717,27 @@ Where any person has neglected or omitted to do any act or thing in the precise 
 (6) A decision takes effect on the date stated in the decision (or, if no date is stated, on the date the decision is given).
 
 1989 No 63 [s 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<a id="LMS137817"></a>
+
+#### 211A Contempt of licensing authority
+
+(1) A person commits an offence if the person—
+
+- (a) wilfully insults or obstructs the licensing authority or any member of it, a witness, or an officer of the licensing authority during a sitting of the licensing authority or while a member, a witness, or an officer is going to, or returning from, a sitting of the licensing authority; or
+- (b) wilfully insults or obstructs any person in attendance at a sitting of the licensing authority; or
+- (c) wilfully interrupts, or otherwise misbehaves at, a sitting of the licensing authority; or
+- (d) wilfully and without lawful excuse disobeys any order or direction of the licensing authority in the course of the hearing of any proceedings.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000.
+
+(3) The licensing authority may order the exclusion from a sitting of the licensing authority of any person whose behaviour, in the opinion of the licensing authority, constitutes an offence against subsection (1), whether or not the person is charged with the offence; and any officer of the licensing authority or constable may take any steps that are reasonably necessary to enforce the exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Section 211A: inserted, on 14 November 2018, by [section 271](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374595) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3951571"></a>
 
@@ -7562,6 +7643,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 18](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374587)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
