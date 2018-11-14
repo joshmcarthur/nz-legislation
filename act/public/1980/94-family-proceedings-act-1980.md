@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 21 January 1981
 
@@ -3084,12 +3084,9 @@ in any case where the maintenance order or the order varying the maintenance ord
 
 (1B) This section does not apply to a child maintenance order (as defined in [section 142A](#DLM41438)).
 
-(2) If it appears to the court, on an application under subsection (1), that the order it proposes to make is one that, if made provisionally, may be confirmed under the law of the country in which the maintenance order was made, the New Zealand court may, instead of making the proposed order, make a provisional order.
+(2) If it appears to the court, on an application under subsection (1), that the order it proposes to make is one that, if made provisionally, may be confirmed under the law of the country in which the maintenance order was made, the New Zealand court must, instead of making the proposed order, make a provisional order.
 
-(2A) An order proposed to be made under subsection (1) must be a provisional order if—
-
-- (a) a reciprocal agreement is in force with the country in which the maintenance order was made (pursuant to an Order in Council made under [section 215](../1991/142-child-support-act-1991.md#DLM257306) of the Child Support Act 1991); and
-- (b) under that agreement only a provisional order may be made.
+(2A) *\[Repealed\]*
 
 (2B) A provisional order has no effect unless and until it is confirmed by a competent court in the country in which the maintenance order was originally made.
 
@@ -3114,7 +3111,8 @@ in any case where the maintenance order or the order varying the maintenance ord
 - Section 142(1A): inserted, on 15 November 2000, by [section 5](../2000/66-family-proceedings-amendment-act-2000.md#DLM76863) of the Family Proceedings Amendment Act 2000 (2000 No 66).
 - Section 142(1B): inserted, on 15 November 2000, by [section 5](../2000/66-family-proceedings-amendment-act-2000.md#DLM76863) of the Family Proceedings Amendment Act 2000 (2000 No 66).
 - Section 142(2): replaced, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
-- Section 142(2A): inserted, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Section 142(2): amended, on 14 November 2018, by [section 138(1)](../2018/50-courts-matters-act-2018.md#DLM7371851) of the Courts Matters Act 2018 (2018 No 50).
+- Section 142(2A): repealed, on 14 November 2018, by [section 138(2)](../2018/50-courts-matters-act-2018.md#DLM7371851) of the Courts Matters Act 2018 (2018 No 50).
 - Section 142(2B): inserted, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
 - Section 142(2C): inserted, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
 - Section 142(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -3207,12 +3205,9 @@ In [sections 142B to 142E](#DLM41441), **child maintenance order** means a maint
 
 #### 142E Provisional order discharging, etc, child maintenance order
 
-(1) If it appears to the court, on an application under [section 142B](#DLM41441), that the order it proposes to make is one that, if made provisionally, may be confirmed under the law of the country in which the child maintenance order was made, the New Zealand court may, instead of making the proposed order, make a provisional order.
+(1) If it appears to the court, on an application under [section 142B](#DLM41441), that the order it proposes to make is one that, if made provisionally, may be confirmed under the law of the country in which the child maintenance order was made, the New Zealand court must, instead of making the proposed order, make a provisional order.
 
-(1A) An order proposed to be made under subsection (1) must be a provisional order if—
-
-- (a) a reciprocal agreement is in force with the country in which the maintenance order was made (pursuant to an Order in Council made under [section 215](../1991/142-child-support-act-1991.md#DLM257306) of the Child Support Act 1991); and
-- (b) under that agreement only a provisional order may be made.
+(1A) *\[Repealed\]*
 
 (2) A provisional order has no effect unless and until it is confirmed by a competent court in the country in which the child maintenance order was originally made.
 
@@ -3222,7 +3217,8 @@ In [sections 142B to 142E](#DLM41441), **child maintenance order** means a maint
 
 - Section 142E: inserted, on 15 November 2000, by [section 6](../2000/66-family-proceedings-amendment-act-2000.md#DLM76864) of the Family Proceedings Amendment Act 2000 (2000 No 66).
 - Section 142E heading: amended, on 18 May 2009, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
-- Section 142E(1A): inserted, on 18 May 2009, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Section 142E(1): amended, on 14 November 2018, by [section 139(1)](../2018/50-courts-matters-act-2018.md#DLM7371852) of the Courts Matters Act 2018 (2018 No 50).
+- Section 142E(1A): repealed, on 14 November 2018, by [section 139(2)](../2018/50-courts-matters-act-2018.md#DLM7371852) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4947,6 +4943,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 7](../2018/50-courts-matters-act-2018.md#DLM7371848)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 50](../2018/27-statutes-amendment-act-2018.md#DLM7227120)
 
