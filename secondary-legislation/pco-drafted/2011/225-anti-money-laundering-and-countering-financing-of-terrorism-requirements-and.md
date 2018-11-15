@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2018-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 15 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -1102,8 +1102,6 @@ Answer **all** questions in this Part (apart from section B, which you may choos
 
   If you answered “yes”, estimate the number of trustee roles your reporting entity holds: \[*number*\]
 
-  If you answered “yes”, estimate how many of the following you have formed in the last year. Circle the estimated number.
-
 - (7.3) Do you provide a registered office or a business address, a correspondence address, or an administrative address for a company, or a partnership, or any other legal person or arrangement\*\* Yes/No\*
 
   If you answered “yes”, estimate the number of companies, partnerships, or other legal persons or arrangements that your reporting entity provides these services to. Circle the estimated number.
@@ -1223,6 +1221,12 @@ Answer **all** questions in this Part (apart from section B, which you may choos
   | 3 | Domestic intermediaries/agents/third-party referral (exclude your reporting entity’s employees) |  |
   | 4 | Overseas intermediaries/agents/third-party referral (exclude your reporting entity’s employees who are acting as advisors working outside the main offices) |  |
   | 5 | Other |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2A paragraph 7.2: amended, on 15 November 2018, by [regulation 5](../2018/201-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS95153) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2018 (LI 2018/201).
+
+</details>
 
 <a id="LMS62275"></a>
 
@@ -1429,6 +1433,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2018 (LI 2018/201): [regulation 5](../2018/201-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#LMS95153)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2017](../2017/302-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM7502146) (LI 2017/302)
 
