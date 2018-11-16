@@ -10,7 +10,9 @@ gazetted: "2018-08-09"
 
 # Education (2019 School Staffing) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/129-education-2019-school-staffing-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/129-education-2019-school-staffing-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/129-education-2019-school-staffing-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/129/en/2018-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/129-education-2019-school-staffing-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/129-education-2019-school-staffing-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/129-education-2019-school-staffing-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/129/en/2018-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 November 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 6th day of August 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Education.
 
 This order is made under [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) on the advice and with the consent of the Executive Council.
 
@@ -99,7 +107,7 @@ This order applies only to State schools, and only to the 2019 school year.
 
 **BLENNZ** means the Blind and Low Vision Education Network NZ
 
-**community of learning** has the same meaning as in [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**community of learning** means a group of schools that the Minister has approved as a community of learning for the purpose of this order
 
 **community of learning role** means the role of Community of Learning Leadership, or the role of Community of Learning Teacher (Across Community), or the role of Community of Learning Teacher (Within School)
 
@@ -146,6 +154,12 @@ This order applies only to State schools, and only to the 2019 school year.
 **special school** means a special school established under [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964.
 
 (2) In this order, unless the context otherwise requires, any term or expression that is defined in [section 2(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and used, but not defined, in this order has the same meaning as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **community of learning**: replaced, on 16 November 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/226-education-2019-school-staffing-amendment-order-2018.md) of the Education (2019 School Staffing) Amendment Order 2018 (LI 2018/226).
+
+</details>
 
 <a id="LMS69598"></a>
 
@@ -1475,24 +1489,24 @@ The [Education (2017 School Staffing) Order 2016](https://github.com/joshmcarthu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS69741"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 6 September 2018, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2019 school year.
-
-The changes from the Education (2018 School Staffing Order) 2017 are as follows:
-
-- [clause 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) is changed and clause 40(3) is omitted to ensure that the classroom release time allowance for composite schools is only based on the entitlement staffing relevant to students in years 7 and 8, using the same formula as that of area schools and Form 1 to 7 schools:
-- [clause 85(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) is changed to provide for an additional 20 resource teachers to be employed in respect of hearing-impaired students, bringing the total number to 127.5 resource teachers:
-- [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md) is changed to provide for an additional 9.5 resource teachers to be employed in respect of blind and vision-impaired students, bringing the total number to 61.5:
-- [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md), which sets out the entitlement staffing, principal’s grade, and salary for special schools for Oranga Tamariki—Ministry for Children is updated to take account of 2 new residences for which Kingslea School is now responsible:
-- [Schedule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/207-education-2018-school-staffing-order-2017.md), which sets out the entitlement staffing, principal’s grade, and salary units for regional health schools, is updated to reflect changes in the rolls for the Central Regional Health School, the Northern Health School, and the Southern Regional Health School.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 August 2018.
 
-This order is administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (2019 School Staffing) Order 2018 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Education (2019 School Staffing) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/226-education-2019-school-staffing-amendment-order-2018.md) (LI 2018/226)
