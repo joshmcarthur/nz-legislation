@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2018-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 23 November 2018
 
 Paul Reeves, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -419,7 +419,7 @@ Notwithstanding [regulation 31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 (1) A commercial fisher must not use or possess a trawl net for taking queen scallop in the South-East fishery management area with net mesh less than 50 mm.
 
-(2) However, subclause (1) does not prohibit a commercial fisher from using or possessing a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459344) of the Fisheries (Commercial Fishing) Regulations 2001.
+(2) However, subclause (1) does not prohibit a commercial fisher from using or possessing a trawl net that has been approved for use under [regulation 71A](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM7459338) of the Fisheries (Commercial Fishing) Regulations 2001.
 
 <details><summary>Amendment history</summary>
 
@@ -1132,7 +1132,7 @@ Notwithstanding [regulation 42](../2001/253-fisheries-commercial-fishing-regulat
 
 #### 10 Restrictions on taking shellfish from parts of Otago coast
 
-No commercial fisher shall take from, or have in possession, any shellfish (except rock lobsters, oysters, or crabs) taken from the following waters:
+(1) No commercial fisher shall take from, or have in possession, any shellfish (except rock lobsters, oysters, or crabs) taken from the following waters:
 
 - (a) *Waikouaiti Bay*—the waters of Waikouaiti Bay enclosed by a straight line drawn from Cornish Head (at 45°37.3′S and 170°41.6′E) to Karitane Peninsula (at 45°38.6′S and 170°40.4′E):
 - (b) *Seacliff*—all those waters lying within half a nautical mile seaward of the mean high-water mark between Brun's Point (at 45°40.6′S and 170°39′E) and Omini Point (at 45°41.7′S and 170°36.7′E):
@@ -1142,9 +1142,34 @@ No commercial fisher shall take from, or have in possession, any shellfish (exce
 - (f) *Tokomairiro River Mouth*—all those waters lying within half a nautical mile seaward of the mean high-water mark between the point 1 nautical mile north of the Tokomairiro River mouth at 46°12.5′S and 170°03.5′E and the point 1 nautical mile south of the Tokomairiro River mouth at 46°13.6′S and 170°02′E:
 - (g) *Clutha River*—all those waters lying within half a nautical mile seaward of the mean high-water mark between Newstead (at 46°19.45′S and 169°53′E) and Port Molyneaux School (at 46°22.3′S and 169°46.5′E).
 
+(2) Subclause (1)(c) does not apply to the taking or possession of cockles from cockle bed 1 or cockle bed 2.
+
+(3) In this regulation,—
+
+**cockle bed 1** means the area enclosed by a line that commences at a point offshore and south-east of Deborah Bay (at 45°48.380′S and 170°38.281′E) and then proceeds—
+
+- (a) in a north-easterly direction to a point offshore and south-west of Acheron Point (at 45°48.175′S and 170°38.673′E); then
+- (b) in a north-easterly direction to a point offshore and south of Pulling Point (at 45°47.944′S and 170°39.429′E); then
+- (c) in a south-easterly direction to a point offshore and coincident with the western boundary of the Ōtākou Mātaitai (Otago Mātaitai) (at 45°47.961′S and 170°39.527′E); then
+- (d) in a south-easterly direction following the Ōtākou Mātaitai (Otago Mātaitai) boundary to a point offshore (at 45°48.079′S and 170°39.635′E); then
+- (e) in a south-westerly direction to a point offshore and north of Quarantine Point (at 45°48.651′S and 170°38.622′E); then
+- (f) back to the point of commencement
+
+**cockle bed 2** means the area enclosed by a line that commences at a point offshore and east of Kilgours Point (at 45° 49.902′S and 170°36.421′E) and then proceeds—
+
+- (a) due east to a point offshore (at 45°49.902′S and 170°37.328′E); then
+- (b) in a north-easterly direction to a point offshore and to the south of the westernmost point of Quarantine Island/Kamau Taurua (at 45°49.711′S and 170°37.712′E); then
+- (c) in a south-easterly direction to a point offshore of Quarantine Island/Kamau Taurua (at 45°49.918′S and 170°37.956′E); then
+- (d) in a south-easterly direction to a point offshore and north of Pudding Island (at 45°50.080′S and 170°38.373′E); then
+- (e) in a south-westerly direction to a point offshore and north-west of Yellow Head (at 45°50.406′S and 170°37.291′E); then
+- (f) due west to a point offshore and north of Grassy Point (at 45°50.406′S and 170°36.421′E); then
+- (g) due north back to the point of commencement.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 10: amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 10(1): amended, on 1 October 2001, by [regulation 4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 10(2): inserted, on 23 November 2018, by [regulation 4](../2018/206-fisheries-south-east-area-commercial-fishing-amendment-regulations-2018.md#LMS99435) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2018 (LI 2018/206).
+- Regulation 10(3): inserted, on 23 November 2018, by [regulation 4](../2018/206-fisheries-south-east-area-commercial-fishing-amendment-regulations-2018.md#LMS99435) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2018 (LI 2018/206).
 
 </details>
 
@@ -1800,6 +1825,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2018](../2018/206-fisheries-south-east-area-commercial-fishing-amendment-regulations-2018.md#LMS99424) (LI 2018/206)
 
 Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157): [regulation 14](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7331931)
 
