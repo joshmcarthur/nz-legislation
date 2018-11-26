@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 26 November 2018
 
 **Assent:** 3 June 2004
 
@@ -45,8 +45,8 @@ This Act is the Corrections Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (except sections 182A–182E and 200–203) brought into force, on 1 June 2005, by the [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-- Section 2(1A): sections 182A–182E brought into force, on 7 July 2004, by the [Parole (Extended Supervision) Amendment Act 2004](67-parole-extended-supervision-amendment-act-2004.md#DLM304060) (2004 No 67).
+- Section 2(1): this Act (except sections 182A–182E and 200–203) brought into force, on 1 June 2005, by [clause 2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) of the Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 2(1A): sections 182A–182E brought into force, on 7 July 2004, pursuant to [section 2](67-parole-extended-supervision-amendment-act-2004.md#DLM304065) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 2(1): amended, on 7 July 2004, by [section 14(1)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 2(1A): inserted, on 7 July 2004, by [section 14(2)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
@@ -2528,11 +2528,11 @@ SR 2000/81 r 50
 
 <details><summary>Amendment history</summary>
 
-- Section 86 heading: amended, on 3 April 2009, by [section 7(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 86(1): replaced, on 3 April 2009, by [section 7(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86 heading: amended, on 3 April 2009, by [section 7(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(1): replaced, on 3 April 2009, by [section 7(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 86(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 86(3): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 86(4): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(3): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(4): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -4821,15 +4821,15 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 
 (1) The purpose of [section 180A](#DLM1275302) is to facilitate the disclosure of information, by the chief executive to the requesting department, for the purposes of the operation of all or any of the following provisions:
 
-- (a) [section 76(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (under which a benefit is, in general, not payable in respect of any period during which a beneficiary is imprisoned or detained in, or is an escaper from, a prison, pursuant to a sentence of imprisonment):
-- (b) [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (which provide for the recovery of debts due to the Crown within the meaning of [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act):
+- (a) [section 217(1)](../2018/32-social-security-act-2018.md#DLM6783577) of the Social Security Act 2018 (under which a benefit is, in general, not payable in respect of any period during which a beneficiary is imprisoned or detained in, or is an escaper from, a prison, pursuant to a sentence of imprisonment):
+- (b) regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018 (which provide for the recovery, including by way of deductions, of debts due to the Crown):
 - (c) [section 307B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (which provides for the recovery of debts in respect of the payment to a person of allowances, student loans, or other money to which he or she was not, or is no longer, entitled):
 - (d) [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) of the Student Allowances Regulations 1998 (under which a student imprisoned or detained in a prison, pursuant to a sentence of imprisonment is not entitled to receive any payment under those regulations in respect of any period of any such imprisonment):
 - (e) [section 180C](#DLM1275304).
 
 (2) **Requesting department**, in subsection (1) and [sections 180A](#DLM1275302) and [180C](#DLM1275304), means—
 
-- (a) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), in relation to information requested for the purposes of the operation of a provision of that Act:
+- (a) the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), in relation to information requested for the purposes of the operation of a provision of that Act:
 - (b) the department for the time being responsible for the administration of [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, in relation to information requested for the purposes of the operation of [section 307B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, or [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) of the Student Allowances Regulations 1998.
 
 1954 No 51 s 36F
@@ -4837,6 +4837,9 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 <details><summary>Amendment history</summary>
 
 - Section 180: replaced, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180(1)(a): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 180(1)(b): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 180(2)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -4899,7 +4902,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 **allowance** means an allowance established (whether established for the first time or continued) by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**benefit** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **discrepancy** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
@@ -4916,6 +4919,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 180C: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C(2) **benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 180C(2) **student loan**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
 </details>
@@ -7080,15 +7084,23 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 see section 2
 
+<a id="LMS80260"></a>
+
 #### 1 Title
 
-This Act is the Corrections (Contract Management of Prisons) Amendment Act 2009.
+This Act is the [Corrections (Contract Management of Prisons) Amendment Act 2009](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888300).
+
+<a id="LMS80261"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS80263"></a>
+
 ## Part 2 Transitional provision and consequential amendments
+
+<a id="LMS80262"></a>
 
 #### 7 Transitional matters
 
@@ -7111,6 +7123,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 2](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151402)
 
