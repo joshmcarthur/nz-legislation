@@ -9,9 +9,21 @@ assent: "1998-05-19"
 
 # Social Security Amendment Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/19-social-security-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/19-social-security-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/19-social-security-amendment-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/19-social-security-amendment-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/19/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 19 May 1998
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act 1998: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 An Act to amend the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to provide for the community wage and other matters relating to benefits
 
@@ -99,7 +111,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM425647"></a>
 
-#### 9 Schedule [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) amended
+#### 9 Schedule 8 amended
 
 (1) This subsection amended Schedule [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
@@ -107,7 +119,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM425648"></a>
 
-#### 10 Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) amended
+#### 10 Schedule 9 amended
 
 This section amended Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
@@ -274,11 +286,11 @@ This section substituted s [44](https://github.com/joshmcarthur/nz-legislation/b
 
 #### 23 Right of appeal on medical grounds
 
-This section substituted s [53A(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
+This section substituted s 53A(1)(ba) of the principal Act.
 
 <a id="DLM425667"></a>
 
-#### 24 Sections [54 to 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) repealed
+#### 24 Sections 54 to 56 repealed
 
 (1) Sections [54 to 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act (which relate to sickness benefits) are repealed.
 
@@ -290,7 +302,7 @@ This section substituted s [53A(1)(ba)](https://github.com/joshmcarthur/nz-legis
 
 <a id="DLM425668"></a>
 
-#### 25 Sections [58 to 60C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) repealed
+#### 25 Sections 58 to 60C repealed
 
 (1) Sections [58 to 60C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act (which relate to the unemployment benefit, young job seeker's allowance, and training benefit) are repealed.
 
@@ -315,7 +327,7 @@ This section substituted s [60FD](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM425671"></a>
 
-#### 28 Purposes of sections [60H to 60M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+#### 28 Purposes of sections 60H to 60M
 
 This section substituted s [60GA(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
@@ -410,7 +422,7 @@ This section inserted s [60HF](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="DLM425682"></a>
 
-#### 39 Effect of sections [60H to 60J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and section [60N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on entitlement to supplementary benefits and on spouses
+#### 39 Effect of sections 60H to 60J and section 60N on entitlement to supplementary benefits and on spouses
 
 Section [60L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is repealed.
 
@@ -515,7 +527,7 @@ This section amended s [80BD(3)](https://github.com/joshmcarthur/nz-legislation/
 
 <a id="DLM425696"></a>
 
-#### 53 New Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 53 New Part 2 inserted
 
 This section inserted Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (comprising ss [87 to 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) of the principal Act.
 
@@ -550,7 +562,7 @@ This section inserted s [132F](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="DLM425699"></a>
 
-#### 56 Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) amended
+#### 56 Schedule 9 amended
 
 (1) This subsection amended Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
@@ -646,7 +658,7 @@ This section inserted s [42A](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM426012"></a>
 
-#### 67 Power of chief executive to grant exemption from compliance with request under section [60HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or work test
+#### 67 Power of chief executive to grant exemption from compliance with request under section 60HA or work test
 
 (1) This subsection amended s [60HD(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
@@ -674,7 +686,7 @@ This section substituted s [60JB(1)(a)](https://github.com/joshmcarthur/nz-legis
 
 <a id="DLM426015"></a>
 
-#### 70 Reduction in benefit or non-entitlement period ends when person no longer required to comply with section [60HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or work test
+#### 70 Reduction in benefit or non-entitlement period ends when person no longer required to comply with section 60HA or work test
 
 This section amended s [60JC(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
@@ -734,7 +746,7 @@ This section inserted ss [86(1E)](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM426023"></a>
 
-#### 78 Application of sections [58](#DLM426002), [65](#DLM426010), and [66](#DLM426011)
+#### 78 Application of sections 58, 65, and 66
 
 Section [58](#DLM426002) (which amends section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of principal Act), section [65](#DLM426010) (which substitutes a new section [60HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act), and section [66](#DLM426011) (which amends section [60HC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act) apply,—
 
@@ -749,13 +761,13 @@ Section [58](#DLM426002) (which amends section [3(1)](https://github.com/joshmca
 
 <a id="DLM426024"></a>
 
-#### 79 New Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 79 New Schedules 3 and 16 substituted
 
 The principal Act is amended by repealing Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the Schedules 3 and 16 set out in Schedule [2](#DLM426034).
 
 <a id="DLM426025"></a>
 
-#### 80 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) amended
+#### 80 Child Support Act 1991 amended
 
 This section inserted s [240(2)(ba)](../1991/142-child-support-act-1991.md#DLM257366) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150).
 
@@ -787,12 +799,12 @@ This Schedule amended the definition of the term **salary and wages** in section
 | Regulation | Amendment |
 | --- | --- |
 | The Student Allowances Regulations 1991 (SR 1991/295) | By omitting from regulation 19, and also from regulation 20(2), the words “a sickness benefit, an invalid's benefit, an unemployment benefit, or a training benefit under Part I of”, and substituting in each case the words “a community wage or an invalid's benefit under”. |
-| The [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) (SR 1993/l69) | By repealing paragraphs (d), (e), (f), and (g) of the definition of the term **income tested benefit** in regulation [2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), and substituting the following paragraph:<br>- (d) A community wage under the Social Security Act 1964; or<br>.<br>By omitting from paragraph (i) of that definition the words “an unemployment benefit or sickness benefit”, and substituting the words “a community wage”. |
+| The [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) (SR 1993/l69) | By repealing paragraphs (d), (e), (f), and (g) of the definition of the term **income tested benefit** in regulation [2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), and substituting the following paragraph:<br>- (d) A community wage under the Social Security Act 1964; or<br>By omitting from paragraph (i) of that definition the words “an unemployment benefit or sickness benefit”, and substituting the words “a community wage”. |
 | The Social Security (Exemptions from Mandatory Interviews and Work Tests) Regulations 1996 (SR 1996/260) | By omitting from regulation 3(3)(c), and also from regulation 4(2)(c), the words “a sickness benefit”, and substituting in each case the words “a community wage on the grounds of sickness, injury, or disability”. |
 
 <a id="DLM426034"></a>
 
-## Schedule 2 New Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted in principal Act
+## Schedule 2 New Schedules 3 and 16 substituted in principal Act
 
 Section [79](#DLM426024)
 
@@ -829,3 +841,17 @@ Section [79](#DLM426024)
 > |  |  |  | (a) | Income Test 5 if the beneficiary is a work-tested beneficiary; or |
 > |  |  |  | (b) | Income Test 1 in any other case. |
 > | 3. | For the purpose of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for the beneficiary's dependent child or children. |  |  |  |
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Social Security Amendment Act 1998 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
