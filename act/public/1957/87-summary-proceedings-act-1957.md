@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 24 October 1957
 
@@ -63,14 +63,15 @@ Title
 
 **benefit**—
 
-- (a) means a benefit within the meaning of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but
+- (a) means a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; but
 - (b) does not include—
-  - (i) an orphan's benefit payable under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-  - (ii) an unsupported child's benefit payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iii) a child disability allowance payable under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iiia) a winter energy payment payable under [Part 1KA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iv) temporary additional support under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act or a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004; or
-  - (v) a disability allowance payable under [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+  - (i) an orphan’s benefit under [section 43](../2018/32-social-security-act-2018.md#LMS5959) of the Social Security Act 2018; or
+  - (ii) an unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of that Act; or
+  - (iii) a winter energy payment under [section 72](../2018/32-social-security-act-2018.md#LMS4444) of that Act; or
+  - (iv) a child disability allowance payable under [section 78](../2018/32-social-security-act-2018.md#DLM6783267) of the Social Security Act 2018; or
+  - (v) a disability allowance payable under [section 85](../2018/32-social-security-act-2018.md#DLM6783280) of the Social Security Act 2018; or
+  - (vi) a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](../2018/32-social-security-act-2018.md#DLM6784319) of Schedule 1 of the Social Security Act 2018); or
+  - (vii) temporary additional support under [section 96](../2018/32-social-security-act-2018.md#DLM6783290) of the Social Security Act 2018
 
 **constable** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
@@ -131,9 +132,7 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **bank**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 2(1) **benefit**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 2(1) **benefit** paragraph (b)(iiia): inserted, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section 2(1) **benefit** paragraph (b)(iv): replaced, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 2(1) **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **committal for trial**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -2815,17 +2814,17 @@ The Crown is not liable to any person for any error, omission, or delay in apply
 - (b) the salary or wages of the defendant includes a benefit; and
 - (c) the Registrar wishes to verify information supplied by the defendant in respect of that benefit, or obtain information relating to the defendant in respect of that benefit, or obtain and verify that information,—
 
-the Registrar may require the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (**the chief executive**) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
+the Registrar may require the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (**the chief executive**) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
 
 (2) The information referred to in subsection (1) is—
 
 - (a) the amount of any benefit that is paid to the defendant:
 - (b) the amount of any attachment order or deduction notice that applies to the defendant and is made or given or issued under any of the following Acts:
-  - (i) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+  - (i) the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
   - (ii) the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
   - (iii) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
   - (iv) the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (c) any amount that is being recovered from the defendant under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (c) any amount that is being recovered from the defendant under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018:
 - (d) the composition of the defendant's family, including the number of family members who are dependent on the defendant:
 - (e) the residential address and all telephone numbers of the defendant:
 - (f) the type of any benefit that is paid to the defendant:
@@ -2846,11 +2845,14 @@ the Registrar may require the chief executive of the department for the time bei
 <details><summary>Amendment history</summary>
 
 - Section 87AA: inserted, on 1 November 1998, by [section 21](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428863) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87AA(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 87AA(1): amended, on 13 February 2012, by [section 20(4)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 87AA(1)(a)(i): amended, on 13 February 2012, by [section 20(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1)(a)(ia): replaced, on 13 February 2012, by [section 20(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1)(a)(ii): amended, on 13 February 2012, by [section 20(3)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(2)(b)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 87AA(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 87AA(2)(e): inserted, on 9 October 2006, by [section 13(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87AA(2)(e): amended, on 13 February 2012, by [section 20(5)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558629) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(2)(f): inserted, on 9 October 2006, by [section 13(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372274) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -2908,7 +2910,7 @@ the Registrar may require the chief executive of the department for the time bei
 (1) This section applies if—
 
 - (a) a fine is payable by a defendant; and
-- (b) the defendant is, by virtue of an order made under [section 81(1)(a)](#DLM311883) or[83(1)](#DLM311891), an arrangement made under [section 86](#DLM312217), [86C](#DLM4289560), or [86DA](#LMS135064), or a direction given under [section 88AE(1)(h)](#DLM4290130),—
+- (b) the defendant is, by virtue of an order made under [section 81(1)(a)](#DLM311883) or [83(1)](#DLM311891), an arrangement made under [section 86](#DLM312217), [86C](#DLM4289560), or [86DA](#LMS135064), or a direction given under [section 88AE(1)(h)](#DLM4290130),—
   - (i) ordered to pay the fine immediately; or
   - (ii) allowed a greater time for payment; or
   - (iii) allowed to pay by instalments; and
@@ -2934,11 +2936,11 @@ the Registrar may require the chief executive of the department for the time bei
 (5) If any question arises in any case as to the priority to be accorded to deduction notices issued under this section, the following have priority over those deduction notices:
 
 - (a) 1 or more attachment orders or deduction notices made or given or issued under any of the following Acts:
-  - (i) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+  - (i) the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
   - (ii) the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
   - (iii) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
   - (iv) the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (b) the recovery of payments under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+- (b) the recovery of payments under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018.
 
 (6) Every deduction notice is subject to [section 87I](#DLM312260).
 
@@ -2953,6 +2955,8 @@ the Registrar may require the chief executive of the department for the time bei
 - Section 87B(2A): inserted, on 9 October 2006, by [section 15(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87B(3): replaced, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(4): amended, on 13 February 2012, by [section 11](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558615) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(5)(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 87B(5)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -4724,8 +4728,8 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 (5) The items referred to in subsection (4) are—
 
-- (a) a deduction notice or an attachment order under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (b) a deduction for the recovery of payments under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+- (a) a deduction notice or an attachment order under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
+- (b) a deduction for the recovery of payments under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018.
 
 (6) If any question arises in any case as to the priority to be accorded to an attachment order made under this Act, each of the items specified in subsection (5) has priority over that attachment order.
 
@@ -4742,6 +4746,8 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 - Section 105: replaced, on 13 February 2012, by [section 36](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558699) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 105(3): amended, on 14 November 2018, by [section 86](../2018/50-courts-matters-act-2018.md#DLM7371783) of the Courts Matters Act 2018 (2018 No 50).
+- Section 105(5)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 105(5)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -7744,13 +7750,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Courts Matters Act 2018 (2018 No 50): [Part 3](../2018/50-courts-matters-act-2018.md#DLM7371703) (except for sections 64, 68, 72, 73, 74, 75(1), 76 to 78, and 80 to 83)
+Courts Matters Act 2018 (2018 No 50): [Part 3](../2018/50-courts-matters-act-2018.md#DLM7371703)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Food Safety Law Reform Act 2018 (2018 No 3): [section 253](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
-
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
@@ -7784,79 +7790,21 @@ Bail Amendment Act 2013 (2013 No 66): [section 45](../2013/66-bail-amendment-act
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
 
-Electronic Identity Verification Act 2012 (2012 No 123): [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925)
-
 Search and Surveillance Act 2012 (2012 No 24): [section 337](../2012/24-search-and-surveillance-act-2012.md#DLM2137151)
 
 [Summary Proceedings Amendment Act (No 2) 2011](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059011) (2011 No 94)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810)
 
-Crimes Amendment Act (No 3) 2011 (2011 No 79): [section 11](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3944701)
-
-Adoption Amendment Act 2011 (2011 No 60): [section 7](../2011/60-adoption-amendment-act-2011.md#DLM3314954)
-
 [Summary Proceedings Amendment Act 2011](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941) (2011 No 32)
 
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(2), (3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
-
-Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793)
-
-Electoral Referendum Act 2010 (2010 No 139): [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
-
-Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): [section 41](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383782)
-
-[Summary Proceedings Amendment Act (No 2) 2010](../2010/121-summary-proceedings-amendment-act-no-2-2010.md#DLM3327100) (2010 No 121)
-
-Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
-
-Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
-
-Animal Welfare Amendment Act 2010 (2010 No 93): [section 10(1)](../2010/93-animal-welfare-amendment-act-2010.md#DLM2747722)
-
-[Summary Proceedings Amendment Act 2010](../2010/87-summary-proceedings-amendment-act-2010.md#DLM3044500) (2010 No 87)
-
-Financial Advisers Amendment Act 2010 (2010 No 40): [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md)
-
-Sentencing and Parole Reform Act 2010 (2010 No 33): [section 13](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836314)
-
-Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
-
-Domestic Violence Amendment Act 2009 (2009 No 43): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 [Summary Proceedings (Vehicle Seizure) Amendment Act 2009](../2009/38-summary-proceedings-vehicle-seizure-amendment-act-2009.md#DLM2471702) (2009 No 38)
 
-Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19): [section 11](../2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md#DLM2155120)
-
-Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
-
-Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 214](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451467)
-
-Electoral Amendment Act 2009 (2009 No 1): [section 16](../2009/1-electoral-amendment-act-2009.md#DLM1833700)
-
-Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [section 56](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370226)
-
-Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (vii), (d)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
-
-Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
-
-Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706) (2008 No 41)
-
-Criminal Disclosure Act 2008 (2008 No 38): [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000)
-
-[Summary Proceedings Amendment Act 2008](../2008/18-summary-proceedings-amendment-act-2008.md#DLM1208900) (2008 No 18)
-
-Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
-
-Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
-
-Immigration Advisers Licensing Act 2007 (2007 No 15): [section 97](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407617)
-
-[Summary Proceedings Amendment Act (No 2) 2006](../2006/91-summary-proceedings-amendment-act-no-2-2006.md#DLM404744) (2006 No 91)
-
-Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75): [section 5](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398270)
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
@@ -7866,95 +7814,23 @@ Electricity Amendment Act 2006 (2006 No 70): [section 43](../2006/70-electricity
 
 Evidence Act 2006 (2006 No 69): [section 215](../2006/69-evidence-act-2006.md#DLM394551)
 
-Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
-
-Securities Markets Amendment Act 2006 (2006 No 47): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md)
-
-Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
-
 [Summary Proceedings Amendment Act 2006](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372252) (2006 No 13)
-
-Overseas Investment Act 2005 (2005 No 82): [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540)
-
-Misuse of Drugs Amendment Act 2005 (2005 No 81): [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263)
-
-Citizenship Amendment Act 2005 (2005 No 43): [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765)
-
-Crimes Amendment Act 2005 (2005 No 41): [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419)
-
-Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): [section 46](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333759)
-
-Civil Union Act 2004 (2004 No 102): [section 46](../2004/102-civil-union-act-2004.md#DLM323483)
-
-Human Assisted Reproductive Technology Act 2004 (2004 No 92): [section 87](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319830)
-
-Local Government Act 2002 Amendment Act 2004 (2004 No 63): [section 30](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303942)
-
-Social Security (Working for Families) Amendment Act 2004 (2004 No 51): [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
 
 [Summary Proceedings Amendment Act 2004](../2004/47-summary-proceedings-amendment-act-2004.md#DLM294363) (2004 No 47)
 
-Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
-
-Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113): [section 53](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222180)
-
-Supreme Court Act 2003 (2003 No 53): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
-
-Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 103(4)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185)
-
-Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DLM210735)
-
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
-
-Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46): [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699)
-
-Crimes Amendment Act 2003 (2003 No 39): [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436)
-
-Prostitution Reform Act 2003 (2003 No 28): [section 50(1)](../2003/28-prostitution-reform-act-2003.md#DLM198311)
-
-Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11): [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889)
-
-Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
-
-Crown Organisations (Criminal Liability) Act 2002 (2002 No 37): [sections 29–32](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108)
-
-Passports Amendment Act 2002 (2002 No 24): [section 12(1)](../2002/24-passports-amendment-act-2002.md#DLM146294)
+Crown Organisations (Criminal Liability) Act 2002 (2002 No 37): [section 29(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108)
 
 Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
 
-Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104): [section 14(1)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128668)
-
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003)
 
-Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-act-2001.md#DLM95330)
-
-[Summary Proceedings Amendment Act 2000](../2000/82-summary-proceedings-amendment-act-2000.md#DLM78365) (2000 No 82)
-
-Referenda (Postal Voting) Act 2000 (2000 No 48): [section 81](../2000/48-referenda-postal-voting-act-2000.md#DLM74677)
-
-Legal Services Act 2000 (2000 No 42): [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
-
 Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643)
-
-Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
-
-Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140): [section 77](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49614)
-
-Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
-
-Fisheries Act 1996 Amendment Act 1999 (1999 No 101): [section 87(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41012)
-
-Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
 Extradition Act 1999 (1999 No 55): [section 111](../1999/55-extradition-act-1999.md#DLM27330)
 
 Biosecurity Amendment Act 1999 (1999 No 29): [section 6](../1999/29-biosecurity-amendment-act-1999.md#DLM23933)
-
-[Summary Proceedings Amendment Act 1999](../1999/7-summary-proceedings-amendment-act-1999.md#DLM19373) (1999 No 7)
-
-Accident Insurance Act 1998 (1998 No 114): section 415(1)
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
@@ -7964,196 +7840,36 @@ Employment Services and Income Support (Integrated Administration) Act 1998 (199
 
 [Summary Proceedings Amendment Act (No 2) 1998](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427928) (1998 No 77)
 
-[Summary Proceedings Amendment Act 1998](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426856) (1998 No 61)
-
-Misuse of Drugs Amendment Act 1998 (1998 No 14): [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330)
-
-Postal Services Act 1998 (1998 No 2): [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785)
-
-Harassment Act 1997 (1997 No 92): [section 44](../1997/92-harassment-act-1997.md#DLM417798)
-
-Biosecurity Amendment Act 1997 (1997 No 89): [section 127(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417042)
-
-Compulsory Retirement Savings Scheme Referendum Act 1997 (1997 No 13): [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
-
-[Summary Proceedings Amendment Act (No 2) 1996](../1996/146-summary-proceedings-amendment-act-no-2-1996.md#DLM407200) (1996 No 146)
-
-Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
-
-Summary Proceedings Amendment Act 1996 (1996 No 66)
-
-Inspector-General of Intelligence and Security Act 1996 (1996 No 47): [section 28(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
-
-Intelligence and Security Committee Act 1996 (1996 No 46): [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
-
-Food Amendment Act 1996 (1996 No 41): [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/41-food-amendment-act-1996.md)
-
-Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
-
 Dog Control Act 1996 (1996 No 13): [section 79](../1996/13-dog-control-act-1996.md#DLM375484)
 
-Medical Practitioners Act 1995 (1995 No 95): section 143(1)
-
-Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87)
-
 [Summary Proceedings Amendment Act 1995](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371078) (1995 No 64)
-
-Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55): [section 82](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369871)
-
-Crimes Amendment Act 1995 (1995 No 49): section 10(3)
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271)
 
 Summary Proceedings Amendment Act 1994 (1994 No 161)
 
-Copyright Act 1994 (1994 No 143): [section 236(2)](../1994/143-copyright-act-1994.md#DLM347117)
-
-Antarctica (Environmental Protection) Act 1994 (1994 No 119): [section 56(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343623)
-
-Companies Amendment Act 1993 (1993 No 108): section 64
-
-Financial Reporting Act 1993 (1993 No 106): [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
-
-Companies Act 1993 (1993 No 105): [section 396](../1993/105-companies-act-1993.md#DLM323284)
-
 [Summary Proceedings Amendment Act 1993](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302276) (1993 No 47)
-
-Privacy Act 1993 (1993 No 28): [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
-
-Hospitals Amendment Act 1993 (1993 No 26): section 32
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
 
-Ship Registration Act 1992 (1992 No 89): [section 88(3)](../1992/89-ship-registration-act-1992.md#DLM276674)
-
-Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105)
-
-Trade in Endangered Species Amendment Act 1991 (1991 No 100): section 13
-
-Legal Services Act 1991 (1991 No 71): section 159(2)
-
-Summary Proceedings Amendment Act 1991 (1991 No 62)
-
 Weights and Measures Amendment Act 1991 (1991 No 9): section 21
 
-Serious Fraud Office Act 1990 (1990 No 51): [section 54](../1990/51-serious-fraud-office-act-1990.md#DLM211498)
-
 Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
-
-Children, Young Persons, and Their Families Act 1989 (1989 No 24): [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091)
-
-Summary Proceedings Amendment Act 1989 (1989 No 21)
-
-Transport Amendment Act (No 2) 1988 (1988 No 170): section 18
-
-Shipping and Seamen Amendment Act 1987 (1987 No 184): section 29(1), (2)
-
-Building Societies Amendment Act 1987 (1987 No 175): [section 41(3)](../1987/175-building-societies-amendment-act-1987.md#DLM124106)
 
 Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172)
 
 [Summary Proceedings Amendment Act 1987](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122216) (1987 No 165)
 
-Plant Variety Rights Act 1987 (1987 No 5): [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
-
-Residential Tenancies Act 1986 (1986 No 120): [section 144(3)](../1986/120-residential-tenancies-act-1986.md#DLM96427)
-
-Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
-
-Summary Proceedings Amendment Act 1986 (1986 No 73)
-
-Area Health Boards Amendment Act 1986 (1986 No 16): section 5(2)
-
 Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191)
 
 Criminal Justice Act 1985 (1985 No 120): [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
-Arms Act 1983 (1983 No 44): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
-
-Crimes Amendment Act (No 2) 1982 (1982 No 157): section 5
-
-Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131)
-
-Summary Proceedings Amendment Act 1982 (1982 No 47)
-
-Summary Offences Act 1981 (1981 No 113): [section 48(2)](../1981/113-summary-offences-act-1981.md#DLM53746)
-
-Credit Contracts Act 1981 (1981 No 27): section 48(1)(i)
-
-Transport Amendment Act 1980 (1980 No 96): sections 15–18
-
-Summary Proceedings Amendment Act 1979 (1979 No 126)
-
-District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
-Local Government Amendment Act 1979 (1979 No 59): [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
-
-Public Service Investment Society Management Act (No 2) 1979 (1979 No 9): [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md)
-
-Crimes Amendment Act 1979 (1979 No 5): section 6
-
-Securities Act 1978 (1978 No 103): section 75(3)
-
-New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50): section 7(2)
-
-Chateau Companies Act 1977 (1977 No 4): [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md)
-
-[Summary Proceedings Amendment Act 1976](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442136) (1976 No 169)
-
-Commerce Amendment Act 1976 (1976 No 67): section 23(2)
-
-Misuse of Drugs Act 1975 (1975 No 116): [section 28(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436492)
-
-Summary Proceedings Amendment Act 1975 (1975 No 105)
-
-Trustee Companies Management Act 1975 (1975 No 25): [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
-
-Cornish Companies Management Act 1974 (1974 No 27): section 22(3)
-
-Fire Services Act 1972 (1972 No 119): section 100(1)
-
-Summary Proceedings Amendment Act 1969 (1969 No 43)
-
-Criminal Justice Amendment Act 1969 (1969 No 17): section 3
-
-Mental Health Act 1969 (1969 No 16): section 129(4)
-
 Costs in Criminal Cases Act 1967 (1967 No 129): [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070)
-
-Insolvency Act 1967 (1967 No 54): [section 170(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
-
-Animals Act 1967 (1967 No 50): section 108(2)
-
-Summary Proceedings Amendment Act 1967 (1967 No 33)
-
-Alcoholism and Drug Addiction Act 1966 (1966 No 97): [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md)
 
 Customs Act 1966 (1966 No 19): section 311(1)
 
-Narcotics Act 1965 (1965 No 45): section 5(7)
-
-Building Societies Act 1965 (1965 No 22): [section 134](../1965/22-building-societies-act-1965.md#DLM372502)
-
-Burial and Cremation Act 1964 (1964 No 75): [section 56(4)](../1964/75-burial-and-cremation-act-1964.md#DLM355877)
-
-Summary Proceedings Amendment Act 1964 (1964 No 22)
-
-Sale of Liquor Act 1962 (1962 No 139): section 301(1)
-
-Transport Act 1962 (1962 No 135): [section 201(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
-
-Waimakariri - Ashley Water Supply Act 1961 (1961 No 131): [section 73(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md)
-
-Reserves and Other Lands Disposal Act 1961 (1961 No 128): [section 14(15)](../1961/128-reserves-and-other-lands-disposal-act-1961.md#DLM338443)
-
 Summary Proceedings Amendment Act 1961 (1961 No 44)
-
-Crimes Act 1961 (1961 No 43): [section 412(2)](../1961/43-crimes-act-1961.md#DLM332403)
-
-Motor-Vehicle Dealers Act 1958 (1958 No 112): section 24(2)
-
-Companies Special Investigations Act 1958 (1958 No 23): section 28(3)
-
-Summary Proceedings Act 1957(1957 No 87): [section 71(5)](#DLM311813)
