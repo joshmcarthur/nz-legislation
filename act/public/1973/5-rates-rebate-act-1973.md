@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 13 June 1973
 
@@ -48,7 +48,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
   - (ii) who is being maintained as a member of the ratepayer's family; and
   - (iii) who is financially dependent on the ratepayer or his or her spouse or partner; and
   - (iv) who is not a person in respect of whom payments were being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989; or
-- (b) a relative of the ratepayer (other than a child to whom paragraph (a) applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- (b) a relative of the ratepayer (other than a child to whom paragraph (a) applies or the spouse or partner of the ratepayer) by blood, marriage, by or through a civil union or de facto relationship, or by adoption who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable and who, at the commencement of that year, receives a social security benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **income**, in relation to any ratepayer and to any preceding tax year,—
 
@@ -58,11 +58,11 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - (d) does not include—
   - (i) any capital money received from any source:
   - (ii) any war widows' pensions or war disablement pension:
-  - (iii) any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) determines is analogous to a payment described in subparagraph (ii):
+  - (iii) any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) determines is analogous to a payment described in subparagraph (ii):
   - (iv) any money received as a grant to meet funeral expenses:
   - (v) any money paid in respect of any military decoration and received by the recipient of such decoration:
   - (vi) any family tax credit payable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
-  - (vii) any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or a veteran's pension under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or a veteran's pension under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
+  - (vii) any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or a veteran's pension under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or a veteran's pension under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -116,6 +116,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **dependant** paragraph (a)(i): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (a)(iii): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (a)(iv): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **dependant** paragraph (b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(3)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -125,9 +126,11 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **income** paragraph (c): replaced, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 2(1) **income** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income** paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **income** paragraph (d)(iii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **income** paragraph (d)(iii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **income** paragraph (d)(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income** paragraph (d)(vi): amended (with effect from 1 April 2007), on 19 December 2007, by [section 299](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172339) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) **income** paragraph (d)(vii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -526,6 +529,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 [Rates Rebate (Specified Amounts) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/107-rates-rebate-specified-amounts-order-2018.md) (LI 2018/107)
 
