@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 11 April 2011
 
@@ -1224,14 +1224,12 @@ At any time, the total amount payable to the Commissioner by an aided person in 
 
 In this section and in [sections 41B to 41J](#DLM5588338), unless the context otherwise requires,—
 
-**benefit**—
+**benefit** means a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018 other than—
 
-- (a) means a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); but
-- (b) does not include—
-  - (i) an orphan's benefit payable under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-  - (ii) an unsupported child's benefit payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iii) a child disability allowance payable under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iv) a disability allowance payable under [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+- (a) an orphan’s benefit payable under [section 43](../2018/32-social-security-act-2018.md#LMS5959) of that Act:
+- (b) an unsupported child’s benefit payable under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of that Act:
+- (c) a child disability allowance payable under [section 78](../2018/32-social-security-act-2018.md#DLM6783267) of that Act:
+- (d) a disability allowance payable under [section 85](../2018/32-social-security-act-2018.md#DLM6783280) of that Act
 
 **deduction notice** means a notice issued under [section 41B](#DLM5588338)
 
@@ -1258,6 +1256,7 @@ In this section and in [sections 41B to 41J](#DLM5588338), unless the context ot
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 2 September 2013, by [section 14](../2013/43-legal-services-amendment-act-2013.md#DLM4841668) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 41A **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -2895,12 +2894,12 @@ Every provider or former provider commits an offence and is liable on conviction
   - (ii) the performance review committee:
   - (iii) the Review Authority:
 - (r) prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act in relation to the operation of the Tribunal, such as its administration and the procedure for reviews conducted by the Tribunal:
-- (s) prescribing the types of offences that are prescribed offences for the purposes of section 9:
+- (s) prescribing the types of offences that are prescribed offences for the purposes of [section 9](#DLM3142819):
 - (t) prescribing definitions of capital, income, and disposable capital to be applied for prescribed offences:
 - (u) in relation to a prescribed offence,—
-  - (i) setting out the manner in which the Commissioner must determine whether the applicant has sufficient means for the purposes of section 9(1):
+  - (i) setting out the manner in which the Commissioner must determine whether the applicant has sufficient means for the purposes of [section 9(1)](#DLM3142819):
   - (ii) prescribing the maximum amount of legal aid that may be granted:
-  - (iii) prescribing the circumstances in which the Commissioner must, under [section 9(2)](#DLM3142819), determine or redetermine an applicant's means in accordance with section 8(3):
+  - (iii) prescribing the circumstances in which the Commissioner must, under [section 9(2)](#DLM3142819), determine or redetermine an applicant's means in accordance with [section 8(3)](#DLM3142818):
 - (v) prescribing transitional or savings provisions relating to the coming into force of this Act:
 - (w) prescribing the time frame or time frames in which claims for payment for legal aid services or specified legal services may be made, and different time frames may be prescribed for different classes, stages, or levels of complexity of services provided:
 - (x) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -3424,28 +3423,28 @@ In this schedule, unless the context otherwise requires,—
 (1) In relation to an applicant for legal aid, **income**—
 
 - (a) means the person's total gross income during the 12 months immediately before the application for legal aid, or during such other period of 12 months as the Commissioner considers appropriate in the circumstances; and
-- (b) has the meaning given to it in paragraphs (a) to (e) of the definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
-- (c) includes a benefit payable under any of [Parts 1A to 1P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but does not include—
-  - (i) an orphan's benefit payable under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (ii) an unsupported child's benefit payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iii) a child disability allowance payable under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (iv) an emergency benefit payable under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (v) an accommodation supplement payable under [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (va) a winter energy payment payable under [Part 1KA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (vi) temporary additional support payable under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (vii) a disability allowance payable under [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-- (ca) excludes a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004; and
-- (d) excludes any payment payable under a welfare programme approved by the Minister under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but
+- (b) has the meaning given to it in [clauses 3 to 7](../2018/32-social-security-act-2018.md#DLM6784817) of Schedule 3 of the Social Security Act 2018; and
+- (c) includes a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018 other than—
+  - (i) an orphan’s benefit payable under [section 43](../2018/32-social-security-act-2018.md#LMS5959) of that Act; or
+  - (ii) an unsupported child’s benefit payable under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of that Act:
+  - (iii) an emergency benefit under [section 63](../2018/32-social-security-act-2018.md#DLM6783236) of that Act; or
+  - (iv) an accommodation supplement under [section 65](../2018/32-social-security-act-2018.md#DLM6783242) of that Act; or
+  - (v) a winter energy payment under [section 72](../2018/32-social-security-act-2018.md#LMS4444) of that Act; or
+  - (vi) a child disability allowance payable under [section 78](../2018/32-social-security-act-2018.md#DLM6783267) of that Act; or
+  - (vii) a disability allowance payable under [section 85](../2018/32-social-security-act-2018.md#DLM6783280) of that Act; or
+  - (viii) temporary additional support under [section 96](../2018/32-social-security-act-2018.md#DLM6783290) of that Act; and
+- (ca) excludes a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (as that section is saved by [clause 19](../2018/32-social-security-act-2018.md#DLM6784319) of Schedule 1 of the Social Security Act 2018); and
+- (d) excludes any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act; but
 - (e) includes any tax credit or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or Part 11A of the Income Tax Act 1976.
 
 (2) Subclause (1) is subject to [clauses 4](#DLM3143031) and [5](#DLM3143032).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 2(1)(c): amended, on 15 July 2013, by [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 1 clause 2(1)(c)(va): inserted, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Schedule 1 clause 2(1)(c)(vi): replaced, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Schedule 1 clause 2(1)(ca): inserted, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 1 clause 2(1)(b): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Schedule 1 clause 2(1)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Schedule 1 clause 2(1)(ca): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Schedule 1 clause 2(1)(d): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -4018,7 +4017,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 11](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374377)
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450)
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
@@ -4035,8 +4034,6 @@ Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 
 [Legal Services Amendment Act (No 2) 2013](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617303) (2013 No 81)
 
 [Legal Services Amendment Act 2013](../2013/43-legal-services-amendment-act-2013.md#DLM3935402) (2013 No 43)
-
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](81-criminal-procedure-act-2011.md#DLM3360714)
 
