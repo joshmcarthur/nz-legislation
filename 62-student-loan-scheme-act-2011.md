@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 29 August 2011
 
@@ -109,7 +109,7 @@ where—
 - (a) means, for the purposes of [section 25(1)(b)](#DLM3180088), an entity that is listed as a charity at the relevant time; and
 - (b) includes that entity’s international, national, and regional branches, offices, sections, organisations, affiliates, members, associations, and programmes at that relevant time
 
-**chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -145,7 +145,7 @@ where—
 
 **late payment interest** means interest that a borrower is liable to pay under [section 139(1)](#DLM3885565)
 
-**lender** means the Crown acting by and through the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**lender** means the Crown acting by and through the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **list** means, in relation to an entity, to include the entity as a charity in the list kept under [section 27A](#DLM6846868)
 
@@ -309,6 +309,7 @@ where—
 - Section 4(1) **annual total deduction**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **borrower deduction**: replaced (with effect on 1 April 2012), on 8 March 2014, by [section 4](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534917) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
 - Section 4(1) **charity**: replaced, on 14 May 2016, by [section 4(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) **chief executive**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 4(1) **consolidated loan balance** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **consolidated loan balance** paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **declaration of adjusted net income**: repealed, on 14 May 2016, by [section 4(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -317,6 +318,7 @@ where—
 - Section 4(1) **interim payment**: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **late filing penalty**: repealed, on 14 May 2016, by [section 4(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **late notification penalty**: inserted, on 14 May 2016, by [section 4(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) **lender**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 4(1) **list**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **loan balance** paragraph (a)(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **main income equalisation account**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -1250,7 +1252,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 **equivalent gross amount** means the sum of—
 
 - (a) the amount of an income-tested benefit; and
-- (b) any amount that was paid to the Commissioner in accordance with [section 83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 for income tax payable on that income-tested benefit
+- (b) any amount that was paid to the Commissioner in accordance with [sections 349](../2018/32-social-security-act-2018.md#DLM6783836), [350](../2018/32-social-security-act-2018.md#DLM6783843), [351](../2018/32-social-security-act-2018.md#DLM6783844), and [352](../2018/32-social-security-act-2018.md#DLM6783845) of the Social Security Act 2018 for income tax payable on that income-tested benefit
 
 **income-tested benefit** means an income-tested benefit as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
@@ -1259,6 +1261,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 <details><summary>Amendment history</summary>
 
 - Section 40(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 15](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337308) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 40(4) **equivalent gross amount** paragraph (b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -4759,7 +4762,7 @@ A loan contract entered into by a borrower (whether before or after the commence
 - (d) the Secretary of Education, or an officer of the Ministry of Education who is authorised by the Secretary of Education to disclose and receive information under this section; or
 - (e) the loan manager, or an employee of the loan manager who is authorised by the chief executive to disclose and receive information under this section
 
-**specified department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+**specified department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 1992 No 141 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
@@ -4769,6 +4772,7 @@ A loan contract entered into by a borrower (whether before or after the commence
 - Section 207(2): repealed, on 31 August 2017, by [section 379(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030642) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
 - Section 207(3): repealed, on 31 August 2017, by [section 379(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030642) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
 - Section 207(4): amended, on 31 August 2017, by [section 379(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030642) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2007 No 14).
+- Section 207(5) **specified department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -6648,6 +6652,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 391–395](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175850)
 
