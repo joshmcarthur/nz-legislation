@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Minimum Wage Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 26 November 2018
 
 **Assent:** 16 December 1983
 
@@ -129,8 +129,8 @@ This Act shall bind the Crown.
 
 (5) For the purposes of subsection (1)(c)(i), a worker is to be treated as having been continuously paid a specified social security benefit—
 
-- (a) whether or not the benefit has been reduced due to any sanction imposed under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or for any other reason:
-- (b) during any period when the benefit was suspended under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for any reason.
+- (a) whether or not the benefit has been reduced due to any sanction imposed under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or for any other reason:
+- (b) during any period when the benefit was suspended under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) for any reason.
 
 (6) In this section,—
 
@@ -143,7 +143,7 @@ This Act shall bind the Crown.
 
 **continuously paid 1 or more specified social security benefits**, in relation to a worker to whom an Order in Council made under subsection (1)(c)(i) applies, includes any time spent by the worker on 1 or more specified social security benefits before the worker reached the age defined in the order
 
-**specified social security benefit** means any of the following benefits paid or payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+**specified social security benefit** means any of the following benefits paid or payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
 
 - (a) domestic purposes benefit:
 - (b) emergency benefit:
@@ -161,6 +161,9 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 1 May 2013, by [section 4](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752315) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Section 4A(5)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 4A(5)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 4A(6) **specified social security benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 4A(6) **specified social security benefit** paragraph (da): inserted, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 4A(6) **specified social security benefit** paragraph (ea): inserted, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 4A(6) **specified social security benefit** paragraph (eb): inserted, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -510,13 +513,19 @@ The amendments made by the 2016 Act do not apply to conduct that occurred before
 
 see section 2
 
+<a id="LMS142254"></a>
+
 #### 1 Title
 
 This Act is the [Minimum Wage Amendment Act 2007](../2007/12-minimum-wage-amendment-act-2007.md#DLM406421).
 
+<a id="LMS142255"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS142256"></a>
 
 #### 6 Transitional provision for under-rate workers' permits
 
@@ -528,19 +537,29 @@ An under-rate worker's permit granted under the principal Act and in force immed
 
 see section 2
 
+<a id="LMS142257"></a>
+
 #### 1 Title
 
 This Act is the [Minimum Wage (Starting-out Wage) Amendment Act 2013](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752301).
+
+<a id="LMS142258"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 May 2013.
 
+<a id="LMS142260"></a>
+
 #### 3 Principal Act
 
 This Act amends the Minimum Wage Act 1983 (the **principal Act**).
 
+<a id="LMS142263"></a>
+
 ## Part 2 Miscellaneous provisions
+
+<a id="LMS142262"></a>
 
 #### 7 Transitional and savings provision relating to minimum new entrant rate
 
@@ -573,6 +592,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 [Minimum Wage Amendment Act 2016](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773429) (2016 No 11)
 
