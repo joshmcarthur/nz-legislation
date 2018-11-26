@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2018-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 26 August 2013
 
@@ -642,7 +642,13 @@ In any application for judicial review of an inquiry under this Act, the inquiry
 (2) The [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) continues to apply to—
 
 - (a) any commission of inquiry or Royal commission appointed under that Act that has not completed its functions and obligations before the commencement of this Act; and
-- (b) any entity that is or may be established under an enactment enacted before the commencement of this Act, including those listed in Schedule 1, and that derives powers from the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+- (b) any entity that is or may be established under an enactment that is, or that (with or without modification) corresponds to or replaces, an enactment enacted before the commencement of this Act, including those listed in [Schedule 1](#DLM1566191), and that derives powers from the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130).
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM1566190"></a>
 
@@ -703,7 +709,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Sale of Liquor Act 1989 | [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) |
 | Secondhand Dealers and Pawnbrokers Act 2004 | [s 27](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305193) |
 | Shipping Act 1987 | [s 5](../1987/183-shipping-act-1987.md#DLM125326) |
-| Social Security Act 1964 | [s 12M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| Social Security Act 2018 | Schedule 8, [clause 12](../2018/32-social-security-act-2018.md#DLM6784961) |
 | Soil Conservation and Rivers Control Act 1941 | [s 33A](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231045) |
 | Soil Conservation and Rivers Control Amendment Act 1946 | [s 9](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240839) |
 | Taupiri Drainage and River District Act 1929 | [ss 3](../1929/23-taupiri-drainage-and-river-district-act-1929.md#DLM207688), [11](../1929/23-taupiri-drainage-and-river-district-act-1929.md#DLM207698) |
@@ -716,6 +722,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 1: amended, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 1: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
@@ -853,6 +860,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 State Sector and Crown Entities Reform Act 2018 (2018 No 31): [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223)
 
