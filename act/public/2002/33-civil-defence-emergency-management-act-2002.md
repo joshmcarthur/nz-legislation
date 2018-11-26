@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2018-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 17 October 2002
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Civil Defence and Emergency Management.
+This Act is administered by the National Emergency Management Agency.
 
 <a id="DLM149792"></a>
 
@@ -2681,7 +2681,7 @@ A person who commits an offence against this Act is liable on conviction,—
 
 (7) A payment of compensation by the Crown under this section must be made out of public money appropriated by Parliament for the purpose.
 
-(8) Despite anything to the contrary in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), nothing in this section may be construed as to in any way limit or affect the entitlement of any person to any benefit under that Act.
+(8) Despite anything to the contrary in the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), nothing in this section may be construed as to in any way limit or affect the entitlement of any person to any benefit under that Act.
 
 1983 No 46 s 75
 
@@ -2692,6 +2692,7 @@ A person who commits an offence against this Act is liable on conviction,—
 - Section 108(5)(a): amended, at 9.59 pm on 29 November 2016, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 108(5)(b)(iii): amended, at 9.59 pm on 29 November 2016, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 108(5)(b)(iv): amended, at 9.59 pm on 29 November 2016, by [section 35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 108(8): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -3133,7 +3134,7 @@ An entity that provides a waste water or sewerage network or that disposes of se
 
 #### 5
 
-An entity that provides a telecommunications network (within the meaning of the Telecommunications Act 1987).
+An entity that provides a telecommunications network (within the meaning of the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)).
 
 <a id="DLM151458"></a>
 
@@ -3306,6 +3307,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 [Civil Defence Emergency Management Amendment Act 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/33-civil-defence-emergency-management-amendment-act-2017.md) (2017 No 33)
 
