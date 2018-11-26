@@ -9,11 +9,21 @@ assent: "2000-11-22"
 
 # Social Welfare (Transitional Provisions) Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/88/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/88/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 22 November 2000
 
-This Act is administered in the Department of Social Welfare.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Welfare (Transitional Provisions) Amendment Act 2000: repealed, on 26 November 2018, pursuant to [section 456(1)](../2018/32-social-security-act-2018.md#DLM6784034) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -204,7 +214,7 @@ The principal Act is amended by inserting, after section [19](https://github.com
 
 <a id="DLM79086"></a>
 
-#### 7 Amendments to Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+#### 7 Amendments to Schedule 3 of Privacy Act 1993
 
 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended—
 
@@ -293,16 +303,16 @@ The [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM
 >   - (iii) detecting tax fraud or tax evasion:
 > - (b) may not supply that information to any other country without the prior written consent of the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 and subject to such conditions as that chief executive sets.
 
-**Legislative history**
+**Eprint notes**
 
-8 May 2000 Introduction (Bill 21-1)
+### 1 General
 
-30 May 2000 First reading and referral to Social Services Committee
+This is an eprint of the Social Welfare (Transitional Provisions) Amendment Act 2000 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-9 November 2000 Second reading
+### 2 About this eprint
 
-14 November 2000 Committee of the whole House
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-15 November 2000 Third reading
+### 3 Amendments incorporated in this eprint
 
-22 November 2000 Royal assent
+Social Security Act 2018 (2018 No 32): [section 456(1)](../2018/32-social-security-act-2018.md#DLM6784034)
