@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 20 December 1994
 
@@ -3684,7 +3684,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (1B) When a special tax code is issued for an employee under subsection (1), the Commissioner must—
 
-- (a) notify the department that is for the time being responsible for administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **responsible department**) under [section 24IB](#DLM6866692), if the employee asks under subsection (1AB)(a) for the special tax code to apply to their New Zealand superannuation income or veteran’s pension income; or
+- (a) notify the department that is for the time being responsible for administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (the **responsible department**) under [section 24IB](#DLM6866692), if the employee asks under subsection (1AB)(a) for the special tax code to apply to their New Zealand superannuation income or veteran’s pension income; or
 - (b) give the employee a special tax code certificate that includes the information required under [section 24F(2) and (3)](#DLM1253917), if the employee asks under subsection (1AB)(b) for the special tax code to apply to their other employment income from 1 or more employers.
 
 (2) The special tax code may—
@@ -3724,6 +3724,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 - Section 24F(1): amended, on 2 June 2016, by [section 89(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(1): amended, on 2 June 2016, by [section 89(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(1B): inserted, on 2 June 2016, by [section 89(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1B)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 24F(1B)(a): amended, on 31 August 2017, by [section 304](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24F(2)(a): amended, on 2 June 2016, by [section 89(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(3): amended, on 2 June 2016, by [section 89(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -3824,7 +3825,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 - (a) an employee asks under [section 24F(1AB)(a)](#DLM1253917) for a special tax code to apply to their New Zealand Superannuation income or veteran’s pension income; and
 - (b) the Commissioner issues a special tax code for the employee under [section 24F(1)](#DLM1253917).
 
-(2) The Commissioner must provide as soon as practicable a special tax code notification that includes the information required under [section 24F(2) and (3)](#DLM1253917) to an officer, employee, or agent of the department that is for the time being responsible for administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **responsible department**) whom the chief executive of the department authorises to receive the information.
+(2) The Commissioner must provide as soon as practicable a special tax code notification that includes the information required under [section 24F(2) and (3)](#DLM1253917) to an officer, employee, or agent of the department that is for the time being responsible for administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (the **responsible department**) whom the chief executive of the department authorises to receive the information.
 
 (3) Subject to [section 24F(4)](#DLM1253917), the responsible department must apply the special tax code notification in relation to a PAYE income payment of New Zealand superannuation income or veteran’s pension (a **payment**) made to the employee after the date the notification is provided to the responsible department.
 
@@ -3833,6 +3834,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 <details><summary>Amendment history</summary>
 
 - Section 24IB: inserted, on 2 June 2016, by [section 92](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516139) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24IB(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 24IB(2): amended, on 31 August 2017, by [section 305](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -8766,7 +8768,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 (3) The period—
 
 - (a) starts on the day following the day that the chief executive says is the last day that the person is entitled to—
-  - (i) an income-tested benefit, an orphan’s benefit, or an unsupported child’s benefit paid or payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (i) an income-tested benefit, an orphan’s benefit, or an unsupported child’s benefit paid or payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
   - (ii) a WFF tax credit paid under [section 80KN](#DLM1258192); and
 - (b) ends on the earlier of—
   - (i) the day before the first day stated in a notice of entitlement that is provided later:
@@ -8792,6 +8794,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 - Section 80KK(2): amended, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(2)(a): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(2)(b): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(3)(a)(i): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 80KK(3)(a)(ii): amended, on 1 April 2008, by [section 212(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(4): amended, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(4)(a): inserted, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -9735,43 +9738,47 @@ Despite any other enactment in the Inland Revenue Acts, the Commissioner may sup
 
 #### 85B Disclosure of information for purposes of mutual assistance provision contained in social security agreement
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement.
+(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement.
 
-(2) For the purpose of this section, any authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time supply to the Commissioner any personal information supplied to that department by the Government of that country.
+(2) For the purpose of this section, any authorised officer of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) may from time to time supply to the Commissioner any personal information supplied to that department by the Government of that country.
 
 (3) Where, in relation to any person, personal information is supplied in accordance with subsection (2) to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the person.
 
 (4) For the purpose of this section, where the Commissioner has information relating to the person, the Commissioner may supply to an authorised officer—
 
-- (a) any of the following information held by the Commissioner if that information is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
+- (a) any of the following information held by the Commissioner if that information is of a type specified in the agreement made under regulations made under [section 450](../2018/32-social-security-act-2018.md#DLM6784023) of the Social Security Act 2018:
   - (i) the street address of the person; and
   - (ii) the name and street address of the last known employer of the person; and
   - (iii) where the result of a comparison carried out under subsection (3) indicates that the person is receiving, or has, during the previous tax year, received, any income from any source, the details of that income; and
   - (iv) where the Commissioner knows the names and dates of birth of any dependent children of the person, those names and dates; and
 - (b) any other information held by the Commissioner that is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
-(5) Where the Commissioner has supplied information under subsection (4) to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
+(5) Where the Commissioner has supplied information under subsection (4) to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
 
 (6) The provisions of this section apply despite any other provision of this Act.
 
 (7) In this section, unless the context otherwise requires,—
 
-**authorised officer** means any officer, employee, or agent of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) who is authorised by the chief executive of that department to supply information or receive information from the Commissioner under this section
+**authorised officer** means any officer, employee, or agent of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) who is authorised by the chief executive of that department to supply information or receive information from the Commissioner under this section
 
 **personal information** means information that identifies an individual, which may include the individual's tax file number
 
-**social security agreement** means an agreement or Convention or alteration to an agreement or Convention—
+**social security agreement** means an agreement (for example, a Convention), or an alteration to an agreement,—
 
-- (a) in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990; and
-- (b) that contains a mutual assistance provision of a kind referred to in [section 19A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of that Act.
+- (a) in respect of which an Order in Council has been made under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) (orders adopting reciprocity agreements) of the Social Security Act 2018; and
+- (b) that contains a mutual assistance provision for the Governments of New Zealand and the other country to supply each other with information for social security purposes.
 
 <details><summary>Amendment history</summary>
 
 - Section 85B: inserted, on 23 November 2000, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 85B(4)(a): amended, on 5 December 2013, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 85B(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 85B(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 85B(4)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 85B(4)(a)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 85B(4)(b): amended, on 5 December 2013, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 85B(7) **social security agreement** paragraph (a): amended, on 5 December 2013, by [section 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 85B(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 85B(7) **authorised officer**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 85B(7) **social security agreement**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -9785,11 +9792,12 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
   - (i) the purposes set out in subsections (3) and (4) of that section:
   - (ii) making an assessment of the amount of tax due by any person:
   - (iii) detecting tax fraud or tax evasion:
-- (b) may not supply that information to any other country without the prior notified consent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and subject to such conditions as that chief executive sets.
+- (b) may not supply that information to any other country without the prior notified consent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) and subject to such conditions as that chief executive sets.
 
 <details><summary>Amendment history</summary>
 
 - Section 85C: inserted, on 23 November 2000, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 85C(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 85C(b): amended, on 2 June 2016, by [section 125](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516174) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -23940,6 +23948,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): [Part 2](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506026)
 
