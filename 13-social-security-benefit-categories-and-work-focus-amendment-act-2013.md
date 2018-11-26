@@ -9,11 +9,25 @@ assent: "2013-04-16"
 
 # Social Security (Benefit Categories and Work Focus) Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/13/en/2013-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/13/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 16 April 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Benefit Categories and Work Focus) Amendment Act 2013: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3447,13 +3461,13 @@ In subsection (2A)(a), replace “Part 1” with “Parts 1A to 1P”.
 
 <a id="DLM4750382"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **financially independent**, paragraph (c), replace “Part 1” with “any of Parts 1A to 1P”.
 
 <a id="DLM4750384"></a>
 
-#### [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) (2011 No 4)
+#### Legal Services Act 2011 (2011 No 4)
 
 In [Schedule 1](../2011/4-legal-services-act-2011.md#DLM3143019), clause 2(1)(c), replace “Part 1” with “any of Parts 1A to 1P”.
 
@@ -3469,7 +3483,7 @@ In [Schedule 1](../2011/4-legal-services-act-2011.md#DLM3143019), clause 2(1)(c)
 
 <a id="DLM4542506"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 In [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157), definition of **social security benefit**, paragraph (a), replace “a domestic purposes benefit granted under section 27B” with “sole parent support granted under section 20D”.
 
@@ -3477,7 +3491,7 @@ In [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157), definition o
 
 <a id="DLM4542509"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **income-tested benefit**, paragraph (a), replace “domestic purposes benefit” with “sole parent support”.
 
@@ -3485,7 +3499,7 @@ In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of *
 
 <a id="DLM5106005"></a>
 
-#### [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) (1983 No 115)
+#### Minimum Wage Act 1983 (1983 No 115)
 
 In section 4A(6) (as replaced on 1 May 2013 by [section 4](8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752315) of the Minimum Wage (Starting-out Wage) Amendment Act 2013), definition of **specified social security benefit**, insert in its appropriate alphabetical order:
 
@@ -3495,7 +3509,7 @@ In section 4A(6) (as replaced on 1 May 2013 by [section 4](8-minimum-wage-starti
 
 <a id="DLM4750385"></a>
 
-#### [Rates Rebate Act 1973](../1973/5-rates-rebate-act-1973.md#DLM409295) (1973 No 5)
+#### Rates Rebate Act 1973 (1973 No 5)
 
 In [section 2(1)](../1973/5-rates-rebate-act-1973.md#DLM409601), definition of **income**, paragraph (d)(vii), delete “a widow's,”.
 
@@ -3507,7 +3521,7 @@ In [section 2(1)](../1973/5-rates-rebate-act-1973.md#DLM409601), definition of *
 
 <a id="DLM4542512"></a>
 
-#### [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) (SR 1993/169)
+#### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
 Replace [regulation 8(1)(a)(i) and (ii)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710) with:
 
@@ -3519,7 +3533,7 @@ In [regulation 8(1)(a)(vi)](../../../secondary-legislation/pco-drafted/1993/169-
 
 <a id="DLM4542513"></a>
 
-#### [Social Security (Debt Recovery Suspension) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) (SR 2007/86)
+#### Social Security (Debt Recovery Suspension) Regulations 2007 (SR 2007/86)
 
 In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md), definition of **working-age benefit**, paragraph (c), replace “a domestic purposes benefit” with “sole parent support”.
 
@@ -3527,7 +3541,7 @@ In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM4542516"></a>
 
-#### [Social Security (Exemptions under Section 105) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) (SR 1998/270)
+#### Social Security (Exemptions under Section 105) Regulations 1998 (SR 1998/270)
 
 In the heading to [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md), replace “**domestic purposes**” with “**sole parent support**”.
 
@@ -3535,7 +3549,7 @@ In [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM4542517"></a>
 
-#### [Social Security (Period of Income Assessment) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) (SR 1996/128)
+#### Social Security (Period of Income Assessment) Regulations 1996 (SR 1996/128)
 
 In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md), clause 1, delete “Widow's benefit”.
 
@@ -3549,7 +3563,7 @@ In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM4542518"></a>
 
-#### [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (SR 2005/334)
+#### Social Security (Temporary Additional Support) Regulations 2005 (SR 2005/334)
 
 In [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), definition of **specified benefits**, revoke paragraph (c).
 
@@ -3557,7 +3571,7 @@ In [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM4542521"></a>
 
-#### [Social Welfare (Reciprocity with Canada) Order 1996](../../../secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md#DLM215284) (SR 1996/178)
+#### Social Welfare (Reciprocity with Canada) Order 1996 (SR 1996/178)
 
 After [clause 3(2)](../../../secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md#DLM215293), insert:
 
@@ -3568,7 +3582,7 @@ After [clause 3(2)](../../../secondary-legislation/pco-drafted/1996/178-social-w
 
 <a id="DLM4542522"></a>
 
-#### [Social Welfare (Reciprocity with Denmark) Order 1997](../../../secondary-legislation/pco-drafted/1997/135-social-welfare-reciprocity-with-denmark-order-1997.md#DLM235362) (SR 1997/135)
+#### Social Welfare (Reciprocity with Denmark) Order 1997 (SR 1997/135)
 
 After [clause 3(2)](../../../secondary-legislation/pco-drafted/1997/135-social-welfare-reciprocity-with-denmark-order-1997.md#DLM235369), insert:
 
@@ -3579,7 +3593,7 @@ After [clause 3(2)](../../../secondary-legislation/pco-drafted/1997/135-social-w
 
 <a id="DLM4542523"></a>
 
-#### [Social Welfare (Reciprocity with Ireland) Order 1993](../../../secondary-legislation/pco-drafted/1993/251-social-welfare-reciprocity-with-ireland-order-1993.md#DLM180609) (SR 1993/251)
+#### Social Welfare (Reciprocity with Ireland) Order 1993 (SR 1993/251)
 
 After [clause 2(2)](../../../secondary-legislation/pco-drafted/1993/251-social-welfare-reciprocity-with-ireland-order-1993.md#DLM180614), insert:
 
@@ -3590,7 +3604,7 @@ After [clause 2(2)](../../../secondary-legislation/pco-drafted/1993/251-social-w
 
 <a id="DLM4542524"></a>
 
-#### [Social Welfare (Reciprocity with Jersey and Guernsey) Order 1995](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-reciprocity-with-jersey-and-guernsey-order-1995.md#DLM199157) (SR 1995/44)
+#### Social Welfare (Reciprocity with Jersey and Guernsey) Order 1995 (SR 1995/44)
 
 After [clause 2(2)](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-reciprocity-with-jersey-and-guernsey-order-1995.md#DLM199162), insert:
 
@@ -3601,7 +3615,7 @@ After [clause 2(2)](../../../secondary-legislation/pco-drafted/1995/44-social-we
 
 <a id="DLM4542525"></a>
 
-#### [Social Welfare (Reciprocity with the Hellenic Republic) Order 1993](../../../secondary-legislation/pco-drafted/1993/347-social-welfare-reciprocity-with-the-hellenic-republic-order-1993.md#DLM183251) (SR 1993/347)
+#### Social Welfare (Reciprocity with the Hellenic Republic) Order 1993 (SR 1993/347)
 
 After [clause 2(2)](../../../secondary-legislation/pco-drafted/1993/347-social-welfare-reciprocity-with-the-hellenic-republic-order-1993.md#DLM183256), insert:
 
@@ -3612,7 +3626,7 @@ After [clause 2(2)](../../../secondary-legislation/pco-drafted/1993/347-social-w
 
 <a id="DLM4542526"></a>
 
-#### [Social Welfare (Reciprocity with the Netherlands) Order 2003](../../../secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md#DLM204683) (SR 2003/216)
+#### Social Welfare (Reciprocity with the Netherlands) Order 2003 (SR 2003/216)
 
 After [clause 3(4)](../../../secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md#DLM205463), insert:
 
@@ -3623,7 +3637,7 @@ After [clause 3(4)](../../../secondary-legislation/pco-drafted/2003/216-social-w
 
 <a id="DLM4593800"></a>
 
-#### [Social Welfare (Reciprocity with the United Kingdom) Order 1990](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137728) (SR 1990/85)
+#### Social Welfare (Reciprocity with the United Kingdom) Order 1990 (SR 1990/85)
 
 After [clause 2(2)](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137733), insert:
 
@@ -3634,7 +3648,7 @@ After [clause 2(2)](../../../secondary-legislation/pco-drafted/1990/85-social-we
 
 <a id="DLM4542527"></a>
 
-#### [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
+#### Student Allowances Regulations 1998 (SR 1998/277)
 
 In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **supported child**, paragraph (c)(ii), replace “a domestic purposes benefit” with “sole parent support”.
 
@@ -3656,7 +3670,7 @@ In [regulation 13(1)](../../../secondary-legislation/pco-drafted/1998/277-studen
 
 <a id="DLM4750390"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 In [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541), clause 42(3)(a)(ii), replace “of invalid's benefit” with “and without dependent children of supported living payment”.
 
@@ -3664,7 +3678,7 @@ In [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act
 
 <a id="DLM4750391"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 In [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157), definition of **social security benefit**, paragraph (c)(ii), replace “an invalid's benefit granted under section 40” with “a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness”.
 
@@ -3686,13 +3700,13 @@ In [section 30(5)](../1991/142-child-support-act-1991.md#DLM253914), definition 
 
 <a id="DLM4750399"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **income-tested benefit**, paragraph (d), replace “invalids' benefit” with “supported living payment”.
 
 <a id="DLM5106007"></a>
 
-#### [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) (1983 No 115)
+#### Minimum Wage Act 1983 (1983 No 115)
 
 In section 4A(6) (as replaced on 1 May 2013 by [section 4](8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752315) of the Minimum Wage (Starting-out Wage) Amendment Act 2013), definition of **specified social security benefit**, insert in its appropriate alphabetical order:
 
@@ -3702,13 +3716,13 @@ In section 4A(6) (as replaced on 1 May 2013 by [section 4](8-minimum-wage-starti
 
 <a id="DLM4750401"></a>
 
-#### [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) (2001 No 84)
+#### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
 In [section 17(2)(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223), replace “an invalid's benefit” with “a supported living payment”.
 
 <a id="DLM4750402"></a>
 
-#### [Rates Rebate Act 1973](../1973/5-rates-rebate-act-1973.md#DLM409295) (1973 No 5)
+#### Rates Rebate Act 1973 (1973 No 5)
 
 In [section 2(1)](../1973/5-rates-rebate-act-1973.md#DLM409601), definition of **income**, paragraph (d)(vii), replace “invalid's,” with “any supported living payment,”.
 
@@ -3718,7 +3732,7 @@ In [section 2(1)](../1973/5-rates-rebate-act-1973.md#DLM409601), definition of *
 
 <a id="DLM4750405"></a>
 
-#### [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) (SR 1993/169)
+#### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
 Replace [regulation 8(1)(a)(iii)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710) with:
 
@@ -3728,13 +3742,13 @@ Replace [regulation 8(1)(a)(iii)](../../../secondary-legislation/pco-drafted/199
 
 <a id="DLM4750406"></a>
 
-#### [Social Security (Debt Recovery Suspension) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) (SR 2007/86)
+#### Social Security (Debt Recovery Suspension) Regulations 2007 (SR 2007/86)
 
 In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md), definition of **working-age benefit**, paragraph (f), replace “an invalid's benefit” with “a supported living payment”.
 
 <a id="DLM4750408"></a>
 
-#### [Social Security (Exemptions under Section 105) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) (SR 1998/270)
+#### Social Security (Exemptions under Section 105) Regulations 1998 (SR 1998/270)
 
 In [regulation 5(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md), replace “an invalid's benefit under” with “a supported living payment on the ground of sickness, injury, disability, or total blindness under section 40B of”.
 
@@ -3742,7 +3756,7 @@ In [regulation 6(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM4750409"></a>
 
-#### [Social Security (Invalid's Benefit) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/241-social-security-invalids-benefit-regulations-1998.md) (SR 1998/241)
+#### Social Security (Invalid's Benefit) Regulations 1998 (SR 1998/241)
 
 In [regulation 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/241-social-security-invalids-benefit-regulations-1998.md), replace “Invalid's” with “Supported Living Payments”.
 
@@ -3758,19 +3772,19 @@ In [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM4750410"></a>
 
-#### [Social Security (Period of Income Assessment) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) (SR 1996/128)
+#### Social Security (Period of Income Assessment) Regulations 1996 (SR 1996/128)
 
 In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md), clause 1, replace “Invalid's benefit” with “Supported living payment”.
 
 <a id="DLM4750411"></a>
 
-#### [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (SR 2005/334)
+#### Social Security (Temporary Additional Support) Regulations 2005 (SR 2005/334)
 
 In [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), definition of **specified benefits**, paragraph (e), replace “an invalid's benefit” with “a supported living payment”.
 
 <a id="DLM4750413"></a>
 
-#### [Social Welfare (Reciprocity with Australia) Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) (SR 2002/119)
+#### Social Welfare (Reciprocity with Australia) Order 2002 (SR 2002/119)
 
 In [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md), insert as subclause (2):
 
@@ -3781,7 +3795,7 @@ In [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondar
 
 <a id="DLM4593801"></a>
 
-#### [Social Welfare (Reciprocity with Canada) Order 1996](../../../secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md#DLM215284) (SR 1996/178)
+#### Social Welfare (Reciprocity with Canada) Order 1996 (SR 1996/178)
 
 In [clause 3](../../../secondary-legislation/pco-drafted/1996/178-social-welfare-reciprocity-with-canada-order-1996.md#DLM215293), insert in its appropriate numerical order:
 
@@ -3792,7 +3806,7 @@ In [clause 3](../../../secondary-legislation/pco-drafted/1996/178-social-welfare
 
 <a id="DLM4750414"></a>
 
-#### [Social Welfare (Reciprocity with Denmark) Order 1997](../../../secondary-legislation/pco-drafted/1997/135-social-welfare-reciprocity-with-denmark-order-1997.md#DLM235362) (SR 1997/135)
+#### Social Welfare (Reciprocity with Denmark) Order 1997 (SR 1997/135)
 
 In [clause 3](../../../secondary-legislation/pco-drafted/1997/135-social-welfare-reciprocity-with-denmark-order-1997.md#DLM235369), insert in its appropriate numerical order:
 
@@ -3803,7 +3817,7 @@ In [clause 3](../../../secondary-legislation/pco-drafted/1997/135-social-welfare
 
 <a id="DLM4593802"></a>
 
-#### [Social Welfare (Reciprocity with the Hellenic Republic) Order 1993](../../../secondary-legislation/pco-drafted/1993/347-social-welfare-reciprocity-with-the-hellenic-republic-order-1993.md#DLM183251) (SR 1993/347)
+#### Social Welfare (Reciprocity with the Hellenic Republic) Order 1993 (SR 1993/347)
 
 In [clause 2](../../../secondary-legislation/pco-drafted/1993/347-social-welfare-reciprocity-with-the-hellenic-republic-order-1993.md#DLM183256), insert in its appropriate numerical order:
 
@@ -3814,7 +3828,7 @@ In [clause 2](../../../secondary-legislation/pco-drafted/1993/347-social-welfare
 
 <a id="DLM4750415"></a>
 
-#### [Social Welfare (Reciprocity with Ireland) Order 1993](../../../secondary-legislation/pco-drafted/1993/251-social-welfare-reciprocity-with-ireland-order-1993.md#DLM180609) (SR 1993/251)
+#### Social Welfare (Reciprocity with Ireland) Order 1993 (SR 1993/251)
 
 In [clause 2](../../../secondary-legislation/pco-drafted/1993/251-social-welfare-reciprocity-with-ireland-order-1993.md#DLM180614), insert in its appropriate numerical order:
 
@@ -3825,7 +3839,7 @@ In [clause 2](../../../secondary-legislation/pco-drafted/1993/251-social-welfare
 
 <a id="DLM4750416"></a>
 
-#### [Social Welfare (Reciprocity with Jersey and Guernsey) Order 1995](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-reciprocity-with-jersey-and-guernsey-order-1995.md#DLM199157) (SR 1995/44)
+#### Social Welfare (Reciprocity with Jersey and Guernsey) Order 1995 (SR 1995/44)
 
 In [clause 2](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-reciprocity-with-jersey-and-guernsey-order-1995.md#DLM199162), insert in its appropriate numerical order:
 
@@ -3836,7 +3850,7 @@ In [clause 2](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-
 
 <a id="DLM4750417"></a>
 
-#### [Social Welfare (Reciprocity with the Netherlands) Order 2003](../../../secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md#DLM204683) (SR 2003/216)
+#### Social Welfare (Reciprocity with the Netherlands) Order 2003 (SR 2003/216)
 
 In [clause 3](../../../secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md#DLM204689), insert in its appropriate numerical order:
 
@@ -3847,7 +3861,7 @@ In [clause 3](../../../secondary-legislation/pco-drafted/2003/216-social-welfare
 
 <a id="DLM4544501"></a>
 
-#### [Social Welfare (Reciprocity with the United Kingdom) Order 1990](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137728) (SR 1990/85)
+#### Social Welfare (Reciprocity with the United Kingdom) Order 1990 (SR 1990/85)
 
 In [clause 2](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137733), insert in its appropriate numerical order:
 
@@ -3858,7 +3872,7 @@ In [clause 2](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-
 
 <a id="DLM4750418"></a>
 
-#### [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
+#### Student Allowances Regulations 1998 (SR 1998/277)
 
 In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **supported child**, paragraph (c)(ii), replace “an invalid's benefit,” with “or a supported living payment”.
 
@@ -3866,7 +3880,7 @@ In [regulation 13(1)(e)](../../../secondary-legislation/pco-drafted/1998/277-stu
 
 <a id="DLM4750420"></a>
 
-#### [Taxation (Abated Interim Payments of subparts MA to MF and MZ Credit) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/52-taxation-abated-interim-payments-of-part-kd-credit-regulations-2002.md#DLM114753) (SR 2002/52)
+#### Taxation (Abated Interim Payments of subparts MA to MF and MZ Credit) Regulations 2002 (SR 2002/52)
 
 In [regulation 3(1)(a)](../../../secondary-legislation/pco-drafted/2002/52-taxation-abated-interim-payments-of-part-kd-credit-regulations-2002.md#DLM114760), replace “an invalids' benefit” with “a supported living payment on the ground of sickness, injury, disability, or total blindness”.
 
@@ -3884,13 +3898,13 @@ In [regulation 3(1)(b)](../../../secondary-legislation/pco-drafted/2002/52-taxat
 
 <a id="DLM4542565"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 In [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157), definition of **social security benefit**, repeal paragraph (c)(iv).
 
 <a id="DLM4542567"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 In [section 226A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **benefit**, delete “or a sickness benefit”.
 
@@ -3898,7 +3912,7 @@ In [section 235F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM4542570"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **income-tested benefit**, repeal paragraph (e).
 
@@ -3908,13 +3922,13 @@ In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of *
 
 <a id="DLM4542573"></a>
 
-#### [Social Security (Debt Recovery Suspension) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) (SR 2007/86)
+#### Social Security (Debt Recovery Suspension) Regulations 2007 (SR 2007/86)
 
 In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md), definition of **working-age benefit**, revoke paragraph (b).
 
 <a id="DLM4542575"></a>
 
-#### [Social Security (Exemptions under Section 105) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) (SR 1998/270)
+#### Social Security (Exemptions under Section 105) Regulations 1998 (SR 1998/270)
 
 Replace [regulation 5(2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) with:
 
@@ -3926,7 +3940,7 @@ Replace [regulation 6(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob
 
 <a id="DLM4542576"></a>
 
-#### [Social Security (Sickness Benefit—Medical Examinations) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/259-social-security-sickness-benefitmedical-examinations-regulations-2010.md) (SR 2010/259)
+#### Social Security (Sickness Benefit—Medical Examinations) Regulations 2010 (SR 2010/259)
 
 In [regulation 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/259-social-security-sickness-benefitmedical-examinations-regulations-2010.md), replace “Sickness Benefit” with “Jobseeker Support”.
 
@@ -3944,13 +3958,13 @@ In [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM4542578"></a>
 
-#### [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (SR 2005/334)
+#### Social Security (Temporary Additional Support) Regulations 2005 (SR 2005/334)
 
 In [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), definition of **specified benefits**, revoke paragraph (b).
 
 <a id="DLM4542580"></a>
 
-#### [Social Welfare (Reciprocity with Jersey and Guernsey) Order 1995](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-reciprocity-with-jersey-and-guernsey-order-1995.md#DLM199157) (SR 1995/44)
+#### Social Welfare (Reciprocity with Jersey and Guernsey) Order 1995 (SR 1995/44)
 
 In [clause 2](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-reciprocity-with-jersey-and-guernsey-order-1995.md#DLM199162), insert in its appropriate numerical order:
 
@@ -3961,7 +3975,7 @@ In [clause 2](../../../secondary-legislation/pco-drafted/1995/44-social-welfare-
 
 <a id="DLM4542582"></a>
 
-#### [Social Welfare (Reciprocity with the United Kingdom) Order 1990](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137728) (SR 1990/85)
+#### Social Welfare (Reciprocity with the United Kingdom) Order 1990 (SR 1990/85)
 
 In [clause 2](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137733), insert in its appropriate numerical order:
 
@@ -3972,7 +3986,7 @@ In [clause 2](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-
 
 <a id="DLM4542583"></a>
 
-#### [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
+#### Student Allowances Regulations 1998 (SR 1998/277)
 
 In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **supported child**, paragraph (c)(ii), delete “a sickness benefit,”.
 
@@ -3990,7 +4004,7 @@ Revoke regulation 13(1)(a).
 
 <a id="DLM4542587"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 In [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157), definition of **social security benefit**, paragraph (c)(iii), replace “an unemployment benefit” with “jobseeker support”.
 
@@ -4000,7 +4014,7 @@ In [section 30(5)](../1991/142-child-support-act-1991.md#DLM253914), definition 
 
 <a id="DLM4542590"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 In [section 226A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **benefit**, replace “an unemployment benefit” with “jobseeker support”.
 
@@ -4008,13 +4022,13 @@ In [section 235F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM4542593"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **income-tested benefit**, paragraph (f), replace “unemployment benefit” with “jobseeker support”.
 
 <a id="DLM5106009"></a>
 
-#### [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) (1983 No 115)
+#### Minimum Wage Act 1983 (1983 No 115)
 
 In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage (Starting-out Wage) Amendment Act 2013), definition of **specified social security benefit**, insert in its appropriate alphabetical order:
 
@@ -4028,13 +4042,13 @@ In section 4A(6) (as replaced on 1 May 2013 by section 4 of the Minimum Wage (St
 
 <a id="DLM4542596"></a>
 
-#### [Social Security (Debt Recovery Suspension) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) (SR 2007/86)
+#### Social Security (Debt Recovery Suspension) Regulations 2007 (SR 2007/86)
 
 In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md), definition of **working-age benefit**, paragraph (a), replace “an unemployment benefit” with “jobseeker support”.
 
 <a id="DLM4542598"></a>
 
-#### [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (SR 2005/334)
+#### Social Security (Temporary Additional Support) Regulations 2005 (SR 2005/334)
 
 In [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), definition of **specified benefits**, paragraph (a), replace “an unemployment benefit” with “jobseeker support”.
 
@@ -4050,7 +4064,7 @@ In [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 <a id="DLM4542600"></a>
 
-#### [Social Welfare (Reciprocity with the United Kingdom) Order 1990](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137728) (SR 1990/85)
+#### Social Welfare (Reciprocity with the United Kingdom) Order 1990 (SR 1990/85)
 
 In [clause 2](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md#DLM137733), insert in its appropriate numerical order:
 
@@ -4061,7 +4075,7 @@ In [clause 2](../../../secondary-legislation/pco-drafted/1990/85-social-welfare-
 
 <a id="DLM4542601"></a>
 
-#### [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
+#### Student Allowances Regulations 1998 (SR 1998/277)
 
 In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **supported child**, paragraph (c)(ii), replace “an unemployment benefit” with “jobseeker support”.
 
@@ -4582,20 +4596,20 @@ In [regulation 13(1)(ab](../../../secondary-legislation/pco-drafted/1998/277-stu
 >
 > (4) No regulations made under this clause may be made, or continue in force, after the close of 14 July 2016.
 
-**Legislative history**
+**Reprints notes**
 
-2012-09-17 Introduction (Bill 67–1)
+### 1 General
 
-2012-09-20 First reading and referral to Social Services Committee
+This is a reprint of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-03-13 Reported from Social Services Committee (Bill 67–2)
+### 2 Legal status
 
-2013-03-20 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-03-26 Committee of the whole House (Bill 67–3)
+### 3 Editorial and format changes
 
-2013-04-09 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-04-16 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Social Development.
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
