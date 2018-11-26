@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 17 December 1986
 
@@ -1116,26 +1116,33 @@ The chief executive must make any payments of a bond under [section 22](#DLM9505
 
 <a id="DLM3296211"></a>
 
-#### 22E Social Welfare may disclose address information for bond refund purposes
+#### 22E MSD may disclose address information for bond refund purposes
 
 (1) In this section, unless the context otherwise requires,—
 
 **address information**, in relation to a person, means the last known address and (if available) the telephone number of the person
 
-**Social Welfare** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+**MSD** means the department of State that, with the Prime Minister’s authority, is for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
-(2) The purpose of this section is to facilitate the disclosure of address information by Social Welfare to the department to enable the chief executive to locate persons who are entitled to bonds to which [section 22D(1)](#DLM3292127) applies and that the chief executive continues to hold despite previous attempts to refund them.
+(2) The purpose of this section is to facilitate the disclosure of address information by MSD to the department to enable the chief executive to locate persons who are entitled to bonds to which [section 22D(1)](#DLM3292127) applies and that the chief executive continues to hold despite previous attempts to refund them.
 
-(3) If the chief executive is satisfied that reasonable steps have been taken, under [section 22D](#DLM3292127), to refund a bond but that those steps have not been successful, the chief executive may, for the purposes of this section, request Social Welfare, in accordance with arrangements made with the chief executive of Social Welfare,—
+(3) If the chief executive is satisfied that reasonable steps have been taken, under [section 22D](#DLM3292127), to refund a bond but that those steps have not been successful, the chief executive may, for the purposes of this section, request MSD, in accordance with arrangements made with the chief executive of MSD,—
 
-- (a) to ascertain whether Social Welfare holds any address information about any person entitled to the bond who is named in the request; and
+- (a) to ascertain whether MSD holds any address information about any person entitled to the bond who is named in the request; and
 - (b) if that is the case, to supply that information to the department.
 
-(4) On receipt of a request made under subsection (3), Social Welfare may supply the information requested to any officer or employee of the department who is authorised to receive that information.
+(4) On receipt of a request made under subsection (3), MSD may supply the information requested to any officer or employee of the department who is authorised to receive that information.
 
 <details><summary>Amendment history</summary>
 
 - Section 22E: inserted, on 1 October 2010, by [section 18](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991267) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 22E heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 22E(1) **MSD**: inserted, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 22E(1) **Social Welfare**: repealed, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 22E(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 22E(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 22E(3)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 22E(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -1373,7 +1380,7 @@ The Tribunal may, on application by the landlord, make an order increasing the r
 
 - (a) to any rent paid out of a bank account in the name of the tenant by automatic payment through the bank or by way of a non-negotiable personal cheque or other similar non-negotiable instrument drawn on that account; or
 - (b) to any rent paid by the tenant into any account nominated by the landlord and operated by the landlord exclusively in respect of the tenancy, or exclusively in respect of the tenancy and any other tenancies of the landlord; or
-- (c) to any rent paid by way of deduction from the tenant's pay, or from any benefit to which the tenant is entitled under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and paid into a bank account nominated by the landlord.
+- (c) to any rent paid by way of deduction from the tenant's pay, or from any benefit to which the tenant is entitled under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), and paid into a bank account nominated by the landlord.
 
 (5) Failure to give a receipt or written statement in accordance with this section is hereby declared to be an unlawful act.
 
@@ -1382,6 +1389,7 @@ The Tribunal may, on application by the landlord, make an order increasing the r
 <details><summary>Amendment history</summary>
 
 - Section 29(4)(b): replaced, on 1 May 1996, by [section 13](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373660) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 29(4)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -6413,6 +6421,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 17](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374568)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 [Healthy Homes Guarantee Act 2017](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6627700) (2017 No 46)
 
