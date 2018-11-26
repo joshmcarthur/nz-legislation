@@ -9,13 +9,23 @@ assent: "1986-08-06"
 
 # Social Security Amendment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/39-social-security-amendment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/39-social-security-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/39/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/39-social-security-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/39-social-security-amendment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/39-social-security-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/39/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 6 August 1986
 
-This Act is administered in the Department of Social Welfare.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-An Act to amend the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act 1986: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
+
+An Act to amend the Social Security Act 1964
 
 BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
 
@@ -25,7 +35,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) This Act may be cited as the Social Security Amendment Act 1986, and shall be read together with and deemed part of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (hereinafter referred to as the principal Act).
 
-(2) Except as provided in subsection [(3)](#DLM93174) of this section and in sections [3(2)](#DLM93178) and [22(3)](#DLM93815) of this Act, this Act shall come into force on the 1st day of October 1986.
+(2) Except as provided in subsection (3) of this section and in sections [3(2)](#DLM93178) and [22(3)](#DLM93815) of this Act, this Act shall come into force on the 1st day of October 1986.
 
 (3) Part [2](#DLM93810) of this Act (other than section [22](#DLM93815)) shall come into force on a date to be appointed by the Governor-General by Order in Council, and different dates may be so appointed in respect of different provisions of Part [2](#DLM93810) of this Act.
 
@@ -135,9 +145,9 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 #### 10 Abolition of Handicapped Child's Appeal Board
 
-(1) The principal Act is hereby amended by repealing section [39F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (as inserted by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the [Social Security Amendment Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md)).
+(1) The principal Act is hereby amended by repealing section 39F (as inserted by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) of the [Social Security Amendment Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md)).
 
-(2) Notwithstanding anything in subsection [(1)](#DLM93191) of this section, any appeal that has been commenced under section [39F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act and is pending at the commencement of this section shall be heard and determined,—
+(2) Notwithstanding anything in subsection (1) of this section, any appeal that has been commenced under section 39F of the principal Act and is pending at the commencement of this section shall be heard and determined,—
 
 - (a) If the hearing of the appeal has not commenced, under section [53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act; and
 - (b) If the hearing of the appeal has commenced, as if this Act had not been passed.
@@ -148,7 +158,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) The principal Act is hereby amended by repealing section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
-(2) Notwithstanding anything in subsection [(1)](#DLM93192) of this section, any appeal that has been commenced under section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act and is pending at the commencement of this section shall be heard and determined,—
+(2) Notwithstanding anything in subsection (1) of this section, any appeal that has been commenced under section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act and is pending at the commencement of this section shall be heard and determined,—
 
 - (a) If the hearing of the appeal has not commenced, under section [53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act; and
 - (b) If the hearing of the appeal has commenced, as if this Act had not been passed.
@@ -194,7 +204,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (6) Regulation 3 of the Social Security (Rates of Benefits) Order 1985 (SR 1985/32) is hereby revoked.
 
-(7) Notwithstanding the provisions of subsections [(1) to (6)](#DLM93196) of this section, the discontinuance of child supplement shall not affect, reduce, or extinguish any entitlement under the principal Act to a child supplement in respect of any period before the 1st day of October 1986, and any application for a child supplement under section [61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act received by the Commission in respect of any period before the 1st day of October 1986 shall be dealt with and determined as if subsections [(1) to (6)](#DLM93196) of this section had not been enacted.
+(7) Notwithstanding the provisions of subsections (1) to (6) of this section, the discontinuance of child supplement shall not affect, reduce, or extinguish any entitlement under the principal Act to a child supplement in respect of any period before the 1st day of October 1986, and any application for a child supplement under section [61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act received by the Commission in respect of any period before the 1st day of October 1986 shall be dealt with and determined as if subsections (1) to (6) of this section had not been enacted.
 
 <details><summary>Amendment history</summary>
 
@@ -237,7 +247,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 - (e) This paragraph repealed s [124(1)(aa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 - (f) Sections 10 and 12 of, and the Schedule to, the Social Security Amendment Act 1984.
 
-(2) Notwithstanding the provisions of subsection [(1)](#DLM93803) of this section, the discontinuance of family care grants shall not affect, reduce, or extinguish any entitlement under the principal Act to a family care grant in respect of any period before the 1st day of October 1986, and any application for a family care grant under Part [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act received by the Commission in respect of any period before the 1st day of October 1986 shall be dealt with and determined as if subsection [(1)](#DLM93803) of this section had not been enacted.
+(2) Notwithstanding the provisions of subsection (1) of this section, the discontinuance of family care grants shall not affect, reduce, or extinguish any entitlement under the principal Act to a family care grant in respect of any period before the 1st day of October 1986, and any application for a family care grant under Part [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act received by the Commission in respect of any period before the 1st day of October 1986 shall be dealt with and determined as if subsection (1) of this section had not been enacted.
 
 <a id="DLM93804"></a>
 
@@ -331,7 +341,7 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 <a id="DLM93821"></a>
 
-## Schedule 1 New Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to principal Act
+## Schedule 1 New Schedules 3, 6, 8, 9, 16, and 17 to principal Act
 
 Section [18(1)](#DLM93804)
 
@@ -345,7 +355,7 @@ Section [18(1)](#DLM93804)
 
 <a id="DLM93823"></a>
 
-## Schedule 2 New Schedule [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to principal Act
+## Schedule 2 New Schedule 23 to principal Act
 
 Section [19(1)](#DLM93806)
 
@@ -354,3 +364,17 @@ Section [19(1)](#DLM93806)
 - Schedule 2 was repealed, as from 1 July 1996, by section 32(3)(a) Social Security Amendment Act 1996 (1996 No 20).
 
 </details>
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Social Security Amendment Act 1986 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
