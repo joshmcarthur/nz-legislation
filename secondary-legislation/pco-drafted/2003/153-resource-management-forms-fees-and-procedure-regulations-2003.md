@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 Silvia Cartwright, Governor-General
 
@@ -126,8 +126,8 @@ In the following table, the forms listed in column 1 must generally be followed 
 | [3](#DLM195854) | [57](../../../act/public/1991/69-resource-management-act-1991.md#DLM233379) | Submission on proposal concerning New Zealand coastal policy statement |
 | *Regional policy statements, regional plans, and district plans* |  |  |
 | [4](#DLM195857) | [Clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 | Public notice of proposed policy statement or plan, change, or variation |
-| [4A](#DLM7445852) | [80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557) and [Part 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM232533) of Schedule 1 | Public notice of proposed policy statement or plan or change using the collaborative planning process |
-| [4B](#DLM7445853) | [80B](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236567) and [80C](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236574) and [Part 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM233301) of Schedule 1 | Public notice of proposed policy statement or plan or change using the streamlined planning process |
+| [4A](#DLM7445852) | [80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557) and [Part 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM7240122) of Schedule 1 | Public notice of proposed policy statement or plan or change using the collaborative planning process |
+| [4B](#DLM7445853) | [80B](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236567) and [80C](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236574) and [Part 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM7240137) of Schedule 1 | Public notice of proposed policy statement or plan or change using the streamlined planning process |
 | [4C](#DLM7445854) | [Clauses 5A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7238808), [16A](../../../act/public/1991/69-resource-management-act-1991.md#DLM241284), and [21](../../../act/public/1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 | Notice of proposed change or variation to a policy statement or plan, to persons directly affected |
 | [5](#DLM195860) | [Clause 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM241221) of Schedule 1 | Submission on publicly notified proposal for policy statement or plan, change, or variation |
 | [6](#DLM195863) | [Clause 8](../../../act/public/1991/69-resource-management-act-1991.md#DLM241225) of Schedule 1 | Further submission in support of, or in opposition to, submission on publicly notified proposed plan |
@@ -821,7 +821,7 @@ The fees set out in [Schedule 2](#DLM196631) must be paid to the relevant Minist
 
 (3) For the purposes of these regulations, an applicant is unable to pay the fee sought to be waived if the applicant—
 
-- (a) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+- (a) is dependent for the payment of his or her living expenses on a specified benefit (as defined in [section 198(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018) that is jobseeker support, sole parent support, a supported living payment, or an emergency benefit; or
 - (b) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran’s pension under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
 - (c) would otherwise suffer undue financial hardship if he or she paid the fee.
 
@@ -837,6 +837,7 @@ The fees set out in [Schedule 2](#DLM196631) must be paid to the relevant Minist
 <details><summary>Amendment history</summary>
 
 - Regulation 35A: inserted, on 14 September 2017, by [regulation 12](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399125) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Regulation 35A(3)(a): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -1326,7 +1327,7 @@ Note you must provide a link to an outline of the collaborative planning process
     - does not relate to trade competition or the effects of trade competition.
 - (4) You may make a submission on the proposal by sending an electronic or a written submission to \[*name of local authority*\] at \[*email and physical address and other contact details*\]. The submission must be in [form 5](#DLM195860). Copies of this form are available at \[*website address*\] or \[*name of local authority*\].
 - (5) Submissions must be received by \[*closing date in accordance with direction given under [clause 78](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239713) of Schedule 1 of the Resource Management Act 1991 (the Act)*\].
-- (6) The streamlined planning process being followed in this instance is available at \[*website address*\]. The territorial authority responsible for the proposed planning instrument or a person who made a submission on a requirement, designation, or heritage order included in the proposed planning instrument may appeal a decision or an action under [Part 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM233301) of Schedule 1 of the Act. They may appeal—
+- (6) The streamlined planning process being followed in this instance is available at \[*website address*\]. The territorial authority responsible for the proposed planning instrument or a person who made a submission on a requirement, designation, or heritage order included in the proposed planning instrument may appeal a decision or an action under [Part 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM7240137) of Schedule 1 of the Act. They may appeal—
   - to the Environment Court against any aspect of a decision of a requiring authority or heritage protection authority that rejects the recommendation referred to in [clause 85(2) or (3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239720) of Schedule 1 of the Resource Management Act 1991, but only in relation to those aspects of the recommendation that have been rejected; and
   - to the High Court on a question of law against any aspect of a decision of a requiring authority or heritage protection authority that accepts the recommendation referred to in [clause 85(2) or (3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239720) of Schedule 1 of the Act, on a designation or heritage order.
 
@@ -6069,6 +6070,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399100) (LI 2017/231)
 
