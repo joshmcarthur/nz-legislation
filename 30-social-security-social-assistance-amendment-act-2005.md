@@ -9,9 +9,21 @@ assent: "2005-04-14"
 
 # Social Security (Social Assistance) Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/30/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/30/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 14 April 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Social Assistance) Amendment Act 2005: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,7 +47,7 @@ The Parliament of New Zealand enacts as follows:
 
 <a id="DLM340802"></a>
 
-## Part 1 Amendments to [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+## Part 1 Amendments to Social Security Act 1964
 
 <a id="DLM340803"></a>
 
@@ -57,13 +69,9 @@ The Parliament of New Zealand enacts as follows:
 
 > - (i) money saved with a bank or other institution, money invested with a bank or other institution, or money banked with a bank or other institution:
 
-.
-
 (3) The definition of **owner** in section [61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) a licence to occupy, where the premises are a residential unit in a retirement village (as those terms are defined in the Retirement Villages Act 2003); or
-
-.
 
 <a id="DLM340805"></a>
 
@@ -96,8 +104,6 @@ Section [61EA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 > - (ba) the beneficiary or any of the beneficiary's children would be at risk of violence if the beneficiary carried out or took steps to carry out any of the actions referred to in subparagraphs (i) to (iii) of subsection (1)(c); or
 > - (bb) there is a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection, for the beneficiary's failure or refusal to carry out any of the actions set out in subparagraphs (i) to (iii) of subsection (1)(c), and, even if the beneficiary carried out the action, there is no real likelihood of child support being collected in the foreseeable future from the other parent, or, as the case may be, the other parent's estate; or
-
-.
 
 (4) Section [70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by repealing subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following subsections:
 
@@ -143,8 +149,6 @@ Section [61EA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 >   - (ii) if the person's employment terminated or the person is given notice of termination of employment before he or she applied for the benefit, the date the person's employment ceased; or
 > - (b) in any other case, the period of 26 weeks immediately before the later of the dates referred to in subparagraphs (i) and (ii) of paragraph (a)
 
-.
-
 (2) The definition of **income** in section [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by repealing subparagraph (x) of paragraph (a).
 
 (3) Section [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by adding the following definition:
@@ -174,7 +178,7 @@ Section [80BD(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 <a id="DLM340820"></a>
 
-#### 12 New section [83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 12 New section 83A inserted
 
 The principal Act is amended by inserting, after section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -219,8 +223,6 @@ The principal Act is amended by inserting, after section [83](https://github.com
 Section [99(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following paragraph:
 
 > - (ab) the application of section 117 (which relates to sanctions that may be imposed for failures to comply with work test and work preparation interviews and exercises); or
-
-.
 
 <a id="DLM340829"></a>
 
@@ -268,16 +270,16 @@ Section [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 (2) In this section, **income-tested benefit** has the meaning given to it in section [83A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act, as inserted by section [12](#DLM340820) of this Act.
 
-**Legislative history**
+**Eprint notes**
 
-8 September 2004 Introduction (Bill 193-1)
+### 1 General
 
-5 October 2004 First reading and referral to Social Services Committee
+This is an eprint of the Social Security (Social Assistance) Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-15 March 2005 Reported from Social Services Committee (Bill 193-2)
+### 2 About this eprint
 
-31 March 2005 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-5 April 2005 Committee of the whole House
+### 3 Amendments incorporated in this eprint
 
-12 April 2005 Third reading
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
