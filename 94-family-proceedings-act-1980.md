@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 21 January 1981
 
@@ -96,12 +96,11 @@ In this Act, unless the context otherwise requires,—
 - (a) that is clearly identifiable as relating to person A; and
 - (b) that is able to be compared with information obtained from an analysis (using the same technique) of another sample of genetic material obtained from another person (**person B**) for the purpose of determining, with reasonable certainty, whether or not the relationship of natural parent and child exists between person A and person B
 
-**domestic benefit**—
+**domestic benefit** means a benefit that is—
 
-- (a) means—
-  - (i) a benefit granted under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 27C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-  - (ii) a benefit which is granted under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and which corresponds to a benefit granted under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 27C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-- (b) includes a benefit described in paragraph (a)(i) or (ii) as increased by a child supplement under [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+- (a) sole parent support granted under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
+- (b) jobseeker support granted under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
+- (c) an emergency benefit granted under that Act, and that corresponds to a benefit in paragraph (a) or (b)
 
 **Family Court** means the division of the District Court known, in accordance with [section 4](161-family-courts-act-1980.md#DLM42268) of the Family Court Act 1980, as the Family Court
 
@@ -179,6 +178,7 @@ where the law of the country in which each of the parties is domiciled at the ti
 - Section 2 **Convention country**: replaced, on 1 July 2000, by [section 37](../1999/81-child-support-amendment-act-1999.md#DLM31269) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2 **counsellor**: repealed, on 31 March 2014, by [section 4(e)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **DNA profile**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
+- Section 2 **domestic benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2 **employer**: repealed, on 31 March 2014, by [section 4(f)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **family chattels**: repealed, on 31 March 2014, by [section 4(g)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **Family Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -2163,7 +2163,7 @@ make an order directing the respondent to pay to the applicant, for such period 
 
 #### 91 Reports as to maintenance
 
-(1) In any proceedings under this Act relating to maintenance, the court may request any officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to submit to the court a report in writing on the means, earning capacity, and economic circumstances of a party to the proceedings, and on any matter relevant thereto.
+(1) In any proceedings under this Act relating to maintenance, the court may request any officer of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) to submit to the court a report in writing on the means, earning capacity, and economic circumstances of a party to the proceedings, and on any matter relevant thereto.
 
 (2) The officer shall report accordingly.
 
@@ -2177,6 +2177,7 @@ make an order directing the respondent to pay to the applicant, for such period 
 
 <details><summary>Amendment history</summary>
 
+- Section 91(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 91(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -2400,14 +2401,22 @@ whether or not the order has ceased to be in force.
 
 <a id="DLM41244"></a>
 
-#### 101B Power to issue deduction notices under Social Security Act 1964
+#### 101B Power to issue deduction notices under Social Security Act 2018
 
-Without limiting [section 101](#DLM41235) or [section 110](#DLM41263) (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991), where any payment under a maintenance order is in arrear and unpaid, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may issue a deduction notice under [section 86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 to any person (other than the employer of the person against whom the order was made in the capacity of the employer of that person) as if the payment in arrear and unpaid were a debt due to the Crown under that Act.
+(1) This section applies to a payment—
+
+- (a) under a maintenance order; and
+- (b) that is in arrear and unpaid.
+
+(2) The chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) may issue a deduction notice under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of that Act to a person as if the payment in arrear and unpaid were a debt due to the Crown under that Act.
+
+(3) However, the deduction notice cannot be issued to the employer of, acting in the capacity of the employer of, the person against whom the order was made.
+
+(4) This section does not limit [section 101](#DLM41235) or [section 110](#DLM41263) (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991).
 
 <details><summary>Amendment history</summary>
 
-- Section 101B: inserted, on 17 September 1997, by [section 2](../1997/66-family-proceedings-amendment-act-1997.md#DLM411756) of the Family Proceedings Amendment Act 1997 (1997 No 66).
-- Section 101B: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 101B: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -4946,6 +4955,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 7](../2018/50-courts-matters-act-2018.md#DLM7371848)
 
+Social Security Act (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
 Statutes Amendment Act 2018 (2018 No 27): [section 50](../2018/27-statutes-amendment-act-2018.md#DLM7227120)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 34](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26389)
@@ -4991,8 +5002,6 @@ Child Support Amendment Act 1999 (1999 No 81): [section 37](../1999/81-child-sup
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
-
-[Family Proceedings Amendment Act 1997](../1997/66-family-proceedings-amendment-act-1997.md#DLM411750) (1997 No 66)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
