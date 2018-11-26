@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Compensation for Live Organ Donors Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 5 December 2016
 
@@ -137,9 +137,15 @@ This Act binds the Crown.
 - (b) gives qualifying donors an entitlement to compensation for earnings forgone while they recuperate from their donor surgery; and
 - (c) gives the Director-General a discretion, in limited circumstances, to compensate qualifying donors for earnings forgone in the lead-up to their donor surgery.
 
-(3) [Subpart 2](#DLM6965049) provides for donors of qualifying organs who are beneficiaries to be exempted from certain obligations under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) while they recuperate from their donor surgery.
+(3) [Subpart 2](#DLM6965049) provides for donors of qualifying organs who are beneficiaries to be exempted from certain obligations under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) while they recuperate from their donor surgery.
 
 (4) This section is intended only as a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6965041"></a>
 
@@ -216,30 +222,53 @@ For earnings compensation payable under [section 12](#DLM6965047), the Director-
 
 <a id="DLM6965049"></a>
 
-### Subpart 2 Exemptions under Social Security Act 1964 for donors who are beneficiaries
+### Subpart 2 Exemptions under Social Security Act 2018 for donors who are beneficiaries
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6965050"></a>
 
-#### 14 Donors of qualifying organs exempt from certain obligations under Social Security Act 1964 while recuperating
+#### 14 Donors of qualifying organs exempt from certain obligations under Social Security Act 2018 while recuperating
 
 (1) This section applies to a person (whether or not a qualifying donor) who—
 
 - (a) has donor surgery; and
-- (b) is a beneficiary who is subject to work test obligations or obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+- (b) is a beneficiary who is subject to work-preparation obligations, work-test obligations, or obligations under [section 162](../2018/32-social-security-act-2018.md#DLM6783420), [164](../2018/32-social-security-act-2018.md#DLM6783433), [166](../2018/32-social-security-act-2018.md#DLM6783439), or [167](../2018/32-social-security-act-2018.md#DLM6783441) of the Social Security Act 2018.
 
-(2) The person must be treated as having an exemption from the obligations under [section 105(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act for a period that starts on the date of the donor surgery and ends immediately before the end date set by the chief executive.
+(2) The person must be treated as having an exemption from the obligations under [section 158](../2018/32-social-security-act-2018.md#DLM6783415) of that Act for a period that starts on the date of the donor surgery and ends immediately before the end date set by MSD.
 
-(3) The chief executive must set as the end date the date on which the chief executive considers the donor will have recuperated sufficiently to safely comply with the relevant obligations (but the date must be no later than 12 weeks after the date of the donor surgery).
+(3) MSD must set as the end date the date on which MSD considers the donor will have recuperated sufficiently to safely comply with the relevant obligations (but the date must be no later than 12 weeks after the date of the donor surgery).
 
-(4) [Section 105(3) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to the exemption with the necessary modifications.
+(4) [Sections 158(2), (3), and (4)](../2018/32-social-security-act-2018.md#DLM6783415) and [160](../2018/32-social-security-act-2018.md#DLM6783416) of the Social Security Act 2018 apply to the exemption with the necessary modifications.
 
-(5) In this section, **beneficiary**, **chief executive**, and **work test obligations** have the meanings given by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+(5) In this section, **beneficiary**, **MSD**, **work-preparation obligations**, and **work-test obligations** have the meanings given by [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 14 heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 14(1)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 14(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 14(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 14(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 14(5): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6965054"></a>
 
 #### 15 Appeal to medical board
 
-A person to whom [section 14](#DLM6965050) applies may appeal against a decision under that section as if it were a decision described in [section 10B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (which relates to rights of appeal to the medical board appointed under that Act).
+A person to whom [section 14](#DLM6965050) applies may appeal against a decision under that section as if it were a decision described in [section 411](../2018/32-social-security-act-2018.md#DLM6783974) of the Social Security Act 2018 (which relates to rights of appeal to the medical board appointed under that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6965055"></a>
 
@@ -505,7 +534,13 @@ This Act applies with the following modifications to a person who has donor surg
 
 #### 4 Section 14 applies only if donor surgery on or after commencement
 
-[Section 14](#DLM6965050) (donors of qualifying organs exempt from certain obligations under [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) while recuperating) applies only to a person who has donor surgery on or after the commencement of this Act.
+[Section 14](#DLM6965050) (donors of qualifying organs exempt from certain obligations under [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) while recuperating) applies only to a person who has donor surgery on or after the commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 ### References to District Court
 
@@ -1072,7 +1107,7 @@ s 30
 
 <a id="DLM6965163"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 In [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **earner**, paragraph (b), replace “clause 43 or clause 44” with “clause 43, 44, or 44A”.
 
@@ -1160,7 +1195,7 @@ In Schedule 1, after [clause 49(5)](../2001/49-injury-prevention-rehabilitation-
 
 <a id="DLM6965170"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 After [section CF 1(1)(f)](../2007/97-income-tax-act-2007.md#DLM1512819), insert:
 
@@ -1176,7 +1211,7 @@ After [section RD 5(1)(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1519947), i
 
 <a id="DLM6965171"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 After [section 14(1)(a)(i)](../2006/40-kiwisaver-act-2006.md#DLM379709), insert:
 
@@ -1197,5 +1232,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 419](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12409)
