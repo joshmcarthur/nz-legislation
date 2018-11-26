@@ -2,7 +2,7 @@
 title: "Income Tax (Social Assistance Suspensory Loans) Order 1995"
 work: "secondary-legislation/pco-drafted/1995/79"
 number: "SR 1995/79"
-made: "1999-04-10"
+made: "1995-04-10"
 gazetted: "1995-04-11"
 ---
 
@@ -10,9 +10,9 @@ gazetted: "1995-04-11"
 
 # Income Tax (Social Assistance Suspensory Loans) Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/79/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/79/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 26 November 2018
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Inland Revenue Department.
 
-Pursuant to section EH4(9) of the Income Tax Act 1994, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
+Pursuant to section EH 4(9) of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
 **Order**
 
@@ -78,10 +78,11 @@ Any suspensory loan made by the Housing New Zealand Corporation under the KiwiSa
 
 #### 2
 
-Any suspensory loan made by the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) under [section 14](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md#DLM437038) or [section 16A](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md#DLM437052) of the Disabled Persons Community Welfare Act 1975.
+Any suspensory loan made by the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) under [section 14](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md#DLM437038) or [section 16A](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md#DLM437052) of the Disabled Persons Community Welfare Act 1975.
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 2: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule clause 2: amended (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
@@ -120,6 +121,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
