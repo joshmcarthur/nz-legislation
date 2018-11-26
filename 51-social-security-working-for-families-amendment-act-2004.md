@@ -9,9 +9,21 @@ assent: "2004-06-03"
 
 # Social Security (Working for Families) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/51/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/51/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 3 June 2004
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Working for Families) Amendment Act 2004: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -58,11 +70,9 @@ The definition of **income** in section [3(1)](https://github.com/joshmcarthur/n
 
 > - (xviii) any tax credit or amount received under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
 
-.
-
 <a id="DLM298028"></a>
 
-#### 5 New section [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 5 New section 44A inserted
 
 (1) The principal Act is amended by inserting, after section [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -103,7 +113,7 @@ Section [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 <a id="DLM298032"></a>
 
-#### 8 New section [61DH](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 8 New section 61DH inserted
 
 The principal Act is amended by inserting, before section [61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -122,7 +132,7 @@ Section [61EA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 <a id="DLM298035"></a>
 
-#### 10 New heading and new section [61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 10 New heading and new section 61G substituted
 
 The principal Act is amended by repealing section [61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the heading immediately above section 61G, and substituting the following heading and section:
 
@@ -179,7 +189,7 @@ The principal Act is amended by repealing section [61G](https://github.com/joshm
 
 <a id="DLM298052"></a>
 
-#### 11 New heading and new section [61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 11 New heading and new section 61GA inserted
 
 (1) The principal Act is amended by inserting, before section [61H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following heading and section:
 
@@ -199,8 +209,6 @@ The principal Act is amended by repealing section [61G](https://github.com/joshm
 (2) The definition of **benefit** in section 3(1) of the principal Act is consequentially amended by inserting, after paragraph (b)(iv), the following subparagraph:
 
 > - (iva) childcare assistance payable under section 61GA:
-
-.
 
 <a id="DLM298056"></a>
 
@@ -244,8 +252,6 @@ Section [80(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >   - (i) is sick or is suffering from an injury or disability from accident or congenital defect; and
 >   - (ii) has applied for an invalid's benefit on the grounds of that sickness, injury, or disability on a prior occasion; or
 
-.
-
 <a id="DLM298060"></a>
 
 #### 16 Money payable out of Crown Bank Account
@@ -256,7 +262,7 @@ Section [80(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM298061"></a>
 
-#### 17 New section [132AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 17 New section 132AB inserted
 
 The principal Act is amended by inserting, after section [132AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -288,7 +294,7 @@ The principal Act is amended by inserting, after section [132AA](https://github.
 
 <a id="DLM298064"></a>
 
-#### 18 New section [132AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 18 New section 132AC inserted
 
 The principal Act is amended by inserting, before section [132B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -329,7 +335,7 @@ The principal Act is amended by inserting, before section [132B](https://github.
 
 <a id="DLM298066"></a>
 
-#### 19 Amendments to Schedule [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+#### 19 Amendments to Schedule 18
 
 The Schedule [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended in the manner set out in Schedule [1](#DLM298075).
 
@@ -349,7 +355,7 @@ The enactments set out in Schedule [3](#DLM299500) are amended in the manner set
 
 <a id="DLM298069"></a>
 
-#### 22 New Schedule [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) added to principal Act
+#### 22 New Schedule 31 added to principal Act
 
 (1) The principal Act is amended by adding, as Schedule [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the schedule set out in Schedule [4](#DLM299509).
 
@@ -406,7 +412,7 @@ For the purpose of determining the validity of any income assessment, the princi
 
 <a id="DLM298075"></a>
 
-## Schedule 1 Amendments to Schedule [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+## Schedule 1 Amendments to Schedule 18 of Social Security Act 1964
 
 s [19](#DLM298066)
 
@@ -427,11 +433,9 @@ Repeal paragraphs (e) to (g) of the definition of **base rate**, and substitute:
 >   - (ii) (if he or she has 1 or more dependent children) the maximum annual rate of family support (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
 >   - (iii) the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her, spouse
 
-.
-
 <a id="DLM298077"></a>
 
-###### Part 1 clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Part 1 clause 2
 
 Repeal paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
@@ -443,13 +447,13 @@ Repeal paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM298078"></a>
 
-## Schedule 2 Amendments to Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+## Schedule 2 Amendments to Schedules 3, 4, 6, 9, 16, 17, 18, and 28 of Social Security Act 1964
 
 s [20](#DLM298067)
 
 <a id="DLM298079"></a>
 
-###### Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 3
 
 Repeal clause 1 and substitute:
 
@@ -459,7 +463,7 @@ Repeal clause 1 and substitute:
 
 <a id="DLM298081"></a>
 
-###### Schedule [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 4
 
 Omit from clause 1(a) the expression “\$113.97” and substitute the expression “\$128.97”.
 
@@ -471,7 +475,7 @@ Omit from clause 1(d) the expression “\$79.77” and substitute the expression
 
 <a id="DLM298082"></a>
 
-###### Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 6
 
 Repeal clause 1(c) and (d) and substitute:
 
@@ -481,7 +485,7 @@ Repeal clause 1(c) and (d) and substitute:
 
 <a id="DLM298084"></a>
 
-###### Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 9
 
 Repeal clause 1(c) to (j) and substitute:
 
@@ -494,7 +498,7 @@ Repeal clause 1(c) to (j) and substitute:
 
 <a id="DLM298086"></a>
 
-###### Schedule [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 16
 
 Repeal clause 1 and substitute:.
 
@@ -504,7 +508,7 @@ Repeal clause 1 and substitute:.
 
 <a id="DLM298088"></a>
 
-###### Schedule [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 17
 
 Repeal clauses 3 and 4 and substitute:
 
@@ -514,7 +518,7 @@ Repeal clauses 3 and 4 and substitute:
 
 <a id="DLM298090"></a>
 
-###### Schedule [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 18
 
 Repeal the definitions in clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 1 of **Area 1**, **Area 2**, **Auckland**, and **Wellington**.
 
@@ -680,7 +684,7 @@ Repeal paragraph [6(c)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM298099"></a>
 
-###### Schedule [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 28
 
 Omit the expression “\$50” wherever it appears and substitute in each case the expression “\$80”.
 
@@ -696,7 +700,7 @@ s [21](#DLM298068)
 
 <a id="DLM299502"></a>
 
-###### [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) (2001 No 84)
+###### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
 Insert in section [29(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114266) after the words “special benefit,” the words “temporary additional support,”.
 
@@ -710,13 +714,11 @@ Insert in section [34(a)](../2001/84-new-zealand-superannuation-act-2001.md#DLM1
 
 <a id="DLM299504"></a>
 
-###### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+###### Social Security Act 1964 (1964 No 136)
 
 Insert in paragraph (b) of the definition of **benefit** in section 3(1) of the principal Act, before subparagraph (v), the following subparagraph:
 
 > - (ivb) temporary additional support payable under section 61G:
-
-.
 
 Omit from section [68A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “section 61G of this Act (which relates to special benefits)” and substitute the words “section 61G (which relates to temporary additional support) or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004”.
 
@@ -728,17 +730,15 @@ Omit from section [80C(1)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM299505"></a>
 
-###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+###### Summary Proceedings Act 1957 (1957 No 87)
 
 Repeal paragraph (b)(iv) of the definition of **benefit** in section 2(1) and substitute the following:
 
 > - (iv) temporary additional support under section 61G of that Act or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004; or
 
-.
-
 <a id="DLM299506"></a>
 
-###### [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) (1954 No 54)
+###### War Pensions Act 1954 (1954 No 54)
 
 Insert in section [74M(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) after the words “special benefit,” the words “temporary additional support,”.
 
@@ -750,23 +750,19 @@ Insert in section [74R(a)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM299508"></a>
 
-###### [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
+###### Student Allowances Regulations 1998 (SR 1998/277)
 
 Insert in paragraph (a) of the definition of **personal income** in regulation [2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355) after subparagraph (vi), the following subparagraph:
 
 > - (via) temporary additional support; Zor
 
-.
-
 Insert in paragraph (a) of the definition of **spousal income** in regulation [2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355) after subparagraph (vi), the following subparagraph:
 
 > - (via) temporary additional support; or
 
-.
-
 <a id="DLM299509"></a>
 
-## Schedule 4 New Schedule [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+## Schedule 4 New Schedule 31 of Social Security Act 1964
 
 s [22](#DLM298069)
 
@@ -805,6 +801,16 @@ s [22](#DLM298069)
 > | 13 | For a sole parent with 1 dependent child | $565.22 |
 > | 14 | For any other sole parent | $598.48 |
 
-**Legislative history**
+**Eprint notes**
 
-27 May 2004 Divided from Future Directions (Working for Families) Bill (Bill 146-1), third reading
+### 1 General
+
+This is an eprint of the Social Security (Working for Families) Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
