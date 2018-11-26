@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 26 November 2018
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -2552,11 +2552,11 @@ In [sections 74 to 75G](#DLM364734),—
 
 #### 78B Information matching to trace unregistered births
 
-(1) The purpose of this section is to authorise the Registrar-General to obtain information from the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **department**) in order to assist in locating and contacting the mothers of children whose births are unregistered so that their births may be registered.
+(1) The purpose of this section is to authorise the Registrar-General to obtain information from the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (the **department**) in order to assist in locating and contacting the mothers of children whose births are unregistered so that their births may be registered.
 
 (2) The Registrar-General may request the department to supply the postal address and residential address (if different from the postal address) of a person—
 
-- (a) in respect of whom that information is held for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
+- (a) in respect of whom that information is held for the purposes of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and
 - (b) who the Registrar-General has grounds to believe may be the mother of a child whose birth is unregistered.
 
 (3) No request may be made unless—
@@ -2569,6 +2569,8 @@ In [sections 74 to 75G](#DLM364734),—
 <details><summary>Amendment history</summary>
 
 - Section 78B: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78B(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 78B(2)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -3542,6 +3544,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 1 [subpart 1](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962118)
 
