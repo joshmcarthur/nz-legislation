@@ -10,9 +10,9 @@ gazetted: "2013-09-05"
 
 # Social Welfare (Reciprocity with Malta) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/373/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/373-social-welfare-reciprocity-with-malta-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/373/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2015
+**Version as at:** 26 November 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry of Social Development.
 
-Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development (made after the Privacy Commissioner had presented to the Minister for Social Development and the Minister of Justice a report on the matters referred to in subsection (2A) of that section), makes the following order.
+Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development (made after the Privacy Commissioner had presented to the Minister for Social Development and the Minister of Justice a report on the matters referred to in subsection (2A) of that section), makes the following order.
 
 **Order**
 
@@ -67,12 +67,18 @@ The provisions contained in the Agreement on Social Security between the Governm
 - (a) a provision of the agreement referred to in [clause 3](#DLM5551906):
 - (b) a provision of a document related to any administrative arrangement established under Article 13 of that agreement.
 
+(3) A reference (however expressed) in either of the following to the former assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 26 November 2018 be read as a reference to the assistance under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) that corresponds to the former assistance (*see* [clause 4(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784302) of Schedule 1 of that Act):
+
+- (a) a provision of the agreement referred to in [clause 3](#DLM5551906):
+- (b) a provision of a document related to the operation on or after 26 November 2018 of this order.
+
 <details><summary>Amendment history</summary>
 
 - Clause 4(1)(a): replaced, on 1 May 2015, by [clause 4(1)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
 - Clause 4(1)(b): replaced, on 1 May 2015, by [clause 4(2)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
 - Clause 4(1)(d): replaced, on 1 May 2015, by [clause 4(3)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
 - Clause 4(2): inserted, on 1 May 2015, by [clause 4(4)](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414020) of the Social Welfare (Reciprocity with Malta) Amendment Order 2015 (LI 2015/59).
+- Clause 4(3): inserted, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -470,5 +476,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [Social Welfare (Reciprocity with Malta) Amendment Order 2015](../2015/59-social-welfare-reciprocity-with-malta-amendment-order-2015.md#DLM6414012) (LI 2015/59)
