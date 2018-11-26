@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 18 December 1991
 
@@ -117,8 +117,8 @@ Title
 
 - (a) in full employment; or
 - (b) in receipt of a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350); or
-- (c) in receipt of payments under a government-assisted scheme which the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) considers to be analogous to a benefit payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
-- (d) in receipt of a benefit (as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) payable under that Act
+- (c) in receipt of payments under a government-assisted scheme which the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) considers to be analogous to a benefit payable under the Social Security Act 2018; or
+- (d) in receipt of a main benefit under this Act (as that expression is defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018) and that is payable under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **formula assessment** means an assessment made by the Commissioner in accordance with [Parts 1](#DLM253513) and [2](#DLM253567)
 
@@ -193,17 +193,13 @@ Title
 
 **social security benefit** means—
 
-- (a) sole parent support granted under [section 20D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
-- (b) an unsupported child's benefit granted under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
-- (c) where the person is a sole parent within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the application for the benefit was made after 24 July 1990,—
-  - (i) *\[Repealed\]*
-  - (ii) a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness of that Act:
-  - (iii) subject to subsection (1A), jobseeker support:
-  - (iv) *\[Repealed\]*
-  - (v) young parent payment:
-- (d) where the person is a sole parent within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the application for the benefit was made on or after 1 August 1991, an emergency benefit granted under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act,—
-
-and **social security beneficiary** means a person who is in receipt of one of those benefits
+- (a) sole parent support under [section 29](../2018/32-social-security-act-2018.md#DLM6783166) of the Social Security Act 2018:
+- (b) an unsupported child’s benefit under [section 46](../2018/32-social-security-act-2018.md#LMS5963) of that Act:
+- (c) any of the following benefits under that Act, but only if granted to a sole parent (within the meaning of that Act):
+  - (i) a supported living payment under [section 34](../2018/32-social-security-act-2018.md#DLM6783175) on the ground of restricted work capacity or total blindness:
+  - (ii) jobseeker support (other than jobseeker support under [section 25(3) or (4)](../2018/32-social-security-act-2018.md#DLM6783157) of that Act):
+  - (iii) young parent payment:
+- (d) an emergency benefit under [section 63](../2018/32-social-security-act-2018.md#DLM6783236) of that Act, but only if granted to a sole parent (within the meaning of that Act)
 
 **source deduction payment** means a PAYE income payment (as defined in [section RD 3](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007)
 
@@ -224,7 +220,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - (a) income from employment that has a New Zealand source that is subject to the PAYE rules (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007):
 - (b) interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007).
 
-(1A) The reference to jobseeker support in paragraph (c)(iii) of the definition of social security benefit in subsection (1) does not include jobseeker support granted under [section 88C(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+(1A) *\[Repealed\]*
 
 (2) Unless otherwise specified, the application of any provision of this Act to a person, assessment, payment, or other matter shall be determined in respect of each day in a child support year, and any assessment or other calculation shall be made on the basis of the circumstances existing in relation to that day.
 
@@ -265,9 +261,10 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **financial support** paragraph (b): amended, on 26 April 2005, by[section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **financial support** paragraph (c): amended, on 26 April 2005, by[section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **financially independent** paragraph (b): amended, on 1 October 1998, pursuant to [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 2(1) **financially independent** paragraph (c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **financially independent** paragraph (c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **financially independent** paragraph (c): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) **financially independent** paragraph (d): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) **financially independent** paragraph (d): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **formula assessment**: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **income amount order**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **income from employment**: inserted (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
@@ -297,12 +294,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **receiving carer**: replaced, on 25 February 2016, by [section 4(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **relevant average weekly earnings amount**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **shared custody child**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 2(1) **social security benefit** paragraph (a): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) **social security benefit** paragraph (c)(i): repealed, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) **social security benefit** paragraph (c)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) **social security benefit** paragraph (c)(iii): replaced, on 1 March 2016, by [section 4(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 2(1) **social security benefit** paragraph (c)(iv): repealed, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) **social security benefit** paragraph (c)(v): replaced, on 20 August 2012, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 2(1) **social security benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **source deduction payment**: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **spousal maintenance**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **step-parent**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -312,7 +304,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **withholding income**: added (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) **withholding income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **withholding income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1A): inserted, on 1 March 2016, by [section 4(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 2(1A): repealed, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(3): added, on 24 July 1999, by [section 2(3)](../1999/81-child-support-amendment-act-1999.md#DLM31220) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -584,7 +576,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 (5) If the person is in receipt of an unsupported child's benefit in respect of 1 or more children, but is not in receipt of any other social security benefit, subsection (2) applies only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
 
-(5B) A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is satisfied that—
+(5B) A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) is satisfied that—
 
 - (a) there is insufficient evidence available to establish who in law that parent is:
 - (b) if the beneficiary made an application for a formula assessment of child support or took steps to make an application for a formula assessment of child support in relation to that parent, there would be a risk of violence—
@@ -595,15 +587,15 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (d) the child was conceived as a result of incest or sexual violation:
 - (e) the beneficiary cannot make an application for a formula assessment of child support in relation to that parent because of a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection.
 
-(6) Unless subsection (6B) applies, a social security beneficiary who does not comply with their obligations under this section, and who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is liable to have their rate of benefit reduced under that section.
+(6) Unless subsection (6B) applies, a social security beneficiary who does not comply with their obligations under this section, and who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, is liable to have their rate of benefit reduced under that section.
 
-(6B) A social security beneficiary who does not apply for a formula assessment of child support in relation to a parent of a qualifying child when required by this section, and who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is not liable to have their rate of benefit reduced under that section if the chief executive of the department for the time being responsible for the administration of that Act is satisfied that the beneficiary is taking active steps to identify who in law that parent is.
+(6B) A social security beneficiary who does not apply for a formula assessment of child support in relation to a parent of a qualifying child when required by this section, and who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, is not liable to have their rate of benefit reduced under that section if the chief executive of the department for the time being responsible for the administration of that Act is satisfied that the beneficiary is taking active steps to identify who in law that parent is.
 
-(7) In order to ensure the enforcement of [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
+(7) In order to ensure the enforcement of [section 192](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of that Act fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
 
 (8) In this section,—
 
-**sole parent** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**sole parent** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **violence** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
 
@@ -614,10 +606,15 @@ that person shall not be a parent of the child for the purposes of this Act.
 - Section 9(2): amended, on 2 June 2016, by [section 220(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(3): replaced, on 2 June 2016, by [section 220(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(5B): inserted, on 2 June 2016, by [section 220(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(5B): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 9(6): replaced, on 2 June 2016, by [section 220(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 9(6B): inserted, on 2 June 2016, by [section 220(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6B): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 9(7): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 9(7): amended, on 2 June 2016, by [section 220(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 9(8): inserted, on 2 June 2016, by [section 220(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(8) **sole parent**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -1317,20 +1314,18 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 (2) The amount of living allowance is as follows:
 
-- (a) for every person other than a person identified in paragraph (b), the rate set out in clause 1 of [Schedule 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (ignoring the reference to Income Test 1):
-- (b) for a person granted a supported living payment under [section 40B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [40D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 who is, for the purposes of that benefit, a single beneficiary with 1 or more dependent children, the rate set out in clause 1(c) of [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act (ignoring the reference to Income Test 1).
-- (c) *\[Repealed\]*
+- (a) for a person not identified in paragraph (b), the rate set out in clause 1 of [Part 2](../2018/32-social-security-act-2018.md#DLM6784854) of Schedule 4 of the Social Security Act 2018 (ignoring the reference to Income Test 1):
+- (b) for a person granted a supported living payment under [subpart 4](../2018/32-social-security-act-2018.md#DLM6783173) of Part 2 of the Social Security Act 2018, the rate set out in clause 1(c) of [Part 3](../2018/32-social-security-act-2018.md#DLM6784861) of Schedule 4 of that Act (ignoring the reference to Income Test 1).
 
-(3) The version of the appropriate schedule of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that applies in a child support year is the version in force on 1 January in the immediately preceding child support year.
+(3) The version of the appropriate schedule of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) that applies in a child support year is the version in force on 1 January in the immediately preceding child support year.
 
 (4) The Commissioner must ensure that notice of the applicable living allowances under this section that apply to the current and (if applicable) the previous child support year is available at all reasonable times on an Internet site maintained by or on behalf of the Inland Revenue Department.
 
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 35A(2)(a): replaced (with effect on 1 April 2015), on 25 February 2016, by [section 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 35A(2)(b): replaced (with effect on 1 April 2015), on 25 February 2016, by [section 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 35A(2)(c): repealed (with effect on 1 April 2015), on 25 February 2016, by [section 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35A(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 35A(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -1549,7 +1544,7 @@ Child Support (Assessment) Act 1989 s 56 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 38 heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 261(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 38(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 38(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 38(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(3): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(3)(a): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
@@ -2989,7 +2984,7 @@ In this Part, unless the context otherwise requires,—
 - (a) for an exemption from child support payable under a formula assessment or under an order under [section 109](#DLM255362), the minimum annual rate for that year under [section 72(1)(a)](#DLM254334):
 - (b) for an exemption from any other child support payable under this Act or from domestic maintenance, $520
 
-**social security benefit** means any benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+**social security benefit** means any benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
 
 <details><summary>Amendment history</summary>
 
@@ -2997,6 +2992,7 @@ In this Part, unless the context otherwise requires,—
 - Section 89B **hospital patient** paragraph (b): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 89B **income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 89B **income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B **social security benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -3026,7 +3022,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) the person's income for that whole period, or that part, will be or was nil, or will be or was calculated only from income consisting solely of—
   - (i) income from investments; or
-  - (ii) a social security benefit payable to the person at the rate specified in [Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
+  - (ii) a social security benefit payable to the person at the rate specified in [Part 12](../2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Social Security Act 2018 as payable to long-term hospital patients; and
 - (b) the person's income from investments (if any) during that whole period, or that part, did not or will not—
   - (i) exceed an average amount per week in that whole period, or that part, that is equal to the relevant minimum annual rate of financial support, divided by 52; and
   - (ii) if that whole period, or that part, is 1 or more full child support years in duration, exceed, in a child support year in that whole period or that part, the relevant minimum annual rate of financial support; and
@@ -3039,6 +3035,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89C: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89C(1)(a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 89C(1A): inserted, on 1 April 2014, by [section 18](../2013/12-child-support-amendment-act-2013.md#DLM4837640) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -3120,7 +3117,7 @@ In this Part, unless the context otherwise requires,—
 (1) An exemption under this subpart does not apply at any time during the whole of a child support year if,—
 
 - (a) at any time during the relevant period,—
-  - (i) in the case of an exemption under [section 89C](#DLM254741), the person receives any income (subject to section 89C(1A)) other than from investments or a social security benefit payable at the rate specified in [Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (i) in the case of an exemption under [section 89C](#DLM254741), the person receives any income (subject to section 89C(1A)) other than from investments or a social security benefit payable at the rate specified in [Part 12](../2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Social Security Act 2018 as payable to long-term hospital patients; or
   - (ii) in the case of an exemption under [section 89D](#DLM254744) or [89E](#DLM254747), the person receives any income (subject to [sections 89C(1A)](#DLM254741) and 89D(1A)) other than from investments, or employment under [section 66](../2004/50-corrections-act-2004.md#DLM295485) of the Corrections Act 2004; or
 - (b) the person receives income from investments during the relevant period that—
   - (i) exceeds, if the relevant period is less than a full child support year in duration, an average amount per week in the relevant period that is equal to the relevant minimum annual rate of financial support, divided by 52; or
@@ -3130,7 +3127,7 @@ In this Part, unless the context otherwise requires,—
 
 (3) For the purposes of this section,—
 
-**higher rate benefit** means a social security benefit payable at a rate higher than the rate specified in [Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**higher rate benefit** means a social security benefit payable at a rate higher than the rate specified in [Part 12](../2018/32-social-security-act-2018.md#DLM6784888) of Schedule 4 of the Social Security Act 2018 as payable to long-term hospital patients
 
 **relevant period**, in relation to a child support year,—
 
@@ -3141,9 +3138,11 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 89F: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89F(1)(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 89F(1)(a)(i): amended, on 1 April 2014, by [section 19A(1)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 89F(1)(a)(ii): amended (with effect on 1 April 2017), on 29 March 2018, by [section 405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 89F(1)(a)(ii): amended, on 1 April 2014, by [section 19A(2)](../2013/12-child-support-amendment-act-2013.md#DLM5967315) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89F(3) **higher rate benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -5778,7 +5777,7 @@ Where a court is considering an appeal under this Act against the disallowance b
 
 shall be a compellable witness for the Commissioner against the person who, in relation to that eligible applicant, is the liable parent, and for the liable parent against the Commissioner.
 
-(2) A person who fails to comply with this section, and who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is liable to have their rate of benefit reduced under that section.
+(2) A person who fails to comply with this section, and who is described in [section 192(1)(a) and (b)](../2018/32-social-security-act-2018.md#DLM6783508) of the Social Security Act 2018, is liable to have their rate of benefit reduced under that section.
 
 1964 No 136 s 27R(6); 1980 No 157 s 7
 
@@ -5786,6 +5785,7 @@ shall be a compellable witness for the Commissioner against the person who, in r
 
 - Section 122(1)(a): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 122(2): replaced, on 2 June 2016, by [section 221](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516286) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 122(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -5929,15 +5929,15 @@ Where any person makes default in any payment of financial support under this Ac
 
 #### 131 Social security beneficiaries to pay financial support by automatic deduction
 
-Where any person who is required to pay financial support under this Act is in receipt of any benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or under the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014, or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923),—
+Where any person who is required to pay financial support under this Act is in receipt of any benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014, or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923),—
 
 - (a) [section 129](#DLM256013) of this Act shall not apply; and
 - (b) payments of financial support shall be payable by way of automatic deduction under [Part 10](#DLM256550) of this Act from any instalment of any benefit to which the person is or may become entitled under that Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 131: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 131: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 131: amended, on 5 December 2013, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 131: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 131: amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 131: amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
@@ -9131,7 +9131,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - (b) the communication, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person of the amount of any such financial support that is in arrear and unpaid by the liable person and the enforcement actions that have been taken or are proposed for the purpose of securing payment of that amount:
 - (ba) the communication from time to time, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person, in relation to any period, of the amount of any such financial support that has been paid by the liable person for or during that period, and the date or dates on which the payment or payments have been made:
 - (c) *\[Repealed\]*
-- (d) the communication, to the General Manager of Veterans’ Affairs New Zealand or any member of the Defence Force authorised in that behalf, of information relating to the amount of financial support paid by the Commissioner pursuant to [Part 9](#DLM256501) of this Act to any person whose income is required to be determined for the purposes of the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014:
+- (d) the communication, to the General Manager of Veterans’ Affairs New Zealand or any member of the Defence Force authorised in that behalf, of information relating to the amount of financial support paid by the Commissioner pursuant to [Part 9](#DLM256501) of this Act to any person whose income is required to be determined for the purposes of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014:
 - (db) the communication, to the Chief Executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purpose of carrying into effect [subpart 4](#DLM254798) of Part 5A:
 - (dc) the communication, to the Commissioner of Police or any Police employee authorised in that behalf, of information for the purpose of carrying into effect [subpart 4](#DLM254798) of Part 5A:
 - (e) the communication, to the Chief Executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purposes of—
@@ -9186,6 +9186,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - Section 240(2)(ba): inserted, on 1 February 1999, by [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 240(2)(c): repealed, on 31 August 2017, by [section 383(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 240(2)(d): replaced, on 31 August 2017, by [section 383(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 240(2)(d): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 240(2)(db): inserted, on 26 September 2006, by [section 45(1)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(2)(dc): inserted, on 26 September 2006, by [section 45(1)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(2)(dc): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
@@ -9458,17 +9459,15 @@ shall cease to be registered under the [Family Proceedings Act 1980](../1980/94-
 - (b) shall continue in full force and effect until whichever is the earliest of the following dates:
   - (i) the date on which child support under a formula assessment commences to be payable, in accordance with this Act, to the person entitled to receive payments under the order or agreement, by the person liable to make those payments; or
   - (ii) in a case where a voluntary agreement made in relation to the child between the parties to the order or agreement is accepted by the Commissioner, the date on which that voluntary agreement first applies in accordance with [section 59](#DLM254096); or
-  - (iii) the date on which a benefit is granted under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the person who is entitled to receive payments under the order or agreement; or
+  - (iii) the date on which a benefit is granted under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) to the person who is entitled to receive payments under the order or agreement; or
   - (iv) the date that the order or agreement would have expired if this Act had not been passed,—
 
   and thereupon, at the close of that date, shall cease to remain in force or shall cease to be registered or confirmed under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), as the case may be.
 
 <details><summary>Amendment history</summary>
 
-- Section 263(2)(b)(iii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 263(2)(b)(iii): amended, on 5 December 2013, by [section 9(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 263(2)(b)(iii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 263(2)(b)(iii): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 263(2)(b)(iii): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 263(2)(b)(iii): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
 
 </details>
@@ -10671,6 +10670,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
 Statutes Amendment Act 2018 (2018 No 27): [Part 5](../2018/27-statutes-amendment-act-2018.md#DLM7227065)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874), [405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875)
@@ -10697,19 +10698,13 @@ Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (201
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 147–149](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108)
 
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
-
 [Child Support Amendment Act (No 3) 2013](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615603) (2013 No 75)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
-
 [Child Support Amendment Act 2013](../2013/12-child-support-amendment-act-2013.md#DLM4071702) (2013 No 12)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [section 239](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505242)
-
-Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
