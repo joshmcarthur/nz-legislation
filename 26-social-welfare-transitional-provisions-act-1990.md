@@ -9,9 +9,9 @@ assent: "1990-03-30"
 
 # Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/26/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/26/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 26 November 2018
 
 **Former title:** Social Welfare (Transitional Provisions) Act 1990
 
@@ -27,6 +27,7 @@ This Act is administered by the Ministry of Social Development.
 
 <details><summary>Amendment history</summary>
 
+- Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990: repealed, on 26 November 2018, by [section 456(1)](../2018/32-social-security-act-2018.md#DLM6784034) of the Social Security Act 2018 (2018 No 32).
 - Act name: amended, on 5 December 2013, by [section 6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 
 </details>
@@ -1035,7 +1036,7 @@ If any officer of the Department has, at any time before the commencement of thi
 
 <details><summary>Amendment history</summary>
 
-- Part 3 heading: amended, on 5 December 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Part 3: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
 
@@ -1043,71 +1044,37 @@ If any officer of the Department has, at any time before the commencement of thi
 
 #### 42 Interpretation
 
-In this Part and in [Schedule 3](#DLM204900), unless the context otherwise requires,—
-
-**Board** means the New Zealand Artificial Limb Board established on 1 April 1990 by [section 43(1)](#DLM204552)
-
-**existing body** means the body known as the Artificial Limb Board (also known as the New Zealand Artificial Limbs Board), being the body that the Rehabilitation Board, purporting to act pursuant to section 13 of the Rehabilitation Act 1941, purported to establish pursuant to an instrument of delegation made pursuant to a resolution of the Rehabilitation Board dated 5 March 1970
-
-**Service** means the Board as renamed by [section 43(1A)(a)](#DLM204552)
-
-**undertaking** means all property, contracts, engagements, rights, authorities, and liabilities that purport to be property, contracts, engagements, rights, authorities, and liabilities of the existing body, including any grants, subsidies, donations, and gifts.
-
 <details><summary>Amendment history</summary>
 
-- Section 42 **Board**: amended, on 5 December 2013, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 42 **Service**: inserted, on 5 December 2013, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 42: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204552"></a>
 
 #### 43 New Zealand Artificial Limb Service
 
-(1) This subsection on 1 April 1990 established a Board called the New Zealand Artificial Limb Board.
-
-(1A) After the commencement of the [Social Welfare (Transitional Provisions) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md),—
-
-- (a) the Board is renamed, and is to be known as, the New Zealand Artificial Limb Service; and
-- (b) a reference to the Board in an agreement, or in any other document, in force immediately before that commencement must be read as a reference to the Service.
-
-(2) The Service is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
-
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Service except to the extent that this Act expressly provides otherwise.
-
 <details><summary>Amendment history</summary>
 
-- Section 43 heading: amended, on 5 December 2013, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 43(1): amended, on 5 December 2013, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 43(1A): inserted, on 5 December 2013, by [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 43(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 43(2): amended, on 5 December 2013, by [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 43(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 43(3): amended, on 5 December 2013, by [section 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 43: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204556"></a>
 
 #### 44 Functions
 
-The functions of the Service are—
-
-- (a) to manufacture, import, export, market, distribute, supply, fit, repair, and maintain artificial limbs and similar devices:
-- (b) to provide rehabilitative and other services to persons in connection with artificial limbs and similar devices:
-- (c) to carry out research and development in relation to artificial limbs and similar devices:
-- (d) to advise the Minister on matters relating to artificial limbs and similar devices.
-
 <details><summary>Amendment history</summary>
 
-- Section 44: amended, on 5 December 2013, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 44(a): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
-- Section 44(b): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
-- Section 44(b): amended, on 30 June 1993, by section 6(b) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
-- Section 44(c): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
-- Section 44(d): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
+- Section 44: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204558"></a>
 
@@ -1125,30 +1092,13 @@ The functions of the Service are—
 
 #### 46 Membership of Service
 
-(1) The Service consists of 6 members appointed under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004, including—
-
-- (a) *\[Repealed\]*
-- (b) 1 member to be appointed by the Minister to represent the interests of war amputees:
-- (c) 1 member to be appointed by the Minister on the nomination of the Amputees Federation of New Zealand:
-- (d) 1 member to be appointed by the Minister on the nomination of the New Zealand Orthopaedic Association:
-- (e) 1 member to be appointed by the Minister to represent District Health Boards, which member shall be appointed on the nomination of the Minister of Health:
-- (f) 1 member to be appointed by the Minister on the nomination of a majority of the current members of the Service.
-
-(2) Members of the Service are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
 <details><summary>Amendment history</summary>
 
-- Section 46 heading: amended, on 5 December 2013, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 46(1): amended, on 5 December 2013, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 46(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 46(1)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 46(1)(b): amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/81-social-welfare-transitional-provisions-amendment-act-2007.md) of the Social Welfare (Transitional Provisions) Amendment Act 2007 (2007 No 81).
-- Section 46(1)(e): amended, on 5 December 2013, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 46(1)(f): amended, on 5 December 2013, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 46(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 46(2): amended, on 5 December 2013, by [section 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 46: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204565"></a>
 
@@ -1166,39 +1116,25 @@ The functions of the Service are—
 
 #### 48 Review of operation of Service
 
-As soon as practicable after the expiry of the period of 3 years beginning on 1 April 1990, and then at intervals of not more than 5 years, the Service must—
-
-- (a) review the operation of the Service since—
-  - (i) 1 April 1990 (in the case of the first review carried out under this paragraph); or
-  - (ii) the date of the last review carried out under this paragraph (in the case of every subsequent review); and
-- (b) consider—
-  - (i) whether the Service should be retained or abolished; and
-  - (ii) whether any amendments to this Part are necessary or desirable; and
-- (c) report its findings to the Minister.
-
 <details><summary>Amendment history</summary>
 
-- Section 48 heading: amended, on 5 December 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48: amended, on 5 December 2013, by [section 23(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48: amended, on 5 December 2013, by [section 23(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48(a): amended, on 5 December 2013, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48(a)(i): amended, on 5 December 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48(b)(i): amended, on 5 December 2013, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 48: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204568"></a>
 
 #### 49 Further provisions applying to Service
 
-The provisions set out in [Schedule 3](#DLM204900) apply in respect of the Service.
-
 <details><summary>Amendment history</summary>
 
-- Section 49 heading: amended, on 5 December 2013, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 49: amended, on 5 December 2013, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 49: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204569"></a>
 
@@ -1216,26 +1152,19 @@ The provisions set out in [Schedule 3](#DLM204900) apply in respect of the Servi
 
 #### 51 Transitional provisions applying to Board
 
-(1) On the commencement of this Act,—
+<details><summary>Amendment history</summary>
 
-- (a) the undertaking of the existing body shall vest in the Board; and
-- (b) all money that is purportedly payable to the existing body shall become payable to the Board.
+- Section 51: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
-(2) On the commencement of this Act, every person who purports to be an employee of the existing body shall become an employee of the Board but, for the purposes of every enactment, award, determination, contract, and agreement relating to the employment of each such employee, the contract of employment that that employee purports to have with the existing body shall be deemed to have been unbroken and the period of service with the existing body shall be deemed to have been a period of service with the Board.
+</details>
 
-(3) The terms and conditions of employment of each employee to whom subsection (2) applies shall, until varied, be identical with the terms and conditions that purport to be the terms and conditions of that employee's purported employment with the existing body immediately before the commencement of this Act.
-
-(4) No such employee shall be entitled to receive any payment or other benefit by reason only of that employee ceasing by virtue of this Act to be an employee of the existing body.
-
-(5) Any person who, immediately before the commencement of this Act, purported to hold office as a member of the existing body shall, on the commencement of this Act, be deemed to have been appointed under [section 46](#DLM204560) as a member of the Board for a term of 5 years, and the provisions of this Act shall apply accordingly.
-
-(6) Every agreement, contract, deed, instrument, undertaking, or notice entered into, executed, or given by the existing body, and every action taken by the existing body, before the commencement of this Act, to the extent that it would have been valid if entered into, executed, given, or taken by the Board after the commencement of this Act, is hereby validated and declared to have been lawfully entered into, executed, given, or taken.
+*\[Repealed\]*
 
 <a id="DLM204572"></a>
 
 ## Schedule 1 Rates of New Zealand superannuation and veterans' pensions
 
-ss [6](#DLM204115), [11](#DLM204161), [18A](#DLM204433)
+ss [6](#DLM204115), [11](#DLM204143), [18A](#DLM204433)
 
 <details><summary>Amendment history</summary>
 
@@ -1263,7 +1192,7 @@ s [49](#DLM204568)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 heading: amended, on 5 December 2013, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
 
@@ -1343,25 +1272,13 @@ s [49](#DLM204568)
 
 #### 7 Appointment of deputies
 
-(1) The Minister may appoint any person to be the deputy of any appointed member of the Service.
-
-(2) No person shall be appointed under subclause (1) as the deputy of any appointed member of the Service unless that person is eligible to be appointed as an appointed member of the Service.
-
-(3) *\[Repealed\]*
-
-(4) Any person who is appointed under this clause as the deputy of any member of the Service may attend any meeting of the Service in the place of the person whose deputy that person is.
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 7(1): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Schedule 3 clause 7(2): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Schedule 3 clause 7(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 3 clause 7(4): amended, on 5 December 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Schedule 3 clause 7(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 7: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204917"></a>
 
@@ -1463,13 +1380,13 @@ s [49](#DLM204568)
 
 #### 16 Superannuation or retiring allowances
 
-For the purpose of providing a superannuation fund or retiring allowance for any of the officers or employees of the Service, sums by way of subsidy may from time to time be paid into any scheme under the National Provident Fund Act 1950 containing provision for employer subsidy or into any other employer-subsidised scheme approved by the Minister of Finance for the purposes of this clause.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 16: amended, on 5 December 2013, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3 clause 16: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204936"></a>
 
@@ -1535,13 +1452,13 @@ For the purpose of providing a superannuation fund or retiring allowance for any
 
 #### 22 Exemption from income tax
 
-The income of the Service is exempt from income tax.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 22: amended, on 5 December 2013, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Schedule 3 clause 22: repealed, on 26 November 2018, by [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771) of the Artificial Limb Service Act 2018 (2018 No 34).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM204947"></a>
 
@@ -1619,13 +1536,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Artificial Limb Service Act 2018 (2018 No 34): [section 15](../2018/34-artificial-limb-service-act-2018.md#LMS41771)
+
+Social Security Act 2018 (2018 No 32): [section 456(1)](../2018/32-social-security-act-2018.md#DLM6784034)
+
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
-Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md)
-
 [Social Welfare (Transitional Provisions) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) (2013 No 132)
-
-[Social Welfare (Transitional Provisions) Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/81-social-welfare-transitional-provisions-amendment-act-2007.md) (2007 No 81)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
@@ -1655,15 +1572,13 @@ Social Security Amendment Act 1994 (1994 No 86): [section 3(4)(c)](https://githu
 
 [Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) (1993 No 149)
 
-Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58)
-
 Social Security Amendment Act (No 3) 1993 (1993 No 57): [section 10(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md)
 
 Social Security Amendment Act (No 2) 1991 (1991 No 78): [section 16(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md)
 
 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1991 (1991 No 77)
 
-[Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/4-social-welfare-transitional-provisions-amendment-act-1991.md)
+[Social Welfare (Transitional Provisions) Amendment Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/4-social-welfare-transitional-provisions-amendment-act-1991.md) (1991 No 4)
 
 Social Security Amendment Act 1991 (1991 No 1): [sections 7(2)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md), [24(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md), [32(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md)
 
