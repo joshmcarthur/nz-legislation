@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 26 November 2018
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -82,13 +82,14 @@ The purpose of this Act is—
 
 **single sharing accommodation rate** means the rate of New Zealand superannuation specified in clause 1(b) of [Schedule 1](#DLM115004) that is payable to a single person who is not living alone.
 
-(2) In this Act, unless the context otherwise requires, any expression used in [Part 1](#DLM113985) or [Schedule 1](#DLM115004) but not defined in this Act has the same meaning as it has in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) In this Act, unless the context otherwise requires, any expression used in [Part 1](#DLM113985) or [Schedule 1](#DLM115004) but not defined in this Act has the same meaning as it has in the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **living alone**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) **single living alone rate**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) **single sharing accommodation rate**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 4(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -105,7 +106,7 @@ The purpose of this Act is—
 (4) This subsection applies to person A's dependent child—
 
 - (a) who—
-  - (i) is 18 years old (despite the definition of child in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964); and
+  - (i) is 18 years old (despite the definition of child in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018); and
   - (ii) is not financially independent; and
   - (iii) is attending a school or a tertiary educational establishment; but
 - (b) only until the close of 31 December in the year in which the child turns 18 years old.
@@ -129,6 +130,7 @@ The purpose of this Act is—
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 2 September 2013, by [section 5](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365224) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 4A(4)(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -164,7 +166,7 @@ The purpose of this Act is—
 **New Zealand superannuation**—
 
 - (a) means the entitlements to New Zealand superannuation under [Part 1](#DLM113985), including both the standard and non-standard entitlements; and
-- (b) includes, for the avoidance of doubt in [Part 2](#DLM114280) and [Schedule 3](#DLM115023), entitlements to New Zealand superannuation under [Part 1](#DLM113985) as modified under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (adoption of reciprocity agreement with other countries)
+- (b) includes, for the avoidance of doubt in [Part 2](#DLM114280) and [Schedule 3](#DLM115023), entitlements to New Zealand superannuation under [Part 1](#DLM113985) as modified under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) (orders adopting reciprocity agreements) of the Social Security Act 2018
 
 **required annual capital contribution** has the same meaning as in [section 43](#DLM114296)
 
@@ -179,7 +181,7 @@ The purpose of this Act is—
 
 - Section 5(1) **board**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **net cost**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 5(1) **New Zealand superannuation** paragraph (b): amended, on 5 December 2013, by [section 13(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 5(1) **New Zealand superannuation** paragraph (b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 5(1) **subsidiary** paragraph (b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **subsidiary** paragraph (b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 5(2): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -224,13 +226,14 @@ This Act binds the Crown.
 
 (2) However, a person is not entitled to receive New Zealand superannuation in respect of any period for which he or she has made an election under any of [clause 52](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404) or [clause 68](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105440) or [clause 72](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105448) of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 to be entitled to weekly compensation under that Act rather than to New Zealand superannuation.
 
-(3) Subsection (1) applies subject to the provisions of this Part and of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(3) Subsection (1) applies subject to the provisions of this Part and of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 1990 No 26 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 7(2): amended, on 11 May 2005, by [section 63(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 7(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -302,13 +305,14 @@ No person is entitled to New Zealand superannuation unless the person—
 
 (1) New Zealand superannuation commences on the date on which the applicant becomes entitled to receive it or the date on which the application for it is received by the department, whichever is the later date.
 
-(2) This section is subject to [section 80AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+(2) This section is subject to [section 317](../2018/32-social-security-act-2018.md#DLM6783789) of the Social Security Act 2018.
 
 1990 No 26 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 11(2): added, on 2 July 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 11(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -396,7 +400,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 (4) An adjustment under this section must not reduce the weekly amounts payable under this section.
 
-(5) [Section 61H(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to every Order in Council made under subsection (2) as if that Order in Council were made under that section.
+(5) Every Order in Council made under subsection (2) has the force of law as if it was enacted by this Act.
 
 (6) Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to New Zealand superannuation payable on and after that date.
 
@@ -410,7 +414,7 @@ No person is entitled to New Zealand superannuation unless the person—
 - Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 3(2)](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988606) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(2A): amended, on 31 May 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 15(2A): amended, on 24 October 2012, by [section 3](../2012/81-new-zealand-superannuation-and-retirement-income-indexationbudget-measures.md#DLM4767507) of the New Zealand Superannuation and Retirement Income (Indexation—Budget Measures) Amendment Act 2012 (2012 No 81).
-- Section 15(5): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 15(5): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -464,7 +468,7 @@ The explanatory note of an Order in Council made under [section 15(2)](#DLM11420
 
 #### 17 Entitlement to benefits for spouses or partners of persons in long-term residential care in hospital or rest home
 
-(1) This section applies to any person who is not in long-term residential care and whose spouse or partner is in long-term residential care in a hospital or rest home, whether or not the spouse or partner is a resident assessed as requiring care (within the meaning of [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964).
+(1) This section applies to any person who is not in long-term residential care and whose spouse or partner is in long-term residential care in a hospital or rest home, whether or not the spouse or partner is a resident assessed as requiring care (as defined in [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018).
 
 (2) Every person to whom this section applies is entitled to receive—
 
@@ -472,9 +476,9 @@ The explanatory note of an Order in Council made under [section 15(2)](#DLM11420
 - (b) New Zealand superannuation at the appropriate rate payable to a person who is single, in any case where—
   - (i) that person is not entitled to New Zealand superannuation in his or her own right; but
   - (ii) his or her spouse or partner is entitled to New Zealand superannuation and was entitled to make and had made an election under [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 before 1 October 1991; or
-- (c) an emergency benefit under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 at the appropriate rate of a supported living payment payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
+- (c) an emergency benefit under [section 63](../2018/32-social-security-act-2018.md#DLM6783236) of the Social Security Act 2018 at the appropriate rate of a supported living payment payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
 
-(3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse under the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 SR 1993/250 cl 3
 
@@ -482,13 +486,15 @@ SR 1993/250 cl 3
 
 - Section 17 heading: amended, on 1 July 2006, by [section 5(1)](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374601) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
 - Section 17 heading: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 17(1): substituted, on 1 July 2006, by [section 5(2)](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374601) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Section 17(1): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 17(2)(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(2)(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(2)(b)(ii): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 17(2)(c): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 17(2)(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(3): substituted, on 1 July 2005, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 17(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -521,7 +527,7 @@ SR 1993/250 cl 4
 
 (4) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate stated in clause 3 of [Schedule 1](#DLM115004).
 
-(5) Subsection (4) does not apply to a resident assessed as requiring care (as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(5) Subsection (4) does not apply to a resident assessed as requiring care (as defined in [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in [section 11](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41551) of that Act) under [section 18](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [22(2)](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41574), [26](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41641), or [55](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41642) of that Act.
 
 (6) However, the chief executive may, at the chief executive’s discretion,—
 
@@ -537,7 +543,7 @@ SR 1993/250 cl 4
 
 (9) This section does not entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of New Zealand superannuation, as a result of hospitalisation, than would otherwise have been payable.
 
-(10) This section applies despite anything to the contrary in the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or in the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md).
+(10) This section applies despite anything to the contrary in the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or in the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 1964 No 136 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -545,8 +551,7 @@ SR 1993/250 cl 4
 
 - Section 19(2): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 19(5): substituted, on 1 July 2005, by [section 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 19(5): amended, on 20 September 2007, by [section 4(1)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
+- Section 19(5): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 19(6)(a): amended, on 10 September 2008, by [section 13(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 19(6)(a): amended, on 20 September 2007, by [section 4(2)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
 - Section 19(6)(b): repealed, on 10 September 2008, by [section 13(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
@@ -556,7 +561,7 @@ SR 1993/250 cl 4
 - Section 19(7)(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 19(10): amended, on 5 December 2013, by [section 13(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 19(10): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -569,20 +574,22 @@ SR 1993/250 cl 4
 - (a) a person receives New Zealand superannuation; and
 - (b) the person's spouse or partner is either—
   - (i) a patient in a hospital (as defined in [section 19(1)](#DLM114237)) who is in receipt of a reduced benefit under section 19(4) or (6); or
-  - (ii) a resident assessed as requiring care (as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+  - (ii) a resident assessed as requiring care (as defined in [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in [section 11](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41551) of that Act) under [section 18](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [22(2)](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41574), [26](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41641), or [55](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41642) of that Act.
 - (c) *\[Repealed\]*
 
 (2) The chief executive must grant a special disability allowance at the rate stated in clause 4 of [Schedule 1](#DLM115004), for the purpose of defraying expenses arising from the spouse’s or partner’s hospitalisation.
 
-(3) This section applies despite anything in [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 but subject to [section 68A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(3) This section applies despite anything in [subpart 14](../2018/32-social-security-act-2018.md#DLM6783277) of Part 2 of the Social Security Act 2018 (disability allowance) but subject to [sections 186](../2018/32-social-security-act-2018.md#DLM6783493) and [310](../2018/32-social-security-act-2018.md#DLM6783779) and [clause 19](../2018/32-social-security-act-2018.md#DLM6784845) of Schedule 3 of that Act (which relate to insurance payments).
 
 1964 No 136 [s 69C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 20(1)(b): substituted, on 7 July 2010, by [section 4](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043205) of the New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010 (2010 No 75).
+- Section 20(1)(b)(ii): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 20(1)(c): repealed, on 7 July 2010, by [section 4](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043205) of the New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010 (2010 No 75).
 - Section 20(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 20(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -592,13 +599,13 @@ SR 1993/250 cl 4
 
 #### 21 Effect of absence from New Zealand on New Zealand superannuation
 
-A person is not entitled to New Zealand superannuation while that person is absent from New Zealand except as provided in [sections 22 to 35](#DLM114252) or in any agreement or convention adopted under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+A person is not entitled to New Zealand superannuation while that person is absent from New Zealand except as provided in [sections 22 to 35](#DLM114252) or in any reciprocity agreement adopted under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) of the Social Security Act 2018.
 
 1990 No 26 [s 17A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 21: amended, on 5 December 2013, by [section 13(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 21: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 21: amended, on 5 January 2010, by [section 4](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609411) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 
 </details>
@@ -671,7 +678,7 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 
 (1) This subsection—
 
-- (a) applies to a country if it is not a country with whose government New Zealand has a reciprocal agreement or convention, in force under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, that relates to New Zealand superannuation; and
+- (a) applies to a country if it is not a country with whose government New Zealand has a reciprocity agreement in force under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) of the Social Security Act 2018, that relates to New Zealand superannuation; and
 - (b) applies to a person if he or she has left New Zealand at a time when he or she was—
   - (i) intending to reside for a period longer than 26 weeks in a country (or any 2 or more countries) to which this subsection applies, but not intending to reside for a period longer than 52 weeks in a specified Pacific country (within the meaning of [section 30(1)](#DLM114268)); or
   - (ii) intending to travel for a period longer than 26 weeks, but not intending to reside in any country other than New Zealand.
@@ -707,7 +714,7 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 5 January 2010, by [section 6](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609413) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
-- Section 26(1)(a): amended, on 5 December 2013, by [section 13(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 26(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -728,8 +735,8 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 - (b) any period of absence from New Zealand—
   - (i) while the person was engaged in missionary work as a member of, or on behalf of, any religious body; or
   - (ii) while the person's spouse or partner was engaged in missionary work as a member of, or on behalf of, any religious body, and the person was with his or her spouse or partner; or
-- (c) any period of absence from New Zealand while the person was treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as being resident and present in New Zealand; or
-- (d) any period of absence from New Zealand while, as the spouse or partner of a person treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)(b) of the Social Security Act 1964) treated as being resident and present in New Zealand.
+- (c) any period of absence from New Zealand while the person was treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 or regulations made under [section 421](../2018/32-social-security-act-2018.md#DLM6783991) of the Social Security Act 2018 as being resident and present in New Zealand; or
+- (d) any period of absence from New Zealand while, as the spouse or partner of a person treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 or regulations made under [section 421](../2018/32-social-security-act-2018.md#DLM6783991) of the Social Security Act 2018 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)(b) of the Social Security Act 1964) treated as being resident and present in New Zealand.
 
 (3) Subsection (2) applies to a period of absence only if the chief executive is satisfied that during it the person concerned remained ordinarily resident in New Zealand.
 
@@ -741,7 +748,9 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 5 January 2010, by [section 6](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609413) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 26A(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 26A(2)(c): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 26A(2)(d): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 26A(2)(d): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 
 </details>
@@ -785,13 +794,14 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 (2) However, in the case of an application under [section 27](#DLM114264), the date of commencement is the first pay day after the date on which the application was received by the department.
 
-(3) Subsection (2) is subject to [section 80AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+(3) Subsection (2) is subject to [section 317](../2018/32-social-security-act-2018.md#DLM6783789) of the Social Security Act 2018.
 
 1990 No 26 [s 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 28(3): added, on 2 July 2007, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 28(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -801,13 +811,19 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 (1) *\[Repealed\]*
 
-(2) A person who is receiving New Zealand superannuation overseas under [section 26](#DLM114259) is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or under any welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
+(2) A person who is receiving New Zealand superannuation overseas under section 26 is not entitled to receive any assistance under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act.
 
-(3) Despite the provisions of [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, on the death of a person who receives New Zealand superannuation overseas under [section 26](#DLM114259), the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
+(3) When a person who receives New Zealand superannuation overseas under section 26 dies, the benefit terminates (despite [sections 325 to 330](../2018/32-social-security-act-2018.md#DLM6783802) of the Social Security Act 2018) on a date—
+
+- (a) to be determined by the chief executive; and
+- (b) that must be not more than 4 weeks after the person’s date of death.
 
 (4) *\[Repealed\]*
 
-(4A) Except as provided in this section, the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (other than [sections 69G to 69I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [74(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [75A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [82(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) applies to New Zealand superannuation being paid under [section 26](#DLM114259).
+(4A) The [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) applies to New Zealand superannuation being paid under [section 26](#DLM114259), but—
+
+- (a) [sections 111](../2018/32-social-security-act-2018.md#DLM6783333), [114](../2018/32-social-security-act-2018.md#DLM6783343), [173 to 196](../2018/32-social-security-act-2018.md#DLM6783464), [204](../2018/32-social-security-act-2018.md#DLM6783540), and [206 to 219](../2018/32-social-security-act-2018.md#DLM6783545) of that Act do not apply to that New Zealand superannuation; and
+- (b) the rest of that Act applies to that New Zealand superannuation except as provided in this section.
 
 (5) *\[Repealed\]*
 
@@ -816,10 +832,10 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 <details><summary>Amendment history</summary>
 
 - Section 29(1): repealed, on 5 January 2010, by [section 7(1)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
-- Section 29(2): amended, on 2 September 2013, by [section 9](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365236) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Section 29(2): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 29(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 29(3): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 29(4): repealed, on 5 January 2010, by [section 7(3)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
-- Section 29(4A): inserted, on 5 January 2010, by [section 7(3)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 29(4A): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 29(5): repealed, on 5 January 2010, by [section 7(3)](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609416) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 
 </details>
@@ -831,7 +847,7 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 (1) In [sections 31 to 35](#DLM114270), **specified Pacific country** means a country or territory—
 
 - (a) that is listed in [Schedule 2](#DLM115022); and
-- (b) that is not a country with which New Zealand has a reciprocal agreement in force under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, which relates to the portability of New Zealand superannuation.
+- (b) that is not a country with which New Zealand has a reciprocity agreement in force under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) of the Social Security Act 2018, which relates to the portability of New Zealand superannuation.
 
 (2) The Governor-General may from time to time, by Order in Council, amend [Schedule 2](#DLM115022) by—
 
@@ -842,14 +858,14 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 (4) The Order in Council applies to payments of New Zealand superannuation under [section 31](#DLM114270) payable on or after the date on which the order takes effect.
 
-(5) [Section 61H(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
+(5) Every Order in Council made under subsection (2)(a) has the force of law as if it was enacted by this Act.
 
 1990 No 26 [s 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1)(b): amended, on 5 December 2013, by [section 13(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 30(5): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 30(1)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 30(5): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -898,7 +914,7 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 - (c) who, before he or she left New Zealand to reside in one of the countries or in the territory specified in paragraph (b), met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](#DLM113989); and
 - (d) who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be paid to him or her.
 
-(5) If subsection (4) applies, an application to be paid New Zealand superannuation in a specified Pacific country must be made in addition to an application to be paid New Zealand superannuation under [section 11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+(5) If subsection (4) applies, an application to be paid New Zealand superannuation in a specified Pacific country must be made in addition to an application to be paid New Zealand superannuation under [section 297](../2018/32-social-security-act-2018.md#DLM6783764) (and regulations made under [section 438](../2018/32-social-security-act-2018.md#DLM6784010)) of the Social Security Act 2018.
 
 (6) The applications referred to in subsection (5) may be made together or separately, and may be made—
 
@@ -912,6 +928,7 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 - Section 31(1): amended, on 1 July 2015, by [section 6(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(4): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(5): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 31(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 31(6): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 
 </details>
@@ -942,7 +959,7 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 - (a) in the case of a single person, the amount stated in clause (1)(b) of [Schedule 1](#DLM115004); and
 - (b) in the case of a person who is married or in a civil union or in a de facto relationship, the amount stated in clause (1)(c) of that schedule.
 
-(3) However, if [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies, that amount must be reduced by the amount deducted in accordance with that section.
+(3) However, if [sections 187 to 191](../2018/32-social-security-act-2018.md#DLM6783495) of the Social Security Act 2018 apply, that amount must be reduced by the amount deducted in accordance with those sections.
 
 1990 No 26 [s 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
@@ -950,6 +967,7 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 
 - Section 32(2)(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 32(2)(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 32(3): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -979,34 +997,29 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 
 #### 34 Effect on other benefits
 
-A person being paid a benefit under [section 31](#DLM114270) is not entitled to receive—
-
-- (a) any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or any other assistance under that Act.
-- (b) *\[Repealed\]*
-
-1990 No 26 [s 17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+A person being paid a benefit under [section 31](#DLM114270) is not entitled to receive any assistance under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 34(a): amended, on 2 September 2013, by [section 10(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365237) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Section 34(a): amended, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 34(b): repealed, on 2 September 2013, by [section 10(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365237) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 34: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
 <a id="DLM114279"></a>
 
-#### 35 Application of this Act and Social Security Act 1964
+#### 35 Application of this Act and Social Security Act 2018
 
 (1) [Sections 22 to 29](#DLM114252) do not apply in respect of New Zealand superannuation being paid in a specified Pacific country under [section 31](#DLM114270).
 
-(2) The [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (except [sections 74(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [75A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) applies to New Zealand superannuation being paid in a specified Pacific country under [section 31](#DLM114270).
+(2) The [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (except [sections 204](../2018/32-social-security-act-2018.md#DLM6783540), [206 to 208](../2018/32-social-security-act-2018.md#DLM6783545), [217 to 219](../2018/32-social-security-act-2018.md#DLM6783577), [311](../2018/32-social-security-act-2018.md#DLM6783783), and [313 to 315](../2018/32-social-security-act-2018.md#DLM6783785)) applies to New Zealand superannuation being paid in a specified Pacific country under [section 31](#DLM114270).
 
 1990 No 26 [s 17F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 35 heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 35(1): amended, on 5 January 2010, by [section 8](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609417) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
+- Section 35(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -3127,6 +3140,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
 Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): [clauses 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md)
 
 [New Zealand Superannuation (Political Commitment) Order 2018](../../../secondary-legislation/pco-drafted/2018/13-new-zealand-superannuation-political-commitment-order-2018.md#LMS10884) (LI 2018/13)
@@ -3146,8 +3161,6 @@ Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (201
 Social Security Amendment Act 2015 (2015 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md)
 
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
-
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
@@ -3199,7 +3212,7 @@ Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-pub
 
 [New Zealand Superannuation (Political Commitment) Order 2004](../../../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md#DLM304127) (SR 2004/431)
 
-Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101): [section 12(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
 
 Employment Relations Amendment Act (No 2) 2004 (2004 No 86): [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477)
 
