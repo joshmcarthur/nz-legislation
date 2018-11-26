@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 29 September 1989
 
@@ -15174,11 +15174,11 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 **allowance** means an allowance established by regulations made under [section 303](#DLM186860), or identified by *Gazette* notice under [section 307AB](#DLM187003)
 
-**benefit** means jobseeker support under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**benefit** means jobseeker support under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **chief executive** means the chief executive of the department
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and for the administration of [Part 25](#DLM186837)
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) and for the administration of [Part 25](#DLM186837)
 
 **specified period** means any period specified in a notice under subsection (3)
 
@@ -15221,15 +15221,17 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 (8) Information supplied by an institution under subsection (7) must be in a form previously agreed between the institution and the chief executive under the Privacy Act 1993 (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)), and may include coded information.
 
-(9) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in this section, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a tertiary institution, must first seek a report on the matter from the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(9) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in this section, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a tertiary institution, must first seek a report on the matter from the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 <details><summary>Amendment history</summary>
 
 - Section 226A: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226A(1) **allowance**: amended, on 17 May 2006, by [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 226A(1) **benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 226A(1) **benefit**: amended, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 226A(1) **benefit**: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 226A(1) **benefit**: amended, on 20 August 2012, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 226A(1) **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 226A(1) **student loan**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(1) **student loan scheme**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(2)(a): amended, on 1 November 1999, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
@@ -15242,6 +15244,7 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 - Section 226A(6)(e): amended, on 30 August 2011, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)(h): inserted, on 1 November 1999, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(6)(h): amended, on 30 August 2011, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 226A(9): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 226A(9): amended, on 20 May 2010, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
 </details>
@@ -16411,11 +16414,11 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 **allowance** means an allowance established by regulations made under [section 303](#DLM186860), or identified by *Gazette* notice under [section 307AB](#DLM187003)
 
-**benefit** means jobseeker support under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**benefit** means jobseeker support under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **chief executive** means the chief executive of the department
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and for the administration of [Part 25](#DLM186837) of this Act
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) and for the administration of [Part 25](#DLM186837) of this Act
 
 **specified period** means any period specified in a notice under subsection (3)
 
@@ -16458,18 +16461,21 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 (8) Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.
 
-(9) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in [section 226A](#DLM185127) of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(9) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in [section 226A](#DLM185127) of this Act, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 1989 No 80 [s 238B](#DLM185777)
 
 <details><summary>Amendment history</summary>
 
 - Section 235F: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 235F(1) **benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 235F(1) **benefit**: amended, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 235F(1) **benefit**: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 235F(1) **benefit**: amended, on 20 August 2012, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 235F(1) **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 235F(1) **student loan**: replaced, on 1 April 2012, pursuant to [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 235F(1) **student loan scheme**: replaced, on 1 April 2012, pursuant to [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 235F(9): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -16533,7 +16539,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
   - (i) the Authority:
   - (ii) Immigration New Zealand:
   - (iii) the administrator of the code (within the meaning of [Part 18A](#DLM185904)):
-  - (iv) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and for the administration of [Part 25](#DLM186837) of this Act:
+  - (iv) the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) and for the administration of [Part 25](#DLM186837) of this Act:
   - (v) Public Trust, if it is approved as an independent trustee for the private training establishment.
 
 (2) If a private training establishment closes, the establishment must, in respect of each student, forward his or her records kept under this section to the student's new education provider, or to the student if there is no new education provider.
@@ -16542,6 +16548,7 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 - Section 236A: replaced, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 236A(1)(a): replaced, on 13 February 2015, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 236A(1)(d)(iv): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -20416,7 +20423,7 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 
 <a id="DLM187007"></a>
 
-#### 307A Use of student allowance information for purposes of Social Security Act 1964
+#### 307A Use of student allowance information for purposes of Social Security Act 2018
 
 (1) In this section, unless the context otherwise requires,—
 
@@ -20428,12 +20435,13 @@ The provisions of [section 226A](#DLM185127) apply to any secondary school as if
 
 **beneficiary information** means information held by the department about a beneficiary
 
-**benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and includes—
+**benefit** means any of the following:
 
-- (a) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)of that Act
+- (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
+- (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **tax file number** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
@@ -20460,8 +20468,10 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 <details><summary>Amendment history</summary>
 
 - Section 307A: replaced, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 307A heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 307A(1) **allowance**: amended, on 17 May 2006, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 307A(1) **benefit** paragraph (b): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 307A(1) **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 307A(1) **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 307A(1) **tax file number**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 307A(2)(a): amended, on 1 November 1999, by [section 8(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307A(2)(b): amended, on 1 November 1999, by [section 8(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
@@ -20485,24 +20495,29 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 
 - (a) in the case of an allowance debt, by deduction from—
   - (i) any allowance; or
-  - (ii) any benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to which that person may become subsequently entitled; or
+  - (ii) any benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) to which that person may become subsequently entitled; or
 - (aa) in the case of a student loan debt, by deduction from—
   - (i) any allowance (including any case where the living costs have already been paid under the loan for the period to which the debt relates); or
-  - (ii) any benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to which that person may become subsequently entitled; or
-- (ab) in the case of a debt described in [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, by deduction from any allowance; or
+  - (ii) any benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) to which that person may become subsequently entitled; or
+- (ab) in the case of a debt described in regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018, by deduction from any allowance; or
 - (b) at the suit of the Secretary; or
-- (c) by deduction notice under [section 86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+- (c) by deduction notice under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018.
 
-(3) For the purposes of subsection (2)(c), [sections 86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86B to 86J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 apply with any necessary modifications.
+(3) For the purposes of subsection (2)(c), regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018 apply with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 307B: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 307B(1): replaced, on 1 November 1999, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307B(2)(a): replaced, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 307B(2)(aa): inserted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(aa)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 307B(2)(ab): inserted, on 1 November 1999, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/107-education-amendment-act-1999.md) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(ab): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 307B(2)(ab): amended, on 20 August 2012, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 307B(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 307B(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -29255,6 +29270,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 5](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374256)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 [Education (National Education and Learning Priorities) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) (2018 No 43)
 
