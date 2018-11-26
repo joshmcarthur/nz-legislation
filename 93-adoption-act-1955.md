@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 26 November 2018
 
 **Assent:** 27 October 1955
 
@@ -1028,6 +1028,30 @@ The enactments specified in [Schedule 1](#DLM293344) are hereby amended in the m
 
 </details>
 
+<a id="LMS139556"></a>
+
+#### 31 References to Child Welfare Officer to be read as references to social workers, etc
+
+(1) Every reference in this Act and its amendments, as in force on or after 1 April 1972, to a Child Welfare Officer must be read as a reference to a social worker.
+
+(2) Subsection (1) applies—
+
+- (a) subject to the amendments made by [section 23(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971; and
+- (b) unless the context otherwise requires.
+
+(3) This section does not affect the operation of [section 23(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (which required references to the Superintendent of Child Welfare to be read as references to the Director-General of Social Welfare under that Act) at any time or times—
+
+- (a) on or after 1 April 1972; and
+- (b) before its repeal, on 1 April 1990, by [section 36(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990.
+
+1971 No 60 [s 23(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31: inserted, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 31).
+
+</details>
+
 <a id="DLM293344"></a>
 
 ## Schedule 1 Consequential amendments
@@ -1137,6 +1161,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
