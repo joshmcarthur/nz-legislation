@@ -10,9 +10,9 @@ gazetted: "2001-10-11"
 
 # Court of Appeal Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 26 November 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -210,7 +210,7 @@ If the actual hearing time is less than the estimated hearing time, the Registra
 
 - (a) the applicant has been granted legal aid in respect of the matter for which the fee is payable; or
 - (b) the applicant has not been granted legal aid in respect of the matter for which the fee is payable and the applicant—
-  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (i) is dependent for the payment of his or her living expenses on a specified benefit (as defined in [section 198(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018) that is jobseeker support, sole parent support, a supported living payment, or an emergency benefit; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran’s pension under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
   - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
 
@@ -226,6 +226,7 @@ If the actual hearing time is less than the estimated hearing time, the Registra
 <details><summary>Amendment history</summary>
 
 - Regulation 5(3): substituted, on 1 July 2004, by [regulation 3](../2004/162-court-of-appeal-fees-amendment-regulations-2004.md#DLM264063) of the Court of Appeal Fees Amendment Regulations 2004 (SR 2004/162).
+- Regulation 5(3)(b)(i): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 5(3)(b)(ii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 5(3)(b)(ii): amended, on 21 April 2005, pursuant to [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Regulation 5(5): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -236,7 +237,7 @@ If the actual hearing time is less than the estimated hearing time, the Registra
 
 #### 6 Payment of fee may be postponed pending determination of application for waiver or review
 
-(1) The Registrar may, on application by a person who is awaiting the determination of an application under [regulation 5(1)](#DLM87801) or [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act, postpone the payment of the fee to which the application relates until the date on which the person is notified of the determination.
+(1) The Registrar may, on application by a person who is awaiting the determination of an application under [regulation 5(1)](#DLM87801) or [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Act, postpone the payment of the fee to which the application relates until the date on which the person is notified of the determination.
 
 (2) The Registrar may exercise the power under subclause (1) if satisfied that the person awaiting the determination of his or her application would be prejudiced if the matter to which the fee relates did not proceed before the determination.
 
@@ -254,14 +255,14 @@ If the actual hearing time is less than the estimated hearing time, the Registra
 
 (1) This regulation applies to a fee (the **fee**) that has been postponed under [regulation 6](#DLM87806).
 
-(2) If the effect of a determination under [regulation 5](#DLM87801) or [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act is that the fee is not to be waived, the fee—
+(2) If the effect of a determination under [regulation 5](#DLM87801) or [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Act is that the fee is not to be waived, the fee—
 
 - (a) must be paid, without delay, to the Registrar; and
 - (b) is recoverable as a debt due to the Crown in any court of competent jurisdiction.
 
 (3) Following a determination that has the effect referred to in subclause (2), the person responsible for paying the fee may not take a step in the proceeding to which the fee relates unless the fee is paid.
 
-(4) This regulation has effect subject to [regulation 6](#DLM87806) during any period that the question of the waiver of the fee is the subject of a pending application under [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+(4) This regulation has effect subject to [regulation 6](#DLM87806) during any period that the question of the waiver of the fee is the subject of a pending application under [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Act.
 
 <a id="DLM87809"></a>
 
@@ -391,6 +392,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
