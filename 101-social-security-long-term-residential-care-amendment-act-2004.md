@@ -9,9 +9,21 @@ assent: "2004-12-06"
 
 # Social Security (Long-term Residential Care) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/101/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/101/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 6 December 2004
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Long-term Residential Care) Amendment Act 2004: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -59,19 +71,15 @@ The purpose of this Act is to amend, consolidate, and clarify provisions relatin
 
 <a id="DLM322940"></a>
 
-#### 4 Minor amendments to principal Act relating to new Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+#### 4 Minor amendments to principal Act relating to new Part 4
 
 (1) Section [61EA(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is amended by repealing paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following paragraph:
 
 > - (c) is a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142; or.
 
-.
-
 (2) Section [69C(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by repealing subparagraph [(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following subparagraph:
 
 > - (ii) a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142; and
-
-.
 
 (3) Section [75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by omitting the words “a person who is a patient in a hospital receiving residential care disability services that are wholly or partly funded under the New Zealand Public Health and Disability Act 2000, and whose financial means to pay for those services have been assessed under section 69F of this Act”, and substituting the words “a person who is a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142”.
 
@@ -79,7 +87,7 @@ The purpose of this Act is to amend, consolidate, and clarify provisions relatin
 
 <a id="DLM322942"></a>
 
-#### 5 New Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 5 New Part 4 inserted
 
 The principal Act is amended by inserting, after section [135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following heading and Part:
 
@@ -394,7 +402,7 @@ The principal Act is amended by inserting, after section [135](https://github.co
 
 <a id="DLM323305"></a>
 
-#### 6 New Schedule [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted for Twenty-seventh Schedule
+#### 6 New Schedule 27 substituted for Twenty-seventh Schedule
 
 The principal Act is amended by repealing Schedule [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting Schedule 27, as set out in Schedule [1](#DLM323327) of this Act.
 
@@ -414,7 +422,7 @@ In this section and sections [8 to 11](#DLM323314),—
 
 <a id="DLM323314"></a>
 
-#### 8 Assessment as needing residential care disability services indefinitely to be treated as needs assessment under section [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+#### 8 Assessment as needing residential care disability services indefinitely to be treated as needs assessment under section 137
 
 (1) Every person who, immediately before the commencement date, had been notified as being, or had been treated as having been, assessed as requiring residential care disability services indefinitely (as referred to in section [69F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)) must, on and after the commencement date, be treated as a person who has been needs assessed under section [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act as requiring long-term residential care in a hospital or rest home indefinitely.
 
@@ -422,7 +430,7 @@ In this section and sections [8 to 11](#DLM323314),—
 
 <a id="DLM323315"></a>
 
-#### 9 Financial means assessment under section [69F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to be treated as means assessment under Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of principal Act
+#### 9 Financial means assessment under section 69F to be treated as means assessment under Part 4 of principal Act
 
 (1) The result of a financial means assessment conducted under section [69F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is to be treated as if it were a result following a means assessment under Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
@@ -454,7 +462,7 @@ In this section and sections [8 to 11](#DLM323314),—
 
 <a id="DLM323319"></a>
 
-#### 12 Related amendments to [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
+#### 12 Related amendments to New Zealand Superannuation and Retirement Income Act 2001
 
 (1) Section [17](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223) of the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is amended by repealing subsection [(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223), and substituting the following subsection:
 
@@ -471,8 +479,6 @@ In this section and sections [8 to 11](#DLM323314),—
 (4) Section [20(1)(b)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114246) of the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) is amended by repealing subparagraph [(ii)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114246), and substituting the following subparagraph:
 
 > - (ii) a resident assessed as requiring care (as defined in section 136 of the Social Security Act 1964) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142 of that Act; and
-
-.
 
 <details><summary>Amendment history</summary>
 
@@ -638,15 +644,13 @@ s [13(1)](#DLM323325)
 
 <a id="DLM323354"></a>
 
-###### Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 3(1)
 
 Insert, in the appropriate alphabetical order:
 
 > **hospital** means a hospital care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001
 >
 > **rest home** means a rest home as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001.
-
-.
 
 Repeal the definition of **residential care disability services**.
 
@@ -669,13 +673,13 @@ Omit the expression “section 132B” from paragraph (d) of the definition of *
 
 <a id="DLM323361"></a>
 
-###### Section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 3(3)
 
 Omit the words “section 69E of this Act” and substitute the words “a means assessment under Part 4”.
 
 <a id="DLM323362"></a>
 
-###### Section [10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 10A
 
 Insert after subsection [(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
@@ -683,23 +687,21 @@ Insert after subsection [(1B)](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="DLM323363"></a>
 
-###### Section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 11(2)
 
 Repeal paragraph [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (d) conducting or reviewing a means assessment under Part 4 (relating to payment for contracted care services as defined in section 136), or determining whether any such means assessment is correct; or
 
-.
-
 <a id="DLM323364"></a>
 
-###### Section [11A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 11A(1)(c)
 
 Omit the words “a financial means assessment has been made” and substitute the words “a means assessment under Part 4 has been conducted”.
 
 <a id="DLM323365"></a>
 
-###### Section [12J(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 12J(1)
 
 Omit the words “or Part 2” from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute the words “, Part 2, or Part 4”.
 
@@ -711,7 +713,7 @@ Insert after subsection [(1A)](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="DLM323366"></a>
 
-###### Section [42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 42(2)
 
 Omit the words “(other than a person whose financial means have been assessed under section 69F) is receiving residential care disability services” and substitute the words “(other than a person who has been means assessed under Part 4) is receiving long-term residential care in a hospital or rest home”.
 
@@ -725,13 +727,13 @@ Omit from paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM323368"></a>
 
-###### Section [61A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61A(1)(b)
 
 Omit the expression “section 132B” and substitute the expression “section 155”.
 
 <a id="DLM323369"></a>
 
-###### Section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 63
 
 Omit the words “section 69F or”.
 
@@ -739,36 +741,34 @@ Insert, after the expression “section 69FA”, the words “or Part 4”.
 
 <a id="DLM323370"></a>
 
-###### Section [69E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69E
 
 Repeal.
 
 <a id="DLM323371"></a>
 
-###### Section [69F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69F
 
 Repeal.
 
 <a id="DLM323372"></a>
 
-###### Section [75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 75(1)
 
 Omit the words “care institution (within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001)”.
 
 <a id="DLM323373"></a>
 
-###### Section [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 127
 
 Repeal paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (e) a more favourable means assessment under section 69FA than he or she would otherwise have been entitled to; or
 > - (f) a more favourable means assessment under Part 4 than he or she would otherwise have been entitled to—
 
-.
-
 <a id="DLM323374"></a>
 
-###### Section [132B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 132B
 
 Repeal.
 
@@ -780,7 +780,7 @@ s [13(2)](#DLM323325)
 
 <a id="DLM323376"></a>
 
-###### [Disabled Persons Community Welfare Act 1975](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789) (1975 No 122)
+###### Disabled Persons Community Welfare Act 1975 (1975 No 122)
 
 Omit section [25A(1)(c)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437104) and substitute:
 
@@ -788,7 +788,7 @@ Omit section [25A(1)(c)](../1975/122-disabled-persons-community-welfare-act-1975
 
 <a id="DLM323377"></a>
 
-###### [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) (2001 No 93)
+###### Health and Disability Services (Safety) Act 2001 (2001 No 93)
 
 Omit so much of Schedule [2](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120924) as relates to the definition of residential care disability services.
 
@@ -800,32 +800,32 @@ Omit so much of Schedule 20 as relates to section [69E](https://github.com/joshm
 
 <a id="DLM323379"></a>
 
-###### [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+###### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
 Omit so much of Schedule [6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106199) as relates to section [69F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 <a id="DLM323380"></a>
 
-###### [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) (2000 No 91)
+###### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 Omit so much of Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) as relates to section [69E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), section [69F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and section [75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 <a id="DLM323381"></a>
 
-###### [War Pensions Amendment Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) (2003 No 18)
+###### War Pensions Amendment Act 2003 (2003 No 18)
 
 Omit so much of Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) as relates to section [69E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
-**Legislative history**
+**Eprint notes**
 
-15 December 2003 Introduction (Bill 103-1)
+### 1 General
 
-19 February 2004 First reading and referral to Social Services Committee
+This is an eprint of the Social Security (Long-term Residential Care) Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-30 August 2004 Reported from Social Services Committee (Bill 103-2)
+### 2 About this eprint
 
-9 November 2004 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-30 November, 1 December Committee of the whole House (Bill 103-3) 2004
+### 3 Amendments incorporated in this eprint
 
-2 December 2004 Third reading
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
