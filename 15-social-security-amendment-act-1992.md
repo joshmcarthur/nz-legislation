@@ -9,13 +9,23 @@ assent: "1992-04-01"
 
 # Social Security Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/15-social-security-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/15-social-security-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/15/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/15-social-security-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/15-social-security-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/15/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 1 April 1992
 
-This Act is administered in the Department of Social Welfare.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-An Act to amend the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act 1992: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
+
+An Act to amend the Social Security Act 1964
 
 BE IT ENACTED by the Parliament of New Zealand as follows:
 
@@ -64,9 +74,23 @@ On and after the commencement of this section, every reference, in relation to t
 
 in any Act, Order in Council, Proclamation, regulations, notice, rules, agreement, deed, instrument, or document whatsoever shall be read as—
 
-- (e) In the case of any reference to which paragraph [(a)](#DLM259673) of this section applies—
+- (e) In the case of any reference to which paragraph (a) of this section applies—
   - (i) To an office of the Department where decisions or recommendations in relation to the matter or matters to which the Act, Order in Council, Proclamation, regulations, notice, rules, agreement, deed, instrument, or document apply are for the time being made or, as the case may require, to the office of the Department where any such decision or recommendation was taken or made; or
-  - (ii) In relation to a notice, agreement, deed, instrument, or document which has no application to an office specified in subparagraph [(i)](#DLM259673) of this paragraph, to the office of the Department to which it refers:
-- (f) In the case of any reference to which paragraph [(b)](#DLM259673) of this section applies, to the principal manager for the time being of any such office of the Department:
-- (g) In the case of any reference to which paragraph [(c)](#DLM259673) of this section applies, to a benefits review committee:
-- (h) In the case of any reference to which paragraph [(d)](#DLM259673) of this section applies, to a war pensions claims panel.
+  - (ii) In relation to a notice, agreement, deed, instrument, or document which has no application to an office specified in subparagraph (i) of this paragraph, to the office of the Department to which it refers:
+- (f) In the case of any reference to which paragraph (b) of this section applies, to the principal manager for the time being of any such office of the Department:
+- (g) In the case of any reference to which paragraph (c) of this section applies, to a benefits review committee:
+- (h) In the case of any reference to which paragraph (d) of this section applies, to a war pensions claims panel.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Social Security Amendment Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
