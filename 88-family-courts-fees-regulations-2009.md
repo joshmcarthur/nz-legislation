@@ -10,9 +10,9 @@ gazetted: "2009-04-09"
 
 # Family Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/88/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 26 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 16B(1)](../../../act/public/1980/161-family-courts-act-1980.md#DLM2061227) of the Family Courts Act 1980 and [section 187](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42205) of the Family Proceedings Act 1980, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 16B(1)](../../../act/public/1980/161-family-courts-act-1980.md#DLM2061227) of the [Family Courts Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253) and [section 187](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42205) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -157,7 +157,7 @@ The fees prescribed by these regulations include goods and services tax.
 
 - (a) the applicant has been granted legal aid in respect of the matter for which the fee is payable; or
 - (b) the applicant has not been granted legal aid in respect of the matter for which the fee is payable and the applicant—
-  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), and (j) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (i) is dependent for the payment of his or her living expenses on a specified benefit (as defined in [section 198(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018) that is jobseeker support, sole parent support, a supported living payment, or an emergency benefit; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran’s pension under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
   - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
 
@@ -172,6 +172,7 @@ The fees prescribed by these regulations include goods and services tax.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(3)(b)(i): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 7(3)(b)(ii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
@@ -324,6 +325,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
