@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 10 August 1993
 
@@ -996,7 +996,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
 - (j) political opinion, which includes the lack of a particular political opinion or any political opinion:
 - (k) employment status, which means—
   - (i) being unemployed; or
-  - (ii) being a recipient of a benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or an entitlement under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
+  - (ii) being a recipient of a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018 or an entitlement under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (l) family status, which means—
   - (i) having the responsibility for part-time care or full-time care of children or other dependants; or
   - (ii) having no responsibility for the care of children or other dependants; or
@@ -1017,6 +1017,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
 - Section 21(1)(i)(i): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 21(1)(i)(i): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
 - Section 21(1)(k)(ii): substituted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 21(1)(k)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 21(1)(k)(ii): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 21(1)(l)(iii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -5389,6 +5390,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 7](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374284)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
