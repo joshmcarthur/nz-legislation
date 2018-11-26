@@ -9,11 +9,21 @@ assent: "2001-08-07"
 
 # Social Security Amendment Act (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/44-social-security-amendment-act-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/44-social-security-amendment-act-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/44/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/44-social-security-amendment-act-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/44-social-security-amendment-act-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/44-social-security-amendment-act-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/44/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 7 August 2001
 
-This Act is administered in the Ministry of Social Welfare.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act (No 2) 2001: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -61,16 +71,16 @@ Section [74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 Section [80(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting, after the word “Act,”, the words “a sickness benefit,”.
 
-**Legislative history**
+**Eprint notes**
 
-15 May 2001 Introduction (Bill 129-1)
+### 1 General
 
-22 May 2001 First reading and referral to Social Services Committee
+This is an eprint of the Social Security Amendment Act (No 2) 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-13 June 2001 Reported from Social Services Committee (Bill 129-2)
+### 2 About this eprint
 
-24 July 2001 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-1, 2 August 2001 Committee of the whole House, third reading
+### 3 Amendments incorporated in this eprint
 
-7 August 2001 Royal assent
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
