@@ -10,7 +10,9 @@ gazetted: "2014-04-10"
 
 # Social Housing Appeals Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/118/en/2014-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/118-social-housing-appeals-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/118/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 7th day of April 2014
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 136](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772851) of the Housing Restructuring and Tenancy Matters Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development and the Ministry of Business, Innovation, and Employment.
+
+Pursuant to [section 136](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5772851) of the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,17 +60,24 @@ In these regulations, unless the context otherwise requires,—
 
 **agency** means the social housing agency appointed under [section 100](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM5770797) of the Act
 
-**benefits review committee** or **review committee** means a benefits review committee established under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**benefits review committee** or **review committee** means a benefits review committee established under [Schedule 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6784942) of the Social Security Act 2018
 
-**Social Security Appeal Authority** or **Appeal Authority** means the authority established under [section 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+**Social Security Appeal Authority** or **Appeal Authority** means the authority established under [Schedule 8](../../../act/public/2018/32-social-security-act-2018.md#DLM6784949) of the Social Security Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **benefits review committee** or **review committee**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 4 **Social Security Appeal Authority** or **Appeal Authority**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6008027"></a>
 
 #### 5 Appeals may be made to Social Security Appeal Authority
 
-(1) The body to which appeals under section 133 of the Act may be made is the Social Security Appeal Authority.
+(1) The body to which appeals under [section 133](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091028) of the Act may be made is the Social Security Appeal Authority.
 
-(2) A tenant may appeal to the Appeal Authority against a decision, determination, or assessment of the agency referred to in section 132(1) of the Act that—
+(2) A tenant may appeal to the Appeal Authority against a decision, determination, or assessment of the agency referred to in [section 132(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091027) of the Act that—
 
 - (a) has been confirmed or varied by a benefits review committee; or
 - (b) was made by the chief executive of the agency other than pursuant to a delegation.
@@ -73,13 +88,19 @@ In these regulations, unless the context otherwise requires,—
 
 #### 6 Function of benefits review committee
 
-The function of a benefits review committee is to review decisions, determinations, or assessments of the agency referred to in section 132(1) of the Act and, for that purpose, [section 10A(2) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies with all necessary modifications.
+The function of a benefits review committee is to review decisions, determinations, or assessments of the agency referred to in [section 132(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091027) of the Act and, for that purpose, [Schedule 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6784942) of the Social Security Act 2018 applies with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6008053"></a>
 
 #### 7 Review by benefits review committee
 
-(1) A tenant may apply in writing to the appropriate benefits review committee for a review of a decision, determination, or assessment of the agency referred to in section 132(1) of the Act.
+(1) A tenant may apply in writing to the appropriate benefits review committee for a review of a decision, determination, or assessment of the agency referred to in [section 132(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6091027) of the Act.
 
 (2) The application must be made—
 
@@ -128,40 +149,39 @@ The function of a benefits review committee is to review decisions, determinatio
 
 #### 9 Hearing and disposal of appeal
 
-[Sections 12K(4) to (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12M(1) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12OA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [12P to 12S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 apply to the hearing and disposal of the appeal (including matters relating to procedure) with the following modifications:
+(1) [Sections 400](../../../act/public/2018/32-social-security-act-2018.md#DLM6783955), [401(3) and (4)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783957), [403](../../../act/public/2018/32-social-security-act-2018.md#DLM6783960), [404](../../../act/public/2018/32-social-security-act-2018.md#DLM6783961), and [405 to 410](../../../act/public/2018/32-social-security-act-2018.md#DLM6783964), and [Schedule 8](../../../act/public/2018/32-social-security-act-2018.md#DLM6784949), and regulations made under [section 451](../../../act/public/2018/32-social-security-act-2018.md#DLM6784024), of the Social Security Act 2018 apply to the hearing and disposal of the appeal (including matters relating to procedure) with the following, and all other necessary, modifications:
 
-- (a) a reference in any of those sections to the chief executive is a reference to the agency:
-- (b) a reference in [section 12M(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to a decision is a reference to a decision, determination, or assessment of the agency:
-- (c) a reference in [sections 12K(4) to (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [12M(2) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to a decision or determination is a reference to a decision, determination, or assessment of the agency:
-- (d) the reference in [section 12K(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to the purposes of subsections (1A) and (1B) is a reference to the purposes of [regulation 8(2)(a) and (b)](#DLM6008019) of these regulations.
+- (a) a reference in any of those provisions to the chief executive is a reference to the agency:
+- (b) a reference in any of those provisions to a decision is a reference to a decision, determination, or assessment of the agency.
+
+(2) Appeals under [regulation 8](#DLM6008019) that are not completed on the repeal of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) continue under this regulation as inserted on that repeal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6008056"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 14 April 2014, are made under the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) (the **Act**) and provide for appeals against certain decisions of the social housing agency (the Ministry of Social Development).
-
-Under section 133 of the Act, a tenant (including a prospective tenant) may appeal against—
-
-- any decision or determination of the social housing agency made under Part 8 of the Act, the calculation mechanism, or [Schedule 3](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM270335) of the Act in respect of an income-related rent:
-- any assessment by the social housing agency relating to the eligibility of any tenant for social housing or the housing needs of a tenant.
-
-These regulations specify that the body to which these appeals may be made is the Social Security Appeal Authority (the  **appeal authority**) established under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
-
-A tenant may appeal to the appeal authority if the decision, determination, or assessment to which the appeal relates has been confirmed or varied by a benefits review committee established under [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or was made by the chief executive of the social housing agency other than under a delegation.
-
-These regulations, among other things,—
-
-- specify how an appeal to the appeal authority may be made:
-- provide for the application (with modifications) of various sections of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that relate to appeals to the appeal authority:
-- provide for the function of a benefits review committee and related matters.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 April 2014.
 
-These regulations are administered by the Ministry of Social Development and the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Housing Appeals Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
