@@ -9,11 +9,21 @@ assent: "2002-04-26"
 
 # Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/8/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/8-social-welfare-transitional-provisionsoverseas-pensions-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/8/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 26 April 2002
 
-This Act is administered in the Department of Social Welfare.
+Changes authorised by [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002: repealed, on 26 November 2018, pursuant to [section 456(1)](../2018/32-social-security-act-2018.md#DLM6784034) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -42,7 +52,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 The purpose of this Act is—
 
 - (a) to amend the principal Act, the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to enable a social security agreement with Australia to be given effect:
-- (b) to give the amendments referred to in paragraph [(a)](#DLM135316) effect in relation to any other country with which New Zealand enters into a social security agreement containing mutual assistance provisions:
+- (b) to give the amendments referred to in paragraph (a) effect in relation to any other country with which New Zealand enters into a social security agreement containing mutual assistance provisions:
 - (c) to make a minor amendment to the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) relating to overseas pensions.
 
 <a id="DLM135317"></a>
@@ -55,29 +65,25 @@ The purpose of this Act is—
 
 #### 4 Inclusion of mutual assistance provisions in reciprocity agreement
 
-Section [19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by omitting from subsections [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) the word “contains”, and substituting in each case the words “is subject to”.
+[Section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by omitting from subsections (3) and (4) the word “contains”, and substituting in each case the words “is subject to”.
 
 <a id="DLM135320"></a>
 
 #### 5 Terms and conditions for recovery of social security debts
 
-(1) Section [19B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by repealing subparagraph [(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), and substituting the following subparagraph:
+(1) [Section 19B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by repealing subparagraph (ii), and substituting the following subparagraph:
 
 > - (ii) in respect of which any right of review or appeal of the determination of the debt, under the law under which the debt was determined (other than a right of judicial review or complaint under laws relating to administrative decisions generally, or under human rights laws),—
 >   - (A) has been exhausted or has expired; or
 >   - (B) if there is no time limit for the exercise of any such right, has not been exercised, or has been exercised and the review or appeal has been finally determined; and
 
-.
-
-(2) Section [19B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by inserting, after paragraph [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), the following paragraph:
+(2) [Section 19B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by inserting, after paragraph (f), the following paragraph:
 
 > - (fa) if a party gives assistance in respect of any social security debt for which there is no time limit for exercising any right of review or appeal of the determination of the debt under the law under which the debt was determined, or for which there is a time limit but a right of review or appeal may be exercised after its expiry in the discretion of the court or tribunal or body or person concerned, or in the discretion of any other person,—
 >   - (i) the requesting institution must immediately advise the requested institution if any such right is exercised; and
 >   - (ii) the requested institution must defer recovery of the debt until notified by the requesting institution that the review or appeal is finally determined:
 
-.
-
-(3) Section [19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), the following subsection:
+(3) [Section 19B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) For the purposes of subsection (1)(a)(ii), a right of review or appeal under the law under which a debt was determined has expired—
 >
@@ -88,17 +94,15 @@ Section [19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 6 Terms and conditions for exchange of information for social security purposes
 
-Section [19C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by omitting paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), and substituting the following paragraph:
+[Section 19C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by omitting paragraph (b), and substituting the following paragraph:
 
 > - (b) the requested institution of a party may supply to the requesting institution any information about the person to whom the request relates that it holds or is lawfully able to obtain:
-
-.
 
 <a id="DLM135322"></a>
 
 #### 7 Actions by chief executive under mutual assistance provisions
 
-(1) Section [19D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by inserting, after subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), the following subsections:
+(1) [Section 19D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by inserting, after subsection (4), the following subsections:
 
 > (4A) Subsection (4B) applies if—
 >
@@ -122,15 +126,15 @@ Section [19C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 > - (b) received for a purpose set out in subsection (4A)(c); and
 > - (c) matched against information held by the chief executive using the unique identifiers assigned to the individual concerned by the competent institutions of both countries.
 
-(2) Section [19D(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by adding the words “or subsection (4B)”.
+(2) [Section 19D(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the principal Act is amended by adding the words “or subsection (4B)”.
 
 ### Amendment to Customs and Excise Act 1996
 
 <a id="DLM135324"></a>
 
-#### 8 New sections [280A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) inserted in [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+#### 8 New sections 280A and 280B inserted in Customs and Excise Act 1996
 
-The [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27) is amended by inserting, after section [280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following sections:
+The [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27) is amended by inserting, after [section 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following sections:
 
 > #### 280A Interpretation
 >
@@ -179,9 +183,9 @@ The [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM135336"></a>
 
-#### 9 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) consequentially amended
+#### 9 Privacy Act 1993 consequentially amended
 
-Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28) is amended by omitting from the item relating to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) the expression “Section 280”, and substituting the words “Sections 280 and 280B”.
+[Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28) is amended by omitting from the item relating to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) the expression “Section 280”, and substituting the words “Sections 280 and 280B”.
 
 ### Amendment to Social Security Act 1964
 
@@ -189,22 +193,20 @@ Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 10 Interpretation
 
-The definition of **Government occupational pension** in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136) is amended by adding the word “; but” and also by adding the following paragraph:
+The definition of **Government occupational pension** in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (1964 No 136) is amended by adding the word “; but” and also by adding the following paragraph:
 
 > - (d) does not include a benefit, pension, or periodical allowance of the kind set out in paragraph (a) if the person would have been entitled to receive a similar benefit, pension, or periodical allowance paid by, or on behalf of, the Government of that country under a scheme or other arrangement in respect of persons who were not employees or in the service of that Government.
 
-**Legislative history**
+**Consolidation notes**
 
-31 October 2001 Introduction (Bill 165-1)
+### 1 General
 
-13 November 2001 First reading and referral to Social Services Committee
+This is a consolidation of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-28 February 2002 Report from Social Services Committee (Bill 165-2)
+### 2 About this consolidation
 
-16 March 2002 Second reading
+This consolidation is not an official version of the legislation under [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
-18 April 2002 Committee of the whole House
+### 3 Amendments incorporated in this consolidation
 
-23 April 2002 Third reading
-
-26 April 2002 Royal assent
+Social Security Act 2018 (2018 No 32): [section 456(1)](../2018/32-social-security-act-2018.md#DLM6784034)
