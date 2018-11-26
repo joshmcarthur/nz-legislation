@@ -10,7 +10,9 @@ gazetted: "2017-05-11"
 
 # Social Welfare (Reciprocity with Australia) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/86/en/2017-05-08B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/86/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 Hon Sir William Young, Administrator of the Government
 
@@ -19,6 +21,12 @@ Hon Sir William Young, Administrator of the Government
 At Wellington this 8th day of May 2017
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Social Development.
 
 This order is made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development (made after the Privacy Commissioner had presented to the Minister for Social Development and the Minister of Justice a report on the matters referred to in subsection (2A) of that section).
 
@@ -52,13 +60,24 @@ The provisions of the Agreement on Social Security between the Government of Aus
 
 #### 5 Modification of enactments
 
-The provisions of the following enactments have effect subject to the modifications that may be required for the purpose of giving effect to the Agreement as corrected:
+(1) The provisions of the following enactments have effect subject to the modifications that may be required for the purpose of giving effect to the Agreement as corrected:
 
 - (a) the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923):
 - (b) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (c) the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
 - (d) [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014:
 - (e) the regulations and orders in force under the Acts specified in paragraphs (a) to (d).
+
+(2) A reference (however expressed) in either of the following to the former assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 26 November 2018 be read as a reference to the assistance under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) that corresponds to the former assistance (*see* [clause 4(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784302) of Schedule 1 of that Act):
+
+- (a) a provision of the agreement, or of the notes, referred to in [clause 4](#DLM7241750):
+- (b) a provision of a document related to the operation on or after 26 November 2018 of this order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(2): inserted, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM7241763"></a>
 
@@ -661,32 +680,24 @@ The Department of Foreign Affairs and Trade avails itself of this opportunity to
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7241922"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 July 2017, gives effect to the Agreement on Social Security between the Government of Australia and the Government of New Zealand entered into on 8 December 2016 (the **Agreement**) as corrected by a subsequent exchange of diplomatic notes between the Government of New Zealand and the Government of Australia.
-
-The Agreement deals with matters relating to the payment of specified social security benefits, provided for under the laws of both countries, to people who move between New Zealand and Australia. It updates and replaces the Agreement on Social Security between the Government of New Zealand and the Government of Australia, entered into on 28 March 2001, particularly to reflect—
-
-- changes to New Zealand legislation relating to civil unions and same-sex couples; and
-- the increase in the eligibility age for the Australian age pension from 65 to 67, which starts on 1 July 2017, while the eligibility age for New Zealand superannuation remains at 65. To take account of the resulting 2-year difference in the pension eligibility ages between the 2 countries, the Agreement has the effect that Australian residents applying under the Agreement will be eligible for New Zealand superannuation only if they meet the eligibility age for the Australian pension.
-
-The order revokes the [Social Welfare (Reciprocity with Australia) Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/119-social-welfare-reciprocity-with-australia-order-2002.md) (SR 2002/119).
-
-**Regulatory impact statement**
-
-The Ministry of Social Development produced a regulatory impact statement on 25 October 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.msd.govt.nz/about-msd-and-our-work/publications-resources/regulatory-impact-statements/index.html
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 11 May 2017.
 
-This order is administered by the Ministry for Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Welfare (Reciprocity with Australia) Order 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
