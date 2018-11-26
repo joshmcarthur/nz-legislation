@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 10 October 2000
 
@@ -1232,13 +1232,15 @@ A defendant on bail with an EM condition is not in custody.
 
 <a id="DLM5599606"></a>
 
-#### 30R Bail with EM condition does not affect entitlements under Social Security Act 1964
+#### 30R Bail with EM condition does not affect entitlements under Social Security Act 2018
 
-The fact that a defendant is on bail with an EM condition does not, of itself, affect any entitlement the defendant may have under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+The fact that a defendant is on bail with an EM condition does not, of itself, affect any entitlement the defendant may have under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 <details><summary>Amendment history</summary>
 
 - Section 30R: inserted, on 4 September 2013, by [section 19](../2013/66-bail-amendment-act-2013.md#DLM4454168) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 30R heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 30R: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -2758,6 +2760,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Courts Matters Act 2018 (2018 No 50): [Part 4 subpart 1](../2018/50-courts-matters-act-2018.md#DLM7371790)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 39](../2018/27-statutes-amendment-act-2018.md#DLM7227102)
 
