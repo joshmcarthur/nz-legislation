@@ -2,6 +2,7 @@
 title: "Social Security (Childcare Assistance) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/45"
 number: "SR 2006/45"
+made: "2006-03-06"
 gazetted: "2006-03-09"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-03-09"
 
 # Social Security (Childcare Assistance) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/45/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/45/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 These regulations are administered in the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Childcare Assistance) Amendment Regulations 2006: revoked, on 26 November 2018, pursuant to [regulation 295(4)](../2018/202-social-security-regulations-2018.md#LMS96968) of the Social Security Regulations 2018 (LI 2018/202).
+
+</details>
 
 <a id="DLM370036"></a>
 
@@ -102,12 +113,26 @@ Clerk of the Executive Council.
 
 These regulations, which come into force on 1 April 2006, amend the [Social Security (Childcare Assistance) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) by—
 
-- • raising the rates of childcare and OSCAR subsidies available to certain caregivers with dependent children:
-- • adjusting the period during which assistance is available during a child’s absence from an early-childhood programme or OSCAR programme and removing restrictions on the availability of assistance based on reasons for the absence:
-- • setting the hourly rate of childcare assistance during the absence at the higher of the usual hourly rate and the fee charged for keeping open the child’s place.
+- raising the rates of childcare and OSCAR subsidies available to certain caregivers with dependent children:
+- adjusting the period during which assistance is available during a child’s absence from an early-childhood programme or OSCAR programme and removing restrictions on the availability of assistance based on reasons for the absence:
+- setting the hourly rate of childcare assistance during the absence at the higher of the usual hourly rate and the fee charged for keeping open the child’s place.
 
 The amount of the raise in the subsidies is in accordance with a 3.16% increase in the All Groups Consumers Price Index.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 March 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Social Security (Childcare Assistance) Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Social Security Regulations 2018 (LI 2018/202): [regulation 295(4)](../2018/202-social-security-regulations-2018.md#LMS96968)
