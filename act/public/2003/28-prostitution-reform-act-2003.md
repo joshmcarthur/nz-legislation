@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 26 November 2018
 
 **Assent:** 27 June 2003
 
@@ -304,11 +304,17 @@ Without limiting [section 145](../2002/84-local-government-act-2002.md#DLM172978
 
 #### 18 Refusal to work as sex worker does not affect entitlements
 
-(1) A person's benefit, or entitlement to a benefit, under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may not be cancelled or affected in any other way by his or her refusal to work, or to continue to work, as a sex worker (and, in this case, that work is not suitable employment for that person under that Act).
+(1) A person's benefit, or entitlement to a benefit, under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) may not be cancelled or affected in any other way by his or her refusal to work, or to continue to work, as a sex worker (and, in this case, that work is not suitable employment for that person under that Act).
 
 (2) A person's entitlements under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) may not be lost or affected in any other way by his or her being capable of working as a sex worker if he or she refuses to do, or to continue to do, that kind of work.
 
 (3) In this section, refusal means a **refusal** to do this kind of work in general, rather than a refusal of a particular job or at a particular time.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 ### Application of Immigration Act 2009
 
@@ -932,6 +938,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018(2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
