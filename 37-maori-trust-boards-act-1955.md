@@ -9,9 +9,9 @@ assent: "1955-10-19"
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2015
+**Version as at:** 26 November 2018
 
 **Assent:** 20 October 1955
 
@@ -999,16 +999,16 @@ Nothing in the Maori Affairs Act 1953 shall prevent the alienation, assignment, 
 
 #### 41A Payments to Maori Trust Boards by Crown not to constitute income for taxation purposes
 
-(1) No money paid to a Maori Trust Board from public money pursuant to any provision contained in [Part 1](#DLM289332), and no money so paid under the corresponding provisions of any Act repealed by this Act, shall, for the purposes of the Income Tax Act 2007, or the Social Security Act 1964, or any other enactment, be deemed to be income of that Board.
+(1) No money paid to a Maori Trust Board from public money pursuant to any provision contained in [Part 1](#DLM289332), and no money so paid under the corresponding provisions of any Act repealed by this Act, shall, for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or any other enactment, be deemed to be income of that Board.
 
 (2) The provisions of subsection (1) shall apply to all money paid or payable to the Tuwharetoa Maori Trust Board pursuant to [section 10](#DLM289378).
 
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 24 October 1957, by [section 14](../1957/81-maori-purposes-act-1957.md#DLM310740) of the Maori Purposes Act 1957 (1957 No 81).
+- Section 41A(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 41A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41A(1): amended (with effect on 1 July 1989), on 26 July 1989, by [section 86(1)](../1989/44-public-finance-act-1989.md#DLM163175) of the Public Finance Act 1989 (1989 No 44).
-- Section 41A(1): amended, on 1 April 1965, pursuant to [section 135(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (1964 No 136).
 
 </details>
 
@@ -1354,17 +1354,25 @@ Where in the opinion of the Governor-General irregularities have occurred in res
 
 see section 2
 
+<a id="LMS142199"></a>
+
 #### 1 Title
 
 This Act is the [Maori Trust Boards Amendment Act 2008](../2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297500).
+
+<a id="LMS142200"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS142201"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Maori Trust Boards Act 1955.
+
+<a id="LMS142202"></a>
 
 #### 6 Validation
 
@@ -1376,17 +1384,25 @@ The election of any member of a Maori Trust Board before the commencement of thi
 
 see section 2
 
+<a id="LMS142203"></a>
+
 #### 1 Title
 
 This Act is the [Maori Trust Boards Amendment Act 2011](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009700).
+
+<a id="LMS142204"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS142205"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Maori Trust Boards Act 1955.
+
+<a id="LMS142209"></a>
 
 #### 9 Transitional provision for when new provisions apply to each Maori Trust Board
 
@@ -1431,13 +1447,19 @@ Pursuant to section 9(1)(b) of the Maori Trust Boards Amendment Act 2011, His Ex
 
 **Order**
 
+<a id="LMS142210"></a>
+
 #### 1 Title
 
 This order is the Maori Trust Boards (Transitional Provisions) Order 2012.
 
+<a id="LMS142211"></a>
+
 #### 2 Commencement
 
 This order comes into force on 10 August 2012.
+
+<a id="LMS142212"></a>
 
 #### 3 Transition dates for specified Māori Trust Boards
 
@@ -1472,6 +1494,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Te Aupouri Claims Settlement Act 2015 (2015 No 77): [section 206](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576990)
 
@@ -1530,8 +1554,6 @@ Lake Waikaremoana Act 1971 (1971 No 152): [sections 5(2)](../1971/152-lake-waika
 Maori Purposes Act 1971 (1971 No 151): [section 8](../1971/151-maori-purposes-act-1971.md#DLM405535)
 
 Maori Purposes Act 1968 (1968 No 127): [section 13(1)](../1968/127-maori-purposes-act-1968.md#DLM388706)
-
-Social Security Act 1964 (1964 No 136): [section 135(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 Maori Trust Boards Amendment Act 1962 (1962 No 47)
 
