@@ -10,9 +10,9 @@ gazetted: "2017-08-03"
 
 # Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 26 November 2018
 
 Patsy Reddy, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Inland Revenue Department.
 
-This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
 
 **Order**
 
@@ -58,14 +58,14 @@ This order comes into force on 31 August 2017.
 
 **benefit** means—
 
-- (a) a benefit within the meaning of paragraphs (a) and (b) of the definition of benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
-- (b) any other amount that is payable or may be paid under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), including—
-  - (i) a funeral grant that may be paid under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-  - (ii) any special assistance grant that may be paid under any welfare programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+- (a) a benefit within the meaning of paragraph (a) of the definition of benefit in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; and
+- (b) any other amount that is payable or may be paid under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), including—
+  - (i) a funeral grant that may be paid under [subpart 15 of Part 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6783286) of that Act; and
+  - (ii) any special assistance payable under a programme approved under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act
 
 **contact information** means information that may be used to contact an identifiable individual or that individual’s nominated representative, including names, email and postal addresses, and telephone numbers
 
-**dependent child** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**dependent child** has the same meaning as in paragraph (a) of the definition of that term in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **domestic relationship** means a current or previous relationship between an identifiable individual and another person who is or was—
 
@@ -131,7 +131,9 @@ This order comes into force on 31 August 2017.
 **subsidies** means 1 or more of—
 
 - (a) Working for Families tax credits payable under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342); and
-- (b) community services cards available under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
+- (b) community services cards available under regulations made, or deemed to have been made, under 1 or both of—
+  - (i) [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000; and
+  - (ii) [section 437](../../../act/public/2018/32-social-security-act-2018.md#DLM6784009) of the Social Security Act 2018; and
 - (c) student loans payable under the student loan scheme as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011; and
 - (d) student allowances payable under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
 - (e) child support payable under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150); and
@@ -149,6 +151,14 @@ This order comes into force on 31 August 2017.
 **Working for Families tax credit** has the meaning given to WFF tax credit in [section MA 8](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518423) of the Income Tax Act 2007.
 
 (2) Any term that is used but not defined in this order has the same meaning as in [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **benefit**: replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Clause 3(1) **dependent child**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Clause 3(1) **subsidies** paragraph (b): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM7358703"></a>
 
@@ -381,5 +391,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 44](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512395)
