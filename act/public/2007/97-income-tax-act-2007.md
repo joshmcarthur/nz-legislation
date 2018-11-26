@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 1 November 2007
 
@@ -10218,10 +10218,10 @@ employment income, exempt income, foreign-sourced amount, income, transitional r
 
 (2) In this section, **overseas pension** means—
 
-- (a) an overseas pension, to the extent of sums subtracted under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, by the department currently responsible for administering that Act, from—
-  - (i) a monetary benefit paid under that Act; or
-  - (ii) a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
-- (b) an overseas pension to the extent to which it is subject to an arrangement under [section 70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+- (a) an overseas pension, to the extent of amounts deducted under [section 189](../2018/32-social-security-act-2018.md#DLM6783504) of the Social Security Act 2018, by the department currently responsible for administering that Act, from—
+  - (i) a monetary benefit paid under that Act (other than [section 380](../2018/32-social-security-act-2018.md#DLM6783894), which relates to reciprocity agreements with other countries); or
+  - (ii) a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) of that Act:
+- (b) an overseas pension to the extent to which it is subject to an arrangement under [section 190](../2018/32-social-security-act-2018.md#DLM6783505) of the Social Security Act 2018.
 
 amount, exempt income, New Zealand superannuation, overseas pension, pay, portable New Zealand superannuation, portable veteran’s pension, veteran’s pension
 
@@ -10233,9 +10233,7 @@ amount, exempt income, New Zealand superannuation, overseas pension, pay, portab
 - Section CW 28(1)(a)(iii): inserted, on 31 March 2015, by [section 12(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320717) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CW 28(1)(a)(iv): inserted, on 31 March 2015, by [section 12(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320717) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CW 28(1)(a)(v): inserted, on 31 March 2015, by [section 12(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320717) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section CW 28(2)(a)(i): amended, on 17 July 2013, by [section 15(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CW 28(2)(a)(ii): amended, on 5 December 2013, by [section 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section CW 28(2)(b): amended, on 17 July 2013, by [section 15(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 28(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section CW 28 list of defined terms **income-tested benefit**: repealed, on 17 July 2013, by [section 15(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165821) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -10361,7 +10359,7 @@ exempt income, pay
 
 (1) The following are exempt income:
 
-- (a) a monetary benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), except an income-tested benefit:
+- (a) a monetary benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), except an income-tested benefit:
 - (b) a payment under Part 5 or 13 of the Accident Insurance Act 1998, or under [Part 11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of the Accident Compensation Act 2001, of any of the following kinds:
   - (i) a payment to an insured person for treatment or rehabilitation:
   - (ii) an independence allowance:
@@ -10369,7 +10367,7 @@ exempt income, pay
   - (iv) a survivor’s grant:
   - (v) a childcare payment:
 - (ba) a payment under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
-- (c) a participation allowance under regulations made under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+- (c) a participation allowance under regulations made under [section 429](../2018/32-social-security-act-2018.md#DLM6784000) of the Social Security Act 2018:
 - (d) a disabled workshop payment:
 - (e) an amount derived by a trustee of a trust created for the benefit of persons harmed by thalidomide, or a distribution to a beneficiary from the trust:
 - (f) an amount derived by a trustee of the New Zealand Agent Orange Trust that represents the settlement fund and income attributable to the fund, or a distribution to a beneficiary from the trust.
@@ -10384,8 +10382,10 @@ amount, disabled workshop payment, exempt income, income, income-tested benefit,
 
 <details><summary>Amendment history</summary>
 
+- Section CW 33(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section CW 33(1)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CW 33(1)(ba): inserted, on 14 July 2017, by [section 146](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064736) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section CW 33(1)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -30228,7 +30228,7 @@ adjusted tax value, amount, depreciation recovery income, income year, property
 
 <details><summary>Amendment history</summary>
 
-- Section EE 52(4) header: inserted (with effect on 25 June 2013), on 27 February 2014, by [section 49](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603804) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EE 52(4) heading: inserted (with effect on 25 June 2013), on 27 February 2014, by [section 49](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603804) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EE 52(4): inserted (with effect on 25 June 2013), on 27 February 2014, by [section 49](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603804) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
@@ -44262,8 +44262,8 @@ amount, assessable income, income year, life fund PIE, life insurance, life insu
 - Section EY 2(3): replaced (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 80(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EY 2(4): amended (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 30 March 2017, by [section 80(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EY 2(5): replaced, on 30 March 2017 (applying for income years beginning after this date), by [section 80(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section EY 5B heading: inserted (with effect on 1 April 2016 and applying for transfers occurring on or after the beginning of the 2016–17 income year), on 30 March 2017, by [section 80(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section EY 5B: inserted (with effect on 1 April 2016 and applying for transfers occurring on or after the beginning of the 2016–17 income year), on 30 March 2017, by [section 80(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 2(5B) heading: inserted (with effect on 1 April 2016 and applying for transfers occurring on or after the beginning of the 2016–17 income year), on 30 March 2017, by [section 80(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EY 2(5B): inserted (with effect on 1 April 2016 and applying for transfers occurring on or after the beginning of the 2016–17 income year), on 30 March 2017, by [section 80(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832415) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -63917,7 +63917,7 @@ income tax, income year, non-complying trust, pay, taxable distribution, termina
   - (ii) from a testamentary trust described in [section HC 37](#DLM1517375):
   - (iii) from a Maori authority:
   - (iv) directly from a group investment fund:
-  - (v) by a person for whom a child disability allowance is paid under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+  - (v) by a person for whom a child disability allowance is paid under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 **Relationship with other provisions**
 
@@ -63930,6 +63930,7 @@ amount, beneficiary income, excluded income, group investment fund, income year,
 <details><summary>Amendment history</summary>
 
 - Section HC 35(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 266(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178568) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 35(4)(b)(v): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -77402,7 +77403,7 @@ In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 
 **Best Start tax credit** means a tax credit under [section MG 1](#LMS63782) (Best Start tax credit entitlement)
 
-**chief executive** means the chief executive of the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**chief executive** means the chief executive of the department currently responsible for administering the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **child tax credit** means the component of the WFF tax credit that is calculated using the formula in [section MZ 2](#DLM1518624) (Calculation of child tax credit)
 
@@ -77462,6 +77463,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 - Section MA 8 **abating WFF tax credit**: inserted, on 1 April 2008, by [section 455(1)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **Best Start credit abatement**: inserted, on 1 July 2018, by [section 10(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 **Best Start tax credit**: inserted, on 1 July 2018, by [section 10(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MA 8 **chief executive**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MA 8 **child tax credit**: amended, on 1 April 2008, by [section 455(1)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family assistance credit**: repealed, on 1 April 2008, by [section 455(1)(c)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family credit abatement**: amended, on 1 April 2008, by [section 455(1)(d)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -78088,10 +78090,10 @@ civil union partner, de facto partner, family scheme income, income year, non-re
 - (j) compensation for a loss other than a loss of income:
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
-- (l) a monetary benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that is exempt income:
+- (l) a monetary benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) that is exempt income:
 - (m) a pension or allowance under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) that is exempt income:
 - (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
-- (o) an amount that is declared not to be income for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) by a regulation under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
+- (o) an amount that is declared not to be income for the purposes of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) by regulations made under [section 422](../2018/32-social-security-act-2018.md#DLM6783992) of that Act:
 - (p) included in the family scheme income of the person under another section:
 - (q) expressly excluded from the family scheme income of the person under another section:
 - (r) a payment—
@@ -78116,7 +78118,9 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(g): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)(kb): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section MB 13(2)(l): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)(m): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section MB 13(2)(o): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by [section 7](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691722) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13 list of defined terms **trustee**: inserted, on 1 April 2015, by [section 137(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736143) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -78757,7 +78761,7 @@ in-work tax credit
 
 **Inclusions**
 
-(2) A child for whom payments are made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, or a child for whom a benefit is paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is treated as financially dependent on the person.
+(2) A child for whom payments are made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, or a child for whom an orphan’s benefit or an unsupported child’s benefit is paid under [section 43](../2018/32-social-security-act-2018.md#LMS5959) or [46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018, is treated as financially dependent on the person.
 
 **Relationship with section MC 8**
 
@@ -78770,6 +78774,7 @@ child, in-work tax credit, principal caregiver
 <details><summary>Amendment history</summary>
 
 - Section MD 6(1): amended, on 1 April 2008, by [section 471(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172784) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 6(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MD 6(2): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MD 6(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 358(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178660) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 6(3): added (with effect on 1 April 2008), on 6 October 2009, by [section 358(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178660) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -79930,7 +79935,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 
 **Review of in-work tax credit and parental tax credit**
 
-(4) The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), must cause a review to be undertaken of the amounts of the in-work tax credit and the parental tax credit allowable under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621).
+(4) The Minister responsible for the Inland Revenue Department, in consultation with the Minister responsible for the department currently responsible for administering the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), must cause a review to be undertaken of the amounts of the in-work tax credit and the parental tax credit allowable under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621).
 
 **Timing of review**
 
@@ -79966,6 +79971,7 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, parent
 - Section MF 7(2C) heading: inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(2C): inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MF 7(4): amended, on 1 April 2008, by [section 489(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **family support**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -101802,7 +101808,7 @@ In this Act, unless the context requires otherwise,—
 
 **chief executive of the administering department**—
 
-- (a) means the chief executive, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), of the department responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
+- (a) means the chief executive, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), of the department responsible for administering the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and
 - (b) includes any person authorised to perform any of the functions of the chief executive
 
 **child** in [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definition of **dependent child**, means a person who is not in a marriage, civil union, or de facto relationship, and who—
@@ -102303,7 +102309,7 @@ In this Act, unless the context requires otherwise,—
   - (iii) who is financially dependent on that person:
 - (b) for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, does not include a child in relation to whom—
   - (i) a payment is made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
-  - (ii) a benefit is being paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+  - (ii) an orphan’s benefit or unsupported child’s benefit is being paid under [section 43](../2018/32-social-security-act-2018.md#LMS5959) or [46](../2018/32-social-security-act-2018.md#LMS5963) of the Social Security Act 2018:
 - (c) despite paragraph (b)(i), for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, includes a child or a young person, as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989,—
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
@@ -103028,8 +103034,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) as the self-employment of a person in a business, manufacture, profession, trade, or undertaking carried on for pecuniary profit for not less than an average of 30 hours each week; or
   - (iii) for any number of hours that is regarded as full-time employment for the purpose of an agreement, award, or contract relating to the employment; or
 - (b) in receipt of a basic grant or an independent circumstances grant under the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277) or any regulations in substitution for those regulations; or
-- (c) in receipt of payments under a Government-assisted scheme that the chief executive of the administering department considers analogous to a benefit payable under any of [Parts 1A to 1P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-- (d) in receipt of a benefit, as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+- (c) receiving payments under a Government-assisted scheme that the chief executive of the administering department considers analogous to a benefit payable under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (as the term benefit is defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of that Act); or
+- (d) receiving a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **first business day**, in relation to provisional tax, means—
 
@@ -103621,17 +103627,14 @@ In this Act, unless the context requires otherwise,—
 - (a) for a person who has elected, under [section 38](../1994/166-tax-administration-act-1994.md#DLM351171) of the Tax Administration Act 1994 and with the Commissioner’s consent, to have a period not ending on 31 March, the elected period (which may be less than a year in some cases):
 - (b) for any other person, the tax year
 
-**income-tested benefit** means any of the following benefits paid or payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+**income-tested benefit** means any of the following benefits paid or payable under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
 
-- (a) sole parent support:
-- (b) emergency benefit:
-- (c) *\[Repealed\]*
-- (d) supported living payment:
-- (e) *\[Repealed\]*
-- (f) jobseeker support:
-- (g) *\[Repealed\]*
-- (h) young parent payment:
-- (i) youth payment
+- (a) jobseeker support:
+- (b) sole parent support:
+- (c) supported living payment:
+- (d) youth payment:
+- (e) young parent payment:
+- (f) emergency benefit
 
 **increase in savings**
 
@@ -104565,7 +104568,7 @@ In this Act, unless the context requires otherwise,—
   - (iii) *\[Repealed\]*
 - (c) does not include—
   - (i) portable New Zealand superannuation; or
-  - (ii) a supplement or benefit paid or payable under any of [sections 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+  - (ii) a supplement or benefit paid or payable under any of [sections 65](../2018/32-social-security-act-2018.md#DLM6783242) (accommodation supplement), [85](../2018/32-social-security-act-2018.md#DLM6783280) (disability allowance), [90](../2018/32-social-security-act-2018.md#DLM6783287) (funeral grants, *see also* regulations made under [section 427](../2018/32-social-security-act-2018.md#DLM6783997)), and [96](../2018/32-social-security-act-2018.md#DLM6783290) (temporary additional support) of the Social Security Act 2018
 
 **New Zealand superannuitant**, for a tax year,—
 
@@ -105151,13 +105154,13 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [section 26(2)(a)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001, or under section 26(2)(b) where the superannuitant is residing in a country to which section 26(1)(a) of that Act applies; or
 - (b) [section 31](../2001/84-new-zealand-superannuation-act-2001.md#DLM114270) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
+- (c) [section 380](../2018/32-social-security-act-2018.md#DLM6783894) (orders adopting reciprocity agreements) of the Social Security Act 2018
 
 **portable veteran’s pension** means a veteran's pension paid or payable overseas under—
 
 - (a) [section 182(1)(a)](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans' Support Act 2014, or under section 182(1)(b) where the pensioner is residing in a country to which [section 181(a)](../2014/56-veterans-support-act-2014.md#DLM5537700) of that Act applies; or
 - (b) [section 191](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans' Support Act 2014; or
-- (c) [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
+- (c) [section 380](../2018/32-social-security-act-2018.md#DLM6783894) (orders adopting reciprocity agreements) of the Social Security Act 2018
 
 **portfolio allocation period**
 
@@ -106927,6 +106930,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **charitable purpose** paragraph (b)(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **charitable purpose** paragraph (b)(ii): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 243(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **chief executive**: amended, on 1 July 2018, by [section 23(5)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **chief executive of the administering department** paragraph (a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **child**: amended, on 1 July 2018, by [section 23(6)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **child**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -107026,6 +107030,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dependent child**: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by [section 7(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 **dependent child** paragraph (b): amended, on 1 July 2018, by [section 23(9)(a)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section YA 1 **dependent child** paragraph (b)(ii): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **dependent child** paragraph (c): amended, on 1 July 2018, by [section 23(9)(b)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (c)(iii): amended, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (d): inserted, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -107193,8 +107198,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **financial liability**: inserted, on 30 June 2014, by [section 144(14)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **financial risk**: inserted, on 1 July 2010, by [section 557(72)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section YA 1 **financially independent** paragraph (c): amended, on 15 July 2013, by [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 **financially independent** paragraph (d): amended, on 20 August 2012, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 **financially independent** paragraph (c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section YA 1 **financially independent** paragraph (d): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **first tracking date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(74)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 117(7)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **fixed establishment** paragraph (c)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -107312,14 +107317,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **income from personal exertion**: repealed, on 1 April 2018, by [section 243(39)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income tax liability** paragraph (a)(ii): substituted, on 1 April 2010, by [section 557(97)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **income-tested benefit** paragraph (a): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 **income-tested benefit** paragraph (c): repealed, on 20 August 2012, by [section 26(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section YA 1 **income-tested benefit** paragraph (d): replaced, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 **income-tested benefit** paragraph (e): repealed, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 **income-tested benefit** paragraph (f): replaced, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 **income-tested benefit** paragraph (g): repealed, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section YA 1 **income-tested benefit** paragraph (h): inserted, on 20 August 2012, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section YA 1 **income-tested benefit** paragraph (i): inserted, on 20 August 2012, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 **income-tested benefit**: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **increase in savings**: repealed, on 2 June 2016, by [section 71(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **independent living**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(21)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **indirect attributing interest**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 235(23)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -107521,6 +107519,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **New Zealand superannuation** paragraph (b)(i): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(iii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **New Zealand superannuation** paragraph (c)(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **New Zealand superannuitant** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(28)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Niue International Trust Fund**: inserted, on 1 April 2008, by [section 550(32)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -107670,11 +107669,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **policyholder net loss**: repealed, on 1 July 2010, by [section 557(153)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **policyholder unvested liabilities**: inserted, on 1 July 2010, by [section 118(19)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable New Zealand superannuation**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 **portable New Zealand superannuation** paragraph (c): amended, on 5 December 2013, by [section 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section YA 1 **portable New Zealand superannuation** paragraph (c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **portable veteran's pension**: substituted, on 5 January 2010, by [section 118(20)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **portable veteran’s pension** paragraph (a): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section YA 1 **portable veteran’s pension** paragraph (b): replaced, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
-- Section YA 1 **portable veteran's pension** paragraph (c): amended, on 5 December 2013, by [section 12(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section YA 1 **portable veteran’s pension** paragraph (c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **portfolio allocation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio calculation period**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **portfolio class fraction**: repealed, on 1 April 2010, by [section 557(154)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -109985,9 +109984,9 @@ accident compensation payment, amount, business, company, debenture, deduction, 
 - Section YD 4(11)(b)(i): replaced, on 30 March 2017, by [section 294](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832853) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 4(17B) heading: inserted, on 1 April 2008, by [section 26(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4(17B): inserted, on 1 April 2008, by [section 26(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YD 4(17C) header: inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 4(17C) heading: inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17C): inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section YD 4(17D) header: inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 4(17D) heading: inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4(17D): inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms **dividend**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - List of defined terms **double tax agreement**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
@@ -130284,6 +130283,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): [Part 1](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505811)
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100): [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990)
@@ -130348,8 +130349,6 @@ Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [Part 2](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198113)
 
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
-
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 92–97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740480), [126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
@@ -130368,8 +130367,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
-
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [section 16](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250)
 
 State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [clause 5](../../../secondary-legislation/pco-drafted/2012/346-state-owned-enterprises-kiwirail-holdings-limited-order-2012.md#DLM4898508)
@@ -130377,8 +130374,6 @@ State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346): [c
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [Part 2](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985816)
 
 Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80): [section 3](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307)
-
-Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 26(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
