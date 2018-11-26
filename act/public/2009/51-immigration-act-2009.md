@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 16 November 2009
 
@@ -7174,7 +7174,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 #### 298 Information matching to verify social security benefit matters
 
-(1) The purpose of this section is to facilitate the disclosure of information between the Department and the department of State for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (the **responsible department**) for the purposes of verifying—
+(1) The purpose of this section is to facilitate the disclosure of information between the Department and the department of State for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (the **responsible department**) for the purposes of verifying—
 
 - (a) the entitlement or eligibility of any person to or for any benefit; or
 - (b) the amount of any benefit to which any person is or was entitled or for which any person is or was eligible.
@@ -7225,10 +7225,11 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of that department to receive information from the chief executive of the Department in accordance with this section
 
-**benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 but includes—
+**benefit** means any of the following:
 
-- (a) a lump sum payable under any of [sections 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+- (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
+- (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act
 
 **identifying information**, in relation to a person, includes—
 
@@ -7241,7 +7242,9 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 <details><summary>Amendment history</summary>
 
+- Section 298(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 298(4)(g): amended, on 7 May 2015, by [section 76](../2015/48-immigration-amendment-act-2015.md#DLM5655154) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 298(7) **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -7249,7 +7252,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 #### 299 Information matching to recover costs of visa holder's social security benefit from sponsor
 
-(1) The purpose of this section is to facilitate the disclosure of information between the department of State for the time being responsible for the administration of the Social Security Act 1964 (the **responsible department**) and the Department for the purpose of enabling the Department to recover from a sponsor (as defined in [section 48](#DLM2386202) of this Act) the costs of any benefit paid to a person that are recoverable under an undertaking given by the sponsor under that section in accordance with [section 55](#DLM2386204).
+(1) The purpose of this section is to facilitate the disclosure of information between the department of State for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (the **responsible department**) and the Department for the purpose of enabling the Department to recover from a sponsor (as defined in [section 48](#DLM2386202) of this Act) the costs of any benefit paid to a person that are recoverable under an undertaking given by the sponsor under that section in accordance with [section 55](#DLM2386204).
 
 (2) The chief executive of the Department and the chief executive of the responsible department may, for the purposes of this section, make arrangements between them in writing for the disclosure of information under this section and, in accordance with those arrangements, the chief executive of the Department may supply to the chief executive of the responsible department identifying information about any person in respect of whom an undertaking relating to the payment of a benefit has been given under [section 48](#DLM2386202) of this Act.
 
@@ -7279,10 +7282,11 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 **authorised officer** means an officer, employee, or agent of the Department who is authorised by the chief executive of the Department to receive information from the chief executive of the responsible department in accordance with this section
 
-**benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 but includes—
+**benefit** means any of the following:
 
-- (a) a lump sum payable under any of [sections 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
-- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
+- (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
+- (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act
 
 **identifying information**, in relation to a person, includes—
 
@@ -7290,6 +7294,13 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) any aliases known to the Department to be used by the person:
 - (c) the person's date of birth:
 - (d) the person's address.
+
+<details><summary>Amendment history</summary>
+
+- Section 299(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 299(6) **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM2391009"></a>
 
@@ -13709,6 +13720,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 8](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374307) (except section 106(2) and (6))
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
