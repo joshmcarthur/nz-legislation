@@ -9,11 +9,19 @@ assent: "2017-06-14"
 
 # Care and Support Workers (Pay Equity) Settlement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2017-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 14 June 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -70,7 +78,7 @@ In this Act, unless the context otherwise requires,—
     - (A) assisting the person to continue to live in the person’s home or in the community (such as personal care and household management services); or
     - (B) assisting a person who has a disability to work in the community; or
     - (C) supporting the person’s rehabilitation from an injury covered by the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) and to achieve and sustain the person’s maximum level of participation in everyday life; and
-  - (ii) long-term residential care in a hospital or a rest home that is assessed as required under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but
+  - (ii) long-term residential care in a hospital or a rest home that is assessed as required under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 or [sections 27 to 29](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41584) of the Residential Care and Disability Support Services Act 2018; but
 - (b) does not include mental health services
 
 **care and support worker**—
@@ -142,6 +150,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means the worker’s wage for an hour’s work in the worker’s substantive position; and
 - (b) does not include any other amounts paid, including an amount paid for working overtime, for working at night or on a weekend, or for acting in a position for which there is a higher hourly wage.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **care and support services** paragraph (a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM7269144"></a>
 
@@ -287,7 +301,7 @@ An employer’s failure to comply with [section 12](#DLM7269154) constitutes gro
 (1) An employment agreement that contains a term or condition that excludes, restricts, or reduces a care and support worker’s entitlements under this Act—
 
 - (a) has no effect to the extent that it does so, regardless of whether the term or condition was agreed before or after the commencement of this Act; but
-- (b) is not an illegal contract under the [Illegal Contracts Act 1970](../2000/24-employment-relations-act-2000.md#DLM58316) or the [Contract and Commercial Law Act 2017](5-contract-and-commercial-law-act-2017.md#DLM6844000).
+- (b) is not an illegal contract under the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) or the [Contract and Commercial Law Act 2017](5-contract-and-commercial-law-act-2017.md#DLM6844000).
 
 (2) Each employment agreement between an employer and a care and support worker that was agreed before the commencement of this Act is deemed to be varied in accordance with [sections 9 to 12](#DLM7269150).
 
@@ -469,14 +483,20 @@ where—
 
 (3) In this clause, **Labour Cost Index** means the Labour Cost Index (all sectors, salary and wage rates, including overtime) published by Statistics New Zealand.
 
-**Legislative history**
+**Reprints notes**
 
-2017-05-25 Introduction (Bill 267–1), first reading and referral to Health Committee
+### 1 General
 
-2017-06-06 Reported from Health Committee, second reading
+This is a reprint of the Care and Support Workers (Pay Equity) Settlement Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-06-08 Committee of the whole House, third reading
+### 2 Legal status
 
-2017-06-14 Royal assent
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This Act is administered by the Ministry of Health.
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
