@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -23,7 +23,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment and the Ministry of Social Development.
+This Act is administered by the Ministry of Housing and Urban Development and the Ministry of Social Development.
 
 <details><summary>Amendment history</summary>
 
@@ -71,7 +71,7 @@ An Act to—
 **additional resident**, in relation to any social housing, means a person who—
 
 - (a) is aged 16 years or over; and
-- (b) is financially independent (within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964); and
+- (b) is financially independent (as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018); and
 - (c) resides or is to reside in the housing; but
 - (d) is not an applicable person
 
@@ -144,7 +144,7 @@ An Act to—
 
 **HNZ housing** means premises (whether owned by the Crown, HNZ, or any other person) let or to be let by or on behalf of HNZ for occupation by any person as a place of residence
 
-**income-related purpose** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**income-related purpose** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **income-related rent**,—
 
@@ -231,6 +231,7 @@ An Act to—
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **additional resident**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **additional resident** paragraph (b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **agency**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **applicable person**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **appointed day**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -250,6 +251,7 @@ An Act to—
 - Section 2(1) **HNZ**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **HNZ housing**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **income-related purpose**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) **income-related purpose**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **income-related rent**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **joint Ministers**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -622,7 +624,7 @@ the goods or services shall, to the extent that those terms and conditions are n
 
 made between the owner for the time being of the land and the holder for the time being of the lease, licence, permit, or right.
 
-1986 No 124 [s 23(7), (8), (8A)](../1986/124-state-owned-enterprises-act-1986.md#DLM98067); 1992 No 27 [s 4](27-state-owned-enterprises-amendment-act-1992.md#DLM261068)
+1986 No 124 [s 23(7), (8), (8A)](../1986/124-state-owned-enterprises-act-1986.md#DLM98067); 1992 No 27 [s 4](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
 
 <a id="DLM269631"></a>
 
@@ -1603,18 +1605,18 @@ Section 56(2) — Part 7 is brought into force on 14 April 2014 by SR 2013/480. 
 
 In this Part, unless the context otherwise requires,—
 
-**benefit** means—
+**benefit** means any of the following:
 
-- (a) a benefit as defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
-- (b) a lump sum payable under any of [sections 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-- (c) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+- (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
+- (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act:
 - (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **Corporation**, despite [section 2(1)](#DLM269435), includes the company
 
 **Corporation housing** means premises (whether owned by the Crown, the Corporation, or any other person) let or to be let by or on behalf of the Corporation for occupation by any person as a place of residence
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means, in relation to any person (**A**), a person—
 
@@ -1624,6 +1626,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 66: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 66 **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 66 **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -2528,7 +2532,7 @@ In this Part, unless the context otherwise requires,—
 
 **appeal body** means the body specified in regulations made under [section 136(1)](#DLM5772851) to whom appeals under [section 133](#DLM6091028) may be made
 
-**Ministry** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**Ministry** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **prescribed** means for the time being—
 
@@ -2538,6 +2542,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 99: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 99 **Ministry**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -2791,7 +2796,7 @@ The functions of the agency include the following:
 
 (3) A rent calculated by reference to benefit levels is the sum of—
 
-- (a) the prescribed proportion of the rate (before abatement) stated in paragraphs (a) to (f) of clause 1 of [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 that would be appropriate if the tenant were a beneficiary; and
+- (a) the prescribed proportion of the rate (before reduction on account of income) of jobseeker support stated in clause 1(a) to (f) of [Part 1](../2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Social Security Act 2018 that would be appropriate if the tenant were a beneficiary; and
 - (b) if any of the applicable persons is eligible to receive family tax credits under subparts MA to MF and MZ of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the prescribed proportion of the lesser of—
   - (i) the total of the amounts that the applicable persons are eligible to receive as family tax credits under those subparts; and
   - (ii) a prescribed amount (or an amount calculated by a prescribed means).
@@ -2799,6 +2804,7 @@ The functions of the agency include the following:
 <details><summary>Amendment history</summary>
 
 - Section 107: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 107(3)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -2958,7 +2964,7 @@ For the purposes of [section 108](#DLM6090031), a person's weekly income is the 
   - (iii) the number of dependent children of the tenant concerned:
   - (iv) the number of dependent children of the applicable persons concerned:
   - (v) the number of people living or intended to live in the housing concerned:
-- (c) prescribe a threshold (or a means for calculating a threshold) for the purposes of any provision by reference to the rate of a benefit within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or the rates of 2 or more such benefits.
+- (c) prescribe a threshold (or a means for calculating a threshold) for the purposes of any provision by reference to the rate of a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018, or the rates of 2 or more such benefits.
 
 (3) A means for calculating may comprise any number of mechanisms and parameters.
 
@@ -2969,6 +2975,7 @@ For the purposes of [section 108](#DLM6090031), a person's weekly income is the 
 <details><summary>Amendment history</summary>
 
 - Section 114: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 114(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -3272,12 +3279,14 @@ For the purpose of any investigation conducted under [section 119](#DLM6091007),
 
 If the agency is the Ministry, the agency may, despite any other enactment,—
 
-- (a) use information obtained under this Part and [Schedule 4](#DLM5772965) to perform its functions, duties, and powers under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
-- (b) use information obtained under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) to perform its functions, duties, and powers under this Part.
+- (a) use information obtained under this Part and [Schedule 4](#DLM5772965) to perform its functions, duties, and powers under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and
+- (b) use information obtained under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) to perform its functions, duties, and powers under this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 126: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 126(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 126(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -3311,12 +3320,13 @@ If the agency is the Ministry, the agency may, despite any other enactment,—
 
 For the purpose of [section 74(3)](#DLM6089247), [94(2)](#DLM6089284), or [127(2)](#DLM6091019), if the agency is the Ministry,—
 
-- (a) the agency must treat the debt as if it were a debt due to the Crown under [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, with any necessary modification; and
+- (a) the agency must treat the debt as if it were a debt due to the Crown under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018, with any necessary modification; and
 - (b) to avoid doubt, the agency may recover that debt in accordance with that Act from any tenant or former tenant of social housing.
 
 <details><summary>Amendment history</summary>
 
 - Section 128: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 128(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -3520,7 +3530,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 
 - (a) for the purposes of [section 133](#DLM6091028),—
   - (i) establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
-  - (ii) providing that such appeals are to be made to the Social Security Appeal Authority established by the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as if they were appeals against decisions or determinations under that Act, and providing that [sections 12J to 12N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [section 12OA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [sections 12P to 12S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act apply, with or without modification, to the hearing and disposal of appeals; or
+  - (ii) providing that such appeals are to be made to the social security appeal authority established by or under [section 401](../2018/32-social-security-act-2018.md#DLM6783957) and [Schedule 8](../2018/32-social-security-act-2018.md#DLM6784949) of the Social Security Act 2018 as if they were appeals against decisions or determinations under that Act, and providing that [sections 395 to 410](../2018/32-social-security-act-2018.md#DLM6783939), regulations made under [section 451](../2018/32-social-security-act-2018.md#DLM6784024), and Schedule 8 of that Act apply, with or without modification, to the hearing and disposal of appeals; or
   - (iii) providing, if the agency is not the Ministry, that such appeals are to be made to the District Court, and providing that the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
 - (b) providing for any other matters contemplated by the provisions of this Part (other than [sections 107 to 113](#DLM6090030)), necessary for their administration, or necessary for giving them full effect.
 
@@ -3537,6 +3547,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 136: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 136(1)(a)(ii): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 136(1)(a)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -4066,7 +4077,7 @@ would be greater than—
 
 For the purposes of [section 156](#DLM6091162) and [Schedule 3](#DLM270335),—
 
-- (a) the agency may, with the consent of the applicable persons concerned, give the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) details of—
+- (a) the agency may, with the consent of the applicable persons concerned, give the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) details of—
   - (i) those persons' assessable incomes and the components of those incomes, and their cash assets, as supplied—
     - (A) to the company under [section 43(1)](#DLM269805); or
     - (B) to the agency for the purpose of [section 104(1)](#DLM6090026); and
@@ -4080,6 +4091,7 @@ For the purposes of [section 156](#DLM6091162) and [Schedule 3](#DLM270335),—
 <details><summary>Amendment history</summary>
 
 - Section 157: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 157(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -5026,12 +5038,13 @@ The proportion of 25% is prescribed for the purposes of [section 107(2)(a)](#DLM
 
 The following thresholds are prescribed for the purposes of paragraphs (a) and (b) of [section 107(2)](#DLM6090030):
 
-- (a) in the case of a sole tenant who has no spouse or partner and no dependent children (within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964), is the rate stated in clause 1(a) of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax; and
+- (a) in the case of a sole tenant who has no spouse or partner and no dependent children (as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018), is the rate stated in clause 1(a) of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax; and
 - (b) in every other case, is the rate stated in clause 1(c) of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax, multiplied by 2.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 2: amended, on 14 April 2014, by [section 23(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 2(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2 clause 2(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 2 clause 2(a): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Schedule 2 clause 2(a): amended, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation Act 2001 (2001 No 84).
@@ -5137,6 +5150,7 @@ For the purposes of [section 109(2)](#DLM6090032),—
 For the purposes of [section 110(1)(a)](#DLM6090033), a person's weekly income includes—
 
 - (a) the appropriate weekly proportion of every amount or payment received as—
+  - (ia) a specified benefit (as defined in [section 198(3)](../2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018) other than an orphan’s benefit or an unsupported child’s benefit; or
   - (i) an income-tested benefit (within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) other than an orphan's benefit or an unsupported child's benefit; or
   - (ii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014; or
   - (iii) a study grant; and
@@ -5146,6 +5160,7 @@ For the purposes of [section 110(1)(a)](#DLM6090033), a person's weekly income i
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 9: amended, on 14 April 2014, by [section 23(9)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 9(a)(ia): inserted, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2 clause 9(a)(ii): substituted, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Schedule 2 clause 9(a)(ii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Schedule 2 clause 9(a)(ii): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -5164,9 +5179,9 @@ For the purposes of [section 110(1)(a)](#DLM6090033), a person's weekly income i
 For the purposes of [section 110(1)(b)](#DLM6090033), a person's weekly income does not include—
 
 - (a) an amount or payment—
-  - (i) received as a benefit, allowance, or other payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) not referred to in [clause 9(a)](#DLM270321); or
+  - (i) received as a benefit, allowance, or other payment under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) not referred to in [clause 9(a)](#DLM270321); or
   - (ii) received as a parental tax credit, child tax credit, in-work tax credit, or Best Start tax credit under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
-  - (iii) of a kind stated in any of subparagraphs (ii) to (xv) of paragraph (f) of the definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (iii) of a kind stated in any of [clauses 8(b) to (j)](../2018/32-social-security-act-2018.md#DLM6784823) and [9](../2018/32-social-security-act-2018.md#DLM6784824) of Schedule 3, and regulations made under [section 422](../2018/32-social-security-act-2018.md#DLM6783992), of the Social Security Act 2018; or
 - (b) in the case of a person with a disability, the value of any regular disability support services supplied to the person; or
 - (c) the value of any regular disability support services supplied to any dependent child of the person who—
   - (i) is residing in the social housing concerned; and
@@ -5175,7 +5190,9 @@ For the purposes of [section 110(1)(b)](#DLM6090033), a person's weekly income d
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 10: amended, on 14 April 2014, by [section 23(11)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 10(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2 clause 10(a)(ii): replaced, on 1 July 2018, by [section 41](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512392) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 2 clause 10(a)(iii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2 clause 10(c)(i): amended, on 14 April 2014, by [section 23(12)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -5186,15 +5203,17 @@ For the purposes of [section 110(1)(b)](#DLM6090033), a person's weekly income d
 
 (1) For the purposes of [section 111(2)](#DLM6090035), **assessable assets**,—
 
-- (a) in the case of a person with a spouse or partner or a single person with a dependent child or children, means any cash assets (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) in excess of $5,400:
-- (b) in any other case, means any cash assets (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) in excess of $2,700.
+- (a) in the case of a person with a spouse or partner or a single person with a dependent child or children, means any cash assets (as defined in [section 68](../2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018) in excess of $5,400:
+- (b) in any other case, means any cash assets (as defined in [section 68](../2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018) in excess of $2,700.
 
 (2) If, on or after the date this subclause comes into force, a person receives an impairment lump sum under [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) of the Accident Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subclause (1)(a) or (b) is considered to be increased by the amount of that payment.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 11: amended, on 14 April 2014, by [section 23(13)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 11(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2 clause 11(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 2 clause 11(1)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2 clause 11(2): added, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Schedule 2 clause 11(2): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
@@ -5243,18 +5262,20 @@ In this schedule, unless the context otherwise requires,—
 
 **accommodation benefit** means an accommodation benefit under [regulation 9](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260316) of the Student Allowances Regulations 1998
 
-**accommodation supplement** means an accommodation supplement under [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**accommodation supplement** means an accommodation supplement under [section 65](../2018/32-social-security-act-2018.md#DLM6783242) of the Social Security Act 2018
 
 **affected tenant** means a tenant of HNZ housing to whom this schedule (by virtue of [section 156(1)](#DLM6091162)) applies
 
-**special transfer allowance** means an amount payable by way of special assistance under the special transfer allowance programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**special transfer allowance** means an amount payable by way of special assistance under the special transfer allowance programme approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as that programme is saved by [section 11](../2018/32-social-security-act-2018.md#DLM6783131) and [clause 21 of Schedule 1](../2018/32-social-security-act-2018.md#DLM6784321) of the Social Security Act 2018)
 
 **tenure protection allowance** means the tenure protection allowance formerly payable under the [sections 61FC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [61FD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 1 **affected tenant**: amended, on 14 April 2014, by [section 24(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 1 **55+ rent protection programme** paragraph (c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 3 clause 1 **accommodation supplement**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Schedule 3 clause 1 **affected tenant**: amended, on 14 April 2014, by [section 24(2)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200970) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 1 **special transfer allowance**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -5395,7 +5416,7 @@ exceeds—
 
 In this Part, unless the context otherwise requires,—
 
-**2013 Amendment Act** means the [Social Housing Reform (Housing Restructuring and Tenancy Matters) Amendment Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602)
+**2013 Amendment Act** means the Social Housing Reform (Housing Restructuring and Tenancy Matters) Amendment Act 2013
 
 **delegation** includes subdelegation
 
@@ -5505,7 +5526,13 @@ The definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-le
 
 (1) This clause applies only if the agency is the Ministry.
 
-(2) The agency must comply with [section 128](#DLM6091020), and may exercise its powers under [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, in respect of pre-transfer debt.
+(2) The agency must comply with [section 128](#DLM6091020), and may exercise or perform its duties, functions, or powers under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018, in respect of pre-transfer debt.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 11(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM5772995"></a>
 
@@ -5699,6 +5726,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 41](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512392)
 
