@@ -9,9 +9,21 @@ assent: "2007-06-23"
 
 # Social Security Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/20-social-security-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/20-social-security-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/20/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/20-social-security-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/20-social-security-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/20/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 23 June 2007
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act 2007: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1116,7 +1128,7 @@ s [12(2)](#DLM408566)
 
 <a id="DLM409040"></a>
 
-###### [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) (2001 No 84)
+###### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
 Add (as subsection (2)) to section [11](../2001/84-new-zealand-superannuation-act-2001.md#DLM113993):
 
@@ -1276,16 +1288,16 @@ Insert “or obligations under section 60GAB” after “section 60HA”.
 
 Insert “or a requirement under section 60GAB” after “employment plan”.
 
-**Legislative history**
+**Eprint notes**
 
-4 December 2006 Introduction (Bill 101-1)
+### 1 General
 
-12 December 2006 First reading and referral to Social Services Committee
+This is an eprint of the Social Security Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-11 April 2007 Reported from Social Services Committee (Bill 101-2)
+### 2 About this eprint
 
-3, 8 May 2007 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-9, 15 May, 20 June 2007 Committee of the whole House (Bill 101-3)
+### 3 Amendments incorporated in this eprint
 
-21 June 2007 Third reading
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
