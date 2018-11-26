@@ -9,9 +9,21 @@ assent: "2002-09-25"
 
 # Social Security (Personal Development and Employment) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/28/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/28/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 25 September 2002
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Personal Development and Employment) Amendment Act 2002: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -114,7 +126,7 @@ Section [27C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM147432"></a>
 
-#### 9 New section [60GAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 9 New section 60GAA inserted
 
 The principal Act is amended by inserting, after section [60G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -135,7 +147,7 @@ Section [60H(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM147435"></a>
 
-#### 11 New sections [60O to 60Z](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 11 New sections 60O to 60Z inserted
 
 The principal Act is amended by inserting, before the heading “*Emergency benefits*” (which appears before section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)), the following sections:
 
@@ -365,8 +377,6 @@ Section [61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 >   - (iii) money invested in shares in a partnership or limited liability company or other incorporated or unincorporated body; but
 > - (b) does not include any specified item or amount of cash assets, or cash assets of a specified kind, that is declared not to be cash assets for the purposes of this Act by regulations made under section 132
 
-.
-
 <a id="DLM147458"></a>
 
 #### 13 Mode of ascertaining annual income for benefit purposes
@@ -444,7 +454,7 @@ Section [83(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM147466"></a>
 
-#### 21 New section [85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 21 New section 85A inserted
 
 The principal Act is amended by inserting, before section [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -518,7 +528,7 @@ Section [102(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM147472"></a>
 
-#### 25 Section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) repealed
+#### 25 Section 104 repealed
 
 Section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is repealed.
 
@@ -530,7 +540,7 @@ Section [123B(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 <a id="DLM147474"></a>
 
-#### 27 Application of [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211)
+#### 27 Application of Health and Safety in Employment Act 1992 and Human Rights Act 1993
 
 Section [123C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following subsection:
 
@@ -541,7 +551,7 @@ Section [123C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 <a id="DLM147476"></a>
 
-#### 28 New section [132AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 28 New section 132AA inserted
 
 The principal Act is amended by inserting, after section [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -556,7 +566,7 @@ The principal Act is amended by inserting, after section [132](https://github.co
 
 <a id="DLM147478"></a>
 
-#### 29 New section [132G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 29 New section 132G inserted
 
 The principal Act is amended by inserting, after section [132F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -584,7 +594,7 @@ The principal Act is amended by inserting, after section [132F](https://github.c
 
 <a id="DLM147480"></a>
 
-#### 30 New Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 30 New Schedules 3 and 16 substituted
 
 The principal Act is amended by repealing Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) set out in the Schedule.
 
@@ -666,7 +676,7 @@ If, immediately before the commencement of this section, any amount is recoverab
 
 <a id="DLM147489"></a>
 
-#### 36 Amendment to [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)
+#### 36 Amendment to Health and Disability Services (Safety) Act 2001
 
 Schedule [2](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120924) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) is amended by omitting the items relating to section [69F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
@@ -682,7 +692,7 @@ Schedule [2](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120
 
 <a id="DLM147492"></a>
 
-## Schedule New Schedules [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of principal Act substituted
+## Schedule New Schedules 3 and 16 of principal Act substituted
 
 s [30](#DLM147480)
 
@@ -708,16 +718,16 @@ s [30](#DLM147480)
 > | 2 |  | To a beneficiary without any dependent children | $163.92 a week, subject to Income Test 1 |
 > | 3 |  | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
-**Legislative history**
+**Eprint notes**
 
-3 December 2001 Introduction (Bill 178-1)
+### 1 General
 
-18 December 2001 First reading and referral to Social Services Committee
+This is an eprint of the Social Security (Personal Development and Employment) Amendment Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-27 May 2002 Reported from Social Services Committee (Bill 178-2)
+### 2 About this eprint
 
-10 September 2002 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-12, 17 September 2002 Committee of the whole House (Bill 178-3)
+### 3 Amendments incorporated in this eprint
 
-18 September 2002 Third reading
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
