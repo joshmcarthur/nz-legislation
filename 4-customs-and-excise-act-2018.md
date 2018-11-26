@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 29 March 2018
 
@@ -2398,6 +2398,24 @@ No person may interfere with a Customs-approved export seal that has been applie
 - (b) are not goods for the purposes of [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985.
 
 1996 No 27 [ss 54(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(2)(a), (b), (2A), (2G)–(4), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+2021-01-01
+
+[Customs Export Prohibition (Green-lipped Mussel Spat) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/209-customs-export-prohibition-green-lipped-mussel-spat-order-2019.md)
+
+Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
+
+2021-01-01
+
+[Customs Import Prohibition (Coins and Bank Notes) Order 2019](../../../secondary-legislation/pco-drafted/2019/210-customs-import-prohibition-coins-and-bank-notes-order-2019.md#LMS240990)
+
+Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
+
+2021-01-01
+
+[Customs Import Prohibition (Goods Produced by Prison Labour) Order 2019](../../../secondary-legislation/pco-drafted/2019/211-customs-import-prohibition-goods-produced-by-prison-labour-order-2019.md#LMS240928)
+
+Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
 
 <a id="DLM7039316"></a>
 
@@ -7171,13 +7189,14 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 
 (6) In this section,—
 
-**benefit** has the meaning given to that term in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, and includes—
+**benefit** means any of the following:
 
-- (a) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (c) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (a) a benefit as defined in [Schedule 2](32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) a funeral grant lump sum payable under [section 90](32-social-security-act-2018.md#DLM6783287) of that Act:
+- (c) any special assistance payable under a programme approved under [section 100](32-social-security-act-2018.md#DLM6783310) or [101](32-social-security-act-2018.md#DLM6783311) of that Act:
+- (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102)
 
 **specified person**—
 
@@ -7192,11 +7211,18 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 
 1996 No 27 [s 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 308(6) **benefit**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 308(6) **department**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
+
 <a id="DLM7039713"></a>
 
 #### 309 Information matching for purposes of mutual assistance provision contained in social security agreement
 
-(1) The purpose of this section is to facilitate the exchange of information between Customs and the department for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement that contains a mutual assistance provision of the kind referred to in [section 19A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, to enable compliance with that agreement.
+(1) The purpose of this section is to facilitate the exchange of information between Customs and the department for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement that contains a mutual assistance provision under the [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102) for the Governments of New Zealand and the other country to supply each other with information for social security purposes, to enable compliance with that agreement.
 
 (2) For the purpose of this section, the chief executive of the department may supply to the chief executive of Customs—
 
@@ -7205,7 +7231,7 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 
 (3) If, in relation to any person, identifying information is supplied in accordance with subsection (2), the chief executive of Customs may compare that information with any arrival and departure information held by Customs that relates to that person.
 
-(4) If Customs has information relating to the person, the chief executive of Customs may, for the purpose of this section, supply to the chief executive of the department any arrival and departure information relating to that person that is held by Customs if that information is of a type specified in an agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+(4) If Customs has information relating to the person, the chief executive of Customs may, for the purpose of this section, supply to the chief executive of the department any arrival and departure information relating to that person that is held by Customs if that information is of a type specified in an agreement made under regulations made under [section 450](32-social-security-act-2018.md#DLM6784023) of the Social Security Act 2018.
 
 (5) If the chief executive of Customs has supplied information under subsection (4), the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
 
@@ -7216,11 +7242,20 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 
 (7) In this section,—
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102)
 
-**social security agreement** means an agreement or convention, or alteration to an agreement or convention, in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+**social security agreement** means an agreement (for example, a Convention), or an alteration to an agreement, in respect of which an Order in Council has been made under [section 380](32-social-security-act-2018.md#DLM6783894) (orders adopting reciprocity agreements) of the Social Security Act 2018.
 
 1996 No 27 [ss 280A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 309(1): amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 309(4): amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 309(7) **department**: amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 309(7) **social security agreement**: amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM7039718"></a>
 
@@ -7384,13 +7419,14 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 
 (5) In this section,—
 
-**benefit** has the meaning given to that term in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, and includes—
+**benefit** means any of the following:
 
-- (a) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (c) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (a) a benefit as defined in [Schedule 2](32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) a funeral grant lump sum payable under [section 90](32-social-security-act-2018.md#DLM6783287) of that Act:
+- (c) any special assistance payable under a programme approved under [section 100](32-social-security-act-2018.md#DLM6783310) or [101](32-social-security-act-2018.md#DLM6783311) of that Act:
+- (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102)
 
 **specified person**—
 
@@ -7404,6 +7440,13 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
   - (ii) complete documentation on departure from New Zealand under [section 119(1)(c)](../2009/51-immigration-act-2009.md#DLM1440767) of that Act.
 
 1996 No 27 [s 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 314(5) **benefit**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 314(5) **department**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM7039750"></a>
 
@@ -10145,7 +10188,7 @@ s 9
 - (a) any relevant enactment or other instrument made under the 1996 Act:
 - (b) any other relevant provision of the 1996 Act (for example, a relevant power under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), a relevant offence under [Part 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or a relevant power to make an enactment or other instrument).
 
-(5) Except as provided in this Part (including any Order in Council made under [clause 37](#DLM7039235)), this Part does not limit the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in relation to the repeal of any enactment by this Act.
+(5) Except as provided in this Part (including any Order in Council made under [clause 37](#DLM7039979)), this Part does not limit the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in relation to the repeal of any enactment by this Act.
 
 (6) A provision of this Part that provides for the 1996 Act, or a provision of the 1996 Act, to continue to apply does not limit any other provision of this Part that provides for the 1996 Act, or a provision of the 1996 Act, to continue to apply.
 
@@ -15501,6 +15544,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 3](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34620)
 
 Maritime Powers Extension Act 2018 (2018 No 38): Part 1 [subpart 1](38-maritime-powers-extension-act-2018.md#LMS55011); Part 2 [subpart 1](38-maritime-powers-extension-act-2018.md#LMS55045)
+
+Social Security Act 2018 (2018 No 32): [section 459](32-social-security-act-2018.md#DLM6784038)
 
 [Customs and Excise Act 2018 Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md#LMS65216) (LI 2018/148)
 
