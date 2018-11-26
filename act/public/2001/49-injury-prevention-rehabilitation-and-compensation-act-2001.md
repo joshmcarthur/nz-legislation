@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -3434,7 +3434,7 @@ I = $2.14
 - (c) [sections 4](../1935/34-native-housing-act-1935.md#DLM219060) and [5](../1935/34-native-housing-act-1935.md#DLM219062) of the Maori Housing Act 1935; or
 - (d) [sections 154 to 161](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016; or
 - (e) [sections 87(2)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312228), 88AE(1)(a), [103](../1957/87-summary-proceedings-act-1957.md#DLM312591), [104](../1957/87-summary-proceedings-act-1957.md#DLM312596), [105](../1957/87-summary-proceedings-act-1957.md#DLM312606), [106](../1957/87-summary-proceedings-act-1957.md#DLM312616), [106A](../1957/87-summary-proceedings-act-1957.md#DLM312620), and [106B](../1957/87-summary-proceedings-act-1957.md#DLM312627) of the Summary Proceedings Act 1957; or
-- (f) section 27Y of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or [sections 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+- (f) [section 27Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018; or
 - (g) [sections 105](../1980/94-family-proceedings-act-1980.md#DLM41253), [110](../1980/94-family-proceedings-act-1980.md#DLM41263), [118](../1980/94-family-proceedings-act-1980.md#DLM41281), and [121](../1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991); or
 - (h) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); or
 - (i) [subparts 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180098), [2](../2011/62-student-loan-scheme-act-2011.md#DLM3180161), and [5](../2011/62-student-loan-scheme-act-2011.md#DLM3180259) of Part 2 or [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011; or
@@ -3449,6 +3449,7 @@ I = $2.14
 - Section 123(2)(b)(ii): repealed, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 123(2)(d): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 123(2)(e): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 123(2)(f): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 123(2)(i): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 123(2)(i): amended (with effect on 1 April 2012), on 30 March 2013, by [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 123(2)(ia): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
@@ -6490,14 +6491,14 @@ SR 1996/196 r 26
 
 (1) This section applies if a person—
 
-- (a) receives a payment of an income-tested benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in respect of a period; and
+- (a) receives a payment of a specified benefit as defined in [section 198(3)](../2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018 in respect of a period; and
 - (b) establishes a claim to an entitlement from the Corporation in respect of all or part of the same period.
 
 (2) An excess benefit payment is regarded as having been paid in respect of that entitlement.
 
 (3) An excess benefit payment is the part of the benefit payment (up to the amount of the entitlement) that is in excess of the amount of benefit properly payable, having regard to the entitlement under this Act.
 
-(4) The Corporation must refund the excess benefit payment to the department responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)—
+(4) The Corporation must refund the excess benefit payment to the department responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)—
 
 - (a) if the Corporation knows that this section applies; or
 - (b) if requested to do so by that department.
@@ -6510,6 +6511,8 @@ SR 1996/196 r 26
 
 <details><summary>Amendment history</summary>
 
+- Section 252(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 252(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 252(5): amended, on 15 July 2013, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 252(5): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 
@@ -6522,11 +6525,11 @@ SR 1996/196 r 26
 (1) This section applies if a person—
 
 - (a) receives a payment from the Corporation in respect of an entitlement that is subsequently determined to have been incorrectly paid under this Act (including a payment under [section 131](#DLM101814)) or any former Act in respect of a period; and
-- (b) establishes a claim to an income-tested benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in respect of all or part of the same period.
+- (b) establishes a claim to a specified benefit as defined in [section 198(3)](../2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018 in respect of all or part of the same period.
 
 (2) The payment from the Corporation that has been incorrectly paid (up to the amount of benefit payable during that period) is regarded as having been paid in respect of that benefit.
 
-(3) The department responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) must refund to the Corporation the amount so regarded as a payment of benefit—
+(3) The department responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) must refund to the Corporation the amount so regarded as a payment of benefit—
 
 - (a) if that department knows that this section applies; or
 - (b) if requested to do so by the Corporation.
@@ -6534,6 +6537,13 @@ SR 1996/196 r 26
 (4) The rest of the payment is a debt due to the Corporation from the person to whom the payment was made, which may be recovered by the Corporation in accordance with this Act.
 
 1998 No 114 s 374
+
+<details><summary>Amendment history</summary>
+
+- Section 253(1)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 253(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 ### Limitation period and other matters
 
@@ -7188,7 +7198,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (1) In this section, unless the context otherwise requires, **payment** means any payment under this Act; and includes any provisions in respect of rehabilitation.
 
-(2) The purpose of this section is to facilitate the disclosure of information by the Ministry of Business, Innovation, and Employment, health and safety regulators, the Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Ministry of Health, any funder, and any district health board (in this section each called the **Department**) to the Corporation for the purpose of verifying—
+(2) The purpose of this section is to facilitate the disclosure of information by the Ministry of Business, Innovation, and Employment, health and safety regulators, the Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), the Ministry of Health, any funder, and any district health board (in this section each called the **Department**) to the Corporation for the purpose of verifying—
 
 - (a) the entitlement or eligibility of any person to or for any payment; or
 - (b) the amount of any payment to which any person is or was entitled or for which any person is or was eligible.
@@ -7207,6 +7217,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 <details><summary>Amendment history</summary>
 
+- Section 280(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 280(2): amended, on 4 April 2016, by [section 14](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564829) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 280(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -7216,35 +7227,39 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 #### 281 Disclosure of information by Corporation for benefit and benefit debt recovery purposes
 
-(1) In this section, unless the context otherwise requires, **benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and includes—
+(1) In this section, unless the context otherwise requires, **benefit** means any of the following:
 
-- (a) a lump sum payable under any of [sections 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
-- (b) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act.
-- (c) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
+- (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
+- (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act:
+- (d) an allowance established by regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
-(2) The purpose of this section is to facilitate the disclosure of information by the Corporation to the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for all or any of the following purposes:
+(2) The purpose of this section is to facilitate the disclosure of information by the Corporation to the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) for all or any of the following purposes:
 
 - (a) to verify the entitlement or eligibility of any person to or for any benefit:
 - (b) to verify the amount of any benefit to which a person is or was entitled or for which a person is or was eligible:
 - (c) to enable the recovery of any debt due to the Crown in respect of any benefit.
 
-(3) For the purpose of this section, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time, in accordance with arrangements made from time to time between that chief executive and the Corporation, request the Corporation to supply, in respect of persons who are receiving compensation based on weekly earnings,—
+(3) For the purpose of this section, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) may from time to time, in accordance with arrangements made from time to time between that chief executive and the Corporation, request the Corporation to supply, in respect of persons who are receiving compensation based on weekly earnings,—
 
 - (a) such biographical information as is sufficient to identify those persons, including their addresses; and
 - (b) such details of the entitlement of those persons to receive compensation based on weekly earnings as are necessary for the purposes of this section.
 
-(4) On receipt of a request made under subsection (3), the Corporation may supply the information requested to any officer or employee or agent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) who is authorised in that behalf by that chief executive.
+(4) On receipt of a request made under subsection (3), the Corporation may supply the information requested to any officer or employee or agent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) who is authorised in that behalf by that chief executive.
 
-(5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the Corporation and the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the Corporation and the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 1998 No 114 s 354
 
 <details><summary>Amendment history</summary>
 
 - Section 281 heading: amended, on 9 April 2008, by [section 5(1)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
-- Section 281(1)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
-- Section 281(1)(c): added, on 1 July 2005, by [section 46](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347235) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 281(1): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 281(2): substituted, on 9 April 2008, by [section 5(2)](../2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md#DLM1210502) of the Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008 (2008 No 26).
+- Section 281(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 281(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 281(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 281(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -10998,11 +11013,11 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 - (a) for a person under 18 years of age, the amount as at 1 July each year which is the greater of—
   - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
-  - (ii) 125% of the rate for a single person under the age of 18 years and without dependent children of supported living payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (ii) 125% of the rate for a single person under the age of 18 years and without dependent children of supported living payment under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 - (b) for a person 18 years of age or over, the amount as at 1 July each year which is the greater of—
   - (i) the minimum weekly adult rate prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414) of the Minimum Wage Act 1983; or
-  - (ii) 125% of the rate for a single person over the age of 18 years and without dependent children of supported living payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (ii) 125% of the rate for a single person over the age of 18 years and without dependent children of supported living payment under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); or
   - (iii) the higher of the amounts calculated under subparagraphs (i) and (ii) as at 1 July in the preceding year.
 
 (4) *\[Repealed\]*
@@ -11027,9 +11042,11 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - Schedule 1 clause 42(2): amended, on 1 July 2010, by [section 47(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 1 clause 42(3): substituted, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(3)(a)(i): replaced, on 1 May 2013, by [section 6(2)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Schedule 1 clause 42(3)(a)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 1 clause 42(3)(a)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 1 clause 42(3)(b): amended, on 1 July 2008, by [section 33(1)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107536) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Schedule 1 clause 42(3)(b)(i): replaced, on 1 May 2013, by [section 6(3)](../2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md#DLM4752325) of the Minimum Wage (Starting-out Wage) Amendment Act 2013 (2013 No 8).
+- Schedule 1 clause 42(3)(b)(ii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 1 clause 42(3)(b)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 1 clause 42(4): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Schedule 1 clause 42(5): repealed, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -13651,6 +13668,8 @@ Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 4](.
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 408–410](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -13764,5 +13783,3 @@ Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 200
 New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section 77
 
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [sections 336A–336C](#DLM6605727), [397](#DLM104533)
-
-Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
