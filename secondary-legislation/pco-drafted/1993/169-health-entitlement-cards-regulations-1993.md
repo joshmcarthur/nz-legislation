@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 26 November 2018
 
 Catherine A Tizard, Governor-General
 
@@ -48,19 +48,19 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **Act** means the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
-**beneficiary** has the meaning given to it by section 3(1) of the Social Security Act 1964
+**beneficiary** has the meaning given to it by [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **card** means a community services card, a high use health card, or a pharmaceutical subsidy card, as the case may require
 
 **cardholder** means a person issued with a community services card, a high use health card, or a pharmaceutical subsidy card, as the case may require
 
-**child** has the meaning given to it by section 3(1) of the Social Security Act 1964
+**child** has the meaning given to it by [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **community services card** means a community services card issued under [regulation 4](#DLM176691)
 
-**department** means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102)
 
-**dependent child** has the meaning given to it by section 3(1) of the Social Security Act 1964; but does not include a child for whom an orphan's benefit or an unsupported child's benefit is paid under that Act
+**dependent child** has the meaning given to it by [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018; but does not include a child for whom an orphan's benefit or an unsupported child's benefit is paid under that Act
 
 **Director-General** means,—
 
@@ -101,7 +101,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **high use health card** means a high use health card issued under [regulation 18](#DLM177303)
 
-**income** has the meaning given to it by section 3(1) of the Social Security Act 1964 (except where it is used in the term net income)
+**income** has the meaning given to it by [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018 (except where it is used in the term net income)
 
 **licensed hospital** means a hospital care institution within the meaning of [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
@@ -147,7 +147,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **recognised course of study** has the meaning given to it by regulation 2(1) of the Student Allowances Regulations 1998 (SR 1998/277)
 
-**residential care disability services** has the meaning given to it in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**residential care disability services** has the meaning given to residential care services in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **service agreement** has the meaning given to it by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Act; and includes an arrangement that is enforceable under [section 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Act
 
@@ -187,6 +187,10 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 - Regulation 2(1): substituted, on 1 February 1999, by [regulation 2](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271471) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 2(1) **Act**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 2(1) **beneficiary**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 2(1) **child**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 2(1) **department**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 2(1) **dependent child**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **family assistance credit**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **family assistance credit**: amended, on 1 July 2018, by [regulation 5](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12881) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 2(1) **family assistance credit**: amended (with effect on 1 April 2008), on 27 February 2014, by [section 144(a)](../../../act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747981) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -200,6 +204,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **family income**: substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **general medical practice**: inserted, on 1 May 2014, by [regulation 4(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 2(1) **health practitioner**: inserted, on 1 May 2014, by [regulation 4(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
+- Regulation 2(1) **income**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **income year**: revoked, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **licensed hospital**: substituted, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Regulation 2(1) **married or partnered**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -218,6 +223,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Regulation 2(1) **primary health organisation**: inserted, on 1 May 2014, by [regulation 4(1)](../2014/106-health-entitlement-cards-health-practitioners-amendment-regulations-no-2-2014.md#DLM5958618) of the Health Entitlement Cards (Health Practitioners) Amendment Regulations (No 2) 2014 (LI 2014/106).
 - Regulation 2(1) **provider**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Regulation 2(1) **residential care disability services**: replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **service agreement**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 2(1) **single**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **superannuitant**: amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -385,18 +391,16 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (1) A person is eligible for a community services card if he or she is—
 
-- (a) a beneficiary who has applied for and is entitled to receive any of the following benefits under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (whether or not payment of the benefit has commenced under [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act):
+- (a) a beneficiary who has applied for and is entitled to receive any of the following benefits under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) (whether or not payment of the benefit has commenced under [subpart 4 of Part 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6783781) of that Act):
   - (i) sole parent support:
-  - (ii) *\[Revoked\]*
-  - (iii) supported living payment:
-  - (iv) a community wage:
-  - (v) *\[Revoked\]*
-  - (vi) an emergency benefit granted instead of sole parent support or a domestic purposes benefit or a community wage:
-  - (vii) a veteran's pension:
-  - (viii) a youth payment:
-  - (ix) a young parent payment:
+  - (ii) supported living payment:
+  - (iii) jobseeker support:
+  - (iv) an emergency benefit granted instead of sole parent support or supported living payment or jobseeker support:
+  - (v) a veteran’s pension:
+  - (vi) a youth payment:
+  - (vii) a young parent payment:
 - (ab) a person who is receiving weekly income compensation under [subpart 4](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act:
-- (b) a child in respect of whom an orphan's benefit, an unsupported child's benefit, or a child disability allowance is payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+- (b) a child in respect of whom an orphan’s benefit, an unsupported child’s benefit, or a child disability allowance is payable under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102):
 - (c) a person whose family credit income is of or less than the appropriate amount specified in subclause (6), and who has 1 or more dependent children, and who—
   - (i) is ordinarily resident in New Zealand; or
   - (ii) is eligible to receive a family assistance credit in accordance with [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
@@ -412,7 +416,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - (f) a student whose family income is of or less than the appropriate amount specified in subclause (5), and who—
   - (i) is ordinarily resident in New Zealand; and
   - (ii) is undertaking a recognised course of study in a full-time course at a tertiary institution (other than a secondary school) within the meaning of the Student Allowances Regulations 1998 (SR 1998/277):
-- (g) a person who is receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), and who has had his or her financial means assessed under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+- (g) a person who is receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), and who has had his or her financial means assessed under the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 (2) *\[Revoked\]*
 
@@ -450,16 +454,9 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 <details><summary>Amendment history</summary>
 
 - Regulation 8(1): substituted, on 1 February 1999, by [regulation 6(1)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 8(1)(a): amended, on 15 April 2005, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Regulation 8(1)(a)(i): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 8(1)(a)(ii): revoked, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 8(1)(a)(iii): replaced, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 8(1)(a)(v): revoked, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Regulation 8(1)(a)(vi): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 8(1)(a)(vii): added, on 1 April 2000, by [regulation 3(1)](../2000/43-health-entitlement-cards-amendment-regulations-2000.md#DLM3445) of the Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43).
-- Regulation 8(1)(a)(viii): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Regulation 8(1)(a)(ix): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 8(1)(a): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 8(1)(ab): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Regulation 8(1)(b): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 8(1)(c)(ii): amended, on 1 July 2018, by [regulation 6(1)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(1)(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -471,6 +468,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(1)(d)(vi): amended, on 21 April 2005, pursuant to [section 89](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115002) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Regulation 8(1)(d)(vii): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(e): amended, on 1 April 2016, by [regulation 4(1)](../2016/44-health-entitlement-cards-amendment-regulations-2016.md#DLM6746254) of the Health Entitlement Cards Amendment Regulations 2016 (LI 2016/44).
+- Regulation 8(1)(g): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 8(1)(g): amended, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 8(2): revoked, on 1 February 1994, by regulation 6(2) of the Health Entitlement Cards Regulations 1993, Amendment No 1 (SR 1993/265).
 - Regulation 8(3): substituted, on 1 February 1999, by [regulation 6(2)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
@@ -511,7 +509,9 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 #### 9 Ascertainment of income
 
-(1) Subject to subclause (2), where it is necessary to ascertain the income or net income or family credit income of any person for the purposes of assessing eligibility for a community services card, the provisions of [sections 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [74(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 shall apply with all necessary modifications.
+(1) If it is necessary to ascertain the income or net income or family credit income of a person for the purposes of assessing eligibility for a community services card, [Schedule 3](../../../act/public/2018/32-social-security-act-2018.md#DLM6784812) of the Social Security Act 2018 applies with all necessary modifications.
+
+(1A) Subclause (1) is subject to subclause (2).
 
 (2) For the purposes of subclause (1), the date on which the period in respect of which a person's income or net income or family credit income is ascertained commences may, instead of being the date on which a community services card is issued or re-issued, be such other date as the Director-General determines, either generally or in respect of any particular case or class or classes of case, being a date not more than 2 years before the date of application for the issue or re-issue of the card.
 
@@ -521,8 +521,8 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(1): amended, on 1 February 1999, by [regulation 7(1)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271842) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 9(1): amended, on 1 July 1996, by regulation 5(1)(a) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
+- Regulation 9(1): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 9(1A): inserted, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 9(2): amended, on 1 February 1999, by [regulation 7(1)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271842) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 9(2): amended, on 1 July 1996, by regulation 5(1)(b) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Regulation 9(2A): revoked, on 1 February 1999, by [regulation 7(2)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271842) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
@@ -539,7 +539,16 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (2) Where a review is applied for under subclause (1), the Director-General shall review the decision, and shall notify the result of the review to the person who applied for the review accordingly.
 
-(3) Within 3 months after notification of the results of a review under subclause (2), the person who has applied for the review may appeal against the Director-General's decision to the Social Security Appeal Authority established under [section 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and the provisions of [sections 12A to 12R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, with all necessary modifications, shall apply to such an appeal.
+(3) The person who applied for a review under subclause (2) may, within 3 months after notification of the results of that review, appeal against the Director-General’s decision to the social security appeal authority established by or under [Schedule 8](../../../act/public/2018/32-social-security-act-2018.md#DLM6784949) of the Social Security Act 2018; and [subpart 4 of Part 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6783962) and Schedule 8 of that Act, with all necessary modifications, apply to the appeal.
+
+(4) Appeals under subclause (3) that are not completed on the repeal of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) continue under subclause (3) as inserted on that repeal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 10(4): inserted, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM177223"></a>
 
@@ -978,6 +987,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
+
 [Health Entitlement Cards Amendment Regulations 2018](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12871) (LI 2018/25)
 
 [Health Entitlement Cards Amendment Regulations 2016](../2016/44-health-entitlement-cards-amendment-regulations-2016.md#DLM6746246) (LI 2016/44)
@@ -989,10 +1000,6 @@ Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/201
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 144](../../../act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747981), [145](../../../act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198449)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
-
-Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -1008,8 +1015,6 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
-Social Security (Social Assistance) Amendment Act 2005 (2005 No 30): [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md)
-
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -1023,8 +1028,6 @@ Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(3)](.
 New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): [section 89](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115002)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [sections 110(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), [111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
-
-Health Entitlement Cards Amendment Regulations 2000 (SR 2000/43)
 
 Health Entitlement Cards Amendment Regulations 1999 (SR 1999/144)
 
