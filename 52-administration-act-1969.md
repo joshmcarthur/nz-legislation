@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 2 October 1969
 
@@ -1236,7 +1236,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 
 **trustees of a superannuation fund** means the trustees or administering body of any pension plan or superannuation fund; and includes the Government Superannuation Fund Authority and the Board of Trustees of the National Provident Fund.
 
-(2) In the event of the death of any person to whom any sum of money not exceeding the prescribed amount is payable by the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his or her death, a local authority, a trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown respectively, whether the death occurred before or after the commencement of this section, it shall be lawful for the trustees of the superannuation fund, society, bank, employer, local authority, trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown, as the case may be, without requiring administration of the estate of that deceased person to be obtained in New Zealand, and on receiving such evidence as it considers satisfactory that the person has died and that administration of his or her estate has not been obtained in New Zealand, to pay the sum or any part thereof to any of the following persons:
+(2) In the event of the death of any person to whom any sum of money not exceeding the prescribed amount is payable by the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his or her death, a local authority, a trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or the Crown respectively, whether the death occurred before or after the commencement of this section, it shall be lawful for the trustees of the superannuation fund, society, bank, employer, local authority, trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the Social Security Act 2018, or the Crown, as the case may be, without requiring administration of the estate of that deceased person to be obtained in New Zealand, and on receiving such evidence as it considers satisfactory that the person has died and that administration of his or her estate has not been obtained in New Zealand, to pay the sum or any part thereof to any of the following persons:
 
 - (a) the widow, widower, surviving civil union partner, or children of the deceased person:
 - (aa) a surviving de facto partner of the deceased person:
@@ -1247,7 +1247,7 @@ In every case where a caveat has been lodged and has neither lapsed nor been wit
 
 provided that no payment shall be made to any person unless he or she applies for or consents to receive that payment.
 
-(3) It shall be lawful for the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his or her death, a local authority, a trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the Crown, respectively, out of the money to which subsection (2) applies, to pay the funeral expenses of a deceased person, or to refund the amount of those expenses to any person who has paid them, in any case where no person has applied for or consented to receive payment of the money under subsection (2).
+(3) It shall be lawful for the trustees of a superannuation fund, a society, a bank, an employer of the deceased person at or within 6 months before the date of his or her death, a local authority, a trustee corporation, Housing New Zealand Corporation, the Accident Compensation Corporation, the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or the Crown, respectively, out of the money to which subsection (2) applies, to pay the funeral expenses of a deceased person, or to refund the amount of those expenses to any person who has paid them, in any case where no person has applied for or consented to receive payment of the money under subsection (2).
 
 (4) Where money is payable by a bank in the event of the death of any person and comprises money in a separate investment account under the National Savings Act 1940 and also other money, the provisions of subsections (2) and (3) shall apply separately to the amount of money in the investment account and to the amount of other money as if each such amount was the only amount payable by the bank in the event of the death of that person.
 
@@ -1266,6 +1266,7 @@ provided that no payment shall be made to any person unless he or she applies fo
 - Section 65(1) **society**: amended, on 1 April 1983, by [section 161(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
 - Section 65(1) **trustees of a superannuation fund**: amended, on 2 October 2001, by [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 65(1) **trustees of a superannuation fund**: amended, on 1 October 1995, by [section 31](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366271) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 65(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 65(2): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 65(2): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 65(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -1276,6 +1277,7 @@ provided that no payment shall be made to any person unless he or she applies fo
 - Section 65(2)(aa): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 7](../2001/6-administration-amendment-act-2001.md#DLM88128) of the Administration Amendment Act 2001 (2001 No 6).
 - Section 65(2)(d): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 6(2)](../2005/4-administration-amendment-act-2005.md#DLM334751) of the Administration Amendment Act 2005 (2005 No 4).
 - Section 65(2)(e): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 65(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 65(3): amended, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 65(3): amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 65(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -2034,6 +2036,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
