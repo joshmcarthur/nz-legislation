@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 26 November 2018
 
 Michael Hardie Boys, Governor-General
 
@@ -48,7 +48,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **accommodation benefit** means an accommodation benefit continued by [regulation 3(c)](#DLM259987)
 
-**accommodation supplement** means an accommodation supplement under [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**accommodation supplement** means an accommodation supplement under [sections 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242), [66](../../../act/public/2018/32-social-security-act-2018.md#DLM6783244), and [67](../../../act/public/2018/32-social-security-act-2018.md#DLM6783256) of the Social Security Act 2018
 
 **the Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -60,7 +60,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **basic grant** means a basic grant continued by [regulation 3(a)](#DLM259987)
 
-**chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and is the same person as the Secretary, as defined in [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), and is the same person as the Secretary, as defined in [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **childless** means not having a supported child or children
 
@@ -96,7 +96,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **independent circumstances grant** means an independent circumstances grant continued by [regulation 3(b)](#DLM259987)
 
-**living with a parent** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**living with a parent** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **married**—
 
@@ -136,7 +136,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 **personal income**, in relation to any student, means the personal income of that student which is derived in New Zealand or overseas, whether or not taxable; and—
 
 - (aa) includes, on and after 1 January 2005, and for the purposes of any assessment of eligibility undertaken before that date for an allowance that is to be paid in respect of the undertaking of a portion of a recognised course of study commencing on or after 1 January 2005, and to the extent (if any) determined by the chief executive, any lump sum or periodical payment of any kind received by the student from any bursary, grant, or scholarship; but
-- (a) does not include the amount of any of the following benefits or payments received by the student under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), namely:
+- (a) does not include the amount of any of the following benefits or payments received by the student under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), namely:
   - (i) a child disability allowance; or
   - (ii) a disability allowance; or
   - (iii) an accommodation supplement; or
@@ -197,7 +197,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 **spousal or partner's income**, in relation to any student, means the personal income of the spouse or partner of that student which is derived in New Zealand and overseas, whether or not taxable; and—
 
 - (aa) includes, on and after 1 January 2005, and for the purposes of any assessment of eligibility undertaken before 1 January 2005 for an allowance that is to be paid in respect of the undertaking of a portion of a recognised course of study commencing on or after 1 January 2005, and to the extent (if any) determined by the chief executive, any lump sum or periodical payment of any kind received by the spouse or partner from any bursary, grant, or scholarship; but
-- (a) does not include the amount of any of the following benefits or payments received by the spouse or partner under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), namely:
+- (a) does not include the amount of any of the following benefits or payments received by the spouse or partner under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), namely:
   - (i) a child disability allowance; or
   - (ii) a disability allowance; or
   - (iii) an accommodation supplement; or
@@ -239,9 +239,9 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (b) who lives with that student at least half of the time; and
 - (c) who is not in receipt of—
   - (i) an allowance continued by [regulation 3(a) to (c)](#DLM259987); or
-  - (ii) jobseeker support, sole parent support, an emergency benefit, or a supported living payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (ii) jobseeker support, sole parent support, an emergency benefit, or a supported living payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102); or
   - (iii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
-  - (iv) payments under any government-assisted scheme (other than the Student Loan Scheme) which, in the opinion of the chief executive, is similar to a benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+  - (iv) payments under any government-assisted scheme (other than the Student Loan Scheme) which, in the opinion of the chief executive, is similar to a benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102); or
   - (v) income before tax from employment or self-employment which exceeds $80 per week; and
 - (d) in respect of whom no orphan's benefit or unsupported child's benefit is payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -263,8 +263,10 @@ SR 1991/295 r 2
 
 - Regulation 2(1) **A-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **accommodation supplement**: inserted, on 1 July 2015, by [regulation 4(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 2(1) **accommodation supplement**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **applicant**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **B-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 2(1) **chief executive**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **dependent student** paragraph (a): amended, on 1 July 2015, by [regulation 4(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **dependent student** paragraph (b): amended, on 1 January 2009, by [regulation 4(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
@@ -272,6 +274,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **income limit**: revoked, on 1 September 2005, by [regulation 4(a)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 2(1) **income year**: revoked, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Regulation 2(1) **living with a parent**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **married**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **overseas campus or delivery site**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 2(1) **parent**: amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
@@ -288,6 +291,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **permanent resident**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 2(1) **personal income**: amended, on 7 October 2004, by [regulation 3(1)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (aa): inserted, on 7 October 2004, by [regulation 3(1)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 2(1) **personal income** paragraph (a): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **personal income** paragraph (a)(via): inserted, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Regulation 2(1) **personal income** paragraph (c)(i): amended, on 1 January 2009, by [regulation 4(3)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **personal income** paragraph (c)(i): amended, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 5](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418343) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
@@ -310,6 +314,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income** paragraph (aa): inserted, on 7 October 2004, by [regulation 3(6)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **spousal or partner's income** paragraph (aa): amended, on 1 July 2015, by [regulation 4(3)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **spousal or partner's income** paragraph (aa): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **spousal or partner’s income** paragraph (a): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **spousal or partner's income** paragraph (a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (a)(via): inserted, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Regulation 2(1) **spousal or partner's income** paragraph (c): amended, on 1 July 2015, by [regulation 4(4)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
@@ -330,6 +335,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **standard tax**: revoked, on 1 September 2005, by [regulation 4(c)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 2(1) **step-parent**: inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **supported child**: amended, on 1 January 2009, by [regulation 4(5)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
+- Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 2(1) **supported child** paragraph (c)(ii): amended, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -338,6 +344,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **supported child** paragraph (c)(iii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 2(1) **supported child** paragraph (c)(iii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Regulation 2(1) **supported child** paragraph (c)(iii): amended, on 7 October 2004, by [regulation 3(7)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 2(1) **supported child** paragraph (c)(iv): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **tax year**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **taxable income**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -736,17 +743,14 @@ SR 1991/295 rr 9, 22(3)
 
 #### 13 Student not eligible for certain allowances where student or spouse or partner receiving social security payments, New Zealand superannuation, or veteran's pension
 
-(1) No student is eligible for an allowance continued by [regulation 3(a) to (c)](#DLM259987) while that student or that student's spouse or partner is receiving any of the following benefits under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+(1) No student is eligible for an allowance continued by [regulation 3(a) to (c)](#DLM259987) while that student or that student’s spouse or partner is receiving any of the following benefits under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102):
 
-- (a) *\[Revoked\]*
-- (ab) jobseeker support:
+- (a) jobseeker support:
 - (b) sole parent support:
-- (c) an emergency benefit:
-- (d) *\[Revoked\]*
-- (e) a supported living payment:
-- (f) *\[Revoked\]*
-- (g) a youth payment:
-- (h) a young parent payment.
+- (c) a supported living payment:
+- (d) a youth payment:
+- (e) a young parent payment:
+- (f) an emergency benefit.
 
 (2) No student is eligible for an allowance continued by [regulation 3](#DLM259987) while that student or that student's spouse or partner is receiving either or both of the following:
 
@@ -761,15 +765,7 @@ SR 1991/295 r 19
 
 - Regulation 13 heading: amended, on 1 October 2010, by [regulation 6(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 13 heading: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 13(1): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 13(1)(a): revoked, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 13(1)(ab): replaced, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 13(1)(b): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 13(1)(d): revoked, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Regulation 13(1)(e): replaced, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 13(1)(f): revoked, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Regulation 13(1)(g): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Regulation 13(1)(h): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Regulation 13(1): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 13(2): added, on 1 October 2010, by [regulation 6(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 13(2)(b): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 13(3): added, on 1 October 2010, by [regulation 6(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
@@ -1066,16 +1062,19 @@ SR 1991/295 r 35
 
 (2) The amount of the accommodation benefit per week is the appropriate rate of accommodation supplement that the student would receive if the student were a beneficiary who—
 
-- (a) received sole parent support under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
+- (a) received sole parent support under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102); and
 - (b) was entitled to receive, and had been granted, an accommodation supplement.
 
-(3) For the purposes of subclause (2), the appropriate rate of accommodation supplement must be determined in accordance with [section 61EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (*see* in particular section 61EC(3) of that Act, which states that an accommodation supplement is not payable to a person who has cash assets exceeding the specified amount).
+(3) For the purposes of subclause (2), the appropriate rate of accommodation supplement must be determined in accordance with [section 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242) of the Social Security Act 2018 (see in particular section 65(1)(b) of that Act, which states that MSD may grant a person (**P**), for the period that MSD determines, an accommodation supplement if P meets the assets requirement (as set out in regulations made under [section 423](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) of that Act)).
 
-(4) In this regulation, **beneficiary** has the meaning given in [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+(4) In this regulation, **beneficiary** has the meaning given in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24A: inserted, on 1 July 2015, by [regulation 9](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486045) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 24A(2)(a): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 24A(3): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 24A(4): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -2013,7 +2012,7 @@ At Wellington this 25th day of August 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to section 303 of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -2027,11 +2026,11 @@ These regulations are the [Student Allowances Amendment Regulations (No 2) 2008]
 
 #### 2 Commencement
 
-(1) [Regulation 8](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492909) and [Schedule 1](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1480905) are deemed to have come into force on 1 April 2008.
+(1) Regulation 8 and Schedule 1 are deemed to have come into force on 1 April 2008.
 
-(2) [Regulations 6(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492902) and [9](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486415) and [Schedule 2](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492911) come into force on 1 October 2008.
+(2) Regulations 6(1) and 9 and Schedule 2 come into force on 1 October 2008.
 
-(3) [Regulations 4](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407), [5](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486413), [6(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492902), [7](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486414), [10](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486446), and [11](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486417) and [Schedule 3](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1492912) come into force on 1 January 2009.
+(3) Regulations 4, 5, 6(2), 7, 10, and 11 and Schedule 3 come into force on 1 January 2009.
 
 (4) The rest of these regulations come into force on the day after the date of their notification in the *Gazette*.
 
@@ -2046,7 +2045,7 @@ These regulations are the [Student Allowances Amendment Regulations (No 2) 2008]
   - (i) is aged 24; or
   - (ii) is under the age of 24 and has a sibling aged 24 who is studying.
 
-(2) The allowances payable to a student who meets the criteria in subclause (1) must not be reduced as a result only of the amendments made by [regulations 4](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407), [5](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486413), [7](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486414), and [10](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486446).
+(2) The allowances payable to a student who meets the criteria in subclause (1) must not be reduced as a result only of the amendments made by regulations 4, 5, 7, and 10.
 
 (3) Subclause (2) applies only until the first of the following occurs—
 
@@ -2118,6 +2117,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
+
 [Student Allowances Amendment Regulations 2018](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12614) (LI 2018/24)
 
 [Student Allowances (Increase for 2018) Amendment Regulations 2017](../2017/294-student-allowances-increase-for-2018-amendment-regulations-2017.md#DLM7496042) (LI 2017/294)
@@ -2139,8 +2140,6 @@ Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
 [Student Allowances Amendment Regulations (No 2) 2012](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633900) (SR 2012/212)
-
-Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md)
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447)
 
