@@ -9,9 +9,9 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 26 November 2018
 
 **Assent:** 11 December 2014
 
@@ -645,9 +645,15 @@ A resident is entitled to be dealt with in a manner that respects the resident's
 
 #### 39 Right to benefits
 
-(1) A resident is not disentitled from obtaining a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(1) A resident is not disentitled from obtaining a benefit (as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018).
 
-(2) For the purpose of calculating such benefit, the resident is taken to be a patient in a hospital (within the meaning of [section 75(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 or [section 19(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114237) of the New Zealand Superannuation and Retirement Income Act 2001, as the case requires) for more than 13 weeks.
+(2) For the purpose of calculating the benefit, the resident is taken to be a patient in a hospital (within the meaning of, as the case requires, [sections 206](../2018/32-social-security-act-2018.md#DLM6783545) and [207](../2018/32-social-security-act-2018.md#DLM6783547) and [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of that Act, or [section 19(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114237) of the New Zealand Superannuation and Retirement Income Act 2001) for more than 13 weeks.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM4751134"></a>
 
@@ -1768,7 +1774,7 @@ Notice of any requirements imposed by the court on a person under a protective s
 
 (1) The chief executive or the person subject to a protective supervision order may apply to the court at any time for a variation or the discharge of a requirement of a protective supervision order.
 
-(2) On a review under [section 99](#DLM4751216) or on an application under subsection (1), the court may vary or discharge any requirement forming part of the order.
+(2) On a review under [section 99](#DLM4751227) or on an application under subsection (1), the court may vary or discharge any requirement forming part of the order.
 
 <a id="DLM4751225"></a>
 
@@ -2586,7 +2592,7 @@ A person is not a person under control or supervision within the meaning of [sec
 
 (1) This section amends the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702).
 
-(2) In [section 4(1)](../2011/4-legal-services-act-2011.md#DLM3142938), definition of **specified application**, after paragraph (c), insert:
+(2) In [section 4(1)](../2011/4-legal-services-act-2011.md#DLM3142733), definition of **specified application**, after paragraph (c), insert:
 
 > - (ca) by a person who is a respondent to an application under the Public Safety (Public Protection Orders) Act 2014, or who is subject to an order under that Act, in respect of an application under that Act; or
 
@@ -2632,7 +2638,7 @@ The Acts specified in the [Schedule](#DLM4751278) are amended in the manner indi
 
 <a id="DLM4751279"></a>
 
-#### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+#### Corrections Act 2004 (2004 No 50)
 
 After [section 25(1)(ad)](../2004/50-corrections-act-2004.md#DLM295424), insert:
 
@@ -2644,7 +2650,7 @@ After [section 65(2)(ab),](../2004/50-corrections-act-2004.md#DLM295481) insert:
 
 <a id="DLM4751280"></a>
 
-#### [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817) (1989 No 106)
+#### Crimes of Torture Act 1989 (1989 No 106)
 
 In [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871), definition of **place of detention**, after paragraph (f), insert:
 
@@ -2652,7 +2658,7 @@ In [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871), definition
 
 <a id="DLM4751281"></a>
 
-#### [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) (1992 No 46)
+#### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090), definition of **institution**, paragraph (b), after “1966”, insert “; and”.
 
@@ -2693,6 +2699,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 [Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017303) (2016 No 86)
 
