@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2018-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2018
+**Version as at:** 26 November 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -133,7 +133,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
   - (ii) who is being maintained as a member of the licence holder's family; and
   - (iii) who is financially dependent on the licence holder or the licence holder's spouse or partner; and
   - (iv) who is not a person in respect of whom payments are being made under [section 363](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989; or
-- (b) a relative of the licence holder (other than a child to whom paragraph (a) applies or the spouse or partner of the licence holder) by blood, marriage, civil union, or adoption who ordinarily resides with the licence holder, and who receives a social security benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); or
+- (b) a relative of the licence holder (other than a child to whom paragraph (a) applies or the spouse or partner of the licence holder) by blood, marriage, civil union, or adoption who ordinarily resides with the licence holder, and who receives a social security benefit under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102); or
 - (c) any other person not covered by paragraphs (a) or (b) for whom the licence holder is the primary caregiver
 
 **driver identification card** means a card issued under the regulations or the rules made under the Act
@@ -320,6 +320,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **dependant** paragraph (a)(i): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Clause 2(1) **dependant** paragraph (a)(iii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Clause 2(1) **dependant** paragraph (a)(iv): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Clause 2(1) **dependant** paragraph (b): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Clause 2(1) **dependant** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Clause 2(1) **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **driver identification card**: substituted, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -4278,6 +4279,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [Land Transport (Driver Licensing) Amendment Rule 2017](../2017/265-land-transport-driver-licensing-amendment-rule-2017.md#DLM7420922) (LI 2017/265)
 
