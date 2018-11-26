@@ -9,9 +9,9 @@ assent: "1950-11-22"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 23 November 1950
 
@@ -699,7 +699,7 @@ Subject to the provisions of this Act and any other Act, and to any rules made p
 - (b) authorise proceedings to be taken against the Crown under or in accordance with this Act in respect of any alleged liability of the Crown arising otherwise than in respect of the Sovereign's Government in New Zealand, or affect proceedings against the Crown in respect of any such alleged liability as aforesaid; or
 - (c) affect any proceedings by the Crown otherwise than in right of the Sovereign's Government in New Zealand; or
 - (d) subject the Crown to any greater liabilities in respect of the acts or omissions of any independent contractor employed by the Crown than those to which the Crown would be subject in respect of the acts or omissions if the Crown were a private person; or
-- (e) subject the Crown to any liability in respect of the acts or omissions of any medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or any other person while any such person is rendering any professional or other service or supplying any medicine, drug, appliance, or material in respect of any benefit provided in accordance with [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, unless the medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or other person is acting as a servant of the Crown at the time of the act or omission; or
+- (e) subject the Crown to any liability in respect of the acts or omissions of any medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or any other person while any such person is rendering any professional or other service or supplying any medicine, drug, appliance, or material in respect of any benefit provided under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), unless the medical practitioner, pharmaceutical chemist, midwife, obstetric nurse, dentist, or other person is acting as a servant of the Crown at the time of the act or omission; or
 - (f) subject the Crown, in its capacity as a highway authority, to any greater liability than that to which a local authority is subject in that capacity; or
 - (g) interfere with or affect any Act that now is or hereafter may be in force whereby the Crown, or any of its officers and servants, is exempt from liability for anything done under the Act or affect any power, authority, or liability vested in or imposed upon the Crown or any of its officers or servants under any such Act; or
 - (h) affect any right of the Crown to control or otherwise intervene in proceedings affecting the Crown's rights, property, or profits; or
@@ -725,8 +725,8 @@ shall, for the purposes of this Act, be conclusive as to the matter so certified
 <details><summary>Amendment history</summary>
 
 - Section 35(2)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 35(2)(e): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 35(2)(e): amended, on 1 January 1978, pursuant to section 61(1)(b) of the Nurses Act 1977 (1977 No 53).
-- Section 35(2)(e): amended, on 1 April 1965, pursuant to [section 135(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (1964 No 136).
 - Section 35(2)(i): repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 35(2)(j): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 35(2)(j): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
@@ -977,6 +977,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
 Statutes Amendment Act 2018 (2018 No 27): [Part 9](../2018/27-statutes-amendment-act-2018.md#DLM7227090)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
@@ -1044,8 +1046,6 @@ Housing Corporation Act 1974 (1974 No 19): [section 50(2), (3)(a)](https://githu
 Judicature Amendment Act 1972 (1972 No 130): [sections 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), [18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md)
 
 Crown Proceedings Amendment Act 1969 (1969 No 74)
-
-Social Security Act 1964 (1964 No 136): [section 135(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 Crown Proceedings Amendment Act 1962 (1962 No 120)
 
