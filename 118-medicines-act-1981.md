@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 23 October 1981
 
@@ -1529,7 +1529,7 @@ and, subject to subsection (2), in doing any of those things, it shall not be ne
 - (a) a pharmacist employed in a hospital in the course of that pharmacist's employment as a pharmacist in that hospital, selling a medicine imported by the Crown under subsection (1) or supplying it by way of gift or loan or sample or in any other way:
 - (b) any other pharmacist, in any pharmacy, selling a medicine imported by the Crown under subsection (1), or supplying it by way of gift or loan or sample or in any other way.
 
-(6) Nothing in subsection (5) affects a duty or obligation imposed on a pharmacist in relation to the sale, supply, or dispensing of a medicine under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(6) *\[Repealed\]*
 
 (7) The powers conferred by this section to do anything in respect of a medicine include the power to do likewise in respect of any advertising material, container, label, labelling material, or package (as those terms are defined in [section 2](#DLM53795)), or a data sheet or other written or printed material, relating to that medicine.
 
@@ -1538,6 +1538,7 @@ and, subject to subsection (2), in doing any of those things, it shall not be ne
 <details><summary>Amendment history</summary>
 
 - Section 32A: substituted, on 1 August 1990, by section 2(1) of the Medicines Amendment Act 1990 (1990 No 69).
+- Section 32A(6): repealed, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -4317,6 +4318,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
