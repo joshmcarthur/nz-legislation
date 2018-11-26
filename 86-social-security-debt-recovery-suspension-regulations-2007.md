@@ -10,9 +10,9 @@ gazetted: "2007-03-29"
 
 # Social Security (Debt Recovery Suspension) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/86/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/86/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 26 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Debt Recovery Suspension) Regulations 2007: revoked, on 26 November 2018, by [regulation 295(7)](../2018/202-social-security-regulations-2018.md#LMS96968) of the Social Security Regulations 2018 (LI 2018/202).
+
+</details>
 
 Pursuant to [section 132G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister for Social Development and Employment under [section 132G(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act, makes the following regulations.
 
@@ -303,6 +309,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Regulations 2018 (LI 2018/202): [regulation 295(7)](../2018/202-social-security-regulations-2018.md#LMS96968)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
