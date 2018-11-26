@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 26 November 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,10 +28,10 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 18(4)](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the Administration Act 1969, [section 11(4)](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the Admiralty Act 1973, [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, [sections 57](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365777) and [339(g)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367832) of the Lawyers and Conveyancers Act 2006, [sections 67(2)(b)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) and [70(2)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the Local Government (Rating) Act 2002, [section 52](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282962) of the Māori Trustee Act 1953, [section 363(d)](../../../act/public/2007/91-property-law-act-2007.md#DLM969643) of the Property Law Act 2007, [section 147](../../../act/public/2007/91-property-law-act-2007.md#DLM969321) of the Public Trust Act 2001, and [section 41](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381727) of the Trustee Companies Act 1967, His Excellency the Governor-General, acting—
+Pursuant to [section 18(4)](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md#DLM392629), [section 11(4)](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [sections 57](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365777) and [339(g)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM367832) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), [sections 67(2)(b)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132727) and [70(2)](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM132731) of the [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393), [section 52](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282962) of the [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282037), [section 363(d)](../../../act/public/2007/91-property-law-act-2007.md#DLM969643) of the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961), [section 147](../../../act/public/2001/100-public-trust-act-2001.md#DLM124081) of the [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md#DLM122998), and [section 41](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381727) of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179), His Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) to the extent that these regulations prescribe the fees referred to in [section 12BA](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282079) of the Māori Trustee Act 1953, on the recommendation of the Minister of Māori Affairs,—
+- (b) to the extent that these regulations prescribe the fees referred to in [section 12BA](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282079) of the [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282037), on the recommendation of the Minister of Māori Affairs,—
 
 makes the following regulations.
 
@@ -49,7 +49,7 @@ These regulations are the High Court Fees Regulations 2013.
 
 (1) Except as provided in subclause (2), these regulations come into force on 1 July 2013.
 
-(2) Item 29 in the [fees table](#DLM5196180), which relates to filing an application for an order protecting a secured party's interests, comes into force on the later of—
+(2) Item 29 in the fees table, which relates to filing an application for an order protecting a secured party's interests, comes into force on the later of—
 
 - (a) 1 July 2013; and
 - (b) the date appointed under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 for the coming into force of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of that Act.
@@ -90,7 +90,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202)
 
-**actual hearing fee** means any fee payable under item 18, 19, or 20 (as applicable) of the [fees table](#DLM5196180) in respect of the actual hearing time
+**actual hearing fee** means any fee payable under item 18, 19, or 20 (as applicable) of the fees table in respect of the actual hearing time
 
 **appeal** means an appeal under [Part 20](../2016/225-high-court-rules-2016.md#DLM6952429) or [26](../2016/225-high-court-rules-2016.md#DLM6952796) of the High Court Rules 2016, and **appellant** has a corresponding meaning
 
@@ -98,7 +98,7 @@ In these regulations, unless the context otherwise requires,—
 
 **document** has the meaning given in [HCR 1.3(1)](../2016/225-high-court-rules-2016.md#DLM6951106)
 
-**estimated hearing fee** means any fee payable under item 18, 19, or 20 (as applicable) of the [fees table](#DLM5196180) in respect of the estimated hearing time
+**estimated hearing fee** means any fee payable under item 18, 19, or 20 (as applicable) of the fees table in respect of the estimated hearing time
 
 **estimated hearing time** means the time allocated for a hearing and notified by the Registrar to all parties to a proceeding when the hearing date is confirmed
 
@@ -132,11 +132,11 @@ In these regulations, unless the context otherwise requires,—
   - (vi) an application for directions as to service:
   - (vii) an application relating to identification of the proper registry ([HCR 5.1](../2016/225-high-court-rules-2016.md#DLM6951394))
 
-**item** means a matter described in the third column, and with the reference number given in the second column, of the [fees table](#DLM5196180)
+**item** means a matter described in the third column, and with the reference number given in the second column, of the fees table
 
 **Registrar** means a Registrar of the court, and includes a Deputy Registrar of the court
 
-**scheduling fee** means the fee (if any) payable under item 17 of the [fees table](#DLM5196180) in respect of an application or proceeding
+**scheduling fee** means the fee (if any) payable under item 17 of the fees table in respect of an application or proceeding
 
 **working day** has the meaning given in [HCR 1.3(1)](../2016/225-high-court-rules-2016.md#DLM6951106).
 
@@ -155,7 +155,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Fees of court
 
-(1) The fees specified in the fourth column of the [fees table](#DLM5196180) are payable, and must be taken by the proper officer of the court, in proceedings to which these regulations apply in respect of the matters specified in the third column of the fees table.
+(1) The fees specified in the fourth column of the fees table are payable, and must be taken by the proper officer of the court, in proceedings to which these regulations apply in respect of the matters specified in the third column of the fees table.
 
 (2) Subclause (1) is subject to [regulation 6](#DLM5196145).
 
@@ -340,12 +340,13 @@ For the purposes of these regulations, a person is **unable to pay the fee sough
 
 - (a) the person has been granted legal aid in respect of the matter for which the fee is payable; or
 - (b) the person—
-  - (i) is dependent for the payment of his or her living expenses on an income-tested benefit (which has the meaning given in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, except that it excludes the benefits specified in paragraphs (f) to (i) of that definition); or
+  - (i) is dependent for the payment of his or her living expenses on a specified benefit (as defined in [section 198(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018) that is jobseeker support, sole parent support, a supported living payment, or an emergency benefit; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
   - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19(b)(i): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 19(b)(ii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
@@ -365,7 +366,7 @@ For the purposes of these regulations, a **proceeding that concerns a matter of 
 
 #### 21 Payment of fee may be postponed pending determination of application for waiver or review
 
-(1) A person who is awaiting the determination of an application under [regulation 18(1)](#DLM5196163) or under [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act may apply to the Registrar to postpone payment of the fee to which the application relates.
+(1) A person who is awaiting the determination of an application under [regulation 18(1)](#DLM5196163) or under [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Act may apply to the Registrar to postpone payment of the fee to which the application relates.
 
 (2) If the Registrar is satisfied that the person would be prejudiced if the matter to which the fee relates did not proceed before the determination, the Registrar may postpone the payment of the fee until the date on which the person is notified of the determination.
 
@@ -377,14 +378,14 @@ For the purposes of these regulations, a **proceeding that concerns a matter of 
 
 (1) This regulation applies to a fee if payment of the fee is postponed under [regulation 21](#DLM5196168).
 
-(2) If the effect of a determination under [regulation 18](#DLM5196163) or under [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act is that the fee is not to be waived, the fee—
+(2) If the effect of a determination under [regulation 18](#DLM5196163) or under [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Act is that the fee is not to be waived, the fee—
 
 - (a) must be paid, without delay, to the Registrar; and
 - (b) is recoverable as a debt due to the Crown in any court of competent jurisdiction.
 
 (3) Following a determination that has the effect referred to in subclause (2), the person responsible for paying the fee may not take a step in the proceeding to which the fee relates unless the fee is paid.
 
-(4) This regulation has effect subject to [regulation 21](#DLM5196168) during any period that the question of the waiver of the fee is the subject of a pending application under [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+(4) This regulation has effect subject to [regulation 21](#DLM5196168) during any period that the question of the waiver of the fee is the subject of a pending application under [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Act.
 
 ### Refunds
 
@@ -481,7 +482,7 @@ The following regulations are revoked:
 
 (2) However, in respect of a hearing described in subclause (3),—
 
-- (a) [regulations 9 to 14](#DLM5196150) of these regulations and items 17 to 20 of the [fees table](#DLM5196180) do not apply; and
+- (a) [regulations 9 to 14](#DLM5196150) of these regulations and items 17 to 20 of the fees table do not apply; and
 - (b) [regulations 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md), [11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md) and items 6 to 9 of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/310-high-court-fees-regulations-2001.md) of the High Court Fees Regulations 2001 continue to apply.
 
 (3) Subclause (2) applies to a hearing if the Registrar notifies the parties of the scheduled hearing date before 1 July 2013.
@@ -509,16 +510,16 @@ The following regulations are revoked:
 | Searching and accessing court records | Items 55 and 56 |
 | Matters conducted by Registrar | Items 57 and 58 |
 | Law practitioners | Items 59 to 64 |
-| Applications under [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) | Items 64A and 64B |
-| Matters under [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md#DLM131393) | Items 65 and 66 |
-| Mortgagee sales under [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961) | Item 67 |
+| Applications under Trans-Tasman Proceedings Act 2010 | Items 64A and 64B |
+| Matters under Local Government (Rating) Act 2002 | Items 65 and 66 |
+| Mortgagee sales under Property Law Act 2007 | Item 67 |
 | Admiralty | Items 68 to 70 |
 
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Documents initiating proceedings (including appeals)* |  | 1 | Filing an exempt application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
 |  | 2 |  | Filing an application to put a company into liquidation to which [Part 31](../2016/225-high-court-rules-2016.md#DLM6952973) of the High Court Rules applies |  | 540 |
-|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942157); or<br>- (b) a proceeding to which [Part 18](../2016/225-high-court-rules-2016.md#DLM6952370) (applications in equity and under statutes), [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) (other than an application for habeas corpus), or [Part 30](../2016/225-high-court-rules-2016.md#DLM6952967) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 540 |
+|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under the Judicial Review Procedure Act 2016; or<br>- (b) a proceeding to which [Part 18](../2016/225-high-court-rules-2016.md#DLM6952370) (applications in equity and under statutes), [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) (other than an application for habeas corpus), or [Part 30](../2016/225-high-court-rules-2016.md#DLM6952967) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 540 |
 |  | 4 |  | Filing any other initiating document (as defined in [regulation 4](#DLM5196107)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 1,350 |
 |  | 5 |  | Filing a statement of claim between defendants |  | 110 |
 |  | 6 |  | Filing an amended statement of claim |  | 110 |
@@ -580,7 +581,7 @@ The following regulations are revoked:
 |  |  | 41 | Resealing, under [section 71](../../../act/public/1969/52-administration-act-1969.md#DLM393093) of the Administration Act 1969, probate or letters of administration granted by an overseas court |  | 50 |
 |  |  | 42 | Filing an election to administer under [Part 6](../../../act/public/2001/100-public-trust-act-2001.md#DLM124015) of the Public Trust Act 2001, [Part 3](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381710) of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 30 |
 |  |  | 43 | Issuing a certified copy of an election to administer filed under Part 6 of the Public Trust Act 2001, Part 3 of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 30 |
-|  |  | 44 | Searching or inspecting a document or a court file that relates to an application or action for a grant of administration under the [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md#DLM392629) or to a proceeding for the recall of any such grant ([HCR 3.7(2)](../2016/225-high-court-rules-2016.md#DLM6951264)),— |  |  |
+|  |  | 44 | Searching or inspecting a document or a court file that relates to an application or action for a grant of administration under the Administration Act 1969 or to a proceeding for the recall of any such grant ([HCR 3.7(2)](../2016/225-high-court-rules-2016.md#DLM6951264)),— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 55 to search or inspect the formal court record in relation to the grant |  | no fee |
 |  |  |  | - (b) in any other case |  | 30 |
 |  |  |  | **Note**: On payment of a fee for this item, no further fee is payable for obtaining 1 or more copies of the document, or any document on the court file, as the case may be (*see* item 53(b)) |  |  |
@@ -677,6 +678,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (LI 2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [High Court Fees Amendment Regulations 2016](../2016/229-high-court-fees-amendment-regulations-2016.md#DLM6978406) (LI 2016/229)
 
