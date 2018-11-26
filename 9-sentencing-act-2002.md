@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 5 May 2002
 
@@ -2773,13 +2773,15 @@ If the last day of an offender's sentence of community detention falls on a non-
 
 <a id="DLM136080"></a>
 
-#### 69M Community detention does not affect entitlements under Social Security Act 1964
+#### 69M Community detention does not affect entitlements under Social Security Act 2018
 
-The fact that a person is serving a sentence of community detention does not, of itself, affect any entitlement the person may have under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+The fact that a person is serving a sentence of community detention does not, of itself, affect any entitlement the person may have under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 <details><summary>Amendment history</summary>
 
 - Section 69M: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 69M heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 69M: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -4111,13 +4113,15 @@ If an offender's detention conditions or post-detention conditions are varied or
 
 <a id="DLM136431"></a>
 
-#### 80ZE Home detention does not affect entitlements under Social Security Act 1964
+#### 80ZE Home detention does not affect entitlements under Social Security Act 2018
 
-The fact that a person is serving a sentence of home detention does not, of itself, affect any entitlement the person may have under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+The fact that a person is serving a sentence of home detention does not, of itself, affect any entitlement the person may have under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
 <details><summary>Amendment history</summary>
 
 - Section 80ZE: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80ZE heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 80ZE: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -8903,6 +8907,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Courts Matters Act 2018 (2018 No 50): [section 99](../2018/50-courts-matters-act-2018.md#LMS25357), Part 4 [subpart 12](../2018/50-courts-matters-act-2018.md#DLM7371884)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
