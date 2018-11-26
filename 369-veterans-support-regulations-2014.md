@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2018
+**Version as at:** 26 November 2018
 
 Jerry Mateparae, Governor-General
 
@@ -468,7 +468,7 @@ The maximum rate of a dependant’s pension payable under [section 76](../../../
 
 - (a) income received by the dependant:
 - (b) income received by the dependant’s spouse or partner:
-- (c) any benefits paid to the dependant under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+- (c) any benefits paid to the dependant under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102):
 - (d) income derived from assets owned by the dependant:
 - (e) income derived from assets owned by the dependant’s spouse or partner.
 
@@ -482,16 +482,26 @@ The maximum rate of a dependant’s pension payable under [section 76](../../../
 
 (3) In this regulation, unless the context otherwise requires,—
 
-**income** has the meaning given by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**income** has the meaning given by [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **social security enactment** means—
 
-- (a) [Schedule 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
-- (b) the [Social Security (Long-term Residential Care) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md):
-- (c) the [Social Security (Income and Cash Assets Exemptions) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md):
-- (d) the [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md).
+- (a) [Schedule 2](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41722) of the Residential Care and Disability Support Services Act 2018:
+- (b) the [Social Security (Long-term Residential Care) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) (or any other regulations made or treated as made under [section 74](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41682) of the Residential Care and Disability Support Services Act 2018):
+- (c) the [Social Security (Income and Cash Assets Exemptions) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) (or any other regulations made or treated as made—
+  - (i) under [section 422](../../../act/public/2018/32-social-security-act-2018.md#DLM6783992) for the purposes of [clause 9](../../../act/public/2018/32-social-security-act-2018.md#DLM6784824) of Schedule 3 of the Social Security Act 2018; or
+  - (ii) under [section 423](../../../act/public/2018/32-social-security-act-2018.md#DLM6783993) for the purposes of [subpart 10](../../../act/public/2018/32-social-security-act-2018.md#DLM6783241) of Part 2 and [Part 7](../../../act/public/2018/32-social-security-act-2018.md#DLM6784877) of Schedule 4 of the Social Security Act 2018):
+- (d) the [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (or any other regulations made or treated as made under [section 428](../../../act/public/2018/32-social-security-act-2018.md#DLM6783998) of the Social Security Act 2018).
 
 (4) For the purposes of this regulation, any reference in an enactment referred to in subclause (3) to the chief executive is to be read as a reference to VANZ.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1)(c): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 23(3) **income**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 23(3) **social security enactment**: replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6316647"></a>
 
@@ -847,16 +857,23 @@ The retirement lump sum under [section 149](../../../act/public/2014/56-veterans
 
 #### 36 Assets to be included in asset assessment
 
-(1) Assets to be included in an asset assessment under [section 150](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209610) of the Act are the assets of the veteran and his or her spouse or partner (if any) that would come within the definition of assets in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 27 of the Social Security Act 1964 (if the veteran were a person being means assessed under [section 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act).
+(1) Assets to be included in an asset assessment under [section 150](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209610) of the Act are the assets of the veteran and his or her spouse or partner (if any) that would come within the definition of assets in [clause 4](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41711) of Schedule 2 of the Residential Care and Disability Support Services Act 2018 (if the veteran were a person being means assessed under [section 34](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41594) of that Act).
 
 (2) However, assets that are exempt assets and gifts that are allowable gifts are not included in an asset assessment.
 
 (3) For the purposes of subclause (2),—
 
 - (a) an asset is an **exempt asset** if it would be an exempt asset under—
-  - (i) [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 27 of the Social Security Act 1964; or
+  - (i) [clause 4](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41711) of Schedule 2 of the Residential Care and Disability Support Services Act 2018; or
   - (ii) [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the Social Security (Long-term Residential Care) Regulations 2005:
 - (b) a gift is an **allowable gift** if the gift would be or would be treated as an allowable gift under [regulations 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) and [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the Social Security (Long-term Residential Care) Regulations 2005.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(1): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 36(3)(a)(i): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6316672"></a>
 
@@ -870,7 +887,13 @@ The retirement lump sum under [section 149](../../../act/public/2014/56-veterans
 
 #### 38 Gifting period
 
-For the purposes of [clauses 36](#DLM6316669) and [37](#DLM6316672), a reference to the gifting period in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 27 of the Social Security Act 1964 and in [regulations 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) to [9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the Social Security (Long-term Residential Care) Regulations 2005 is to be read as the period of 5 years immediately preceding the date on which the veteran reached the New Zealand superannuation qualification age.
+For the purposes of [clauses 36](#DLM6316669) and [37](#DLM6316672), a reference to the gifting period in [clause 4](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41711) of Schedule 2 of the Residential Care and Disability Support Services Act 2018 and in [regulations 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) to [9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the Social Security (Long-term Residential Care) Regulations 2005 is to be read as the period of 5 years immediately preceding the date on which the veteran reached the New Zealand superannuation qualification age.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6316674"></a>
 
@@ -2356,6 +2379,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [Veterans’ Support Amendment Regulations (No 3) 2018](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79323) (LI 2018/167)
 
