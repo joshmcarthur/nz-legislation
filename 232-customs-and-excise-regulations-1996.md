@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 26 November 2018
 
 Michael Hardie Boys, Governor General
 
@@ -5296,7 +5296,7 @@ A person **acts professionally** in relation to the person’s use of a register
 
 - (a) the applicant has been granted legal aid in respect of the appeal; or
 - (b) the applicant has not been granted legal aid in respect of the appeal and the applicant—
-  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), (h), and (j) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (i) is dependent for the payment of his or her living expenses on a specified benefit (as defined in [section 198(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783521) of the Social Security Act 2018) that is jobseeker support, sole parent support, a supported living payment, or an emergency benefit; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); or
   - (iii) has a disposable income within the meaning of [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000, and that disposable income does not exceed the amount referred to in [section 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of that Act.
 
@@ -5321,6 +5321,7 @@ A person **acts professionally** in relation to the person’s use of a register
 <details><summary>Amendment history</summary>
 
 - Regulation 81A(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 81A(2)(b)(i): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 81A(2)(b)(ii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 81A(2)(b)(ii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
@@ -6234,6 +6235,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [Customs and Excise Amendment Regulations 2018](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44494) (LI 2018/149)
 
