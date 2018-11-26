@@ -9,11 +9,25 @@ assent: "2015-04-09"
 
 # Social Security Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/41-social-security-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/41-social-security-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/41/en/2015-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/41-social-security-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/41-social-security-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/41/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 9 April 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act 2015: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -184,7 +198,7 @@ The Acts set out in the [Schedule](#DLM6419005) are consequentially amended in t
 
 <a id="DLM6419006"></a>
 
-#### [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) (2001 No 84)
+#### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
 [Section 26A(2)(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM2686309): omit “was (by virtue of section 79(1)(a) of the Social Security Act 1964) deemed to have been resident in New Zealand” and substitute “was treated under section 79(3)(a) of the Social Security Act 1964 as being resident and present in New Zealand”.
 
@@ -192,26 +206,26 @@ The Acts set out in the [Schedule](#DLM6419005) are consequentially amended in t
 
 <a id="DLM6419008"></a>
 
-#### [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) (2014 No 56)
+#### Veterans’ Support Act 2014 (2014 No 56)
 
 [Section 185(1)(c)](../2014/56-veterans-support-act-2014.md#DLM5650814): omit “was (by virtue of section 79(1)(a) of the Social Security Act 1964) deemed to have been resident in New Zealand” and substitute “was treated under section 79(3)(a) of the Social Security Act 1964 as being resident and present in New Zealand”.
 
 [Section 185(1)(d)](../2014/56-veterans-support-act-2014.md#DLM5650814): omit “deemed by section 79(1)(a) of the Social Security Act 1964 to have been resident in New Zealand, the person was also (by virtue of section 79(1)(b) of the Social Security Act 1964) deemed to have been resident in New Zealand” and substitute “treated under section 79(3)(a) of the Social Security Act 1964 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)(b) of the Social Security Act 1964) treated as being resident and present in New Zealand”.
 
-**Legislative history**
+**Reprints notes**
 
-2010-11-16 Introduction (Bill 232–1)
+### 1 General
 
-2011-04-06 First reading and referral to Social Services Committee
+This is a reprint of the Social Security Amendment Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-05-12 Reported from Social Services Committee
+### 2 Legal status
 
-2015-02-17 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-03-25 Committee of the whole House (Bill 232–2)
+### 3 Editorial and format changes
 
-2015-04-02 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2015-04-09 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Social Development.
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
