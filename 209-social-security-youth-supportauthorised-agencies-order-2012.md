@@ -10,9 +10,9 @@ gazetted: "2012-08-09"
 
 # Social Security (Youth Support—Authorised Agencies) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/209/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/209-social-security-youth-supportauthorised-agencies-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/209/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 26 November 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry of Social Development.
 
-Pursuant to [section 125D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development made in accordance with that section, makes the following order.
+<details><summary>Amendment history</summary>
+
+- Social Security (Youth Support—Authorised Agencies) Order 2012: revoked, on 26 November 2018, by [regulation 295(24)](../2018/202-social-security-regulations-2018.md#LMS96968) of the Social Security Regulations 2018 (LI 2018/202).
+
+</details>
+
+Pursuant to [section 125D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development made in accordance with that section, makes the following order.
 
 **Order**
 
@@ -138,7 +144,7 @@ Date of notification in *Gazette*: 9 August 2012.
 
 ### 1 General
 
-This is a reprint of the Social Security (Youth Support—Authorised Agencies) Order 2012 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a reprint of the Social Security (Youth Support—Authorised Agencies) Order 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -149,6 +155,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Regulations 2018 (LI 2018/202): [regulation 295(24)](../2018/202-social-security-regulations-2018.md#LMS96968)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
