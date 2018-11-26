@@ -10,9 +10,9 @@ gazetted: "1981-09-22"
 
 # Family Proceedings Rules 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 26 November 2018
 
 David Beattie, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Justice.
 
-Pursuant to [section 188](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42209) of the Family Proceedings Act 1980 and to section 32(4) of the Guardianship Act 1968, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
+Pursuant to [section 188](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM42209) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and to section 32(4) of the Guardianship Act 1968, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
 
 **Rules**
 
@@ -1850,7 +1850,7 @@ provided that the court may, on application, disallow the whole or any part of t
 
 #### 80 Transitional provision in respect of place of payment of maintenance
 
-(1) Where any money payable under a maintenance order made before 1 October 1981 is directed by the order to be paid to a Maintenance Officer at a specified place, either the person for whose maintenance the money is payable under the order or the person against whom the order was made may request the Registrar of the court to vary the order by directing that the payments shall thereafter be made to a Maintenance Officer at any office of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or in some other manner specified by [section 93(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41212) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722).
+(1) Where any money payable under a maintenance order made before 1 October 1981 is directed by the order to be paid to a Maintenance Officer at a specified place, either the person for whose maintenance the money is payable under the order or the person against whom the order was made may request the Registrar of the court to vary the order by directing that the payments shall thereafter be made to a Maintenance Officer at any office of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), or in some other manner specified by [section 93(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41212) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722).
 
 (2) A Registrar to whom a request is made under subclause (1) may vary the maintenance order accordingly.
 
@@ -1860,6 +1860,7 @@ provided that the court may, on application, disallow the whole or any part of t
 
 <details><summary>Amendment history</summary>
 
+- Rule 80(1): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Rule 80(1): amended (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
@@ -4309,6 +4310,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [Family Proceedings Amendment Rules 2017](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379500) (LI 2017/190)
 
