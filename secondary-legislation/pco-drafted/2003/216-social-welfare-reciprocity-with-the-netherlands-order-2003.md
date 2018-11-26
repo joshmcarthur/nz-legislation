@@ -10,9 +10,9 @@ gazetted: "2003-09-04"
 
 # Social Welfare (Reciprocity with the Netherlands) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/216/en/2013-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/216/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2013
+**Version as at:** 26 November 2018
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 1st day of September 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Social Development.
 
-Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development and Employment (made after the Privacy Commissioner had presented to the Minister for Social Development and Employment and the Minister of Justice a report on the matters referred to in subsection (2A) of that section), makes the following order.
+Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development and Employment (made after the Privacy Commissioner had presented to the Minister for Social Development and Employment and the Minister of Justice a report on the matters referred to in subsection (2A) of that section), makes the following order.
 
 **Order**
 
@@ -56,7 +56,7 @@ This order comes into force on 1 November 2003.
 
 (4) The provisions contained in the diplomatic notes between the Government of New Zealand and the Government of the Kingdom of the Netherlands (which amend the agreement referred to in subclause (1) and are set out in [Schedule 4](#DLM1044702)) have force and effect so far as they relate to New Zealand.
 
-(5) A reference (however expressed) in either of the following to a widow's benefit, or a domestic purposes benefit paid to a widower, under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 (unless the savings provisions in clause 3 of Schedule 32 of the Social Security Act 1964 apply) be read as a reference to sole parent support under the Social Security Act 1964 for a woman or, as the case requires, a man, whose spouse or partner has died:
+(5) A reference (however expressed) in either of the following to a widow's benefit, or a domestic purposes benefit paid to a widower, under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 (unless the savings provisions in clause 3 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 apply) be read as a reference to sole parent support under the Social Security Act 1964 for a woman or, as the case requires, a man, whose spouse or partner has died:
 
 - (a) a provision of a document set out in any of [Schedules 1 to 4](#DLM204693):
 - (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
@@ -66,12 +66,18 @@ This order comes into force on 1 November 2003.
 - (a) a provision of a document set out in any of [Schedules 1 to 4](#DLM204693):
 - (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
 
+(7) A reference (however expressed) in either of the following to the former assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 26 November 2018 be read as a reference to the assistance under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) that corresponds to the former assistance (*see* [clause 4(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784302) of Schedule 1 of that Act):
+
+- (a) a provision of a document set out in any of [Schedules 1 to 4](#DLM204693):
+- (b) a provision of a document related to the operation on or after 26 November 2018 of this order.
+
 <details><summary>Amendment history</summary>
 
 - Clause 3(1): amended, on 1 November 2007, by [clause 4(1)](../2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md#DLM972896) of the Social Welfare (Reciprocity with the Netherlands) Amendment Order 2007 (SR 2007/270).
 - Clause 3(4): added, on 1 November 2007, by [clause 4(2)](../2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md#DLM972896) of the Social Welfare (Reciprocity with the Netherlands) Amendment Order 2007 (SR 2007/270).
 - Clause 3(5): inserted, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Clause 3(6): inserted, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Clause 3(7): inserted, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -81,7 +87,7 @@ This order comes into force on 1 November 2003.
 
 The provisions of the following enactments have effect subject to such modifications as may be required for the purpose of giving effect to the agreement, notes, and protocol referred to in [clause 3](#DLM204689):
 
-- (a) the Social Welfare (Transitional Provisions) Act 1990:
+- (a) the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
 - (b) the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (c) [Part 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (d) the regulations and orders in force under those Acts.
@@ -125,7 +131,7 @@ HAVE agreed upon the following:
 #### Article 1 Definitions
 
 - 1. In this Agreement unless the context otherwise requires:
-  - (a) “benefit”, for New Zealand means a New Zealand benefit or pension payable in terms of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md); and for the Netherlands means: any benefit or pension provided for in the laws of the Netherlands including any increase of, or additional amount payable with a benefit or pension by virtue of these laws;
+  - (a) “benefit”, for New Zealand means a New Zealand benefit or pension payable in terms of the Social Security Act 1964 or the Social Welfare (Transitional Provisions) Act 1990; and for the Netherlands means: any benefit or pension provided for in the laws of the Netherlands including any increase of, or additional amount payable with a benefit or pension by virtue of these laws;
   - (b) “competent authority” means in relation to New Zealand, the chief executive of the Department of Social Welfare or an authorised representative of the chief executive; and in relation to the Netherlands, the Minister of Social Affairs and Employment;
   - (c) “institution” in relation to a Contracting Party means, the institution or institutions that are responsible for the application of this Agreement in respect of that Contracting Party;
   - (d) “month” means a calendar month, but where fractions of a month are aggregated, a month means 30 days;
@@ -140,7 +146,7 @@ HAVE agreed upon the following:
 #### Article 2 Legislative scope
 
 - 1. The legislation within the scope of this Agreement is:
-  - (a) in relation to New Zealand: the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) as amended at the date of signature of this Agreement and any legislation that subsequently amends, supplements or replaces that Act, in so far as that Act and that legislation provide for and for all matters in relation to the following benefits:
+  - (a) in relation to New Zealand: the Social Security Act 1964 and the Social Welfare (Transitional Provisions) Act 1990 as amended at the date of signature of this Agreement and any legislation that subsequently amends, supplements or replaces that Act, in so far as that Act and that legislation provide for and for all matters in relation to the following benefits:
     - (i) New Zealand superannuation;
     - (ii) invalids' benefits;
     - (iii) widows' benefits;
@@ -618,8 +624,6 @@ Article 1 of the Agreement is amended:
 - (c) by inserting, after paragraph 1(b), the following subparagraph:
   > - (ba) “income tested benefit” means any benefit where eligibility for or the rate of it is dependent on the income of any person;
 
-  .
-
 <a id="DLM2258859"></a>
 
 ##### Article 2
@@ -647,14 +651,9 @@ Article 20 of the Agreement is amended:
 - (d) by deleting from paragraph 6(b) the word “Article.” and substituting the word “Article;”;
 - (e) by adding to paragraph 6 the following subparagraph:
   > - (c) limit the supply of information to the items listed in accordance with subparagraph (b).
-
-  ;
-
 - (f) by deleting from paragraph 8 the word “protected”, and substituting the words “given the same protections (including privacy protection)”;
 - (g) by adding the following paragraph:
   > - (9.) A Party that receives, under this Article, personal information about an individual from the other Party may not supply that information to any other country without the consent of the competent institution that supplied the information or the individual concerned.
-
-  .
 
 <a id="DLM2258862"></a>
 
@@ -750,54 +749,27 @@ Embassy of New Zealand<br>The Hague<br>18 July 2007
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 September 2003.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Social Welfare (Reciprocity with the Netherlands) Order 2003. The reprint incorporates all the amendments to the order as at 15 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Welfare (Reciprocity with the Netherlands) Order 2003 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
