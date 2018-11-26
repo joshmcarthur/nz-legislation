@@ -9,11 +9,19 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2018-09-28B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 28 September 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -448,7 +456,7 @@ A person is entitled to jobseeker support if the person—
 
 (3) Despite subsection (1)(a), P still has a work gap if—
 
-- (a) P is receiving jobseeker support at the rate in clause 1(c), (e), or (f) of Part 1 of Schedule 4; and
+- (a) P is receiving jobseeker support at the rate in clause 1(c), (e), or (f) of [Part 1](#DLM6784850) of Schedule 4; and
 - (b) during a temporary period, P engages in full-time employment; and
 - (c) the income from that employment and P’s other income (if any) when calculated over a 52-week period is less than the amount that would, under the appropriate income test, reduce the applicable rate of jobseeker support to zero.
 
@@ -1582,7 +1590,7 @@ Before granting a disability allowance, MSD may require the applicant (or the sp
   - (i) a patient in a hospital and who is receiving a reduced benefit under section 206; or
   - (ii) a qualifying person or a special case person (within the meaning of [section 5](33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018), and in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of that Act.
 
-(2) MSD must grant a special disability allowance at the rate specified in clause 3 in Part 9 of Schedule 4 to a person to whom this section applies for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.
+(2) MSD must grant a special disability allowance at the rate specified in clause 3 in [Part 9](#DLM6784880) of Schedule 4 to a person to whom this section applies for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.
 
 1964 No 136 [s 69C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -3180,16 +3188,18 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 - (f) compensation or damages:
 - (g) the grant of a veteran’s entitlement:
 - (h) a personal benefit excluding a benefit on behalf of a spouse or partner:
-- (i) a family protection claim:
-- (j) refugee or protected person status:
-- (k) hospitalisation:
-- (l) alcohol and drug treatment:
-- (m) the issue of a warrant for a beneficiary’s arrest:
-- (n) custody in prison or on remand:
-- (o) absence from New Zealand:
-- (p) an additional dependent child:
-- (q) voluntary unemployment or loss of employment through misconduct, etc:
-- (r) a non-entitlement period, stand down, or 100% suspension of benefit.
+- (i) a maintenance claim:
+- (j) a family protection claim:
+- (k) not being ordinarily resident in New Zealand:
+- (l) refugee or protected person status:
+- (m) hospitalisation:
+- (n) alcohol and drug treatment:
+- (o) the issue of a warrant for a beneficiary’s arrest:
+- (p) custody in prison or on remand:
+- (q) absence from New Zealand:
+- (r) an additional dependent child:
+- (s) voluntary unemployment or loss of employment through misconduct, etc:
+- (t) a non-entitlement period, stand down, or 100% suspension of benefit.
 
 <a id="DLM6783487"></a>
 
@@ -5337,7 +5347,7 @@ A benefit of a kind specified in regulations made under [section 440](#DLM678401
 - (a) is not subject to a stand down; and
 - (b) commences as provided in those regulations.
 
-1964 No 136 [s 80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 [ss 80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <a id="DLM6783788"></a>
 
@@ -5370,7 +5380,7 @@ A benefit of a kind specified in regulations made under [section 440](#DLM678401
 - (a) of delayed redundancy and retirement payments; or
 - (b) of seasonal workers who are made redundant after a benefit commences.
 
-1964 No 136 [s 80BA(1), (2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 [ss 80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80BA(1), (2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <a id="DLM6783789"></a>
 
@@ -6860,11 +6870,11 @@ An applicant or beneficiary or other person may appeal to the appeal authority a
 
 <a id="DLM6783955"></a>
 
-#### 400 Appeal must be begun within 3 months of notification or further allowed period
+#### 400 Appeal must be begun within 60 working days of notification or further allowed period
 
 (1) An appeal under [section 397](#DLM6783942), [398](#DLM6783943), or [399](#DLM6783944) must be begun within—
 
-- (a) 3 months after the date on which the appellant receives notification of—
+- (a) 60 working days after the date on which the appellant receives notification of—
   - (i) the confirmation or variation (if the appeal is against a decision specified in [section 395(a)](#DLM6783939)); or
   - (ii) the decision (if the appeal is against a decision specified in [section 395(b)](#DLM6783939)); or
 - (b) a further period the appeal authority has under this section allowed.
@@ -6877,11 +6887,20 @@ An applicant or beneficiary or other person may appeal to the appeal authority a
 
 (3) The appeal authority may allow a further period within which the appeal must be begun if—
 
-- (a) the appeal is not to be, or has not been, begun within that 3-month period; and
-- (b) an application is made to it, before or after the end of that 3-month period, to allow a further period; and
+- (a) the appeal is not to be, or has not been, begun within the period of 60 working days; and
+- (b) an application is made to it, before or after the end of the period of 60 working days, to allow a further period; and
 - (c) the appeal authority considers there is good and sufficient reason for the delay.
 
 1964 No 136 [s 12K(1)–(3), (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 400 heading: amended, on 26 November 2018, by [section 306(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104706) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 400(1)(a): amended, on 26 November 2018, by [section 306(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104706) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 400(3)(a): amended, on 26 November 2018, by [section 306(3)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104706) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 400(3)(b): amended, on 26 November 2018, by [section 306(3)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104706) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Appeal authority
 
@@ -6917,9 +6936,15 @@ This Act does not affect appeals under other enactments to the appeal authority 
 The authority’s procedure, and the authority’s powers to deal with (for example, confirm, vary, revoke, or refer back to MSD for reconsideration) the decision appealed, on an appeal under this Act, are—
 
 - (a) as provided by this Act (and especially by [sections 395 to 404](#DLM6783939) and [Schedule 8](#DLM6784949)) and regulations made under [section 451](#DLM6784024); and
-- (b) for matters not provided for by this Act or those regulations, as the authority may determine.
+- (b) for matters not provided for by this Act or those regulations, or practice notes issued under [clause 10D](#LMS142003) of Schedule 8, as the authority may determine.
 
 1964 No 136 [ss 12K(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12M(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 403(b): amended, on 26 November 2018, by [section 307(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104707) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6783961"></a>
 
@@ -6969,20 +6994,20 @@ A party to a proceeding before the authority may appeal to the High Court, by wa
 
 (1) An appellant must begin an appeal within—
 
-- (a) 14 days after the date of the determination; or
+- (a) 10 working days after the date of the determination; or
 - (b) a further period the High Court, or a High Court Judge, has under subsection (4) allowed.
 
 (2) The appellant’s case stated must be lodged within—
 
-- (a) 14 days after the date on which the appeal is begun; or
-- (b) a further period the authority’s chairperson has under subsection (3) allowed; or
+- (a) 10 working days after the date on which the appeal is begun; or
+- (b) a further period the authority’s chairperson or deputy chairperson has under subsection (3) allowed; or
 - (c) a further period the High Court, or a High Court Judge, has under subsection (4) allowed.
 
-(3) The authority’s chairperson may allow a further period within which the appellant’s case stated must be lodged if—
+(3) The authority’s chairperson or deputy chairperson may allow a further period within which the appellant’s case stated must be lodged if—
 
-- (a) the appellant’s case stated is not to be, or has not been, lodged within that 14-day period; and
-- (b) the chairperson is asked, before or after the end of that 14-day period, to allow a further period; and
-- (c) the chairperson considers there is good and sufficient reason for the delay.
+- (a) the appellant’s case stated is not to be, or has not been, lodged within the period of 10 working days; and
+- (b) the chairperson or deputy chairperson is asked, before or after the end of the period of 10 working days, to allow a further period; and
+- (c) the chairperson or deputy chairperson considers there is good and sufficient reason for the delay.
 
 (4) The High Court or a High Court Judge may allow a period further to one prescribed or allowed under subsection (1)(a) or (b) or subsection (2)(a), (b), or (c) if—
 
@@ -6990,9 +7015,23 @@ A party to a proceeding before the authority may appeal to the High Court, by wa
 - (b) the appellant makes an application to the court or Judge, before or after the end of that prescribed or allowed period, to allow a further period; and
 - (c) the court or Judge considers there is good and sufficient reason for the delay.
 
-(5) The authority’s chairperson may certify that an appeal has not been prosecuted by an appellant if the appellant’s case stated has not been lodged within the period prescribed, or within a further period allowed, under subsection (2)(a), (b), or (c).
+(5) The authority’s chairperson or deputy chairperson may certify that an appeal has not been prosecuted by an appellant if the appellant’s case stated has not been lodged within the period prescribed, or within a further period allowed, under subsection (2)(a), (b), or (c).
 
 1964 No 136 [s 12Q(3), (4), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 406(1)(a): amended, on 26 November 2018, by [section 308(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(2)(a): amended, on 26 November 2018, by [section 308(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(2)(b): amended, on 26 November 2018, by [section 308(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(3): amended, on 26 November 2018, by [section 308(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(3)(a): amended, on 26 November 2018, by [section 308(3)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(3)(b): amended, on 26 November 2018, by [section 308(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(3)(b): amended, on 26 November 2018, by [section 308(3)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(3)(c): amended, on 26 November 2018, by [section 308(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 406(5): amended, on 26 November 2018, by [section 308(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104708) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6783966"></a>
 
@@ -7740,7 +7779,7 @@ The Governor-General may, by Order in Council, make regulations for the purposes
 - (a) have regard to the purpose and principles specified in [sections 3](#DLM6783121) and [4](#DLM6783122), to the purposes of the stand down concerned, and to the purpose of the regulations; and
 - (b) be satisfied that each exemption provided for in them is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
-1964 No 136 [ss 80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80BB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [Schedule 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+1964 No 136 [ss 80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md),[80BB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [Schedule 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <a id="DLM6784013"></a>
 
@@ -8002,7 +8041,7 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 - (m) [Part 10](#DLM6784882) of Schedule 4 (rates of generally abolished former widows' benefits under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
 - (n) [Part 11](#DLM6784885) of Schedule 4 (rates of generally abolished former DPB for solo parents under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
 - (o) [Part 12](#DLM6784888) of Schedule 4 (rates of benefits payable to long-term hospital patients):
-- (p) Parts 1 and 2 of [Schedule 5](#DLM6784890) (asset and income limits that may be applied to certain assistance):
+- (p) [Schedule 5](#DLM6784890) (asset and income limits that may be applied to certain assistance):
 - (q) [Schedule 2](#DLM6784375) (means assessment for long-term residential care) of the [Residential Care and Disability Support Services Act 2018](33-residential-care-and-disability-support-services-act-2018.md#LMS41457):
 - (r) [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) (New Zealand superannuation entitlements) of the New Zealand Superannuation and Retirement Income Act 2001.
 
@@ -8078,6 +8117,12 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 1964 No 136 [ss 61H(3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61HA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+2020-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
+
+This Order deemed revoked on close of 30 June 2020 unless confirmed prior to that date.
 
 ### Repeals and revocations
 
@@ -8826,7 +8871,7 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 
 **Alteration, and annual CPI adjustment, of rates of saved former benefits**
 
-(6) [Sections 452](#DLM6784026) and [453](#DLM6784028) authorise amendments and require adjustments to [Parts 11](#DLM6784885) and [12](#DLM6784888) of Schedule 4.
+(6) [Sections 452](#DLM6784026) and [453](#DLM6784028) authorise amendments and require adjustments to [Parts 10](#DLM6784882) and [11](#DLM6784885) of Schedule 4.
 
 <a id="DLM6784361"></a>
 
@@ -8976,11 +9021,11 @@ The repeal, by [section 455(1)](#DLM6784033) of this Act, of the [Social Securit
 
 [Clauses 70 to 76](#DLM6959021) amend this Act.
 
-2018-11-26
+OIC
 
 [Social Security Act 2018](#DLM6783102)
 
-Later date can be appointed by OiC (see s 2(6)).
+Date to be appointed by OiC (see s 2(6)).
 
 <a id="DLM6959021"></a>
 
@@ -11330,11 +11375,24 @@ An MSD employee cannot act as a member of the committee if that employee was inv
 
 (1) This clause establishes the Social Security Appeal Authority.
 
-(2) The authority consists of 3 persons appointed by the Governor-General on the recommendation of the Minister given after consultation with the Minister of Justice.
+(2) The authority consists of at least 4 persons appointed by the Governor-General on the recommendation of the Minister given after consultation with the Minister of Justice.
 
-(3) One of the members must be appointed as the authority’s chairperson.
+(3) One of the members must be appointed as the authority’s chairperson and another member as the authority’s deputy chairperson.
+
+(4) The deputy chairperson, when acting as the chairperson, has the same responsibilities as the chairperson.
+
+(5) The chairperson may delegate a responsibility or function of the chairperson to the deputy chairperson.
 
 1964 No 136 [s 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 1(2): amended, on 26 November 2018, by [section 309(1)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 1(3): amended, on 26 November 2018, by [section 309(2)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 1(4): inserted, on 26 November 2018, by [section 309(3)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 1(5): inserted, on 26 November 2018, by [section 309(3)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6784951"></a>
 
@@ -11342,12 +11400,33 @@ An MSD employee cannot act as a member of the committee if that employee was inv
 
 (1) Every member (except so far as this Act provides otherwise)—
 
-- (a) holds office for a term not exceeding 3 years; and
+- (a) holds office for a term of up to 5 years; and
 - (b) may be reappointed.
 
-(2) Every member continues in office (despite any contrary provisions of this Act) until that member’s successor comes into office, unless that member vacates office earlier under [clause 3](#DLM6784952).
+(2) A member continues in office despite the expiry of his or her term of office until—
+
+- (a) the member is reappointed; or
+- (b) the member’s successor is appointed; or
+- (c) the member is notified that a replacement member will not be appointed; or
+- (d) the member vacates or is removed from office.
+
+(3) A member who continues in office for any period under subclause (2), unless he or she was removed from office, may act as a member during that period for the purpose of—
+
+- (a) completing any appeal partly or wholly heard by the authority before the expiry of the member’s term of office:
+- (b) hearing any other appeal.
+
+(4) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any appeal that is partly or wholly heard.
 
 1964 No 136 [s 12B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 2(1)(a): amended, on 26 November 2018, by [section 309(4)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 2(2): replaced, on 26 November 2018, by [section 309(5)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 2(3): inserted, on 26 November 2018, by [section 309(5)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 2(4): inserted, on 26 November 2018, by [section 309(5)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6784952"></a>
 
@@ -11391,19 +11470,36 @@ An MSD employee cannot act as a member of the committee if that employee was inv
 
 <a id="DLM6784954"></a>
 
-#### 5 Deputies of members
+#### 5 Appointment of temporary acting chairperson, deputy chairperson, or member
 
-(1) The Governor-General may, on the recommendation of the Minister given after consultation with the Minister of Justice, appoint some other person qualified for appointment to act in the place of a member (the chairperson or another member) who is (because of illness, absence, or any other cause) unable to perform the functions of the office.
+(1) If the chairperson, the deputy chairperson, or a member becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the chairperson, the deputy chairperson, or a member considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister after consultation with the Minister of Justice, may appoint a suitable person as the acting chairperson, the acting deputy chairperson, or an acting member for the period or purpose stated in the appointment.
 
-(2) Each person so appointed as deputy is, while the inability continues, taken for all purposes to be the chairperson or other member.
+(2) No person may be appointed as the acting chairperson, the acting deputy chairperson, or an acting member unless he or she is eligible for appointment to the relevant position.
 
-(3) No appointment of a deputy, and no acts done by a deputy acting as chairperson or by the authority, while the deputy is acting as such, can in any proceedings be questioned on the ground that the occasion for the appointment had not arisen or had ceased.
+(3) The acting chairperson, acting deputy chairperson, or acting member is, while acting in that position, to be treated as the chairperson, deputy chairperson, or member of the authority.
 
-(4) The Governor-General may, on the recommendation of the Minister given after consultation with the Minister of Justice, appoint some other person qualified for appointment to be deputy chairperson, to act as chairperson from time to time as required.
+(4) No appointment of an acting chairperson, acting deputy chairperson, or acting member, no act done by an acting chairperson, acting deputy chairperson, or acting member, and no act done by the authority may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
 
-(5) Subclause (4) overrides subclauses (1) to (3).
+<details><summary>Amendment history</summary>
 
-1964 No 136 [s 12E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+- Schedule 8 clause 5: replaced, on 26 November 2018, by [section 309(6)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS141986"></a>
+
+#### 5A Orderly and efficient operation
+
+The chairperson of the authority is responsible for making any arrangements as are practicable to ensure that he or she and each member perform their functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 5A: inserted, on 26 November 2018, by [section 309(6)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6784955"></a>
 
@@ -11448,13 +11544,20 @@ The chief executive of the Ministry of Justice must—
 
 (1) Each sitting of the authority is to be held in the place it considers convenient having regard to the nature of the matters to be decided.
 
-(2) The presence of the chairperson and 1 other member is necessary to constitute a sitting of the authority.
+(2) The presence of the chairperson or deputy chairperson and 1 other member is necessary to constitute a sitting of the authority.
 
 (3) The decision of a majority of the members present at a sitting of the authority is the decision of the authority.
 
-(4) If those members are equally divided in opinion, the chairperson’s decision is the decision of the authority.
+(4) If those members are equally divided in opinion, the chairperson’s or deputy chairperson’s decision is the decision of the authority.
 
 1964 No 136 [s 12N(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 9(2): amended, on 26 November 2018, by [section 309(7)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 8 clause 9(4): amended, on 26 November 2018, by [section 309(8)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6784959"></a>
 
@@ -11471,6 +11574,69 @@ The chief executive of the Ministry of Justice must—
 
 1964 No 136 [s 12N(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS141995"></a>
+
+#### 10A Hearing on papers
+
+(1) Despite anything in this Act to the contrary, the authority may determine an appeal on the papers if the authority considers it appropriate.
+
+(2) Before doing so, the authority must give the parties a reasonable opportunity to comment on whether the proceeding should be dealt with in that manner.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10A: inserted, on 26 November 2018, by [section 309(9)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS141998"></a>
+
+#### 10B Use of electronic facilities to hear matters
+
+The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the authority or the chairperson or deputy chairperson considers it appropriate and the necessary facilities are available.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10B: inserted, on 26 November 2018, by [section 309(9)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS142000"></a>
+
+#### 10C Authority may strike out, determine, or adjourn appeal
+
+(1) The authority may strike out, in whole or in part, an appeal if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of an appeal, the authority may,—
+
+- (a) if the party is required to be present, strike out the appeal; or
+- (b) determine the appeal in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10C: inserted, on 26 November 2018, by [section 309(9)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS142003"></a>
+
+#### 10D Practice notes
+
+(1) The authority’s chairperson may issue practice notes as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it, and are for the guidance of other members of the authority, officers of the authority, and parties before the authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 10D: inserted, on 26 November 2018, by [section 309(9)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM6784960"></a>
 
 #### 11 Publication of proceedings
@@ -11481,9 +11647,15 @@ The chief executive of the Ministry of Justice must—
 
 (3) Every person who contravenes subclause (1) commits an offence.
 
-(4) Every person who commits an offence against subclause (3) is liable on conviction to a fine not exceeding $100.
+(4) Every person who commits an offence against subclause (3) is liable on conviction to a fine not exceeding $3,000.
 
 1964 No 136 [s 12N(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 11(4): amended, on 26 November 2018, by [section 309(11)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6784961"></a>
 
@@ -11494,6 +11666,27 @@ The chief executive of the Ministry of Justice must—
 (2) The provisions of that Act, except [sections 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140), [10](../1908/25-commissions-of-inquiry-act-1908.md#DLM139170), [11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172), and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174), apply accordingly, subject to the provisions of this Act.
 
 1964 No 136 [s 12M(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS142010"></a>
+
+#### 13 Contempt of authority
+
+(1) A person commits an offence if the person—
+
+- (a) wilfully insults or obstructs the authority or any member of it, a witness, or an officer of the authority during a sitting of the authority or while a member, a witness, or an officer is going to, or returning from, a sitting of the authority; or
+- (b) wilfully insults or obstructs any person in attendance at a sitting of the authority; or
+- (c) wilfully interrupts, or otherwise misbehaves at, a sitting of the authority; or
+- (d) wilfully and without lawful excuse disobeys any order or direction of the authority in the course of the hearing of any appeal.
+
+(2) A person who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $1,000.
+
+(3) The authority may order the exclusion from a sitting of the authority of any person whose behaviour, in the opinion of the authority, constitutes an offence against subclause (1), whether or not the person is charged with the offence; and any officer of the authority or constable may take any steps that are reasonably necessary to enforce the exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 13: inserted, on 26 November 2018, by [section 309(12)](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104717) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM6784962"></a>
 
@@ -11524,13 +11717,13 @@ The chief executive of the Ministry of Justice must—
 - (d) a physiotherapist; or
 - (e) a psychologist.
 
-(4) In subclause (3)(b), **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions.
+(4) In subclause (3)(b), **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions.
 
-(5) In subclause (3)(c), **occupational therapist** means a health practitioner who is, or is deemed to be, registered with the Occupational Therapy Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of occupational therapy.
+(5) In subclause (3)(c), **occupational therapist** means a health practitioner who is, or is deemed to be, registered with the Occupational Therapy Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of occupational therapy.
 
-(6) In subclause (3)(d), **physiotherapist** means a health practitioner who is, or is deemed to be, registered with the Physiotherapy Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of physiotherapy.
+(6) In subclause (3)(d), **physiotherapist** means a health practitioner who is, or is deemed to be, registered with the Physiotherapy Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of physiotherapy.
 
-(7) In subclause (3)(e), **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology.
+(7) In subclause (3)(e), **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology.
 
 1964 No 136 [s 10B(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -11659,7 +11852,7 @@ In [section 78B(1) and (2)(a)](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24)
 
-In [section 5](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269117), definition of **care and support services**, paragraph (a)(ii), after “section 137 of the Social Security Act 1964”, insert “or section 28 of the Residential Care and Disability Support Services Act 2018”.
+In [section 5](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269117), definition of **care and support services**, paragraph (a)(ii), after “section 137 of the Social Security Act 1964”, insert “or sections 27 to 29 of the Residential Care and Disability Support Services Act 2018”.
 
 <a id="DLM6784981"></a>
 
@@ -12919,7 +13112,7 @@ In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 63(4)](#DLM6783236) ensures an emergency benefit must not exceed the rate of the equivalent benefit, that is, the main benefit under this Act that MSD would grant to a person entitled to the benefit in circumstances similar to those of the applicant for the emergency benefit. Section 63(5) also does not enable MSD to require an applicant for the emergency benefit to undergo medical or psychological examination or medical or other treatment. |
 | [69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [Schedule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | This Act repeals, and does not re-enact, the discretionary power given by these provisions to increase by an amount not more than $1 per week the rate of a benefit payable to a parent of a deceased member of specified armed forces or of a specified mercantile marine. |
 | [69C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 87(c)](#DLM6783283) ensures a disability allowance can be refused, cancelled, or granted at a reduced rate, only if the applicant is receiving altered stated types of pension, or periodical allowance, that are granted elsewhere than New Zealand and are analogous to a disability allowance. |
-| [69C(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 85(4)](#DLM6783280) defines health practitioner so that this term excludes a former health practitioner (within the meaning of section 5(1) of the Health Practitioners Competence Assurance Act 2003). |
+| [69C(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 85(4)](#DLM6783280) defines health practitioner so that this term excludes a former health practitioner (within the meaning of [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003). |
 | [75B(9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 216(3)(a)](#DLM6783575) ensures a person whose benefit is suspended under [section 213](#DLM6783566) is eligible for a 50% protection (the suspension applies to only half the applicable rate of main benefit before any reduction on account of income) under [section 245](#DLM6783645) if the person is not receiving a main benefit under this Act. |
 | [80BA(4)(b)(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 316(2)(d)](#DLM6783788) (calculation of stand down) applies to jobseeker support granted not only to a sole parent, but also to a person to whom [section 30(1)(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies (*see also* [clause 8](#DLM6784310) of Schedule 1). |
 | [82(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 347](#DLM6783833) enables advance payment of instalments of a benefit only if the benefit is a main benefit, an orphan’s benefit, an unsupported child’s benefit, New Zealand Superannuation, or a veteran’s pension, and so also prevents advance payment of instalments of any other benefit—for example, a benefit that is supplementary assistance. |
@@ -12927,8 +13120,8 @@ In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [88D(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 26(a)](#DLM6783159) (jobseeker support: ineligibility) is extended to include a reference to the deferral of work-test obligations in certain circumstances. (*See also* [section 2(6)(e)](#LMS41452) and [clause 71](#LMS4443) of Schedule 1, which re-enact an amendment equivalent to the latent amendment in [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
 | [102C(3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 151(2)](#DLM6783393) ensures the cost of an evidential drug test will be unable to be reimbursed to employers when the incurring of that cost was unnecessary because the person who failed a screening test waived the right to the evidential drug test. |
 | [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Sections 247(2)](#DLM6783647) and [248(2)](#DLM6783648) vary ordinary sanctions rules by giving 50% protection (the reduction, suspension, cancellation, or non-entitlement period applies to only half the applicable rate of main benefit before any abatement on account of income) to people with dependent children, or sole parents, subject to a 13-week non-entitlement period under [sections 225](#DLM6783595) and [227](#DLM6783597). |
-| [125F(1) and (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Clause 16(1) and (2)(a)](#DLM6784932) of Schedule 6 (which relates to information disclosure for services to young people not in education or training) is extended to add an additional purpose to the list of purposes for which the chief executive of the Ministry of Education may provide specified information to MSD: assessing young people’s risk of long-term welfare dependency. (*See also* [section 2(6)(e)](#LMS41452) and [clauses 75(1)](#DLM6959023) and [76](#DLM6783264) of Schedule 1, which re-enact amendments equivalent to the latent amendments in [section 18(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
-| 171A | [Section 165](#DLM6783435) is about a young person aged 18 or 19 years who is receiving jobseeker support in the young person’s own right and who is at significant risk of long-term welfare dependency. [Section 168](#DLM6783443) is about a young person aged 18 or 19 years who is receiving jobseeker support as the spouse or partner of a person granted that benefit, or who is a work-tested spouse or partner of a specified beneficiary, and who is at significant risk of long-term welfare dependency. Sections 165 and 168 commence on a date appointed under [section 2(6)(a)](#LMS41452). They re-enact the latent section 171A to be inserted by section 32 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016. (*See also* [sections 2(6)(b) to (e)](#LMS41452), [155](#DLM6783411), and [431](#DLM6784002) and [clauses 72 to 74](#LMS37859) and [75(1), (3), and (4)](#DLM6959023) of Schedule 1, and [sections 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), and [45 to 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
+| [125F(1) and (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Clause 16(1) and (2)(a)](#DLM6784932) of Schedule 6 (which relates to information disclosure for services to young people not in education or training) is extended to add an additional purpose to the list of purposes for which the chief executive of the Ministry of Education may provide specified information to MSD: assessing young people’s risk of long-term welfare dependency. (*See also* [section 2(6)(e)](#LMS41452) and [clauses 75(2)](#DLM6959023) and [76](#DLM6783264) of Schedule 1, which re-enact amendments equivalent to the latent amendments in [section 18(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
+| 171A | [Section 165](#DLM6783435) is about a young person aged 18 or 19 years who is receiving jobseeker support in the young person’s own right and who is at significant risk of long-term welfare dependency. [Section 168](#DLM6783443) is about a young person aged 18 or 19 years who is receiving jobseeker support as the spouse or partner of a person granted that benefit, or who is a work-tested spouse or partner of a specified beneficiary, and who is at significant risk of long-term welfare dependency. Sections 165 and 168 commence on a date appointed under [section 2(6)(a)](#LMS41452). They re-enact the latent section 171A to be inserted by section 32 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016. (*See also* [sections 2(6)(b) to (e)](#LMS41452), [155](#DLM6783411), and [431](#DLM6784002) and [clauses 72 to 74](#LMS37859) and [75(1), (2), and (3)](#DLM6959023) of Schedule 1, and [sections 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), and [45 to 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
 | [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), clauses 1(ba) and (c), 5A | A person to whom [section 30(1)(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies is treated as a single beneficiary for the purposes of clauses 1(e) and (f) and 6 of [Part 1](#DLM6784850) (jobseeker support) of Schedule 4 (rates of benefits) (*see also* [clause 8](#DLM6784310) of Schedule 1). |
 
 | **Old law** | **New law—identified change related to regulations** |
@@ -13157,7 +13350,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [311](#DLM6783783), [313](#DLM6783785), [314](#DLM6783786), [315](#DLM6783787) |
 | [80AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [317](#DLM6783789), [318](#DLM6783790) |
 | [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [113](#DLM6783340) |
-| [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [6](#DLM6783124), [Schedule 2](#DLM6784375) |
+| [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [315](#DLM6783787), [316](#DLM6783788), [440](#DLM6784012) |
 | [80BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [6](#DLM6783124), [316](#DLM6783788), [Schedule 2](#DLM6784375) |
 | [80BB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [440](#DLM6784012) |
 | [80BC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [440](#DLM6784012) |
@@ -13395,7 +13588,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [3](#DLM6783121) | [1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [4](#DLM6783122) | [1B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [5](#DLM6783123) | New |
-| [6](#DLM6783124), [Schedule 2](#DLM6784375) | [3(1), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [10B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [11G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [11H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [39A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60RAB(1) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [68A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [88A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| [6](#DLM6783124), [Schedule 2](#DLM6784375) | [3(1), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [10B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [11G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [11H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [39A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60RAB(1) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [68A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [88A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [7](#DLM6783125) | [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [8](#DLM6783126) | [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [9](#DLM6783127) | New |
@@ -13496,7 +13689,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [102](#DLM6783312) | [124(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [103](#DLM6783314) | [63A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 |  |  |
-| **[Part 3 (obligations)](#DLM6783316)** |  |
+| **[Part 3](#DLM6783316) (obligations)** |  |
 | [104](#DLM6783319) | New |
 | [105](#DLM6783320) | [170(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [106](#DLM6783323) | [60GAG(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [60RB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [100D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [105C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
@@ -13694,7 +13887,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [294](#DLM6783757) | [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [295](#DLM6783758) | [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 |  |  |
-| **[Part 7](#DLM6783759) (administration)** |  |
+| **[Part 6](#DLM6783759) (administration)** |  |
 | [296](#DLM6783761) | New |
 | [297](#DLM6783764) | [11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [298](#DLM6783766) | [12(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
@@ -13714,8 +13907,8 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [312](#DLM6783784) | [80D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [313](#DLM6783785) | [80(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [314](#DLM6783786) | [80(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
-| [315](#DLM6783787) | [80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
-| [316](#DLM6783788) | [80BA(1), (2), (3), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| [315](#DLM6783787) | [80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| [316](#DLM6783788) | [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80BA(1), (2), (3), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [317](#DLM6783789) | [80AA(1), (4), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [125G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [318](#DLM6783790) | [80AA(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [125G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [319](#LMS4727) | [61FI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
@@ -13790,7 +13983,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [388](#DLM6783923) | [84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [389](#DLM6783924) | [61C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 |  |  |
-| **[Part 8](#DLM6783925) (reviews and appeals)** |  |
+| **[Part 7](#DLM6783925) (reviews and appeals)** |  |
 | [390](#DLM6783927) | New |
 | [391](#DLM6783930) | [10A(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [392](#DLM6783932) | [10A(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [12K(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
@@ -13818,7 +14011,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [414](#DLM6783980) | [10B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [415](#DLM6783981) | [10B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 |  |  |
-| **[Part 9](#DLM6783982) (other provisions)** |  |
+| **[Part 8](#DLM6783982) (other provisions)** |  |
 | [416](#DLM6783984) | New |
 | [417](#DLM6783986) | [84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [418](#DLM6783988) | [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
@@ -13843,7 +14036,7 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | [437](#DLM6784009) | [132A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [438](#DLM6784010) | [11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), SR 2007/229 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md) |
 | [439](#DLM6784011) | [68A(6), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
-| [440](#DLM6784012) | [80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80BB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [Schedule 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| [440](#DLM6784012) | [80(5), (8), (10), (13), (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [80BB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [Schedule 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [441](#DLM6784013) | [132M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | [442](#DLM6784014) | [61CC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [82(3), (5), (6A), (6AA), (6AB), (6AC), (6F), (6G)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), SR 2007/229 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md) |
 | [443](#DLM6784016) | [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61CB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
@@ -13972,14 +14165,20 @@ Note—Provisions shown as omitted have been omitted because they are spent or r
 | **[Schedule 12](#DLM6785173)** (comparative tables of old and rewritten provisions) |  |
 | All | New |
 
-**Legislative history**
+**Reprints notes**
 
-2018-07-24 Divided from Social Security Legislation Rewrite Bill
+### 1 General
 
-(Bill 122–2) as Bill 122–3A
+This is a reprint of the Social Security Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-09-18 Third reading
+### 2 Legal status
 
-2018-09-28 Royal assent
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This Act is administered by the Ministry of Social Development.
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 20](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104718)
