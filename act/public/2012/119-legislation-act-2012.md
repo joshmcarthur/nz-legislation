@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 11 December 2012
 
@@ -1006,14 +1006,17 @@ An instrument that determines or alters the temporal application of rights or ob
 
 - (a) [section 15(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (b) [section 30(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114268) of the New Zealand Superannuation and Retirement Income Act 2001:
-- (c) [section 61H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) of the Social Security Act 1964:
-- (d) [section 61HA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) of the Social Security Act 1964:
-- (e) [section 61I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (c) [section 423(1)(c)](../2018/32-social-security-act-2018.md#DLM6783993) of the Social Security Act 2018:
+- (d) [section 452(1)](../2018/32-social-security-act-2018.md#DLM6784026) (apart from, or with, [clause 55(6)](../2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1) of the Social Security Act 2018:
+- (e) *\[Repealed\]*
 - (f) [section 190(2)](../2014/56-veterans-support-act-2014.md#DLM5538047) of the Veterans’ Support Act 2014.
 
 <details><summary>Amendment history</summary>
 
 - Section 47B: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 47B(2)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 47B(2)(d): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 47B(2)(e): repealed, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -1040,12 +1043,6 @@ An instrument that determines or alters the temporal application of rights or ob
 - (d) the **end of the next year** means the close of 31 December in the next year.
 
 1990 No 127 [s 12](../1990/127-commodity-levies-act-1990.md#DLM227337); 1993 No 95 [ss 100S](../1993/95-biosecurity-act-1993.md#DLM4758121), [100ZH](../1993/95-biosecurity-act-1993.md#DLM4758154), [138](../1993/95-biosecurity-act-1993.md#DLM316375), [151](../1993/95-biosecurity-act-1993.md#DLM316707); 2011 No 81 [s 387(3)](../2011/81-criminal-procedure-act-2011.md#DLM3360606); 2012 No 1 [s 85(4)](1-road-user-charges-act-2012.md#DLM3395071); 2014 No 32 [s 214](../2014/32-food-act-2014.md#DLM2996324)
-
-2019-07-01
-
-[Customs Export Prohibition (Toothfish) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/58-customs-export-prohibition-toothfish-order-2018.md) [Customs Import Prohibition (Toothfish) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/57-customs-import-prohibition-toothfish-order-2018.md)
-
-see 47C(1)(a) — These Orders deemed revoked on close of 30 June 2019 unless they are earlier confirmed by an Act of Parliament. see Explanatory notes for LI 2018/57 — pco=21223, LI 2018/58 — pco=21222. (PJ) 13/4/18
 
 <details><summary>Amendment history</summary>
 
@@ -4094,9 +4091,8 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 | Primary Products Marketing Act 1953 | [3(1)](../1953/10-primary-products-marketing-act-1953.md#DLM276340) |
 | Reserve Bank of New Zealand Act 1989 | [152](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201544) and [173](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202409)—restriction: only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) |
 | Road User Charges Act 2012 | [85(1)](1-road-user-charges-act-2012.md#DLM3395071) |
-| Social Security Act 1964 | [61H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) |
-| Social Security Act 1964 | [61HA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) |
-| Social Security Act 1964 | [61I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| Social Security Act 2018 | [423(1)(c)](../2018/32-social-security-act-2018.md#DLM6783993) |
+| Social Security Act 2018 | [452(1)](../2018/32-social-security-act-2018.md#DLM6784026) (apart from, or with, [cl 55(6)](../2018/32-social-security-act-2018.md#DLM6784359) of Schedule 1) |
 | Tariff Act 1988 | [9](../1988/155-tariff-act-1988.md#DLM137087) |
 | Tax Administration Act 1994 | [225B(1)(a)](../1994/166-tax-administration-act-1994.md#DLM1265215) |
 | Tax Administration Act 1994 | [225B(1)(b)](../1994/166-tax-administration-act-1994.md#DLM1265215) |
@@ -4106,6 +4102,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 2: amended, on 27 June 2018, by [section 9(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24697) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Schedule 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
@@ -4127,6 +4124,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 9](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24697)
 
