@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 17 October 2016
 
@@ -2427,7 +2427,7 @@ In [sections 155 to 161](#DLM6942499), unless the context otherwise requires,—
 
 - (a) a person by whom a retiring allowance or pension or other payment of a similar nature is payable to the judgment debtor:
 - (b) the Accident Compensation Corporation in respect of weekly compensation payable to the judgment debtor under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
-- (c) the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in respect of a benefit payable to the judgment debtor
+- (c) the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) in respect of a benefit payable to the judgment debtor
 
 **salary or wages** includes—
 
@@ -2436,9 +2436,16 @@ In [sections 155 to 161](#DLM6942499), unless the context otherwise requires,—
 - (c) a payment of commission:
 - (d) a payment in consideration of work performed under a contract for services:
 - (e) all payments of weekly compensation made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) by the Accident Compensation Corporation:
-- (f) a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+- (f) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
 
 1947 No 16 [s 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 154 **employer** paragraph (c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 154 **salary or wages** paragraph (f): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6942499"></a>
 
@@ -2491,12 +2498,12 @@ An attachment order must be in a form approved by the chief executive and must s
 
 (3) Despite subsections (1) and (2), no attachment order is to operate so that, when its effect is considered either alone or with the effect of any item referred to in subsection (5), the net amount paid to a judgment debtor for an earnings period is below the protected earnings rate for the earnings period and, where necessary, the amount to be deducted from the judgment debtor's salary or wages for the earnings period is treated as being reduced or cancelled accordingly.
 
-(4) Nothing in [section 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to an attachment order.
+(4) Nothing in [sections 293](../2018/32-social-security-act-2018.md#DLM6783756) and [417](../2018/32-social-security-act-2018.md#DLM6783986) (benefits to be inalienable) of the Social Security Act 2018 applies to an attachment order.
 
 (5) The items are—
 
-- (a) a deduction notice under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (b) a deduction for the recovery of payments under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (a) a deduction notice under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
+- (b) a deduction under regulations made under [section 444](../2018/32-social-security-act-2018.md#DLM6784017) of the Social Security Act 2018:
 - (c) a charge created by an attachment order under this or any other Act.
 
 (6) In this section,—
@@ -2509,6 +2516,14 @@ An attachment order must be in a form approved by the chief executive and must s
 - (b) the amount or percentage referred to in [section 156(d)](#DLM6942500).
 
 1947 No 16 [s 84I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 157(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 157(5)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 157(5)(b): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6942507"></a>
 
@@ -2570,7 +2585,7 @@ An employer commits an offence, and is liable on conviction to a fine not exceed
 
 (3) If the judgment debtor is a servant of the Crown, an attachment order may be made against the Crown as employer.
 
-(4) Where the judgment debtor is entitled to a benefit within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), an attachment order may be made against the chief executive of the department for the time being responsible for the administration of that Act, and—
+(4) Where the judgment debtor is entitled to a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018, an attachment order may be made against the chief executive of the department for the time being responsible for the administration of that Act, and—
 
 - (a) service of the order must be effected—
   - (i) by leaving a copy of the order at, or sending a copy of the order by post to, either the district office of the department nearest to the judgment debtor's place of residence or an address notified by the chief executive of the department to the chief executive; or
@@ -2578,6 +2593,12 @@ An employer commits an offence, and is liable on conviction to a fine not exceed
 - (b) [section 159](#DLM6942508) does not apply.
 
 1947 No 16 [s 84L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 160(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 <a id="DLM6942514"></a>
 
@@ -9494,6 +9515,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108)
 
