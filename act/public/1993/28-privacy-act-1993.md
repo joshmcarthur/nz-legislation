@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 17 May 1993
 
@@ -2999,7 +2999,7 @@ In this Part, unless the context otherwise requires,—
 
 **monetary payment** includes—
 
-- (a) a benefit within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
 - (b) a lump sum payable under [section 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (c) any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under [section 124(1)(d) or (da)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (d) any monetary entitlement payable under [Part 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100999), [Part 10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120), or [Part 11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of the Accident Compensation Act 2001
@@ -3016,7 +3016,7 @@ In this Part, unless the context otherwise requires,—
 - (c) the Ministry of Justice:
 - (d) the Department of Corrections:
 - (e) the Ministry of Business, Innovation, and Employment:
-- (f) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+- (f) the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
 - (fa) the Housing New Zealand Corporation established (as the Housing Corporation of New Zealand) by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974:
 - (g) the Inland Revenue Department:
 - (ga) the Ministry of Transport:
@@ -3027,7 +3027,7 @@ In this Part, unless the context otherwise requires,—
 - (ha) the Registrar of Motor Vehicle Traders:
 - (i) the Regulator, as defined in the Accident Insurance Act 1998:
 - (ia) WorkSafe New Zealand:
-- (j) any tertiary institution, secondary school, or private training establishment (as those terms are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) to which [section 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+- (j) any tertiary institution, secondary school, or private training establishment (as those terms are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) to which [section 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [section 238B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
 - (k) the Ministry of Education:
 - (l) the Teaching Council of Aotearoa New Zealand continued under [Part 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (m) the agency or agencies appointed under [section 100](../1992/76-housing-restructuring-act-1992.md#DLM5770797) of the Housing Restructuring and Tenancy Matters Act 1992.
@@ -3037,6 +3037,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 97 **adverse action** paragraph (g): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 97 **monetary payment** paragraph (a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 97 **monetary payment** paragraph (c): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 97 **monetary payment** paragraph (d): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 97 **monetary payment** paragraph (d): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -3050,6 +3051,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (bd): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 97 **specified agency** paragraph (e): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97 **specified agency** paragraph (f): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 97 **specified agency** paragraph (fa): inserted, on 1 July 2006, by [section 8(2)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374699) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 **specified agency** paragraph (ga): inserted, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 97 **specified agency** paragraph (gb): replaced, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -3058,6 +3060,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (gd): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 **specified agency** paragraph (ha): inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 97 **specified agency** paragraph (ia): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97 **specified agency** paragraph (j): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 97 **specified agency** paragraph (k): inserted, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 97 **specified agency** paragraph (l): inserted, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 97 **specified agency** paragraph (l): amended, on 29 September 2018, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
@@ -3171,7 +3174,7 @@ the agency cannot reasonably be required to meet the time limit.
   - (ii) stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
 - (b) until the expiration of those 5 working days.
 
-(1A) Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to [section 308](../2018/4-customs-and-excise-act-2018.md#DLM7039706) of the Customs and Excise Act 2018, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
+(1A) Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to [section 308](../2018/4-customs-and-excise-act-2018.md#DLM7039706) of the Customs and Excise Act 2018, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
 
 - (a) specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the department proposes to take; and
 - (b) stating that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both—
@@ -3225,6 +3228,7 @@ and the adverse action shall not be taken until the expiration of those 5 workin
 - Section 103(1): amended, on 9 April 2008, by [section 7(2)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 103(1): amended, on 10 April 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1A): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 103(1A): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 103(1A): amended, on 15 July 2013, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 103(1A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -4487,17 +4491,17 @@ Documents held by local authorities and containing authorities for the carrying 
 | Housing Restructuring and Tenancy Matters Act 1992 | [Section 68](../1992/76-housing-restructuring-act-1992.md#DLM269892) |
 | Immigration Act 2009 | [Sections 294](../2009/51-immigration-act-2009.md#DLM1441042), [295](../2009/51-immigration-act-2009.md#DLM1441050), [298](../2009/51-immigration-act-2009.md#DLM1441073), [299](../2009/51-immigration-act-2009.md#DLM1441080), and [300](../2009/51-immigration-act-2009.md#DLM2391009) |
 | Motor Vehicle Sales Act 2003 | [Sections 120](../2003/12-motor-vehicle-sales-act-2003.md#DLM188912) to [123](../2003/12-motor-vehicle-sales-act-2003.md#DLM188915) |
-| Social Security Act 1964 | [Sections 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [126AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| Social Security Act 2018 | [Clauses 13 to 15](../2018/32-social-security-act-2018.md#DLM6784923) of Schedule 6 |
 | Social Welfare (Transitional Provisions) Act 1990 | [Section 19D(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) |
 | Student Loan Scheme Act 2011 | [Section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) |
 | Tax Administration Act 1994 | [Sections 46A](../1994/166-tax-administration-act-1994.md#DLM351507), [82](../1994/166-tax-administration-act-1994.md#DLM352455), [85A](../1994/166-tax-administration-act-1994.md#DLM352698), [85B](../1994/166-tax-administration-act-1994.md#DLM352812), [85E](../1994/166-tax-administration-act-1994.md#DLM352830), and [85H](../1994/166-tax-administration-act-1994.md#DLM352871) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 3: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 3: amended, on 31 August 2017, by [section 397(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 3: amended, on 31 August 2017, by [section 397(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Schedule 3: amended, on 15 July 2013, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 3: amended, on 2 April 2013, by [section 76](../2012/123-electronic-identity-verification-act-2012.md#DLM1777925) of the Electronic Identity Verification Act 2012 (2012 No 123).
 - Schedule 3: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule 3: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -5049,6 +5053,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
