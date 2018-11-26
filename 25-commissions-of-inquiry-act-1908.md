@@ -9,23 +9,19 @@ assent: "1908-08-04"
 
 # Commissions of Inquiry Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 26 November 2018
 
 **Assent:** 4 August 1908
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Internal Affairs.
 
-An Act to consolidate certain enactments of the Parliament of New Zealand relating to commissions of inquiry appointed by the Governor-General in Council or by the Governor-General
-
-<details><summary>Amendment history</summary>
-
-- Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
-
-</details>
+An Act to consolidate certain enactments of the General Assembly relating to commissions of inquiry appointed by the Governor in Council or by the Governor
 
 <a id="DLM139136"></a>
 
@@ -74,12 +70,13 @@ In this Act, unless the context otherwise requires, **document** means a documen
 
 This Act applies to—
 
-- (a) any entity that is or may be established under an enactment enacted before the commencement of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100) (including those listed in [Schedule 1](../2013/60-inquiries-act-2013.md#DLM1566191) of that Act), and that derives powers from this Act; and
+- (a) any entity that is or may be established under an enactment that is, or that (with or without modification) corresponds to or replaces, an enactment enacted before the commencement of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100) (including those listed in [Schedule 1](../2013/60-inquiries-act-2013.md#DLM1566191) of that Act), and that derives powers from this Act; and
 - (b) any commission of inquiry or Royal commission appointed under this Act that has not completed its functions and obligations before the commencement of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100).
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+- Section 2A(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -87,7 +84,7 @@ This Act applies to—
 
 #### 3 Members of Commissions protected
 
-So long as any member of any such Commission acts bona fide in the discharge of his duties, no action shall lie against him for anything he may report or say in the course of the inquiry.
+So long as any member of any such Commission acts *bona fide* in the discharge of his or her duties, no action shall lie against him or her for anything he or she may report or say in the course of the inquiry.
 
 1903 No 20 s 3
 
@@ -95,7 +92,7 @@ So long as any member of any such Commission acts bona fide in the discharge of 
 
 #### 4 Commissioners' powers
 
-(1) For the purposes of the inquiry, every such Commission shall have the powers of the District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the inquiry.
+(1) For the purposes of the inquiry, every such Commission shall have the powers of the District Court, in the exercise of its civil jurisdiction, in respect of citing parties, and conducting and maintaining order at the inquiry.
 
 (2) *\[Repealed\]*
 
@@ -112,11 +109,11 @@ So long as any member of any such Commission acts bona fide in the discharge of 
 
 #### 4A Persons entitled to be heard
 
-(1) Any person shall, if he is a party to the inquiry or satisfies the Commission that he has an interest in the inquiry apart from any interest in common with the public, be entitled to appear and be heard at the inquiry.
+(1) Any person shall, if he or she is a party to the inquiry or satisfies the Commission that he or she has an interest in the inquiry apart from any interest in common with the public, be entitled to appear and be heard at the inquiry.
 
-(2) Any person who satisfies the Commission that any evidence given before it may adversely affect his interests shall be given an opportunity during the inquiry to be heard in respect of the matter to which the evidence relates.
+(2) Any person who satisfies the Commission that any evidence given before it may adversely affect his or her interests shall be given an opportunity during the inquiry to be heard in respect of the matter to which the evidence relates.
 
-(3) Every person entitled, or given an opportunity, to be heard under this section may appear in person or by his counsel or agent.
+(3) Every person entitled, or given an opportunity, to be heard under this section may appear in person or by his or her counsel or agent.
 
 <details><summary>Amendment history</summary>
 
@@ -218,9 +215,9 @@ Every witness giving evidence, and every counsel or agent or other person appear
 
 (2) On each occasion on which the Commission issues a summons under [section 4D](#DLM139157), the Commission, or the person exercising the power of the Commission under subsection (2) of that section, shall fix an amount which, on the service of the summons, or at some other reasonable time before the date on which the witness is required to attend, shall be paid or tendered to the witness.
 
-(3) The amount fixed under subsection (2) of this section shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Commission or person, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
+(3) The amount fixed under subsection (2) shall be the estimated amount of the allowances and travelling expenses to which, in the opinion of the Commission or person, the witness will be entitled according to the prescribed scales if the witness attends at the time and place specified in the summons.
 
-(4) The whole or part of any amount fixed under subsection (2) of this section may, with the consent of the witness, be paid or tendered in the form of vouchers or tickets.
+(4) The whole or part of any amount fixed under subsection (2) may, with the consent of the witness, be paid or tendered in the form of vouchers or tickets.
 
 <details><summary>Amendment history</summary>
 
@@ -244,7 +241,7 @@ Every witness giving evidence, and every counsel or agent or other person appear
 
 <details><summary>Amendment history</summary>
 
-- Section 9: replaced, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).
+- Section 8: replaced, on 4 July 1980, by section 4 of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).
 
 </details>
 
@@ -277,21 +274,15 @@ Every witness giving evidence, and every counsel or agent or other person appear
 
 <a id="DLM139170"></a>
 
-#### 10 Reference of point of law to High Court
+#### 10 Reference of point of law to Supreme Court
 
-(1) The Commission may refer any disputed point of law arising in the course of an inquiry to the High Court for decision, and for this purpose may either conclude the inquiry subject to such decision or may at any stage of the inquiry adjourn it until after such decision has been given.
+(1) The Commission may refer any disputed point of law arising in the course of an inquiry to the Supreme Court for decision, and for this purpose may either conclude the inquiry subject to such decision or may at any stage of the inquiry adjourn it until after such decision has been given.
 
 (2) The question shall be in the form of a special case to be drawn up by the parties (if any) to the inquiry, and, if the parties do not agree, or if there are no parties, to be settled by the Commission.
 
-(3) The decision of the High Court shall be final and binding upon all parties to the inquiry and upon the Commission.
+(3) The decision of the Supreme Court shall be final and binding upon all parties to the inquiry and upon the Commission.
 
 1903 No 20 s 10
-
-<details><summary>Amendment history</summary>
-
-- Section 10(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-
-</details>
 
 <a id="DLM139172"></a>
 
@@ -319,15 +310,8 @@ provided that no such order shall be made against any person who has not been ci
 
 (3) The Court so named shall, where the amount recoverable under the order—
 
-- (a) exceeds 100 pounds, be the High Court; and
-- (b) does not exceed 100 pounds, be the District Court.
-
-<details><summary>Amendment history</summary>
-
-- Section 12(3)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 12(3)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-
-</details>
+- (a) exceeds £100, be the Supreme Court; and
+- (b) does not exceed £100, be the Magistrate’s Court.
 
 <a id="DLM139178"></a>
 
@@ -351,8 +335,6 @@ provided that no such order shall be made against any person who has not been ci
 - (a) the provisions of this section shall, in relation to that member, apply in the place of the provisions of [section 3](#DLM139144); and
 - (b) [section 4(1)](#DLM139145) shall, in relation to that Commission, be read as if, for the words “a District Court”, there were substituted the words “the High Court”; and
 - (c) [section 10](#DLM139170) shall, in relation to that Commission, be read as if, for the words “High Court” in both places where they appear, there were substituted in each case the words “Court of Appeal”.
-
-1905 No 13 ss 2, 3
 
 <details><summary>Amendment history</summary>
 
@@ -416,7 +398,7 @@ any act that would, if done in relation to the High Court or a Judge of the High
 
 #### 13C Right of appeal against order made in respect of contempt of Commission
 
-Where any member of a Commission who is a Judge of the High Court or a former Judge of the High Court has, under [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act made an order against any person, that person may, in accordance with and subject to the terms of [subpart 5 of Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360436) of the Criminal Procedure Act 2011, appeal to the Court of Appeal against the order as if that person had been found guilty in the High Court of a criminal contempt of the High Court; and the provisions of that section shall, with all necessary modifications, apply accordingly.
+Where any member of a Commission who is a Judge of the High Court or a former Judge of the High Court has, under [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act made an order against any person, that person may, in accordance with and subject to the terms of [subpart 5](../2011/81-criminal-procedure-act-2011.md#DLM3360436) of Part 6 of the Criminal Procedure Act 2011, appeal to the Court of Appeal against the order as if that person had been found guilty in the High Court of a criminal contempt of the High Court; and the provisions of that section shall, with all necessary modifications, apply accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -507,7 +489,11 @@ This Act is the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS141647"></a>
+
 ## Part 4 Sanctions and miscellaneous matters
+
+<a id="LMS141646"></a>
 
 ### Subpart 2 Miscellaneous matters
 
@@ -524,17 +510,23 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (a) any commission of inquiry or Royal commission appointed under that Act that has not completed its functions and obligations before the commencement of this Act; and
 - (b) any entity that is or may be established under an enactment enacted before the commencement of this Act, including those listed in Schedule 1, and that derives powers from the Commissions of Inquiry Act 1908.
 
-**Eprint notes**
+**Reprints notes**
 
 ### 1 General
 
-This is an eprint of the Commissions of Inquiry Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Commissions of Inquiry Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 Legal status
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-### 3 Amendments incorporated in this eprint
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
@@ -542,6 +534,16 @@ Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-a
 
 Inquiries Act 2013 (2013 No 60): [sections 37](../2013/60-inquiries-act-2013.md#DLM1566188), [39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
-
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+[Commissions of Inquiry Amendment Act 1995](../1995/48-commissions-of-inquiry-amendment-act-1995.md#DLM368543) (1995 No 48)
+
+Judicature Amendment Act (No 2) 1985 (1985 No 112): [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md)
+
+Commissions of Inquiry Amendment Act 1980 (1980 No 2)
+
+Commissions of Inquiry Amendment Act 1968 (1968 No 73)
+
+Commissions of Inquiry Amendment Act 1958 (1958 No 58)
