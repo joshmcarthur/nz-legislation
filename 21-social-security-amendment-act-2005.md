@@ -9,9 +9,21 @@ assent: "2005-03-24"
 
 # Social Security Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/21-social-security-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/21-social-security-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/21/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/21-social-security-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/21-social-security-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/21/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 24 March 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act 2005: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,62 +39,62 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) Except as provided in subsections [(2)](#DLM337173) and [(3)](#DLM337173), this Act comes into force on 26 April 2005.
+(1) Except as provided in subsections (2) and (3), this Act comes into force on 26 April 2005.
 
-(2) Sections [5](#DLM337176) and [6](#DLM337177) come into force on 1 April 2007.
+(2) [Sections 5](#DLM337176) and [6](#DLM337177) come into force on 1 April 2007.
 
-(3) Section [7](#DLM337179) comes into force on 1 July 2005.
+(3) [Section 7](#DLM337179) comes into force on 1 July 2005.
 
 <a id="DLM337174"></a>
 
-#### 3 Amendments to principal Act in Schedule [1](#DLM337180)
+#### 3 Amendments to principal Act in Schedule 1
 
-The principal Act is amended in the manner set out in Schedule [1](#DLM337180).
+The principal Act is amended in the manner set out in [Schedule 1](#DLM337180).
 
 <a id="DLM337175"></a>
 
 #### 4 Regulations relating to temporary additional support
 
-(1) Section [132AB(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting in paragraphs [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” wherever it appears, the words “or partner”.
+(1) [Section 132AB(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting in paragraphs (b), (e), and (f), after the word “spouse” wherever it appears, the words “or partner”.
 
-(2) Section [132AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by adding the words “or partner”.
+(2) [Section 132AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by adding the words “or partner”.
 
 <a id="DLM337176"></a>
 
-#### 5 Amendments to principal Act on 1 April 2007 in Schedule [2](#DLM337475)
+#### 5 Amendments to principal Act on 1 April 2007 in Schedule 2
 
-The principal Act is amended in the manner set out in Schedule [2](#DLM337475).
+The principal Act is amended in the manner set out in [Schedule 2](#DLM337475).
 
 <a id="DLM337177"></a>
 
 #### 6 Transitional provision regarding relationships in the nature of marriage
 
-(1) For the purposes of sections [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [27A to 27H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act,—
+(1) For the purposes of [sections 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [27A to 27H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act,—
 
 - (a) a reference to a de facto relationship includes a relationship in the nature of marriage that was entered into at any time before 1 April 2007; and
-- (b) a reference to a de facto partner includes a person who was a partner in any relationship in the nature of marriage referred to in paragraph [(a)](#DLM337177).
+- (b) a reference to a de facto partner includes a person who was a partner in any relationship in the nature of marriage referred to in paragraph (a).
 
-(2) Any relationship that was, immediately before the commencement of this section, regarded by the chief executive under section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act (as it was before section [5](#DLM337176) came into force) as a relationship in the nature of marriage is a de facto relationship.
+(2) Any relationship that was, immediately before the commencement of this section, regarded by the chief executive under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act (as it was before [section 5](#DLM337176) came into force) as a relationship in the nature of marriage is a de facto relationship.
 
 <a id="DLM337178"></a>
 
-## Part [Social Security (Long-term Residential Care) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+## Part Social Security (Long-term Residential Care) Amendment Act 2004
 
 <a id="DLM337179"></a>
 
-#### 7 Amendments to [Social Security (Long-term Residential Care) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+#### 7 Amendments to Social Security (Long-term Residential Care) Amendment Act 2004
 
-The [Social Security (Long-term Residential Care) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) is amended in the manner set out in Schedule [3](#DLM337720).
+The [Social Security (Long-term Residential Care) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) is amended in the manner set out in [Schedule 3](#DLM337720).
 
 <a id="DLM337180"></a>
 
 ## Schedule 1 Amendments to principal Act to come into force on 26 April 2005
 
-s [3](#DLM337174)
+[s3](#DLM337174)
 
 <a id="DLM337181"></a>
 
-###### Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 3(1)
 
 Omit from the definition of **child** the words “an unmarried” and substitute the words “a single”.
 
@@ -108,13 +120,9 @@ Insert, in its appropriate alphabetical order, the following definition:
 
 > **partner**, in the phrase “spouse or partner” and in related contexts, means a civil union partner
 
-.
-
 Insert, in its appropriate alphabetical order, the following definition:
 
 > **single** means not married or in a civil union
-
-.
 
 Repeal the definition of **sole parent** and substitute:
 
@@ -124,8 +132,6 @@ Repeal the definition of **sole parent** and substitute:
 >   - (i) married or in a civil union, but living apart from his or her spouse or partner; or
 >   - (ii) not married or in a civil union; and
 > - (b) is not in a relationship in the nature of marriage
-
-.
 
 Omit from the definition of **work-test married rate** the words “married person”, in both places where they occur, and substitute in each case the words “person who is married or in a civil union”.
 
@@ -144,11 +150,9 @@ Repeal the definition of **work-tested spouse**, and substitute:
 > - (c) the spouse or partner of a person granted an unemployment benefit, a sickness benefit, or an invalid's benefit or an emergency benefit, where the benefit is granted at a work-test married rate; or
 > - (d) is the spouse or partner of a person who is receiving residential care disability services, is aged under 60 years, and is in receipt of an invalid's benefit under section 42(2) or an emergency benefit under regulations made under section 132B
 
-.
-
 <a id="DLM337192"></a>
 
-###### New section [3(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### New section 3(2A)
 
 Insert, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 
@@ -156,19 +160,19 @@ Insert, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="DLM337193"></a>
 
-###### Section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 3(3)
 
 Insert in paragraphs [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” in each place where it appears, the words “or partner”.
 
 <a id="DLM337194"></a>
 
-###### Section [3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 3(5)
 
 Insert, after the word “spouse”, in both places where it appears, the words “or partner”.
 
 <a id="DLM337195"></a>
 
-###### Section [11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 11A
 
 Insert in subsection [(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -178,7 +182,7 @@ Repeal subsection [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337196"></a>
 
-###### Section [11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 11C
 
 Insert in subsection [(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “marital”, the words “or relationship”.
 
@@ -186,7 +190,7 @@ Insert in subsection [(2)(b)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337197"></a>
 
-###### Section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 21
 
 Add:
 
@@ -200,13 +204,13 @@ Add:
 
 <a id="DLM337198"></a>
 
-###### Section [27A(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27A(3)(b)
 
 Insert, after the word “wife”, the words “or civil union partner”.
 
 <a id="DLM337199"></a>
 
-###### Section [27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27B
 
 Add to subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “or civil union partner”.
 
@@ -216,27 +220,21 @@ Repeal subsection [(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 > - (c) a woman whose marriage or civil union has been dissolved, and who is the mother of 1 or more dependent children:
 
-.
-
 Repeal subsection [(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (e) a woman who is the mother of 1 or more dependent children and who has lost the regular support of her husband or civil union partner because he or she is subject to a sentence of imprisonment and is—
 >   - (i) serving the sentence in a penal institution; or
 >   - (ii) subject to release conditions or detention conditions (as those terms are defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
 
-.
-
 Repeal subsection [(2)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (i) is or has been legally married or in a civil union; or
-
-.
 
 Insert in subsection [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “wife”, the words “or his or her civil union partner”.
 
 <a id="DLM337400"></a>
 
-###### Section [27BA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27BA(5)
 
 Repeal and substitute:
 
@@ -247,7 +245,7 @@ Repeal and substitute:
 
 <a id="DLM337401"></a>
 
-###### Section [27C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27C
 
 Omit the definition of relative in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
@@ -261,8 +259,6 @@ Omit the definition of relative in subsection [(1)](https://github.com/joshmcart
 > - (g) a child of a brother or sister of person A, or of a person with whom a brother or sister of person A is in a marriage or civil union:
 > - (h) a child of an uncle or aunt of person A, or of a person with whom an uncle or aunt of the person is in a marriage or civil union
 
-.
-
 Insert in the definition of **woman alone**, after the word “married”, the words “or in a civil union”.
 
 Add to the definition of **woman alone** in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “or civil union partner”.
@@ -275,7 +271,7 @@ Insert in subsection [(3)(c)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337404"></a>
 
-###### Section [27D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27D
 
 Insert in subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “husband”, the words “or civil union partner”.
 
@@ -287,23 +283,21 @@ Repeal subsection [(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 > - (d) in the case of a single mother, the applicant gave birth to her child—
 
-.
-
 <a id="DLM337405"></a>
 
-###### Section [27G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27G(2)
 
 Insert, after the word “wife”, the words “or civil union partner”.
 
 <a id="DLM337406"></a>
 
-###### Section [27H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27H(2)
 
 Insert, after the word “wife”, the words “or civil union partner”.
 
 <a id="DLM337407"></a>
 
-###### Section [42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 42(2)
 
 Omit the words “married person” and substitute the words “person who is married or in a civil union”.
 
@@ -313,7 +307,7 @@ Insert in paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM337408"></a>
 
-###### Section [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 42A
 
 Insert in subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -321,13 +315,13 @@ Insert in the heading, after the word “spouse”, the words “or partner”.
 
 <a id="DLM337409"></a>
 
-###### Section [54(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 54(2)(b)
 
 Insert, after the word “married”, the words “or in a civil union”.
 
 <a id="DLM337410"></a>
 
-###### Section [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 54A
 
 Insert in subsection [(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -335,13 +329,13 @@ Omit from subsection [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337411"></a>
 
-###### Section [54D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 54D
 
 Insert in subsections [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337412"></a>
 
-###### Section [54E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 54E
 
 Insert in the heading, after the word “spouse”, the words “or partner”.
 
@@ -349,7 +343,7 @@ Insert, after the word “spouse” wherever it appears, the words “or partner
 
 <a id="DLM337413"></a>
 
-###### Section [60F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 60F(1)
 
 Repeal and substitute:
 
@@ -357,7 +351,7 @@ Repeal and substitute:
 
 <a id="DLM337414"></a>
 
-###### Section [60FA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 60FA
 
 Omit from the heading the word “unmarried” and substitute the word “single”.
 
@@ -365,7 +359,7 @@ Omit from subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337415"></a>
 
-###### Section [60FB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 60FB
 
 Omit from the heading the words “married persons” and substitute the words “persons who are married or in civil union”.
 
@@ -373,13 +367,13 @@ Omit the words “married person” and substitute the words “person who is ma
 
 <a id="DLM337416"></a>
 
-###### Section [60H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 60H
 
 Insert in subsection [(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” in both places where it appears, the words “or partner”.
 
 <a id="DLM337417"></a>
 
-###### Section [61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61A
 
 Insert in the heading, after the word “spouse”, the words “or partner”.
 
@@ -387,13 +381,13 @@ Insert in subsections [(1)(a)](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="DLM337418"></a>
 
-###### Section [61D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61D
 
 Insert in the definition of **non-assessable assets**, after the word “spouse”, the words “or partner”.
 
 <a id="DLM337419"></a>
 
-###### Section [61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61DB
 
 Insert in the heading, after the word “spouse”, the words “or partner”.
 
@@ -401,19 +395,19 @@ Insert in paragraphs [(a)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337420"></a>
 
-###### Section [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61DC
 
 Insert in the heading, after the word “spouse”, the words “or partner”.
 
 <a id="DLM337421"></a>
 
-###### Section [61DE](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61DE
 
 Insert in subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337422"></a>
 
-###### Section [61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61E
 
 Insert in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -421,13 +415,13 @@ Omit from subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337423"></a>
 
-###### Section [61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61EA
 
 Insert in subsections [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337424"></a>
 
-###### Section [61EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61EB
 
 Repeal and substitute:
 
@@ -448,7 +442,7 @@ Repeal and substitute:
 
 <a id="DLM337426"></a>
 
-###### Section [61EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61EC
 
 Repeal subsection [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
@@ -456,15 +450,11 @@ Repeal subsection [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/g
 >   - (i) a person who is married or in a civil union; or
 >   - (ii) a single person who has a dependent child or children; and
 
-.
-
 Repeal subsection [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (a) $16,200 in the case of—
 >   - (i) a person who is married or in a civil union; or
 >   - (ii) a single person who has a dependent child or children:
-
-.
 
 Insert in subsections [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -472,37 +462,35 @@ Omit from subsection [(5)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337427"></a>
 
-###### Section [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 63
 
 Repeal paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (a) regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
 
-.
-
 Insert in paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “married”, the words “or in a civil union”.
 
 <a id="DLM337428"></a>
 
-###### Section [66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 66(1)
 
 Insert, after the word “wife”, the words “or the partner”.
 
 <a id="DLM337429"></a>
 
-###### Section [68A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 68A(3)
 
 Omit the words “his or her spouse's hospitalisation” and substitute the words “the hospitalisation of his or her spouse or partner”.
 
 <a id="DLM337430"></a>
 
-###### Section [69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69(2)
 
 Omit the words “wife or husband” and substitute the words “spouse or partner”.
 
 <a id="DLM337431"></a>
 
-###### Section [69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69C
 
 Insert in subsection [(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” wherever it appears, the words “or partner”.
 
@@ -518,7 +506,7 @@ Omit from subsection [(5)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337432"></a>
 
-###### Section [69E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69E
 
 Insert in the definition of assets, after the word “spouse” in each place where it appears, the words “or partner”.
 
@@ -526,7 +514,7 @@ Insert in paragraphs [(d)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337433"></a>
 
-###### Section [69F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69F
 
 Omit from subsection [(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the word “unmarried” and substitute the word “single”.
 
@@ -534,7 +522,7 @@ Insert in subsections [(2)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM337434"></a>
 
-###### Section [69FA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69FA
 
 Repeal subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
@@ -550,49 +538,47 @@ Insert in subsections [(5)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <a id="DLM337435"></a>
 
-###### Section [69G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69G
 
 Insert in subsections [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(4)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337436"></a>
 
-###### Section [69H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69H
 
 Insert in subsections [(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337437"></a>
 
-###### Section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 70
 
 Insert in subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” in both places where it appears, the words “or partner”.
 
 <a id="DLM337438"></a>
 
-###### Section [71A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 71A
 
 Insert in subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337439"></a>
 
-###### Section [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 72
 
 Insert in paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” in both places where it appears, the words “or partner”.
 
 <a id="DLM337440"></a>
 
-###### Section [74(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 74(1)(a)
 
 Omit the words “wife or husband” and substitute the words “spouse or partner”.
 
 <a id="DLM337441"></a>
 
-###### Section [74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 74A
 
 Repeal subsection [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (a) the rate of benefit payable to the person is the appropriate rate for a single person (and not the rate for a person who is married or in a civil union); and
-
-.
 
 Insert in subsection [(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -604,7 +590,7 @@ Omit from subsection [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337442"></a>
 
-###### Section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 75
 
 Omit from subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “married person with” and substitute the words “person who is married or in a civil union and who has”.
 
@@ -621,41 +607,39 @@ Omit from subsection [(7)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337443"></a>
 
-###### Section [76(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 76(3)
 
 Insert, after the word “spouse” in both places where it appears, the words “or partner”.
 
 <a id="DLM337444"></a>
 
-###### Section [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 77
 
 Insert in subsections [(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337445"></a>
 
-###### Section [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 79
 
 Insert in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” wherever it appears, the words “or partner”.
 
 <a id="DLM337446"></a>
 
-###### Section [80(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 80(5)(b)
 
 Repeal and substitute:
 
 > - (b) the benefit is a domestic purposes benefit applied for by a person who has entered a refuge following the breakdown of the person's marriage or civil union, or relationship in the nature of marriage, or similar relationship; or
 
-.
-
 <a id="DLM337447"></a>
 
-###### Section [80BD(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 80BD(4)
 
 Insert in paragraphs [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337448"></a>
 
-###### Section [80C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 80C
 
 Add to the heading the words “or partners”.
 
@@ -663,19 +647,19 @@ Insert in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337449"></a>
 
-###### Section [81(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 81(1)
 
 Insert, after the word “spouse” in both places where it appears, the words “or partner”.
 
 <a id="DLM337450"></a>
 
-###### Section [82(3)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 82(3)(b)(ii)
 
 Omit the words “wife or husband” and substitute the words “spouse or partner”.
 
 <a id="DLM337451"></a>
 
-###### Section [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 83
 
 Add to the heading the words “or partners”.
 
@@ -691,13 +675,13 @@ Omit from subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337452"></a>
 
-###### Section [84A(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 84A(c)
 
 Omit the word “spousal” and substitute the word “domestic”.
 
 <a id="DLM337453"></a>
 
-###### Section [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 86
 
 Omit from subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “husband or wife”, in the first place where they occur, and substitute the words “spouse or partner”.
 
@@ -713,13 +697,13 @@ Omit from subsection [(7)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337454"></a>
 
-###### Section [89(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 89(2)(b)
 
 Insert, after the word “married”, the words “or in a civil union”.
 
 <a id="DLM337455"></a>
 
-###### Section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 90
 
 Insert in subsection [(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -727,25 +711,25 @@ Add to subsection [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337456"></a>
 
-###### Section [97(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 97(2)
 
 Insert, after the word “spouse” in both places where it appears, the words “or partner”.
 
 <a id="DLM337457"></a>
 
-###### Section [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 99
 
 Insert in subsections [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse” wherever it appears, the words “or partner”.
 
 <a id="DLM337458"></a>
 
-###### Section [105A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 105A(1)(b)
 
 Insert, after the word “spouse” in both places where it appears, the words “or partner”.
 
 <a id="DLM337459"></a>
 
-###### Section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 120
 
 Omit from the heading the words “married rate of benefit” and substitute the words “rate of benefit for persons married or in civil union”.
 
@@ -757,19 +741,19 @@ Insert in subsection [(1)(b)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337460"></a>
 
-###### Section [124(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 124(2)(b)
 
 Omit the words “husband or wife” and substitute the words “spouse or partner”.
 
 <a id="DLM337461"></a>
 
-###### Section [132A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 132A(1)(c)
 
 Insert in subparagraphs [(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337462"></a>
 
-###### Section [132AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 132AC
 
 Add to subsection [(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “or partner”.
 
@@ -779,7 +763,7 @@ Insert in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337463"></a>
 
-###### Section [132B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 132B
 
 Insert in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
@@ -787,7 +771,7 @@ Insert in subsection [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337464"></a>
 
-###### Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 6
 
 Omit from clause [1(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “an unmarried” and substitute in each case the words “a single”.
 
@@ -799,7 +783,7 @@ Omit from the second column of clause [2](https://github.com/joshmcarthur/nz-leg
 
 <a id="DLM337465"></a>
 
-###### Schedule [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 8
 
 Omit from clause [1(aa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “an unmarried” and substitute the words “a single”.
 
@@ -813,7 +797,7 @@ Insert in clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM337466"></a>
 
-###### Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 9
 
 Omit from clause [1(aa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “an unmarried” and substitute the words “a single”.
 
@@ -835,7 +819,7 @@ Insert in clause [1(f)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM337467"></a>
 
-###### Schedule [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 17
 
 Omit from clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “an unmarried” and substitute the words “a single”.
 
@@ -849,7 +833,7 @@ Insert in clauses [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <a id="DLM337468"></a>
 
-###### Schedule [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 18
 
 Omit from paragraphs (d) and (da) of the definition of **base rate** in clause 1 of Part 1 the words “married beneficiary” and substitute in each case the words “beneficiary who is married or in a civil union”.
 
@@ -869,13 +853,13 @@ Omit from clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM337469"></a>
 
-###### Schedule [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 22
 
 Omit from clauses [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “married person with no dependent children, or an unmarried” and substitute in each case the words “person without dependent children who is married or in a civil union, or a single”.
 
 <a id="DLM337470"></a>
 
-###### Schedule [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 26
 
 Omit from clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “an unmarried” and substitute the words “a single”.
 
@@ -887,7 +871,7 @@ Omit from clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM337471"></a>
 
-###### Schedule [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 27
 
 Omit from clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 1 the words “an unmarried” and substitute the words “a single”.
 
@@ -899,7 +883,7 @@ Insert in clauses [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <a id="DLM337472"></a>
 
-###### Schedule [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 28
 
 Omit from clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “married person” and substitute the words “person who is married or in a civil union”.
 
@@ -907,13 +891,13 @@ Omit from clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM337473"></a>
 
-###### Schedule [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 30
 
 Insert in clause [1(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337474"></a>
 
-###### Schedule [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 31
 
 Omit from clauses 2, 7, and 12 the words “married person” and substitute the words “person who is married or in a civil union”.
 
@@ -925,19 +909,15 @@ s [5](#DLM337176)
 
 <a id="DLM337476"></a>
 
-###### Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 3(1)
 
 Repeal paragraph (f)(xiv)(A) of the definition of **income** and substitute:
 
 > - (A) under a contract of insurance on the life of the person's deceased spouse or partner; or
 
-.
-
 Repeal the definition of **married rate** and substitute:
 
 > **married rate**, in relation to New Zealand superannuation, means the aggregate rate payable to a couple who are married, in a civil union, or in a de facto relationship, both of whom are entitled to receive New Zealand superannuation
-
-.
 
 Add to the definition of **partner** the words “or de facto partner”.
 
@@ -945,25 +925,21 @@ Repeal the definition of **single** and substitute:
 
 > **single** means not married or in a civil union or a de facto relationship
 
-.
-
 Repeal paragraph (b) of the definition of **sole parent** and substitute:
 
 > - (b) is not in a de facto relationship
-
-.
 
 Insert in the definition of **work-test married rate**, after the word “union” in both places where it appears, the words “or in a de facto relationship”.
 
 <a id="DLM337481"></a>
 
-###### Section [3(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 3(2A)
 
 Repeal.
 
 <a id="DLM337482"></a>
 
-###### Section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 21
 
 Repeal subsection [(2D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
@@ -979,7 +955,7 @@ Repeal subsections [(7)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM337483"></a>
 
-###### Section [27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27A
 
 Repeal the definition of **husband** in subsection (1).
 
@@ -987,7 +963,7 @@ Omit from subsection [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337484"></a>
 
-###### Section [27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27B
 
 Omit from subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “husband or civil union partner” and substitute the words “spouse or partner”.
 
@@ -995,15 +971,11 @@ Repeal subsection [(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 > - (b) a single woman who is the mother of 1 or more dependent children:
 
-.
-
 Repeal subsection [(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
 > - (e) a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of imprisonment and is—
 >   - (i) serving the sentence in a penal institution; or
 >   - (ii) subject to release conditions or detention conditions (as those terms are defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
-
-.
 
 Repeal subsection [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and substitute:
 
@@ -1011,21 +983,19 @@ Repeal subsection [(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337485"></a>
 
-###### Section [27BA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27BA(5)
 
 Add to paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “or de facto relationship”.
 
 <a id="DLM337486"></a>
 
-###### Section [27C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27C
 
 Add to paragraphs (g) and (h) of the definition of **relative** in subsection (1) the words “or de facto relationship”.
 
 Repeal the definition of **woman alone** in subsection (1) and substitute:
 
 > **woman alone** means a woman who has never been married, in a civil union, or in a de facto relationship, or who has lost the support of her spouse or partner
-
-.
 
 Insert in subsection [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
@@ -1045,37 +1015,37 @@ Omit from subsection [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337490"></a>
 
-###### Section [27G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27G(2)
 
 Omit the words “husband or wife or civil union partner” and substitute the words “spouse or partner”.
 
 <a id="DLM337491"></a>
 
-###### Section [27H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 27H(2)
 
 Omit the words “husband or wife or civil union partner” and substitute the words “spouse or partner”.
 
 <a id="DLM337492"></a>
 
-###### Section [42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 42(2)
 
 Insert, after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337493"></a>
 
-###### Section [54(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 54(2)(b)
 
 Insert, after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337494"></a>
 
-###### Section [60F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 60F(1)
 
 Insert, after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337495"></a>
 
-###### Section [60FB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 60FB
 
 Repeal and substitute:
 
@@ -1085,13 +1055,13 @@ Repeal and substitute:
 
 <a id="DLM337497"></a>
 
-###### Section [61E(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61E(3)
 
 Insert, after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337498"></a>
 
-###### Section [61EB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61EB
 
 Repeal and substitute:
 
@@ -1112,25 +1082,25 @@ Repeal and substitute:
 
 <a id="DLM337700"></a>
 
-###### Section [61EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 61EC
 
 Insert in subsections [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337701"></a>
 
-###### Section [69C(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69C(5)(a)
 
 Insert, after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337702"></a>
 
-###### Section [69FA(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 69FA(4)
 
 Insert, after the word “union”, in both places where it appears, the words “or in a de facto relationship”.
 
 <a id="DLM337703"></a>
 
-###### Section [74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 74A
 
 Insert in subsection [(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
@@ -1140,7 +1110,7 @@ Insert in subsection [(3)(b)](https://github.com/joshmcarthur/nz-legislation/blo
 
 <a id="DLM337704"></a>
 
-###### Section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 75
 
 Insert in subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
@@ -1150,35 +1120,33 @@ Insert in subsection [(7)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337705"></a>
 
-###### Section [80(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 80(5)(b)
 
 Repeal and substitute:
 
 > - (b) the benefit is a domestic purposes benefit applied for by a person who has entered a refuge following the breakdown of the person's marriage, civil union, or de facto relationship; or
 
-.
-
 <a id="DLM337706"></a>
 
-###### Section [83(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 83(1)
 
 Insert, after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337707"></a>
 
-###### Section [89(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 89(2)(b)
 
 Insert, after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337708"></a>
 
-###### Section [90(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 90(3)(b)
 
 Add the words “or in a de facto relationship”.
 
 <a id="DLM337709"></a>
 
-###### Section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Section 120
 
 Insert in the heading, after the word “union”, the words “or de facto relationship”.
 
@@ -1186,31 +1154,31 @@ Insert in subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM337710"></a>
 
-###### Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 6
 
 Insert in clause [1(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337711"></a>
 
-###### Schedule [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 8
 
 Insert in clause [1(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337712"></a>
 
-###### Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 9
 
 Insert in clause [1(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337713"></a>
 
-###### Schedule [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 17
 
 Insert in clauses [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337714"></a>
 
-###### Schedule [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 18
 
 Insert in paragraphs (d), (da), and (g) of the definition of **base rate** in clause 1 of Part 1, after the word “union”, the words “or in a de facto relationship”.
 
@@ -1218,13 +1186,13 @@ Insert in clauses [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <a id="DLM337715"></a>
 
-###### Schedule [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 22
 
 Insert in clauses [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337716"></a>
 
-###### Schedule [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 26
 
 Insert in clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
@@ -1232,7 +1200,7 @@ Insert in clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM337717"></a>
 
-###### Schedule [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 27
 
 Insert in clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 1, after the word “union”, the words “or in a de facto relationship”.
 
@@ -1240,31 +1208,31 @@ Insert in clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM337718"></a>
 
-###### Schedule [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 28
 
 Insert in clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), after the word “union”, the words “or in a de facto relationship”.
 
 <a id="DLM337719"></a>
 
-###### Schedule [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Schedule 31
 
 Insert in clauses 2, 7, and 12, after the words “civil union”, the words “or in a de facto relationship”.
 
 <a id="DLM337720"></a>
 
-## Schedule 3 Amendments to [Social Security (Long-term Residential Care) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+## Schedule 3 Amendments to Social Security (Long-term Residential Care) Amendment Act 2004
 
 s [7](#DLM337179)
 
 <a id="DLM337721"></a>
 
-###### Section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+###### Section 3
 
 Omit from paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) the word “unmarried” and substitute the word “single”.
 
 <a id="DLM337722"></a>
 
-###### Section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+###### Section 5
 
 Omit from paragraph (a)(ii) of the definition of **eligible person** in the new section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act the word “unmarried” and substitute the word “single”.
 
@@ -1284,21 +1252,21 @@ Insert in the new section [155(1)(a)](https://github.com/joshmcarthur/nz-legisla
 
 <a id="DLM337723"></a>
 
-###### Section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+###### Section 12
 
 Insert in the new section [17(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223) and [(3)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114223) of the [New Zealand Superannuation Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), after the word “spouse”, the words “or partner”.
 
 <a id="DLM337724"></a>
 
-###### Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+###### Schedule 1
 
-Insert in clauses 1 to 5 of the new Schedule [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act, after the word “spouse” wherever it appears, the words “or partner”.
+Insert in clauses 1 to 5 of the new Schedule 27 of the principal Act, after the word “spouse” wherever it appears, the words “or partner”.
 
 Omit from paragraph (f) of the definition of **income** in clause 5 of the new Schedule [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act the words “spouse's personal effort” and substitute the words “personal effort of the spouse or partner”.
 
 <a id="DLM337725"></a>
 
-###### Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
+###### Schedule 2
 
 Insert in the new paragraph (c)(ii) of the definition of **work-test married rate** in section 3(1) of the principal Act, after the word “spouse”, the words “or partner”.
 
@@ -1306,8 +1274,16 @@ Insert in the items relating to the definition of **work-tested spouse** in sect
 
 Insert in the second item relating to section [42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act, after the word “spouse” in both places where it appears, the words “or partner”.
 
-**Legislative history**
+**Eprint notes**
 
-10 March 2005 Divided from Relationships (Statutory References) Bill (Bill 151-2) as Bill 151-3R
+### 1 General
 
-15 March 2005 Third reading
+This is an eprint of the Social Security Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
