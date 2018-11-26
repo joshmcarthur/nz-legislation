@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2018
+**Version as at:** 26 November 2018
 
 **Assent:** 17 August 1993
 
@@ -12880,14 +12880,14 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 (3) For the purposes of this section, a **specified agency** means—
 
-- (a) the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
+- (a) the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and
 - (b) the Registrar of Motor Vehicles; and
 - (c) the New Zealand Transport Agency; and
 - (d) the Department of Internal Affairs.
 
 (4) For the purposes of this section, any officer or employee or agent of a specified agency, authorised by the chief executive of that agency, may from time to time, at the request of the Electoral Commission, supply to the Electoral Commission any of the information described in subsection (2) held by that agency,—
 
-- (a) in the case of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), in relation to any—
+- (a) in the case of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), in relation to any—
   - (i) beneficiary; or
   - (ii) student; or
   - (iii) borrower (as that term is defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
@@ -12905,9 +12905,11 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 - Section 263B: inserted, on 28 February 2002, by [section 97](../2002/1-electoral-amendment-act-2002.md#DLM131130) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 263B(1): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263B(3)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 263B(3)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 263B(3)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 263B(4): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263B(4)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 263B(4)(a)(iii): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 263B(4)(b): amended, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 - Section 263B(4)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -14611,6 +14613,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Electoral (Integrity) Amendment Act 2018](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7514001) (2018 No 39)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 40](../2018/27-statutes-amendment-act-2018.md#DLM7227104)
 
