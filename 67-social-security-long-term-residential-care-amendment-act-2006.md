@@ -9,11 +9,21 @@ assent: "2006-11-21"
 
 # Social Security (Long-term Residential Care) Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/67/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/67/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 21 November 2006
 
-This Act is administered by the Ministry of Health.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Long-term Residential Care) Amendment Act 2006: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -41,7 +51,7 @@ This Act amends the [Social Security Act 1964](https://github.com/joshmcarthur/n
 
 <a id="DLM392741"></a>
 
-### Subpart 1 Amendments to Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+### Subpart 1 Amendments to Part 1
 
 <a id="DLM392742"></a>
 
@@ -70,7 +80,7 @@ This Act amends the [Social Security Act 1964](https://github.com/joshmcarthur/n
 
 <a id="DLM392743"></a>
 
-### Subpart 2 Amendments to Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+### Subpart 2 Amendments to Part 4
 
 <a id="DLM392744"></a>
 
@@ -119,8 +129,6 @@ The following sections are inserted immediately before section [136](https://git
 >
 > - (a) is the cost of the contracted care services provided by a contracted care provider to meet the resident's assessed long-term residential care needs; and
 > - (b) is specified in the service agreement or section 88 notice that applies to the contracted care provider as the price payable for those services, whether or not the services provided to the resident are wholly or partly funded under that agreement or notice
-
-.
 
 (2) Section [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -287,8 +295,6 @@ Section [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 > - (b) $1,610, if the person's spouse or partner is a resident assessed as requiring care; or
 > - (c) $2,415 if the person's spouse or partner is not a resident assessed as requiring care
 
-.
-
 (2) Regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/47-social-security-long-term-residential-care-amendment-regulations-2006.md) of the [Social Security (Long-term Residential Care) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/47-social-security-long-term-residential-care-amendment-regulations-2006.md) is revoked.
 
 <a id="DLM392778"></a>
@@ -303,7 +309,7 @@ Schedule [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM392780"></a>
 
-#### 21 Amendment to [Social Security (Long-term Residential Care) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+#### 21 Amendment to Social Security (Long-term Residential Care) Regulations 2005
 
 Regulation [9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the [Social Security (Long-term Residential Care) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) is amended by omitting all the words occurring before paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) and substituting “For the purposes of section 147A of the Act, instances of deprivation of property or income include, but are not limited to, the following:”.
 
@@ -315,7 +321,7 @@ s [20](#DLM392778)
 
 <a id="DLM392782"></a>
 
-###### Clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Clause 4
 
 Definition of **assets**: omit “tested” and substitute “assessed”.
 
@@ -323,7 +329,7 @@ Paragraph (c) of the definition of **assets**: repeal.
 
 <a id="DLM392783"></a>
 
-###### Clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Clause 5
 
 Paragraph (a) of the definition of **income**: omit “and” and substitute “or”.
 
@@ -334,13 +340,9 @@ Paragraph (c) of the definition of **income**: repeal and substitute:
 >   - (ii) is not New Zealand superannuation; and
 >   - (iii) is not an overseas pension:
 
-.
-
 Paragraph (d) of the definition of **income**: repeal and substitute:
 
 > - (d) 50% of any amount received by the person or by his or her spouse or partner under an annuity paid in respect of a policy of life insurance (whether or not issued in New Zealand):
-
-.
 
 Paragraph (e) of the definition of **income**: repeal.
 
@@ -350,20 +352,20 @@ Definition of **personal allowance**: repeal.
 
 <a id="DLM392784"></a>
 
-###### Clause [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+###### Clause 8
 
 Add “(as defined in section 136)”.
 
-**Legislative history**
+**Eprint notes**
 
-9 May 2006 Introduction (Bill 46-1)
+### 1 General
 
-16 May 2006 First reading and referral to Social Services Committee
+This is an eprint of the Social Security (Long-term Residential Care) Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-13 September 2006 Reported from Social Services Committee
+### 2 About this eprint
 
-7 November 2006 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-14 November 2006 Committee of the whole House (Bill 46-2)
+### 3 Amendments incorporated in this eprint
 
-15 November 2006 Third reading
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
