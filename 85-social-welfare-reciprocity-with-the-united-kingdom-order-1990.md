@@ -10,9 +10,9 @@ gazetted: "1990-04-12"
 
 # Social Welfare (Reciprocity with the United Kingdom) Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/85/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/85-social-welfare-reciprocity-with-the-united-kingdom-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/85/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 26 November 2018
 
 Paul Reeves, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry of Social Development.
 
-Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
+Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
 **Order**
 
@@ -48,7 +48,7 @@ Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (2) The provisions of the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) and of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and of [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 and of the regulations and orders in force under those Acts shall have effect subject to such modifications as may be required for the purpose of giving effect to the said Convention.
 
-(3) A reference (however expressed) in either of the following to a widow's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 (unless the savings provisions in clause 3 of Schedule 32 of the Social Security Act 1964 apply) be read as a reference to sole parent support under the Social Security Act 1964 for a woman whose spouse or partner has died:
+(3) A reference (however expressed) in either of the following to a widow's benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 15 July 2013 (unless the savings provisions in clause 3 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 apply) be read as a reference to sole parent support under the Social Security Act 1964 for a woman whose spouse or partner has died:
 
 - (a) a provision of the Convention set out in the [Schedule](#DLM137735):
 - (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
@@ -68,6 +68,16 @@ Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (a) a provision of the Convention set out in the [Schedule](#DLM137735):
 - (b) a provision of a document related to the operation on or after 15 July 2013 of this order.
 
+(7) A reference (however expressed) in either of the following to the former assistance under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 26 November 2018 be read as a reference to the assistance under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) that corresponds to the former assistance (*see* [clause 4(3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784302) of Schedule 1 of that Act):
+
+- (a) a provision of the Convention set out in the [Schedule](#DLM137735):
+- (b) a provision of a document related to the operation on or after 26 November 2018 of this order.
+
+(8) Despite subclause (7), a reference (however expressed) in either of the following to an orphan’s benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to New Zealand must on and after 26 November 2018 be read as a reference to an orphan’s benefit granted under [section 43](../../../act/public/2018/32-social-security-act-2018.md#LMS5959) of the Social Security Act 2018:
+
+- (a) a provision of the Convention set out in the [Schedule](#DLM137735):
+- (b) a provision of a document related to the operation on or after 26 November 2018 of this order.
+
 <details><summary>Amendment history</summary>
 
 - Clause 2(2): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
@@ -76,6 +86,8 @@ Pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - Clause 2(4): inserted, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Clause 2(5): inserted, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Clause 2(6): inserted, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Clause 2(7): inserted, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Clause 2(8): inserted, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
 
@@ -578,6 +590,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
