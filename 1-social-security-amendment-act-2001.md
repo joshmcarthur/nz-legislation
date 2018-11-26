@@ -9,11 +9,21 @@ assent: "2001-03-07"
 
 # Social Security Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/1-social-security-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/1-social-security-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/1-social-security-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/1-social-security-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/1/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 November 2018
 
 **Assent:** 7 March 2001
 
-This Act is administered in the Department of Social Welfare
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security Amendment Act 2001: repealed, on 26 November 2018, pursuant to [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033) of the Social Security Act 2018 (2018 No 32).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -51,7 +61,7 @@ The purpose of this Act is to amend the [Social Security Act 1964](https://githu
 
 <a id="DLM85601"></a>
 
-#### 4 Sections [47 to 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and heading repealed
+#### 4 Sections 47 to 51 and heading repealed
 
 (1) The principal Act is amended by repealing sections [47 to 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (which relate to work capacity assessment), and the heading immediately above section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
@@ -74,8 +84,6 @@ The purpose of this Act is to amend the [Social Security Act 1964](https://githu
 > - (ha) participation in a **recognised community activity**, which is participation in either of the following:
 >   - (i) **activity in the community**, which is an activity associated with a community project under the supervision of a sponsor who is contracted by the chief executive to provide that activity:
 >   - (ii) **voluntary work**, which is work undertaken for no remuneration (other than any reimbursement of direct expenses) for a non-profit community organisation or other person, and that is of benefit to the community; but does not include activities in the community, or work undertaken as part of a work experience or work exploration activity:
-
-.
 
 <a id="DLM85606"></a>
 
@@ -108,7 +116,7 @@ Section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM85609"></a>
 
-#### 9 Application of [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211)
+#### 9 Application of Health and Safety in Employment Act 1992 and Human Rights Act 1993
 
 (1) Section [123C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting, after the words “undertakes any work”, the words “(other than voluntary work)”.
 
@@ -118,7 +126,7 @@ Section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM85610"></a>
 
-#### 10 Amendments to [Social Security (Participation Allowance) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/268-social-security-participation-allowance-regulations-1998.md)
+#### 10 Amendments to Social Security (Participation Allowance) Regulations 1998
 
 (1) Regulations [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/268-social-security-participation-allowance-regulations-1998.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/268-social-security-participation-allowance-regulations-1998.md) and the second column of the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/268-social-security-participation-allowance-regulations-1998.md) of the [Social Security (Participation Allowance) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/268-social-security-participation-allowance-regulations-1998.md) are amended by omitting the word “organised” wherever it appears.
 
@@ -137,8 +145,6 @@ Section [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 Section [61H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following paragraph:
 
 > - (aa) amend section 69C(1)(c); and
-
-.
 
 <a id="DLM85613"></a>
 
@@ -168,21 +174,15 @@ Section [69C(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 > - (a) an unemployment benefit:
 > - (aa) a sickness benefit:
 
-.
-
 (4) Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by omitting from paragraph (a) of the definition of **work-test married rate** the words “a community wage”, and substituting the words “an unemployment benefit or a sickness benefit”.
 
 (5) Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by repealing paragraph (a) of the definition of **work-tested beneficiary**, and substituting the following paragraph:
 
 > - (a) a person granted an unemployment benefit; or
 
-.
-
 (6) Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by repealing paragraph (a) of the definition of **work-tested benefit**, and substituting the following paragraph:
 
 > - (a) an unemployment benefit; or
-
-.
 
 (7) Section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting in paragraph (e) of the definition of **work-tested benefit**, after the word “includes”, the words “a sickness benefit,”.
 
@@ -194,7 +194,7 @@ Section [69C(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 <a id="DLM85618"></a>
 
-#### 14 New sections [54 to 54F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 14 New sections 54 to 54F inserted
 
 The principal Act is amended by inserting, after the heading “Sickness Benefits” (which follows section [53A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)), the following sections:
 
@@ -335,8 +335,6 @@ The principal Act is amended by inserting, after the heading “Sickness Benefit
 
 > - (c) in the case of any other work-tested beneficiary, full-time employment
 
-.
-
 (7) Section [61(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is consequentially amended by omitting the words “a community wage under section 89”, and substituting the words “a sickness benefit under section 54A or an unemployment benefit under section 90”.
 
 (8) Section [70A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by repealing subparagraph [(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following subparagraphs:
@@ -344,15 +342,11 @@ The principal Act is amended by inserting, after the heading “Sickness Benefit
 > - (iv) a sickness benefit; or
 > - (v) an unemployment benefit; or
 
-.
-
 (9) Section [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is consequentially amended by repealing subparagraph (iv) of paragraph (a) of the definition of **income**, and substituting the following subparagraphs:
 
 > - (iv) a community wage paid before 1 July 2001:
 > - (v) a sickness benefit:
 > - (vi) an unemployment benefit:
-
-.
 
 (10) The principal Act is consequentially amended by omitting from each of the following provisions the words “community wage granted on the grounds of sickness, injury, or disability”, and substituting in each case the words “sickness benefit”:
 
@@ -460,13 +454,13 @@ Sections [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM85652"></a>
 
-#### 23 Sections [92 to 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) repealed
+#### 23 Sections 92 to 96 repealed
 
 Sections [92 to 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act are repealed.
 
 <a id="DLM85653"></a>
 
-#### 24 New section [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 24 New section 97 substituted
 
 The principal Act is amended by repealing section [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following section:
 
@@ -481,7 +475,7 @@ The principal Act is amended by repealing section [97](https://github.com/joshmc
 
 <a id="DLM85655"></a>
 
-#### 25 New section [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 25 New section 98 substituted
 
 The principal Act is amended by repealing section [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following section:
 
@@ -528,7 +522,7 @@ The principal Act is amended by repealing section [98](https://github.com/joshmc
 
 <a id="DLM85658"></a>
 
-#### 27 New section [99A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 27 New section 99A inserted
 
 The principal Act is amended by inserting, after section [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -555,7 +549,7 @@ The principal Act is amended by inserting, after section [99](https://github.com
 
 <a id="DLM85661"></a>
 
-#### 28 Section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) repealed
+#### 28 Section 100 repealed
 
 Section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is repealed.
 
@@ -563,13 +557,13 @@ Section [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM85663"></a>
 
-#### 29 Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) repealed
+#### 29 Section 101 repealed
 
 Section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is repealed.
 
 <a id="DLM85664"></a>
 
-#### 30 New section [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 30 New section 102 substituted
 
 The principal Act is amended by repealing section [102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following section:
 
@@ -608,7 +602,7 @@ The principal Act is amended by repealing section [102](https://github.com/joshm
 
 <a id="DLM85666"></a>
 
-#### 31 New section [104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 31 New section 104A inserted
 
 The principal Act is amended by inserting, after section [104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following section:
 
@@ -634,7 +628,7 @@ Section [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM85669"></a>
 
-#### 33 New heading and sections [105A to 105D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) inserted
+#### 33 New heading and sections 105A to 105D inserted
 
 The principal Act is amended by inserting, after section [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following heading and sections:
 
@@ -695,13 +689,13 @@ The principal Act is amended by inserting, after section [105](https://github.co
 
 <a id="DLM85675"></a>
 
-#### 34 Sections [106 to 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and heading repealed
+#### 34 Sections 106 to 109 and heading repealed
 
 Sections [106 to 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the heading immediately above section [106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act are repealed.
 
 <a id="DLM85676"></a>
 
-#### 35 New heading and sections [110 to 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 35 New heading and sections 110 to 112 substituted
 
 The principal Act is amended by repealing sections [110 to 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and the heading immediately above section [110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following heading and sections:
 
@@ -753,7 +747,7 @@ The principal Act is amended by repealing sections [110 to 112](https://github.c
 
 <a id="DLM85681"></a>
 
-#### 36 New sections [115 to 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 36 New sections 115 to 117 substituted
 
 The principal Act is amended by repealing sections [115 to 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following sections:
 
@@ -812,7 +806,7 @@ The principal Act is amended by repealing sections [115 to 118](https://github.c
 
 <a id="DLM85686"></a>
 
-#### 38 New section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 38 New section 122 substituted
 
 The principal Act is amended by repealing section [122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following section:
 
@@ -825,15 +819,13 @@ The principal Act is amended by repealing section [122](https://github.com/joshm
 
 <a id="DLM85688"></a>
 
-#### 39 Effect of ceasing to be subject to obligation to comply with section [60HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or work test
+#### 39 Effect of ceasing to be subject to obligation to comply with section 60HA or work test
 
 (1) Section [123(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is consequentially amended by omitting from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the expression “section 115 or section 116”, and substituting the expression “section 117”.
 
 (2) Section [123(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by inserting, after subparagraph [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the following subparagraph:
 
 > - (ia) ceases to be a beneficiary who is required to comply with a request under section 60HA (other than because of the imposition of that suspension or 13-week period); or.
-
-.
 
 (3) Section [123(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is amended by adding the words “or an exemption from complying with section 60HA”.
 
@@ -847,7 +839,7 @@ The principal Act is amended by repealing section [122](https://github.com/joshm
 
 <a id="DLM85690"></a>
 
-#### 41 New sections [123B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [123C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) substituted
+#### 41 New sections 123B and 123C substituted
 
 The principal Act is amended by repealing sections [123B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [123C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following sections:
 
@@ -895,7 +887,7 @@ Section [123D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 <a id="DLM85695"></a>
 
-#### 43 Consequential amendments relating to changes to Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of principal Act
+#### 43 Consequential amendments relating to changes to Part 2 of principal Act
 
 (1) Section [12J(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act is consequentially amended by omitting the words “which relates to the general specification of organised activities”, and substituting the words “defining job seeker development activities”.
 
@@ -924,7 +916,7 @@ Section [123D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 <a id="DLM85696"></a>
 
-#### 44 Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) amended
+#### 44 Schedule 9 amended
 
 (1) The principal Act is amended by repealing the heading to Schedule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and substituting the following heading: “**Rates of unemployment benefits and sickness benefits**”.
 
@@ -948,14 +940,12 @@ s 45
 
 <a id="DLM85699"></a>
 
-###### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+###### Child Support Act 1991 (1991 No 142)
 
 Omit paragraph (c)(iii) of the definition of **social security benefit** in section [2(1)](../1991/142-child-support-act-1991.md#DLM253157) and substitute:
 
 > - (iii) an unemployment benefit:
 > - (iv) a sickness benefit:
-
-.
 
 Omit from section [30(3)](../1991/142-child-support-act-1991.md#DLM253914) the words “community wage”, and substitute the words “unemployment benefit”.
 
@@ -965,11 +955,9 @@ Insert in section [30(5)](../1991/142-child-support-act-1991.md#DLM253914), in i
 
 > **gross married rate of unemployment benefit**, in relation to any child support year, means the rate specified in clause (1)(h) of the Ninth Schedule of the Social Security Act 1964 and before any diminution based on income, in force on 1 January in the immediately preceding child support year, increased by the total amount of income tax deductions that would be required to make the rate a gross, rather than a net, rate (as determined in accordance with section NC 6(1D) of the Income Tax Act 1994)
 
-.
-
 <a id="DLM85902"></a>
 
-###### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+###### Education Act 1989 (1989 No 80)
 
 Omit from the definition of **benefit** in section [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “a community wage under Part 2 of” and substitute the words “an unemployment benefit or a sickness benefit under”.
 
@@ -987,7 +975,7 @@ Omit from the definition of **benefit** in section [238B](https://github.com/jos
 
 <a id="DLM85905"></a>
 
-###### [Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) (SR 1998/270)
+###### Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998 (SR 1998/270)
 
 Omit from regulation [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) the words “Reciprocal Obligations: Exemptions and Deferrals” and substitute the words “Exemptions under Section 105”.
 
@@ -996,24 +984,20 @@ Insert in regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/
 > - (ca) the person's capacity for work is limited by sickness, injury, or disability; or
 > - (cb) the person is engaged in full-time study of a kind approved by the chief executive; or
 
-.
-
 Omit from regulation [6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) the words “organised activity” and substitute the words “job seeker development activity”.
 
 Revoke regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md).
 
-**Legislative history**
+**Eprint notes**
 
-8 August 2000 Introduction (Bill 56-1)
+### 1 General
 
-12 September 2000 First reading and referral to Social Services Committee.
+This is an eprint of the Social Security Amendment Act 2001 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-10 November 2000 Reported from Social Services Committee (Bill 56-2)
+### 2 About this eprint
 
-16 November 2000 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-20, 22, 27 February 2001 Committee of the whole House (Bill 56-3)
+### 3 Amendments incorporated in this eprint
 
-28 February 2001 Third reading
-
-7 March 2001 Royal Assent
+Social Security Act 2018 (2018 No 32): [section 455(1)](../2018/32-social-security-act-2018.md#DLM6784033)
