@@ -10,9 +10,9 @@ gazetted: "2017-12-14"
 
 # Governor-General (Salary) Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/298/en/2018-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/298/en/2018-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2018
+**Version as at:** 29 November 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Salary) Determination 2017: expired, on the close of 31 October 2018, by [clause 3](#DLM7514106).
+- Governor-General (Salary) Determination 2017: revoked (with effect on 1 November 2018 and after expiring on the close of 31 October 2018), on 29 November 2018, by clause 5 of the Governor-General (Salary) Determination 2018 (LI 2018/240).
 
 </details>
 
@@ -108,4 +108,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Governor-General (Salary) Determination 2017 (LI 2017/298): [clause 3](#DLM7514106)
+Governor-General (Salary) Determination 2018 (LI 2018/240): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/240-governor-general-salary-determination-2018.md)
