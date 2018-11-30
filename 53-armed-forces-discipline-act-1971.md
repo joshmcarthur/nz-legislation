@@ -9,9 +9,9 @@ assent: "1971-11-11"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 30 November 2018
 
 **Assent:** 12 November 1971
 
@@ -61,7 +61,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **Air Force base** has the meaning assigned to that term by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
-**aircraft** has the meaning assigned to that term by section 2(1) of the Defence Act 1990
+**aircraft** has the meaning assigned to that term by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **aircraft material** includes—
 
@@ -200,7 +200,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **mutiny** means a combination between 2 or more persons subject to service law, or between persons of whom at least 2 are persons subject to service law, to overthrow or resist lawful authority in a part of the Armed Forces or in a force of another country acting in co-operation with a part of the Armed Forces
 
-**naval establishment** and **naval ship** have the meanings assigned to those terms by section 2(1) of the Defence Act 1990
+**naval establishment** and **naval ship** have the meanings assigned to those terms by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **Navy** means the New Zealand Naval Forces constituted under [section 11(3)](../1990/28-defence-act-1990.md#DLM205891) of the Defence Act 1990
 
@@ -390,9 +390,9 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **relative rank**: inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 2(1) **reviewing authority**: repealed, on 1 July 2009, by [section 4(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 2(1) **service**: amended, on 27 May 1988, by section 2(3) of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
-- Section 2(1) **service penal establishment**: amended, on 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) **service penal establishment**: amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **service prisoner**: amended, on 1 July 2009, by [section 4(10)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034015) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 2(1) **serviceman**: repealed, on 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 2(1) **serviceman**: repealed, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **ship**: amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **soldier**: amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 2(1) **stealing**: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -421,11 +421,12 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - (a) [section 6](../2002/9-sentencing-act-2002.md#DLM135540) (which provides that penal enactments are not to have retrospective effect to the disadvantage of an offender):
 - (b) [sections 102 to 104](../2002/9-sentencing-act-2002.md#DLM136497) (which relate to the sentencing of offenders convicted of murder).
 
-(2) Where an accused charged with an offence against this Act relies for his defence on any excuse, exception, exemption, or qualification contained in the provision creating the offence, whether or not the excuse, exception, exemption, or qualification accompanies the description of the offence charged, the accused shall, in order to establish the defence, prove the excuse, exception, exemption, or qualification on a balance of probabilities; and this subsection shall apply notwithstanding that the charge contains an allegation negativing the excuse, exception, exemption, or qualification.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 3(1A): substituted, on 1 July 2009, by [section 5(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034064) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 3(2): repealed, on 30 November 2018, by [section 4](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398522) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -467,6 +468,30 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 5(1)(c): added, on 1 January 1986, by section 4 of the Armed Forces Discipline Amendment Act 1985 (1985 No 199).
 - Section 5(2): substituted, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 5(4): substituted, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+
+</details>
+
+<a id="LMS147189"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS147795) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 30 November 2018, by [section 5](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398523) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147191"></a>
+
+#### 5B Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 30 November 2018, by [section 5](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398523) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -2729,17 +2754,20 @@ Where a person subject to this Act has been placed under arrest pursuant to this
 
 (4) In determining whether to grant bail under this section, the Judge Advocate General—
 
-- (a) must take into account the considerations set out in [section 8(1) and (4)](../2000/38-bail-act-2000.md#DLM68904) of the Bail Act 2000 and all of the following considerations:
+- (a) must take into account the considerations set out in [section 8(1)](../2000/38-bail-act-2000.md#DLM68904) of the Bail Act 2000 and all of the following considerations:
   - (i) the seriousness of the alleged offence:
   - (ii) whether there are urgent and exceptional circumstances that favour the grant of bail:
   - (iii) the effect on service discipline of remanding the person on bail; and
+- (aa) must take into account any views of a victim to which [Part 10A](#LMS147579) applies that are conveyed in accordance with [section 198D](#LMS147604); and
 - (b) may take into account the considerations set out in [section 8(2)](../2000/38-bail-act-2000.md#DLM68904) of the Bail Act 2000; and
 - (c) must not grant bail unless satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
 
 <details><summary>Amendment history</summary>
 
 - Section 101A: inserted, on 1 July 2009, by [section 35](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034101) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 101A(4)(a): amended, on 30 November 2018, by [section 6(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398526) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 101A(4)(a): amended, on 5 December 2013, by [section 4](../2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619807) of the Armed Forces Discipline Amendment Act 2013 (2013 No 108).
+- Section 101(4)(aa): inserted, on 30 November 2018, by [section 6(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398526) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -3008,6 +3036,33 @@ The Director of Military Prosecutions must, not later than 30 June in each year,
 <details><summary>Amendment history</summary>
 
 - Section 102: substituted, on 1 July 2009, by [section 37](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034118) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
+
+<a id="LMS147428"></a>
+
+#### 102A Commanding officer must determine whether offence is specified offence
+
+(1) If the commanding officer of an accused causes an allegation to be recorded in the form of a charge, the commanding officer must determine whether the alleged offence has 1 or more victims.
+
+(2) If the commanding officer of the accused determines that the alleged offence has 1 or more victims, the commanding officer must determine whether the alleged offence is a specified offence.
+
+(3) If the commanding officer of the accused determines that the alleged offence is a specified offence,—
+
+- (a) the commanding officer of the accused must, for each victim,—
+  - (i) advise the commanding officer of the victim and the Director of Military Prosecutions of that determination; and
+  - (ii) if the victim does not have a commanding officer, appoint a member of the Defence Force to assist the victim; and
+- (b) [Part 10A](#LMS147579) applies to the victim.
+
+(4) [Part 10A](#LMS147579) and subsection (3)(b) cease to apply if, and to the extent that, the Director of Military Prosecutions determines, under [section 117ZIA](#LMS147432), that a victim identified by the commanding officer of the accused is not a victim or that the alleged offence is not a specified offence.
+
+(5) In this section, **specified offence** and **victim** have the meanings given in [section 198B](#LMS147584).
+
+2002 No 39 [s 29A](../2002/39-victims-rights-act-2002.md#DLM6361327)
+
+<details><summary>Amendment history</summary>
+
+- Section 102A: inserted, on 30 November 2018, by [section 7](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398527) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -4308,6 +4363,29 @@ If a disciplinary officer is required to refer a charge against an accused to an
 <details><summary>Amendment history</summary>
 
 - Section 117ZI: inserted, on 1 July 2009, by [section 37](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034118) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
+
+<a id="LMS147432"></a>
+
+#### 117ZIA Director to determine whether offence is specified offence
+
+(1) This section applies to a charge that is referred to the Director of Military Prosecutions under this Part.
+
+(2) The Director must determine whether the alleged offence—
+
+- (a) has 1 or more victims; and
+- (b) is a specified offence.
+
+(3) If, and to the extent that, the Director determines that a victim identified by the commanding officer is not a victim or that the alleged offence is not a specified offence, [Part 10A](#LMS147579) and [section 102A(3)(b)](#LMS147428) do not apply.
+
+(4) In this section, **specified offence** and **victim** have the meanings given in [section 198B](#LMS147584).
+
+2002 No 39 [s 29A](../2002/39-victims-rights-act-2002.md#DLM6361327)
+
+<details><summary>Amendment history</summary>
+
+- Section 117ZIA: inserted, on 30 November 2018, by [section 8](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398531) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -5617,21 +5695,75 @@ A person who is not subject to this Act commits a contempt of a military tribuna
 
 (1) The Authority must give a service prisoner or detainee whose sentence is to be reconsidered at least 14 days’ written notice of the reconsideration.
 
+(1A) The Authority must take all reasonable steps to give every victim of the service prisoner or detainee prior written notice of the reconsideration.
+
+(1B) A victim of the service prisoner or detainee may—
+
+- (a) write to the Authority by a given date, making submissions on, or giving information relevant to, the reconsideration; and
+- (b) if the reconsideration relates to a prisoner who is subject to a long-term sentence, request information on the prisoner.
+
 (2) The service prisoner or detainee may—
 
 - (a) request a hearing before the Authority; and
 - (b) be legally represented at the hearing.
 
-(3) If the service prisoner or detainee requests a hearing under subsection (2)(a), the Director of Military Prosecutions—
+(3) If the service prisoner or detainee requests a hearing under subsection (2)(a),—
 
-- (a) must be given reasonable prior written notice of the date and time of the hearing; and
-- (b) may attend and be heard at the hearing (whether personally or through an agent).
+- (a) the Director of Military Prosecutions—
+  - (i) must be given reasonable prior written notice of the date and time of the hearing; and
+  - (ii) may attend and be heard at the hearing (whether personally or through an agent); and
+- (b) the Authority must make reasonable efforts to ensure that every victim of the service prisoner or detainee is given reasonable prior written notice of the date and time of the hearing.
+
+(3A) Every victim of the service prisoner or detainee is entitled—
+
+- (a) to appear and make oral submissions to the Authority for the purpose of assisting the Authority to reach a decision; and
+- (b) with the leave of the Authority, to be represented by counsel; and
+- (c) to be accompanied by 1 or more support persons (subject to any limitation on numbers imposed by the Authority), who may, with the leave of the Authority,—
+  - (i) speak in support of the victim; and
+  - (ii) with the permission of the victim, speak on behalf of the victim.
 
 (4) If the service prisoner or detainee does not request a hearing under subsection (2)(a), the Authority must conduct the reconsideration of the sentence by way of a hearing on the papers.
+
+(5) In this section,—
+
+**long-term sentence** means a sentence of more than 2 years of imprisonment
+
+**victim** means, in relation to a service prisoner or detainee, a person who has asked for notice and who has given an address under [section 198I](#LMS147700).
 
 <details><summary>Amendment history</summary>
 
 - Section 155: substituted, on 1 July 2009, by [section 44](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034268) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 155(1A): inserted, on 30 November 2018, by [section 9(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398535) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 155(1B): inserted, on 30 November 2018, by [section 9(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398535) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 155(3): replaced, on 30 November 2018, by [section 9(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398535) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 155(3A): inserted, on 30 November 2018, by [section 9(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398535) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 155(5): inserted, on 30 November 2018, by [section 9(3)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398535) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147462"></a>
+
+#### 155A Information for victims
+
+(1) If a victim requests information under [section 155(1B)(b)](#DLM403678), the relevant person must prepare and send to the victim and the Authority all of the following:
+
+- (a) a list of any programmes that the service prisoner has attended since commencing the service prisoner’s sentence, and a list of any programmes that the service prisoner has completed:
+- (b) a statement of the service prisoner’s current security classification:
+- (c) a list of any offences that the service prisoner has been convicted of since commencing the service prisoner’s sentence:
+- (d) a statement that the purpose of providing the victim with information about the service prisoner is to assist the victim to make submissions, and that the information is not to be used for any other purpose.
+
+(2) The relevant person must prepare the information and send it to the victim and the Authority before every reconsideration hearing for the service prisoner.
+
+(3) In this section, **relevant person** means—
+
+- (a) if the service prisoner is detained in a prison, the chief executive of the Department of Corrections; or
+- (b) in every other case, the Director of Military Prosecutions.
+
+2002 No 10 [s 44](#DLM402721)
+
+<details><summary>Amendment history</summary>
+
+- Section 155A: inserted, on 30 November 2018, by [section 10](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398540) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -5777,11 +5909,12 @@ The Authority—
 
 #### 161 Purpose of Discipline Committee
 
-The purpose of the Discipline Committee is to produce sentencing guidelines for offences against this Act in order to ensure consistency in the sentencing practice of the Court Martial.
+The purpose of the Discipline Committee is to produce sentencing guidelines for offences against this Act in order to ensure consistency in sentencing practice.
 
 <details><summary>Amendment history</summary>
 
 - Section 161: substituted, on 1 July 2009, by [section 44](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034268) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 161: amended, on 30 November 2018, by [section 11](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398543) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -6472,7 +6605,7 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 
 (4) An award of compensation under this section shall not affect the right of the person entitled to it—
 
-- (a) to receive compensation under the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
+- (a) to receive compensation under the Injury Prevention, Rehabilitation, and Compensation Act 2001; and
 - (b) subject to [section 317](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473) of that Act, to recover by civil proceedings damages in excess of the amount of the award.
 
 <details><summary>Amendment history</summary>
@@ -6505,14 +6638,15 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 
 **compulsory treatment order** means a compulsory treatment order made under [Part 2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-**mentally disordered** has the same meaning as it has in the Mental Health (Compulsory Assessment and Treatment) Act 1992
+**health assessor** means a person who is—
+
+- (a) a practising psychiatrist who is a medical practitioner; or
+- (b) a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology; or
+- (c) in the case of a trial in the Court Martial held overseas, a person approved by the Judge
+
+**mentally disordered** has the same meaning as it has in the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
 **patient** means a person who is, or is deemed to be, subject to a compulsory treatment order
-
-**qualified medical practitioner**—
-
-- (a) means a medical practitioner; and
-- (b) in the case of a trial in the Court Martial held overseas, includes a person approved by the Judge.
 
 (1A) For the purposes of this Part, **unfit to stand trial**—
 
@@ -6527,14 +6661,28 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 <details><summary>Amendment history</summary>
 
 - Section 187(1) **compulsory treatment order**: inserted, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 187(1) **health assessor**: inserted, on 30 November 2018, by [section 12(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398544) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 187(1) **mentally disordered**: substituted, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 187(1) **patient**: inserted, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 187(1) **psychiatric hospital**: repealed, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Section 187(1) **qualified medical practitioner**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 187(1) **qualified medical practitioner** paragraph (b): substituted, on 1 July 2009, by [section 58](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034309) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 187(1) **qualified medical practitioner**: repealed, on 30 November 2018, by [section 12(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398544) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 187(1) **under disability**: repealed, on 1 December 1983, by section 16(1) of the Armed Forces Discipline Amendment Act 1980 (1980 No 37).
 - Section 187(1A): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 187(2): substituted, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+
+</details>
+
+<a id="LMS147479"></a>
+
+#### 187A Court Martial to act through Judge alone
+
+(1) The Court Martial must act through the Judge alone when exercising any power or performing any function or duty under this Part.
+
+(2) Subsection (1) is subject to [sections 190(2A)](#DLM404024) and [194(1B)](#DLM404059).
+
+<details><summary>Amendment history</summary>
+
+- Section 187A: inserted, on 30 November 2018, by [section 13](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398548) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -6544,27 +6692,26 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 
 (1) The Court Martial may, at any time before or during a trial, determine in accordance with [section 188A](#DLM404018) whether an accused is unfit to stand trial.
 
-(2) The Court may not make a finding on whether the accused is unfit to stand trial unless the Court is satisfied, on the balance of probabilities, that the evidence presented by the prosecution is sufficient to establish that the accused caused the act or omission that forms the basis of the offence with which the accused is charged.
+(2) *\[Repealed\]*
 
-(3) If the question whether the accused is unfit to stand trial is to be determined before the trial, a special hearing must be held to ascertain whether the Court is satisfied of the matter specified in subsection (2).
+(3) *\[Repealed\]*
 
-(4) If the Court is not satisfied of the matter specified in subsection (2), the Court must record a finding to that effect and dismiss the charge.
+(4) *\[Repealed\]*
 
 (5) *\[Repealed\]*
 
-(6) If the Court is satisfied of the matter specified in subsection (2), the Court must record a finding to that effect, and proceed to determine the matters specified in [section 188A](#DLM404018).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 188: substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 188 heading: amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188(1): amended, on 1 July 2009, by [section 59(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188(2): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188(3): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 188(4): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188(2): repealed, on 30 November 2018, by [section 14](../2018/36-military-justice-legislation-amendment-act-2018.md#LMS48973) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 188(3): repealed, on 30 November 2018, by [section 14](../2018/36-military-justice-legislation-amendment-act-2018.md#LMS48973) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 188(4): repealed, on 30 November 2018, by [section 14](../2018/36-military-justice-legislation-amendment-act-2018.md#LMS48973) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 188(5): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 188(6): amended, on 1 July 2009, by [section 59(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034310) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188(6): repealed, on 30 November 2018, by [section 14](../2018/36-military-justice-legislation-amendment-act-2018.md#LMS48973) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -6572,13 +6719,15 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 
 #### 188A Determining if accused unfit to stand trial
 
-(1) If the Court Martial records a finding of the kind specified in [section 188(6)](#DLM404013), the Court must receive the evidence of at least 1 qualified medical practitioner as to whether the accused is mentally impaired.
+(1) In order to determine whether an accused is unfit to stand trial, the Court Martial must receive the evidence of at least 2 health assessors as to whether the accused is mentally impaired.
 
 (2) If the Court is satisfied on the evidence given under subsection (1) that the accused is mentally impaired, the Court must record a finding to that effect and—
 
 - (a) give the prosecutor and the accused an opportunity to be heard and to present evidence as to whether the accused is unfit to stand trial; and
 - (b) find whether the accused is unfit to stand trial; and
 - (c) record the finding made under paragraph (b).
+
+(3) If the Court records a finding under subsection (2) that the accused is fit to stand trial, the Court must continue the proceedings.
 
 (3) *\[Repealed\]*
 
@@ -6589,9 +6738,10 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 <details><summary>Amendment history</summary>
 
 - Section 188A: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 188A(1): amended, on 1 July 2009, by [section 60(1)(a)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034311) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 188A(1): amended, on 1 July 2009, by [section 60(1)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034311) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(1): amended, on 30 November 2018, by [section 15(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398550) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 188A(1): amended, on 30 November 2018, by [section 15(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398550) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 188A(2): amended, on 1 July 2009, by [section 60(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034311) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 188A(3): inserted, on 30 November 2018, by [section 15(3)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398550) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 188A(3): repealed, on 1 July 2009, by [section 60(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034311) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188A(5): amended, on 1 July 2009, by [section 60(4)(a)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034311) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188A(5): amended, on 1 July 2009, by [section 60(4)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034311) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -6612,6 +6762,61 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 - Section 188B heading: amended, on 1 July 2009, by [section 61(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034312) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188B(1): amended, on 1 July 2009, by [section 61(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034312) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 188B(2): amended, on 1 July 2009, by [section 61(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034312) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
+
+<a id="LMS147528"></a>
+
+#### 188C Inquiry before trial into accused’s involvement in offence
+
+(1) This section applies if, before trial, the accused is found unfit to stand trial.
+
+(2) The Court Martial must decide whether the Court is satisfied, on the balance of probabilities, that the evidence against the accused is sufficient to establish that the accused caused the act or omission that forms the basis of the offence with which the accused is charged.
+
+(3) A special hearing must be held to ascertain whether the Court Martial is satisfied of the matter specified in subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 188C: inserted, on 30 November 2018, by [section 16](../2018/36-military-justice-legislation-amendment-act-2018.md#LMS48977) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147531"></a>
+
+#### 188D Inquiry during trial into accused’s involvement in offence
+
+(1) This section applies if, during a trial, the accused is found unfit to stand trial.
+
+(2) The Court Martial must decide whether the Court is satisfied, on the balance of probabilities, that the evidence against the accused is sufficient to establish that the accused caused the act or omission that forms the basis of the offence with which the accused is charged.
+
+(3) For the purposes of subsection (2), the Court Martial may (whether on the application of a party or on the Court's own initiative) do either or both of the following:
+
+- (a) consider any evidence presented at the trial:
+- (b) hear any new evidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 188D: inserted, on 30 November 2018, by [section 16](../2018/36-military-justice-legislation-amendment-act-2018.md#LMS48977) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147542"></a>
+
+#### 188E Outcome of consideration of accused’s involvement
+
+(1) If the Court Martial is not satisfied of the matter specified in [section 188C(2)](#LMS147528) or [188D(2)](#LMS147531),—
+
+- (a) the Court must record a finding of not guilty on the charge:
+- (b) the finding that the accused is unfit to stand trial is deemed for all legal purposes to have been quashed.
+
+(2) If the Court Martial is satisfied of the matter specified in [section 188C(2)](#LMS147528) or [188D(2)](#LMS147531), the Court must—
+
+- (a) record a finding to that effect; and
+- (b) proceed to deal with the accused under [section 191](#DLM404027).
+
+<details><summary>Amendment history</summary>
+
+- Section 188E: inserted, on 30 November 2018, by [section 16](../2018/36-military-justice-legislation-amendment-act-2018.md#LMS48977) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 
 </details>
 
@@ -6641,6 +6846,8 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 
 (2) If, on the trial by the Court Martial of any person charged with an offence, the accused person pleads insanity and the Court finds him not guilty, the Court shall be required to declare whether or not it has acquitted the accused person on account of his insanity.
 
+(2A) [Section 55](../2007/101-court-martial-act-2007.md#DLM1002005) of the Court Martial Act 2007 applies to a finding under this section.
+
 (3) Nothing in this section shall limit or affect the power of the Judge to leave to the military members the question of whether an accused person was insane (within the meaning of [section 23](../1961/43-crimes-act-1961.md#DLM328219) of the Crimes Act 1961) notwithstanding that the accused person has not pleaded insanity nor put the question of his sanity in issue, where it appears in evidence that he may have been insane at the time of the commission of the offence.
 
 <details><summary>Amendment history</summary>
@@ -6653,6 +6860,7 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 - Section 190(1A)(c): amended, on 1 July 2009, by [section 62(2)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034313) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 190(2): amended, on 1 July 2009, by [section 62(3)(a)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034313) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 190(2): amended, on 1 July 2009, by [section 62(3)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034313) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 190(2A): inserted, on 30 November 2018, by [section 17](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398551) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 190(3): amended, on 1 July 2009, by [section 62(4)(a)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034313) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 190(3): amended, on 1 July 2009, by [section 62(4)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034313) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
@@ -6669,7 +6877,7 @@ Subject to [section 186A](#DLM403873) all fines imposed under this Act shall, wh
 
 the Court shall make an order that he be detained in a hospital as a special patient.
 
-(2) In any case to which subsection (1) applies, the Court, having regard to all the circumstances of the case, and being satisfied, after hearing medical evidence, that it would be safe in the interests of the public, or of any person or class of person who may be affected by the Court’s decision, to make an order under this subsection, may, instead of making an order under subsection (1),—
+(2) In any case to which subsection (1) applies, the Court, having regard to all the circumstances of the case, and being satisfied, after hearing the evidence of 1 or more health assessors, that it would be safe in the interests of the public, or of any person or class of person who may be affected by the Court’s decision, to make an order under this subsection, may, instead of making an order under subsection (1),—
 
 - (a) make an order that the person be detained in a hospital as a patient; or
 - (b) make an order for his immediate release; or
@@ -6697,6 +6905,7 @@ the Court shall make an order that he be detained in a hospital as a special pat
 - Section 191(1): amended, on 1 July 2009, by [section 63(1)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034314) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(1): amended, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 191(1)(a): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 191(2): amended, on 30 November 2018, by [section 18](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398552) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 191(2): amended, on 1 July 2009, by [section 63(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034314) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(2): amended, on 1 July 2009, by [section 63(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034314) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 191(2): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -6811,10 +7020,12 @@ the Court shall make an order that he be detained in a hospital as a special pat
 - (a) sentence the person to a term of imprisonment and also order that the person be detained in a hospital as a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (b) instead of passing sentence, order that the person be treated as a patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
 
-(1A) For the purposes of subsection (1), the Court must be satisfied, by a certificate of 1 qualified medical practitioner,—
+(1A) For the purposes of subsection (1), the Court must be satisfied, on the evidence of 1 or more health assessors,—
 
 - (a) that the person is mentally disordered; and
 - (b) that the person’s mental impairment requires that the person should be detained either in the person’s interest or for the safety of the public or for the safety of a person or class of person.
+
+(1B) A sentence passed or an order made under subsection (1) is a sentence of the Court Martial, and [section 61](../2007/101-court-martial-act-2007.md#DLM1002012) of the Court Martial Act 2007 applies to both a sentence and an order under that subsection.
 
 (2) No order shall be made under this section in respect of a person who is, at the time of the conviction, subject to a sentence of imprisonment or detention.
 
@@ -6828,7 +7039,9 @@ the Court shall make an order that he be detained in a hospital as a special pat
 - Section 194 heading: amended, on 1 July 2009, by [section 66(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034317) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 194(1): substituted, on 1 July 2009, by [section 66(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034317) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 194(1A): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 194(1A): amended, on 30 November 2018, by [section 19(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398553) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 194(1A): amended, on 1 July 2009, by [section 66(3)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034317) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 194(1B): inserted, on 30 November 2018, by [section 19(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398553) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 194(2A): inserted, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 194(2A): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 194(3): amended, on 1 July 2009, by [section 66(4)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034317) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -6854,12 +7067,13 @@ the Court shall make an order that he be detained in a hospital as a special pat
 
 (1) Notwithstanding anything to the contrary in the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), every service penal establishment in New Zealand shall be deemed to be a prison for the purposes of [section 45](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of that Act.
 
-(2) If a person under sentence of imprisonment or detention under this Act who is serving his sentence outside New Zealand becomes mentally disordered, then, without prejudice to any other provision for dealing with him, the Attorney-General may, on a certificate to that effect by a qualified medical practitioner, order his removal to a hospital in New Zealand; and every such order shall have effect for the purposes of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) as if it were a compulsory treatment order under that Act.
+(2) If a person under sentence of imprisonment or detention under this Act who is serving his sentence outside New Zealand becomes mentally disordered, then, without prejudice to any other provision for dealing with him, the Attorney-General may, on a certificate to that effect by a health assessor, order his removal to a hospital in New Zealand; and every such order shall have effect for the purposes of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) as if it were a compulsory treatment order under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 196(1): substituted, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 196(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 196(2): amended, on 30 November 2018, by [section 20](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398554) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 196(2): amended, on 1 November 1992, by [section 140(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264254) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 
 </details>
@@ -6887,6 +7101,388 @@ the Court shall make an order that he be detained in a hospital as a special pat
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS147579"></a>
+
+## Part 10A Victims’ rights
+
+<details><summary>Amendment history</summary>
+
+- Part 10A: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147580"></a>
+
+#### 198A Application of this Part
+
+(1) This Part applies to a victim of a specified offence.
+
+(2) Subsection (1) is subject to [sections 102A(4)](#LMS147428) and [117ZIA(3)](#LMS147432).
+
+<details><summary>Amendment history</summary>
+
+- Section 198A: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147584"></a>
+
+#### 198B Interpretation of terms used in this Part
+
+In this Part, unless the context otherwise requires,—
+
+**address** has the meaning given in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002
+
+**Director** means the Director of Military Prosecutions
+
+**immediate family** has the meaning given in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002
+
+**specified offence** has the meaning given in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims’ Rights Act 2002
+
+**support person** has the meaning given in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002
+
+**victim** has the meaning given in [section 4](../2002/39-victims-rights-act-2002.md#DLM157820) of the Victims’ Rights Act 2002
+
+**victim support officer** means the victim’s commanding officer or, if the victim does not have a commanding officer, the member of the Defence Force appointed to assist the victim under [section 102A(3)(a)(ii)](#LMS147428).
+
+<details><summary>Amendment history</summary>
+
+- Section 198B: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147600"></a>
+
+#### 198C Rights to be accorded to victim of specified offence
+
+The victim support officer and the Director must make all reasonable efforts to ensure that a victim of a specified offence is accorded the rights set out in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 198C: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+### Victim’s views about release on bail of accused or offender
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147604"></a>
+
+#### 198D Victim’s views about release on bail of accused or offender
+
+(1) This section applies if—
+
+- (a) the victim is a victim of a specified offence; and
+- (b) the Judge Advocate General or a Judge of the Court Martial is required to determine whether to grant bail to the person who is accused of the offence.
+
+(2) If this section applies, the Director must—
+
+- (a) make all reasonable efforts to ascertain any views that the victim has about the accused being released on bail; and
+- (b) inform the Judge Advocate General or (as the case requires) a Judge of the Court Martial of any views ascertained under paragraph (a).
+
+2002 No 39 [s 30](../2002/39-victims-rights-act-2002.md#DLM157895)
+
+<details><summary>Amendment history</summary>
+
+- Section 198D: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+### Right to receive notice of certain matters and to appoint representative
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147608"></a>
+
+#### 198E Right to receive notice of certain matters and to appoint representative
+
+(1) A victim of a specified offence has a right to receive notice of the matters described in [sections 198J to 198N](#LMS147704).
+
+(2) The victim support officer must inform a victim who is a victim of a specified offence—
+
+- (a) that the victim has the right to receive any notice under [sections 198J to 198N](#LMS147704) (and to appoint a representative to receive notices on behalf of the victim); and
+- (b) that, if the victim wants to receive the notices, the victim (or, if a representative is appointed, the victim’s representative) must request the Director to ensure that the victim is given notice under [sections 198J to 198N](#LMS147704), and—
+  - (i) the victim must give the Director the victim’s address; or
+  - (ii) if a representative is appointed to receive the notices, the victim or the victim’s representative must give the Director the representative’s name and address; and
+- (c) that the name and address of the victim (or, if a representative is appointed, the name and address of the victim’s representative)—
+  - (i) will be provided to the Judge Advocate General to ensure that the victim receives any notice given under [section 20](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351447) of the Prisoners’ and Victims’ Claims Act 2005; and
+  - (ii) may, if [section 198N](#LMS147735) applies, be provided to the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to enable the victim to receive any notice under that section.
+
+(3) The Director may provide the name and address of the victim or the victim’s representative to—
+
+- (a) the Judge Advocate General for the purpose described in subsection (2)(c)(i):
+- (b) the department described in subsection (2)(c)(ii) for the purpose described in that subsection.
+
+(4) Subsection (5) applies if the Director knows, or ought reasonably to know, that the victim is not, or may not be, capable alone of either—
+
+- (a) asking for, receiving, or understanding a notice under any of [sections 198J to 198N](#LMS147704); or
+- (b) appointing a representative.
+
+(5) If this subsection applies, the Director must inform a support person of the victim that a representative of the victim may be appointed.
+
+2002 No 39 [ss 31](../2002/39-victims-rights-act-2002.md#DLM157897), [33C](../2002/39-victims-rights-act-2002.md#DLM6361332)
+
+<details><summary>Amendment history</summary>
+
+- Section 198E: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+### Provisions relating to giving and receiving of notices and appointment of representatives
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147613"></a>
+
+#### 198F Change of address of victim or representative
+
+(1) A victim may change the address given under [section 198E(2)(b)](#LMS147608) by notifying the Director in writing.
+
+(2) A victim or a victim’s representative may change the representative’s address given under [section 198E(2)(b)](#LMS147608) by notifying the Director in writing.
+
+(3) The Director must confirm receipt of a notification to the person who made the notification.
+
+2002 No 39 [s 33A](../2002/39-victims-rights-act-2002.md#DLM158509)
+
+<details><summary>Amendment history</summary>
+
+- Section 198F: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147651"></a>
+
+#### 198G Victim may opt out of receiving notices
+
+(1) A victim may notify the Director in writing that they no longer wish to receive notices under [sections 198J to 198N](#LMS147704).
+
+(2) The Director must confirm receipt of a notification to the person who made the notification.
+
+2002 No 39 [s 33B](../2002/39-victims-rights-act-2002.md#DLM6361331)
+
+<details><summary>Amendment history</summary>
+
+- Section 198G: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147654"></a>
+
+#### 198H Sections 40 to 46 of Victims’ Rights Act 2002 apply
+
+(1) The following provisions of the [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), with the modifications specified in subsection (2), apply in relation to a victim to whom this Part applies:
+
+- (a) sections 40 to 45 (relating to the appointment of a representative to receive notices on behalf of a victim):
+- (b) section 46 (specifying the ways in which notices may be given).
+
+(2) The modifications are—
+
+- (a) a reference to a notice under any of [sections 34 to 39](../2002/39-victims-rights-act-2002.md#DLM158512) of the Victims’ Rights Act 2002 is to be treated as a reference to a notice under any of [sections 198J to 198N](#LMS147704) of this Act; and
+- (b) any other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 198H: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+### Sections 198J to 198N apply only to certain victims who request notice and give address
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147700"></a>
+
+#### 198I Application of sections 198J to 198N
+
+[Sections 198J to 198N](#LMS147704) apply to a victim of a specified offence only if—
+
+- (a) the victim or the victim’s representative has requested the Director to ensure that the victim is given notice under [sections 198J to 198N](#LMS147704); and
+- (b) the victim or the victim’s representative has given the Director the victim’s address or the name and address of the victim’s representative.
+
+2002 No 39 [s 32B](../2002/39-victims-rights-act-2002.md#DLM6361330)
+
+<details><summary>Amendment history</summary>
+
+- Section 198I: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+### Notice of certain matters to be given to victim
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147704"></a>
+
+#### 198J Notice of release on bail of accused or offender
+
+(1) The Director must, as soon as practicable, give notice of the matters specified in subsection (2) to a victim to whom this section applies.
+
+(2) The matters are—
+
+- (a) whether the person accused of the offence (or, as the case requires, the offender) has been released on bail; and
+- (b) if the person accused of the offence (or, as the case requires, the offender) has been released on bail, any terms or conditions of release imposed at any time that—
+  - (i) relate to the safety and security of the victim, or of 1 or more members of the victim’s immediate family, or of both; or
+  - (ii) require the accused or offender not to associate with, or not to contact, the victim, or 1 or more members of the victim’s immediate family, or both; and
+- (c) the details of any order made by the Court Martial or Judge Advocate General that varies, revokes, or substitutes any term or condition of release referred to in paragraph (b); and
+- (d) if an application for release on bail has been made and the hearing of that application has been adjourned, the date to which the hearing has been adjourned.
+
+(3) In this section, **release on bail** includes a release on bail—
+
+- (a) until the hearing of proceedings:
+- (b) during an adjournment of proceedings:
+- (c) until sentencing:
+- (d) until determination of an appeal against conviction or sentence.
+
+(4) However, nothing in this section requires or permits the Director to give notice of a matter contrary to any provision of or contrary to any order made under [subpart 3](../2011/81-criminal-procedure-act-2011.md#DLM3360327) of Part 5 of the Criminal Procedure Act 2011.
+
+2002 No 39 [s 34](../2002/39-victims-rights-act-2002.md#DLM158512)
+
+<details><summary>Amendment history</summary>
+
+- Section 198J: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147707"></a>
+
+#### 198K Notice of release or escape from custody, or of death, of accused or offender
+
+(1) The Director must give a victim to whom this section applies—
+
+- (a) reasonable prior notice of the accused’s or offender’s impending temporary or permanent release from custody:
+- (b) notice, as soon as practicable, of the accused’s or offender’s—
+  - (i) escape from custody, unless the accused or offender sooner returns, or is returned to, the place of custody:
+  - (ii) death in custody:
+- (c) notice, as soon as practicable, of the accused’s or offender’s death while on bail.
+
+(2) In this section, **custody** means any type of imprisonment or detention that is provided for in [section 168](#DLM403808).
+
+(3) If the release or escape is from, or the death occurs in, a prison, the chief executive of the Department of Corrections must give the Director notice of the matters described in subsection (1) in order that the Director can give notice to the victim in accordance with that subsection.
+
+2002 No 39 [s 35](../2002/39-victims-rights-act-2002.md#DLM158514)
+
+<details><summary>Amendment history</summary>
+
+- Section 198K: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147709"></a>
+
+#### 198L Notice of breach of release or detention conditions
+
+The Director must, as soon as practicable, give a victim to whom this section applies notice of—
+
+- (a) the breach by the accused or offender of any terms or conditions of release of the type described in [section 198J(2)(b)(i) and (ii)](#LMS147704):
+- (b) the conviction of the accused or offender for an offence against [section 45](#DLM402723) or [45A](#DLM2094432):
+- (c) the sentence imposed on the accused or offender in respect of a conviction referred to in paragraph (b).
+
+2002 No 39 [s 36](../2002/39-victims-rights-act-2002.md#DLM158520)
+
+<details><summary>Amendment history</summary>
+
+- Section 198L: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147728"></a>
+
+#### 198M Notice of discharge, leave of absence, or escape or death of accused or offender who is compulsorily detained in hospital or facility
+
+(1) This section applies only if the accused or offender is liable to be detained in a hospital or facility in connection with the offence as a special patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) in accordance with [Part 10](#DLM403884) of this Act.
+
+(2) The Director must give a victim to whom this section applies—
+
+- (a) reasonable prior notice of an impending discharge of the accused or offender from the hospital or facility; and
+- (b) reasonable prior notice of the first unescorted leave of absence from the hospital or facility granted to the accused or offender under a leave provision; and
+- (c) reasonable prior notice of the first unescorted overnight leave of absence granted to the accused or offender under a leave provision; and
+- (d) notice, as soon as practicable, of every escape by the accused or offender; and
+- (e) notice, as soon as practicable, of the death (whether within or outside a hospital or facility) of the accused or offender; and
+- (f) notice, as soon as practicable, of the accused or offender ceasing to be a special patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+
+(3) To avoid doubt, in subsection (2)(b),—
+
+**facility** includes the land on which the facility is situated
+
+**hospital** includes the land on which the hospital is situated.
+
+(4) In this section, **leave provision** means [section 31](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263058), [50](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431), or [52](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+
+(5) The Director-General of Health must give the Director notice of the matters described in subsection (2) in order that the Director can give notice to the victim in accordance with that subsection.
+
+2002 No 39 [ss 37](../2002/39-victims-rights-act-2002.md#DLM158522), [38](../2002/39-victims-rights-act-2002.md#DLM158530)
+
+<details><summary>Amendment history</summary>
+
+- Section 198M: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147735"></a>
+
+#### 198N Notice of proposal to cancel or suspend liability for deportation
+
+(1) A victim to whom this section applies is entitled to receive a notice in accordance with [section 39](../2002/39-victims-rights-act-2002.md#DLM158532) of the Victims’ Rights Act 2002 if—
+
+- (a) the offender is liable for deportation under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) as a result of any criminal offending; and
+- (b) the Minister of Immigration is considering cancelling or suspending the offender’s liability for deportation or the offender appeals against the offender’s liability for deportation to the Immigration and Protection Tribunal.
+
+(2) [Section 39(2), (3), (5), and (6)](../2002/39-victims-rights-act-2002.md#DLM158532) of the Victims’ Rights Act 2002 applies in relation to the victim with the following modifications:
+
+- (a) a reference to a specified person in that section must be treated as a reference to the Director; and
+- (b) any other necessary modifications.
+
+2002 No 39 [s 39](../2002/39-victims-rights-act-2002.md#DLM158532)
+
+<details><summary>Amendment history</summary>
+
+- Section 198N: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+### Submissions on deportation of offender
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147740"></a>
+
+#### 198O Victim may make submission on consideration of cancellation or suspension of liability for deportation, or offender’s appeal against deportation
+
+A victim to whom this Part applies may make submissions to the Minister of Immigration and to the Immigration and Protection Tribunal, in accordance with [sections 173](../2009/51-immigration-act-2009.md#DLM1440866) and [208](../2009/51-immigration-act-2009.md#DLM1440922) of the Immigration Act 2009.
+
+2002 No 39 [s 48](../2002/39-victims-rights-act-2002.md#DLM158548)
+
+<details><summary>Amendment history</summary>
+
+- Section 198O: inserted, on 30 November 2018, by [section 21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
 
 <a id="DLM404087"></a>
 
@@ -7556,8 +8152,8 @@ Naval Discipline Act 1957 s 131 (UK)
 - (af) providing for the issue, revocation, suspension, expiry, and renewal of those certificates of competency:
 - (ag) providing for the minimum standards for the issue of those certificates of competency (including standards relating to required competence, qualifications, and experience) that must be met for each class of certificate:
 - (ah) providing for the terms and conditions subject to which certificates of competency are issued:
-- (b) providing for the attendance at trials by the Court Martial of officers attending the proceedings of the Court for the purpose of being instructed in the Court’s procedure:
-- (c) providing for the appointment of, and duties and functions that may be performed by, officers of the Court Martial:
+- (b) providing for the attendance at trials by the Court Martial of officers and warrant officers attending the proceedings of the Court for the purpose of being instructed in the Court’s procedure:
+- (c) *\[Repealed\]*
 - (d) providing for the assembling and constitution of courts of inquiry:
 - (e) providing for legal aid to be granted at public expense in respect of—
   - (i) proceedings in the Court Martial (whether in New Zealand or elsewhere):
@@ -7589,10 +8185,11 @@ Naval Discipline Act 1957 s 131 (UK)
 - Section 206(1)(af): inserted, on 1 July 2009, by [section 75(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)(ag): inserted, on 1 July 2009, by [section 75(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)(ah): inserted, on 1 July 2009, by [section 75(2)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)(b): amended, on 30 November 2018, by [section 22(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398599) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 206(1)(b): amended, on 1 July 2009, by [section 75(3)(a)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)(b): amended, on 1 July 2009, by [section 75(3)(b)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)(b): amended, on 1 July 2009, by [section 75(3)(c)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 206(1)(c): amended, on 1 July 2009, by [section 75(4)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 206(1)(c): repealed, on 30 November 2018, by [section 22(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398599) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
 - Section 206(1)(e): substituted, on 1 July 2009, by [section 75(5)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)(ea): inserted, on 1 July 2009, by [section 75(5)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 206(1)(eb): inserted, on 1 July 2009, by [section 75(5)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034356) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -7636,6 +8233,63 @@ Naval Discipline Act 1957 s 131 (UK)
 (4) Notwithstanding the repeal of any enactment by subsection (2), all matters and proceedings commenced under any such enactment, and pending or in progress at the commencement of this Act, may be continued and completed under this Act.
 
 (5) The Naval Discipline Act 1957 of the Parliament of the United Kingdom, and all Acts amending or continuing that Act, and all rules and regulations made under that Act, shall at the commencement of this Act cease to have effect as part of the law of New Zealand.
+
+<a id="LMS147795"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS147189)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 30 November 2018, by [section 23](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398600) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147811"></a>
+
+## Part 1 Provisions relating to Part 1 of Military Justice Legislation Amendment Act 2018
+
+<a id="LMS147807"></a>
+
+#### 1 Interpretation in this Part
+
+In this Part,—
+
+**amendment Act** means [Part 1](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398519) of the Military Justice Legislation Amendment Act 2018
+
+**commencement** means the commencement of the amendment Act
+
+**other amendments** means the amendments made by [sections 12 to 20](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398544) of the amendment Act
+
+**proceeding** means the disposal of a charge recorded under this Act, and includes any appeals
+
+**victims’ rights amendments** means the amendments made by [sections 6 to 10](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398526) and [21](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398555) of the amendment Act.
+
+<a id="LMS147808"></a>
+
+#### 2 Burden of proof amendment
+
+(1) Despite its repeal by [section 4](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398522) of the amendment Act, [section 3(2)](#DLM402306) continues to apply in relation to a proceeding in which the accused has been arraigned in accordance with [section 116](#DLM403429) before commencement.
+
+(2) Despite subclause (1), if the accused in a proceeding described in that subclause is, after commencement, remanded for trial in the Court Martial, [section 3(2)](#DLM402306) does not apply to the proceeding from the point at which the accused is remanded.
+
+<a id="LMS147809"></a>
+
+#### 3 Victims’ rights amendments
+
+(1) The victims’ rights amendments do not apply in relation to a proceeding in which the charge is recorded under [section 102](#DLM403083) before commencement.
+
+(2) Despite subclause (1), the victims’ rights amendments apply in relation to a proceeding described in that subclause if—
+
+- (a) any further charges for an offence arising from the same incident or series of incidents are recorded after commencement; or
+- (b) the charge is referred to the Director of Military Prosecutions under subpart 2 of Part 5 (whether before or after commencement) and the proceeding is not completed at the time of commencement.
+
+<a id="LMS147810"></a>
+
+#### 4 Other amendments
+
+The other amendments do not apply in relation to a proceeding in which the Director of Military Prosecutions has laid the charge before the Registrar of the Court Martial before commencement.
 
 <a id="DLM404243"></a>
 
@@ -8140,13 +8794,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Military Justice Legislation Amendment Act 2018 (2018 No 36): [Part 1](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398519)
+
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-[Armed Forces Discipline Amendment Act](../2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619802) 2013 (2013 No 108)
+[Armed Forces Discipline Amendment Act 2013](../2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619802) (2013 No 108)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
