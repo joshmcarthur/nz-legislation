@@ -9,9 +9,9 @@ assent: "2007-11-13"
 
 # Court Martial Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/101-court-martial-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/101-court-martial-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/101-court-martial-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/101/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 November 2018
 
 **Assent:** 13 November 2007
 
@@ -37,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Court Martial Act 2007 brought into force, on 1 July 2009, by the [Court Martial Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/233-court-martial-act-commencement-order-2008.md#DLM1474500) (SR 2008/233).
+- Section 2: Court Martial Act 2007 brought into force, on 1 July 2009, by [clause 2](../../../secondary-legislation/pco-drafted/2008/233-court-martial-act-commencement-order-2008.md#DLM1474505) of the Court Martial Act Commencement Order 2008 (SR 2008/233).
 
 </details>
 
@@ -123,6 +123,18 @@ The purpose of this Act is—
 (3) However, if there is any inconsistency between the provisions of this Act and any provisions of the 1971 Act or any regulations made under that Act, this Act prevails.
 
 (4) This section applies in addition to, and does not limit, [section 5(2)](#DLM1001899).
+
+<a id="LMS147351"></a>
+
+#### 6A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS147395) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 30 November 2018, by [section 25](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398604) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
 
 <a id="DLM1001931"></a>
 
@@ -222,7 +234,13 @@ This Act binds the Crown.
 
 #### 15 Notice requirement for appointment of Chief Judge, Deputy Chief Judges, or other Judges
 
-The Chief of Defence Force must arrange for notice of an appointment under any of [sections 12 to 14](#DLM1001939) to be published in the *Gazette* as soon as practicable after the appointment.
+<details><summary>Amendment history</summary>
+
+- Section 15: repealed, on 30 November 2018, by [section 26](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398606) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1001943"></a>
 
@@ -377,23 +395,34 @@ A person is disqualified to sit as a military member if he or she—
 (1) The Registrar must give written notice to—
 
 - (a) each person who is assigned as a military member; and
-- (b) the accused in the proceedings.
+- (b) the accused in the proceedings; and
+- (c) the Director of Military Prosecutions.
 
 (2) The notice under subsection (1)(a) must state that—
 
 - (a) the person has been assigned as a military member; but
-- (b) the assignment is to be confirmed pending any objections made by the accused in accordance with [section 27](#DLM1001957).
+- (b) the assignment is to be confirmed pending any objections made by the accused or the Director of Military Prosecutions in accordance with [section 27](#DLM1001957).
 
-(3) The notice under subsection (1)(b) must—
+(3) The notices under subsection (1)(b) and (c) must—
 
 - (a) set out the names and particulars of the persons who have been assigned as military members; and
-- (b) state that the accused has the right to object to the Registrar in accordance with [section 27](#DLM1001957).
+- (b) state that the accused and the Director of Military Prosecutions have the right to object to the Registrar in accordance with [section 27](#DLM1001957).
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(b): amended, on 30 November 2018, by [section 27(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398607) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 26(1)(c): inserted, on 30 November 2018, by [section 27(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398607) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 26(2)(b): amended, on 30 November 2018, by [section 27(3)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398607) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 26(3): amended, on 30 November 2018, by [section 27(4)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398607) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 26(3)(b): amended, on 30 November 2018, by [section 27(5)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398607) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
 
 <a id="DLM1001957"></a>
 
-#### 27 Accused may object against assignment of person as military member
+#### 27 Objections against assignment of person as military member
 
-(1) The accused may object to the Registrar about the assignment of any person as a military member on the ground that the person—
+(1) The accused or the Director of Military Prosecutions may object to the Registrar about the assignment of any person as a military member on the ground that the person—
 
 - (a) might not act, or is not in a position to act, impartially; or
 - (b) is not qualified to sit as a military member under [section 22](#DLM1001952).
@@ -415,33 +444,65 @@ A person is disqualified to sit as a military member if he or she—
 - (a) assign another person (a **substitute military member**) in accordance with [sections 22 to 26](#DLM1001952) and [28](#DLM1001959); and
 - (b) give written notice of that assignment to—
   - (i) the substitute military member; and
-  - (ii) the person whose assignment was objected to by the accused (the **impugned person**); and
-  - (iii) the accused.
+  - (ii) the person whose assignment was objected to  (the **impugned person**); and
+  - (iii) the accused; and
+  - (iv) the Director of Military Prosecutions.
 
 (5) To avoid doubt, the impugned person must be treated as if that person had retired from the Court Martial on the date on which the notice under subsection (4)(b)(ii) is given.
 
 (6) If the Registrar rejects the objection,—
 
 - (a) the impugned person is confirmed as a military member; and
-- (b) the Registrar must give written notice of that fact to the impugned person and the accused.
+- (b) the Registrar must give written notice of that fact to the impugned person, the accused, and the Director of Military Prosecutions.
+
+<details><summary>Amendment history</summary>
+
+- Section 27 heading: amended, on 30 November 2018, by [section 28(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398608) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 27(1): amended, on 30 November 2018, by [section 28(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398608) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 27(4)(b)(ii): amended, on 30 November 2018, by [section 28(3)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398608) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 27(4)(b)(iii): amended, on 30 November 2018, by [section 28(4)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398608) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 27(4)(b)(iv): inserted, on 30 November 2018, by [section 28(5)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398608) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 27(6)(b): amended, on 30 November 2018, by [section 28(6)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398608) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
 
 <a id="DLM1001959"></a>
 
 #### 28 Substitute military members
 
-(1) The Registrar may assign—
+(1) The Registrar may, before the accused has entered a plea to the charge at the trial, assign—
 
 - (a) an officer to act as a substitute military member for another officer; or
 - (b) a warrant officer to act as a substitute military member for another warrant officer.
 
 (2) A substitute military member may be assigned to fill a vacancy in the military membership of the Court Martial if a military member—
 
-- (a) dies or becomes seriously ill before the beginning, or in the course, of the trial; or
+- (a) dies or becomes seriously ill; or
 - (b) is absent or is found to be disqualified to sit as a military member; or
 - (c) retires from the court as a result of an objection under [section 27](#DLM1001957); or
 - (d) is found guilty of contempt of the Court Martial under [section 32](#DLM1001966).
 
-(3) The accused may object to the Registrar about the assignment of any person as a substitute military member and the provisions of [section 27](#DLM1001957) apply, with all necessary modifications, to that substitute military member.
+(3) The accused or the Director of Military Prosecutions may object to the Registrar about the assignment of any person as a substitute military member and the provisions of [section 27](#DLM1001957) apply, with all necessary modifications, to that substitute military member.
+
+(4) If, after the accused has entered a plea to the charge at the trial, a military member is unable to continue for one of the reasons specified in subsection (2), the Judge must discharge all of the military members and refer the charge back to the Director of Military Prosecutions.
+
+(5) The Director of Military Prosecutions may—
+
+- (a) decide not to proceed with the charge; or
+- (b) lay the charge sheet again, or an amended version of the charge sheet, before the Registrar.
+
+(6) If subsection (5)(b) applies, the Registrar must assign new military members in accordance with [sections 22 to 26](#DLM1001952) and, as the case may be, [section 28](#DLM1001959).
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 30 November 2018, by [section 29(1)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398609) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 28(2)(a): amended, on 30 November 2018, by [section 29(2)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398609) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 28(3): amended, on 30 November 2018, by [section 29(3)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398609) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 28(4): inserted, on 30 November 2018, by [section 29(4)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398609) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 28(5): inserted, on 30 November 2018, by [section 29(4)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398609) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+- Section 28(6): inserted, on 30 November 2018, by [section 29(4)](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398609) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
 
 <a id="DLM1001960"></a>
 
@@ -881,10 +942,17 @@ An order specified in [section 39(2)](#DLM1001979) limiting the scope of open co
   - (i) the seriousness of the offence:
   - (ii) whether there are urgent and exceptional circumstances that favour the granting of bail:
   - (iii) the effect on service discipline of releasing the person on bail; and
+- (aa) must take into account any views of a victim to which [Part 10A](../1971/53-armed-forces-discipline-act-1971.md#LMS147579) of the Armed Forces Discipline Act 1971 applies that are conveyed in accordance with [section 198D](../1971/53-armed-forces-discipline-act-1971.md#LMS147604) of that Act; and
 - (b) may take into account the considerations set out in [section 8(2)](../2000/38-bail-act-2000.md#DLM68904) of the Bail Act 2000; and
 - (c) must not grant bail unless satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
 
 (5) The onus is on the accused to show cause why bail should be granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(4)(aa): inserted, on 30 November 2018, by [section 30](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398610) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
 
 <a id="DLM1001996"></a>
 
@@ -1456,6 +1524,46 @@ OIC SR 2008/233 2009-07-01
 
 [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817) [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686) [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) [Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001) [Habeas Corpus Act 2001](../2001/31-habeas-corpus-act-2001.md#DLM91754) [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM315416) [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM209677)
 
+<a id="LMS147395"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6A](#LMS147351)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 30 November 2018, by [section 31](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398611) of the Military Justice Legislation Amendment Act 2018 (2018 No 36).
+
+</details>
+
+<a id="LMS147394"></a>
+
+## Part 1 Provisions relating to Part 2 of Military Justice Legislation Amendment Act 2018
+
+<a id="LMS147391"></a>
+
+#### 1 Interpretation in this Part
+
+In this Part,—
+
+**amendment Act** means [Part 2](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398601) of the Military Justice Legislation Amendment Act 2018
+
+**proceeding** has the meaning given in [clause 1](../1971/53-armed-forces-discipline-act-1971.md#LMS147807) of Schedule 1AA of the Armed Forces Discipline Act 1971
+
+**victims’ rights amendments** has the meaning given in [clause 1](../1971/53-armed-forces-discipline-act-1971.md#LMS147807) of Schedule 1AA of the Armed Forces Discipline Act 1971.
+
+<a id="LMS147392"></a>
+
+#### 2 Victims’ rights amendments
+
+The amendments made by [section 30](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398610) of the amendment Act do not apply in relation to a proceeding to which the victims’ rights amendments do not apply in accordance with [clause 3](../1971/53-armed-forces-discipline-act-1971.md#LMS147809) of Schedule 1AA of the Armed Forces Discipline Act 1971.
+
+<a id="LMS147393"></a>
+
+#### 3 Other amendments
+
+The amendments made by [sections 27 to 29](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398607) of the amendment Act do not apply in relation to a proceeding described in [clause 4](../1971/53-armed-forces-discipline-act-1971.md#LMS147810) of Schedule 1AA of the Armed Forces Discipline Act 1971.
+
 <a id="DLM1002057"></a>
 
 ## Schedule 1 Alternative offences under 1971 Act of which accused may be convicted by Court Martial
@@ -1686,6 +1794,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Military Justice Legislation Amendment Act 2018 (2018 No 36): [Part 2](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398601)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
