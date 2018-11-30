@@ -10,7 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2018-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 November 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 15th day of October 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development and the Ministry of Health.
 
 These regulations are made under [section 74](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41682) of the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457)—
 
@@ -443,23 +451,30 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 1 | Household furniture and effects | Exempt assets of the person or the person’s spouse or partner |  |
 | 2 | Personal belongings such as clothing and jewellery | Exempt assets of the person or the person’s spouse or partner |  |
 | 3 | Personal collectables or family treasures or taonga such as artworks, books, stamps, and antiques | Exempt assets of the person or the person’s spouse or partner |  |
-| 4 | Any interest in 1 car or similar vehicle that is for the personal use of the person’s dependent child and that is any interest to which clause 3 applies | Exempt assets of the person or the person’s spouse or partner |  |
-| 5 | Second World War compensation or *ex gratia* payments to which clause 4 applies | Exempt assets of the person or the person’s spouse or partner |  |
-| 6 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which clause 6 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 7 | Viet Nam veterans *ex gratia* payments to which clause 8 applies | Exempt assets of the person or the person’s spouse or partner |  |
-| 8 | Lake Alice compensation or *ex gratia* payments to which clause 9 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 9 | Superannuation scheme items to which clause 11 applies | Exempt assets of the person or the person’s spouse or partner |  |
-| 10 | Viet Nam Veterans and Their Families Trust payments and income to which clause 13 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 11 | *Ex gratia* and compensation payments made by the Crown and to which clause 15 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 12 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which clause 17 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 4 | Any interest in 1 car or similar vehicle that is for the personal use of the person’s dependent child and that is any interest to which [clause 3](#LMS95929) applies | Exempt assets of the person or the person’s spouse or partner |  |
+| 5 | Second World War compensation or *ex gratia* payments to which [clause 4](#LMS95931) applies | Exempt assets of the person or the person’s spouse or partner |  |
+| 6 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which [clause 6](#LMS95938) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 7 | Viet Nam veterans *ex gratia* payments to which [clause 8](#LMS95943) applies | Exempt assets of the person or the person’s spouse or partner |  |
+| 8 | Lake Alice compensation or *ex gratia* payments to which [clause 9](#LMS95945) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 9 | Superannuation scheme items to which [clause 11](#LMS95967) applies | Exempt assets of the person or the person’s spouse or partner |  |
+| 10 | Viet Nam Veterans and Their Families Trust payments and income to which [clause 13](#LMS95976) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 11 | *Ex gratia* and compensation payments made by the Crown and to which [clause 15](#LMS95987) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 12 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 17](#LMS95991) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 13 | Canterbury earthquake payment to which clause 19(1), (3), or (5) applies | Exempt assets of the person or the person’s spouse or partner | Until the specified time (as defined in clause 20) |
-| 14 | Payments under the Sleepover Wages (Settlement) Act 2011, and income, to which clause 22 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 15 | Victims of crime payments and income to which clause 24 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 16 | An accommodation supplement arrears lump sum payment to which clause 26 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 17 | A lump sum payment of arrears of temporary additional support (as defined in clause 27) to which clause 28 applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 18 | Direct disability support payments to which clause 30 applies | Exempt assets of A (*see* clause 29) |  |
+| 14 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md), and income, to which [clause 22](#LMS96012) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 15 | Victims of crime payments and income to which [clause 24](#LMS96021) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 16 | An accommodation supplement arrears lump sum payment to which [clause 26](#LMS96028) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 17 | A lump sum payment of arrears of temporary additional support (as defined in [clause 27](#LMS96040)) to which [clause 28](#LMS96041) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 18 | Direct disability support payments to which [clause 30](#LMS96046) applies | Exempt assets of A (*see* [clause 29](#LMS96045)) |  |
+| 19 | Housing New Zealand Corporation lump sum payment to which [clause 31](#LMS147001) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 
 SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1: amended, on 30 November 2018, by [regulation 4(1)](238-residential-care-and-disability-support-services-exempt-assets-amendment.md#LMS129491) of the Residential Care and Disability Support Services (Exempt Assets) Amendment Regulations 2018 (LI 2018/238).
+
+</details>
 
 <a id="LMS95928"></a>
 
@@ -992,18 +1007,45 @@ In this Part, unless the context otherwise requires, **direct disability support
 
 This clause applies to a direct disability support payment made on or after 1 October 2018.
 
+<a id="LMS147000"></a>
+
+## Part 18 Housing New Zealand Corporation payments for alleged methamphetamine contamination
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 18: inserted, on 30 November 2018, by [regulation 4(2)](238-residential-care-and-disability-support-services-exempt-assets-amendment.md#LMS129491) of the Residential Care and Disability Support Services (Exempt Assets) Amendment Regulations 2018 (LI 2018/238).
+
+</details>
+
+<a id="LMS147001"></a>
+
+#### 31 Payments and interest
+
+This clause applies to—
+
+- (a) any lump sum payment made to a person on or after 30 November 2018 by Housing New Zealand Corporation to reimburse the costs arising from the termination of a person’s tenancy with the Corporation due to alleged methamphetamine contamination of the property to which the tenancy relates; and
+- (b) any interest derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS96049"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 26 November 2018, are made under the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457). They re-enact the [Social Security (Long-term Residential Care) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) made under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 October 2018.
 
-These regulations are administered by the Ministry of Social Development and the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Residential Care and Disability Support Services Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Residential Care and Disability Support Services (Exempt Assets) Amendment Regulations 2018](238-residential-care-and-disability-support-services-exempt-assets-amendment.md#LMS129483) (LI 2018/238)
