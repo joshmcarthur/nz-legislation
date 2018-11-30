@@ -10,7 +10,9 @@ gazetted: "2018-09-27"
 
 # Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2018-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 November 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 24th day of September 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development.
 
 These regulations are made under [section 114](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090043) of the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) on the advice and with the consent of the Executive Council.
 
@@ -44,7 +52,7 @@ These regulations come into force on 1 October 2018.
 
 **Act** means the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427)
 
-**cash assets** has the same meaning as in [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**cash assets** has the same meaning as in [section 68(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783259) of the Social Security Act 2018
 
 **Crown** means all or any of the following:
 
@@ -56,19 +64,27 @@ These regulations come into force on 1 October 2018.
 **dependent child**,—
 
 - (a) in regulation 9, has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
-- (b) in any other provision of these regulations, has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+- (b) in any other provision of these regulations, has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **DHB** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-**income-tested benefit** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+**income-tested benefit** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **predecessor in title**, in relation to a DHB, has the same meaning as in [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
 **section** means a section of the Act.
 
 (2) A term or expression defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **cash assets**: amended, on 30 November 2018, by [regulation 4(1)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 3(1) **dependent child** paragraph (b): amended, on 30 November 2018, by [regulation 4(2)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 3(1) **income-tested benefit**: amended, on 30 November 2018, by [regulation 4(3)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+
+</details>
 
 <a id="LMS84470"></a>
 
@@ -159,15 +175,24 @@ For the purpose of [section 110(1)(a)](../../../act/public/1992/76-housing-restr
 For the purpose of [section 110(1)(b)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090033), a person’s weekly income does not include—
 
 - (a) an amount or a payment—
-  - (i) received as a benefit, an allowance, or other payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) not referred to in [regulation 13(a)](#LMS84482); or
+  - (i) received as a benefit, an allowance, or other payment under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) not referred to in [regulation 13(a)](#LMS84482); or
   - (ii) received as a parental tax credit, child tax credit, in-work tax credit, or Best Start tax credit under [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
-  - (iii) of a kind stated in any of subparagraphs (ii) to (xv) of paragraph (f) of the definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (iii) of a kind stated in any of [clause 8(b) to (j) and (m) to (p)](../../../act/public/2018/32-social-security-act-2018.md#DLM6784823) of Schedule 3 of the Social Security Act 2018; or
+  - (iv) of a kind stated in [clause 4](202-social-security-regulations-2018.md#LMS97001) of Schedule 8 of the Social Security Regulations 2018; or
 - (b) for a person with a disability (**A**),—
   - (i) the value of any regular disability support services supplied to A:
   - (ii) any direct payment of disability support made by or on behalf of the Crown to A, or a person on A’s behalf, for the purposes of purchasing or obtaining disability support services for A; or
 - (c) the value of any regular disability support services supplied to any dependent child of the person who—
   - (i) is residing in the social housing concerned; and
   - (ii) is a person with a disability.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(a)(i): amended, on 30 November 2018, by [regulation 5(1)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130124) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 14(a)(iii): amended, on 30 November 2018, by [regulation 5(2)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130124) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 14(a)(iv): inserted, on 30 November 2018, by [regulation 5(3)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130124) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+
+</details>
 
 <a id="LMS84486"></a>
 
@@ -202,18 +227,24 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS84492"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 October 2018, are made under the [Housing Restructuring and Tenancy Matters Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) (the **Act**) and prescribe elements of the calculation mechanism for the purposes of calculating a person’s income-related rent under the Act.
-
-These regulations re-enact, with some modification, the prescribed elements of the calculation mechanism currently set out in [Schedule 2](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM270302) of the Act (as contemplated by the definition of calculation mechanism in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Act). *[Regulation 14(b)(ii)](#LMS84484)* is new, and provides that a person’s weekly income, for the purposes of determining a person’s assessable income, does not include any direct payment of disability support made by or on behalf of the Crown to the person, or on that person’s behalf, for the purposes of purchasing or obtaining disability support services for the person.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2018.
 
-These regulations are administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130113) (LI 2018/237)
