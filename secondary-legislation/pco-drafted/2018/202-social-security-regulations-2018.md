@@ -10,7 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2018-10-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 November 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 15th day of October 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development.
 
 These regulations are made under [sections 418 to 451](../../../act/public/2018/32-social-security-act-2018.md#DLM6783988) of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102)—
 
@@ -6065,6 +6073,13 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 14 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) to which [clause 35](#LMS97149) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 15 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 16 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not cash assets of A (*see* [clause 40](#LMS97164)) |  |
+| 17 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 1 item 17: inserted, on 30 November 2018, by [regulation 4(1)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+
+</details>
 
 <a id="LMS96996"></a>
 
@@ -6095,6 +6110,13 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 15 | Victims of crime payments and income to which [clause 29](#LMS97128) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 16 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 17 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not cash assets of A (*see* [clause 40](#LMS97164)) |  |
+| 18 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 2 item 18: inserted, on 30 November 2018, by [regulation 4(2)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+
+</details>
 
 <a id="LMS96999"></a>
 
@@ -6112,6 +6134,13 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 2 | Canterbury earthquake payment to which [clause 8(1)](#LMS97030) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 4 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 5 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 3 item 5: inserted, on 30 November 2018, by [regulation 4(3)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+
+</details>
 
 <a id="LMS97002"></a>
 
@@ -6147,6 +6176,13 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 20 | Income derived from personal effort by a severely disabled person (A) to which clause 44 applies | Not income of A to the extent disregarded by MSD under [clause 44](#LMS97178) |  |
 | 21 | Redundancy and retirement payments received by a person (A) to which [clause 45](#LMS97182) applies | Not income of A |  |
 | 22 | Income derived by a person (A) from letting or sale of home to which [clause 47](#LMS97185) applies | Not income of A to the extent set off by MSD under [clause 47](#LMS97185) |  |
+| 23 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 4 item 23: inserted, on 30 November 2018, by [regulation 4(4)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+
+</details>
 
 <a id="LMS97016"></a>
 
@@ -6860,21 +6896,45 @@ In this Part, **redundancy payment** and **retirement payment** have the same me
 - (c) any interest payable by A on money advanced to A for the purchase of another home:
 - (d) any money payable by A in respect of A’s board, lodging, or maintenance, whether in a private home or in any public or private institution.
 
+<a id="LMS146835"></a>
+
+## Part 28 Housing New Zealand Corporation payments for alleged methamphetamine contamination
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 28: inserted, on 30 November 2018, by [regulation 4(5)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+
+</details>
+
+<a id="LMS146836"></a>
+
+#### 48 Payments and interest
+
+This clause applies to—
+
+- (a) any lump sum payment made to a person on or after 30 November 2018 by Housing New Zealand Corporation to reimburse the costs arising from the termination of a person’s tenancy with the Corporation due to alleged methamphetamine contamination of the property to which the tenancy relates; and
+- (b) any interest derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS97188"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations come into force on 26 November 2018 (except [regulations 77](#LMS96450), [78](#LMS96451), and [147(d)](#LMS96640)). They are made under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) and re-enact—
-
-- 24 former sets of regulations that were made under the former [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (and that are revoked by *[regulation 295](#LMS96968)*):
-- provisions of that former Act that are to continue as regulations made under (*see* the identified changes related to regulations in [Schedule 11](../../../act/public/2018/32-social-security-act-2018.md#DLM6785169) of) the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102).
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 October 2018.
 
-These regulations are administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Security Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130082) (LI 2018/236)
