@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 3 December 2018
 
 **Assent:** 4 December 2006
 
@@ -109,13 +109,23 @@ This Act binds the Crown.
   - (iii) a photograph, film, or negative; and
 - (b) information electronically recorded or stored, and information derived from that information
 
-**domestic violence** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
-
 **enforcement agency** means the New Zealand Police or any body or organisation that has a statutory responsibility for the enforcement of an enactment
 
 **expert** means a person who has specialised knowledge or skill based on training, study, or experience
 
 **expert evidence** means the evidence of an expert based on the specialised knowledge or skill of that expert and includes evidence given in the form of an opinion
+
+**family violence** has the same meaning as in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
+
+**family violence case**—
+
+- (a) means a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for, a family violence offence; but
+- (b) does not include a sexual case
+
+**family violence offence** means an offence—
+
+- (a) against any enactment (including the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300)); and
+- (b) involving family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of that Act)
 
 **foreign country** means a country other than New Zealand
 
@@ -164,6 +174,8 @@ This Act binds the Crown.
 **opinion rule** means the rule described in [section 23](#DLM393598)
 
 **party** means a party to a proceeding
+
+**Police employee** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **previous consistent statements rule** means the rule described in [section 35](#DLM393619)
 
@@ -220,14 +232,28 @@ This Act binds the Crown.
 
 (2) A hearing commences for the purposes of this Act when, at the substantive hearing of the issues that are the subject of proceedings, the party having the right to begin commences to state that party’s case or, having waived the right to make an opening address, calls that party’s first witness.
 
+(3) A reference in subsection (1) to the whole or a provision of the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) is, until 1 July 2019, a reference to the whole or the corresponding provision of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+
+2019-07-01
+
+[Evidence Act 2006](#DLM393462)
+
+This amends note was missed in the amending Act section 55(4). I am including here seeing I am doing the Q/A for this (Doreen 7/12/18).
+
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **child witness**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **District Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4(1) **domestic violence**: repealed, on 3 December 2018, by [section 55(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4(1) **family violence**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4(1) **family violence case**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4(1) **family violence offence**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4(1) **lawyer**: amended, on 8 January 2017, by [section 4(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 4(1) **Police employee**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4(1) **veracity**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **violent case**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 4(3): inserted, on 3 December 2018, by [section 55(3)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -1993,9 +2019,9 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 #### 95 Restrictions on cross-examination by parties in person
 
-(1) A defendant in a sexual case, or a defendant in or a party to criminal or civil proceedings concerning domestic violence or harassment, is not entitled to personally cross-examine—
+(1) A defendant in a sexual case, or a defendant in or a party to criminal or civil proceedings concerning family violence or harassment, is not entitled to personally cross-examine—
 
-- (a) a complainant, or a party who has made allegations of domestic violence or harassment:
+- (a) a complainant, or a party who has made allegations of family violence or harassment:
 - (b) a child (other than a complainant) who is a witness, unless the Judge gives permission.
 
 (2) In a civil or criminal proceeding, a Judge may, on the application of a witness, or a party calling a witness, or on the Judge’s own initiative, order that a party to the proceeding must not personally cross-examine the witness.
@@ -2031,6 +2057,8 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 <details><summary>Amendment history</summary>
 
 - Section 95(1): replaced, on 8 January 2017, by [section 26](../2016/44-evidence-amendment-act-2016.md#DLM6488750) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 95(1): amended, on 3 December 2018, by [section 56](../2018/47-family-violence-amendments-act-2018.md#LMS113558) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 95(1)(a): amended, on 3 December 2018, by [section 56](../2018/47-family-violence-amendments-act-2018.md#LMS113558) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 95(7): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
@@ -2135,12 +2163,14 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 [Sections 103 to 106](#DLM393936) (which provide for alternative ways of giving evidence) are subject to the following provisions (which deal with specific situations):
 
+- (aa) [section 106A](#LMS140046) (which relates to family violence complainants):
 - (a) [sections 107 to 107B](#DLM393941) (which relate to child witnesses in criminal proceedings):
 - (b) [sections 108](#DLM393943) and [109](#DLM393945) (which relate to undercover Police officers):
 - (c) [sections 110 to 119](#DLM393947) (which relate to anonymous witnesses).
 
 <details><summary>Amendment history</summary>
 
+- Section 102(aa): inserted, on 3 December 2018, by [section 57](../2018/47-family-violence-amendments-act-2018.md#LMS113559) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 102(a): replaced, on 8 January 2017, by [section 27](../2016/44-evidence-amendment-act-2016.md#DLM6488751) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
@@ -2193,11 +2223,11 @@ Nothing in the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote
   - (ii) in a criminal proceeding, the need to promote the recovery of a complainant from the alleged offence; and
 - (c) any other factor that is relevant to the just determination of the proceeding.
 
-(5) This section is subject to [sections 107 to 107B](#DLM393941), which apply to child witnesses in criminal proceedings.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 103(5): inserted, on 8 January 2017, by [section 28](../2016/44-evidence-amendment-act-2016.md#DLM6488752) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 103(5): repealed, on 3 December 2018, by [section 58](../2018/47-family-violence-amendments-act-2018.md#LMS113560) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -2263,6 +2293,8 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (9) To avoid doubt, subsections (3) to (4C) do not apply to any lawyer representing the Crown who may be given a copy of a video record (which may or may not be offered as an alternative way of giving evidence) at any time for the purpose of providing legal advice to the Police before a charging document is filed and for conducting the prosecution once proceedings have commenced.
 
+(10) In this section, a reference to a person being given a video record includes a reference to the person being given access to the video record, for example, being given access to an electronic copy of the video record through an Internet site.
+
 <details><summary>Amendment history</summary>
 
 - Section 106(1): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
@@ -2274,6 +2306,66 @@ If an application for directions is made under [section 103](#DLM393936), before
 - Section 106(4C): inserted, on 8 January 2017, by [section 29(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 106(6): amended, on 8 January 2017, by [section 29(5)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 106(9): inserted, on 8 January 2017, by [section 29(6)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(10): inserted, on 3 December 2018, by [section 59](../2018/47-family-violence-amendments-act-2018.md#LMS113561) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+### Giving of evidence by family violence complainants
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 3 December 2018, by [section 60](../2018/47-family-violence-amendments-act-2018.md#LMS113566) of the Family Violence (Amendments) Act 2018 (2018 No 48).
+
+</details>
+
+<a id="LMS140046"></a>
+
+#### 106A Giving of evidence by family violence complainants
+
+(1) This section applies to a complainant who is not a child and who is to give or is giving evidence in a family violence case (a **family violence complainant**).
+
+(2) A family violence complainant is entitled to give his or her evidence in chief by a video record made before the hearing.
+
+(3) The video record must be one recorded—
+
+- (a) by a Police employee; and
+- (b) no later than 2 weeks after the incident in which it is alleged a family violence offence occurred.
+
+(4) If a video record is to be or has been used as the complainant’s evidence in chief, a Judge must give a direction under [section 103](#DLM393936) about how the complainant will give the other parts of his or her evidence, including any further evidence in chief.
+
+(5) To avoid doubt, [section 106](#DLM393939) applies to a video record offered as the complainant’s evidence in chief under this section.
+
+(6) If the prosecution intends to use a video record as a complainant’s evidence in chief, the prosecution must provide the defendant and the court with a written notice stating that intention to do so.
+
+(7) Unless a Judge permits otherwise, the notice must be given no later than when a case management memorandum (for a Judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: inserted, on 3 December 2018, by [section 60](../2018/47-family-violence-amendments-act-2018.md#LMS113566) of the Family Violence (Amendments) Act 2018 (2018 No 48).
+
+</details>
+
+<a id="LMS140047"></a>
+
+#### 106B Application by defendant for family violence complainant to give evidence in ordinary way or different alternative way
+
+(1) Despite [section 106A](#LMS140046), a defendant may apply to a Judge for a direction that a family violence complainant give evidence or any part of his or her evidence in the ordinary way under [section 83](#DLM393914) or in a different alternative way under [section 105](#DLM393938).
+
+(2) Unless a Judge permits otherwise, the application must be made no later than when a case management memorandum (for a Judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(3) Before giving a direction under this section, the Judge—
+
+- (a) must give each party an opportunity to be heard in chambers; and
+- (b) may call for and receive a report, from any person considered by the Judge to be qualified to advise, on the effect on the complainant of giving evidence in the ordinary way or any alternative way.
+
+(4) When considering whether to give a direction under this section, the Judge must have regard to—
+
+- (a) whether the interests of justice require a departure from the usual procedure under [section 106A](#LMS140046) in the particular case; and
+- (b) the matters in [section 103(3) and (4)](#DLM393936).
+
+<details><summary>Amendment history</summary>
+
+- Section 106B: inserted, on 3 December 2018, by [section 60](../2018/47-family-violence-amendments-act-2018.md#LMS113566) of the Family Violence (Amendments) Act 2018 (2018 No 48).
 
 </details>
 
@@ -4591,7 +4683,7 @@ The enactments specified in [Schedule 2](#DLM394558) are amended in the manner s
 
 #### Juries Act 1981 (1981 No 23)
 
-[Section 28](../1981/23-juries-act-1981.md#DLM44817).
+[Section 28](../1981/23-juries-act-1981.md#DLM44833).
 
 <a id="DLM1453303"></a>
 
@@ -4982,6 +5074,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [Part 5](../2018/47-family-violence-amendments-act-2018.md#LMS113567)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
