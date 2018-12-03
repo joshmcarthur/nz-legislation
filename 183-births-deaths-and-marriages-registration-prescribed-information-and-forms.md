@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2018-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 November 2018
+**Version as at:** 3 December 2018
 
 **Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
@@ -378,7 +378,7 @@ There is hereby prescribed to be contained in a marriage certificate—
   - (vii) place of birth:
   - (viii) usual residential address (in full):
   - (ix) any new names or change of name included (under [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act or any corresponding provision of a former Act) in the information relating to the person's birth recorded under the Act or any former Act:
-  - (x) details (relating to any dissolution of marriage or conviction for bigamy) recorded under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act or any corresponding provision of a former Act:
+  - (x) details (relating to any dissolution of marriage or conviction for bigamy or coerced marriage) recorded under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act or any corresponding provision of a former Act:
   - (xi) in relation to a couple who have changed the form of their relationship from marriage to civil union, the fact of that change being effected and the date and place of the civil union:
 - (b) in relation to the parents of the parties (whether bride, bridegroom, or partner), full name; and surname or family name at birth (if not the current surname or family name):
 - (ba) in relation to a marriage in respect of which the sex of the parties to the marriage was recorded, the sex of each party:
@@ -391,6 +391,7 @@ There is hereby prescribed to be contained in a marriage certificate—
 - Regulation 8(a): amended, on 26 April 2005, by [regulation 7(1)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82) .
 - Regulation 8(a)(v): substituted, on 26 April 2005, by [regulation 7(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 8(a)(vi): substituted, on 26 April 2005, by [regulation 7(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 8(a)(x): amended, on 3 December 2018, by [section 36](../../../act/public/2018/47-family-violence-amendments-act-2018.md#LMS113504) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Regulation 8(a)(xi): added, on 26 April 2005, by[regulation 7(3)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 8(b): amended, on 16 August 2013, by [regulation 6(2)](../2013/292-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM5315010) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2013 (SR 2013/292).
 - Regulation 8(b): amended, on 26 April 2005, by [regulation 7(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
@@ -415,7 +416,7 @@ The following information is prescribed to be contained in a civil union certifi
   - (viii) place of birth:
   - (ix) usual residential address (in full):
   - (x) new names or changes of name included (under [section 62G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act) in the information relating to the person's birth recorded under the Act:
-  - (xi) details (relating to any dissolution of civil union or conviction for bigamy) recorded under [section 62E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [section 62F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
+  - (xi) details (relating to any dissolution of civil union or conviction for bigamy or coerced civil union) recorded under [section 62E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [section 62F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
   - (xii) in relation to a couple who have changed the form of their relationship from civil union to marriage, the fact of that change being effected and the date and place of the marriage:
 - (b) in relation to the parents of the parties, full name, and surname or family name at birth (if different from current surname or family name):
 - (c) date of civil union:
@@ -424,6 +425,7 @@ The following information is prescribed to be contained in a civil union certifi
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 26 April 2005, by [regulation 8](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322449) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 8A(a)(xi): amended, on 3 December 2018, by [section 37](../../../act/public/2018/47-family-violence-amendments-act-2018.md#LMS113505) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -510,6 +512,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [sections 36](../../../act/public/2018/47-family-violence-amendments-act-2018.md#LMS113504), [37](../../../act/public/2018/47-family-violence-amendments-act-2018.md#LMS113505)
 
 [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2018](../2018/182-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS86765) (LI 2018/182)
 
