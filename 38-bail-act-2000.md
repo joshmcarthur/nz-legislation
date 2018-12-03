@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 3 December 2018
 
 **Assent:** 10 October 2000
 
@@ -83,6 +83,13 @@ In this Act, unless the context otherwise requires,—
 
 **electronic monitoring condition** or **EM condition** means a condition of bail imposed under [section 30B](#DLM5598937)
 
+**family relationship** has the same meaning as in [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018
+
+**family violence offence** means an offence—
+
+- (a) against any enactment (including the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300)); and
+- (b) involving family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of that Act)
+
 **judicial officer** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011
 
 **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
@@ -101,6 +108,8 @@ In this Act, unless the context otherwise requires,—
 
 **Police employee** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
+**protected person**, in relation to a protection order, has the same meaning as in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018
+
 **psychoactive substance** has the same meaning as in [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **Registrar** means any Registrar of the High Court or of the District Court, as the case may require; and includes a Deputy Registrar.
@@ -114,7 +123,7 @@ In this Act, unless the context otherwise requires,—
 
 **testing** of a person for a controlled drug, a psychoactive substance, or alcohol includes, without limitation, the person’s permitting the collection for analysis of a bodily sample
 
-**using**, in relation to a controlled drug and a person, excludes the person using the controlled drug as a prescription medication in accordance with [section 8(2)(c)](../1975/116-misuse-of-drugs-act-1975.md#DLM436242) or (d) of the Misuse of Drugs Act 1975
+**using**, in relation to a controlled drug and a person, excludes the person using the controlled drug as a prescription medication in accordance with [section 8(2)(c) or (d)](../1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Misuse of Drugs Act 1975
 
 **working day** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011.
 
@@ -133,6 +142,8 @@ In this Act, unless the context otherwise requires,—
 - Section 3 **electronic monitoring address** or **EM address**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **electronic monitoring assessor** or **EM assessor**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **electronic monitoring condition** or **EM condition**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 **family relationship**: inserted, on 3 December 2018, by [section 4](../2018/47-family-violence-amendments-act-2018.md#LMS113447) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 3 **family violence offence**: inserted, on 3 December 2018, by [section 4](../2018/47-family-violence-amendments-act-2018.md#LMS113447) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 3 **judicial officer**: inserted, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **medical officer**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
@@ -141,6 +152,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 **offence**: repealed, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 **Police bail**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **Police employee**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 **protected person**: inserted, on 3 December 2018, by [section 4](../2018/47-family-violence-amendments-act-2018.md#LMS113447) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 3 **psychoactive substance**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3 **relevant occupant**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
@@ -148,6 +160,24 @@ In this Act, unless the context otherwise requires,—
 - Section 3 **testing**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **using**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **working day**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+
+</details>
+
+<a id="LMS139749"></a>
+
+#### 3AA References to Family Violence Act 2018
+
+A reference in this Act to the whole or a provision of the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) is, until 1 July 2019, a reference to the whole or the corresponding provision of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+
+2019-07-01
+
+[Bail Act 2000](#DLM68379)
+
+Family Violence (Amendments) Act 2018 section 5(2), repeals this section on 1 July 2019. (Doreen 7/12/18).
+
+<details><summary>Amendment history</summary>
+
+- Section 3AA: inserted, on 3 December 2018, by [section 5(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113449) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -191,7 +221,10 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 
 (1) A defendant is bailable as of right who is charged with an offence that is not punishable by imprisonment.
 
-(2) A defendant is bailable as of right who is charged with an offence for which the maximum punishment is less than 3 years' imprisonment, unless the offence is one against [section 194](../1961/43-crimes-act-1961.md#DLM329383) of the Crimes Act 1961 (which relates to assault on a child, or by a male on a female) or against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (which relate to contravention of a protection order).
+(2) A defendant is bailable as of right who is charged with an offence for which the maximum punishment is less than 3 years’ imprisonment, unless the offence is one against—
+
+- (a) [section 194](../1961/43-crimes-act-1961.md#DLM329383) of the Crimes Act 1961 (which relates to assault on a child, or by a male on a female); or
+- (b) [section 194A](../1961/43-crimes-act-1961.md#LMS139002) of the Crimes Act 1961 (which relates to assault on a person with whom the defendant is, or has been, in a family relationship).
 
 (3) *\[Repealed\]*
 
@@ -203,7 +236,7 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 
 <details><summary>Amendment history</summary>
 
-- Section 7(2): amended, on 28 October 2009, by [section 4](../2009/45-bail-amendment-act-2009.md#DLM2473207) of the Bail Amendment Act 2009 (2009 No 45).
+- Section 7(2): replaced, on 3 December 2018, by [section 6](../2018/47-family-violence-amendments-act-2018.md#LMS113450) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 7(3): repealed, on 4 September 2013, by [section 5](../2013/66-bail-amendment-act-2013.md#DLM4454138) of the Bail Amendment Act 2013 (2013 No 66).
 
 </details>
@@ -233,22 +266,34 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 
 (3) *\[Repealed\]*
 
+(3A) In deciding, in relation to a defendant charged with a family violence offence, whether or not to grant bail to the defendant or to allow the defendant to go at large, the court’s primary consideration is the need to protect—
+
+- (a) the victim of the alleged offence; and
+- (b) any particular person or people in a family relationship with the victim.
+
+(3B) Subsection (3A) is subject to subsection (3C).
+
+(3C) In deciding, in relation to a defendant charged with an offence against [section 112](../2018/46-family-violence-act-2018.md#LMS113176) of the Family Violence Act 2018, whether or not to grant bail to the defendant or allow the defendant to go at large, the court’s paramount consideration is the need to protect every person who, in relation to the protection order, is a protected person.
+
 (4) When considering an application for bail, the court must take into account any views of a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims' Rights Act 2002, or of a parent or legal guardian of a victim of that kind, conveyed in accordance with [section 30](../2002/39-victims-rights-act-2002.md#DLM157895) of that Act.
 
 (4A) When considering an application for bail, the court must not take into account the fact that the defendant has provided, or may provide, information relating to the investigation or prosecution of any offence, including any offence committed or alleged to have been committed by the defendant.
 
 (4B) However, despite subsection (4A), the court may take into account the cooperation by the defendant with authorities in the investigation or prosecution of any offence if that cooperation is relevant to the court's assessment of the risk that the defendant will fail to appear in court, interfere with witnesses or evidence, or offend while on bail.
 
-(5) In deciding, in relation to a defendant charged with an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, whether or not to grant bail to the defendant or allow the defendant to go at large, the court's paramount consideration is the need to protect the victim of the alleged offence.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 October 2007, by [section 4](../2007/26-bail-amendment-act-2007.md#DLM410221) of the Bail Amendment Act 2007 (2007 No 26).
 - Section 8(1)(a): amended, on 17 December 2008, by [section 4(1)](../2008/107-bail-amendment-act-2008.md#DLM1764008) of the Bail Amendment Act 2008 (2008 No 107).
 - Section 8(3): repealed, on 17 December 2008, by [section 4(2)](../2008/107-bail-amendment-act-2008.md#DLM1764008) of the Bail Amendment Act 2008 (2008 No 107).
+- Section 8(3A): inserted, on 3 December 2018, by [section 7(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113451) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 8(3B): inserted, on 3 December 2018, by [section 7(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113451) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 8(3C): inserted, on 3 December 2018, by [section 7(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113451) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 8(4A): inserted, on 4 September 2013, by [section 6](../2013/66-bail-amendment-act-2013.md#DLM4454139) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 8(4B): inserted, on 4 September 2013, by [section 6](../2013/66-bail-amendment-act-2013.md#DLM4454139) of the Bail Amendment Act 2013 (2013 No 66).
-- Section 8(5): amended, on 28 October 2009, by [section 5](../2009/45-bail-amendment-act-2009.md#DLM2473208) of the Bail Amendment Act 2009 (2009 No 45).
+- Section 8(5): repealed, on 3 December 2018, by [section 7(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113451) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -610,13 +655,23 @@ A court may, having regard to the interests of the defendant or any other person
 
 (2) Subsection (1) does not apply in any case to which any of [section 9](#DLM68906), [9A](#DLM5595084), [10](#DLM68907), [12](#DLM68911), [16](#DLM68923), or [17A](#DLM5598942) applies.
 
-(3) In determining whether it is prudent to grant Police bail to a defendant charged with an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, the Police employee must make the need to protect the victim of the alleged offence the paramount consideration.
+(2A) In determining whether it is prudent to grant Police bail to a defendant charged with a family violence offence, the Police employee must make the primary consideration the need to protect—
+
+- (a) the victim of the alleged offence; and
+- (b) any particular person or people in a family relationship with the victim.
+
+(2B) Subsection (2A) is subject to subsection (3).
+
+(3) In determining whether it is prudent to grant Police bail to a defendant charged with an offence against [section 112](../2018/46-family-violence-act-2018.md#LMS113176) of the Family Violence Act 2018, the Police employee must make the paramount consideration the need to protect every person who, in relation to the protection order, is a protected person.
 
 (4) Despite [section 7](#DLM68903), no person is entitled to be granted Police bail under this section as of right.
 
 <details><summary>Amendment history</summary>
 
 - Section 21: replaced, on 4 September 2013, by [section 13](../2013/66-bail-amendment-act-2013.md#DLM4454151) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 21(2A): inserted, on 3 December 2018, by [section 8](../2018/47-family-violence-amendments-act-2018.md#LMS113452) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 21(2B): inserted, on 3 December 2018, by [section 8](../2018/47-family-violence-amendments-act-2018.md#LMS113452) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 21(3): replaced, on 3 December 2018, by [section 8](../2018/47-family-violence-amendments-act-2018.md#LMS113452) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -670,24 +725,16 @@ A court may, having regard to the interests of the defendant or any other person
 
 <a id="DLM68933"></a>
 
-#### 22 Conditions of Police bail granted to defendant charged with domestic violence offence
+#### 22 Conditions of Police bail granted to defendant charged with family violence offence
 
-(1) In addition to the condition or conditions imposed under [section 21B](#DLM5595302), a Police employee who grants Police bail to a defendant charged with a domestic violence offence may impose as a condition of the bail any condition that he or she considers reasonably necessary to protect—
+A Police employee who grants Police bail to a defendant charged with a family violence offence may impose as a condition of the bail (in addition to the condition or conditions imposed under [section 21B](#DLM5595302)) any condition that the employee considers reasonably necessary to protect—
 
 - (a) the victim of the alleged offence; and
-- (b) any particular person residing with the victim.
-
-(2) In this section,—
-
-**domestic relationship** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
-
-**domestic violence offence** means an offence against any enactment if the offence involves the use of violence against a person with whom the offender is, or has been, in a domestic relationship
-
-**violence** has the same meaning as in [section 3(2), (4), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+- (b) any particular person residing, or in a family relationship, with the victim.
 
 <details><summary>Amendment history</summary>
 
-- Section 22: replaced, on 4 September 2013, by [section 13](../2013/66-bail-amendment-act-2013.md#DLM4454151) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 22: replaced, on 3 December 2018, by [section 9](../2018/47-family-violence-amendments-act-2018.md#LMS113454) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -695,20 +742,22 @@ A court may, having regard to the interests of the defendant or any other person
 
 #### 23 Bail and breach of protection order
 
-(1) If a person is arrested under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 and charged with an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act, the person must not be released on bail by a Police employee under [section 21](#DLM68931) during the 24 hours immediately following the arrest.
+(1) If a person is arrested under [section 113](../2018/46-family-violence-act-2018.md#LMS113177) of the Family Violence Act 2018 and charged with an offence against [section 112](../2018/46-family-violence-act-2018.md#LMS113176) of that Act, the person must not be released on bail by a Police employee under [section 21](#DLM68931) during the 24 hours immediately following the arrest.
 
 (2) Nothing in subsection (1) limits or affects the obligation of the Police to bring a person who is charged with an offence before a court as soon as possible.
 
 (3) If a person to whom subsection (1) applies is not brought before a court during the 24 hours immediately following the arrest, the person may, at the expiry of that period, be released on bail by a Police employee under [section 21](#DLM68931).
 
-(4) If a person to whom subsection (1) applies has also been charged with 1 or more other offences arising out of the same incident, the person must not be released on bail by a Police employee under [section 21](#DLM68931) in respect of any of those offences during the 24 hours immediately following the arrest for an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+(4) If a person to whom subsection (1) applies has also been charged with 1 or more other offences arising out of the same incident, the person must not be released on bail by a Police employee under [section 21](#DLM68931) in respect of any of those offences during the 24 hours immediately following the arrest for an offence against [section 112](../2018/46-family-violence-act-2018.md#LMS113176) of the Family Violence Act 2018.
 
 1995 No 86 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): amended, on 3 December 2018, by [section 10(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113455) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 23(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 23(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 23(4): amended, on 3 December 2018, by [section 10(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113455) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 23(4): amended, on 28 October 2009, by [section 7](../2009/45-bail-amendment-act-2009.md#DLM2473216) of the Bail Amendment Act 2009 (2009 No 45).
 - Section 23(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
@@ -887,6 +936,21 @@ If the defendant is granted bail under [section 27](#DLM68940) but the defendant
 <details><summary>Amendment history</summary>
 
 - Section 30AA: inserted, on 15 May 2017, by [section 8](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017032) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="LMS139788"></a>
+
+#### 30AAA Conditions of bail granted to defendant charged with family violence offence
+
+A judicial officer or Registrar who grants bail to a defendant charged with a family violence offence may impose as a condition of the bail (in addition to the condition or conditions imposed under [section 30](#DLM68944)) any condition that the judicial officer or Registrar considers reasonably necessary to protect—
+
+- (a) the victim of the alleged offence; and
+- (b) any particular person residing, or in a family relationship, with the victim.
+
+<details><summary>Amendment history</summary>
+
+- Section 30AAA: inserted, on 3 December 2018, by [section 11](../2018/47-family-violence-amendments-act-2018.md#LMS113457) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -1420,7 +1484,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 #### 31 Release of defendant granted bail
 
-(1) If a defendant is granted bail, the Registrar must prepare a notice of bail or a bail bond (whichever is applicable) setting out the conditions of bail imposed by or under [section 30](#DLM68944).
+(1) If a defendant is granted bail, the Registrar must prepare a notice of bail or a bail bond (whichever is applicable) setting out the conditions of bail imposed by or under [section 30](#DLM68944) or [30AAA](#LMS139788).
 
 (1A) If electronic monitoring is a condition of bail, the notice of bail must—
 
@@ -1445,6 +1509,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 <details><summary>Amendment history</summary>
 
 - Section 31: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 31(1): amended, on 3 December 2018, by [section 12](../2018/47-family-violence-amendments-act-2018.md#LMS113458) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 31(1A): inserted, on 4 September 2013, by [section 20(1)](../2013/66-bail-amendment-act-2013.md#DLM4454189) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 31(2)(c): amended, on 4 September 2013, by [section 20(2)](../2013/66-bail-amendment-act-2013.md#DLM4454189) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 31(3)(a): amended, on 4 September 2013, by [section 20(3)](../2013/66-bail-amendment-act-2013.md#DLM4454189) of the Bail Amendment Act 2013 (2013 No 66).
@@ -2759,7 +2824,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Courts Matters Act 2018 (2018 No 50): [Part 4 subpart 1](../2018/50-courts-matters-act-2018.md#DLM7371790)
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 1](../2018/50-courts-matters-act-2018.md#DLM7371790)
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [Part 1](../2018/47-family-violence-amendments-act-2018.md#LMS113459)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
