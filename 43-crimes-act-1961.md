@@ -9,9 +9,9 @@ assent: "1961-10-31"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2018
+**Version as at:** 3 December 2018
 
 **Assent:** 1 November 1961
 
@@ -302,7 +302,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 
 #### 7A Extraterritorial jurisdiction in respect of certain offences with transnational aspects
 
-(1) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for any offence against this Act committed in the course of carrying out a terrorist act (as defined in [section 5(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002) or an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98C](#DLM328720), [section 98D](#DLM328722), any of [sections 100 to 104](#DLM328743), [section 105(2)](#DLM328753), [section 116](#DLM329005), [section 117](#DLM329007), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768)—
+(1) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for any offence against this Act committed in the course of carrying out a terrorist act (as defined in [section 5(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002) or an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 98C](#DLM328720), [section 98D](#DLM328722), any of [sections 100 to 104](#DLM328743), [section 105(2)](#DLM328753), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768)—
 
 - (a) if the person to be charged—
   - (i) is a New Zealand citizen; or
@@ -351,6 +351,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 7A(1): amended, on 3 December 2018, by [section 22](../2018/47-family-violence-amendments-act-2018.md#LMS113477) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(a)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(b)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7A(1): amended, on 17 November 2003, by [section 3(a)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219416) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
@@ -364,7 +365,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 
 #### 7B Attorney-General's consent required where jurisdiction claimed under section 7A
 
-(1) Proceedings for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 116](#DLM329005), [section 117](#DLM329007), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed by virtue of [section 7A](#DLM328025).
+(1) Proceedings for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 116](#DLM329005), [section 117](#DLM329007), [section 207A](#LMS139014), [section 243](#DLM330289), [section 298A](#DLM330766), or [section 298B](#DLM330768) cannot be brought in a New Zealand court against a person without the Attorney-General's consent, if jurisdiction over the person is claimed by virtue of [section 7A](#DLM328025).
 
 (2) A person over whom jurisdiction is claimed by virtue of [section 7A](#DLM328025) may be arrested for an offence against [section 98AA](#DLM328588), [section 98A](#DLM328596), [section 116](#DLM329005), [section 117](#DLM329007), or [section 243](#DLM330289), or a warrant for the person's arrest for the offence may be issued and executed, and the person may be remanded in custody or on bail, even though the Attorney-General's consent to the bringing of proceedings against the person has not been obtained.
 
@@ -373,6 +374,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 7B(1): amended, on 3 December 2018, by [section 23](../2018/47-family-violence-amendments-act-2018.md#LMS113478) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 7B(1): amended, on 20 May 2005, by [section 5(a)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(1): amended, on 20 May 2005, by [section 5(b)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(1): amended, on 17 November 2003, by [section 4(1)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219417) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
@@ -4330,6 +4332,21 @@ The provisions of [section 183 to 186](#DLM329356) shall apply whether or not th
 
 </details>
 
+<a id="LMS138999"></a>
+
+#### 189A Strangulation or suffocation
+
+Everyone is liable to imprisonment for a term not exceeding 7 years who intentionally or recklessly impedes another person’s normal breathing, blood circulation, or both, by doing (manually, or using any aid) all or any of the following:
+
+- (a) blocking that other person’s nose, mouth, or both:
+- (b) applying pressure on, or to, that other person’s throat, neck, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 189A: inserted, on 3 December 2018, by [section 24](../2018/47-family-violence-amendments-act-2018.md#LMS113480) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
 <a id="DLM329377"></a>
 
 #### 190 Injuring by unlawful act
@@ -4403,6 +4420,31 @@ Every one is liable to imprisonment for a term not exceeding 2 years who—
 - (b) being a male, assaults any female.
 
 1952 No 43 s 5
+
+<a id="LMS139002"></a>
+
+#### 194A Assault on person in family relationship
+
+(1) Everyone is liable to imprisonment for a term not exceeding 2 years who—
+
+- (a) assaults another person; and
+- (b) is, or has been, in a family relationship with that other person.
+
+(2) In subsection (1), **family relationship** has the same meaning as in [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018.
+
+(3) The reference in subsection (2) to the meaning of family relationship in [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018 is, until 1 July 2019, a reference to the meaning of domestic relationship in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+
+2019-07-01
+
+[Crimes Act 1961](#DLM327381)
+
+Repeal section 194A(3) on 1 July 2019 (see section 25(2) of Family Violence (Amendments) Act 2018 which repeals it and which will be required for the history note)
+
+<details><summary>Amendment history</summary>
+
+- Section 194A: inserted, on 3 December 2018, by [section 25(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113483) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
 
 <a id="DLM329384"></a>
 
@@ -4780,7 +4822,13 @@ whether or not, in any case, the act is in fact done.
 
 </details>
 
-### Bigamy, feigned marriage
+### Bigamy, and feigned or coerced marriage or civil union
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 3 December 2018, by [section 26](../2018/47-family-violence-amendments-act-2018.md#LMS113484) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
 
 <a id="DLM329753"></a>
 
@@ -4846,7 +4894,7 @@ provided that if the Judge is satisfied that the person with whom the offender w
 
 <a id="DLM329768"></a>
 
-#### 207 Feigned marriage or feigned civil union
+#### 207 Feigned marriage or civil union
 
 (1) Everyone is liable to imprisonment for a term not exceeding 7 years who goes through a form of marriage or civil union with any other person, knowing that the marriage or civil union will be void for any reason other than that one of the parties is already married or in a civil union.
 
@@ -4855,6 +4903,26 @@ provided that if the Judge is satisfied that the person with whom the offender w
 <details><summary>Amendment history</summary>
 
 - Section 207: replaced, on 26 April 2005, by [section 43](../2004/102-civil-union-act-2004.md#DLM323479) of the Civil Union Act 2004 (2004 No 102).
+- Section 207 heading: amended, on 3 December 2018, by [section 27](../2018/47-family-violence-amendments-act-2018.md#LMS113485) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+<a id="LMS139014"></a>
+
+#### 207A Coerced marriage or civil union
+
+(1) Everyone is liable to imprisonment for a term not exceeding 5 years who, with intent to cause another person to enter into a marriage or civil union, uses coercion (for example, intimidation, threats, or violence) against that other person.
+
+(2) Subsection (1) applies even if the marriage or civil union—
+
+- (a) is not governed by New Zealand law:
+- (b) is an arrangement or a relationship (however described, and even if not legally binding) in the form of a marriage or civil union:
+- (c) is not solemnised or otherwise completed:
+- (d) is, or if solemnised or otherwise completed would be, void or not legally binding (for example, for lack of consent, absence of formality, or non-compliance with a legal requirement).
+
+<details><summary>Amendment history</summary>
+
+- Section 207A: inserted, on 3 December 2018, by [section 28](../2018/47-family-violence-amendments-act-2018.md#LMS113487) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -4862,19 +4930,19 @@ provided that if the Judge is satisfied that the person with whom the offender w
 
 <a id="DLM329771"></a>
 
-#### 208 Abduction for purposes of marriage or sexual connection
+#### 208 Abduction for purposes of marriage or civil union or sexual connection
 
-Every one is liable to imprisonment for a term not exceeding 14 years who unlawfully takes away or detains a person without his or her consent or with his or her consent obtained by fraud or duress,—
+Every one is liable to imprisonment for a term not exceeding 14 years who unlawfully takes away or detains a person (**P**) without P’s consent or with P’s consent obtained by fraud or duress,—
 
-- (a) with intent to marry him or her; or
-- (b) with intent to have sexual connection with him or her; or
-- (c) with intent to cause him or her to be married to or to have sexual connection with some other person.
+- (a) with intent to go through a form of marriage or civil union with P; or
+- (b) with intent to have sexual connection with P; or
+- (c) with intent to cause P to go through a form of marriage or civil union, or to have sexual connection, with some other person.
 
 1908 No 32 s 226
 
 <details><summary>Amendment history</summary>
 
-- Section 208: replaced, on 20 May 2005, by [section 9](../2005/41-crimes-amendment-act-2005.md#DLM346411) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 208: replaced, on 3 December 2018, by [section 29](../2018/47-family-violence-amendments-act-2018.md#LMS113490) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -10384,6 +10452,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [Part 3](../2018/47-family-violence-amendments-act-2018.md#LMS113520)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
