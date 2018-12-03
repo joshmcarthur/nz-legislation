@@ -2,24 +2,24 @@
 title: "Aviation Crimes Act 1972"
 work: "act/public/1972/137"
 number: "1972 No 137"
-assent: "1972-10-20"
+assent: "1972-10-19"
 ---
 
 <a id="DLM409116"></a>
 
 # Aviation Crimes Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/137-aviation-crimes-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/137-aviation-crimes-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/137/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 3 December 2018
 
 **Assent:** 20 October 1972
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -55,8 +55,8 @@ An Act to give effect to the provisions of the Hague Convention for the Suppress
 
 **act of violence** means an act which, if committed in New Zealand, would constitute—
 
-- (a) an assault as defined in any of [sections 192](../1961/43-crimes-act-1961.md#DLM329381), [193](../1961/43-crimes-act-1961.md#DLM329382), [194](../1961/43-crimes-act-1961.md#DLM329383), [196](../1961/43-crimes-act-1961.md#DLM329385), or [202C](../1961/43-crimes-act-1961.md#DLM329725) of the Crimes Act 1961; or
-- (b) any of the crimes specified in [sections 188](../1961/43-crimes-act-1961.md#DLM329371), [189](../1961/43-crimes-act-1961.md#DLM329374), [190](../1961/43-crimes-act-1961.md#DLM329377), [191](../1961/43-crimes-act-1961.md#DLM329378), [197](../1961/43-crimes-act-1961.md#DLM329386), [198](../1961/43-crimes-act-1961.md#DLM329389), [198A](../1961/43-crimes-act-1961.md#DLM329392), [198B](../1961/43-crimes-act-1961.md#DLM329394), [199](../1961/43-crimes-act-1961.md#DLM329398), [200](../1961/43-crimes-act-1961.md#DLM329701), [202](../1961/43-crimes-act-1961.md#DLM329707), [203](../1961/43-crimes-act-1961.md#DLM329729), or [209](../1961/43-crimes-act-1961.md#DLM329775) of the Crimes Act 1961
+- (a) an assault as defined in any of [sections 192](../1961/43-crimes-act-1961.md#DLM329381), [193](../1961/43-crimes-act-1961.md#DLM329382), [194](../1961/43-crimes-act-1961.md#DLM329383), [194A](../1961/43-crimes-act-1961.md#LMS139002), [196](../1961/43-crimes-act-1961.md#DLM329385), or [202C](../1961/43-crimes-act-1961.md#DLM329725) of the Crimes Act 1961; or
+- (b) any of the crimes specified in [sections 188](../1961/43-crimes-act-1961.md#DLM329371), [189](../1961/43-crimes-act-1961.md#DLM329374), [189A](../1961/43-crimes-act-1961.md#LMS138999), [190](../1961/43-crimes-act-1961.md#DLM329377), [191](../1961/43-crimes-act-1961.md#DLM329378), [197](../1961/43-crimes-act-1961.md#DLM329386), [198](../1961/43-crimes-act-1961.md#DLM329389), [198A](../1961/43-crimes-act-1961.md#DLM329392), [198B](../1961/43-crimes-act-1961.md#DLM329394), [199](../1961/43-crimes-act-1961.md#DLM329398), [200](../1961/43-crimes-act-1961.md#DLM329701), [202](../1961/43-crimes-act-1961.md#DLM329707), [203](../1961/43-crimes-act-1961.md#DLM329729), or [209](../1961/43-crimes-act-1961.md#DLM329775) of the Crimes Act 1961
 
 **aircraft** has the same meaning as in the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -109,6 +109,8 @@ whichever is the latest.
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **act of violence**: inserted, on 1 September 1999, by [section 3](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28264) of the Aviation Crimes Amendment Act 1999 (1999 No 57).
+- Section 2(1) **act of violence** paragraph (a): amended, on 3 December 2018, by [section 31(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113495) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 2(1) **act of violence** paragraph (b): amended, on 3 December 2018, by [section 31(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113495) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1)  **aviation security officer**: inserted, on 14 December 1976, by section 6(1) of the Civil Aviation Amendment Act 1976 (1976 No 153).
 - Section 2(1)  **aviation security officer**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
@@ -476,7 +478,7 @@ the member of the Police may, without warrant, search that first-mentioned perso
 
 (1) Nothing found in the course of a search or examination made pursuant to [section 12](#DLM409204) or [section 13](#DLM409207) of this Act or [sections 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and [80C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 shall be admissible as evidence in any criminal proceedings against the person who, or whose baggage, has been searched, or, as the case may be, the consignor of any cargo that has been examined, other than proceedings in respect of a crime against this Act or the crime of treason or any crime punishable by imprisonment for life or for a term of 3 years or more, or in respect of an offence against section 16 of the Arms Act 1958 (which relates to the unlawful carriage or possession of firearms, ammunition, or explosives), or in respect of an offence against the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
 
-(2) For the purposes of this section, if any dangerous goods (as defined in section 2 of the Civil Aviation Act 1990) are found in the course of a search or examination made under this Act, the dangerous goods must be regarded as having been detected in the exercise of the powers conferred by [sections 80(a) and (ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 and not found under this Act.
+(2) For the purposes of this section, if any dangerous goods (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990) are found in the course of a search or examination made under this Act, the dangerous goods must be regarded as having been detected in the exercise of the powers conferred by [sections 80(a) and (ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) and [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 and not found under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -593,50 +595,23 @@ Nothing in this Act shall be construed to limit or affect the operation of any p
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Aviation Crimes Act 1972. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Aviation Crimes Act 1972 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Family Violence (Amendments) Act 2018 (2018 No 47): [section 31](../2018/47-family-violence-amendments-act-2018.md#LMS113495)
 
 Search and Surveillance Act 2012 (2012 No 24): [section 202](../2012/24-search-and-surveillance-act-2012.md#DLM2136927)
 
@@ -650,7 +625,7 @@ Civil Aviation Amendment Act 2004 (2004 No 8): [section 41(3)](https://github.co
 
 Civil Aviation Amendment Act 2002 (2002 No 15): [section 43](../2002/15-civil-aviation-amendment-act-2002.md#DLM143610)
 
-Aviation Crimes Amendment Act 1999 (1999 No 57)
+[Aviation Crimes Amendment Act 1999](../1999/57-aviation-crimes-amendment-act-1999.md#DLM28257) (1999 No 57)
 
 Extradition Act 1999 (1999 No 55): [section 111](../1999/55-extradition-act-1999.md#DLM27330)
 
