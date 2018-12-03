@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 3 December 2018
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -1622,11 +1622,28 @@ under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.m
 
 <a id="DLM364198"></a>
 
-#### 60 Convictions for bigamy to be recorded
+#### 60 Convictions for bigamy, and for coerced marriage, to be recorded
 
-Upon the conviction of any person for bigamy, the Registrar of the court concerned shall forthwith send to the Registrar-General a certificate of the conviction specifying in respect of each bigamous marriage the parties to the marriage, the date and place of the marriage, and the date of the conviction; and the Registrar-General shall, if information relating to the bigamous marriage has been recorded under this Act or a former Act, record as part of that information the information sent to the Registrar-General.
+(1) This section applies if a person who is a party to a marriage is convicted of bigamy or coerced marriage because the marriage is a bigamous or coerced marriage.
 
-1955 No 92 [ss 54](../1955/92-marriage-act-1955.md#DLM292608), [55](../1955/92-marriage-act-1955.md#DLM292610)
+(2) The Registrar of the court in which the conviction was entered must immediately send to the Registrar-General a certificate of the conviction specifying—
+
+- (a) the names of the parties to the bigamous or coerced marriage; and
+- (b) the date and place of the bigamous or coerced marriage; and
+- (c) the date of the conviction.
+
+(3) Subsection (4) applies if—
+
+- (a) information relating to the bigamous or coerced marriage has been recorded under this Act or a former Act; and
+- (b) information relating to the bigamous or coerced marriage is sent to the Registrar-General under subsection (2).
+
+(4) The Registrar-General must record, as part of the information relating to the bigamous or coerced marriage, the information sent under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 60: replaced, on 3 December 2018, by [section 33](../2018/47-family-violence-amendments-act-2018.md#LMS113499) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
 
 <a id="DLM364199"></a>
 
@@ -1762,19 +1779,26 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 <a id="DLM364713"></a>
 
-#### 62F Convictions for bigamy to be recorded
+#### 62F Convictions for bigamy, and for coerced civil union, to be recorded
 
-(1) When a person who is a party to a civil union is convicted of bigamy, the Registrar of the court concerned must immediately send to the Registrar-General a certificate of the conviction specifying—
+(1) This section applies if a person who is a party to a civil union is convicted of bigamy or coerced civil union because the civil union is a bigamous or coerced civil union.
 
-- (a) the names of the parties to the bigamous marriage or civil union; and
-- (b) the date and place of the bigamous marriage or civil union; and
+(2) The Registrar of the court in which the conviction was entered must immediately send to the Registrar-General a certificate of the conviction specifying—
+
+- (a) the names of the parties to the bigamous or coerced civil union; and
+- (b) the date and place of the bigamous or coerced civil union; and
 - (c) the date of the conviction.
 
-(2) If the information relating to a bigamous marriage or civil union is recorded under this Act, the Registrar-General must record the information received under subsection (1) as part of that information.
+(3) Subsection (4) applies if—
+
+- (a) information relating to the bigamous or coerced civil union has been recorded under this Act or a former Act; and
+- (b) information relating to the bigamous or coerced civil union is sent to the Registrar-General under subsection (2).
+
+(4) The Registrar-General must record, as part of the information relating to the bigamous or coerced civil union, the information sent under subsection (2).
 
 <details><summary>Amendment history</summary>
 
-- Section 62F: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
+- Section 62F: replaced, on 3 December 2018, by [section 34](../2018/47-family-violence-amendments-act-2018.md#LMS113501) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -3544,6 +3568,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [sections 33](../2018/47-family-violence-amendments-act-2018.md#LMS113499), [34](../2018/47-family-violence-amendments-act-2018.md#LMS113501)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
