@@ -10,9 +10,9 @@ gazetted: "2014-08-21"
 
 # Commodity Levies (Summerfruit) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/278/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/278/en/2018-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2015
+**Version as at:** 6 December 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General makes the following order, acting—
+Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries given in accordance with [sections 5](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227327) and [6](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227329) of that Act.
@@ -66,7 +66,7 @@ This order comes into force on 29 September 2014.
 
 **commercial grower** or **grower** means a person whose business is or includes producing summerfruit for commercial purposes
 
-**FOB value**, in relation to any summerfruit exported from New Zealand for which a customs entry is made, means the free on board value of the summerfruit as specified in the declaration attached to, or forming part of, the customs entry
+**first point of sale**, in the case of export for sale, means when the summerfruit is accepted for export by a licensed summerfruit exporter
 
 **GST** means goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
@@ -101,6 +101,13 @@ This order comes into force on 29 September 2014.
 (2) Summerfruit processed over a period of more than a day must be treated, for the purposes of this order, as having been processed on the day the processing commenced.
 
 (3) A reference in this order to the payment or recovery of a levy must be read as including the payment or recovery of any GST payable on the levy.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **first point of sale**: inserted, on 6 December 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+- Clause 3(1) **FOB value**: revoked, on 6 December 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+
+</details>
 
 ### Imposition
 
@@ -163,11 +170,16 @@ Summerfruit sold to Heinz Wattie’s on contract for processing is exempt from t
 
 #### 7 Calculation
 
-SNZI must calculate the levy,—
+SNZI must calculate the levy for summerfruit sold in New Zealand as follows:
 
-- (a) for summerfruit sold in New Zealand as whole fresh fruit, on the basis of the selling price of the summerfruit:
-- (b) for summerfruit processed by, or on behalf of, the commercial grower, on the basis of the notional process value of the summerfruit:
-- (c) for summerfruit exported as whole fresh fruit by, or on behalf of, the commercial grower, on the basis of the FOB value of the summerfruit.
+- (a) on the basis of the selling price of the summerfruit, for summerfruit sold in New Zealand as whole fresh fruit or exported as whole fresh fruit by, or on behalf of, the commercial grower:
+- (b) on the basis of the notional process value of the summerfruit, for summerfruit processed by, or on behalf of, the commercial grower.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: replaced, on 6 December 2018, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+
+</details>
 
 <a id="DLM6240355"></a>
 
@@ -178,9 +190,9 @@ SNZI must calculate the levy,—
 - (a) a rate for apricots, nectarines, peaches, and plums (and any hybrids of those fruits):
 - (b) a rate for cherries.
 
-(2) The rate for apricots, nectarines, peaches, and plums (and any hybrids of those fruits) must not exceed 1.75% of the selling price, the notional process value, or the FOB value, as the case may be.
+(2) The rate for apricots, nectarines, peaches, and plums (and any hybrids of those fruits) must not exceed 1.75% of the selling price or the notional process value, as the case may be.
 
-(3) The rate for cherries must not exceed 1% of the selling price, the notional process value, or the FOB value, as the case may be.
+(3) The rate for cherries must not exceed 1% of the selling price or the notional process value, as the case may be.
 
 (4) SNZI must fix the actual rates of the levy for the first levy year in accordance with its rules.
 
@@ -190,6 +202,13 @@ SNZI must calculate the levy,—
 - (b) a special general meeting called for the purpose.
 
 (6) If SNZI does not set the actual levy rate for a levy year, the levy rate currently applying continues to apply.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(2): amended, on 6 December 2018, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+- Clause 8(3): amended, on 6 December 2018, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+
+</details>
 
 <a id="DLM6240356"></a>
 
@@ -242,7 +261,7 @@ If a commercial grower or collection agent objects on conscientious or religious
 
 - (a) the selling price and quantity of summerfruit sold by the grower; and
 - (b) the notional process value and quantity of summerfruit processed for sale by the grower; and
-- (c) the FOB value and quantity of summerfruit exported by the grower.
+- (c) the selling price and quantity of summerfruit exported by the grower.
 
 (2) For the purpose of determining the amount of levy payable by a collection agent, every agent who buys summerfruit from a commercial grower or sells, processes, or exports summerfruit on behalf of a grower in any month must, in relation to each fruit type, provide to SNZI, with the amount of levy for the month, written notice of—
 
@@ -258,6 +277,12 @@ If a commercial grower or collection agent objects on conscientious or religious
 (4) SNZI must make the request by email or post.
 
 (5) The grower or agent must provide the requested information as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(1)(c): replaced, on 6 December 2018, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+
+</details>
 
 <a id="DLM6240362"></a>
 
@@ -332,16 +357,23 @@ If any amount of the levy has not been paid by the close of the latest day for p
 
 - (a) the selling price and quantity of each type of summerfruit sold by the grower to someone other than a collection agent; and
 - (b) the notional process value and quantity of each type of summerfruit processed by the grower; and
-- (c) the FOB value and quantity of each type of summerfruit exported by the grower; and
+- (c) the selling price and quantity of each type of summerfruit exported by the grower; and
 - (d) the name and contact details of each collection agent to whom the grower has sold summerfruit, or who has sold, processed or exported summerfruit on the grower's behalf; and
 - (e) the selling price and quantity of each type of summerfruit sold to an agent; and
 - (f) the selling price and quantity of each type of summerfruit sold by an agent on behalf of the grower; and
 - (g) the notional process value and quantity of each type of summerfruit processed by an agent on behalf of the grower; and
-- (h) the FOB value and quantity of each type of summerfruit exported by an agent on behalf of the grower; and
+- (h) the selling price and quantity of each type of summerfruit exported by an agent on behalf of the grower; and
 - (i) the amount of levy money paid by the grower to SNZI; and
 - (j) the rate or rates at which the levy was paid to SNZI.
 
 (2) The grower must keep the information for at least 2 years after the date on which the levy is paid to SNZI.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18(1)(c): amended, on 6 December 2018, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+- Clause 18(1)(h): amended, on 6 December 2018, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+
+</details>
 
 <a id="DLM6240369"></a>
 
@@ -353,12 +385,18 @@ If any amount of the levy has not been paid by the close of the latest day for p
 - (b) the selling price and quantity of each type of summerfruit bought by the agent from a grower; and
 - (c) the selling price and quantity of each type of summerfruit sold by the agent on behalf of a grower; and
 - (d) the notional process value and quantity of each type of summerfruit processed by the agent on behalf of a grower; and
-- (e) the FOB value and quantity of each type of summerfruit exported by the agent on behalf of a grower; and
+- (e) the selling price and quantity of each type of summerfruit exported by the agent on behalf of a grower; and
 - (f) the amount of money paid to each grower for summerfuit, the date of payment, the rate at which the levy was deducted, and the amount deducted; and
 - (g) the amount of levy paid by the agent to SNZI and the date of payment; and
 - (h) the amount of the collection fee deducted (if any).
 
 (2) The agent must keep the information for at least 2 years after the date on which the levy is paid to SNZI.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19(1)(e): amended, on 6 December 2018, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+
+</details>
 
 <a id="DLM6240370"></a>
 
@@ -370,9 +408,15 @@ If any amount of the levy has not been paid by the close of the latest day for p
 - (b) when the amount of levy was paid to it:
 - (c) who paid the amount of levy:
 - (d) how it spent or invested all levy paid to it:
-- (e) the selling price, FOB value, or notional process value of all summerfruit in relation to which a levy was paid.
+- (e) the selling price or notional process value of all summerfruit in relation to which a levy was paid.
 
 (2) SNZI must keep the information for at least 2 years after the date on which the levy is paid to SNZI.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(1)(e): amended, on 6 December 2018, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) of the Commodity Levies (Summerfruit) Amendment Order 2018 (LI 2018/216).
+
+</details>
 
 <a id="DLM6240371"></a>
 
@@ -527,16 +571,6 @@ SNZI must remunerate a person appointed as an auditor under [section 15](../../.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6240385"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order imposes a levy on summerfruit grown in New Zealand by commercial growers. The levy is payable to Summerfruit New Zealand Incorporated.
-
-The order comes into force on 29 September 2014. It will be deemed to be revoked at the end of 31 December 2015 unless it is confirmed by an Act passed on or before that day (*see* [section 12](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227337) of the Commodity Levies Act 1990 (the **Act**)). If the order is confirmed, it will be deemed to be revoked at the end of 17 August 2020 unless it is revoked or extended before then (*see* [section 13](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Act).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 August 2014.
@@ -556,5 +590,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Commodity Levies (Summerfruit) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) (LI 2018/216)
 
 Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119): [section 10(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md)
