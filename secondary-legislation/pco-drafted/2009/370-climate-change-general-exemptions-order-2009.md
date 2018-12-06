@@ -10,9 +10,9 @@ gazetted: "2009-12-03"
 
 # Climate Change (General Exemptions) Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/370/en/2018-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 6 December 2018
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 30th day of November 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry for the Environment.
 
-Pursuant to [section 60](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662490) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues made after complying with the requirements of that section, makes the following order.
+Pursuant to [section 60](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662490) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues made after complying with the requirements of that section, makes the following order.
 
 **Order**
 
@@ -52,6 +52,15 @@ In this order, unless the context otherwise requires,—
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
+**activity of deforesting** means the activity of—
+
+- (a) deforesting pre-1990 forest land referred to in [Part 1](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662842) of Schedule 3 of the Act; or
+- (b) deforesting pre-1990 offsetting forest land referred to in [Part 1A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974255) of Schedule 3 of the Act
+
+**authority** means an authority to carry out an activity, or an emergency authority
+
+**authority to carry out an activity** means an authority granted under [section 48](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568) of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **calf** means a male or female bovine that—
 
 - (a) is under 12 months of age; and
@@ -61,7 +70,11 @@ In this order, unless the context otherwise requires,—
 
 **cow** means a female bovine with more than 6 permanent teeth
 
+**emergency authority** means an emergency authority granted under [section 62](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **heifer** means a female bovine with no more than 6 permanent teeth
+
+**heritage covenant** means a covenant entered into under [section 39](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005548) of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **milk solids** means milk-fat and protein components of raw milk (being untreated milk) from cows, heifers, or goats
 
@@ -91,10 +104,15 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 3: substituted, on 1 January 2011, by [clause 4](../2010/339-climate-change-general-exemptions-amendment-order-2010.md#DLM3252607) of the Climate Change (General Exemptions) Amendment Order 2010 (SR 2010/339).
+- Clause 3 **activity of deforesting**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
+- Clause 3 **authority**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
+- Clause 3 **authority to carry out an activity**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
 - Clause 3 **bobby calf**: revoked, on 1 January 2013, by [clause 4(1)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
 - Clause 3 **calf**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
 - Clause 3 **cow**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **emergency authority**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
 - Clause 3 **heifer**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
+- Clause 3 **heritage covenant**: inserted, on 6 December 2018, by [clause 4](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117525) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
 - Clause 3 **in New Zealand temporarily**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Clause 3 **layer hen**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Clause 3 **milk solids**: inserted, on 1 January 2013, by [clause 4(2)](../2012/316-climate-change-general-exemptions-amendment-order-2012.md#DLM4810108) of the Climate Change (General Exemptions) Amendment Order 2012 (SR 2012/316).
@@ -380,6 +398,26 @@ A person who carries out the activity (listed in [subpart 2](../../../act/public
 
 </details>
 
+<a id="LMS147865"></a>
+
+#### 18 Exemption for activity of deforesting
+
+(1) A person is exempt as a participant in respect of any part of the activity of deforesting that—
+
+- (a) complies with a heritage covenant or an authority described in subclause (2); and
+- (b) is carried out within the area specified in the heritage covenant or authority.
+
+(2) The heritage covenant or authority—
+
+- (a) specifies the land it relates to, taking into account best practice forest management as referred to in [section 179A(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973148) of the Act; and
+- (b) includes geospatial mapping information about the land in accordance with the Geospatial Mapping Information Standard, Emissions Trading Scheme (Forestry), ETSMAPS.6, 24-06-2015.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18: inserted, on 6 December 2018, by [clause 5](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117527) of the Climate Change (General Exemptions) Amendment Order 2018 (LI 2018/219).
+
+</details>
+
 <a id="DLM2534749"></a>
 
 ## Schedule 1 Exemption thresholds for certain activities
@@ -400,7 +438,7 @@ A person who carries out the activity (listed in [subpart 2](../../../act/public
 | [cl 6A](#DLM5882100) | Using specified liquid hydrocarbons | 1 500 tonnes of specified liquid hydrocarbons per annum |
 | [cl 6B](#DLM5672814) | Producing iron or steel | 100 tonnes of carbon per annum |
 | [cl 7](#DLM2534762) | Producing gold | 5 000 tonnes of emissions per annum, as calculated in accordance with the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206) |
-| [cl 8](#DLM2534764) | Importing or manufacturing synthetic fertilisers containing nitrogen | 1 tonne of synthetic fertilisers per annum |
+| [cl 8](#DLM3513431) | Importing or manufacturing synthetic fertilisers containing nitrogen | 1 tonne of synthetic fertilisers per annum |
 | [cl 10](#DLM3513433) | Dairy processing of milk or colostrum | 500 tonnes of milk solids per annum |
 | [cl 11](#DLM3513434) | Exporting live cattle, sheep, or pigs | in the case of cattle, 20 cattle per annum |
 |  |  | in the case of sheep, 20 sheep per annum |
@@ -465,7 +503,7 @@ A person who carries out the activity (listed in [subpart 2](../../../act/public
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 December 2009.
 
@@ -477,13 +515,15 @@ This is a reprint of the Climate Change (General Exemptions) Order 2009 that inc
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (General Exemptions) Amendment Order 2018](../2018/219-climate-change-general-exemptions-amendment-order-2018.md#LMS117508) (LI 2018/219)
 
 [Climate Change (General Exemptions) Amendment Order (No 2) 2013](../2013/379-climate-change-general-exemptions-amendment-order-no-2-2013.md#DLM5574900) (SR 2013/379)
 
