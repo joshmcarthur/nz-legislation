@@ -10,9 +10,9 @@ gazetted: "2008-04-01"
 
 # Limited Partnerships Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/93/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/93/en/2018-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2014
+**Version as at:** 7 December 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 116](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139290) of the Limited Partnerships Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 116](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139290) of the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,32 +52,47 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139100)
 
-**details of the partner or partners** means,—
+**details**, in relation to a partner or proposed partner, means,—
 
 - (a) in the case of a partner who is an individual, his or her full name, date and place of birth, and residential address:
-- (b) in the case of a partner that is a body corporate, its name, incorporation or registration number (if any), the address of its registered office, and its address for service:
+- (b) in the case of a partner that is a body corporate,—
+  - (i) its name; and
+  - (ii) its NZBN, or, if it does not have an NZBN, its incorporation or registration number (if any); and
+  - (iii) the address of its registered office; and
+  - (iv) its address for service:
 - (c) in the case of a partner that is a partnership governed by the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md),—
   - (i) the name of the partnership; and
+  - (ia) its NZBN (if it has one); and
   - (ii) its address for service; and
   - (iii) its postal and email addresses; and
   - (iv) the names and residential addresses of each of the partners who are individuals; and
   - (v) the names and postal addresses of each of the partners who are not individuals
 - (d) in the case of a partner that is an unincorporated overseas limited partnership,—
   - (i) the name of the overseas limited partnership; and
+  - (ia) its NZBN (if it has one); and
   - (ii) its address for service; and
   - (iii) its postal and email addresses; and
   - (iv) the names and residential addresses of each of the general partners who are individuals; and
   - (v) the names and postal addresses of each of the general partners who are not individuals
 
-**details of the person completing the form, annual return, or request**, as the case may be, means that person's—
+**details**, in relation to a person completing a form, an annual return, or a request, means that person's—
 
 - (a) full name; and
-- (b) telephone and facsimile numbers; and
-- (c) postal and email addresses.
+- (b) telephone and facsimile numbers (if any); and
+- (c) postal and email addresses
+
+**NZBN** has the same meaning as in the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **details of the partner or partners** paragraph (a): replaced, on 1 September 2014, by [regulation 4](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206519) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
+- Regulation 3 **details**: amended, on 7 December 2018, by [regulation 4(1)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129075) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+- Regulation 3 **details** paragraph (a): replaced, on 1 September 2014, by [regulation 4](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206519) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
+- Regulation 3 **details** paragraph (b): replaced, on 7 December 2018, by [regulation 4(2)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129075) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+- Regulation 3 **details** paragraph (c)(ia): inserted, on 7 December 2018, by [regulation 4(3)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129075) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+- Regulation 3 **details** paragraph (d)(ia): inserted, on 7 December 2018, by [regulation 4(4)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129075) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+- Regulation 3 **details**: amended, on 7 December 2018, by [regulation 4(5)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129075) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+- Regulation 3 **details** paragraph (b): amended, on 7 December 2018, by [regulation 4(6)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129075) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+- Regulation 3 **NZBN**: inserted, on 7 December 2018, by [regulation 4(7)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129075) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
 
 </details>
 
@@ -90,7 +105,7 @@ An application for the registration of a limited partnership must take the form 
 - (a) the proposed name of the limited partnership:
 - (b) the address of its registered office:
 - (c) its address for service:
-- (d) the details of the partners:
+- (d) the details of the proposed partners:
 - (da) in relation to every proposed general partner who is an individual and who resides in an enforcement country,—
   - (i) whether the individual is the director of any company registered (except as the equivalent of an overseas company) in that country; and
   - (ii) if so, that company’s—
@@ -109,6 +124,7 @@ An application for the registration of a limited partnership must take the form 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(d): amended, on 7 December 2018, by [regulation 5](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129076) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
 - Regulation 4(da): inserted, on 1 September 2014, by [regulation 5](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206520) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
 - Regulation 4(db): inserted, on 1 September 2014, by [regulation 5](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206520) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
 - Regulation 4(dc): inserted, on 1 September 2014, by [regulation 5](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206520) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
@@ -137,6 +153,38 @@ An application for the registration of an overseas limited partnership must take
 
 </details>
 
+<a id="LMS148016"></a>
+
+#### 5A Additional content of registers
+
+(1) For the purpose of [section 57(1)(i)](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139212) of the Act, the following information is prescribed:
+
+- (a) the limited partnership’s NZBN (if it has one):
+- (b) for each general partner that is not an individual, the partner’s NZBN (if it has one).
+
+(2) For the purpose of [section 57(3)(g)](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139212) of the Act, the following information is prescribed: the overseas limited partnership’s NZBN (if it has one).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 7 December 2018, by [regulation 6](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129079) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+
+</details>
+
+<a id="LMS148027"></a>
+
+#### 5B Additional search criteria for Register
+
+For the purpose of [section 64(2)(i)](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139220) of the Act, the following criteria are prescribed:
+
+- (a) for a limited partnership or an overseas limited partnership, its NZBN (if it has one):
+- (b) for a general partner of a limited partnership that is not an individual, the partner’s NZBN (if it has one).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5B: inserted, on 7 December 2018, by [regulation 6](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129079) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+
+</details>
+
 <a id="DLM1218515"></a>
 
 #### 6 Notice to Registrar of change in limited partnership or overseas limited partnership details
@@ -145,11 +193,18 @@ An application for the registration of an overseas limited partnership must take
 
 - (a) the name of the limited partnership or overseas limited partnership:
 - (b) its registration number:
+- (ba) its NZBN (if it has one):
 - (c) the change in the limited partnership or overseas limited partnership details:
 - (d) the date from which the change has taken, or will take, effect:
 - (e) the details of the person completing the form.
 
 (2) The notice must be signed by or on behalf of the limited partnership or overseas limited partnership.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(ba): inserted, on 7 December 2018, by [regulation 7](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129080) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+
+</details>
 
 <a id="DLM1218516"></a>
 
@@ -161,6 +216,23 @@ The written consent of a new general partner to becoming a new general partner i
 - (b) is dated; and
 - (c) is signed by or on behalf of the partner.
 
+<a id="LMS148013"></a>
+
+#### 7A Additional information for limited partnership annual return
+
+(1) For the purposes of paragraph (n) of [Schedule 2](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM6251631) of the Act, the following information is prescribed:
+
+- (a) the partnership’s NZBN (if it has one):
+- (b) for each general partner that is not an individual, the partner’s NZBN (if it has one).
+
+(2) For the purpose of [section 76(1)](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139235) of the Act, the annual return of a limited partnership must contain the information referred to in subclause (1) (in addition to any other information that is prescribed as referred to in section 76(8) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 7 December 2018, by [regulation 8](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129082) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+
+</details>
+
 <a id="DLM1218517"></a>
 
 #### 8 Annual return of overseas limited partnership
@@ -169,9 +241,10 @@ The written consent of a new general partner to becoming a new general partner i
 
 - (a) the name of the overseas limited partnership:
 - (b) its registration number:
+- (ba) its NZBN (if it has one):
 - (c) its postal and email addresses:
 - (d) the details of the partners who are general partners except, in the case of individuals, their dates and places of birth:
-- (e) the details of the partners who have ceased to be general partners since the last annual return except, in the case of individuals, their date of birth:
+- (e) *\[Revoked\]*
 - (f) the address of the overseas limited partnership's place of business or principal place of business in New Zealand:
 - (g) the name and address of 1 or more persons resident or incorporated in New Zealand who are authorised to accept service in New Zealand of documents on behalf of the overseas limited partnership:
 - (h) the details of the person completing the annual return.
@@ -180,7 +253,9 @@ The written consent of a new general partner to becoming a new general partner i
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(d): amended, on 1 September 2014, by [regulation 7](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206522) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
+- Regulation 8(1)(ba): inserted, on 7 December 2018, by [regulation 9(1)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129083) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+- Regulation 8(1)(d): amended, on 1 September 2014, by [regulation 7](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206522) of the Limited Partnerships Amendment Regulations 2014 (LI 2014/252).
+- Regulation 8(1)(e): revoked, on 7 December 2018, by [regulation 9(2)](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129083) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
 
 </details>
 
@@ -192,10 +267,17 @@ The written consent of a new general partner to becoming a new general partner i
 
 - (a) the name of the limited partnership:
 - (b) its registration number:
+- (ba) its NZBN (if it has one):
 - (c) the grounds for the deregistration of the limited partnership:
 - (d) the details of the person completing the request.
 
 (2) The request must be signed by the person making the request.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(ba): inserted, on 7 December 2018, by [regulation 10](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129084) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+
+</details>
 
 <a id="DLM1218519"></a>
 
@@ -205,11 +287,18 @@ The written consent of a new general partner to becoming a new general partner i
 
 - (a) the name of the overseas limited partnership:
 - (b) its registered number:
+- (ba) its NZBN (if it has one):
 - (c) the date on which it gave public notice in accordance with [section 113(1)(a)](../../../act/public/2008/1-limited-partnerships-act-2008.md#DLM1139283) of the Act:
 - (d) the date on which it will cease to carry on business in New Zealand:
 - (e) the details of the person completing the form.
 
 (2) The notice must be signed by or on behalf of the overseas limited partnership.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(ba): inserted, on 7 December 2018, by [regulation 11](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129085) of the Limited Partnerships Amendment Regulations 2018 (LI 2018/250).
+
+</details>
 
 <a id="DLM1218520"></a>
 
@@ -276,7 +365,7 @@ Date of notification in *Gazette*: 3 April 2008.
 
 ### 1 General
 
-This is a reprint of the Limited Partnerships Regulations 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Limited Partnerships Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -287,6 +376,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Limited Partnerships Amendment Regulations 2018](../2018/250-limited-partnerships-amendment-regulations-2018.md#LMS129060) (LI 2018/250)
 
 [Limited Partnerships Amendment Regulations 2014](../2014/252-limited-partnerships-amendment-regulations-2014.md#DLM6206511) (LI 2014/252)
 
