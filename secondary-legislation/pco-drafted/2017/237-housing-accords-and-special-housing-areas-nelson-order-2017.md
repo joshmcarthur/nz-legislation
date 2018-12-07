@@ -10,9 +10,9 @@ gazetted: "2017-08-17"
 
 # Housing Accords and Special Housing Areas (Nelson) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/237/en/2018-04-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/237/en/2018-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 April 2018
+**Version as at:** 7 December 2018
 
 Patsy Reddy, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+This order is administered by the Ministry of Housing and Urban Development.
 
 This order is made under [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md)—
 
@@ -69,17 +69,18 @@ In this order, unless the context otherwise requires, **Act** means the [Housing
 
 (1) This order—
 
-- (a) declares 16 areas in the district of Nelson City Council to be special housing areas for the purposes of the Act; and
+- (a) declares 17 areas in the district of Nelson City Council to be special housing areas for the purposes of the Act; and
 - (b) sets out criteria that apply for qualifying developments in those special housing areas or parts of those special housing areas.
 
 (2) This clause is only a guide to the general scheme and effect of this order.
 
-(3) *See also* http://www.mbie.govt.nz/info-services/housing-property/housing-affordability/nelson-housing-accord for associated maps and drawings.
+(3) *See also* https://www.hud.govt.nz/residential-housing/housing-affordability/housing-accord/nelson-housing-accord for associated maps and drawings.
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(1)(a): amended, on 27 April 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/62-housing-accords-and-special-housing-areas-nelson-amendment-order-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order 2018 (LI 2018/62).
+- Clause 5(1)(a): amended, on 7 December 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018 (LI 2018/243).
 - Clause 5(1)(b): amended, on 27 April 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/62-housing-accords-and-special-housing-areas-nelson-amendment-order-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order 2018 (LI 2018/62).
+- Clause 5(3): replaced, on 7 December 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018 (LI 2018/243).
 
 </details>
 
@@ -320,6 +321,34 @@ All the following land:
 | Maximum calculated height that buildings must not exceed: | 7.5 metres |
 | Minimum number of dwellings to be built: | 3 |
 
+<a id="LMS148249"></a>
+
+## Schedule 7AA Richmond (Ngāti Rarua Street) special housing area
+
+[cls 6](#DLM7395407), [7](#DLM7395409)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7AA: inserted, on 7 December 2018, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018 (LI 2018/243).
+
+</details>
+
+<a id="LMS148246"></a>
+
+## Part 1 Description of area
+
+All the land shown shaded green, blue, and orange on the drawing named Nelson South SHA and dated 6 September 2017 (as available on https://www.hud.govt.nz/residential-housing/housing-affordability/housing-accord/nelson-housing-accord on the date of commencement of the [Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md)) (more generally being an area of approximately 5 hectares located near Ngāti Rarua Street, comprising part of Lot 2 DP 8212 (part computer register NL3D/748), part of Lot 3 DP 8212 (part computer register NL3C/1248), and part of Lot 4 DP 8212 (part computer register NL3C/1249)).
+
+<a id="LMS148248"></a>
+
+## Part 2 Criteria for qualifying developments
+
+|  |  |
+| --- | --- |
+| Maximum number of storeys that buildings may have: | 2 |
+| Maximum calculated height that buildings must not exceed: | 7.5 metres |
+| Minimum number of dwellings to be built: | 60 |
+
 <a id="LMS38919"></a>
 
 ## Schedule 7A Saxton (Summerset Village) special housing area
@@ -557,5 +586,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) (LI 2018/243)
 
 [Housing Accords and Special Housing Areas (Nelson) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/62-housing-accords-and-special-housing-areas-nelson-amendment-order-2018.md) (LI 2018/62)
