@@ -9,7 +9,7 @@ assent: "2018-12-11"
 
 # Employment Relations Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/53-employment-relations-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/53-employment-relations-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/53-employment-relations-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/53/en/2018-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/53-employment-relations-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/53-employment-relations-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/53-employment-relations-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/53/en/2018-12-11B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 11 December 2018
 
@@ -34,7 +34,7 @@ This Act comes into force as follows:
   - (ii) [sections 12 to 14](#LMS8130) (which provide for the duty of good faith to require collective agreements to be concluded):
   - (iii) [section 19](#LMS8139) (which provides for rates of wages and salary to be included in collective agreements):
   - (iv) [sections 11](#LMS73151) and [20 to 24](#LMS71054) (which relate to employers’ obligations in relation to new and prospective employees who are not union members):
-  - (v) [section 36](#LMS8167) (which relates to when employment agreements may provide for trial periods of 90 days or less):
+  - (v) [sections 36](#LMS8167) and [37](#LMS72959) (which relate to when employment agreements may provide for trial periods of 90 days or less, and the effect of trial provisions):
   - (vi) [sections 38 to 42](#LMS8169) (which relate to continuity of employment if an employee’s work is affected by restructuring):
   - (vii) [sections 43 to 45](#LMS8196) (which relate to rest breaks and meal breaks):
 - (b) [sections 31 to 34](#LMS8155) (which relate to discrimination in relation to union membership and involvement in union activities) come into force 6 months after the date of Royal assent:
@@ -45,6 +45,24 @@ This Act comes into force as follows:
 #### 3 Principal Act
 
 This Act amends the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) (the **principal Act**).
+
+2019-05-06
+
+[Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+
+Sections 6, 11, 12–14, 19, 20–24, 36, 37, 38–42 ,43–45. See section 2(a) above.
+
+2019-06-11
+
+[Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+
+Sections 31–34. See section 2(b) above.
+
+2018-12-12
+
+[Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+
+Rest of the Act. See section 2(c) above.
 
 <a id="LMS8164"></a>
 
@@ -1102,6 +1120,10 @@ After [section 237AA](../2000/24-employment-relations-act-2000.md#DLM6408481), i
 
 (3) Repeal [section 6(3)(ba) and (5)](../1983/143-wages-protection-act-1983.md#DLM74834).
 
+2018-12-12
+
+[Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807)
+
 <a id="LMS8234"></a>
 
 ## Schedule Transitional, savings, and related provisions
@@ -1157,7 +1179,7 @@ After [section 237AA](../2000/24-employment-relations-act-2000.md#DLM6408481), i
 >
 > (2) Section 63B of this Act (as inserted by section 24 of the 2018 Act) applies to an employer who is bargaining with an individual on or after the commencement of section 24 of the 2018 Act for terms and conditions of employment for the first 30 days of the individual’s employment under section 62 (as inserted by section 22 of the 2018 Act) whether the bargaining was initiated before, on, or after the commencement of section 22 of the 2018 Act.
 >
-> #### 11 Union may provide information about role and functions of union for employer to pass on to new employees before commencement of section 22 of 2018 Act
+> #### 11 Union may provide information about role and functions of union for employer to pass on to new employees before commencement of section 24 of 2018 Act
 >
 > (1) If the union requests, on or after the commencement of section 11 of the 2018 Act but before the commencement of section 24 of the 2018 Act, that an employer provide certain specified information to new employees, the reference to section 63B(3)(b) in section 30A (as inserted by section 11 of the 2018 Act) must be read as if section 63B(3)(b) had already commenced.
 >
