@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2018-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 December 2018
 
 **Assent:** 19 August 2000
 
@@ -314,6 +314,8 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar of Unions** means the employee of the department appointed under [section 27](#DLM58654) to be the Registrar of Unions
 
+**reinstatement** is a remedy in a personal grievance raised by an employee that may be granted as described in [section 123(1)(a)](#DLM60364)
+
 **relevant Acts**,—
 
 - (a) in [sections 223A](#DLM3642204) and [223B](#DLM3642205), means the Acts specified in [section 223(1)](#DLM61444), except [section 69LA](#DLM6405924) of this Act:
@@ -322,6 +324,12 @@ In this Act, unless the context otherwise requires,—
 **strike** has the meaning given to it by [section 81](#DLM59966)
 
 **union** means a union registered under [Part 4](#DLM58631)
+
+**wages** includes amounts payable to an employee in respect of services provided to the employer—
+
+- (a) for time; or
+- (b) for piece work; or
+- (c) wholly or in part by way of commission
 
 **wages and time record** means a wages and time record kept pursuant to [section 130](#DLM60375)
 
@@ -339,7 +347,9 @@ In this Act, unless the context otherwise requires,—
 - Section 5  **lawyer**: inserted, on 1 March 2017, by [section 4(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 5 **minimum entitlement provisions**: inserted, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **minimum entitlements**: repealed, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 5 **reinstatement**: inserted, on 12 December 2018, by [section 46](../2018/53-employment-relations-amendment-act-2018.md#LMS8203) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 5 **relevant Acts**: replaced, on 6 March 2015, by [section 5](../2014/61-employment-relations-amendment-act-2014.md#DLM5160214) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 5 **wages**: inserted, on 12 December 2018, by [section 4](../2018/53-employment-relations-amendment-act-2018.md#LMS73231) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -526,7 +536,16 @@ The object of this Part is—
 - (a) to recognise the role of unions in promoting their members' collective employment interests; and
 - (b) to provide for the registration of unions that are accountable to their members; and
 - (c) to confer on registered unions the right to represent their members in collective bargaining; and
-- (d) to provide representatives of registered unions with reasonable access to workplaces for purposes related to employment and union business.
+- (d) to provide representatives of registered unions with reasonable access to workplaces for purposes related to—
+  - (i) the employment of the union’s members; and
+  - (ii) the union’s business; and
+  - (iii) the health and safety of employees who are not members of the union.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(d): replaced, on 12 December 2018, by [section 5](../2018/53-employment-relations-amendment-act-2018.md#LMS136106) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
 
 ### Registration of unions and related matters
 
@@ -623,11 +642,11 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 
 #### 20 Access to workplaces
 
-(1) A representative of a union is entitled, in accordance with this section and [sections 20A](#DLM3640629) and [21](#DLM58646), to enter a workplace—
+(1) A representative of a union is entitled, in accordance with this section and [sections 20A](#DLM3640629) and [21](#DLM58646), to enter a workplace for 1 or more of the following purposes:
 
-- (a) for purposes related to the employment of its members; or
-- (b) for purposes related to the union's business; or
-- (c) both.
+- (a) purposes related to the employment of the union’s members:
+- (b) purposes related to the union’s business:
+- (c) purposes related to the health and safety of any employee on the premises who is not a member of the union, if the employee requests the assistance of a representative of the union on those matters.
 
 (2) The purposes related to the employment of a union's members include—
 
@@ -655,7 +674,7 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 
 <details><summary>Amendment history</summary>
 
-- Section 20(1): amended, on 1 April 2011, by [section 5](../2010/125-employment-relations-amendment-act-2010.md#DLM3172519) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 20(1): replaced, on 12 December 2018, by [section 7](../2018/53-employment-relations-amendment-act-2018.md#LMS136107) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 20(4): added, on 1 December 2004, by [section 9](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315924) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 20(4): amended, on 1 April 2011, by [section 5](../2010/125-employment-relations-amendment-act-2010.md#DLM3172519) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 20(5): added, on 1 December 2004, by [section 9](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315924) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
@@ -667,6 +686,15 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 #### 20A Representative of union must obtain consent to enter workplace
 
 (1) Before entering a workplace under [section 21](#DLM58646), a representative of a union must request and obtain the consent of the employer or a representative of the employer.
+
+(1A) However, subsection (1) does not apply to a representative of a union if,—
+
+- (a) at the time of the representative’s entry into the workplace,—
+  - (i) there is a collective agreement in force between the employer and the union; and
+  - (ii) the coverage clause in the collective agreement covers the work done by employees at the workplace; or
+- (b) at the time of the representative’s entry into the workplace,—
+  - (i) the union or the employer has initiated bargaining for a collective agreement; and
+  - (ii) the intended coverage of the collective agreement, as set out in the notice given in accordance with [section 42](#DLM58678), covers the work done by employees at the workplace.
 
 (2) If a representative of a union makes a request under subsection (1),—
 
@@ -681,6 +709,7 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 1 April 2011, by [section 6](../2010/125-employment-relations-amendment-act-2010.md#DLM3172520) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 20A(1A): inserted, on 12 December 2018, by [section 8](../2018/53-employment-relations-amendment-act-2018.md#LMS136108) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -715,12 +744,15 @@ For the purposes of [sections 20 to 25](#DLM58644), **workplace** does not inclu
 - (c) the date and time of entry; and
 - (d) the purpose or purposes of the entry.
 
+(5) Nothing in subsections (1) to (4) allows an employer to unreasonably deny a representative of a union access to a workplace.
+
 (5) *\[Repealed\]*
 
 1991 No 22 s 14(2)–(4)
 
 <details><summary>Amendment history</summary>
 
+- Section 21(5): inserted, on 12 December 2018, by [section 9](../2018/53-employment-relations-amendment-act-2018.md#LMS8127) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 21(5): repealed, on 1 April 2011, by [section 7](../2010/125-employment-relations-amendment-act-2010.md#DLM3172522) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
 </details>
@@ -775,6 +807,7 @@ Every person is liable to a penalty, imposed by the Authority, who, without lawf
 
 - (a) contravenes [section 20A(2)(a)](#DLM3640629) by unreasonably withholding consent in relation to a request by a representative of a union under [section 20A(1)](#DLM3640629) to enter a workplace; or
 - (ab) fails to give reasons in writing for withholding consent to access to a workplace in accordance with [section 20A(3)](#DLM3640629); or
+- (ac) refuses to permit a representative of a union who is entitled to enter a workplace to enter the workplace; or
 - (b) obstructs a representative of a union in entering a workplace or in doing anything reasonably necessary for or incidental to the purpose for entering the workplace; or
 - (c) wilfully fails to comply with [section 21](#DLM58646).
 
@@ -784,6 +817,7 @@ Every person is liable to a penalty, imposed by the Authority, who, without lawf
 
 - Section 25(a): substituted, on 1 April 2011, by [section 8](../2010/125-employment-relations-amendment-act-2010.md#DLM3172523) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 25(ab): inserted, on 1 April 2011, by [section 8](../2010/125-employment-relations-amendment-act-2010.md#DLM3172523) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 25(ac): inserted, on 12 December 2018, by [section 10](../2018/53-employment-relations-amendment-act-2018.md#LMS136109) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -1070,19 +1104,26 @@ The Authority or court may, in determining whether or not a union and an employe
 
 (2) Subsection (1) applies subject to [section 40(2)](#DLM58675).
 
-(3) If there is an applicable collective agreement in force, neither a union nor an employer may initiate bargaining earlier than 60 days before the date on which the collective agreement expires.
+(3) If there is an applicable collective agreement in force,—
 
-(4) However, if there is more than 1 applicable collective agreement in force that binds 1 or more unions or 1 or more employers, or both, that are intended to be parties to the bargaining, then neither a union nor an employer may initiate bargaining before the later of the following dates:
+- (a) a union must not initiate bargaining earlier than 60 days before the date on which the collective agreement expires:
+- (b) an employer must not initiate bargaining earlier than 40 days before the date on which the collective agreement expires.
 
-- (a) the date that is 120 days before the date on which the last applicable collective agreement expires; and
-- (b) the date that is 60 days before the date on which the first applicable collective agreement expires.
+(4) However, if there is more than 1 applicable collective agreement in force that binds 1 or more unions or 1 or more employers, or both, that are intended to be parties to the bargaining, then—
+
+- (a) a union must not initiate bargaining before the later of the following dates:
+  - (i) the date that is 120 days before the date on which the last applicable collective agreement expires:
+  - (ii) the date that is 60 days before the date on which the first applicable collective agreement expires:
+- (b) an employer must not initiate bargaining before the later of the following dates:
+  - (i) the date that is 100 days before the date on which the last applicable collective agreement expires:
+  - (ii) the date that is 40 days before the date on which the first applicable collective agreement expires.
 
 (5) For the purposes of this section, an applicable collective agreement is in force between a union and an employer if the agreement binds employees whose work is intended to come within the coverage clause in the collective agreement being bargained for.
 
 <details><summary>Amendment history</summary>
 
-- Section 41(3): replaced, on 6 March 2015, by [section 10](../2014/61-employment-relations-amendment-act-2014.md#DLM5728304) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 41(4): replaced, on 6 March 2015, by [section 10](../2014/61-employment-relations-amendment-act-2014.md#DLM5728304) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 41(3): replaced, on 12 December 2018, by [section 15](../2018/53-employment-relations-amendment-act-2018.md#LMS8135) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 41(4): replaced, on 12 December 2018, by [section 15](../2018/53-employment-relations-amendment-act-2018.md#LMS8135) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -1133,60 +1174,37 @@ The Authority or court may, in determining whether or not a union and an employe
 
 #### 44A Employer may opt out of bargaining for collective agreement, or for agreement to join collective agreement, involving 2 or more employers
 
-(1) This section applies to an employer that—
-
-- (a) is an intended party to bargaining—
-  - (i) for a single collective agreement involving 2 or more employers; or
-  - (ii) for an agreement for the employer to become a party to a concluded collective agreement involving 1 or more employers; and
-- (b) has received a notice initiating bargaining for the agreement.
-
-(2) The employer may, not later than 10 days after receiving the notice, opt out of bargaining for the agreement.
-
 <details><summary>Amendment history</summary>
 
-- Section 44A: inserted, on 6 March 2015, by [section 12](../2014/61-employment-relations-amendment-act-2014.md#DLM5728305) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 44A: repealed, on 12 December 2018, by [section 16](../2018/53-employment-relations-amendment-act-2018.md#LMS8136) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6400834"></a>
 
 #### 44B How to opt out
 
-(1) An employer that wishes to opt out of bargaining under [section 44A](#DLM6400828) must, within the time limit specified in [section 44A(2)](#DLM6400828), give notice (an **opt-out notice**) to all other intended parties identified in the notice initiating bargaining.
-
-(2) An opt-out notice must—
-
-- (a) be in writing and be signed by the employer or its duly authorised representative; and
-- (b) state that the employer has opted out of the bargaining in accordance with [section 44A](#DLM6400828).
-
-(3) An opt-out notice takes effect on and from the date on which it is given to all other intended parties identified in the notice initiating bargaining (*see* [section 42](#DLM58678)).
-
 <details><summary>Amendment history</summary>
 
-- Section 44B: inserted, on 6 March 2015, by [section 12](../2014/61-employment-relations-amendment-act-2014.md#DLM5728305) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 44B: repealed, on 12 December 2018, by [section 16](../2018/53-employment-relations-amendment-act-2018.md#LMS8136) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6408324"></a>
 
 #### 44C Effect of opting out
 
-(1) An employer that opts out of bargaining under [section 44A](#DLM6400828) ceases, on the date on which the opt-out notice takes effect under [section 44B(3)](#DLM6400834),—
-
-- (a) to be a party to bargaining for the agreement; and
-- (b) to have any further obligations under this Act in relation to that bargaining.
-
-(2) To avoid doubt,—
-
-- (a) an employer must opt out separately in relation to each notice given under [section 42](#DLM58678); and
-- (b) an employer that gives an opt-out notice may be included as an intended party in any subsequent notice given under [section 42](#DLM58678); and
-- (c) nothing in this section or [section 44A](#DLM6400828) or [44B](#DLM6400834) prevents an employer from opting out of bargaining for a collective agreement involving 2 or more employers that is intended to replace a previous collective agreement that covered those employers.
-
 <details><summary>Amendment history</summary>
 
-- Section 44C: inserted, on 6 March 2015, by [section 12](../2014/61-employment-relations-amendment-act-2014.md#DLM5728305) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 44C: repealed, on 12 December 2018, by [section 16](../2018/53-employment-relations-amendment-act-2018.md#LMS8136) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM58681"></a>
 
@@ -1528,7 +1546,7 @@ During facilitation, a party to bargaining for a collective agreement must deal 
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 March 2015, by [section 13](../2014/61-employment-relations-amendment-act-2014.md#DLM5728309) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Heading: repealed, on 12 December 2018, by [section 17](../2018/53-employment-relations-amendment-act-2018.md#LMS8137) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -1536,64 +1554,25 @@ During facilitation, a party to bargaining for a collective agreement must deal 
 
 #### 50K Authority may determine that bargaining has concluded
 
-(1) A party to bargaining for a collective agreement may apply to the Authority for a determination as to whether bargaining has concluded because of difficulties in concluding bargaining.
-
-(2) Where an application is made under subsection (1), the Authority—
-
-- (a) must consider whether an attempt has been made to resolve the difficulties by the use of—
-  - (i) mediation or further mediation under [section 159](#DLM60936); or
-  - (ii) facilitation under [sections 50B to 50I](#DLM58691); and
-- (b) may direct the parties to try to resolve the difficulties by mediation or further mediation; but
-- (c) if any of the grounds in [section 50C(1)](#DLM58693) exist, must direct that facilitation be used before the Authority investigates the matter, unless the Authority considers that use of facilitation—
-  - (i) will not contribute constructively to resolve the difficulties; or
-  - (ii) will not, in all the circumstances, be in the public interest; or
-  - (iii) will undermine the urgent nature of the process; or
-  - (iv) will be otherwise impractical or inappropriate in the circumstances.
-
-(3) If the Authority determines that bargaining has concluded,—
-
-- (a) the Authority must make a declaration to that effect; and
-- (b) none of the parties to that bargaining may initiate further bargaining earlier than 60 days after the date of the declaration without the agreement of the other party or parties concerned.
-
-(4) If the Authority determines that bargaining has not concluded,—
-
-- (a) the Authority may make a recommendation as to the process that the parties should follow to resolve the difficulties; and
-- (b) none of the parties to that bargaining may make another application under subsection (1) in respect of that bargaining until the process recommended by the Authority has been followed.
-
-(5) If the Authority determines that bargaining has not concluded, but does not make a recommendation under subsection (4)(a), none of the parties to that bargaining may make another application under subsection (1) in respect of that bargaining earlier than 60 days after the date of the determination without the agreement of the other party or parties concerned.
-
-(6) This section applies subject to [section 50KA](#DLM6400849).
-
 <details><summary>Amendment history</summary>
 
-- Section 50K: inserted, on 6 March 2015, by [section 13](../2014/61-employment-relations-amendment-act-2014.md#DLM5728309) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 50K: repealed, on 12 December 2018, by [section 17](../2018/53-employment-relations-amendment-act-2018.md#LMS8137) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6400849"></a>
 
 #### 50KA Declaration or determination under section 50K not to be made if breach of duty of good faith by party seeking declaration
 
-(1) The Authority must dismiss an application made under [section 50K(1)](#DLM6400851) and must refuse to make a declaration or determination under section 50K(3) or (4) if the Authority is satisfied that the party seeking the declaration has failed to observe good faith as described in subsection (3).
-
-(2) However, the Authority is not precluded from making a declaration or determination if the party seeking the declaration has failed to observe good faith, but the Authority is satisfied that the party has rectified the failure.
-
-(3) The failures to observe good faith are as follows:
-
-- (a) a failure to comply with the duty of good faith in [section 4](#DLM58328), if the failure—
-  - (i) relates to the collective bargaining in respect of which the declaration is sought; and
-  - (ii) has undermined the collective bargaining:
-- (b) a failure to deal in good faith in any mediation or facilitation directed by the Authority under [section 50K(2)](#DLM6400851) (whether in relation to the Authority or the other party or parties to the collective bargaining).
-
-(4) To avoid doubt, for the purposes of subsection (3)(a), a failure may relate to a matter before or after the application for the determination is made.
-
-(5) If the Authority is precluded by subsection (1) from making a declaration or a determination, the Authority may make orders or recommendations or issue directions about what steps the parties to the collective bargaining ought to or must take, including (but not limited to) how the party who has failed to observe good faith may rectify the failure.
-
 <details><summary>Amendment history</summary>
 
-- Section 50KA: inserted, on 6 March 2015, by [section 14](../2014/61-employment-relations-amendment-act-2014.md#DLM6288401) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 50KA: repealed, on 12 December 2018, by [section 17](../2018/53-employment-relations-amendment-act-2018.md#LMS8137) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 ### Collective agreements
 
@@ -1635,23 +1614,17 @@ During facilitation, a party to bargaining for a collective agreement must deal 
 
 (2) This subsection is complied with if the union or the employer initiated collective bargaining before the collective agreement expired and for the purpose of replacing the collective agreement.
 
-(2A) However, a collective agreement that binds 2 or more employers continues in force in relation to an employer that has opted out of bargaining under [section 44A](#DLM6400828), but only—
-
-- (a) if (after the employer's opt-out notice takes effect and before the collective agreement expires) the employer or the union initiated collective bargaining for the purpose of replacing the collective agreement; and
-- (b) for the period (not exceeding 12 months) during which bargaining continues for a collective agreement to replace the collective agreement that has expired.
+(2A) *\[Repealed\]*
 
 (3) The period is the period (not exceeding 12 months) during which bargaining continues for a collective agreement to replace the collective agreement that has expired.
 
-(4) However, for the purposes of calculating the period referred to in subsection (2A)(b) or (3), the period referred to in [section 50K(3)(b)](#DLM6400851) is to be disregarded if—
-
-- (a) the Authority or the court determines that the collective bargaining has concluded; and
-- (b) the determination has been successfully challenged or appealed against.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 53(2): amended, on 6 March 2015, by [section 15(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728312) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 53(2A): inserted, on 6 March 2015, by [section 15(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728312) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 53(4): inserted, on 6 March 2015, by [section 15(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728312) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 53(2A): repealed, on 12 December 2018, by [section 18](../2018/53-employment-relations-amendment-act-2018.md#LMS8138) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 53(4): repealed, on 12 December 2018, by [section 18](../2018/53-employment-relations-amendment-act-2018.md#LMS8138) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -2124,6 +2097,14 @@ The object of this Part is—
 
 </details>
 
+### Specific terms and conditions of employment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 December 2018, by [section 25](../2018/53-employment-relations-amendment-act-2018.md#LMS71081) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
 <a id="DLM59159"></a>
 
 #### 65A Deduction of union fees
@@ -2436,6 +2417,14 @@ An employee is entitled to refuse to perform work in addition to any guaranteed 
 <details><summary>Amendment history</summary>
 
 - Section 67H: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Unfair bargaining
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 December 2018, by [section 26](../2018/53-employment-relations-amendment-act-2018.md#LMS71083) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -4723,13 +4712,13 @@ The object of this Part is—
 - (a) to recognise that the requirement that a union and an employer must deal with each other in good faith does not preclude certain strikes and lockouts being lawful (as defined in this Part); and
 - (b) to define lawful and unlawful strikes and lockouts; and
 - (ba) to provide notice requirements for all strikes and lockouts; and
-- (bb) to provide for specified pay deductions, and to specify how the amount of such deductions must be calculated; and
+- (bb) *\[Repealed\]*
 - (c) to ensure that where a strike or lockout is threatened in an essential service, there is an opportunity for a mediated solution to the problem.
 
 <details><summary>Amendment history</summary>
 
 - Section 80(ba): inserted, on 6 March 2015, by [section 53](../2014/61-employment-relations-amendment-act-2014.md#DLM5160301) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 80(bb): inserted, on 6 March 2015, by [section 53](../2014/61-employment-relations-amendment-act-2014.md#DLM5160301) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 80(bb): repealed, on 12 December 2018, by [section 27](../2018/53-employment-relations-amendment-act-2018.md#LMS8151) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -4951,6 +4940,8 @@ Participation in a strike or lockout is lawful if the employees who strike have,
   - (ii) are covered by the bargaining; and
   - (iii) are employed in the relevant part of the workplace or at any particular place or places where the work is carried on.
 
+(3A) An omission or error in any information specified under subsection (2)(b) or a failure to comply with subsection (3)(a) does not affect the validity of the notice if the omission, error, or failure is minor and technical only.
+
 (4) To avoid doubt, this section does not apply if notice is required under any of the following provisions:
 
 - (a) [section 90](#DLM59985) (strikes in essential services):
@@ -4960,6 +4951,7 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 6 March 2015, by [section 55](../2014/61-employment-relations-amendment-act-2014.md#DLM5160303) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 86A(3A): inserted, on 12 December 2018, by [section 28](../2018/53-employment-relations-amendment-act-2018.md#LMS70151) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -5247,7 +5239,7 @@ Where the chief executive receives a notice of intention to strike or lock out u
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Heading: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -5255,33 +5247,19 @@ Where the chief executive receives a notice of intention to strike or lock out u
 
 #### 95A Meaning of partial strike and specified pay deduction
 
-In this Act,—
-
-**partial strike**—
-
-- (a) means an act of the employees who are a party to the strike in continuing to perform some work for their employer or employers during the strike instead of wholly discontinuing their employment during the strike, and includes without limitation—
-  - (i) a partial discontinuance of work through a refusal or failure to accept engagement for work that forms part of the employees' normal duties:
-  - (ii) a reduction in the employees' normal performance of work, normal output, or normal rate of work:
-- (b) means an act of the employees who are a party to the strike in breaking their employment agreement, whether or not the act involves any reduction in the employees' normal duties, normal performance of work, normal output, or normal rate of work
-
-**specified pay deduction** means a deduction—
-
-- (a) made, or to be made, from an employee's salary or wages in accordance with [section 95B](#DLM6406644); and
-- (b) either—
-  - (i) calculated in accordance with [section 95D(1) and (2)](#DLM6406646); or
-  - (ii) imposed at a flat rate of 10% under [section 95D(3)](#DLM6406646).
-
 <details><summary>Amendment history</summary>
 
-- Section 95A: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95A: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 ### Specified pay deductions in relation to partial strike
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Heading: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -5289,111 +5267,55 @@ In this Act,—
 
 #### 95B Employer may make specified pay deductions in relation to partial strike
 
-(1) Where there is a partial strike, the employer may make specified pay deductions from the salary or wages of an employee who is a party to the strike.
-
-(2) However, the employer must not make a specified pay deduction—
-
-- (a) if the partial strike is lawful on the grounds referred to in [section 84](#DLM59975) (which relates to lawful strikes on the grounds of safety or health); or
-- (b) if—
-  - (i) the employee is paid by piecework; and
-  - (ii) the partial strike results in the employee reducing his or her normal output; or
-- (c) if the partial strike involves—
-  - (i) a refusal to work overtime; or
-  - (ii) a refusal to perform call-out work if the employee would otherwise receive a special payment for performing that work.
-
-(3) Before making any deduction, the employer must comply with the notice requirements in [section 95C](#DLM6406652).
-
-(4) The amount of the deduction must be calculated in accordance with [section 95D](#DLM6406646).
-
-(5) To avoid doubt,—
-
-- (a) deductions under this section may only relate to the employee's salary or wages that would have been payable for the work performed by that employee had the partial strike not occurred:
-- (b) an employer may make deductions under this section without having to suspend or lock out the employee.
-
 <details><summary>Amendment history</summary>
 
-- Section 95B: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95B: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6406652"></a>
 
 #### 95C Notice of specified pay deduction
 
-(1) Where an employer has received notice of a partial strike, and the employer intends to make specified pay deductions in relation to that strike, the employer must give notice to each employee who is a party to the strike that the employer will make those deductions.
-
-(2) A notice under subsection (1) must be in writing and must—
-
-- (a) be given—
-  - (i) before the deduction is made; and
-  - (ii) within the pay period during which the deduction or (if the deductions are to be ongoing) the first deduction is to be made; and
-- (b) specify the pay period or periods during which deductions will be made.
-
-(3) Where 2 or more of the employer's employees are parties to a partial strike, the employer may, instead of giving notice to each of those employees, give notice under this section by—
-
-- (a) providing a single notice to all those employees or their union; or
-- (b) providing a notice, with the same wording, to each of those employees.
-
-(4) To avoid doubt,—
-
-- (a) an employer may choose the method of giving notice under this section:
-- (b) the validity of a notice is not affected merely because it is also given to employees who are not subject to the specified pay deduction (for example, non-striking employees):
-- (c) where the partial strike continues over more than 1 pay period, the employer is not required to give notice more than once:
-- (d) a notice under this section is not required to specify the amount or proportion of the pay deduction.
-
 <details><summary>Amendment history</summary>
 
-- Section 95C: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95C: repealed, on 12 December 2018, by section 29 of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6406646"></a>
 
 #### 95D Calculation of specified pay deduction
 
-(1) An employer must calculate the amount of a specified pay deduction by—
-
-- (a) identifying, for the employee or group of employees, the usual hours of work for the day of the partial strike; and
-- (b) identifying the work that the employee or employees will not be performing because of that strike (which must be by reference to the information contained in the relevant strike notice); and
-- (c) estimating how much time the employee or employees would, but for the strike, have spent performing the work referred to in paragraph (b) on the day of the strike; and
-- (d) calculating the time referred to in paragraph (c) as a percentage of the employee's or employees' usual hours of work (as identified for the purposes of paragraph (a)).
-
-(2) The percentage referred to in subsection (1)(d) is the percentage of the employee's or employees' wages that may be deducted.
-
-(3) However, despite subsections (1) and (2), an employer may choose, instead of calculating and applying a deduction in accordance with those provisions, to impose a 10% deduction on the employee's or employees' wages, regardless of whether the amount of deduction calculated in accordance with subsection (1) would have been more or less than 10%.
-
-(4) An employer may make a specified pay deduction under subsection (1) or (3), as the case may be, in respect of a group of employees only if each member of the group performs work of the same, or a similar, nature.
-
 <details><summary>Amendment history</summary>
 
-- Section 95D: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95D: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6408440"></a>
 
 #### 95E Relationship between specified pay deduction and minimum wage
 
-(1) [Section 6](../1983/115-minimum-wage-act-1983.md#DLM74418) of the Minimum Wage Act 1983 must be read as not applying to an employee who receives payment at less than the applicable minimum rate of wages prescribed under [section 4](../1983/115-minimum-wage-act-1983.md#DLM74414), [4A](../1983/115-minimum-wage-act-1983.md#DLM5174301), or [4B](../1983/115-minimum-wage-act-1983.md#DLM5174309) of that Act if the payment—
-
-- (a) is the result of a specified wage deduction; or
-- (b) is, in the case of an employee who is paid by piecework, the result of—
-  - (i) the employee being party to a partial strike; and
-  - (ii) the employee's normal output being reduced because of the employee being party to that partial strike.
-
-(2) Subsection (1)(a) applies only in relation to a period during which deductions may be made under [sections 95B to 95D](#DLM6406644).
-
 <details><summary>Amendment history</summary>
 
-- Section 95E: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95E: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 ### Rights of union in relation to specified pay deductions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Heading: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -5401,59 +5323,37 @@ In this Act,—
 
 #### 95F Union may request information about specified pay deduction
 
-(1) Where an employee or a group of employees considers that the employer has incorrectly made a specified pay deduction in relation to that employee or those employees, the union representing that employee or those employees may request that the employer provide the union with information relied on to make the specified pay deduction under [section 95D](#DLM6406646).
-
-(2) A request under subsection (1) must—
-
-- (a) be in writing; and
-- (b) be made as soon as is reasonably practicable after the pay day on which the deduction was first made.
-
-(3) To avoid doubt, this section does not permit an employee, or a group of employees, to request the information from the employee's, or employees', employer.
-
 <details><summary>Amendment history</summary>
 
-- Section 95F: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95F: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6406673"></a>
 
 #### 95G Employer must respond to request for information about specified pay deduction
 
-(1) Where an employer has received a request under [section 95F](#DLM6406666), the employer must provide the union with—
-
-- (a) all information relied on by the employer to make the specified pay deduction under [section 95D](#DLM6406646); and
-- (b) an explanation of how the calculation under [section 95D(1) and (2)](#DLM6406646), or the 10% deduction under section 95D(3), was applied to make the deduction from the employee's or employees' wages under [section 95B](#DLM6406644).
-
-(2) The information and explanation required under subsection (1) must be provided—
-
-- (a) in writing; and
-- (b) as soon as is reasonably practicable after the employer receives the request.
-
 <details><summary>Amendment history</summary>
 
-- Section 95G: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95G: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6408446"></a>
 
 #### 95H Resolution of problem relating to specified pay deduction
 
-(1) Where, having considered the information and explanation provided under [section 95G](#DLM6406673), the employee or group of employees is not satisfied that the specified pay deduction was made correctly, the union, on behalf of that employee or those employees, must give the employer notice of that fact, and the matter must be dealt with as an employment relationship problem.
-
-(2) The notice under subsection (1) must be provided—
-
-- (a) in writing; and
-- (b) as soon as is reasonably practicable after the union receives the information and explanation.
-
-(3) Where the employer and the union are unable to resolve the problem (including by way of mediation), the union may lodge an application with the Authority in accordance with [section 158](#DLM60935).
-
 <details><summary>Amendment history</summary>
 
-- Section 95H: inserted, on 6 March 2015, by [section 62](../2014/61-employment-relations-amendment-act-2014.md#DLM5160316) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 95H: repealed, on 12 December 2018, by [section 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 ### Employer's liability for wages during lockout
 
@@ -5536,39 +5436,33 @@ If a strike or lockout occurs, the employer of the employees participating in th
 
 - (a) to stop a strike or lockout that is occurring or to prevent a threatened strike or lockout; or
 - (b) to stop any picketing related to a strike or lockout or to prevent any threatened picketing related to a strike or lockout; or
-- (c) to stop a specified pay deduction that is being, or is to be, made.
+- (c) *\[Repealed\]*
 
 (2) No other court has jurisdiction to hear and determine any action or proceedings seeking the grant of an injunction—
 
 - (a) to stop a strike or lockout that is occurring or to prevent a threatened strike or lockout; or
 - (b) to stop any picketing related to a strike or lockout or to prevent any threatened picketing related to a strike or lockout; or
-- (c) to stop a specified pay deduction that is being, or is to be, made.
+- (c) *\[Repealed\]*
 
 (3) Where any action or proceedings seeking the grant of an injunction to stop a strike or lockout or to prevent a threatened strike or lockout are commenced in the court, and the court is satisfied that participation in the strike or lockout is lawful under [section 83](#DLM59974) or [section 84](#DLM59975),—
 
 - (a) the court must dismiss that action or those proceedings; and
 - (b) no proceedings seeking the grant of an injunction to stop that strike or lockout or to prevent that threatened strike or lockout may be commenced in the District Court or the High Court.
 
-(4) Subsection (5) applies where any action or proceedings seeking the grant of an injunction to stop a specified pay deduction that is being, or is to be, made are commenced in the court, and the court is satisfied that—
+(4) *\[Repealed\]*
 
-- (a) notice has been given in accordance with [section 95C](#DLM6406652); and
-- (b) the deduction has been correctly calculated in accordance with [section 95D](#DLM6406646).
-
-(5) Where the court is satisfied of the matters specified in subsection (4)(a) and (b),—
-
-- (a) the court must dismiss that action or those proceedings; and
-- (b) no proceedings seeking the grant of an injunction to stop that specified pay deduction being made may be commenced in the District Court or the High Court.
+(5) *\[Repealed\]*
 
 1991 No 22 s 74
 
 <details><summary>Amendment history</summary>
 
 - Section 100(1)(b): amended, on 6 March 2015, by [section 63(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 100(1)(c): inserted, on 6 March 2015, by [section 63(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 100(1)(c): repealed, on 12 December 2018, by [section 30(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 100(2)(b): amended, on 6 March 2015, by [section 63(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 100(2)(c): inserted, on 6 March 2015, by [section 63(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 100(4): inserted, on 6 March 2015, by [section 63(5)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 100(5): inserted, on 6 March 2015, by [section 63(5)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160332) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 100(2)(c): repealed, on 12 December 2018, by [section 30(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 100(4): repealed, on 12 December 2018, by [section 30(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 100(5): repealed, on 12 December 2018, by [section 30(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -6246,18 +6140,18 @@ Where the Authority or the court determines that an employee has a personal grie
 
 <a id="DLM60368"></a>
 
-#### 125 Remedy of reinstatement
+#### 125 Reinstatement to be primary remedy
 
 (1) This section applies if—
 
-- (a) it is determined that the employee has a personal grievance; and
-- (b) the remedies sought by or on behalf of an employee in respect of a personal grievance include reinstatement (as described in [section 123(1)(a)](#DLM60364)).
+- (a) the remedies sought by, or on behalf of, an employee in respect of a personal grievance include reinstatement; and
+- (b) it is determined that the employee did have a personal grievance.
 
-(2) The Authority may, whether or not it provides for any of the other remedies specified in [section 123](#DLM60364), provide for reinstatement if it is practicable and reasonable to do so.
+(2) If this section applies, the Authority or court must provide for reinstatement wherever practicable and reasonable, irrespective of whether it provides for any other remedy as specified in [section 123](#DLM60364).
 
 <details><summary>Amendment history</summary>
 
-- Section 125: substituted, on 1 April 2011, by [section 16](../2010/125-employment-relations-amendment-act-2010.md#DLM3172532) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 125: replaced, on 12 December 2018, by [section 47](../2018/53-employment-relations-amendment-act-2018.md#LMS8205) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -7990,7 +7884,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (c) matters about whether a person is an employee (not being matters arising on an application under [section 6(5)](#DLM58619)):
 - (ca) facilitating bargaining under [sections 50A to 50I](#DLM58689):
 - (cb) fixing the provisions of a collective agreement under [section 50J](#DLM59109):
-- (cba) determining whether bargaining has concluded under [section 50K](#DLM6400851):
+- (cba) *\[Repealed\]*
 - (cc) determining whether an employer has complied with [section 69AAE](#DLM1398216):
 - (d) matters alleged to arise under [section 68](#DLM59166) because a party to an individual employment agreement has bargained unfairly:
 - (da) investigating bargaining under [section 69O](#DLM59654) and, if necessary, determining redundancy entitlements under that section:
@@ -8003,7 +7897,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (j) matters about whether a person is entitled to be a member of a union:
 - (k) matters related to a failure by a union to comply with its rules:
 - (l) any proceedings related to a strike or lockout (other than those founded on tort or seeking an injunction):
-- (la) any proceedings related to the application of [section 95D](#DLM6406646):
+- (la) *\[Repealed\]*
 - (m) actions for the recovery of penalties—
   - (i) under this Act for a breach of an employment agreement:
   - (ii) under this Act for a breach of any provision of this Act (being a provision that provides for the penalty to be recovered in the Authority):
@@ -8022,7 +7916,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (r) any other action (being an action that is not directly within the jurisdiction of the court) arising from or related to the employment relationship or related to the interpretation of this Act (other than an action founded on tort):
 - (s) determinations under such other powers and functions as are conferred on it by this or any other Act.
 
-(2) Except as provided in subsection (1)(ca), (cb), (cba), (d), (da), and (f), the Authority does not have jurisdiction to make a determination about any matter relating to—
+(2) Except as provided in subsection (1)(ca), (cb), (d), (da), and (f), the Authority does not have jurisdiction to make a determination about any matter relating to—
 
 - (a) bargaining; or
 - (b) the fixing of new terms and conditions of employment.
@@ -8035,18 +7929,19 @@ If a matter before the Authority relates principally to an alleged breach of emp
 
 - Section 161(1)(ca): inserted, on 1 December 2004, by [section 55(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(cb): inserted, on 1 December 2004, by [section 55(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 161(1)(cba): inserted, on 6 March 2015, by [section 66(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 161(1)(cba): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(cc): inserted, on 1 July 2008, by [section 6](../2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md#DLM1034691) of the Employment Relations (Flexible Working Arrangements) Amendment Act 2007 (2007 No 105).
 - Section 161(1)(da): inserted, on 1 December 2004, by [section 55(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 161(1)(la): inserted, on 6 March 2015, by [section 66(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 161(1)(la): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 - Section 161(1)(m)(iii): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 161(1)(m)(iiia): inserted, on 25 February 2016, by [section 31(3)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qb): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qc): inserted, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 161(2): amended, on 12 December 2018, by [section 35(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(2): amended, on 6 March 2015, by [section 66(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(2): amended, on 1 December 2004, by [section 55(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
@@ -10460,6 +10355,41 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 </details>
 
+<a id="LMS148619"></a>
+
+#### 237A Amendments to Schedule 1A
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 1A](#DLM61724) to add, delete, or amend categories of employees.
+
+(2) The Minister may recommend the making of an Order in Council to amend [Schedule 1A](#DLM61724) to add a category of employees only if the Minister is satisfied that the employees in the category of employees—
+
+- (a) are employed in a sector in which restructuring of an employer’s business occurs frequently; and
+- (b) have terms and conditions of employment that tend to be undermined by the restructuring of an employer’s business; and
+- (c) have little bargaining power.
+
+(3) The Minister may recommend the making of an Order in Council to amend [Schedule 1A](#DLM61724) to amend a category of employees only if the Minister is satisfied that the employees in the category of employees (if the category is amended in accordance with the recommendation) will satisfy the criteria in subsection (2).
+
+(4) The Minister may recommend the making of an Order in Council to amend [Schedule 1A](#DLM61724) to delete a category of employees only if the Minister is satisfied that the employees in the category of employees no longer satisfy the criteria in subsection (2).
+
+(5) Before recommending the making of an Order in Council to amend [Schedule 1A](#DLM61724), the Minister must—
+
+- (a) receive a request to add, amend, or delete a category of employees from a person or an organisation that—
+  - (i) clearly identifies the category of employees to which the request relates; and
+  - (ii) specifies the sector in which the category of employees provides service; and
+  - (iii) includes evidence that the relevant employees satisfy or no longer satisfy (as applicable) the criteria in subsection (2); and
+- (b) receive a report from the department on whether the employees in the category of employees satisfy the criteria in subsection (2); and
+- (c) provide the report to, and consult, any employers, employees, representatives of employers or employees, or other persons or organisations as the Minister considers appropriate.
+
+(6) Nothing in subsection (5)(c) requires the making available of information that could properly be withheld in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) if the information were requested under that Act.
+
+(7) In this section, **restructuring** has the same meaning as in [section 69B](#DLM59181).
+
+<details><summary>Amendment history</summary>
+
+- Section 237A: inserted, on 12 December 2018, by [section 48](../2018/53-employment-relations-amendment-act-2018.md#LMS69188) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
 <a id="DLM61482"></a>
 
 #### 237A Amendments to Schedule 1A
@@ -10757,11 +10687,21 @@ The application, savings, and transitional provisions set out in [Schedule 1AA](
 
 </details>
 
+<a id="LMS148640"></a>
+
+## Part 1 Provisions relating to Employment Relations Amendment Act 2014, Employment Relations Amendment Act 2016, and Employment Relations Amendment Act (No 2) 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 heading: inserted, on 12 December 2018, by [section 49(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8207) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
 <a id="DLM6803856"></a>
 
 #### 1 Interpretation
 
-In this schedule,—
+In this Part,—
 
 **2014 Act** means the [Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201)
 
@@ -10772,6 +10712,7 @@ In this schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: replaced, on 1 March 2017, by [section 16(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944163) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Schedule 1AA clause 1: amended, on 12 December 2018, by [section 49(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8207) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -10873,6 +10814,123 @@ A person holding office as a temporary Judge under [section 207](#DLM61413) imme
 - Schedule 1AA clause 4: inserted, on 1 March 2017, by [section 16(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944163) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 
 </details>
+
+<a id="LMS148675"></a>
+
+## Part 2 Provisions relating to Employment Relations Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 12 December 2018, by [section 49(3)](../2018/53-employment-relations-amendment-act-2018.md#LMS8207) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
+<a id="LMS148677"></a>
+
+#### 5 Interpretation
+
+In this Part, **2018 Act** means the [Employment Relations Amendment Act 2018](../2018/53-employment-relations-amendment-act-2018.md#LMS8110).
+
+### Provisions relating to collective bargaining and unions
+
+<a id="LMS148680"></a>
+
+#### 6 Duty to conclude applies to bargaining initiated before commencement
+
+[Sections 31 to 33](#DLM58659) of this Act (as amended by [sections 12 to 14](../2018/53-employment-relations-amendment-act-2018.md#LMS8130) of the 2018 Act) apply to all bargaining that has not concluded before the commencement of sections 12 to 14 of the 2018 Act, whether the bargaining was initiated before or on the commencement of sections 12 to 14 of the 2018 Act.
+
+<a id="LMS148691"></a>
+
+#### 7 Existing opt-out notice under section 44B continues to have effect
+
+[Sections 44B(3)](#DLM6400834), [44C](#DLM6408324), and [53(2A)](#DLM59114) (as they were immediately before they were repealed by [sections 16 and 18](../2018/53-employment-relations-amendment-act-2018.md#LMS8136) of the 2018 Act) continue to apply in relation to an opt-out notice given before the commencement of this clause in accordance with section 44B (as it was immediately before it was repealed by section 16 of the 2018 Act).
+
+<a id="LMS148692"></a>
+
+#### 8 Existing declarations or determinations under section 50K continue to have effect
+
+(1) The following continue to have effect as if [sections 17](../2018/53-employment-relations-amendment-act-2018.md#LMS8137), [18](../2018/53-employment-relations-amendment-act-2018.md#LMS8138), and [35](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the 2018 Act had not come into force:
+
+- (a) any declaration or determination made by the Authority under [section 50K(3) or (4)](#DLM6400851) or [50KA(2)](#DLM6400849) before the commencement of this clause:
+- (b) any orders or recommendations made by, or directions issued by, the Authority under [section 50KA(5)](#DLM6400849) before the commencement of this clause.
+
+(2) [Sections 53(4)](#DLM59114) and [161(1)(cba)](#DLM60939) (as they were immediately before they were repealed by [sections 18](../2018/53-employment-relations-amendment-act-2018.md#LMS8138) and [35](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the 2018 Act) continue to apply in relation to any declaration or determination made by the Authority under [section 50K(3)](#DLM6400851) before the commencement of this clause.
+
+(3) However, an application made under [section 50K](#DLM6400851) (as it was immediately before it was repealed by [section 17](../2018/53-employment-relations-amendment-act-2018.md#LMS8137) of the 2018 Act) that is not determined or dismissed before the commencement of this clause must be treated as if it had not been made.
+
+<a id="LMS148696"></a>
+
+#### 9 Requirement for collective agreement to include rates of wages or salary applies only to collective agreement concluded on or after commencement
+
+(1) [Section 54](#DLM59115) (as amended by [section 19](../2018/53-employment-relations-amendment-act-2018.md#LMS8139) of the 2018 Act) applies to a collective agreement concluded on or after the commencement of section 19 of the 2018 Act whether bargaining for the agreement was initiated before, on, or after the commencement of section 19 of the 2018 Act.
+
+(2) [Section 54](#DLM59115) (as it was immediately before it was amended by [section 19](../2018/53-employment-relations-amendment-act-2018.md#LMS8139) of the 2018 Act) continues to apply to a collective agreement concluded before the commencement of section 19 of the 2018 Act.
+
+<a id="LMS148697"></a>
+
+#### 10 Amendments relating to new employees apply to employees who enter into IEAs on or after commencement
+
+(1) [Sections 62](#DLM59143) and 62A of this Act (as inserted by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the 2018 Act) apply to a new employee who commences work with an employer, or signs an employment agreement with an employer, on or after the commencement of section 22 of the 2018 Act.
+
+(2) Section 63B of this Act (as inserted by [section 24](../2018/53-employment-relations-amendment-act-2018.md#LMS71070) of the 2018 Act) applies to an employer who is bargaining with an individual on or after the commencement of section 24 of the 2018 Act for terms and conditions of employment for the first 30 days of the individual’s employment under [section 62](#DLM59143) (as inserted by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the 2018 Act) whether the bargaining was initiated before, on, or after the commencement of section 22 of the 2018 Act.
+
+<a id="LMS148702"></a>
+
+#### 11 Union may provide information about role and functions of union for employer to pass on to new employees before commencement of section 24 of 2018 Act
+
+(1) If the union requests, on or after the commencement of [section 11](../2018/53-employment-relations-amendment-act-2018.md#LMS73151) of the 2018 Act but before the commencement of [section 24](../2018/53-employment-relations-amendment-act-2018.md#LMS71070) of the 2018 Act, that an employer provide certain specified information to new employees, the reference to section 63B(3)(b) in section 30A (as inserted by [section 11](../2018/53-employment-relations-amendment-act-2018.md#LMS73151) of the 2018 Act) must be read as if section 63B(3)(b) had already commenced.
+
+(2) However, an employer who receives information under section 30A before the commencement of [section 24](../2018/53-employment-relations-amendment-act-2018.md#LMS71070) of the 2018 Act is required to provide the information only on or after the commencement of section 63B(3)(b) (as inserted by section 24 of the 2018 Act).
+
+<a id="LMS148703"></a>
+
+#### 12 Specified pay deductions must cease on commencement
+
+(1) An employer who is making specified pay deductions from the salary or wages of an employee under [section 95B](#DLM6406644) must cease the deductions on the commencement of [sections 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) and [30](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the 2018 Act.
+
+(2) [Sections 95F to 95H](#DLM6406666) and [section 100(1)(c), (2)(c), (4), and (5)](#DLM60301) (as they were immediately before they were repealed by [sections 29](../2018/53-employment-relations-amendment-act-2018.md#LMS8152) and [30](../2018/53-employment-relations-amendment-act-2018.md#LMS8153) of the 2018 Act) continue to apply in relation to any specified pay deductions made before the commencement of this clause.
+
+### Provisions relating to trial periods of 90 days or less
+
+<a id="LMS148715"></a>
+
+#### 13 Trial provisions contained in employment agreements entered into before commencement continue to apply
+
+A trial provision contained in an employment agreement entered into before the commencement of [sections 36](../2018/53-employment-relations-amendment-act-2018.md#LMS8167) and [37](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the 2018 Act in accordance with [section 67A](#DLM1867204) (as it was immediately before it was replaced by section 36) of the 2018 Act continues to apply as if sections 36 and 37 of the 2018 Act had not commenced.
+
+### Provision relating to rest breaks and meal breaks
+
+<a id="LMS148716"></a>
+
+#### 14 Employees receiving compensatory measures before commencement of section 43 of 2018 Act
+
+(1) This provision applies to an employee who is receiving compensatory measures under [sections 69ZEA](#DLM6405981) and [69ZEB](#DLM6408405) (as they were immediately before they were replaced by [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the 2018 Act) (**existing compensatory measures**).
+
+(2) On the commencement of [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the 2018 Act, if an exemption under [section 69ZEA(1)](#DLM6405981) applies to an employer providing existing compensatory measures,—
+
+- (a) the employer and employee may agree that any rest breaks and meal breaks are to be taken in a different manner (including the number and timing of breaks) than that specified in [Part 6D](#DLM1940668); but
+- (b) if the employer and employee are unable to reach agreement under paragraph (a), the employee is entitled to, and the employee’s employer must provide the employee with, compensatory measures in accordance with [section 69ZEB](#DLM6408405) (as replaced by [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the 2018 Act).
+
+(3) On the commencement of [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the 2018 Act, if an exemption under [section 69ZEA(1)](#DLM6405981) does not apply to an employer providing existing compensatory measures, the employee is entitled to, and the employee’s employer must provide the employee with, rest breaks and meal breaks in accordance with [sections 69ZD](#DLM1940671) and [69ZE](#DLM1940672) (as replaced by section 43 of the 2018 Act).
+
+(4) On and from the commencement of [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the 2018 Act, the employee continues to be entitled to receive the existing compensatory measures until the earlier of the following:
+
+- (a) the coming into force of an agreement between the employer and the employee under subclause (2)(a):
+- (b) the employer provides the employee with compensatory measures under subclause (2)(b).
+
+(5) The provisions of this clause have effect despite any provision to the contrary in any contract or agreement.
+
+### Provision relating to remedy of reinstatement
+
+<a id="LMS148739"></a>
+
+#### 15 Remedy of reinstatement in personal grievance proceedings
+
+(1) Any personal grievance proceedings brought before the Authority or the court (or a court on appeal), but not finally determined or completed, before the commencement of this clause must be determined or completed under the law as it was at the time the proceedings were brought.
+
+(2) Any personal grievance proceedings brought before the Authority or the court (or a court on appeal) on or after the commencement of this clause must be determined in accordance with [section 125](#DLM60368) as replaced by [section 47](../2018/53-employment-relations-amendment-act-2018.md#LMS8205) of the 2018 Act.
+
+(3) Subclause (2) applies irrespective of whether the action alleged to amount to a personal grievance occurred or came to the notice of the employee before, on, or after the commencement of [section 47](../2018/53-employment-relations-amendment-act-2018.md#LMS8205) of the 2018 Act.
 
 <a id="DLM61702"></a>
 
@@ -13058,6 +13116,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Employment Relations Amendment Act 2018](../2018/53-employment-relations-amendment-act-2018.md#LMS8110) (2018 No 53)
 
 Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24): [section 20](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172)
 
