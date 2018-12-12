@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Wages Protection Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/143-wages-protection-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/143-wages-protection-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/143-wages-protection-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/143/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/143-wages-protection-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/143-wages-protection-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/143-wages-protection-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/143/en/2018-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 12 December 2018
 
 **Assent:** 16 December 1983
 
@@ -144,7 +144,7 @@ An employer must not make a deduction under [section 5](#DLM74833) from wages pa
 
 **overpayment** means any wages paid to a worker in respect of a recoverable period
 
-**recoverable period**, in respect of any employer and any worker, means a period in respect of which that employer is not required by law to pay any wages or (if the employer is entitled to make a specified pay deduction under [section 95B](../2014/61-employment-relations-amendment-act-2014.md#DLM5160324) of the Employment Relations Act 2000) any part of any wages to that worker, by virtue of that worker's having—
+**recoverable period**, in respect of any employer and any worker, means a period in respect of which that employer is not required by law to pay any wages to that worker, by virtue of that worker's having—
 
 - (a) been absent from work without that employer's authority; or
 - (b) been on strike (within the meaning of [section 81](../2000/24-employment-relations-act-2000.md#DLM59966) of the Employment Relations Act 2000); or
@@ -157,10 +157,7 @@ An employer must not make a deduction under [section 5](#DLM74833) from wages pa
 
 - (a) by virtue of the methods or equipment normally used by that employer in arranging the payment of, or paying, wages to the worker concerned, it was not reasonably practicable for that employer to avoid making that overpayment; and
 - (b) before recovering that overpayment, that employer gives that worker notice of that employer's intention to recover it; and
-- (ba) in the case of a notice that relates to a specified pay deduction, that notice—
-  - (i) is given not later than 5 working days after the pay day on which the overpayment was made; and
-  - (ii) relates to an individual worker; and
-  - (iii) specifies the amount of the overpayment made to that worker; and
+- (ba) *\[Repealed\]*
 - (c) in the case of any other overpayment, that notice is given—
   - (i) not later than 10 days after the next pay day, in the case of a worker who has no fixed workplace:
   - (ii) not later than the first day upon which that worker attends that worker's workplace after the next pay day during normal working hours, in the case of a worker with one fixed workplace who did not attend that workplace during normal working hours on the next pay day:
@@ -173,17 +170,17 @@ An employer must not make a deduction under [section 5](#DLM74833) from wages pa
 - (a) it does not specify the amount of the overpayment concerned but specifies only the day on which that overpayment was made and the actions that led to its being an overpayment:
 - (b) it is one of a number of identical notices given to a group of workers to only some of whom an overpayment has been made, and provides that it applies to the worker to whom it has been given only if an overpayment has been made to that worker.
 
-(5) To avoid doubt, subsection (4) does not apply to a notice referred to in subsection (3)(ba).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1) **recoverable period**: amended, on 6 March 2015, by [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 6(1) **recoverable period**: amended, on 12 December 2018, by [section 50(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8210) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 6(1) **recoverable period** paragraph (b): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 6(2): substituted, on 15 May 1991, by section 2(2) of the Wages Protection Amendment Act 1991 (1991 No 33).
 - Section 6(2): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 6(3)(ba): inserted, on 6 March 2015, by [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 6(3)(ba): repealed, on 12 December 2018, by [section 50(3)](../2018/53-employment-relations-amendment-act-2018.md#LMS8210) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 6(3)(c): amended, on 6 March 2015, by [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 6(5): inserted, on 6 March 2015, by [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 6(5): repealed, on 12 December 2018, by [section 50(3)](../2018/53-employment-relations-amendment-act-2018.md#LMS8210) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -444,6 +441,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Employment Relations Amendment Act 2018 (2018 No 53): [section 50](../2018/53-employment-relations-amendment-act-2018.md#LMS8210)
 
 [Wages Protection Amendment Act 2016](../2016/12-wages-protection-amendment-act-2016.md#DLM6774000) (2016 No 12)
 
