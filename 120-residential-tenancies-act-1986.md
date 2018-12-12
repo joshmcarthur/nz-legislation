@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2018-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 12 December 2018
 
 **Assent:** 17 December 1986
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Ministry of Housing and Urban Development.
 
 An Act to reform and restate the law relating to residential tenancies, to define the rights and obligations of landlords and tenants of residential properties, to establish a tribunal to determine expeditiously disputes arising between such landlords and tenants, to establish a fund in which bonds payable by such tenants are to be held, and to repeal the Tenancy Act 1955 and the Rent Appeal Act 1973 and their amendments
 
@@ -124,6 +124,14 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - (e) an agent of a landlord
 
 **letting agent**, in relation to a tenancy, means a person who, in the ordinary course of business, acts, or who holds himself or herself out to the public as ready to act, for reward as an agent in respect of the grant or assignment of tenancies, whether or not that person carries on any other business
+
+**letting fee**—
+
+- (a) means any fee or charge (however described) in respect of services rendered by the letting agent or any other person that relate to—
+  - (i) the grant, continuance, extension, variation, or renewal of any tenancy agreement; or
+  - (ii) the assignment of a tenant’s interest under any tenancy agreement; or
+  - (iii) the subletting of the whole or any part of the premises by a tenant; but
+- (b) does not include any expenses recoverable under [section 44(5)](#DLM95097)
 
 **member of the landlord’s or owner’s family** means any of the following:
 
@@ -237,6 +245,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **income-related rent tenancy**: inserted, on 1 July 2016, by [section 4(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681417) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 2(1) **key money**: amended, on 1 May 1996, by [section 2(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **letting agent**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **letting fee**: inserted, on 12 December 2018, by [section 4](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24561) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 - Section 2(1) **member of the landlord’s family**: repealed, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **member of the landlord’s or owner’s family**: inserted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Minister**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -612,7 +621,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - (j) the rent payable; and
 - (k) the frequency of the rent payments; and
 - (l) the place or bank account number where the rent is to be paid; and
-- (m) a statement (if applicable) that the tenant shall pay any fee or other charge for services rendered by any solicitor or letting agent relating to the grant or assignment of the tenancy; and
+- (m) *\[Repealed\]*
 - (n) *\[Repealed\]*
 - (o) a list of any chattels provided by the landlord; and
 - (p) if the tenancy is a fixed-term tenancy, the date on which the tenancy will terminate.
@@ -649,7 +658,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - Section 13A(1)(ab): inserted, on 1 July 2016, by [section 6(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1)(ba): inserted, on 1 July 2016, by [section 6(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1)(bb): inserted, on 1 July 2016, by [section 6(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 13A(1)(m): amended, on 1 October 2010, by [section 9(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 13A(1)(m): repealed, on 12 December 2018, by [section 5](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24562) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 - Section 13A(1)(n): repealed, on 1 October 2010, by [section 9(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 13A(1A): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1B): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -868,14 +877,30 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 - (a) any sum required or received for an option to enter into a tenancy agreement if the sum does not exceed 1 week's rent payable under the agreement, and, upon the option being exercised, the sum is refunded or is applied toward the rent:
 - (b) any sum that the landlord is authorised by any other provision of this Act to require or receive:
-- (c) any sum required to be paid by the tenant to or at the direction of the landlord in respect of any fee or other charge for services rendered by any solicitor or letting agent relating to the grant or assignment of the tenancy:
+- (c) *\[Repealed\]*
 - (d) any payment of a prescribed class.
 
 1973 No 26 s 22; Residential Tenancies Act 1978–1981 s 30 (SA)
 
 <details><summary>Amendment history</summary>
 
-- Section 17(4)(c): amended, on 1 October 2010, by [section 14](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381105) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 17(4)(c): repealed, on 12 December 2018, by [section 6](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24563) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
+
+</details>
+
+<a id="LMS148340"></a>
+
+#### 17A Requiring letting fee prohibited
+
+(1) No letting agent or other person may require a tenant to pay a letting fee.
+
+(2) Nothing in subsection (1) limits or affects [section 44(5)](#DLM95097) (which entitles a landlord to recover reasonable expenses on consenting to the tenant’s assigning, subletting, or parting with possession of the premises).
+
+(3) Any requirement to pay a letting fee in contravention of subsection (1) is an unlawful act.
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 12 December 2018, by [section 7](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24565) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 
 </details>
 
@@ -3629,6 +3654,8 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 (7) Subsection (5) does not affect a claim relating to a tenancy that is for a balance of not more than $50,000 that results from a set-off or any counterclaim in respect of the same tenancy, if the set-off or counterclaim is admitted by the claimant in the notice of claim.
 
+(7A) The Tribunal does not have jurisdiction to consent to a person charging a tenant a letting fee.
+
 (8) A cause of action shall not be divided into 2 or more claims for the purpose of bringing it within the jurisdiction of the Tribunal.
 
 <details><summary>Amendment history</summary>
@@ -3650,6 +3677,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - Section 77(5): replaced, on 1 October 2010, by [section 57(7)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(6): amended, on 1 October 2010, by [section 57(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(7): replaced, on 1 October 2010, by [section 57(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 77(7A): inserted, on 12 December 2018, by [section 8](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24566) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 
 </details>
 
@@ -6018,6 +6046,27 @@ In this Part, **HHG Act** means the [Healthy Homes Guarantee Act 2017](../2017/4
 
 (3) In this clause, **2016 insulation regulations** means the [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md#DLM6856200) to the extent that those regulations are regulations under [section 138B](#DLM6866586) disregarding the HHG Act.
 
+<a id="LMS148343"></a>
+
+## Part 3 Provision relating to Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 12 December 2018, by [section 9](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24567) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
+
+</details>
+
+<a id="LMS148342"></a>
+
+#### 14 Application of section 17A (Requiring letting fee prohibited)
+
+[Section 17A](#LMS148340) does not apply to—
+
+- (a) any fee or charge paid or payable before the date of commencement of that section; or
+- (b) any tenancy agreement entered into before that date (whether the tenancy agreement took effect before or takes effect on or after that date); or
+- (c) any assignment or subletting if the landlord consented to the assignment or subletting before that date (whether the assignment or subletting took effect before or takes effect on or after that date); or
+- (d) any amount that is charged in relation to a subletting, if the Tribunal consented to the charge before that date.
+
 <a id="DLM96428"></a>
 
 ## Schedule 1 Clauses for rent increases in fixed-term tenancy agreements
@@ -6068,6 +6117,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [13A(1F)](#DLM95024) | (Non-compliance with section 13A(1A), etc) | 500 |
 | [16A(6)](#DLM3295054) | (Landlord failing to appoint agent when outside New Zealand for longer than 21 consecutive days) | 1,000 |
 | [17](#DLM95040) | (Requiring key money) | 1,000 |
+| [Section 17A](#LMS148340) | (Requiring letting fee) | 1,000 |
 | [18](#DLM95041) | (Landlord requiring bond greater than amount permitted) | 1,000 |
 | [18A](#DLM3295058) | (Requiring unauthorised form of security) | 1,000 |
 | [19(2)](#DLM95043) | (Breach of duties of landlord on receipt of bond) | 1,000 |
@@ -6105,6 +6155,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 12 December 2018, by [section 10](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24569) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 - Schedule 1A: amended, on 1 July 2016, by [section 46(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Schedule 1A: amended, on 1 July 2016, by [section 46(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Schedule 1A: amended, on 1 July 2016, by [section 46(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -6421,6 +6472,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 17](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374568)
+
+[Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24549) (2018 No 44)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
