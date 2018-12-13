@@ -10,7 +10,9 @@ gazetted: "2018-05-31"
 
 # Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2018-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2018-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 December 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 28th day of May 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Department of Internal Affairs.
 
 These regulations are made under [sections 187](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888453), [191](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888455), and [192](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888456) of the [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700)—
 
@@ -117,13 +125,25 @@ The transitional, savings, and related provisions set out in [Schedule 1](#LMS46
 - (c) smoke-control and fire-stop doors are kept closed unless they are kept open in a way that complies with the building code; and
 - (d) stairwells and passageways are free of stored items and accumulation of waste.
 
-(2) Subclause (1)(b) does not limit or restrict the ability of a person managing persons under control or supervision or persons detained in a hospital or secure facility from conducting a controlled process for the safe evacuation of a building.
+(2) The duty in subclause (1) is owed by a tenant only in respect of an act or omission by—
 
-(3) In this regulation,—
+- (a) the tenant:
+- (b) a person who occupies floor space of the tenant (whether as a party to a tenancy agreement, lease, sublease, or other contractual arrangement):
+- (c) any occupant of the building who is an employee of the tenant.
 
-**hospital** has the same meaning as in [section 2(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+(3) This regulation does not apply to a person managing persons under control or supervision or persons detained in a hospital or secure facility if the person has a controlled process for the safe evacuation of the building.
 
-**secure facility** has the same meaning as in [section 5(1)](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577).
+(4) In this regulation,—
+
+**hospital** has the same meaning as in [section 2(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+
+**secure facility** has the same meaning as in [section 5(1)](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 13 December 2018, by [regulation 4](230-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS118480) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2018 (LI 2018/230).
+
+</details>
 
 <a id="LMS46372"></a>
 
@@ -178,11 +198,17 @@ The owner and every tenant of a building must ensure that flammable cleaning liq
 
 #### 9 Owners or tenants of certain buildings must have employees trained to assist occupants to evacuate
 
-(1) Subclause (2) applies to a building described in paragraph (4), (5), (8), (9), (10), (13), (14), or (27) of [Schedule 2](#LMS46428).
+(1) This regulation applies to a building described in paragraph (4), (5), (8), (9), (10), (13), (14), or (27) of [Schedule 2](#LMS46428).
 
 (2) The owner of the building must ensure that occupants who are employees of the owner are trained to assist any other occupants of the building to evacuate the building in a fire emergency in accordance with the evacuation procedure for the building.
 
 (3) Every tenant of the building must ensure that occupants who are employees of the tenant are trained to assist any other occupants of the building to evacuate the building in a fire emergency in accordance with the evacuation procedure for the building.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: amended, on 13 December 2018, by [regulation 5](230-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS118481) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2018 (LI 2018/230).
+
+</details>
 
 ### Appliances and systems
 
@@ -293,14 +319,13 @@ Nothing in this Part limits the requirements under [Part 2](#LMS46423) in relati
 
 #### 17 Offences
 
-(1) A tenant of a building who knowingly breaches [regulation 5](#LMS46371) commits an offence.
+Offences for contraventions of this Part are in the [Fire and Emergency New Zealand (Offences) Regulations 2018](229-fire-and-emergency-new-zealand-offences-regulations-2018.md#LMS118364).
 
-(2) A person who knowingly breaches any of [regulations 6 to 15](#LMS46372) commits an offence.
+<details><summary>Amendment history</summary>
 
-(3) A person who commits an offence against subclause (1) or (2) is liable on conviction,—
+- Regulation 17: replaced, on 13 December 2018, by [regulation 6](230-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS118483) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2018 (LI 2018/230).
 
-- (a) in the case of an individual, to a fine not exceeding $10,000; and
-- (b) in any other case, to a fine not exceeding $20,000.
+</details>
 
 <a id="LMS46423"></a>
 
@@ -742,99 +767,24 @@ An application for approval of an evacuation scheme must contain the following i
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS46437"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 July 2018, are made under the [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) (the **Act**) and replace the [Fire Safety and Evacuation of Buildings Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md).
-
-*[Regulation 3](#LMS46364)* defines certain terms used in the regulations. Key terms are building and relevant building. In *[Part 1](#LMS46394)*, building means a building or part of a building specified in *[Schedule 2](#LMS46428)*. This includes a relevant building (*see* the definition of relevant building and *Schedule 2 paragraph (27)*). All buildings in *Schedule 2* are required to comply with *Part 1*. *[Part 2](#LMS46423)* prescribes matters that relate only to relevant buildings. These include the requirements for evacuation schemes required by [section 76](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Act.
-
-*[Regulation 4](#LMS46365)* provides for transitional, savings, and related provisions. *See [Schedule 1](#LMS46427)* for a transitional provision in relation to the requirements for signs and notices for evacuation procedures.
-
-<a id="LMS46435"></a>
-
-### 1 Fire safety and evacuation procedures
-
-*[Part 1](#LMS46394)* contains requirements relating to fire safety and evacuation procedures that apply in relation to all buildings specified in *[Schedule 2](#LMS46428)*.
-
-*[Regulation 5](#LMS46371)* provides that the owner and every tenant of a building must maintain the means of escape from fire for the building.
-
-*[Regulation 6](#LMS46372)* sets out requirements for the storage of flammable cleaning liquid and flammable material.
-
-*[Regulation 7](#LMS46375)* provides that the owner of a building must provide an evacuation procedure for the building.
-
-*[Regulation 8](#LMS46376)* requires every tenant of a building to inform occupants of the building who occupy floor space of the tenant about the evacuation procedure for the building. It also requires occupants of a building to follow the evacuation procedure for the building in the event of a fire emergency or alarm of fire. The definition of occupant includes all persons lawfully entitled to be in the building (including visitors).
-
-*[Regulation 9](#LMS46377)* requires the owner and tenants of certain buildings (*see regulation 9(1)*) to ensure that they train their employees who are occupants of the building to assist other occupants to evacuate in accordance with the evacuation procedure.
-
-*[Regulation 10](#LMS46379)* sets out requirements for the owner and occupants of a building in relation to electrical, gas, and other appliances and systems.
-
-*[Regulation 11](#LMS46382)* sets out requirements in relation to the control of open flames in buildings.
-
-*[Regulation 12](#LMS46384)* sets out requirements in relation to the packing and unpacking of certain flammable goods and the use of flammable packaging materials.
-
-*[Regulation 13](#LMS46386)* sets out requirements in relation to the storage of certain flammable materials in buildings (*see regulation 13(4)*).
-
-*[Regulation 14](#LMS46388)* sets out requirements relating to the maintenance of hand-operated firefighting equipment installed in a building.
-
-*[Regulation 15](#LMS46389)* sets out a requirement for a building owner or tenant to install hand-held firefighting equipment if required by FENZ to protect a single means of escape from a building.
-
-*[Regulation 16](#LMS46391)* provides that *[Part 1](#LMS46394)* does not limit the requirements under *[Part 2](#LMS46423)* in relation to a relevant building.
-
-*[Regulation 17](#LMS46393)* sets out offences for breaches of the regulations. *See also* [section 191(3)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888455) of the Act in relation to a building owner who knowingly fails to maintain a means of escape from fire.
-
-<a id="LMS46436"></a>
-
-### 2 Evacuation schemes
-
-*[Part 2](#LMS46423)* prescribes requirements in relation to relevant buildings and the evacuation schemes that are required for relevant buildings under [section 76](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Act.
-
-*[Regulation 18](#LMS46396)* prescribes requirements for an application under [section 77](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678651) of the Act for the approval of an evacuation scheme (*see also [Schedule 4](#LMS46434)*).
-
-*[Regulation 19](#LMS46397)* sets out the process of approval of an evacuation scheme.
-
-*[Regulation 20](#LMS46399)* sets out the process that FENZ must follow for revoking an approved evacuation scheme.
-
-*[Regulation 21](#LMS46400)* sets out the process that FENZ must follow for requiring the variation of an approved evacuation scheme.
-
-*[Regulation 22](#LMS46402)* sets out the notification requirement for FENZ if the owner of a building notifies FENZ under [section 76(3)(c)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Act that the building does not require an evacuation scheme.
-
-*[Regulation 23](#LMS46404)* specifies the quantities of hazardous substances that are the minimum amounts for the purposes of [section 75(1)(d)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678641) of the Act (*see [Schedule 3](#LMS46433)*). If hazardous substances are present in quantities exceeding the prescribed amounts, the building is a relevant building.
-
-*[Regulation 24](#LMS46405)* prescribes the minimum standards for automatic sprinkler systems. Certain relevant buildings that have an automatic sprinkler system that meets the requirements in this regulation may not need an evacuation scheme (*see* [section 76(3)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678644) of the Act).
-
-*[Regulation 25](#LMS46407)* sets out matters required to be included in an evacuation scheme.
-
-*[Regulation 26](#LMS46408)* sets out additional requirements about the places of safety that are designated in an evacuation scheme.
-
-*[Regulation 27](#LMS46409)* sets out additional matters relating to providing for a place of safety for persons who require particular assistance (*see* the definition of that term in *[regulation 3](#LMS46364)*).
-
-*[Regulation 28](#LMS46410)* sets out specific requirements in relation to a scheme for a building that provides for a place of safety inside the building.
-
-*[Regulations 29 to 31](#LMS46412)* set out the requirements for the trial evacuations required to be included in evacuation schemes.
-
-*[Regulation 32](#LMS46415)* requires notice to be given to FENZ when the owner of a relevant building undertakes a trial evacuation or there is an unscheduled evacuation of the building’s occupants.
-
-*[Regulations 33](#LMS46417) and [34](#LMS46418)* set out requirements for certain relevant buildings (in general terms, those where regular trial evacuations are not required) to have in their evacuation schemes an evacuation training programme for occupants.
-
-*[Regulation 35](#LMS46420)* requires the owner of a building that has an approved evacuation scheme to notify FENZ if any of the events specified in the regulation occur.
-
-*[Regulation 36](#LMS46422)* revokes the [Fire Safety and Evacuation of Buildings Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md).
-
-**Regulatory impact assessment**
-
-The Department of Internal Affairs produced a regulatory impact assessment on 18 January 2018 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.dia.govt.nz/diawebsite.nsf/Files/FENZ-Cabinet-Paper/$file/Impact-Summary-FENZ-Fire-Safety-and-Evaction-of-Buildings-Regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 May 2018.
 
-These regulations are administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2018](230-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS118468) (LI 2018/230)
