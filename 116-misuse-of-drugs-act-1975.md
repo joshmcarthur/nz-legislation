@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 18 December 2018
 
 **Assent:** 10 October 1975
 
@@ -49,6 +49,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **carrier** includes every person engaged in carrying goods (including mail) for hire or reward by any means, and whether by land, water, or air
 
+**CBD product** has the meaning given in [section 2A](#LMS148483)
+
 **Class A controlled drug** means the controlled drugs specified or described in [Schedule 1](#DLM436576)
 
 **Class B controlled drug** means the controlled drugs specified or described in [Schedule 2](#DLM436586)
@@ -62,6 +64,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - (a) any substance specified or described in [Schedule 1](#DLM436576) or [Schedule 2](#DLM436586) or [Parts 1 to 6](#DLM436724) of Schedule 3; or
 - (b) any pharmacy-only medicine or prescription medicine or restricted medicine within the meaning of the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
 - (c) an approved product within the meaning of the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900)
+- (d) a non-psychoactive THC analogue
 
 **cultivate** includes sow or plant; and **cultivation** has a corresponding meaning
 
@@ -78,6 +81,16 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 **midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
 **Minister** means the Minister of Health
+
+**non-psychoactive THC analogue** means a substance that—
+
+- (a) occurs naturally in cannabis; and
+- (b) is not capable of inducing more than a minor psychoactive effect, by any means, in a person; and
+- (c) has a structure substantially similar to that of—
+  - (i) a tetrahydrocannabinol; or
+  - (ii) an isomer, ester, or ether of a tetrahydrocannabinol; or
+  - (iii) an ester or ether of an isomer of a tetrahydrocannabinol; or
+  - (iv) a salt of any substance described in subparagraphs (i) to (iii)
 
 **nurse practitioner** means a health practitioner who—
 
@@ -125,6 +138,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 (1A) Any reference in this Act to an **amount, level, or quantity at and over which a controlled drug is presumed to be for supply** is a reference to the amount, level, or quantity specified in [Schedule 5](#DLM436784).
 
+(1B) In this Act, a person **requires palliation** if, in the opinion of a medical practitioner or nurse practitioner, the person has an advanced progressive life-limiting condition and is nearing the end of their life.
+
 (2) For the purposes of this Act, the things which a person has in his possession include any thing subject to his control which is in the custody of another.
 
 (3) In calculating for the purposes of this Act the percentage of any substance present in a preparation, the percentage in the case of a liquid preparation shall, unless otherwise prescribed, be calculated on the basis that a preparation containing 1 part percent of any substance means a preparation in which 1 gram of the substance, if a solid, or 1 millilitre of the substance, if a liquid, is contained in every 100 millilitres of the preparation and so in proportion for any greater or less percentage.
@@ -139,6 +154,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 - Section 2(1) **approved laboratory**: inserted, on 1 July 1992, by [section 2](../1992/49-misuse-of-drugs-amendment-act-1992.md#DLM266208) of the Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Section 2(1) **carrier**: amended, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
+- Section 2(1) **CBD product**: inserted, on 18 December 2018, by [section 4(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) **Class A controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) **Class B controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) **Class C controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -146,10 +162,12 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **controlled drug analogue**: inserted, on 13 January 1988, by section 2(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) **controlled drug analogue** paragraph (b): amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **controlled drug analogue** paragraph (c): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 2(1) **controlled drug analogue** paragraph (d): inserted, on 18 December 2018, by [section 4(2)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) **dentist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **designated prescriber**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **non-psychoactive THC analogue**: inserted, on 18 December 2018, by [section 4(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) **nurse practitioner**: replaced, on 31 January 2018, by [section 4(2)](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984408) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) **Nursing Council**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **optometrist**: inserted, on 1 July 2014, by [section 41](../2013/141-medicines-amendment-act-2013.md#DLM4640409) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -168,7 +186,38 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **veterinary surgeon**: repealed, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 2(1) **Vienna Convention**: inserted, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1A): inserted, on 22 June 2005, by [section 3(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356230) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 2(1B): inserted, on 18 December 2018, by [section 4(3)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(5): inserted, on 13 January 1988, by section 2(3) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+
+</details>
+
+<a id="LMS148483"></a>
+
+#### 2A Meaning of CBD product
+
+(1) **CBD product** means a product that—
+
+- (a) contains cannabidiol; and
+- (b) either—
+  - (i) does not contain a specified substance; or
+  - (ii) contains specified substances in an amount that is no more than 2% of the sum of the amount of cannabidiol and the amount of specified substances in the product; and
+- (c) does not contain any other controlled drug; and
+- (d) does not contain any other psychoactive substance (as defined in [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013).
+
+(2) In this section, **specified substance** means a substance that—
+
+- (a) naturally occurs in cannabis; and
+- (b) is—
+  - (i) a tetrahydrocannabinol; or
+  - (ii) an isomer, ester, or ether of a tetrahydrocannabinol; or
+  - (iii) an ester or ether of an isomer of a tetrahydrocannabinol; or
+  - (iv) a salt of any substance described in subparagraphs (i) to (iii); or
+  - (v) a substance that has a structure substantially similar to that of any substance described in subparagraphs (i) to (iv); and
+- (c) for substances listed in paragraph (b)(ii) to (v), is capable of inducing more than a minor psychoactive effect, by any means, in a person.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 18 December 2018, by [section 5](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#LMS69328) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 </details>
 
@@ -528,7 +577,9 @@ provided that, where any person is convicted of an offence against subsection (1
 - (a) that, knowing or suspecting it to be a controlled drug, he took possession of it for the purpose of preventing another from committing or continuing to commit an offence in connection with that drug and that as soon as possible after taking possession of it he took all reasonable steps to destroy the drug or to deliver it into the possession of a person lawfully entitled to have possession of it; or
 - (b) that, knowing or suspecting it to be a controlled drug, he took possession of it for the purpose of delivering it into the possession of a person lawfully entitled to have possession of it and that as soon as possible after taking possession of it he took all reasonable steps to deliver it into the possession of such a person.
 
-(4) Nothing in subsection (3) shall prejudice any defence which it is open to a person charged with an offence against this section to raise apart from that subsection.
+(3A) In any proceedings for an offence against subsection (1)(a) in respect of possessing or using any plant or plant material of the genus *Cannabis* or any cannabis preparation, the defendant has a defence if, at the time of the possession or use, the defendant had been diagnosed by a medical practitioner or nurse practitioner as requiring palliation.
+
+(4) Nothing in subsection (3) or (3A) shall prejudice any defence which it is open to a person charged with an offence against this section to raise apart from that subsection.
 
 1965 No 45 s 6; Misuse of Drugs Act 1971 s 5(4), (6) (UK)
 
@@ -536,6 +587,8 @@ provided that, where any person is convicted of an offence against subsection (1
 
 - Section 7(2) proviso: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 7(2) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 7(3A): inserted, on 18 December 2018, by [section 6(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518719) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 7(4): amended, on 18 December 2018, by [section 6(2)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518719) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 </details>
 
@@ -583,6 +636,8 @@ provided that, where any person is convicted of an offence against subsection (1
 - (b) any prohibitions, limitations, restrictions, or conditions imposed under that section; or
 - (c) any other enactment.
 
+(6A) Despite [section 7(1)(a)](#DLM436239), a person who has a certificate from a medical practitioner or nurse practitioner certifying that the person requires palliation may procure, possess, consume, smoke, or otherwise use any plant or plant material of the genus *Cannabis* or any cannabis preparation.
+
 (7) In this section,—
 
 - (a) a reference to a person of any of the following descriptions is a reference to that person acting in the course of his or her practice or employment:
@@ -600,6 +655,7 @@ provided that, where any person is convicted of an offence against subsection (1
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 31 January 2018, by [section 6](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984415) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
+- Section 8(6A): inserted, on 18 December 2018, by [section 7](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#LMS69329) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 </details>
 
@@ -1054,6 +1110,8 @@ with the intention that the equipment, material, or substance is to be used in, 
   - (iv) other than a needle or syringe that the acquirer obtained on his or her behalf in accordance with any regulations made under [section 37](#DLM436563) that regulate the sale, exchange, or supply of needles or syringes; or
 - (b) except as may be provided by regulations made under this Act, has in his possession the seed or fruit (not in either case being a controlled drug) of any prohibited plant which he is not authorised under this Act to cultivate.
 
+(1A) However, in any proceedings for an offence against subsection (1)(a) of possessing a pipe or other utensil (not being a needle or syringe) for the purpose of possessing or using any plant or plant material of the genus *Cannabis* or any cannabis preparation, the defendant has a defence if, at the time of possessing the pipe or other utensil, the defendant had been diagnosed by a medical practitioner or nurse practitioner as requiring palliation.
+
 (2) Subsection (4) of [section 9](#DLM436264) shall apply in relation to a charge under paragraph (b) of subsection (1) of this section as if, in the said subsection (4), a reference to the seed or fruit of a prohibited plant were substituted for the reference to the prohibited plant.
 
 (2A) No pharmacist, pharmacy employee, approved medical practitioner, or authorised representative commits an offence by selling or supplying any needle or syringe in accordance with any regulations made under [section 37](#DLM436563) that regulate the sale, exchange, or supply of needles or syringes.
@@ -1076,6 +1134,7 @@ with the intention that the equipment, material, or substance is to be used in, 
 
 - Section 13(1)(a): replaced, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 13(1)(aa): replaced, on 22 June 2005, by [section 13(1)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(1A): inserted, on 18 December 2018, by [section 8](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518720) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 13(2A): inserted, on 22 June 2005, by [section 13(2)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(4): inserted, on 22 June 2005, by [section 13(3)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
@@ -1872,6 +1931,38 @@ is sufficient evidence of that fact.
 
 </details>
 
+### Review of certain provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 December 2018, by [section 9](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518722) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+
+</details>
+
+<a id="LMS148510"></a>
+
+#### 35E Review and report on operation of sections 7(3A), 8(6A), and 13(1A)
+
+(1) The Minister must, not later than 2 years after the commencement of this section, require the Ministry of Health—
+
+- (a) to commence a review of the operation of [sections 7(3A)](#DLM436239), [8(6A)](#DLM436242), and [13(1A)](#DLM436407) since the commencement of those subsections; and
+- (b) to prepare a report on the review for the Minister.
+
+(2) The review and report required under subsection (1) must be completed within 12 months of the review commencing.
+
+(3) As soon as practicable after receiving the report, the Minister must present a copy of it to the House of Representatives.
+
+(4) The report on the review must include recommendations to the Minister on—
+
+- (a) the implementation of the exception and defences provided by [sections 7(3A)](#DLM436239), [8(6A)](#DLM436242), and [13(1A)](#DLM436407) for people who require palliation; and
+- (b) whether any amendments to those provisions are necessary or desirable.
+
+<details><summary>Amendment history</summary>
+
+- Section 35E: inserted, on 18 December 2018, by [section 9](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518722) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+
+</details>
+
 <a id="DLM436557"></a>
 
 #### 36 Application of Customs and Excise Act 2018
@@ -1941,6 +2032,32 @@ is sufficient evidence of that fact.
 - Section 37(1)(g): amended, on 28 August 1990, by section 18 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 37(1)(ga): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 37(1)(gb): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+
+</details>
+
+<a id="LMS148495"></a>
+
+#### 37A Regulations setting minimum quality standards
+
+(1) Without limiting [section 37](#DLM436563), the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations to prescribe the minimum quality standard that must be met by a product or class of product—
+
+- (a) that contains a controlled drug; and
+- (b) that may be cultivated, manufactured, produced, imported, or supplied under a licence granted under this Act.
+
+(2) Regulations made under this section may prescribe minimum quality standards for the product or for the processes by which the product is cultivated, manufactured, produced, imported, or supplied.
+
+(3) Regulations made under this section may—
+
+- (a) apply generally to a product or class of products; or
+- (b) apply to a product or class of products only if specified criteria are met.
+
+(4) Regulations made under this section that relate to products that contain any part of any plant of the genus *Cannabis*, cannabis fruit, or cannabis seed must not require that the variety of plant contained in the product was brought into New Zealand with authorisation, if the variety is established in New Zealand at the time the product is manufactured or produced.
+
+(5) The Minister must, no later than 1 year after the date on which the [Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518702) comes into force, recommend the making of regulations under this section that relate to products that contain any part of any plant of the genus *Cannabis*, cannabis fruit, or cannabis seed.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 18 December 2018, by [section 10](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#LMS124800) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 </details>
 
@@ -2135,7 +2252,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Amphetamine** (2-amino-1-phenylpropane)
 
-**Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing
+**Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing (but does not include a CBD product)
 
 **MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
 
@@ -2145,7 +2262,7 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 **Opium**
 
-**Tetrahydrocannabinols**, except when contained in a Class C controlled drug.
+**Tetrahydrocannabinols**, except when contained in a Class C controlled drug or a CBD product.
 
 <details><summary>Amendment history</summary>
 
@@ -2154,10 +2271,12 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 - Schedule 2 Part 1 clause 1 **25I-NBOMe**: inserted, on 22 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830418) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 - Schedule 2 Part 1 clause 1 **Amphetamine**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 1 clause 1 **Cannabis**: replaced, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
+- Schedule 2 Part 1 clause 1 **Cannabis**: amended, on 18 December 2018, by [section 11(1)(a)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518726) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Schedule 2 Part 1 clause 1 **Cocaine**: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 2 Part 1 clause 1 **MDMA**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 1 clause 1 **Methcathinone**: inserted, on 30 May 2003, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2003/47-misuse-of-drugs-changes-to-controlled-drugs-order-2003.md#DLM186325) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 - Schedule 2 Part 1 clause 1 **Tetrahydrocannabinols**: inserted, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Schedule 2 Part 1 clause 1 **Tetrahydrocannabinols**: amended, on 18 December 2018, by [section 11(1)(b)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518726) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 
 </details>
 
@@ -2165,10 +2284,11 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 #### 2
 
-The isomers of the substances mentioned in [clause 1](#DLM436705) whenever the existence of such isomers is possible within the specific chemical designation.
+The isomers of the substances mentioned in [clause 1](#DLM436705) whenever the existence of such isomers is possible within the specific chemical designation, except for isomers of tetrahydrocannabinols if the isomers naturally occur in cannabis and are not capable of inducing more than a minor psychoactive effect, by any means, in a person.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 clause 2: amended, on 18 December 2018, by [section 11(2)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518726) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Schedule 2 Part 1 clause 2: amended, on 31 May 2002, by [clause 3(2)(a)](../../../secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md#DLM98539) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 </details>
@@ -2177,10 +2297,11 @@ The isomers of the substances mentioned in [clause 1](#DLM436705) whenever the e
 
 #### 3
 
-The esters and ethers of the substances mentioned in [clause 1](#DLM436588) and the esters and ethers of the isomers mentioned in [clause 2](#DLM436594) whenever the existence of such esters or ethers is possible.
+The esters and ethers of the substances mentioned in [clause 1](#DLM436588) and the esters and ethers of the isomers mentioned in [clause 2](#DLM436594) whenever the existence of such esters or ethers is possible, except for esters and ethers of tetrahydrocannabinols or of isomers of tetrahydrocannabinols if the esters and ethers naturally occur in cannabis and are not capable of inducing more than a minor psychoactive effect, by any means, in a person.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 clause 3: amended, on 18 December 2018, by [section 11(3)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518726) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Schedule 2 Part 1 clause 3: amended, on 31 May 2002, by [clause 3(2)(b)](../../../secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md#DLM98539) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 </details>
@@ -2189,10 +2310,11 @@ The esters and ethers of the substances mentioned in [clause 1](#DLM436588) and 
 
 #### 4
 
-The salts of the substances mentioned in [clause 1](#DLM436588) and the salts of the isomers, esters, and ethers mentioned in [clause 2](#DLM436594) or [clause 3](#DLM436596).
+The salts of the substances mentioned in [clause 1](#DLM436588) and the salts of the isomers, esters, and ethers mentioned in [clause 2](#DLM436594) or [clause 3](#DLM436596), except for the salts of tetrahydrocannabinols or the salts of the substances excluded from clauses 2 and 3 if the salts naturally occur in cannabis and are not capable of inducing more than a minor psychoactive effect, by any means, in a person.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 clause 4: amended, on 18 December 2018, by [section 11(4)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518726) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Schedule 2 Part 1 clause 4: amended, on 31 May 2002, by [clause 3(2)(c)](../../../secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md#DLM98539) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 </details>
@@ -4251,6 +4373,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518702) (2018 No 54)
 
 Maritime Powers Extension Act 2018 (2018 No 38): Part 1 [subpart 2](../2018/38-maritime-powers-extension-act-2018.md#LMS55039), Part 2 [subpart 2](../2018/38-maritime-powers-extension-act-2018.md#LMS55051)
 
