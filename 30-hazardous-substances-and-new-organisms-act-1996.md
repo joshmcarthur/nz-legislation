@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 18 December 2018
 
 **Assent:** 10 June 1996
 
@@ -8421,9 +8421,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 
 ### Part I
 
-|  |  |  |
-| --- | --- | --- |
 | Chemical | Activity | Specific exemption |
+| --- | --- | --- |
 | Aldrin\*<br>CAS No: 309-00-2 | Production | None |
 | Use | Local ectoparasiticide<br>Insecticide |  |
 | Alpha hexachlorocyclohexane\*<br>CAS No: 319-84-6 | Production | None |
@@ -8434,6 +8433,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | Local ectoparasiticide<br>Insecticide<br>Termiticide<br>Termiticide in buildings and dams<br>Termiticide in roads<br>Additive in plywood adhesives |  |
 | Chlordecone\*<br>CAS No: 143-50-0 | Production | None |
 | Use | None |  |
+| Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether <br>CAS No: 1163-19-5 | Production | As allowed for the Parties listed in the Register |
+| Use | In accordance with Part IX of this Annex:<br>- Parts for use in vehicles specified in paragraph 2 of Part IX of this Annex<br>- Aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft<br>- Textile products that require anti-flammable characteristics, excluding clothing and toys<br>- Additives in plastic housings and parts used for heating home appliances, irons, fans, immersion heaters that contain or are in direct contact with electrical parts or are required to comply with fire retardancy standards, at concentrations lower than 10 per cent by weight of the part<br>- Polyurethane foam for building insulation |  |
 | Dieldrin\*<br>CAS No: 60-57-1 | Production | None |
 | Use | In agricultural operations |  |
 | Endrin\*<br>CAS No: 72-20-8 | Production | None |
@@ -8462,6 +8463,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | Articles in use in accordance with the provisions of Part II of this Annex |  |
 | Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene | Production | Intermediates in production of polyfluorinated naphthalenes, including octafluoronaphthalene |
 | Use | Production of polyfluorinated naphthalenes, including octafluoronaphthalene |  |
+| Short-chain chlorinated paraffins (Alkanes, C<sub>10-13</sub>, chloro)<sup>+</sup>: straight-chain chlorinated hydrocarbons with chain lengths ranging from C<sub>10</sub> to C<sub>13</sub> and a content of chlorine greater than 48 per cent by weight<br>For example, the substances with the following CAS numbers may contain short-chain chlorinated paraffins:<br>CAS No. 85535-84-8;<br>CAS No. 68920-70-7;<br>CAS No. 71011-12-6;<br>CAS No. 85536-22-7;<br>CAS No. 85681-73-8;<br>CAS No. 108171-26-2. | Production | As allowed for the Parties listed in the Register |
+| Use | - Additives in the production of transmission belts in the natural and synthetic rubber industry<br>- Spare parts of rubber conveyor belts in the mining and forestry industries<br>- Leather industry, in particular fatliquoring in leather<br>- Lubricant additives, in particular for engines of automobiles, electric generators and wind power facilities, and for drilling in oil and gas exploration and petroleum refining to produce diesel oil<br>- Tubes for outdoor decoration bulbs<br>- Waterproofing and fire-retardant paints<br>- Adhesives<br>- Metal processing<br>- Secondary plasticizers in flexible polyvinyl chloride, except in toys and children’s products |  |
 | Technical endosulfan\*<br>CAS No: 115-29-7 and its related isomers\* CAS No: 959-98-8 and CAS No: 33213-65-9 | Production | As allowed for the parties listed in the Register of Specific Exemptions |
 | Use | Crop-pest complexes as listed in accordance with the provisions of Part VI of this Annex |  |
 | Tetrabromodiphenyl ether\* and<br>pentabromodiphenyl ether\* | Production | None |
@@ -8476,15 +8479,18 @@ Notes:
 - (iii) This note, which does not apply to a chemical that has an asterisk following its name in the Chemical column in Part I of this Annex, shall not be considered as a production and use specific exemption for purposes of paragraph 2 of Article 3. Given that no significant quantities of the chemical are expected to reach humans and the environment during the production and use of a closed-system site-limited intermediate, a Party, upon notification to the Secretariat, may allow the production and use of quantities of a chemical listed in this Annex as a closed-system site-limited intermediate that is chemically transformed in the manufacture of other chemicals that, taking into consideration the criteria in paragraph 1 of Annex D, do not exhibit the characteristics of persistent organic pollutants. This notification shall include information on total production and use of such chemical or a reasonable estimate of such information and information regarding the nature of the closed-system site-limited process including the amount of any non-transformed and unintentional trace contamination of the persistent organic pollutant-starting material in the final product. This procedure applies except as otherwise specified in this Annex. The Secretariat shall make such notifications available to the Conference of the Parties and to the public. Such production or use shall not be considered a production or use specific exemption. Such production and use shall cease after a ten-year period, unless the Party concerned submits a new notification to the Secretariat, in which case the period will be extended for an additional ten years unless the Conference of the Parties, after a review of the production and use decides otherwise. The notification procedure can be repeated;
 - (iv) All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part II, and the use of hexabromodiphenyl ether and heptabromodiphenyl ether in accordance with the provisions of Part IV, and the use of tetrabromodiphenyl ether and pentabromodiphenyl ether in accordance with the provisions of Part V of this Annex, which may be exercised by all Parties;
 - (v) Technical endosulfan (CAS No:115-29-7), its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) and endosulfan sulfate (CAS No: 1031-07-8) were assessed and identified as persistent organic pollutants;
-- (vi) Pentachlorophenol (CAS No: 87-86-5), sodium pentachlorophenate (CAS No: 131-52-2 and 27735-64-4 (as monohydrate) and pentachlorophenyl laurate (CAS No: 3772-94-9), when considered together with their transformation product pentachloroanisole (CAS No: 1825-21-4), were identified as persistent organic pollutants.
+- (vi) Pentachlorophenol (CAS No: 87-86-5), sodium pentachlorophenate (CAS No: 131-52-2 and 27735-64-4 (as monohydrate) and pentachlorophenyl laurate (CAS No: 3772-94-9), when considered together with their transformation product pentachloroanisole (CAS No: 1825-21-4), were identified as persistent organic pollutants;
+- (vii) Note (i) does not apply to quantities of a chemical that has a plus sign (“+”) following its name in the “Chemical” column in Part I of this Annex that occurs in mixtures at concentrations greater than or equal to 1 per cent by weight.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1AA Annex A Part I table: amended, on 18 December 2018, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 1AA Annex A Part I table: amended, on 15 December 2016, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 - Schedule 1AA Annex A Part I table: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I note (iv): substituted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I note (v): added, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 - Schedule 1AA Annex A Part I note (vi): inserted, on 15 December 2016, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
+- Schedule 1AA Annex A Part I note (vii): inserted, on 18 December 2018, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 
 </details>
 
@@ -8638,6 +8644,57 @@ Each Party that has registered for the exemption pursuant to Article 4 for the p
 
 Each Party that has registered for the exemption, pursuant to Article 4, for the production and use of pentachlorophenol for utility poles and cross-arms shall take the necessary measures to ensure that utility poles and cross-arms containing pentachlorophenol can be easily identified by labelling or other means throughout their life cycles. Articles treated with pentachlorophenol should not be reused for purposes other than those exempted.
 
+<a id="LMS148597"></a>
+
+### Part IX Decabromodiphenyl ether
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part IX: inserted, on 18 December 2018, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+
+</details>
+
+<a id="LMS148592"></a>
+
+#### 1.
+
+The production and use of decabromodiphenyl ether shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use it in accordance with Article 4.
+
+<a id="LMS148593"></a>
+
+#### 2.
+
+Specific exemptions for parts for use in vehicles may be available for the production and use of commercial decabromodiphenyl ether limited to the following:
+
+- (a) Parts for use in legacy vehicles, defined as vehicles that have ceased mass production, and with such parts falling into one or more of the following categories:
+  - (i) Powertrain and under-hood applications such as battery mass wires, battery interconnection wires, mobile air-conditioning (MAC) pipes, powertrains, exhaust manifold bushings, under-hood insulation, wiring and harness under hood (engine wiring, etc.), speed sensors, hoses, fan modules and knock sensors;
+  - (ii) Fuel system applications such as fuel hoses, fuel tanks and fuel tanks under body;
+  - (iii) Pyrotechnical devices and applications affected by pyrotechnical devices such as air bag ignition cables, seat covers/fabrics (only if airbag relevant) and airbags (front and side);
+  - (iv) Suspension and interior applications such as trim components, acoustic material and seat belts.
+- (b) Parts in vehicles specified in paragraphs 2 (a) (i)–(iv) above and those falling into one or more of the following categories:
+  - (i) Reinforced plastics (instrument panels and interior trim);
+  - (ii) Under the hood or dash (terminal/fuse blocks, higher-amperage wires and cable jacketing (spark plug wires));
+  - (iii) Electric and electronic equipment (battery cases and battery trays, engine control electrical connectors, components of radio disks, navigation satellite systems, global positioning systems and computer systems);
+  - (iv) Fabric such as rear decks, upholstery, headliners, automobile seats, head rests, sun visors, trim panels, carpets.
+
+<a id="LMS148594"></a>
+
+#### 3.
+
+The specific exemptions for parts specified in paragraph 2 (a) above shall expire at the end of the service life of legacy vehicles or in 2036, whichever comes earlier.
+
+<a id="LMS148595"></a>
+
+#### 4.
+
+The specific exemptions for parts specified in paragraph 2 (b) above shall expire at the end of the service life of vehicles or in 2036, whichever comes earlier.
+
+<a id="LMS148596"></a>
+
+#### 5.
+
+The specific exemptions for spare parts for aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 shall expire at the end of the service life of those aircraft.
+
 <a id="DLM386017"></a>
 
 ## Annex B Restriction
@@ -8777,10 +8834,11 @@ This Annex applies to the following persistent organic pollutants when formed an
 |  |
 | --- |
 | Chemical |
-| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)<br>Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene<br>Hexachlorobenzene (HCB) (CAS No: 118-74-1)<br>Pentachlorobenzene (PeCB) (CAS No: 608-93-5)<br>Polychlorinated biphenyls (PCB) |
+| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)<br>Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene<br>Hexachlorobenzene (HCB) (CAS No: 118-74-1)<br>Hexachlorobutadiene (CAS No: 87-68-3)<br>Pentachlorobenzene (PeCB) (CAS No: 608-93-5)<br>Polychlorinated biphenyls (PCB) |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1AA Annex C Part I table: amended, on 18 December 2018, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 1AA Annex C Part I table: amended, on 15 December 2016, by [clause 4(5)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 - Schedule 1AA Annex C Part I table: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
@@ -8790,7 +8848,7 @@ This Annex applies to the following persistent organic pollutants when formed an
 
 ### Part II Source categories
 
-Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans, polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene, are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions. The following industrial source categories have the potential for comparatively high formation and release of these chemicals to the environment:
+Hexachlorobenzene, hexachlorobutadiene, pentachlorobenzene, polychlorinated biphenyls, polychlorinated dibenzo-p-dioxins and dibenzofurans, polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene, are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions. The following industrial source categories have the potential for comparatively high formation and release of these chemicals to the environment:
 
 - (a) Waste incinerators, including co-incinerators of municipal, hazardous or medical waste or of sewage sludge;
 - (b) Cement kilns firing hazardous waste;
@@ -8803,6 +8861,8 @@ Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlori
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1AA Annex C Part II: amended, on 18 December 2018, by [clause 4(5)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+- Schedule 1AA Annex C Part II: amended, on 18 December 2018, by [clause 4(6)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 1AA Annex C Part II: amended, on 15 December 2016, by [clause 4(6)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 - Schedule 1AA Annex C Part II: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
@@ -8812,7 +8872,7 @@ Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlori
 
 ### Part III Source categories
 
-Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans, polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene, may also be unintentionally formed and released from the following source categories, including:
+Hexachlorobenzene, hexachlorobutadiene, pentachlorobenzene, polychlorinated biphenyls, polychlorinated dibenzo-p-dioxins and dibenzofurans, polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene, may also be unintentionally formed and released from the following source categories, including:
 
 - (a) Open burning of waste, including burning of landfill sites;
 - (b) Thermal processes in the metallurgical industry not mentioned in Part II;
@@ -8830,6 +8890,8 @@ Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlori
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1AA Annex C Part III: amended, on 18 December 2018, by [clause 4(7)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+- Schedule 1AA Annex C Part III: amended, on 18 December 2018, by [clause 4(8)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 1AA Annex C Part III: amended, on 15 December 2016, by [clause 4(7)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 - Schedule 1AA Annex C Part III: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
@@ -9047,6 +9109,7 @@ An evaluation should be undertaken regarding possible control measures for chemi
 | Chlordane<br>CAS No: 57-74-9 |  |  |  |
 | Chlordecone<br>CAS No: 143-50-0 |  |  |  |
 | DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)<br>CAS No: 50-29-3 |  |  |  |
+| Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether <br>CAS No: 1163-19-5 | - (a) parts for use in vehicles, including vehicles containing those parts:<br>- (b) aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft:<br>- (c) articles where DecaBDE has been used as an additive in plastics (such as in electrical and electronic equipment, wires, cables, and pipes), in textiles (such as in carpets, upholstery, window blinds and curtains, and mattresses), and in adhesives, sealants, and coatings—present in New Zealand before 18 December 2018 |  | - (a) end of the service life of vehicles or in 2036, whichever comes earlier:<br>- (b) end of the service life of those aircraft:<br>- (c) (no expiry date) |
 | Dieldrin<br>CAS No: 60-57-1 |  |  |  |
 | Endrin<br>CAS No: 72-20-8 |  |  |  |
 | Heptachlor<br>CAS No: 76-44-8 |  |  |  |
@@ -9059,16 +9122,19 @@ An evaluation should be undertaken regarding possible control measures for chemi
 | Mirex<br>CAS No: 2385-85-5 |  |  |  |
 | Pentachlorobenzene<br>CAS No: 608-93-5 |  |  |  |
 | Pentachlorophenol and its salts and esters |  |  |  |
-| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  |  |  |
+| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, where X = halide, amide, esters, and other derivatives including polymers |  |  |  |
 | Polychlorinated Biphenyls (PCB) | in accordance with an exemption—<br>- (a) granted under regulation 49I or regulation 49J of the Toxic Substances Regulations 1983; and<br>- (b) that is in force immediately before the commencement of the [Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198983) |  | at the expiry of—<br>- (a) the exemption; or<br>- (b) an extension of the expiry of the exemption (being not later than the close of 2016) granted by the Authority |
 | Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) |  |  |  |
 | Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene |  |  |  |
+| Short-chain chlorinated paraffins (Alkanes, C<sub>10-13</sub>, chloro): straight-chain chlorinated hydrocarbons with chain lengths ranging from C<sub>10</sub> to C<sub>13</sub> and a content of chlorine greater than 48 per cent by weight. The listing includes quantities of this chemical that occurs in mixtures at concentrations greater than or equal to 1 per cent by weight, as specified under note (vii) of Part 1 of Annex A of the Stockholm Convention | Articles where SCCPs have been used as additives in rubber and plastic goods, in adhesives and sealants, and as water-proofing and flame-retardant agents for textiles—present in New Zealand before 18 December 2018 |  | (no expiry date) |
 | Technical endosulfan (CAS No: 115-29-7) and its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) |  |  |  |
 | Tetrabromodiphenyl ether and pentabromodiphenyl ether |  |  |  |
 | Toxaphene<br>CAS No: 8001-35-2 |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 18 December 2018, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133837) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
+- Schedule 2A: amended, on 18 December 2018, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133837) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 2A: amended, on 15 December 2016, by [clause 5](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050712) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 - Schedule 2A: amended, on 5 September 2015, by [section 52](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565016) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Schedule 2A: amended, on 18 August 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867073) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
@@ -10090,6 +10156,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133822) (LI 2018/256)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
