@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2016-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2016
+**Version as at:** 18 December 2018
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 28th day of June 2004
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 3(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137920) and [3A(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137924) of the Imports and Exports (Restrictions) Act 1988, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
+Pursuant to [sections 3(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137920) and [3A(1)](../../../act/public/1988/157-import-control-act-1988.md#DLM137924) of the [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md#DLM137587), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -81,7 +81,7 @@ In this order, unless the context otherwise requires,—
 **hazardous waste**—
 
 - (a) means any waste that—
-  - (i) either falls into a category of waste specified in [Part 1](#DLM1849006) of Schedule 3 or has as a constituent any substance specified in [Part 2](#DLM1849005) of Schedule 3; and
+  - (i) either falls into a category of waste specified in [Part 1](#DLM1849004) of Schedule 3 or has as a constituent any substance specified in [Part 2](#DLM1849005) of Schedule 3; and
   - (ii) has any of the hazardous characteristics specified in [Part 3](#DLM1849006) of Schedule 3; and
 - (b) includes, in relation to exportation to or importation from a Basel Party, any other waste if the Basel Party has informed the Secretariat of the Basel Convention that the waste is considered or defined as hazardous under the Basel Party's national legislation; and
 - (c) includes, in relation to exportation to or importation from an OECD member country,—
@@ -91,6 +91,8 @@ In this order, unless the context otherwise requires,—
 **household waste** means any waste collected from households; and includes any residue from the incineration of that waste
 
 **importation** means the arrival in New Zealand in any manner, whether lawfully or unlawfully, from a point outside New Zealand, and **import** and **imported** have corresponding meanings
+
+**non-Rotterdam Party** means a State or regional economic integration organization that is not a Rotterdam Party
 
 **OECD Decision**—
 
@@ -131,6 +133,7 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **Act**: inserted, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Clause 4 **hazardous waste**: replaced, on 16 August 2013, by [clause 4(1)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 - Clause 4 **Minister**: revoked, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 4 **non-Rotterdam Party**: inserted, on 18 December 2018, by [clause 4](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133873) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 - Clause 4 **OECD Decision**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 - Clause 4 **OECD member country**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 
@@ -222,6 +225,8 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 (5) Despite subclauses (2) and (4), the EPA may refuse to grant a permit if [section 3BC](../../../act/public/1988/157-import-control-act-1988.md#DLM3861143) of the Act applies.
 
+(6) A Rotterdam chemical may be exported to a non-Rotterdam Party.
+
 <details><summary>Amendment history</summary>
 
 - Clause 9(1): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
@@ -229,6 +234,7 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 - Clause 9(3): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Clause 9(4): amended, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Clause 9(5): added, on 1 July 2011, by [section 54](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616290) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Clause 9(6): inserted, on 18 December 2018, by [clause 5](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133874) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 
 </details>
 
@@ -373,6 +379,8 @@ Chlordecone
 
 DDT
 
+Decabromodiphenyl ether
+
 Dieldrin
 
 Endrin
@@ -397,7 +405,7 @@ Pentachlorobenzene
 
 Pentachlorophenol and its salts and esters
 
-Perfluorooctane sulfonic acid (PFOS), its salts, and perfluorooctane sulfonyl fluoride (PFOSF)
+Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, where X = halide, amide, esters, and other derivatives including polymers
 
 Polychlorinated biphenyls (PCB)
 
@@ -407,6 +415,8 @@ Polychlorinated dibenzofurans (PCDF)
 
 Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, and octachlorinated naphthalene
 
+Short-chain chlorinated paraffins
+
 Technical endosulfan and its related isomers
 
 Tetrabromodiphenyl ether and pentabromodiphenyl ether
@@ -415,6 +425,8 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 18 December 2018, by [clause 6(1)](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133875) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
+- Schedule 1: amended, on 18 December 2018, by [clause 6(2)](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133875) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 - Schedule 1: amended, on 15 December 2016, by [clause 4](../2016/300-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM7051208) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2016 (LI 2016/300).
 - Schedule 1: amended, on 18 August 2011, by [clause 4](../2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM3867482) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2011 (SR 2011/253).
 
@@ -445,6 +457,7 @@ Toxaphene
 | Azinphos-methyl |
 | Binapacryl |
 | Captafol |
+| Carbofuran |
 | Chlordane |
 | Chlordimeform |
 | Chlorobenzilate |
@@ -475,12 +488,20 @@ Toxaphene
 | Polybrominated biphenyls (PBB) |
 | Polychlorinated biphenyls (PCB) |
 | Polychlorinated terphenyls (PCT) |
+| Short-chain chlorinated paraffins |
 | Tetraethyl lead |
 | Tetramethyl lead |
 | Toxaphene |
 | Tremolite asbestos |
 | Tributyltin compounds |
+| Trichlorfon |
 | Tris (2,3-dibromopropyl) phosphate |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 18 December 2018, by [clause 7](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133876) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
+
+</details>
 
 <a id="DLM1849003"></a>
 
@@ -858,13 +879,19 @@ Pursuant to sections 3(1) and 3A(1) of the Imports and Exports (Restrictions) Ac
 
 **Order**
 
+<a id="LMS148379"></a>
+
 #### 1 Title
 
 This order is the [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477600).
 
+<a id="LMS148380"></a>
+
 #### 2 Commencement
 
 This order comes into force on 16 August 2013.
+
+<a id="LMS148381"></a>
 
 #### 10 Transitional provision
 
@@ -877,6 +904,8 @@ This order comes into force on 16 August 2013.
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
 Date of notification in *Gazette*: 15 August 2013.
 
 **Reprints notes**
@@ -887,13 +916,15 @@ This is a reprint of the Imports and Exports (Restrictions) Prohibition Order (N
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133864) (LI 2018/257)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2016](../2016/300-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM7051200) (LI 2016/300)
 
