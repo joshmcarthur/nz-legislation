@@ -9,11 +9,19 @@ assent: "2015-08-14"
 
 # Hawke's Bay Regional Planning Committee Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/65-hawkes-bay-regional-planning-committee-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/65-hawkes-bay-regional-planning-committee-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/65-hawkes-bay-regional-planning-committee-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/65/en/2015-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/65-hawkes-bay-regional-planning-committee-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/65-hawkes-bay-regional-planning-committee-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/65-hawkes-bay-regional-planning-committee-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/65/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 December 2018
 
 **Assent:** 14 August 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Māori Development—Te Puni Kōkiri.
 
 <a id="DLM6059511"></a>
 
@@ -132,6 +140,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Te Kōpere o te iwi o Hineuru Trust** means the trust of that name established by a trust deed dated 17 March 2015
 
+**Te Kotahitanga o Ngāti Tūwharetoa** means the trustees of the trust of that name established by a trust deed dated 11 April 2017
+
 **Te Tira Whakaemi o Te Wairoa** means the unincorporated body of persons established by deed of mandate recognised by the Crown on 4 February 2011 to represent Wairoa iwi and hapū
 
 **terms of reference**—
@@ -145,8 +155,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **trustees of the Ngāti Pāhauwera Development Trust** means the trustees, in their capacity as trustees, of that trust
 
-**trustees of the Ngati Tuwharetoa Hapu Forum Trust** means the trustees, in their capacity as trustees, of that trust
-
 **trustees of the Te Kōpere o te iwi o Hineuru Trust** means the trustees, in their capacity as trustees, of that trust
 
 **trustees of Tūhoe Te Uru Taumatua** means the trustees, in their capacity as trustees, of that trust
@@ -157,6 +165,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 - (a) **change**, **proposed policy statement**, **regional plan**, **regional policy statement**, and **variation** have the same meanings as in [section 43AA](../1991/69-resource-management-act-1991.md#DLM2412743) of the Resource Management Act 1991; and
 - (b) **proposed plan** has the same meaning as in [section 43AAC](../1991/69-resource-management-act-1991.md#DLM2412769) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **Te Kotahitanga o Ngāti Tūwharetoa**: inserted, on 19 December 2018, by [section 188(3)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382224) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 4(1) **trustees of the Ngati Tuwharetoa Hapu Forum Trust**: repealed, on 19 December 2018, by [section 188(2)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382224) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+
+</details>
 
 <a id="DLM6059585"></a>
 
@@ -247,7 +262,7 @@ This section establishes the RPC as a statutory body.
 - (a) 1 member appointed by the trustees of the Maungaharuru-Tangitū Trust:
 - (b) 1 member appointed by the trustees of the Ngāti Pāhauwera Development Trust:
 - (c) 1 member appointed by the trustees of Tūhoe Te Uru Taumatua:
-- (d) 1 member appointed by the trustees of the Ngati Tuwharetoa Hapu Forum Trust:
+- (d) 1 member appointed by the trustees of the Te Kotahitanga o Ngāti Tūwharetoa:
 - (e) 1 member appointed by Mana Ahuriri Incorporated:
 - (f) 1 member appointed by the trustees of Te Kōpere o te iwi o Hineuru Trust:
 - (g) 1 member appointed by Te Tira Whakaemi o Te Wairoa:
@@ -273,6 +288,12 @@ This section establishes the RPC as a statutory body.
 - (b) the number of Council members on the RPC is reduced proportionately until a replacement member is appointed by the relevant tāngata whenua appointer.
 
 (5) To avoid doubt, a tāngata whenua member is not, by virtue of the person's membership of the RPC, a member of the Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(d): amended, on 19 December 2018, by [section 188(4)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382224) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+
+</details>
 
 ### Other matters
 
@@ -322,7 +343,7 @@ The first meeting of the RPC must be held no later than 6 months after the comme
 - (b) [clause 12](../2002/84-local-government-act-2002.md#DLM175662) (which relates to payments):
 - (c) [clause 31(1) and (3)](../2002/84-local-government-act-2002.md#DLM176002) (which relate to membership of committees or subcommittees of local authorities).
 
-(3) The following provisions of Schedule 7 do not apply to the RPC:
+(3) The following provisions of [Schedule 7](../2002/84-local-government-act-2002.md#DLM175643) do not apply to the RPC:
 
 - (a) [clause 23(3)(b)](../2002/84-local-government-act-2002.md#DLM175683) (which relates to a quorum):
 - (b) [clause 24](../2002/84-local-government-act-2002.md#DLM175684) (which relates to voting):
@@ -506,18 +527,20 @@ The [Schedule](#DLM6059604) contains further provisions relating to the RPC.
 
 The Council must provide technical and administrative support to the RPC in the performance of its functions.
 
-**Legislative history**
+**Reprints notes**
 
-2014-04-16 Introduction (Bill 202–1)
+### 1 General
 
-2014-11-04 First reading and referral to Māori Affairs Committee
+This is a reprint of the Hawke's Bay Regional Planning Committee Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-03-30 Reported from Māori Affairs Committee (Bill 202–2)
+### 2 Legal status
 
-2015-06-30 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-08-11 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2015-08-14 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this reprint
+
+Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): [section 188](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382224)
