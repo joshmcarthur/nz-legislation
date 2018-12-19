@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 19 December 2018
 
 **Assent:** 31 March 1987
 
@@ -858,8 +858,11 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 
 (5) The Board whose area of jurisdiction includes the Tongariro National Park shall consist of—
 
-- (a) not more than 11 persons appointed under subsection (2); and
-- (b) the paramount chief for the time being of the Ngati Tuwharetoa Tribe of the Maori race, if that chief is a lineal descendant of Te Heuheu Tukino, the donor on behalf of his associated Chiefs of the Tribe of certain Maori land included in the area of the park, or, if the paramount chief for the time being of that tribe is not a lineal descendant of Te Heuheu Tukino, a lineal descendant of Te Heuheu Tukino appointed by the Minister.
+- (a) not more than 10 persons appointed under subsection (2); and
+- (b) the paramount chief for the time being of the Ngati Tuwharetoa Tribe of the Maori race, if that chief is a lineal descendant of Te Heuheu Tukino, the donor on behalf of his associated Chiefs of the Tribe of certain Maori land included in the area of the park, or, if the paramount chief for the time being of that tribe is not a lineal descendant of Te Heuheu Tukino, a lineal descendant of Te Heuheu Tukino appointed by the Minister; and
+- (c) 1 person nominated by the trustees of Te Kotahitanga o Ngāti Tūwharetoa.
+
+(5A) The Minister must, before making an appointment under subsection (2) to the Board whose area of jurisdiction includes Tongariro National Park, also have regard to any endorsement by the trustees of Te Kotahitanga o Ngāti Tūwharetoa of a person to be a member of the Board.
 
 (6) The Board whose area of jurisdiction includes the Egmont National Park shall consist of—
 
@@ -902,6 +905,10 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 - Section 6P(4)(d): substituted, on 7 May 1999, by [section 4](../1999/30-conservation-amendment-act-1999.md#DLM23942) of the Conservation Amendment Act 1999 (1999 No 30).
 - Section 6P(4A): inserted, on 1 August 2014, by [section 163(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(4B): inserted, on 1 August 2014, by [section 163(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 6P(5)(a): replaced, on 19 December 2018, by [section 196(2)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382260) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(5)(b): amended, on 19 December 2018, by [section 196(3)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382260) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(5)(c): inserted, on 19 December 2018, by [section 196(4)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382260) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Section 6P(5A): inserted, on 19 December 2018, by [section 196(5)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382260) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Section 6P(7)(b): amended, on 21 March 2017, by [section 122(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831741) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Section 6P(7A): inserted, on 1 September 1996, by [section 25(2)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370581) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
@@ -7322,6 +7329,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): Part 4 [subpart 7](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382259)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 4 [subpart 1](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962246)
 
