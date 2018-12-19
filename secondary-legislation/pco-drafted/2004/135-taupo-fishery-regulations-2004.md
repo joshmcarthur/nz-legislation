@@ -10,9 +10,9 @@ gazetted: "2004-05-27"
 
 # Taupo Fishery Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 19 December 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Conservation.
 
-Pursuant to [sections 48](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) and [48A](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Conservation Act 1987 and [section 14](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 48](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) and [48A](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609) and [section 14](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -544,6 +544,29 @@ The Department must provide secretarial services to the Committee.
 
 (3) The Director-General or his or her appointee may authorise persons who are disabled (within the meaning of the Disabled Persons Employment Promotion Act 1960) for the purposes of recreation to take sports fish by any means that would otherwise be unlawful.
 
+(4) Despite anything to the contrary in these regulations, a person who has the prior written authority of Te Kotahitanga o Ngāti Tūwharetoa may for cultural purposes—
+
+- (a) take trout from a designated raceway at the Tongariro National Trout Centre at any time; and
+- (b) have that trout in his or her possession.
+
+(5) In subclause (4),—
+
+**cultural purposes**—
+
+- (a) includes significant Ngāti Tūwharetoa hui, tangi, and other occasions; but
+- (b) does not include any commercial purpose
+
+**designated raceway** means a raceway designated by the Director-General or his or her appointee
+
+**Te Kotahitanga o Ngāti Tūwharetoa** has the meaning given to it by [section 12](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381746) of the Ngāti Tūwharetoa Claims Settlement Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(4): inserted, on 19 December 2018, by [section 204(2)](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382271) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+- Regulation 38(5): inserted, on 19 December 2018, by [section 204(2)](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382271) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
+
+</details>
+
 <a id="DLM258471"></a>
 
 #### 39 Keeping live trout in captivity
@@ -679,6 +702,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): [section 204](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382271)
 
 [Taupo Fishery Amendment Regulations 2016](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808663) (LI 2016/82)
 
