@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 19 December 2018
 
 **Assent:** 22 July 1991
 
@@ -4008,7 +4008,7 @@ A national environmental standard for an activity that is a discharge may descri
 - (a) comply with [section 46A(3)](#DLM233349); and
 - (b) prepare an evaluation report for the standard in accordance with [section 32](#DLM232582); and
 - (c) have particular regard to that report when deciding whether to recommend the making of the standard; and
-- (d) publicly notify the report and recommendation made under section [46A(4)(c)](#DLM233349) or [51(2)](#DLM233364), as the case requires.
+- (d) publicly notify the report and recommendation made under [section 46A(4)(c)](#DLM233349) or [51(2)](#DLM233364), as the case requires.
 
 (2) *\[Repealed\]*
 
@@ -27352,7 +27352,7 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 ## Schedule 1AA Incorporation of documents by reference in national environmental standards, national policy statements, and New Zealand coastal policy statements
 
-[s 43G](#DLM233333)
+[s 46B](#DLM233351)
 
 <details><summary>Amendment history</summary>
 
@@ -28864,6 +28864,8 @@ Ngati Toa Rangatira Claims Settlement Act 2014
 
 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
 
+Ngāti Tūwharetoa Claims Settlement Act 2018
+
 Ngāti Whare Claims Settlement Act 2012
 
 Ngāti Whātua o Kaipara Claims Settlement Act 2013
@@ -28938,6 +28940,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Tamaoho Claims Settlement Act 2018: inserted, on 11 July 2018, by [section 41(2)](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311774) of the Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19).
 - Schedule 11 Ngati Toa Rangatira Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 39](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953831) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 - Schedule 11 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005: inserted, on 24 May 2005, by [section 63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255) of the Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72).
+- Schedule 11 Ngāti Tūwharetoa Claims Settlement Act 2018: inserted, on 19 December 2018, by [section 47(2)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381917) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Schedule 11 Ngāti Whare Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 62](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340130) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
 - Schedule 11 Ngāti Whātua o Kaipara Claims Settlement Act 2013: inserted, on 13 June 2013, by [section 71](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653276) of the Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37).
 - Schedule 11 Ngāti Whātua Ōrākei Claims Settlement Act 2012: inserted, on 1 February 2013, by [section 41](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326157) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
@@ -29810,6 +29813,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): [section 47](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381917)
 
 Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018 (2018 No 28): [section 40](../2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md#DLM7072488)
 
