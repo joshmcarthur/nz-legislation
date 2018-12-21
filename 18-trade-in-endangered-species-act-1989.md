@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 28 April 1989
 
@@ -51,6 +51,8 @@ The object of this Act is to enable New Zealand to fulfil its obligations under 
 
 **animal** means any member of the animal kingdom, including without limitation any mammal, fish, bird, amphibian, reptile, mollusc, arthropod, or other invertebrate, but does not include human beings
 
+**border infringement offence** means an infringement offence specified as a border infringement offence by regulations made under this Act
+
 **Convention** means the Convention on International Trade in Endangered Species of Wild Fauna and Flora signed at Washington, DC, on 3 March 1973
 
 **cruel treatment**, in relation to any animal, means the infliction upon the animal of pain or suffering that in its kind or degree, or in its object, or in the circumstances in which it is inflicted, is unreasonable or unnecessary
@@ -68,6 +70,13 @@ The object of this Act is to enable New Zealand to fulfil its obligations under 
 **export** means the shipment of any specimen in any vehicle to a country outside New Zealand; but does not include the re-export of any specimen or the shipment in transit of any specimen outside New Zealand
 
 **import** means the shipment of any specimen in any vehicle into the territorial limits of New Zealand; but does not include the introduction from the sea of any specimen or the shipment in transit of any specimen into the territorial limits of New Zealand
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- (a) an offence in [section 50A](#LMS149490); or
+- (b) an offence against regulations made under this Act that is declared by regulations to be an infringement offence
 
 **introduce from the sea** means introduce into New Zealand a specimen from any marine environment not under the jurisdiction of any country
 
@@ -123,6 +132,9 @@ shall, for the purposes of this Act, be deemed a specimen of a threatened specie
 
 <details><summary>Amendment history</summary>
 
+- Section 3(1) **border infringement offence**: inserted, on 21 December 2018, by [section 44](../2018/61-conservation-infringement-system-act-2018.md#DLM7116307) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 3(1) **infringement fee**: inserted, on 21 December 2018, by [section 44](../2018/61-conservation-infringement-system-act-2018.md#DLM7116307) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 3(1) **infringement offence**: inserted, on 21 December 2018, by [section 44](../2018/61-conservation-infringement-system-act-2018.md#DLM7116307) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 3(5): added, on 14 May 1998, by [section 2](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425607) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 
 </details>
@@ -773,6 +785,23 @@ may issue a search warrant to every officer named in the warrant.
 
 </details>
 
+<a id="LMS149422"></a>
+
+#### 38AA Power to require information
+
+(1) This section applies if an officer believes on reasonable grounds that a person has committed an offence against this Act.
+
+(2) The officer may require the person to—
+
+- (a) state the person’s full name, residential address, and date of birth; and
+- (b) provide evidence, as soon as practicable, of the person’s full name, residential address, and date of birth.
+
+<details><summary>Amendment history</summary>
+
+- Section 38AA: inserted, on 21 December 2018, by [section 45](../2018/61-conservation-infringement-system-act-2018.md#DLM7116314) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM146595"></a>
 
 #### 38A Application of Customs and Excise Act 2018
@@ -1022,7 +1051,13 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 
 <a id="DLM147022"></a>
 
-## Part 4 Miscellaneous provisions
+## Part 4 Offences and infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: replaced, on 21 December 2018, by [section 46](../2018/61-conservation-infringement-system-act-2018.md#DLM7116316) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
 
 <a id="DLM147023"></a>
 
@@ -1039,6 +1074,14 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 14 May 1998, by [section 11](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425616) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 47](../2018/61-conservation-infringement-system-act-2018.md#DLM7116318) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -1148,9 +1191,18 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 
 <a id="DLM147034"></a>
 
-#### 48 Obstructing or hindering officer
+#### 48 Obstructing or hindering officer and refusing to give information
 
-Every person commits an offence against this Act who intentionally obstructs or hinders any officer in the performance of his or her duty under this Act.
+A person commits an offence if the person—
+
+- (a) intentionally obstructs or hinders any officer in the performance of the officer’s duty under this Act; or
+- (b) refuses to give information or provide evidence required under [section 38AA](#LMS149422).
+
+<details><summary>Amendment history</summary>
+
+- Section 48: replaced, on 21 December 2018, by [section 48](../2018/61-conservation-infringement-system-act-2018.md#DLM7116320) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
 
 <a id="DLM147035"></a>
 
@@ -1176,11 +1228,203 @@ Where any person is charged with an offence against this Act arising out of his 
 
 </details>
 
+### Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149490"></a>
+
+#### 50A Infringement offences
+
+(1) A person must not—
+
+- (a) trade in any specimen of an endangered species without the appropriate permit or certificate granted under any of [sections 13 to 16](#DLM146543); or
+- (b) trade in any specimen of a threatened species without the appropriate permit or certificate granted under any of [sections 17 to 20](#DLM146549); or
+- (c) trade in any specimen of an exploited species without the appropriate permit or certificate granted under any of [sections 21 to 24](#DLM146555); or
+- (d) possess, or have under the person’s control although under the custody of another person, any specimen of an endangered, threatened, or exploited species that has been imported or introduced from the sea into New Zealand otherwise than in accordance with this Act; or
+- (e) fail to comply with any of the conditions specified by the Director-General in respect of any permit or certificate granted to the person under [Part 1](#DLM146536).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149492"></a>
+
+#### 50B Relationship between infringement offences and other offences
+
+Nothing in [section 50A](#LMS149490) prevents the prosecution of, and conviction for, an offence in any other section of this Act (instead of proceeding under section 50A).
+
+<details><summary>Amendment history</summary>
+
+- Section 50B: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149494"></a>
+
+#### 50C Proceedings for infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice under [section 50E](#LMS149514).
+
+(2) If an infringement notice has been issued under [section 50E](#LMS149514), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 50C: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149512"></a>
+
+#### 50D Who may issue infringement notices
+
+The Director-General may authorise an officer or a warranted officer under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), in writing, to issue infringement notices under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 50D: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149514"></a>
+
+#### 50E Infringement notices
+
+(1) An officer authorised under [section 50D](#LMS149512) may issue an infringement notice to a person if the officer believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The officer may deliver the infringement notice (or a copy of it) in person to the person alleged to have committed an infringement offence or send the notice by post addressed to that person’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) An infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 50E: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149518"></a>
+
+#### 50F Reminder notices
+
+A reminder notice must be in the prescribed form, and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 50F: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149520"></a>
+
+#### 50G Accelerated procedure for border infringement offences
+
+(1) This section applies if an infringement notice has been issued to a person for a border infringement offence.
+
+(2) Any employee of the Department (not necessarily the officer who issued the infringement notice) may serve the infringement notice on the person by—
+
+- (a) delivering the notice (or a copy of it) to the person personally; or
+- (b) sending the notice (or a copy of it) to the person by post addressed to the defendant’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2)(b) is to be treated as having been served on that person when it was posted.
+
+(4) If the infringement notice is served by delivering it to the person at a port, the person may choose to immediately pay the infringement fee in the manner specified in the notice.
+
+(5) An employee of the Department may, after a period of 14 days from the date the infringement notice was delivered or posted to the person, provide particulars of an infringement notice in accordance with [section 21(4) and (4A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 if—
+
+- (a) the person has not paid the infringement fee for the offence; and
+- (b) the person has not requesting a hearing in respect of the offence.
+
+(6) In an infringement notice has been served under this section, the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) applies as if that notice were a reminder notice served under [section 21(2)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of that Act, and the provisions of that Act apply, with all necessary modifications, to the alleged offence as if—
+
+- (a) the reference in [section 21(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to providing particulars of a reminder notice were a reference to providing particulars of the infringement notice under subsection (5) of this section; and
+- (b) [section 21(3)](../1957/87-summary-proceedings-act-1957.md#DLM311346) were replaced with subsection (5) of this section; and
+- (c) the reference in [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the particulars of a reminder notice not having been provided under section 21(3) were a reference to the particulars of the infringement notice not having been provided under subsection (5) of this section; and
+- (d) every reference in [section 21(4), (4A), and (4B)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to the particulars of an infringement notice and every reference to the contents of a reminder notice were a reference to the contents of an infringement notice; and
+- (e) the reference in [section 21(4)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to parts of the reminder notice were a reference to parts of the infringement notice; and
+- (f) the reference in [section 21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to particulars of a reminder notice were a reference to particulars of an infringement notice; and
+- (g) the reference in [section 21(4C)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the reminder notice were a reference to the infringement notice; and
+- (h) the reference in [section 21(5)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to the verification of particulars of a reminder notice provided under section 21(3) were a reference to the verification of particulars of an infringement notice provided under subsection (5) of this section; and
+- (i) the references in [section 21(6)(b) and (10)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) to a period of 28 days after the service of a reminder notice were references to the period of 14 days after the service of the infringement notice; and
+- (j) each reference in [sections 21A](../1957/87-summary-proceedings-act-1957.md#DLM311371) and [78B](../1957/87-summary-proceedings-act-1957.md#DLM311858) to a reminder notice were a reference to an infringement notice and each reference in sections 21A and 78B to the reminder notice were a reference to the infringement notice; and
+- (k) the references to reminder notices in the definition of defendant in [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), [section 212](../1957/87-summary-proceedings-act-1957.md#DLM314098), and any other relevant provisions of that Act or regulations made under that Act were references to the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 50G: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149686"></a>
+
+#### 50H Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 50H: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149700"></a>
+
+#### 50I Penalties for infringement offences
+
+A person who commits an infringement offence is liable on conviction to—
+
+- (a) the infringement fee prescribed in regulations for that offence; or
+- (b) a fine imposed by a court not exceeding the maximum fine prescribed in regulations for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 50I: inserted, on 21 December 2018, by [section 49](../2018/61-conservation-infringement-system-act-2018.md#DLM7116322) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+### Forfeiture
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 50](../2018/61-conservation-infringement-system-act-2018.md#DLM7116333) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM147038"></a>
 
-#### 51 Forfeiture of property on conviction
+#### 51 Forfeiture of property
 
-(1) Subject to subsection (2), on the conviction of any person for any offence against this Act,—
+(1AA) This section applies if—
+
+- (a) a person is convicted of an offence against this Act; or
+- (b) an infringement notice is issued to the person or a charging document filed against the person in relation to an infringement offence and any of the following occurs:
+  - (i) the infringement fee for the offence is paid:
+  - (ii) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months after the time when the offence is alleged to have been committed:
+  - (iii) the informant and the person enter into an arrangement under section 21(3A) of the Summary Proceedings Act 1957 allowing the person to pay the relevant infringement fee by instalments:
+  - (iv) the person is found guilty, or admits the commission, of the infringement offence.
+
+(1) Subject to subsection (2), if this section applies,—
 
 - (a) any specimen of an endangered, threatened, or exploited species in respect of which the offence has been committed; and
 - (b) any container, packing case, crate, box, or any other form of receptacle (not being a bulk cargo container or a pallet) used in relation to the commission of the offence,—
@@ -1192,14 +1436,27 @@ whether or not they have been seized, taken possession of, or detained under [se
 
 (2) Notwithstanding the conviction of any person for any offence against this Act, no specimen shall be forfeited or disposed of until proceedings are finally determined.
 
-(3) Any person whose receptacle has been forfeit to the Crown under subsection (1) or any person having a legal or equitable interest in such property may apply to the Minister within 30 days of conviction for the release of the property so forfeited; and the Minister may order the release of such property on payment to the Crown of such amount as the Minister thinks appropriate, being an amount not exceeding the amount the items otherwise forfeited are estimated by the Director-General to realise if sold by public auction in New Zealand.
+(3) Any person whose receptacle has been forfeit to the Crown under subsection (1) or any person having a legal or equitable interest in such property may apply to the Minister within 30 days of the forfeiture for the release of the property so forfeited; and the Minister may order the release of such property on payment to the Crown of such amount as the Minister thinks appropriate, being an amount not exceeding the amount the items otherwise forfeited are estimated by the Director-General to realise if sold by public auction in New Zealand.
 
 (4) Any forfeiture directed or redemption payment imposed pursuant to this section shall be in addition to, and not in substitution for, any other penalty that may be imposed by the court or by this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 51(1): amended, on 12 August 1991, by section 11 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 51 heading: replaced, on 21 December 2018, by [section 51(1)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116335) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 51(1AA): inserted, on 21 December 2018, by [section 51(2)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116335) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 51(1): amended, on 21 December 2018, by [section 51(3)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116335) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 51(2): amended, on 12 August 1991, by section 11 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 51(3): amended, on 21 December 2018, by [section 51(4)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116335) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149710"></a>
+
+## Part 5 Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 5 heading: inserted, on 21 December 2018, by [section 52](../2018/61-conservation-infringement-system-act-2018.md#DLM7116336) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -1240,12 +1497,23 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (e) regulating the breeding in captivity, in the case of an animal, and the artificial propagation, in the case of a plant, of any specimen of endangered, threatened, or exploited species:
 - (ea) specifying requirements with respect to taking and analysis of samples of specimens where such taking and analysis is authorised for any purpose under this Act:
 - (f) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and prescribing fines not exceeding $2,000 in respect of any such offence:
+- (fa) prescribing infringement offences for the contravention of regulations made under this Act:
+- (fb) specifying that an infringement offence is a border infringement offence (either always, or only if committed in certain places or circumstances):
+- (fc) prescribing penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than $1,000; and
+  - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence; and
+  - (iii) may be prescribed at different levels for the same offence based on whether the offence relates to endangered, threatened, or exploited species; and
+- (fd) prescribing information to be included in infringement notices and reminder notices, including any additional particulars required in an infringement notice for a border infringement offence:
 - (g) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 <details><summary>Amendment history</summary>
 
 - Section 54(ea): inserted, on 14 May 1998, by [section 13](../1998/17-trade-in-endangered-species-amendment-act-1998.md#DLM425618) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 54(f): substituted, on 12 August 1991, by section 12 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 54(fa): inserted, on 21 December 2018, by [section 53](../2018/61-conservation-infringement-system-act-2018.md#DLM7116338) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 54(fb): inserted, on 21 December 2018, by [section 53](../2018/61-conservation-infringement-system-act-2018.md#DLM7116338) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 54(fc): inserted, on 21 December 2018, by [section 53](../2018/61-conservation-infringement-system-act-2018.md#DLM7116338) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 54(fd): inserted, on 21 December 2018, by [section 53](../2018/61-conservation-infringement-system-act-2018.md#DLM7116338) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -2943,6 +3211,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 6](../2018/61-conservation-infringement-system-act-2018.md#DLM7116304)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
