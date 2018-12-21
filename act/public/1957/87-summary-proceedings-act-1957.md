@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 24 October 1957
 
@@ -110,6 +110,14 @@ Title
 - (ha) [section 105C](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503532) of the Credit Contracts and Consumer Finance Act 2003; or
 - (hb) [section 400](../2018/4-customs-and-excise-act-2018.md#DLM7039878) of the Customs and Excise Act 2018; or
 - (i) [section 162](../1999/142-animal-welfare-act-1999.md#DLM51911) of the Animal Welfare Act 1999; or
+- (ia) [section 51X](../1987/65-conservation-act-1987.md#LMS150685) of the Conservation Act 1987; or
+- (ib) [section 27E](../1978/80-marine-mammals-protection-act-1978.md#LMS149134) of the Marine Mammals Protection Act 1978; or
+- (ic) [section 21D](../1971/15-marine-reserves-act-1971.md#LMS148960) of the Marine Reserves Act 1971; or
+- (id) [section 71K](../1980/66-national-parks-act-1980.md#LMS149039) of the National Parks Act 1980; or
+- (ie) [section 105L](../1977/66-reserves-act-1977.md#LMS149449) of the Reserves Act 1977; or
+- (if) [section 50E](../1989/18-trade-in-endangered-species-act-1989.md#LMS149514) of the Trade in Endangered Species Act 1989; or
+- (ig) [section 31I](../1977/111-wild-animal-control-act-1977.md#LMS149281) of the Wild Animal Control Act 1977; or
+- (ih) [section 70W](../1953/31-wildlife-act-1953.md#LMS149786) of the Wildlife Act 1953; or
 - (j) [section 357](../2003/51-gambling-act-2003.md#DLM210713) of the Gambling Act 2003; or
 - (jaa) [section 235A](../2000/24-employment-relations-act-2000.md#DLM6803822) of the Employment Relations Act 2000; or
 - (ja) [section 74](../2013/53-psychoactive-substances-act-2013.md#DLM5043105) of the Psychoactive Substances Act 2013; or
@@ -158,6 +166,14 @@ Title
 - Section 2(1) **infringement notice** paragraph (ha): inserted, on 6 June 2015, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 2(1) **infringement notice** paragraph (hb): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **infringement notice** paragraph (i): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 2(1) **infringement notice** paragraph (ia): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (ib): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (ic): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (id): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (ie): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (if): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (ig): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement notice** paragraph (ih): inserted, on 21 December 2018, by [section 72](../2018/61-conservation-infringement-system-act-2018.md#DLM7116435) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **infringement notice** paragraph (j): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 2(1) **infringement notice** paragraph (jaa): inserted (as paragraph (ja)), on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 2(1) **infringement notice** paragraph (ja): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -7749,6 +7765,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 9](../2018/61-conservation-infringement-system-act-2018.md#DLM7116432)
 
 Courts Matters Act 2018 (2018 No 50): [Part 3](../2018/50-courts-matters-act-2018.md#DLM7371703)
 
