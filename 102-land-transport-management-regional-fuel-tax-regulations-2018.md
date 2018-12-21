@@ -10,9 +10,9 @@ gazetted: "2018-06-27"
 
 # Land Transport Management (Regional Fuel Tax) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/102/en/2018-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/102/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2018
+**Version as at:** 21 December 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -75,9 +75,20 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Exempt uses of fuel
 
-(1) For the purposes of paragraph (e) of the definition of exempt use in [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56340) of the Act, a use of fuel for a purpose that falls within [regulation 5(1)(a) or (c) to (e)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM277702) of the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) is a use exempt from regional fuel tax.
+(1) For the purposes of paragraph (e) of the definition of exempt use in [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56340) of the Act, the following uses are exempt from regional fuel tax:
 
-(2) To avoid doubt, for the purposes of this regulation and the Act, the uses described in subclause (1) are exempt uses in relation to all fuel within the meaning of [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56340) of the Act (not only motor spirits).
+- (a) use of fuel for a purpose that falls within [regulation 5(1)(a) or (c) to (e)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM277702) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004:
+- (b) use of diesel in the generation of electricity by a body corporate or an unincorporated body (but not by a private individual):
+- (c) use of diesel for home heating or home water heating, if the diesel is delivered by a commercial provider to a fixed tank connected to the home heating or home water heating system.
+
+(2) To avoid doubt, for the purposes of this regulation and the Act, the uses described in subclause (1)(a) are exempt uses in relation to all fuel within the meaning of [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56340) of the Act (not only motor spirits).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): replaced, on 21 December 2018, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+- Regulation 5(2): amended, on 21 December 2018, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+
+</details>
 
 <a id="LMS52837"></a>
 
@@ -188,17 +199,18 @@ where—
 
 <a id="LMS75746"></a>
 
-#### 8A Rebate for exported fuel
+#### 8A Rebate for fuel on-sold outside RFT region
 
 (1) A person is entitled to an RFT rebate if the person applies for the rebate in accordance with [section 65ZC](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56390) of the Act and satisfies the Agency that—
 
 - (a) the person was supplied with a quantity of fuel in an RFT region in the period beginning on the start date of the RFT scheme that applies in that RFT region and ending on the end date of that RFT scheme; and
 - (b) an RF taxpayer has paid or is liable to pay regional fuel tax on that fuel; and
-- (c) the person has exported the fuel for on-sale by the person—
-  - (i) outside New Zealand; or
-  - (ii) on an island that is a part of New Zealand but that is not part of the RFT region in which the fuel was supplied.
+- (c) the person has transported the fuel for on-sale outside the RFT region.
 
-(2) In this regulation, **exported the fuel for on-sale** means the fuel has been shipped to a point outside New Zealand, or shipped to an island of New Zealand, where it is intended to be on-sold.
+(2) In this regulation, fuel has been **transported for on-sale outside the RFT region** if the fuel has been—
+
+- (a) shipped to a point outside New Zealand for on-sale outside New Zealand; or
+- (b) transported outside the boundaries of the RFT region in which the fuel was supplied to the person, for commercial distribution outside that RFT region.
 
 (3) The following evidence must ordinarily be provided to satisfy the Agency of the matters set out in subclause (1)(a) to (c):
 
@@ -211,27 +223,125 @@ where—
 - (b) a statement from the RF taxpayer who has paid or is liable to pay the regional fuel tax that sets out—
   - (i) the details in paragraph (a); and
   - (ii) the total amount of regional fuel tax paid or to be paid; and
-- (c) an invoice, a receipt, or any other documentary evidence, if it is available, proving that the fuel was supplied to the person who has exported it for on-sale, or, in a case where such evidence is not available, a statement by the person that the fuel was supplied to the person; and
-- (d) evidence that the fuel has been exported for on-sale, such as,—
-  - (i) in the case of fuel exported for on-sale outside New Zealand, a ship manifest or bill of lading; or
-  - (ii) in the case of fuel exported for on-sale on an island that is part of New Zealand, delivery or loading documents; and
+- (c) an invoice, a receipt, or any other documentary evidence, if it is available, proving that the fuel was supplied to the person who has transported it for on-sale outside the RFT region, or, in a case where such evidence is not available, a statement by the person that the fuel was supplied to the person; and
+- (d) evidence that the fuel has been transported for on-sale outside the RFT region, such as,—
+  - (i) in the case of fuel transported for on-sale outside New Zealand, a ship manifest or bill of lading; or
+  - (ii) in the case of fuel transported outside the boundaries of the RFT region for on-sale outside the RFT region, delivery or loading documents; and
 - (e) any other evidence or information that the Agency reasonably requires.
 
 (4) The Agency may accept any other evidence that satisfies it of the matters set out in subclause (1)(a) to (c).
 
 (5) The amount of an RFT rebate under this regulation is calculated in accordance with the following formula:
 
-ExportedLitres × RFTRate
+TransportedLitres × RFTRate
 
 where—
 
-*ExportedLitres* is the fuel amount in litres that the Agency is satisfied was purchased by the person and has been exported for on-sale
+*TransportedLitres* is the fuel amount in litres that the Agency is satisfied was purchased by the person and has been transported for on-sale outside the RFT region
 
 *RFTRate* is the rate per litre of regional fuel tax under the relevant RFT scheme on the date that the fuel was supplied to the person.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 24 August 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/142-land-transport-management-regional-fuel-tax-amendment-regulations-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations 2018 (LI 2018/142).
+- Regulation 8A heading: amended, on 21 December 2018, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+- Regulation 8A(1)(c): replaced, on 21 December 2018, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+- Regulation 8A(2): replaced, on 21 December 2018, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+- Regulation 8A(3)(c): amended, on 21 December 2018, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+- Regulation 8A(3)(d): replaced, on 21 December 2018, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+- Regulation 8A(5): amended, on 21 December 2018, by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+- Regulation 8A(5): amended, on 21 December 2018, by [regulation 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+
+</details>
+
+<a id="LMS148880"></a>
+
+#### 8B Rebate for fuel used in certain vehicles
+
+(1) A person is entitled to an RFT rebate if the person applies for the rebate in accordance with [section 65ZC](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56390) of the Act and satisfies the Agency that—
+
+- (a) the person was supplied with a quantity of fuel in an RFT region in the period beginning on the start date of the RFT scheme that applies in that RFT region and ending on the end date of that RFT scheme; and
+- (b) that fuel has been fully paid for; and
+- (c) that fuel was used by the person in a vehicle that is listed in the [Schedule](../2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md#DLM4503136) of the Road User Charges (Classes of RUC Vehicles) Exemption Order 2012.
+
+(2) The following evidence must ordinarily be provided to satisfy the Agency of the matters set out in subclause (1)(a) to (c):
+
+- (a) a copy of an invoice or a receipt for the fuel showing—
+  - (i) the name of the supplier of the fuel:
+  - (ii) the location or address where the fuel was supplied:
+  - (iii) the amount of fuel supplied:
+  - (iv) the date of the supply:
+  - (v) the price of the fuel; and
+- (b) an invoice, a receipt, or any other documentary evidence, if it is available, proving that the fuel was supplied to the person, or, in a case where such evidence is not available, a statement by the person that the fuel was supplied to the person; and
+- (c) evidence proving that the fuel has been paid for in full; and
+- (d) a statement setting out—
+  - (i) details of the vehicle listed in the [Schedule](../2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md#DLM4503136) of the Road User Charges (Classes of RUC Vehicles) Exemption Order 2012 in which the fuel was used by the person:
+  - (ii) the location of the use of the fuel in that vehicle:
+  - (iii) the period during which the fuel was used by the person in that vehicle; and
+- (e) any other evidence or information that the Agency reasonably requires.
+
+(3) The Agency may accept any other evidence that satisfies it of the matters set out in subclause (1)(a) to (c).
+
+(4) The amount of an RFT rebate under this regulation is calculated in accordance with the following formula:
+
+ExemptLitres × RFTRate
+
+where—
+
+*ExemptLitres* is the fuel amount in litres that the Agency is satisfied was purchased by the person and used by the person in the vehicle
+
+*RFTRate* is the rate per litre of regional fuel tax under the relevant RFT scheme on the date that the fuel was supplied to the person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8B: inserted, on 21 December 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
+
+</details>
+
+<a id="LMS148883"></a>
+
+#### 8C Rebate for diesel used for specified purposes before 21 December 2018
+
+(1) A person is entitled to an RFT rebate if the person applies for the rebate in accordance with [section 65ZC](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56390) of the Act and satisfies the Agency that—
+
+- (a) the person was supplied with a quantity of diesel in an RFT region in the period beginning on the start date of the RFT scheme that applies in that RFT region and ending on 21 December 2018; and
+- (b) that diesel has been fully paid for; and
+- (c) that diesel was—
+  - (i) used by the person in the generation of electricity by a body corporate or an unincorporated body (but not by a private individual); or
+  - (ii) delivered by a commercial provider to a fixed tank connected to a home heating or home water heating system and used by the person for home heating or home water heating.
+
+(2) The following evidence must ordinarily be provided to satisfy the Agency of the matters set out in subclause (1)(a) to (c):
+
+- (a) a copy of an invoice or a receipt for the diesel showing—
+  - (i) the name of the supplier of the diesel:
+  - (ii) the location or address where the diesel was supplied:
+  - (iii) the amount of diesel supplied:
+  - (iv) the date of the supply:
+  - (v) the price of the diesel; and
+- (b) an invoice, a receipt, or any other documentary evidence, if it is available, proving that the diesel was supplied to the person, or, in a case where such evidence is not available, a statement by the person that the diesel was supplied to the person; and
+- (c) evidence proving that the diesel has been paid for in full; and
+- (d) a statement setting out—
+  - (i) the use (as specified in subclause (1)(c)(i) or (ii)) to which the diesel was put by the person, including details of the location of the use of the diesel; and
+  - (ii) the period during which the diesel was used by the person; and
+- (e) any other evidence or information that the Agency reasonably requires.
+
+(3) The Agency may accept any other evidence that satisfies it of the matters set out in subclause (1)(a) to (c).
+
+(4) The amount of an RFT rebate under this regulation is calculated in accordance with the following formula:
+
+ExemptLitres × RFTRate
+
+where—
+
+*ExemptLitres* is the diesel amount in litres that the Agency is satisfied was purchased by the person and used by the person for a purpose specified in subclause (1)(c)
+
+*RFTRate* is the rate per litre of regional fuel tax under the relevant RFT scheme on the date that the diesel was supplied to the person.
+
+(5) To avoid doubt, a person may apply for a rebate under regulation 6 in respect of diesel purchased on and after 21 December 2018 that is used for an exempt use specified in [regulation 5(1)(b) and (c)](#LMS52829) (which are equivalent to the uses specified in subclause (1)(c)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8C: inserted, on 21 December 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) of the Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018 (LI 2018/269).
 
 </details>
 
@@ -465,5 +575,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport Management (Regional Fuel Tax) Amendment Regulations (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/269-land-transport-management-regional-fuel-tax-amendment-regulations-no-2-2018.md) (LI 2018/269)
 
 [Land Transport Management (Regional Fuel Tax) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/142-land-transport-management-regional-fuel-tax-amendment-regulations-2018.md) (LI 2018/142)
