@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2017-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2017
+**Version as at:** 21 December 2018
 
 Silvia Cartwright, Governor-General
 
@@ -2467,11 +2467,12 @@ SR 2000/81 r 84
 
 (2) The information required to be provided under this regulation is in addition to any information required under [regulation 106A](#DLM7448634).
 
-(3) A visitor who is asked to provide information referred to in subclause (1) may be required to provide authority, or a relevant guardian’s authority, for any specified person to have access to information contained in official records or held by children’s agencies (within the meaning of [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of the Vulnerable Children Act 2014) that will verify the information given.
+(3) A visitor who is asked to provide information referred to in subclause (1) may be required to provide authority, or a relevant guardian’s authority, for any specified person to have access to information contained in official records or held by children’s agencies (within the meaning of [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of the Children’s Act 2014) that will verify the information given.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 106B: inserted, on 17 September 2017, by [regulation 13](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395273) of the Corrections Amendment Regulations (No 2) 2017 (LI 2017/242).
+- Regulation 106B(3): amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
 
 </details>
 
@@ -6216,6 +6217,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children’s Amendment Act 2018 (2018 No 58): [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640)
 
 [Corrections Amendment Regulations (No 2) 2017](../2017/242-corrections-amendment-regulations-no-2-2017.md#DLM7395252) (LI 2017/242)
 
