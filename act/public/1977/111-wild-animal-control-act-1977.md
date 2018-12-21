@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2017
+**Version as at:** 21 December 2018
 
 **Assent:** 23 December 1977
 
@@ -83,6 +83,13 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - (c) taking or using any dog, firearm, vehicle, vessel, aircraft, net, snare, trap, poison, or like method while engaged in hunting any such animal, whether or not this results in capturing or killing any such animal:
 - (d) attempting to hunt or capture or kill any such animal while engaged in recreational, commercial, or guided hunting or hunting to capture live wild animals for export, farming, sale, breeding, exchange, public display, scientific, or other purposes:
 - (e) engaging in a wild animal recovery operation
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- (a) an offence in [subpart 1](#LMS149278) of Part 4A; or
+- (b) an offence against regulations made under this Act that is declared by regulations to be an infringement offence
 
 **keep in captivity**, in relation to any wild animal, means to enclose, restrain, or otherwise detain or harbour the animal by any means whatsoever; and includes the transport of the animal in a secure conveyance to a duly authorised place of captivity or to a ship or an aircraft for export from New Zealand; but does not include temporary immobilisation for the purpose of marking; and **kept in captivity** has a corresponding meaning
 
@@ -171,6 +178,8 @@ This Act may be cited as the Wild Animal Control Act 1977.
 - Section 2(1) **Forest Officer**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **Forest Service**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **hunt or kill** paragraph (e): added, on 1 October 1999, by [section 2(4)](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413161) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 2(1) **infringement fee**: inserted, on 21 December 2018, by [section 55](../2018/61-conservation-infringement-system-act-2018.md#DLM7116342) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement offence**: inserted, on 21 December 2018, by [section 55](../2018/61-conservation-infringement-system-act-2018.md#DLM7116342) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **licence** or **permit**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **Minister**: substituted, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
@@ -724,7 +733,7 @@ shall remain the property of the owner if that deer is identified in accordance 
 
   provided that, where any domestic animals may be affected by any requirement under this paragraph, notice in writing in respect thereof shall be given, at least 10 days before the requirement is to take effect, to the owner and manager of any animal to which the requirement relates and (if applicable) every owner or occupier of the land where the animals are normally held or are present, as the case may be.
 
-(2) Where any article or animal used in the commission of an offence is seized by a warranted officer it shall be retained by the Director-General pending the trial of the person from whom it was seized for the offence in respect of which it was seized. If proceedings are not taken within 12 months against the person from whom the article or animal was seized, it shall, at the expiry of that period, be returned to him. Where proceedings are so taken against the aforesaid person, the article or animal shall, when the proceedings are completed, be returned to that person unless the court, where it enters a conviction, directs that the article or animal or any other article, animal, or aircraft used in the commission of the offence but not seized by a warranted officer be forfeited to the Crown, in which case the article or animal shall be forfeited to the Crown accordingly, and shall be disposed of as the Minister directs.
+(2) *\[Repealed\]*
 
 (3) Where a wild animal is seized or removed from any place, it may be held in any convenient place as the property of the Crown pending the prosecution of any person in respect of an offence against this Act; and any expenses incurred in holding the animal may be awarded by the court in fixing the penalty for the offence and may be recovered as a fine.
 
@@ -756,10 +765,7 @@ provided that a warranted officer shall not enter any dwellinghouse or the enclo
 - Section 13(1)(c): amended, on 12 October 1982, by section 5(1)(a) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 13(1)(g): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 13(1)(g): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 13(2): amended, on 12 October 1982, by section 5(1)(b) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
-- Section 13(2): amended, on 14 December 1979, by section 7(1)(a) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
--
+- Section 13(2): repealed, on 21 December 2018, by [section 56](../2018/61-conservation-infringement-system-act-2018.md#DLM7116347) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 13(3A): inserted, on 19 October 1978, by section 3(1) of the Wild Animal Control Amendment Act 1978 (1978 No 135).
 - Section 13(3A): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(3A): amended, on 12 October 1982, by section 5(1)(c) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
@@ -1128,6 +1134,236 @@ provided that no local authority may exercise any powers under this section with
 
 1956 No 6 s 14
 
+<a id="LMS149286"></a>
+
+## Part 4A Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149272"></a>
+
+#### 31A Relationship with other offences
+
+Nothing in this Part prevents the prosecution of, and conviction for, an offence in any other Part of this Act (instead of proceeding under this Part).
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149278"></a>
+
+### Subpart 1 Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149273"></a>
+
+#### 31B Hunting without authority of land owner
+
+(1) A person must not hunt, kill, or possess a wild animal on any land without the express authority of the owner or occupier of that land.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 31B: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149274"></a>
+
+#### 31C Selling, delivering, or receiving carcass without ears attached
+
+(1) Subsection (2) applies to—
+
+- (a) a person who kills a wild animal of a kind that may be farmed under any Act; and
+- (b) the person’s agent or employer.
+
+(2) A person to whom this subsection applies must not sell or deliver the carcass of the wild animal to a game depot or game packing house without the ears attached to the hide.
+
+(3) A licensee of a game depot or game packing house must not receive a carcass that has been sold or delivered in contravention of subsection (2).
+
+(4) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 31C: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149275"></a>
+
+#### 31D Inadequate fencing
+
+(1) A person who keeps deer in captivity on a regulated deer farm for the purposes of farming must maintain the enclosures on the land so as to—
+
+- (a) prevent the escape of the deer; or
+- (b) maintain compliance with any prescribed specifications.
+
+(2) A person who keeps an animal in captivity in a safari park must maintain the enclosures on the land so as to—
+
+- (a) prevent the escape of the animal; or
+- (b) maintain compliance with any prescribed specifications.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 31D: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149276"></a>
+
+#### 31E Interfering with items on land under section 16
+
+(1) A person must not, without being authorised by the Director-General,—
+
+- (a) take away, be in possession of, occupy, fail to vacate, remove, destroy, displace, or move the position of any tent or other structure, or any service, convenience, vehicle, vessel, aircraft, amenity, or notice erected or provided on any land under [section 16](#DLM17263); or
+- (b) remove, injure, or damage in any way any vessel, aircraft, vehicle, animal, equipment, or supplies brought onto or used on or present on any land under [section 16](#DLM17263).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 31E: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149277"></a>
+
+#### 31F Failure to provide Crown with proceeds from sale of animal or carcass
+
+(1) A person must pay to the Crown any money paid to the person in respect of an animal (or the carcass of an animal) taken or killed during the commission of an offence against—
+
+- (a) this Act; or
+- (b) the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926); or
+- (c) the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+- (d) any other Act or bylaw relating to the land, the natural waters of the land, or the flora or fauna of the land on which the offence was committed.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 31F: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149285"></a>
+
+### Subpart 2 Procedural matters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149279"></a>
+
+#### 31G Proceedings for infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice under [section 31I](#LMS149281).
+
+(2) If an infringement notice has been issued under [section 31I](#LMS149281), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 31G: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149280"></a>
+
+#### 31H Who may issue infringement notices
+
+The Director-General may authorise a warranted officer, in writing, to issue infringement notices under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 31H: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149281"></a>
+
+#### 31I Infringement notices
+
+(1) A warranted officer authorised under [section 31H](#LMS149280) may issue an infringement notice to a person if the warranted officer believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The warranted officer may deliver the infringement notice (or a copy of it) in person to the person alleged to have committed an infringement offence or send the notice by post addressed to that person’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) An infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 31I: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149282"></a>
+
+#### 31J Reminder notices
+
+A reminder notice must be in the prescribed form, and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 31J: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149283"></a>
+
+#### 31K Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 31K: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149284"></a>
+
+#### 31L Penalties for infringement offences
+
+A person who commits an infringement offence is liable on conviction to—
+
+- (a) the infringement fee prescribed in regulations for that offence; or
+- (b) a fine imposed by a court not exceeding the maximum fine prescribed in regulations for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 31L: inserted, on 21 December 2018, by [section 57](../2018/61-conservation-infringement-system-act-2018.md#DLM7116348) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM17621"></a>
 
 ## Part 5 General provisions
@@ -1160,22 +1396,53 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 <a id="DLM17625"></a>
 
-#### 34 Offenders to give name and address to officers, etc
+#### 34 Power to require person to stop offending
 
-(1) Where any person is found offending against or acting in contravention of this Act or any regulations or notification under this Act, it shall be lawful for any warranted officer or officer or employee of the Department to require the offender forthwith to desist from so doing and also to give his real first name, surname, and place of abode and to show for identification purposes his driving licence, his firearm serial number, his dog registration number, or any other means of identification.
+(1) This section applies if a warranted officer or an officer or employee of the Department (an **officer**) believes on reasonable grounds that a person is committing an offence against this Act or any regulations made under this Act.
 
-(1A) If the person fails to comply with a lawful requirement of a warranted officer or officer or employee of the Department, the warranted officer (if he is a constable) or any constable may caution the person and, if the person persists in such failure to comply, may arrest him without warrant.
+(2) The officer may require the person to stop doing the act that constitutes the offence.
 
-(2) If the person, after being so required, fails to give his real first name or surname or place of abode, or to give a means of identification when called upon to do so, or gives a false name or address, or gives such a description of his place of abode as is illusory for the purpose of discovery, or wilfully continues the offence or contravention, he commits an offence, or (as the case may be) a further offence against this Act.
-
-1956 No 6 s 22
+(3) A person who continues an act after being required to stop commits a further offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 34(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 34(1): amended, on 14 December 1979, by section 10(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 34(1A): inserted, on 14 December 1979, by section 10(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
-- Section 34(1A): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 34: replaced, on 21 December 2018, by [section 58](../2018/61-conservation-infringement-system-act-2018.md#DLM7116364) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149330"></a>
+
+#### 34AA Power to require information
+
+(1) This section applies if a warranted officer or an officer or employee of the Department (an **officer**) believes on reasonable grounds that a person has committed an offence against this Act or regulations made under this Act.
+
+(2) The officer may require the person to—
+
+- (a) state the person’s full name, residential address, and date of birth; and
+- (b) provide evidence, as soon as practicable, of the person’s full name, residential address, and date of birth.
+
+(3) A person commits an offence if the person—
+
+- (a) refuses or fails to give information required under subsection (2)(a); or
+- (b) refuses or fails to produce evidence required under subsection (2)(b) as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 34AA: inserted, on 21 December 2018, by [section 59](../2018/61-conservation-infringement-system-act-2018.md#DLM7116367) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149354"></a>
+
+#### 34AB Constable may arrest person who fails to comply with section 34 or 34AA
+
+(1) A constable may caution a person who fails to comply with a requirement under [section 34](#DLM17625) or [34AA](#LMS149330).
+
+(2) If, after being cautioned, the person continues to fail to comply with a requirement, the constable may arrest the person without warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 34AB: inserted, on 21 December 2018, by [section 59](../2018/61-conservation-infringement-system-act-2018.md#DLM7116367) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -1323,7 +1590,7 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 (2A) *\[Repealed\]*
 
-(3) Every person who commits an offence against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection is liable,—
+(3) Every person who commits an offence against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection is liable on conviction,—
 
 - (a) in the case of an individual,—
   - (i) to a fine not exceeding $5,000; and
@@ -1348,6 +1615,7 @@ No matter or thing done by any person in good faith in the exercise of his power
 - Section 39(2): replaced, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(2A): repealed, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(3): replaced, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(3): amended, on 21 December 2018, by [section 60](../2018/61-conservation-infringement-system-act-2018.md#DLM7116371) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 39(3A): inserted, on 25 October 2013, by [section 36](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425538) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(4): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 39(4): amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
@@ -1360,11 +1628,12 @@ No matter or thing done by any person in good faith in the exercise of his power
 
 #### 39A Sentence of community work
 
-A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+A court may sentence any individual who is convicted of an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 39A: inserted, on 25 October 2013, by [section 37](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425539) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39A: amended, on 21 December 2018, by [section 61](../2018/61-conservation-infringement-system-act-2018.md#DLM7116372) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -1386,6 +1655,56 @@ A court may sentence any individual who commits an offence against this Act to a
 
 </details>
 
+<a id="LMS149338"></a>
+
+#### 39C Return and forfeiture of seized items
+
+(1) This section applies if an article or animal used in the commission of an offence is seized from a person by a warranted officer.
+
+(2) The Director-General must retain the article or animal pending proceedings against the person for the offence.
+
+(3) If proceedings are not commenced against the person within 12 months after the seizure, the Director-General must return the article or animal to the person.
+
+(4) The court may order that the article or animal be forfeited to the Crown,—
+
+- (a) in the case of an offence that is not an infringement offence, if the court enters a conviction against the person for the offence; or
+- (b) in the case of an infringement offence, if the person is found guilty, or admits the commission, of the infringement offence.
+
+(5) In this section, **proceedings** does not include the issue of an infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 39C: inserted, on 21 December 2018, by [section 62](../2018/61-conservation-infringement-system-act-2018.md#DLM7116373) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149355"></a>
+
+#### 39D Forfeiture of other items
+
+The court may order that an article, animal, or aircraft used in the commission of an offence be forfeited to the Crown (even if it has not been seized),—
+
+- (a) in the case of an offence that is not an infringement offence, if the court enters a conviction against a person for the offence; or
+- (b) in the case of an infringement offence, if a person is found guilty, or admits the commission, of the infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 39D: inserted, on 21 December 2018, by [section 62](../2018/61-conservation-infringement-system-act-2018.md#DLM7116373) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149356"></a>
+
+#### 39E Disposal of forfeited items
+
+Items that are forfeited to the Crown may be disposed of as the Minister directs.
+
+<details><summary>Amendment history</summary>
+
+- Section 39E: inserted, on 21 December 2018, by [section 62](../2018/61-conservation-infringement-system-act-2018.md#DLM7116373) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM17668"></a>
 
 #### 40 Regulations
@@ -1401,6 +1720,11 @@ A court may sentence any individual who commits an offence against this Act to a
 - (g) providing for the setting apart and control of specified hunting areas defined under this Act, and for the prohibition or restriction of the use of vehicles or vessels of any description or aircraft in a defined hunting area, and for the conditions on which they may be used in such an area:
 - (h) providing for the prescribing and revocation of any charges, fees, conditions, permits, or licences in respect of the hunting or killing of wild animals as a commercial operator, hunting guide, or recreational hunter, and for the refusal of the issue of licences:
 - (i) prescribing procedures and fees in connection with appeals under this Act:
+- (ia) prescribing infringement offences for the contravention of regulations made under this Act:
+- (ib) prescribing penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than $1,000; and
+  - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+- (ic) prescribing information to be included in infringement notices and reminder notices:
 - (j) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
 (2) Regulations made under this Act may be so made as to apply generally throughout New Zealand or within any specified part or parts thereof.
@@ -1413,6 +1737,9 @@ A court may sentence any individual who commits an offence against this Act to a
 - Section 40(1)(b): repealed, on 1 October 1999, by [section 14](../1997/80-wild-animal-control-amendment-act-1997.md#DLM413183) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 40(1)(e): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 40(1)(e): amended, on 25 November 1994, by [section 8](../1994/114-wild-animal-control-amendment-act-1994.md#DLM341471) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 40(1)(ia): inserted, on 21 December 2018, by [section 63](../2018/61-conservation-infringement-system-act-2018.md#DLM7116378) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 40(1)(ib): inserted, on 21 December 2018, by [section 63](../2018/61-conservation-infringement-system-act-2018.md#DLM7116378) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 40(1)(ic): inserted, on 21 December 2018, by [section 63](../2018/61-conservation-infringement-system-act-2018.md#DLM7116378) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -1496,13 +1823,19 @@ This Act is the [Biosecurity Law Reform Act 2012](../2012/73-biosecurity-law-ref
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS149232"></a>
+
 ## Part 3 Related amendments to other enactments
+
+<a id="LMS149230"></a>
 
 #### 90 Amendments to Wild Animal Control Act 1977
 
 (1) This section amends the Wild Animal Control Act 1977.
 
 (2), (3) *Amendment(s) incorporated in the Act(s)*.
+
+<a id="LMS149231"></a>
 
 #### 92 Transitional provision on wallabies and possums
 
@@ -1542,6 +1875,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 7](../2018/61-conservation-infringement-system-act-2018.md#DLM7116339)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 207](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132730)
 
