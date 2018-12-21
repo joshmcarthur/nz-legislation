@@ -1,5 +1,5 @@
 ---
-title: "Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015"
+title: "Privacy (Information Sharing Agreement for Improving Public Services for At-risk Children) Order 2015"
 work: "secondary-legislation/pco-drafted/2015/162"
 number: "LI 2015/162"
 made: "2015-06-29"
@@ -8,11 +8,13 @@ gazetted: "2015-07-02"
 
 <a id="DLM6512773"></a>
 
-# Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015
+# Privacy (Information Sharing Agreement for Improving Public Services for At-risk Children) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/162/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/162/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 21 December 2018
+
+**Former title:** Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +30,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry of Social Development.
 
-Pursuant to [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act, makes the following order.
+<details><summary>Amendment history</summary>
+
+- Order name: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
+
+Pursuant to [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act, makes the following order.
 
 **Order**
 
@@ -36,7 +44,13 @@ Pursuant to [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation
 
 #### 1 Title
 
-This order is the Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015.
+This order is the Privacy (Information Sharing Agreement for Improving Public Services for At-risk Children) Order 2015.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM6512778"></a>
 
@@ -56,7 +70,12 @@ This order comes into force on 3 August 2015.
 
 **agreement** means the information sharing agreement approved under [clause 4](#DLM6513015)
 
-**child** has the same meaning as in [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of the Vulnerable Children Act 2014
+**at-risk children** means children who are at significant risk of harm to their well-being, now and into the future, as a consequence of either or both of the following:
+
+- (a) the environment in which they are being raised:
+- (b) their own complex needs
+
+**child** has the same meaning as in [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of the Children’s Act 2014
 
 **Children’s Action Plan Directorate** means the part of the Ministry of Social Development formed for the purpose of assisting the National Children’s Director to implement the Government’s Children’s Action Plan
 
@@ -70,9 +89,16 @@ This order comes into force on 3 August 2015.
 
 **health practitioner** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
-**Hub** means the part of the Ministry of Social Development that is the central point of contact for receiving and assessing information about concerns relating to vulnerable children
+**Hub** means the part of the Ministry of Social Development that is the central point of contact for receiving and assessing information about concerns relating to at-risk children
 
-**improving the well-being of vulnerable children** has the same meaning as in [section 6](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501640) of the Vulnerable Children Act 2014
+**improving the well-being of at-risk children** means promoting the best interests of at-risk children (having regard to the whole of their lives), including (without limitation) taking measures aimed at—
+
+- (a) protecting them from abuse and neglect:
+- (b) improving their physical and mental health and their cultural and emotional well-being:
+- (c) improving their education and training and their participation in recreation and cultural activities:
+- (d) strengthening their connection to their families, whānau, hapū, and iwi, or other culturally recognised family group:
+- (e) increasing their participation in decision making about them, and their contribution to, and participation in, society:
+- (f) improving their social and economic well-being (for example, by reducing, or mitigating the impacts of, poverty).
 
 **information privacy principle** means an information privacy principle in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
@@ -84,18 +110,19 @@ This order comes into force on 3 August 2015.
 
 **personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
 
-(2) In this order, the term **vulnerable children** is defined as follows:
-
-- (a) if no Government priorities are set under [section 7](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501642) of the Vulnerable Children Act 2014, the term means children who are at significant risk of harm to their well-being, now and into the future, as a consequence of either or both of the following:
-  - (i) the environment in which they are being raised:
-  - (ii) their own complex needs:
-- (b) if Government priorities are set under [section 7](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501642) of the Vulnerable Children Act 2014, the term has the meaning given to it by [section 5(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501627) of that Act.
+(2) *\[Revoked\]*
 
 (3) Any term that is used but not defined in this order has the same meaning as in [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(1) **at-risk children**: inserted, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 3(1) **child**: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
 - Clause 3(1) **family**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Clause 3(1) **Hub**: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 3(1) **improving the well-being of at-risk children**: inserted, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 3(1) **improving the well-being of vulnerable children**: revoked, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 3(2): revoked, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
 
 </details>
 
@@ -107,7 +134,19 @@ This order comes into force on 3 August 2015.
 
 (2) The agreement is the Information Sharing Agreement for Improving Public Services for Vulnerable Children made on 25 June 2015.
 
+(2A) However, after the commencement of the [Children’s Amendment Act 2018](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131561),—
+
+- (a) the agreement is to be called the Information Sharing Agreement for Improving Public Services for At-risk Children made on 25 June 2015; and
+- (b) every reference in the agreement to vulnerable children is to be read as a reference to at-risk children (as defined in [clause 3(1)](#DLM6512779)); and
+- (c) every reference in any document to the agreement, or to vulnerable children in or in connection with the agreement, must, unless the context otherwise requires, be read as required by this subclause.
+
 (3) The agreement comes into force on the day this order comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(2A): inserted, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM6513016"></a>
 
@@ -130,10 +169,18 @@ This order comes into force on 3 August 2015.
 
 The agreement authorises the sharing of personal information for 1 or more of the following purposes:
 
-- (a) identifying vulnerable children and their families:
-- (b) conducting an initial assessment of the likely needs of vulnerable children and their families:
+- (a) identifying at-risk children and their families:
+- (b) conducting an initial assessment of the likely needs of at-risk children and their families:
 - (c) determining appropriate referrals to address those needs:
-- (d) monitoring outcomes for vulnerable children and their families, including sharing information for the purpose of the professional supervision of service providers.
+- (d) monitoring outcomes for at-risk children and their families, including sharing information for the purpose of the professional supervision of service providers.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(a): amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 6(b): amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 6(d): amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 ### Nature of modifications
 
@@ -167,10 +214,18 @@ The agreement authorises the sharing of personal information for 1 or more of th
 
 #### 10 Public service that agreement is intended to facilitate
 
-The public service that the agreement is intended to facilitate is improving the well-being of vulnerable children—
+The public service that the agreement is intended to facilitate is improving the well-being of at-risk children—
 
-- (a) through co-ordinated and collaborative action across agencies to better identify, support, and protect vulnerable children; and
-- (b) by increasing the effectiveness of services for vulnerable children.
+- (a) through co-ordinated and collaborative action across agencies to better identify, support, and protect at-risk children; and
+- (b) by increasing the effectiveness of services for at-risk children.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 10(a): amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 10(b): amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 ### Description of personal information shared under agreement
 
@@ -297,7 +352,7 @@ Date of notification in *Gazette*: 2 July 2015.
 
 ### 1 General
 
-This is a reprint of the Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a reprint of the Privacy (Information Sharing Agreement for Improving Public Services for At-risk Children) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -308,5 +363,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children’s Amendment Act 2018 (2018 No 58): [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
