@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 20 December 1989
 
@@ -72,6 +72,10 @@ Title
 **bank note** or **note** means any negotiable instrument used or circulated, or intended for use or circulation, as currency
 
 **banking group** has the meaning given to it in the Orders in Council made under [section 81](#DLM200387)
+
+**charter** means a charter issued under this Act (*see* section 63F and [clauses 5 to 7](#LMS150845) of Schedule 1)
+
+**code of conduct** means a code of conduct for members of the MPC that is approved under this Act (*see* section 63J and [clause 8](#LMS150848) of Schedule 1)
 
 **debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
@@ -134,6 +138,8 @@ Title
 
 **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
+**MPC** or **monetary policy committee** means the committee of the Bank that is established under section 63A
+
 **net income**, in relation to a financial year, means the total revenue of the Bank reported in its statement of financial performance for that year calculated after deducting all expenses incurred by the Bank in that year
 
 **New Zealand chief executive officer**, in relation to an overseas incorporated registered bank, means—
@@ -184,6 +190,10 @@ Title
 - (e) the powers referred to in paragraphs (b) to (d) under, or by virtue of, any trust, agreement, arrangement, or understanding relating to the specified security
 
 **registered bank** means a person whose name is entered in the register maintained under [section 69](#DLM200340) or who continues to be a registered bank by virtue of the provisions of [section 76](#DLM200365)
+
+**remit** means a remit issued under this Act (*see* [sections 10](#DLM199894) and [13](#DLM199897), [clauses 2 to 4](#LMS150842) of Schedule 1, and clause 6 of Schedule 2)
+
+**remit advice** means the advice given by the Bank under clause 2 of Schedule 2
 
 **Reserve Bank** or **the Bank** means the Reserve Bank of New Zealand constituted under this Act
 
@@ -246,7 +256,9 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **banking group**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **charter**: inserted, on 21 December 2018, by [section 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **clearing house**: repealed, on 24 November 2009, by [section 4(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) **code of conduct**: inserted, on 21 December 2018, by [section 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **debt security**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **designated payment system**: repealed, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -264,6 +276,7 @@ Title
 - Section 2(1) **licensed insurer**: inserted, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **managed investment scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **Minister**: replaced, on 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) of the Treasurer (Statutory References) Act 1997 (1997 No 20).
+- Section 2(1) **MPC** or **monetary policy committee**: inserted, on 21 December 2018, by [section 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **net income**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **New Zealand chief executive officer**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **non-voting security**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -277,6 +290,8 @@ Title
 - Section 2(1) **participant**: replaced, on 24 November 2009, by [section 4(4)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **payment system**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **qualifying interest**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **remit**: inserted, on 21 December 2018, by [section 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) **remit advice**: inserted, on 21 December 2018, by [section 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **restricted word**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **settlement system**: inserted, on 24 November 2009, by [section 4(5)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -305,6 +320,18 @@ For the purposes of this Act, a reference to information or data that is false o
 
 - (a) the form or context in which it is published or supplied; or
 - (b) the omission of any other information that is material in the form and context in which it is published or supplied.
+
+<a id="LMS150829"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM202454) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 21 December 2018, by [section 6](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65457) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM199884"></a>
 
@@ -7792,45 +7819,147 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 <a id="DLM202454"></a>
 
-## Schedule 1 Enactments amended
+## Schedule 1 Transitional, savings, and related provisions
 
-[s 185](#DLM202445)
-
-<a id="DLM1857184"></a>
-
-#### Corporations Investigation and Management Act 1989 (1989 No 11)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM1857185"></a>
-
-#### Housing Corporation Act 1974 (1974 No 19)
-
-*\[Repealed\]*
-
-<a id="DLM1857186"></a>
-
-#### International Finance Agreements Act 1961 (1961 No 3)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM1857187"></a>
-
-#### Overseas Investment Act 1973 (1973 No 14)
-
-*Amendment(s) incorporated in the Act(s).*
-
-<a id="DLM1857188"></a>
-
-#### Stamp and Cheque Duties Act 1971 (1971 No 51)
-
-*Amendment(s) incorporated in the Act(s).*
+[s 3A](#LMS150829)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Housing Corporation Act 1974: repealed, on 1 July 2001, by [section 25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Schedule 1: replaced, on 21 December 2018, by [section 36](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65535) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
+
+<a id="LMS150853"></a>
+
+## Part 1 Provisions relating to Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018
+
+<a id="LMS150841"></a>
+
+#### 1 Interpretation
+
+(1) In this Part, unless the context otherwise requires, references to provisions are references to provisions as inserted or amended by the 2018 Act.
+
+(2) In this Part, unless the context otherwise requires,—
+
+**2018 Act** means the [Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65410)
+
+**date of the Royal assent** means the date of the Royal assent of the 2018 Act
+
+**main commencement** means the commencement of the rest of the 2018 Act under [section 2(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65429) of that Act.
+
+(3) If a provision that is applied for the purposes of this Part comes into force on the main commencement, that provision applies for those purposes as if it were in force.
+
+<a id="LMS150842"></a>
+
+#### 2 First remit for MPC
+
+(1) Despite [section 10(1)](#DLM199894), the first remit is to be issued in accordance with [clause 3](#LMS150843) or [4](#LMS150844).
+
+(2) The following apply with all necessary modifications to the first remit (whether issued under [clause 3](#LMS150843) or [4](#LMS150844)):
+
+- (a) [section 10(2) to (4)](#DLM199894):
+- (b) clauses 4, 6, and 7 of Schedule 2.
+
+(3) Clause 5 of Schedule 2 applies with all necessary modifications to a first remit issued under [clause 3](#LMS150843).
+
+(4) The first remit comes into force on the main commencement.
+
+<a id="LMS150843"></a>
+
+#### 3 First remit issued with agreement
+
+(1) The Minister must issue the first remit after reaching agreement on the contents of the remit with the Governor.
+
+(2) The Minister and the Governor must take all reasonable steps to ensure that the remit is issued before the expiry of the 2-month period that starts on the date of the Royal assent.
+
+(3) Subclause (1) ceases to apply if the first remit is, instead, issued under [clause 4](#LMS150844).
+
+<a id="LMS150844"></a>
+
+#### 4 First remit issued without agreement
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, issue the first remit.
+
+(2) The Minister may make a recommendation if the Minister is satisfied that the Minister and the Governor have not agreed on the content of the first remit before the expiry of the 2-month period that starts on the date of the Royal assent.
+
+<a id="LMS150845"></a>
+
+#### 5 First charter
+
+(1) The first charter is to be issued in accordance with [clause 6](#LMS150846) or [7](#LMS150847).
+
+(2) Sections 63D(2), 63E, 63F, 63H, and 63I apply with all necessary modifications to the first charter (whether issued under [clause 6](#LMS150846) or [7](#LMS150847)).
+
+(3) The first charter comes into force on the main commencement.
+
+<a id="LMS150846"></a>
+
+#### 6 First charter issued with agreement
+
+(1) The first charter must be issued by agreement between the Minister and the Governor (rather than between the Minister and the MPC).
+
+(2) The Minister and the Governor must take all reasonable steps to ensure that the first charter is agreed before the expiry of the 2-month period that starts on the date of the Royal assent.
+
+(3) Subclause (1) ceases to apply if the first charter is, instead, issued under [clause 7](#LMS150847).
+
+<a id="LMS150847"></a>
+
+#### 7 First charter issued without agreement
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, issue the first charter.
+
+(2) The Minister may make a recommendation if the Minister is satisfied that the Minister and the Governor have not agreed on the first charter before the expiry of the 2-month period that starts on the date of the Royal assent.
+
+<a id="LMS150848"></a>
+
+#### 8 First code of conduct
+
+(1) The Bank must—
+
+- (a) prepare the first code of conduct for the members of the MPC; and
+- (b) submit that code to the Board for approval before the expiry of the 1-month period that starts on the date of the Royal assent.
+
+(2) The Board may give its approval only if it is satisfied that the first code adequately addresses the matters in section 63K.
+
+(3) The Bank and the Board must take all reasonable steps to ensure that the first code of conduct is prepared, approved, and in force before the expiry of the 2-month period that starts on the date of the Royal assent.
+
+(4) Sections 63J(4), 63K, and 63L apply with all necessary modifications to the first code of conduct.
+
+<a id="LMS150849"></a>
+
+#### 9 First appointment of external and internal members
+
+(1) The first internal and external members of the MPC may be appointed by the Minister before the main commencement (with the appointment in each case to take effect on that commencement).
+
+(2) Section 63C and clauses 1, 8 to 13, and 15 of Schedule 2 apply for that purpose with all necessary modifications.
+
+<a id="LMS150850"></a>
+
+#### 10 First Treasury observer
+
+(1) The first Treasury observer may be nominated by the Secretary to the Treasury before the main commencement (with the nomination to take effect on that commencement).
+
+(2) Clause 23 of Schedule 2 applies for that purpose with all necessary modifications.
+
+<a id="LMS150851"></a>
+
+#### 11 Minimum number of meetings of MPC
+
+A requirement in this Act to have at least 4 meetings of the MPC each year does not apply to the year in which this clause comes into force.
+
+<a id="LMS150852"></a>
+
+#### 12 Transitional provisions for office holders
+
+(1) The person holding office at the commencement of this clause—
+
+- (a) as Governor must be treated as continuing to hold that office for the balance of the term for which that person was appointed:
+- (b) as Deputy Governor must be treated as continuing to hold that office for the balance of the term for which that person was appointed (and may be reappointed under [section 43](#DLM200034) at the end of that term for 1 further term of up to 5 years):
+- (c) as chairperson or deputy chairperson of the Board must be treated as continuing to hold that office for the balance of the term for which that person was appointed.
+
+(2) This clause does not limit any provision of this Act under which a person referred to in subclause (1) may be removed from office or under which that person otherwise ceases to hold office.
+
+(3) [Section 44(1)](#DLM200035) (as in force after the main commencement) is subject to subclause (1)(b).
 
 <a id="DLM202463"></a>
 
@@ -8114,6 +8243,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59): [sections 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455), [6](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65457), [36](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65535)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
@@ -8171,8 +8302,6 @@ Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-pub
 [Reserve Bank of New Zealand Amendment Act 2003](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201751) (2003 No 46)
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
