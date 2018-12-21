@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 29 August 2006
 
@@ -773,9 +773,16 @@ A coroner is not required to view any body.
 - (c) all risks to the security of the body:
 - (d) whether suitable staff are available to supervise visitors to the mortuary or morgue where the body is kept:
 - (e) all risks of visitors to that mortuary or morgue being contaminated, infected, or otherwise harmed by exposure to or contact with the body:
+- (ea) the ethnic origins, social attitudes or customs, or spiritual beliefs of the person who is, or of a person who is suspected to be, the dead person, or of an immediate family member of that person, that customarily require viewing, touching, or remaining with or near the body (for example, the customary requirement that immediate family members be able to view, touch, or remain with or near the body according to tikanga Māori):
 - (f) whether suitable rooms and facilities for family or whānau are available at that mortuary or morgue:
 - (g) the need to ensure compliance with all applicable legal requirements relating to health and safety:
 - (h) any other matters the coroner considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2)(ea): inserted, on 21 December 2018, by [section 4](../2018/60-coroners-access-to-body-of-dead-person-amendment-act-2018.md#LMS22780) of the Coroners (Access to Body of Dead Person) Amendment Act 2018 (2018 No 60).
+
+</details>
 
 <a id="DLM377548"></a>
 
@@ -3777,6 +3784,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Coroners (Access to Body of Dead Person) Amendment Act 2018](../2018/60-coroners-access-to-body-of-dead-person-amendment-act-2018.md#LMS22769) (2018 No 60)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 7](../2018/27-statutes-amendment-act-2018.md#DLM7227078)
 
