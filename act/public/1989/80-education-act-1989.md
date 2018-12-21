@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 29 September 1989
 
@@ -22477,8 +22477,8 @@ The Teaching Council must register an applicant under [section 352](#DLM6526238)
 - (c) is satisfactorily trained to teach; and
 - (d) meets the criteria for teacher registration established under [section 382(1)(e)](#DLM6526306); and
 - (e) either—
-  - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Vulnerable Children Act 2014; or
-  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Vulnerable Children Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
+  - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014; or
+  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Children’s Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
 
 1989 No 80 [s 122](#DLM181159)
 
@@ -22486,6 +22486,8 @@ The Teaching Council must register an applicant under [section 352](#DLM6526238)
 
 - Section 353: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 353: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 353(e)(i): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
+- Section 353(e)(ii): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
 
 </details>
 
@@ -22890,8 +22892,8 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 - (a) is of good character and fit to hold a limited authority to teach; and
 - (b) either—
-  - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Vulnerable Children Act 2014; or
-  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Vulnerable Children Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
+  - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014; or
+  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Children’s Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
 
 1989 No 80 [s 130B](#DLM181326)
 
@@ -22900,6 +22902,8 @@ The purpose of granting a limited authority to teach is to enable employers to h
 - Section 366: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 366(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 366(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 366(4)(b)(i): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
+- Section 366(4)(b)(ii): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
 
 </details>
 
@@ -24228,7 +24232,7 @@ The Teaching Council may establish advisory boards for specific aspects of its o
 
 (1) When investigating a report that relates to competence under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334), the Teaching Council may require the teacher's employer or former employer to supply information in addition to the information supplied in the report, and in that case, the employer or former employer must supply it.
 
-(2) When a report that relates to competence is made under [section 392](#DLM6526328),[393](#DLM6526330), or [395](#DLM6526334) by a member of the Teaching Council, that member must not be involved in any investigation of the report.
+(2) When a report that relates to competence is made under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334) by a member of the Teaching Council, that member must not be involved in any investigation of the report.
 
 1989 No 80 [s 139AZCA](#DLM3487620)
 
@@ -26891,7 +26895,7 @@ Except as provided in [clause 33](#DLM7270489), a board must not acquire an inte
 
 ## Schedule 9 Consequential amendments to Education Act 1964
 
-s [142(1)](#DLM182043)
+[s 142(1)](#DLM182043)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)*.
 
@@ -29269,15 +29273,17 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 5](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374256)
+Children's Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640)
 
-Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 5](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374256)
 
 [Education (National Education and Learning Priorities) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) (2018 No 43)
 
 [Education Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) (2018 No 40)
 
 [Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) (2018 No 35)
+
+Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Education (Extension of Application Period) Order 2018 (LI 2018/128): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/128-education-extension-of-application-period-order-2018.md)
 
