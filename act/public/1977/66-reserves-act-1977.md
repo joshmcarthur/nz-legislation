@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 23 December 1977
 
@@ -109,6 +109,13 @@ under [section 59A](#DLM444760)
 **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
 **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- (a) an offence in sections 105B to 105I; or
+- (b) an offence against regulations or bylaws made under this Act that is declared by regulations to be an infringement offence
 
 **Land Settlement Board** means the Land Settlement Board established by the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
 
@@ -236,6 +243,8 @@ but does not include—
 - Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Heritage New Zealand Pouhere Taonga**: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 2(1) **infringement fee**: inserted, on 21 December 2018, by [section 37](../2018/61-conservation-infringement-system-act-2018.md#DLM7116273) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement offence**: inserted, on 21 December 2018, by [section 37](../2018/61-conservation-infringement-system-act-2018.md#DLM7116273) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **lease**: inserted, on 1 July 1996, by [section 2(4)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **licence**: inserted, on 1 July 1996, by [section 2(4)](../1996/3-reserves-amendment-act-1996.md#DLM373378) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1087,7 +1096,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
   provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
-  provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or Part 2 of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or under [Part 20](../1978/43-local-government-amendment-act-1978.md#DLM21245) of the Local Government Amendment Act 1978 or under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
+  provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or Part 2 of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or under Part 20 of the [Local Government Amendment Act 1978](../1978/43-local-government-amendment-act-1978.md#DLM21245) or under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
 
 - (b) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
@@ -3073,13 +3082,13 @@ The administering body, in the case of a reserve vested in that administering bo
 
 (1) Any officer may summarily interfere to prevent any actual or attempted breach of this Act or of any regulation or bylaw thereunder, and he or she may require any person found offending to desist from the offence. If any person when so required continues the offence, he or she commits a further offence against this Act.
 
-(2) It shall be lawful for an officer to require any person found offending against this Act or any regulation or bylaw made under this Act to disclose his or her true first name, surname, and place of abode, and if that person, when so required,—
+(2) It shall be lawful for an officer to require any person found offending against this Act or any regulation or bylaw made under this Act to disclose the person’s full name, residential address, and date of birth, and to provide evidence, as soon as practicable, of those particulars, and if that person, when so required,—
 
-- (a) refuses to disclose his or her true first name, surname, or place of abode; or
-- (b) gives a false name or address; or
-- (c) gives a description of his or her place of abode that is illusory for the purpose of discovery,—
+- (a) refuses or fails to disclose information required under this subsection; or
+- (b) refuses or fails to provide evidence required under this subsection as soon as practicable,—
+- (c) *\[Repealed\]*
 
-he commits an offence against this Act, and may be arrested without warrant by any constable.
+the person commits an offence against this Act, and may be arrested without warrant by any constable.
 
 (3) Any person arrested under subsection (2) shall be brought before a court, as soon as possible, to be dealt with according to law.
 
@@ -3094,6 +3103,11 @@ he commits an offence against this Act, and may be arrested without warrant by a
 
 <details><summary>Amendment history</summary>
 
+- Section 93(2): amended, on 21 December 2018, by [section 38(1)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116278) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 93(2): amended, on 21 December 2018, by [section 38(4)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116278) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 93(2)(a): replaced, on 21 December 2018, by [section 38(2)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116278) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 93(2)(b): replaced, on 21 December 2018, by [section 38(3)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116278) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 93(2)(c): repealed, on 21 December 2018, by [section 38(3)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116278) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 93(5): replaced, on 1 October 2012, by [section 299(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -3194,6 +3208,13 @@ provided that nothing in any such authorisation shall be deemed to authorise any
   - (ii) in any other case, it shall be delivered to the person who is entitled to its custody pursuant to the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115):
 - (c) in the case of any other property, it shall be deemed to be forfeited to the administering body, or to the Crown if there is no administering body, and shall be disposed of as the administering body or, if there is no administering body, the Commissioner, directs.
 
+(3A) Subsection (3) applies as if a person were convicted of an offence if an infringement notice is issued to the person or a charging document is filed against the person in relation to an infringement offence and any of the following occurs:
+
+- (a) the infringement fee for the offence is paid:
+- (b) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months after the time when the offence is alleged to have been committed:
+- (c) the informant and the person enter into an arrangement under [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 allowing the person to pay the relevant infringement fee by instalments:
+- (d) the person is found guilty, or admits the commission, of the infringement offence.
+
 (4) Where any person is convicted of an offence against this Act, the court may order that any animal or bird or the nest or egg of any bird or the body of any animal or bird, or any part thereof, taken by the defendant in the course of committing the offence and still in his or her possession or in the possession of any other person on his or her behalf shall—
 
 - (a) in the case of any protected wildlife or the nest or egg of any protected wildlife or the body of any protected wildlife, or any part thereof, be forfeited to the Crown, and the property shall be deemed to be forfeited to the Crown accordingly and shall forthwith be delivered to the Director-General by the defendant or person holding it on his or her behalf, and shall be dealt with pursuant to the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
@@ -3202,6 +3223,13 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 (5) All buildings, signs, hoardings, or apparatus erected on any reserve without the consent in writing of the Minister or the administering body shall be deemed to be forfeited to the Crown or, as the case may be, the administering body, and shall be disposed of by the Commissioner or that body in such manner as he or she or it thinks fit.
 
 (6) Any firearm, trap, net, or other like object found illegally in the possession of any person in any reserve, and any tool or instrument or other equipment found in the possession of any person in any reserve and used in committing an offence in the reserve may be seized by any officer (within the meaning of [section 93(5)](#DLM444968)).
+
+(6AA) A court may direct that an item seized under subsection (6) be forfeited to the Crown if—
+
+- (a) proceedings for an offence are taken against the person from whom the item was seized within 6 months after the seizure and the court enters a conviction against the person; or
+- (b) proceedings for an infringement offence are commenced against the person from whom the item was seized by filing a charging document within 6 months after the seizure and the person is found guilty, or admits the commission, of an infringement offence.
+
+(6AB) If proceedings are not commenced within 6 months after the seizure, or if the court does not direct that the item be forfeited to the Crown, the item must be returned to the person from whom it was seized.
 
 (6A) Subject to subsection (2), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply in respect of the seizure of any thing under this section.
 
@@ -3226,8 +3254,11 @@ provided that nothing in any such authorisation shall be deemed to authorise any
 - Section 95(3)(b)(i): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 95(3)(b)(i): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 95(3)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 95(3A): inserted, on 21 December 2018, by [section 39(1)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116279) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 95(4)(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 95(6): replaced, on 1 October 2012, by [section 299(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 95(6AA): inserted, on 21 December 2018, by [section 39(2)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116279) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 95(6AB): inserted, on 21 December 2018, by [section 39(2)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116279) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 95(6A): inserted, on 1 October 2012, by [section 299(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137067) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -3488,11 +3519,12 @@ Every person who commits a breach of any bylaw under this Act commits an offence
 
 #### 104A Sentence of community work
 
-A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+A court may sentence any individual who is convicted of an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 104A: inserted, on 25 October 2013, by [section 16](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425527) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 104A: amended, on 21 December 2018, by [section 40](../2018/61-conservation-infringement-system-act-2018.md#DLM7116280) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -3516,6 +3548,272 @@ provided that any money awarded by a court in respect of loss or damage or the c
 - Section 105(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 105(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 105(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+
+</details>
+
+### Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149434"></a>
+
+#### 105A Relationship between infringement offences and other offences
+
+Nothing in [sections 105B to 105I](#LMS149435) prevents the prosecution of, and conviction for, an offence in any other section of this Act (instead of proceeding under sections 105B to 105I).
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149435"></a>
+
+#### 105B Unauthorised actions in reserves
+
+(1) A person must not, without being authorised by the Minister, the Commissioner, or the administering body (as the case may require),—
+
+- (a) light a fire in a reserve except in a fireplace in a camping ground or picnic place established by the Minister, the Commissioner, or the administering body; or
+- (b) cause or allow any animal owned by the person or under the person’s control to enter any reserve; or
+- (c) liberate any animal in any reserve; or
+- (d) plant any tree, shrub, or plant of any kind in any reserve; or
+- (e) sow or scatter the seed of any tree, shrub, or plant of any kind in any reserve; or
+- (f) introduce any substance injurious to plant life in any reserve; or
+- (g) break or damage any fence, building, apparatus, or erection in any reserve; or
+- (h) remove or damage any, or any part of any, wood, tree, shrub, fern, plant, stone, mineral, gravel, kauri gum, furniture, utensil, tool, protected New Zealand object, relic, or thing of any kind, in any reserve; or
+- (i) dig, cut, or excavate the sod in any reserve; or
+- (j) occupy or use any land in a reserve for cultivation or any other purpose (unless the person is the lessee, licensee, or concessionaire of the land occupied or used); or
+- (k) take, destroy, injure, disturb, or interfere with any animal, or the nest or egg of any bird, on any reserve; or
+- (l) erect any building, sign, hoarding, or apparatus in any reserve; or
+- (m) carry on any trade, business, or occupation within any reserve vested in an administering body; or
+- (n) use any vehicle, boat, aircraft, or hovercraft in any reserve in breach of any prohibition under this Act; or
+- (o) in any way interfere with a reserve or damage the recreational, scenic, historic, scientific, or natural features or the flora and fauna within a reserve; or
+- (p) be in possession of any firearm, weapon, trap, net, or other similar object in a reserve.
+
+(2) A person must not—
+
+- (a) conduct in any park any activity for which a concession is required under [section 59A](#DLM444760) without the required concession; or
+- (b) do or cause to be done any act, matter, or thing for which a lease, licence, permit, or other right or authority is required by this Act or by any regulations under this Act without the required lease, licence, permit, or other right or authority.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105B: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149440"></a>
+
+#### 105C Littering
+
+(1) A person must not deposit litter in a reserve.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+(3) In this section,—
+
+**deposit** has a corresponding meaning to the meaning of depositing in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) of the Litter Act 1979
+
+**litter** has the meaning given in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) of the Litter Act 1979.
+
+<details><summary>Amendment history</summary>
+
+- Section 105C: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149441"></a>
+
+#### 105D Using or receiving items removed unlawfully from reserve
+
+(1) A person must not use, receive, or dispose of any wood, timber, bark, flax, mineral, gravel, kauri gum, protected New Zealand object, relic, or other substance removed unlawfully from any reserve.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105D: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149442"></a>
+
+#### 105E Altering boundary marks or items issued by Minister, Department, or administering body
+
+(1) A person must not unlawfully alter, obliterate, deface, pull up, remove, interfere with, or destroy any boundary marks, or any stamp, mark, sign, poster, licence, lease, permit, or other right or authority issued by the Minister, the Commissioner, or an administering body.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105E: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149443"></a>
+
+#### 105F Failure to remove animal, vehicle, aircraft, or boat
+
+(1) An owner or a person in control of an animal must comply with a notice from the Minister, the Commissioner, or an administering body requiring the person to remove the animal from a reserve.
+
+(2) A driver of any vehicle, the pilot of any aircraft, or the person in charge of any boat that is illegally in a reserve must remove the vehicle, aircraft, or boat from the reserve when required to do so by an officer (as defined in [section 93(5)](#DLM444968)).
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105F: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149444"></a>
+
+#### 105G Unauthorised entry
+
+(1) A person must not enter any nature reserve in breach of [section 20(2)(c)](#DLM444612), or in breach of any condition imposed in any permit granted or notice given under [section 57](#DLM444740).
+
+(2) A person must not enter any scientific reserve (or part of a scientific reserve) subject to a notice under [section 21(2)(b)](#DLM444617) prohibiting entry without a permit issued under [section 59](#DLM444755) or in breach of any condition imposed in any permit granted under section 59.
+
+(3) This section does not apply to an officer of the Department or a ranger who is acting in the course of the officer’s or ranger’s official duties.
+
+(4) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105G: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149445"></a>
+
+#### 105H Anchoring or mooring of boat in breach of notice or permit
+
+(1) A person in charge of a boat must not anchor or moor the boat—
+
+- (a) in breach of a notice given under [section 57(3)](#DLM444740) or [59(3)](#DLM444755); or
+- (b) in breach of any permit granted under [section 57(7)](#DLM444740) or [59(7)](#DLM444755).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105H: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149446"></a>
+
+#### 105I Damage by fire
+
+(1) A person must not, without being authorised by the Minister, the Commissioner, or the administering body (as the case may require), light or permit to be lit on any land (including the foreshore, a public road, or a highway) a fire that spreads into and destroys any bush or natural growth in the reserve or damages the reserve in any way.
+
+(2) A lessee or licensee of any land in a reserve must not without being authorised by the Minister, the Commissioner, or the administering body (as the case may require), light or permit to be lit on that land a fire that destroys any bush or natural growth in the reserve or damages the reserve in any way.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105I: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149447"></a>
+
+#### 105J Proceedings for infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice under [section 105L](#LMS149449).
+
+(2) If an infringement notice has been issued under [section 105L](#LMS149449), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 105J: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149448"></a>
+
+#### 105K Who may issue infringement notices
+
+The Director-General or the chief executive of a local authority may authorise a ranger, in writing, to issue infringement notices under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 105K: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149449"></a>
+
+#### 105L Infringement notices
+
+(1) A ranger authorised under [section 105K](#LMS149448) may issue an infringement notice to a person if the ranger believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The ranger may deliver the infringement notice (or a copy of it) in person to the person alleged to have committed an infringement offence or send the notice by post addressed to that person’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) An infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 105L: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149450"></a>
+
+#### 105M Reminder notices
+
+A reminder notice must be in the prescribed form, and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 105M: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149451"></a>
+
+#### 105N Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account or a local authority bank account.
+
+<details><summary>Amendment history</summary>
+
+- Section 105N: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149452"></a>
+
+#### 105O Penalties for infringement offences
+
+A person who commits an infringement offence is liable on conviction to—
+
+- (a) the infringement fee prescribed in regulations for that offence; or
+- (b) a fine imposed by a court not exceeding the maximum fine prescribed in regulations for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 105O: inserted, on 21 December 2018, by [section 41](../2018/61-conservation-infringement-system-act-2018.md#DLM7116281) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -3972,6 +4270,24 @@ Where under any provision of this Act the consent or approval of the Minister is
 
 </details>
 
+<a id="LMS149516"></a>
+
+#### 123A Regulations relating to infringement offences
+
+The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+
+- (a) prescribing infringement offences for the contravention of regulations or bylaws made under this Act:
+- (b) prescribing penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than $1,000; and
+  - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+- (c) prescribing information to be included in infringement notices and reminder notices.
+
+<details><summary>Amendment history</summary>
+
+- Section 123A: inserted, on 21 December 2018, by [section 42](../2018/61-conservation-infringement-system-act-2018.md#DLM7116302) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM445090"></a>
 
 #### 124 Amendments
@@ -4310,6 +4626,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 5](../2018/61-conservation-infringement-system-act-2018.md#DLM7116270)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
