@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 17 December 1980
 
@@ -95,6 +95,13 @@ under [section 49](#DLM38217)
 **guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a guide dog or a dog under training as a guide dog
 
 **indigenous animal** means a native animal
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- (a) an offence in [subpart 1](#LMS149036) of Part 7A; or
+- (b) an offence against bylaws made under this Act that is declared by regulations to be an infringement offence
 
 **land district** means a land district constituted under [section 22](../1948/64-land-act-1948.md#DLM251177) of the Land Act 1948
 
@@ -206,6 +213,8 @@ and **permit holder** has a corresponding meaning
 - Section 2 **guide dog**: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 **guide dog**: amended, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Section 2 **indigenous animal**: inserted, on 25 November 1994, by section 2(1) of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 2 **infringement fee**: inserted, on 21 December 2018, by [section 29](../2018/61-conservation-infringement-system-act-2018.md#DLM7116235) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2 **infringement offence**: inserted, on 21 December 2018, by [section 29](../2018/61-conservation-infringement-system-act-2018.md#DLM7116235) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2 **lease**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 **licence**: inserted, on 1 July 1996, by [section 2](../1996/4-national-parks-amendment-act-1996.md#DLM373605) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 2 **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1784,13 +1793,25 @@ Any local authority may from time to time make contributions out of its general 
   - (ii) in any other case, it shall be delivered to the person who is entitled to its custody under the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115):
 - (c) in the case of any other item, it shall be forfeited to the Crown.
 
+(4A) Subsection (4) applies as if a person were convicted of an offence if an infringement notice is issued to the person or a charging document is filed against the person in relation to an infringement offence and any of the following occurs:
+
+- (a) the infringement fee for the offence is paid:
+- (b) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months after the time when the offence is alleged to have been committed:
+- (c) the informant and the person enter into an arrangement under [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 allowing the person to pay the relevant infringement fee by instalments:
+- (d) the person is found guilty, or admits the commission, of the infringement offence.
+
 (5) All buildings, signs, hoardings, fences, or apparatus erected in any park without the written consent of the Minister shall be forfeited to the Crown.
 
 (6) Any chainsaw, firearm, trap, net, or other like item found in the unlawful possession of any person in any park, and any item found in the possession of any person in any park and used in committing an offence in the park, may be seized by any ranger.
 
 (7) Subject to subsection (3), the provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781)) apply.
 
-(8) Where proceedings are taken against the person from whom the item was seized within 6 months of the seizure of the item, the item must, when the proceedings are completed, be returned to that person, unless the court, if it enters a conviction, directs that the item must be forfeited to the Crown.
+(8) A court may direct that an item seized under subsection (6) be forfeited to the Crown if—
+
+- (a) proceedings for an offence are taken against the person from whom the item was seized within 6 months after the seizure and the court enters a conviction against the person; or
+- (b) proceedings for an infringement offence are commenced against the person from whom the item was seized by filing a charging document within 6 months after the seizure and the person is found guilty, or admits the commission, of an infringement offence.
+
+(8A) If proceedings are not commenced within 6 months after the seizure, or if the court does not direct that the item be forfeited to the Crown, the item must be returned to the person from whom it was seized.
 
 (9) Every item that is forfeited to the Crown under this section shall be returned to the park or sold or otherwise disposed of in such manner as the Minister directs.
 
@@ -1813,9 +1834,11 @@ Any local authority may from time to time make contributions out of its general 
 - Section 61(4)(b): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(4)(b)(i): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(4)(b)(ii): amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4A): inserted, on 21 December 2018, by [section 30(1)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116240) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 61(6): amended, on 1 October 2012, by [section 285(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(7): replaced, on 1 October 2012, by [section 285(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137043) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(8): replaced, on 26 March 2015, by [section 5](../2015/27-national-parks-amendment-act-2015.md#DLM6403852) of the National Parks Amendment Act 2015 (2015 No 27).
+- Section 61(8): replaced, on 21 December 2018, by [section 30(2)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116240) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 61(8A): inserted, on 21 December 2018, by [section 30(2)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116240) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -1865,18 +1888,47 @@ calling on the owner or reputed owner to remove the animal from the park or from
 Every person commits an offence against this Act who—
 
 - (a) wilfully obstructs a ranger while acting in the execution of any of the functions, powers, or duties conferred or imposed on him by this Act:
-- (b) after being found offending against this Act or any bylaw made under this Act and being required to disclose his true name and address by a ranger refuses to disclose his true name and address:
+- (b) fails to state information or produce evidence required under [section 64A](#LMS149019):
 - (c) not being a ranger, represents himself to be a ranger.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(b): replaced, on 21 December 2018, by [section 31](../2018/61-conservation-infringement-system-act-2018.md#DLM7116241) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
 
 <a id="DLM38299"></a>
 
-#### 64 Powers of rangers
+#### 64 Power to interfere to prevent offending
 
 (1) Any ranger may summarily interfere to prevent any offence against this Act or any bylaw made under this Act, and may require any person found offending to desist from the offence.
 
 (2) If any person when required to desist from an offence against this Act continues the offence, he commits a further offence against this Act.
 
 1952 No 54 s 52(1); 1965 No 98 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 64 heading: replaced, on 21 December 2018, by [section 32](../2018/61-conservation-infringement-system-act-2018.md#DLM7116242) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149019"></a>
+
+#### 64A Power to require information
+
+(1) This section applies if a ranger believes on reasonable grounds that a person has committed or is committing an offence against this Act or any bylaws made under this Act.
+
+(2) The ranger may require the person to—
+
+- (a) state the person’s full name, residential address, and date of birth; and
+- (b) provide evidence, as soon as practicable, of the person’s full name, residential address, and date of birth.
+
+<details><summary>Amendment history</summary>
+
+- Section 64A: inserted, on 21 December 2018, by [section 33](../2018/61-conservation-infringement-system-act-2018.md#DLM7116243) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
 
 <a id="DLM38500"></a>
 
@@ -2045,11 +2097,12 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 #### 70A Sentence of community work
 
-A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+A court may sentence any individual who is convicted of an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 70A: inserted, on 25 October 2013, by [section 13](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425522) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 70A: amended, on 21 December 2018, by [section 34](../2018/61-conservation-infringement-system-act-2018.md#DLM7116245) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -2101,6 +2154,308 @@ the Minister may, at any time after the expiry of the notice, sell the vehicle t
 - Section 71(7): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 71(9): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 71(9): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+
+</details>
+
+<a id="LMS149046"></a>
+
+## Part 7A Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 7A: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149024"></a>
+
+#### 71A Relationship with other offences
+
+Nothing in this Part prevents the prosecution of, and conviction for, an offence in any other Part of this Act (instead of proceeding under this Part).
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149036"></a>
+
+### Subpart 1 Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149025"></a>
+
+#### 71B Specially protected areas
+
+(1) A person must not—
+
+- (a) enter or remain in a specially protected area, except under the authority of a permit issued under [section 13](#DLM37919); or
+- (b) fail to comply with a condition contained in a permit.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 71B: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149026"></a>
+
+#### 71C Control of dogs
+
+(1) An owner or a person in charge of a dog must not—
+
+- (a) allow the dog to be in a national park in contravention of [section 56A](#DLM38250); or
+- (b) fail to comply with a condition of a dog control permit.
+
+(2) A person who is authorised by or under this Act to take a dog into a national park must keep a dog that the person takes into a national park under proper control.
+
+(3) For the purposes of subsection (2), a dog is deemed not to be under proper control if it is found at large in a national park.
+
+(4) Subsection (3) does not limit subsection (2).
+
+(5) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 71C: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149027"></a>
+
+#### 71D Unauthorised actions in parks
+
+(1) A person must not, without being authorised by the Minister or by a bylaw made under this Act,—
+
+- (a) cause or allow any animal owned by the person or under the person’s control to enter any park; or
+- (b) liberate any animal in any park; or
+- (c) plant any plant, or sow or scatter the seed of any plant, or introduce any substance that is injurious to plant or animal life, in any park; or
+- (d) remove or damage any, or any part of any, plant, stone, mineral, gravel, kauri gum, protected New Zealand object, or relic in any park; or
+- (e) dig, cut, excavate, or damage the turf in any park; or
+- (f) occupy or use any land in a park for cultivation or any other purpose; or
+- (g) damage or deface any fence, building, or apparatus in any park; or
+- (h) take, destroy, injure, disturb, or interfere with any native animal, or the nest or eggs of any native animal, in any park; or
+- (i) erect any building, sign, hoarding, or apparatus in any park; or
+- (j) in any way interfere with or damage the natural or historic features of any park; or
+- (k) contravene or fail to comply with a term or condition imposed by the Minister under [section 51A](#DLM3102304).
+
+(2) A person must not, without being authorised by the Minister, be in possession of any chainsaw or any firearm, trap, net, or other similar object in a park.
+
+(3) A person must not—
+
+- (a) conduct in any park any activity for which a concession is required under this Act without the required concession; or
+- (b) do or cause to be done any act, matter, or thing for which a right or authority is required by this Act without the required right or authority.
+
+(4) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 71D: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149028"></a>
+
+#### 71E Using or receiving items removed unlawfully from park
+
+(1) A person must not use, receive, or dispose of an item removed from a park in contravention of [section 71D(1)(d) or (h)](#LMS149027).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 71E: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149029"></a>
+
+#### 71F Altering boundary marks or items issued by Minister or Department
+
+(1) A person must not unlawfully alter, obliterate, deface, pull up, remove, interfere with, or destroy any boundary marks, or any stamp, mark, sign, poster, intentions book, concession, or other right or authority issued by the Minister or the Department.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 71F: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149030"></a>
+
+#### 71G Failure to remove animal, vehicle, aircraft, or boat
+
+(1) An owner or a person in control of an animal must comply with a notice from the Minister or Director-General requiring the person to remove the animal from a park.
+
+(2) A driver of any vehicle or the pilot of any aircraft or the person in charge of any boat that is illegally in a park must remove the vehicle, aircraft, or boat from the park when required to do so by a ranger.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 71G: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149035"></a>
+
+#### 71H Littering
+
+(1) A person must not deposit litter in a park.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+(3) In this section,—
+
+**deposit** has a corresponding meaning to the meaning of depositing in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) of the Litter Act 1979
+
+**litter** has the meaning given in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) of the Litter Act 1979.
+
+<details><summary>Amendment history</summary>
+
+- Section 71H: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149043"></a>
+
+### Subpart 2 Procedural matters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149037"></a>
+
+#### 71I Proceedings for infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice under [section 71K](#LMS149039).
+
+(2) If an infringement notice has been issued under [section 71K](#LMS149039), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 71I: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149038"></a>
+
+#### 71J Who may issue infringement notices
+
+The Director-General may authorise a ranger, in writing, to issue infringement notices under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 71J: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149039"></a>
+
+#### 71K Infringement notices
+
+(1) A ranger authorised under [section 71J](#LMS149038) may issue an infringement notice to a person if the ranger believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The ranger may deliver the infringement notice (or a copy of it) in person to the person alleged to have committed an infringement offence or send the notice by post addressed to that person’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) An infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 71K: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149040"></a>
+
+#### 71L Reminder notices
+
+A reminder notice must be in the prescribed form, and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 71L: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149041"></a>
+
+#### 71M Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 71M: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149042"></a>
+
+#### 71N Penalties for infringement offences
+
+A person who commits an infringement offence is liable on conviction to—
+
+- (a) the infringement fee prescribed in regulations for that offence; or
+- (b) a fine imposed by a court not exceeding the maximum fine prescribed in regulations for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 71N: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149045"></a>
+
+### Subpart 3 Regulations
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149044"></a>
+
+#### 71O Regulations relating to infringement offences
+
+The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+
+- (a) prescribing infringement offences for the contravention of bylaws made under this Act:
+- (b) prescribing penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than $1,000; and
+  - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+- (c) prescribing information to be included in infringement notices and reminder notices.
+
+<details><summary>Amendment history</summary>
+
+- Section 71O: inserted, on 21 December 2018, by [section 35](../2018/61-conservation-infringement-system-act-2018.md#DLM7116246) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -2472,6 +2827,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 4](../2018/61-conservation-infringement-system-act-2018.md#DLM7116232)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
