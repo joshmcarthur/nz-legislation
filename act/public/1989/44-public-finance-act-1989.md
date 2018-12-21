@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2018-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 26 July 1989
 
@@ -1115,15 +1115,33 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 </details>
 
+<a id="LMS150784"></a>
+
+#### 15EA Main Appropriation Bill: supporting information relating to child poverty
+
+(1) The supporting information for the main Appropriation Bill must include a report on child poverty.
+
+(2) The report must—
+
+- (a) discuss any progress made, in the most recent completed financial year, in reducing child poverty consistent with the targets under the [Child Poverty Reduction Act 2018](../2018/57-child-poverty-reduction-act-2018.md#LMS8271); and
+- (b) indicate whether and, if so, to what extent, measures in or related to that Bill will affect child poverty.
+
+<details><summary>Amendment history</summary>
+
+- Section 15EA: inserted, on 21 December 2018, by [section 49](../2018/57-child-poverty-reduction-act-2018.md#LMS8403) of the Child Poverty Reduction Act 2018 (2018 No 57).
+
+</details>
+
 <a id="DLM6184222"></a>
 
 #### 15F Minister may present further supporting information
 
-The Minister may, in addition to the information referred to in [sections 15 to 15E](#DLM161617), include in the supporting information for the main Appropriation Bill any further information that the Minister considers necessary or desirable.
+The Minister may, in addition to the information referred to in [sections 15 to 15EA](#DLM161617), include in the supporting information for the main Appropriation Bill any further information that the Minister considers necessary or desirable.
 
 <details><summary>Amendment history</summary>
 
 - Section 15F: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 15F: amended, on 21 December 2018, by [section 50](../2018/57-child-poverty-reduction-act-2018.md#LMS8404) of the Child Poverty Reduction Act 2018 (2018 No 57).
 
 </details>
 
@@ -1235,7 +1253,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 (1) This section applies if the Minister proposes to significantly change the format or content of—
 
 - (a) the Estimates (*see* [section 14](#DLM161614)); or
-- (b) the supporting information for a main Appropriation Bill (*see* [sections 15 to 15E](#DLM161617)); or
+- (b) the supporting information for a main Appropriation Bill (*see* [sections 15 to 15EA](#DLM161617)); or
 - (c) the Supplementary Estimates (*see* [section 17](#DLM161624)); or
 - (d) the supporting information for a supplementary Appropriation Bill (*see* [sections 17A](#DLM6184244) and [17B](#DLM6184251)).
 
@@ -1250,6 +1268,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 - Section 18: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 18(1): replaced, on 1 July 2014, by [section 67](../2013/50-public-finance-amendment-act-2013.md#DLM5328604) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 18(1)(b): amended, on 21 December 2018, by [section 50](../2018/57-child-poverty-reduction-act-2018.md#LMS8404) of the Child Poverty Reduction Act 2018 (2018 No 57).
 
 </details>
 
@@ -1260,7 +1279,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 (1) The Secretary may request a department, a departmental agency, or an entity referred to in [section 27(3)(a) to (f)](#DLM162017), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
 
 - (a) the Estimates; or
-- (b) the supporting information for a main Appropriation Bill (*see* [sections 15 to 15E](#DLM161617)); or
+- (b) the supporting information for a main Appropriation Bill (*see* [sections 15 to 15EA](#DLM161617)); or
 - (c) the Supplementary Estimates (*see* [section 17](#DLM161624)); or
 - (d) the supporting information for a supplementary Appropriation Bill (*see* [sections 17A](#DLM6184244) and [17B](#DLM6184251)).
 
@@ -1282,6 +1301,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 - Section 19(1): amended, on 18 July 2013, by [section 12(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326061) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(1)(a): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(1)(b): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(1)(b): amended, on 21 December 2018, by [section 50](../2018/57-child-poverty-reduction-act-2018.md#LMS8404) of the Child Poverty Reduction Act 2018 (2018 No 57).
 - Section 19(1)(c): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(1)(d): inserted, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(3)(a): replaced, on 1 July 2014, by [section 68(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -5945,6 +5965,33 @@ This Part is repealed 4 years after the commencement date.
 
 *\[Repealed\]*
 
+<a id="LMS150937"></a>
+
+## Part 3 Provision relating to Child Poverty Reduction Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 21 December 2018, by [section 50](../2018/57-child-poverty-reduction-act-2018.md#LMS8404) of the Child Poverty Reduction Act 2018 (2018 No 57).
+
+</details>
+
+<a id="LMS150936"></a>
+
+#### 10 Report on child poverty: required for and after Budget for 2019/20
+
+(1) The report on child poverty required by [section 15EA](#LMS150784) is required only for the main Appropriation Bill for—
+
+- (a) the financial year commencing on 1 July 2019; or
+- (b) a later financial year.
+
+(2) Despite subclause (1), the report on child poverty required by [section 15EA](#LMS150784) for the main Appropriation Bill for the financial year commencing on 1 July 2019 is required to comply with section 15EA(2)(a) only if, and after, the first targets are set under the [Child Poverty Reduction Act 2018](../2018/57-child-poverty-reduction-act-2018.md#LMS8271).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 21 December 2018, by [section 50](../2018/57-child-poverty-reduction-act-2018.md#LMS8404) of the Child Poverty Reduction Act 2018 (2018 No 57).
+
+</details>
+
 <a id="DLM163540"></a>
 
 ## Schedule 2 Enactments repealed
@@ -6221,6 +6268,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Child Poverty Reduction Act 2018 (2018 No 57): [sections 49](../2018/57-child-poverty-reduction-act-2018.md#LMS8403), [50](../2018/57-child-poverty-reduction-act-2018.md#LMS8404)
 
 [Public Finance (Leadership Development Centre Trust) Order 2018](../../../secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md#LMS87017) (LI 2018/171)
 
