@@ -9,9 +9,9 @@ assent: "1971-09-20"
 
 # Marine Reserves Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/15-marine-reserves-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/15-marine-reserves-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/15-marine-reserves-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/15/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/15-marine-reserves-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/15-marine-reserves-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/15-marine-reserves-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/15/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 December 2018
 
 **Assent:** 20 September 1971
 
@@ -60,6 +60,13 @@ and includes any water at any material time upon or vertically above it
 
 **firearm** means anything from which any shot, bullet, missile, or other projectile can be discharged (whether or not by force of explosive); and includes any firearm as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; and **to shoot** has a corresponding meaning
 
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- (a) an offence against [section 21](#LMS148942); or
+- (b) an offence against regulations made under this Act that is declared by regulations to be an infringement offence
+
 **marine life** means any species of the plant or animal kingdoms which at any time of the life of the species inhabits the sea or foreshore; and includes any specimen of the species whether alive or dead, and any part of any specimen, and the seed, spores, eggs, spawn, young, fry, and offspring of the species; but does not include wildlife within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
 **marine reserve** or **reserve** means a marine reserve constituted under [section 4](#DLM398107)
@@ -106,6 +113,8 @@ and **sale** and **sold** have corresponding meanings
 - Section 2 **Director-General**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2 **firearm**: replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2 **hunt or kill**: repealed, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2 **infringement fee**: inserted, on 21 December 2018, by [section 21](../2018/61-conservation-infringement-system-act-2018.md#DLM7116210) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2 **infringement offence**: inserted, on 21 December 2018, by [section 21](../2018/61-conservation-infringement-system-act-2018.md#DLM7116210) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2 **mining interest** paragraph (a): amended, on 1 April 1980, pursuant to section 268(2) of the Coal Mines Act 1979 (1979 No 21).
 - Section 2 **Minister**: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2 **Secretary for Marine**: repealed, on 1 September 1972, by section 6(1) of the Ministry of Agriculture and Fisheries Amendment Act 1972 (1972 No 3).
@@ -453,7 +462,7 @@ The New Zealand Conservation Authority shall bring to the attention of the Direc
 (1) Every ranger may, in the exercise of his or her duty and upon production of his or her warrant of appointment (if so required),—
 
 - (a) require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to refrain or desist from that act:
-- (b) require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to give his or her full name and residential address and to produce evidence of those particulars:
+- (b) require any person whom he or she reasonably believes to have committed or to be committing or about to commit an offence against this Act or any regulations made under this Act to give the person’s full name, residential address, and date of birth and to produce evidence of those particulars:
 - (c) pursue and apprehend, without warrant, any person whom he or she reasonably believes to have committed or to be committing an offence against this Act or any regulations made under this Act:
 - (d) stop any vessel, vehicle, or other conveyance, or any aircraft while on the ground or on the water, or any other device for carriage or transportation, or stop in transit any parcel, package, case, bag, luggage, or other container that is or that he or she reasonably believes to be in the possession of the owner or of any other person (including any carrier or forwarding agent, whether by land, sea, or air), if he or she reasonably believes that any breach of this Act or of any regulation made under this Act has been committed by the owner or by the person in possession thereof or by any other person, and, in the presence of the owner or other person or of any servant of any of them, enter and search any such vessel, vehicle, other conveyance, aircraft, or other device, and in such presence open and search any such parcel, package, case, bag, luggage, or other container.
 
@@ -464,6 +473,7 @@ The New Zealand Conservation Authority shall bring to the attention of the Direc
 <details><summary>Amendment history</summary>
 
 - Section 18: replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 18(1)(b): amended, on 21 December 2018, by [section 22](../2018/61-conservation-infringement-system-act-2018.md#DLM7116215) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 18(3): inserted, on 1 October 2012, by [section 276(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137026) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -582,7 +592,7 @@ may, on the order of the court, be forfeit to the Crown if the court thinks fit 
 
 (4) If any property is forfeit to the Crown under this section, the property shall thereupon vest in the Crown absolutely and free of all encumbrances.
 
-(5) Before disposing of any seized property under this Act, the Director-General shall give the owner notice of the Crown's intention to dispose of the property and if, as at the expiration of 90 days commencing on the date of that notice, the owner has not lodged an appeal against the intended disposal, the Director-General may then dispose of the property; but, if the seized property is perishable, the Director-General may dispose of the property at any time during that 90-day period and hold the proceeds until the expiration of that period.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -590,6 +600,52 @@ may, on the order of the court, be forfeit to the Crown if the court thinks fit 
 - Section 18G(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 18G(2): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 18G(3): replaced, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 18G(5): repealed, on 21 December 2018, by [section 23](../2018/61-conservation-infringement-system-act-2018.md#DLM7116216) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148931"></a>
+
+#### 18GA Forfeiture of property for infringement offence
+
+(1) Any marine life in respect of which an infringement offence is committed (whether or not seized under [section 18A](#DLM398171)) and any proceeds from the sale of marine life under section 18A(2) are forfeited to the Crown if—
+
+- (a) the infringement fee for the offence is paid; or
+- (b) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months after the time when the offence is alleged to have been committed; or
+- (c) the informant and the person alleged to have committed the offence enter into an arrangement under [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 allowing the person to pay the relevant infringement fee by instalments; or
+- (d) the person is found guilty, or admits the commission, of the infringement offence.
+
+(2) In addition, the court may order that any property used in respect of the commission of the infringement offence (whether or not seized under [section 18A](#DLM398171)), including any vessel or vehicle or other conveyance, be forfeited to the Crown if—
+
+- (a) proceedings in respect of the infringement offence are commenced by the filing of a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); and
+- (b) the person is found guilty, or admits the commission, of the infringement offence.
+
+(3) Property that is forfeited to the Crown under this section vests in the Crown absolutely and free of all encumbrances.
+
+<details><summary>Amendment history</summary>
+
+- Section 18GA: inserted, on 21 December 2018, by [section 24](../2018/61-conservation-infringement-system-act-2018.md#DLM7116217) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148933"></a>
+
+#### 18GB Disposal of seized property
+
+(1) Before disposing of any property seized under this Act, the Director-General must give the owner of the property notice of the Crown’s intention to dispose of the property.
+
+(2) If the owner has not lodged an appeal against the disposal by 90 days after the date on which the notice is given, the Director-General may dispose of the property.
+
+(3) However, if the property is perishable,—
+
+- (a) the Director-General may dispose of the property at any time after giving notice; but
+- (b) the Director-General must hold the proceeds (if any) of the disposal until the later of—
+  - (i) 90 days after the date on which the notice is given; and
+  - (ii) the date on which an appeal against the disposal, lodged within 90 days after the date on which the notice is given, is resolved.
+
+<details><summary>Amendment history</summary>
+
+- Section 18GB: inserted, on 21 December 2018, by [section 24](../2018/61-conservation-infringement-system-act-2018.md#DLM7116217) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -604,11 +660,11 @@ may, on the order of the court, be forfeit to the Crown if the court thinks fit 
 - (a) marine life and any proceeds from the sale of marine life; or
 - (b) property—
 
-forfeit to the Crown under [section 18G](#DLM398183)
+forfeit to the Crown under [section 18G](#DLM398183) or [18GA](#LMS148931)
 
 **interest** means a legal or equitable interest in that forfeit property that existed at the time of the forfeiture; but does not include any interest (including ownership) in any foreign vessel or foreign-owned New Zealand fishing vessel or a foreign-operated fish carrier.
 
-(2) The Director-General shall, within 10 working days after the date of any forfeiture under [section 255](../1996/88-fisheries-act-1996.md#DLM398847), publicly notify the details of the forfeit property and the rights of persons to apply under this section.
+(2) The Director-General shall, within 10 working days after the date of any forfeiture under [section 18G](#DLM398183) or [18GA](#LMS148931), publicly notify the details of the forfeit property and the rights of persons to apply under this section.
 
 (3) Any person claiming an interest in any forfeit property may, within 35 working days after the date of the forfeiture, apply to the District Court for relief from the effect of forfeiture on that interest.
 
@@ -629,7 +685,7 @@ forfeit to the Crown under [section 18G](#DLM398183)
 
 - (a) determine the value of the forfeit property, being the amount the property would realise if sold at public auction in New Zealand:
 - (b) determine the nature, extent, and, if possible, the value of any applicant's interest in the property:
-- (c) determine the cost to the Department of the prosecution of the offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the forfeit property, including the court proceedings in respect of that seizure, holding, and disposal.
+- (c) determine the cost to the Department of the prosecution of the offence or pursuance of the infringement offence which resulted in the forfeiture, and the seizure, holding, and anticipated cost of disposal of the forfeit property, including any court proceedings in respect of that seizure, holding, and disposal.
 
 (7) Having determined the matters specified in subsection (6), the court may, after having regard to—
 
@@ -649,9 +705,9 @@ and, subject to subsections (8) and (9), make an order or orders providing relie
 
 (8) No order shall be made under subsection (7), unless it is necessary to avoid manifest injustice.
 
-(9) If the owner of the forfeit property was the person convicted of the offence in respect of which the property was forfeit, no order made under subsection (7) in respect of that forfeit property shall have effect to the extent that it, together with any other order made under that subsection in respect of the same forfeit property, has the effect of allowing less than 40% of the value of the forfeit property to remain forfeit to the Crown.
+(9) If the owner of the forfeit property was the person who committed the offence in respect of which the property was forfeit, no order made under subsection (7) in respect of that forfeit property shall have effect to the extent that it, together with any other order made under that subsection in respect of the same forfeit property, has the effect of allowing less than 40% of the value of the forfeit property to remain forfeit to the Crown.
 
-(10) Subsection (9) does not prevent the return of up to 100% of the value of any forfeit property to any owner of property other than the person convicted of the offence in respect of which the property was forfeit.
+(10) Subsection (9) does not prevent the return of up to 100% of the value of any forfeit property to any owner of property other than the person who committed the offence in respect of which the property was forfeit.
 
 (11) Without limiting subsection (7), any order under that subsection may order 1 or more of the following:
 
@@ -665,12 +721,19 @@ and, subject to subsections (8) and (9), make an order or orders providing relie
 
 (13) For the purpose of assisting the court in determining any application for relief, the Director-General and any employee or agent of the Ministry is entitled to appear before the court and be heard.
 
-(14) Any forfeiture under [section 18G](#DLM398183), or any payment of a sum of money or delivery of property under subsection (7), to persons claiming an interest, shall be in addition to, and not in substitution for, any other penalty that may be imposed by the court or by this Act.
+(14) Any forfeiture under [section 18G](#DLM398183) or [18GA](#LMS148931), or any payment of a sum of money or delivery of property under subsection (7), to persons claiming an interest, shall be in addition to, and not in substitution for, any other penalty that may be imposed by the court or by this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 18H: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 18H(1) **forfeit property**: amended, on 21 December 2018, by [section 25(1)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116220) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(2): amended, on 21 December 2018, by [section 25(2)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116220) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 18H(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 18H(6)(c): amended, on 21 December 2018, by [section 25(3)(a)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116220) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(6)(c): amended, on 21 December 2018, by [section 25(3)(b)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116220) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(9): amended, on 21 December 2018, by [section 25(4)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116220) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(10): amended, on 21 December 2018, by [section 25(5)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116220) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 18H(14): amended, on 21 December 2018, by [section 25(6)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116220) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -765,6 +828,136 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 *\[Repealed\]*
 
+<a id="LMS148942"></a>
+
+#### 21 Infringement offences
+
+(1) A person must not—
+
+- (a) discharge or cause to be discharged or deposit, directly or indirectly, in or into a marine reserve any toxic substance or pollutant or other substance or article of any kind injurious to marine life; or
+- (b) introduce any living organism in or into a marine reserve; or
+- (c) damage or injure any marine life, or damage the foreshore or seabed or any of the natural features in a marine reserve; or
+- (d) fish for marine life in a marine reserve; or
+- (e) erect any structure in or over a marine reserve; or
+- (f) interfere with or disturb in a marine reserve any marine life, foreshore, or seabed or any of the natural features in a marine reserve; or
+- (g) deposit or throw any rubbish in or into a marine reserve, except in a place or receptacle approved and provided by the Director-General; or
+- (h) use, dispose of, or be in possession of any marine life, mineral, gravel, sand, or other substance or thing that has been removed unlawfully from a reserve.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148957"></a>
+
+#### 21A Relationship between infringement offences and other offences
+
+Nothing in [section 21](#LMS148942) prevents the prosecution of, and conviction for, an offence in any other section of this Act (instead of proceeding under section 21).
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148958"></a>
+
+#### 21B Proceedings for infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice under [section 21D](#LMS148960).
+
+(2) If an infringement notice has been issued under [section 21D](#LMS148960), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 21B: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148959"></a>
+
+#### 21C Who may issue infringement notices
+
+The Director-General may authorise a ranger, in writing, to issue infringement notices under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 21C: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148960"></a>
+
+#### 21D Infringement notices
+
+(1) A ranger authorised under [section 21C](#LMS148959) may issue an infringement notice to a person if the ranger believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The ranger may deliver the infringement notice (or a copy of it) in person to the person alleged to have committed an infringement offence or send the notice by post addressed to that person’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) An infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 21D: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148961"></a>
+
+#### 21E Reminder notices
+
+A reminder notice must be in the prescribed form, and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 21E: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148962"></a>
+
+#### 21F Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 21F: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS148963"></a>
+
+#### 21G Penalties for infringement offences
+
+A person who commits an infringement offence is liable on conviction to—
+
+- (a) the infringement fee prescribed in regulations for that offence; or
+- (b) a fine imposed by a court not exceeding the maximum fine prescribed in regulations for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 21G: inserted, on 21 December 2018, by [section 26](../2018/61-conservation-infringement-system-act-2018.md#DLM7116222) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM398410"></a>
 
 #### 22 Boundaries of marine reserves to be marked
@@ -807,13 +1000,21 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (c) authorise the Director-General to exclude the public from any specified part or parts of any reserve:
 - (d) prescribe the conditions on which persons shall have access to or be excluded from any reserve or part of any reserve:
 - (e) prescribe the conditions on which persons may remain within any reserve:
-- (f) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fines that may be imposed on conviction in respect of any such offences, which fines shall be an amount not exceeding $2,500.
+- (f) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fines that may be imposed on conviction in respect of any such offences, which fines shall be an amount not exceeding $2,500:
+- (g) prescribe infringement offences for the contravention of regulations made under this Act:
+- (h) prescribe penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than $1,000; and
+  - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+- (i) prescribe information to be included in infringement notices and reminder notices.
 
 <details><summary>Amendment history</summary>
 
 - Section 24(2): inserted, on 10 April 1990, by [section 60](../1990/31-conservation-law-reform-act-1990.md#DLM208794) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 24(2)(f): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 24(2)(f): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 24(2)(g): inserted, on 21 December 2018, by [section 27](../2018/61-conservation-infringement-system-act-2018.md#DLM7116231) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 24(2)(h): inserted, on 21 December 2018, by [section 27](../2018/61-conservation-infringement-system-act-2018.md#DLM7116231) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 24(2)(i): inserted, on 21 December 2018, by [section 27](../2018/61-conservation-infringement-system-act-2018.md#DLM7116231) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -844,6 +1045,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 3](../2018/61-conservation-infringement-system-act-2018.md#DLM7116207)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
