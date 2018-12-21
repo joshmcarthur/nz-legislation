@@ -1,5 +1,5 @@
 ---
-title: "Vulnerable Children (Requirements for Safety Checks of Children’s Workers) Regulations 2015"
+title: "Children’s (Requirements for Safety Checks of Children’s Workers) Regulations 2015"
 work: "secondary-legislation/pco-drafted/2015/106"
 number: "LI 2015/106"
 made: "2015-05-25"
@@ -8,9 +8,13 @@ gazetted: "2015-05-28"
 
 <a id="DLM6482240"></a>
 
-# Vulnerable Children (Requirements for Safety Checks of Children’s Workers) Regulations 2015
+# Children’s (Requirements for Safety Checks of Children’s Workers) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/106/en/2015-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/106/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 December 2018
+
+**Former title:** Vulnerable Children (Requirements for Safety Checks of Children’s Workers) Regulations 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +24,19 @@ At Wellington this 25th day of May 2015
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [section 32](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501717) of the Vulnerable Children Act 2014, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
+
+Pursuant to [section 32](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501717) of the [Vulnerable Children Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -28,7 +44,13 @@ Pursuant to [section 32](../../../act/public/2014/40-vulnerable-children-act-201
 
 #### 1 Title
 
-These regulations are the Vulnerable Children (Requirements for Safety Checks of Children’s Workers) Regulations 2015.
+These regulations are the Children’s (Requirements for Safety Checks of Children’s Workers) Regulations 2015.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM6482245"></a>
 
@@ -42,7 +64,7 @@ These regulations come into force on 1 July 2015.
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Vulnerable Children Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600)
+**Act** means the [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600)
 
 **authenticate**, in relation to a photograph of a person, means—
 
@@ -66,6 +88,12 @@ In these regulations, unless the context otherwise requires,—
 **specified organisation** has the meaning given to it by [section 24](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501704) of the Act and includes a person or an organisation acting on behalf of the specified organisation
 
 **supporting name change document**, in relation to a person, means a document relating to the person that is of a type specified in [Part 3](#DLM6482228) of the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Act**: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM6482233"></a>
 
@@ -302,32 +330,24 @@ This Part sets out the requirements for the safety check undertaken by a specifi
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6482271"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2015, are made under the [Vulnerable Children Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600) and set out the requirements for safety checks of children’s workers.
-
-The safety check requirements in these regulations apply to all children’s workers, and to both core workers and non-core workers.
-
-The requirements for the first safety check of a children’s worker are set out in *[regulations 5 to 8](#DLM6482207)* and comprise—
-
-- a full identity check (which requires confirmation of identity either by using an electronic credential or by producing a primary and secondary identity document); and
-- a Police vet; and
-- the gathering of other information (less information is required to be gathered if the children’s worker is an existing employee or contractor); and
-- a risk assessment.
-
-The requirements for a subsequent safety check of a children’s worker that is carried out within 3 years after a previous safety check are set out in *[regulations 10 to 13](#DLM6482220)* and comprise—
-
-- an identity check (which, if a person’s name differs from that on a primary or secondary document produced to confirm identity for a first safety check, requires a supporting name change document to be produced); and
-- a Police vet; and
-- the seeking of information from any relevant professional organisation or licensing or registration authority; and
-- a risk assessment.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 May 2015.
 
-These regulations are administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Children’s (Requirements for Safety Checks of Children’s Workers) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children’s Amendment Act 2018 (2018 No 58): [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640)
