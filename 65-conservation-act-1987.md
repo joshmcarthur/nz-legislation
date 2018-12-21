@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 31 March 1987
 
@@ -166,6 +166,13 @@ under [Part 3B](#DLM104633)
 **hunting weapon** means a weapon within the meaning of the [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926)
 
 **indigenous fish** means any freshwater fish that is indigenous to New Zealand
+
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- (a) an offence in [subpart 1](#LMS150384) of Part 6A; or
+- (b) an offence against regulations made under this Act that is declared by regulations to be an infringement offence
 
 **interest**, in relation to any land, includes an estate in, and a right over or in respect of, the land; but does not include any right under or in respect of any covenant registered against land
 
@@ -377,6 +384,8 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2(1) **guide dog**: amended, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Section 2(1) **historic resource**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) **indigenous fish**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) **infringement fee**: inserted, on 21 December 2018, by [section 4](../2018/61-conservation-infringement-system-act-2018.md#DLM7116132) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement offence**: inserted, on 21 December 2018, by [section 4](../2018/61-conservation-infringement-system-act-2018.md#DLM7116132) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **lake**: inserted, on 10 April 1990, by [section 3(1)](../1990/31-conservation-law-reform-act-1990.md#DLM207919) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) **lease**: substituted, on 1 July 1996, by [section 2(2)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) **licence**: substituted, on 1 July 1996, by [section 2(2)](../1996/1-conservation-amendment-act-1996.md#DLM372890) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -3542,17 +3551,48 @@ The New Zealand Fish and Game Council shall operate a personnel policy that comp
 
 </details>
 
+<a id="LMS150235"></a>
+
+#### 26HA National fish and game compliance and law enforcement policy
+
+(1) The New Zealand Fish and Game Council may, in accordance with [section 26C(1)(a)](#DLM104974), develop a national policy that relates to—
+
+- (a) the authorisation of fish and game rangers to issue infringement notices under [section 51W(2)](#LMS150683); and
+- (b) the issuing of infringement notices by those fish and game rangers; and
+- (c) the exercise of other powers of fish and game rangers used to enforce, or ensure compliance with, this Act or the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (including any regulations made under those Acts).
+
+(2) The Minister may, by notice in the *Gazette*, approve a policy developed under subsection (1).
+
+(3) If the Minister has not approved a policy under subsection (2),—
+
+- (a) the Director of the New Zealand Fish and Game Council may not authorise a fish and game ranger to issue infringement notices under this Act (*see* [section 51W(4)(b)](#LMS150683)); and
+- (b) [sections 26I(1A)](#DLM105705), [26R(2A)](#DLM105734), and [26X(1A)](#DLM105756) do not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 26HA: inserted, on 21 December 2018, by [section 5](../2018/61-conservation-infringement-system-act-2018.md#LMS68841) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM105705"></a>
 
 #### 26I Annual report
 
 (1) The New Zealand Fish and Game Council shall, as soon as practicable after the end of each financial year, furnish to the Minister a report on its operations for that financial year.
 
+(1A) If the Minister has approved a policy under [section 26HA(2)](#LMS150235), the annual report must—
+
+- (a) summarise what powers have been exercised during the year by fish and game rangers to enforce, or ensure compliance with, this Act or the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (including any regulations made under those Acts); and
+- (b) identify any complaints that have been received in relation to the exercise of those powers; and
+- (c) summarise the actions taken in response to any complaints; and
+- (d) specify whether any powers were exercised in a manner inconsistent with the policy.
+
 (2) The Minister must present a copy of the report to the House of Representatives in accordance with [section 150(3)](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Section 26I: substituted, on 25 November 1994, by [section 12](../1994/108-conservation-amendment-act-1994.md#DLM341446) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 26I(1A): inserted, on 21 December 2018, by [section 6](../2018/61-conservation-infringement-system-act-2018.md#LMS68866) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26I(2): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -3757,6 +3797,8 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 (2) Except as provided in [section 26Q(1)](#DLM105726), Fish and Game Councils shall not, within their areas of jurisdiction, engage in any activity that has as its predominant purpose the making of a commercial gain from that activity.
 
+(2A) Fish and Game Councils must comply with any policy approved by the Minister under [section 26HA(2)](#LMS150235).
+
 (3) The following provisions apply to Anglers Notices:
 
 - (a) Fish and Game Councils shall prepare such notices:
@@ -3783,6 +3825,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 - Section 26R: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26R(2A): inserted, on 21 December 2018, by [section 7](../2018/61-conservation-infringement-system-act-2018.md#LMS68872) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26R(3): substituted, on 13 March 1996, by [section 18(1)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(4): amended, on 13 March 1996, by [section 18(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 26R(5): amended, on 13 March 1996, by [section 18(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373306) of the Conservation Amendment Act 1996 (1996 No 1).
@@ -3900,11 +3943,19 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 (1) Each Fish and Game Council shall, as soon as practicable after the end of each financial year, furnish to the Minister a report on its operations for that financial year.
 
+(1A) If the Minister has approved a policy under [section 26HA(2)](#LMS150235), the annual report must—
+
+- (a) summarise what powers have been exercised during the year by the Fish and Game Council to enforce, or ensure compliance with, this Act or the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (including any regulations made under those Acts); and
+- (b) identify any complaints that have been received in relation to the exercise of those powers; and
+- (c) summarise the actions taken in response to any complaints; and
+- (d) specify whether any powers were exercised in a manner inconsistent with the policy.
+
 (2) The Minister must present a copy of the report to the House of Representatives in accordance with [section 150(3)](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Section 26X: substituted, on 25 November 1994, by [section 15](../1994/108-conservation-amendment-act-1994.md#DLM341449) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 26X(1A): inserted, on 21 December 2018, by [section 8](../2018/61-conservation-infringement-system-act-2018.md#LMS68873) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26X(2): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -5370,6 +5421,23 @@ issue permits for hunting in the area or any specified part of it.
 
 </details>
 
+<a id="LMS150250"></a>
+
+#### 40A Power to require information
+
+(1) This section applies if a warranted officer or a fish and game ranger believes on reasonable grounds that a person has committed or is committing an offence against this Act or regulations made under this Act.
+
+(2) The warranted officer or fish and game ranger may require the person to—
+
+- (a) state the person’s full name, residential address, and date of birth; and
+- (b) provide evidence, as soon as practicable, of the person’s full name, residential address, and date of birth.
+
+<details><summary>Amendment history</summary>
+
+- Section 40A: inserted, on 21 December 2018, by [section 9](../2018/61-conservation-infringement-system-act-2018.md#DLM7116137) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM106665"></a>
 
 #### 41 Offences in respect of warranted officers and fish and game rangers
@@ -5534,11 +5602,12 @@ Every person who commits an offence against this Act for which no penalty is pre
 
 #### 44A Sentence of community work
 
-A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+A court may sentence any individual who is convicted of an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 44A: inserted, on 25 October 2013, by [section 7](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM4425515) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 44A: amended, on 21 December 2018, by [section 10](../2018/61-conservation-infringement-system-act-2018.md#DLM7116139) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -5596,6 +5665,32 @@ A court may sentence any individual who commits an offence against this Act to a
 - Section 46(7A): inserted, on 10 April 1990, by [section 26(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208733) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(7A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 46(7A)(b): amended, on 13 March 1996, by [section 35](../1996/1-conservation-amendment-act-1996.md#DLM373325) of the Conservation Amendment Act 1996 (1996 No 1).
+
+</details>
+
+<a id="LMS150254"></a>
+
+#### 46A Forfeiture of property for infringement offence
+
+(1) Subsection (2) applies if—
+
+- (a) proceedings in respect of an infringement offence are commenced by the filing of a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); and
+- (b) the person is found guilty, or admits the commission, of the infringement offence.
+
+(2) [Section 46](#DLM106681) applies as if a person were convicted of an offence against this Act.
+
+(3) Subsection (4) applies if an infringement notice is issued to the person in respect of an infringement offence and any of the following occurs:
+
+- (a) the infringement fee for the offence is paid:
+- (b) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months after the time when the offence is alleged to have been committed:
+- (c) the informant and the person enter into an arrangement under [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 allowing the person to pay the relevant infringement fee by instalments:
+- (d) the person is found guilty, or admits the commission, of the infringement offence.
+
+(4) Section 46, except for [section 46(5)(a)](#DLM106681), applies as if a person were convicted of an offence against this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 46A: inserted, on 21 December 2018, by [section 11](../2018/61-conservation-infringement-system-act-2018.md#DLM7116140) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -5760,6 +5855,33 @@ A court may sentence any individual who commits an offence against this Act to a
 
 </details>
 
+<a id="LMS150268"></a>
+
+#### 48C Regulations relating to infringement offences
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+
+- (a) prescribing infringement offences for the contravention of regulations made under this Act:
+- (b) prescribing penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than $1,000; and
+  - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+- (c) prescribing information to be included in infringement notices and reminder notices.
+
+(2) An offence prescribed under subsection (1)(a) may apply to conduct that—
+
+- (a) is also punishable by an offence made under [section 48(1)(n)](#DLM106689) that is not an infringement offence; or
+- (b) is similar to that conduct.
+
+(3) Subsection (2) does not limit subsection (1)(a).
+
+(4) In the circumstances described in subsection (2), the infringement offence does not prevent the prosecution of, and conviction for, the offence referred to in subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 48C: inserted, on 21 December 2018, by [section 12](../2018/61-conservation-infringement-system-act-2018.md#DLM7116142) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
 <a id="DLM106907"></a>
 
 #### 49 Public notice and rights of objection
@@ -5832,6 +5954,553 @@ A court may sentence any individual who commits an offence against this Act to a
 <details><summary>Amendment history</summary>
 
 - Section 51: substituted, on 1 July 1996, by [section 37](../1996/1-conservation-amendment-act-1996.md#DLM373327) of the Conservation Amendment Act 1996 (1996 No 1).
+
+</details>
+
+<a id="LMS150380"></a>
+
+## Part 6A Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Part 6A: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150382"></a>
+
+#### 51A Relationship with other offences
+
+Nothing in this Part prevents the prosecution of, and conviction for, an offence in any other Part of this Act (instead of proceeding under this Part).
+
+<details><summary>Amendment history</summary>
+
+- Section 51A: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150384"></a>
+
+### Subpart 1 Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+### Fisheries
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150429"></a>
+
+#### 51B Taking sports fish in contravention of Anglers Notice
+
+(1) A person must not take sports fish from any waters in contravention of an Anglers Notice in force in respect of those waters.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51B: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150431"></a>
+
+#### 51C Taking sports fish without licence
+
+(1) A person must not take sports fish from any freshwater unless the person holds a licence under this Act that permits the taking of the fish.
+
+(2) Subsection (1) does not apply to the taking of sports fish for the purposes of scientific investigation or data collection if the fish are taken—
+
+- (a) under a permit or an authority granted under this Act; and
+- (b) in accordance with any conditions imposed by the permit or authority.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51C: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150433"></a>
+
+#### 51D Possessing sports fish taken unlawfully
+
+(1) A person must not have in the person’s possession any sports fish that was taken in contravention of [section 51C(1)](#LMS150431).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51D: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150476"></a>
+
+#### 51E Establishing, managing, or operating fish hatchery in breach of regulations
+
+(1) A person must not establish, manage, or operate a fish hatchery for sports fish unless the person is authorised to do so by regulations made under this Act.
+
+(2) This section does not apply in relation to the management or operation of any hatchery for sports fish that was already established or was being established as at 10 April 1990.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51E: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150479"></a>
+
+#### 51F Offences relating to spawning fish
+
+(1) A person must not, without a permit or an authority under this Act, or in contravention of a condition of a permit or an authority,—
+
+- (a) disturb or damage the spawning ground of any freshwater fish; or
+- (b) disturb or injure the eggs or larvae of any freshwater fish; or
+- (c) have in the person’s possession the eggs or larvae of any freshwater fish; or
+- (d) take, with a spear, gaff, speargun, net, trap, or similar device, any sports fish from a river or stream where sports fish are congregating or have congregated for spawning; or
+- (e) while in the vicinity of any river or stream where sports fish are congregating or have congregated for spawning, have possession or control of any spear, gaff, speargun, net, trap, or similar device or material suitable for the taking of any sports fish, in circumstances likely to result in the taking of sports fish.
+
+(2) Subsection (1)(a) to (c) does not apply to the taking of freshwater fish subsequently found to contain eggs or larvae.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51F: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150499"></a>
+
+#### 51G Failure to comply with restrictions on fishing
+
+(1) A person must not contravene a prohibition, restriction, or condition imposed by a notice given under [section 26ZL(1)](#DLM106004).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51G: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150501"></a>
+
+#### 51H Transfer or release of live aquatic life
+
+(1) A person must not transfer live aquatic life or release live aquatic life into any freshwater, except in accordance with [section 26ZM](#DLM106010).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51H: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150506"></a>
+
+#### 51I Fishing in closed season
+
+(1) A person must not, during the period of a closed season for a species of fish determined under [section 26ZP](#DLM106025), take, have in the person’s possession, or in any way injure or disturb a fish of that species.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51I: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150512"></a>
+
+#### 51J Buying or selling fish for purpose of sale contrary to Act
+
+(1) A person must not—
+
+- (a) buy or sell sports fish taken in New Zealand; or
+- (b) buy or sell any freshwater fish that was taken in New Zealand in contravention of [Part 5B](#DLM105781) or of any regulation made or notice given under this Act.
+
+(2) [Section 26ZQ(2) and (3)](#DLM106028) applies for the purpose of this section.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51J: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150524"></a>
+
+#### 51K Possessing certain kinds of fish without approval
+
+(1) A person must not have in the person’s possession restricted fish, unless the person has approval to do so under [section 26ZM(2) or (3)](#DLM106010) or [26ZQA(2)](#DLM106031).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+(3) In this section, **restricted fish** has the meaning given in [section 26ZQA(1)](#DLM106031).
+
+<details><summary>Amendment history</summary>
+
+- Section 51K: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150541"></a>
+
+#### 51L Using hazardous substances, etc, to take or destroy fish
+
+(1) A person must not, for the purpose of taking or destroying freshwater fish, use in any water a hazardous substance, narcotic substance, or electric fishing device.
+
+(2) Subsection (1) does not apply to actions taken by—
+
+- (a) a warranted officer or a fish and game ranger; or
+- (b) a person authorised in writing for the purpose by the Director-General, the Director, or the appropriate Fish and Game Council.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+(4) In this section, **hazardous substance** has the meaning given in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 51L: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+### Control of dogs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150614"></a>
+
+#### 51M Offences relating to controlled dog areas and open dog areas
+
+(1) An owner or a person in charge of a dog must not allow the dog to enter or remain in any part of a controlled dog area, unless the person—
+
+- (a) is allowed to do so by a dog control permit issued under [section 26ZZH](#DLM106075); and
+- (b) complies with the permit.
+
+(2) A person in charge of a dog in a controlled dog area must keep the dog under the person’s control.
+
+(3) An owner or a person in charge of a dog in a controlled dog area or an open dog area must not contravene any condition imposed in relation to that controlled dog area or open dog area under [section 26ZU(c)](#DLM106049).
+
+(4) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51M: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150616"></a>
+
+#### 51N Dogs causing serious injury to protected wildlife
+
+(1) An owner or a person in charge of a dog in a controlled dog area or an open dog area must ensure that the dog does not attack protected wildlife and cause—
+
+- (a) the death of protected wildlife; or
+- (b) injury to protected wildlife so that it becomes necessary to destroy the wildlife to end its suffering.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51N: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+### Conservation areas
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150620"></a>
+
+#### 51O Hunting and other activities without, or not in compliance with, permit
+
+(1) A person must not, without a permit issued under [section 26ZZH](#DLM106075) or [38(1)](#DLM106639), or in contravention of a condition of such a permit,—
+
+- (a) discharge any hunting weapon in, into, or over any conservation area; or
+- (b) molest or pursue any animal in a conservation area; or
+- (c) capture, kill, poison, tranquillise, trap, or immobilise by any means an animal in a conservation area; or
+- (d) have in the person’s possession an animal or animal product in a conservation area; or
+- (e) whether or not any animal product is taken, take or use, in or over a conservation area, an aircraft, dog, hunting weapon, net, poison, ship, snare, or vehicle to molest, pursue, capture, kill, poison, tranquillise, trap, or immobilise, by any means, an animal in the conservation area; or
+- (f) take any animal product while in a conservation area; or
+- (g) take or use, in or over a conservation area, an aircraft, dog, net, ship, or vehicle to take any animal product from the conservation area; or
+- (h) enter a conservation area with a hunting weapon, net, trap, or snare, or with poison; or
+- (i) set a net, trap, or snare in a conservation area; or
+- (j) allow an animal that the person is in charge of to molest, pursue, or kill any animal in a conservation area.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+(3) For the purpose of subsection (1), **animal** does not include fish.
+
+<details><summary>Amendment history</summary>
+
+- Section 51O: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150622"></a>
+
+#### 51P Disposing of animal product
+
+(1) A person must not use, receive, sell, or otherwise dispose of an animal or animal product that was taken in breach of [section 51O(1)](#LMS150620).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51P: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150646"></a>
+
+#### 51Q Taking plants
+
+(1) A person must not take a plant into or from a conservation area except—
+
+- (a) with the authority of and in accordance with a concession under [Part 3B](#DLM104633); or
+- (b) in accordance with an access arrangement under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); or
+- (c) in accordance with a lease or licence granted before the commencement of this Act; or
+- (d) in accordance with [section 24H(5)](#DLM104939) (if the person is the manager of a marginal strip) or 24H(6)(a) or (b) (if the person holds a Crown forestry licence under the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768)); or
+- (e) in accordance with an authorisation given by the Director-General under [section 30(2)](#DLM106613).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51Q: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150653"></a>
+
+#### 51R Littering
+
+(1) A person must not deposit litter in a conservation area.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+(3) In this section,—
+
+**deposit** has a corresponding meaning to the meaning of depositing in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) of the Litter Act 1979
+
+**litter** has the meaning given in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087) of the Litter Act 1979.
+
+<details><summary>Amendment history</summary>
+
+- Section 51R: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150659"></a>
+
+#### 51S Other offences in respect of conservation areas
+
+(1) A person must not, without the authority of the Minister or the Director-General,—
+
+- (a) enter or remain in a conservation area declared closed by the Minister under [section 13](#DLM104265); or
+- (b) enter a conservation area with a vehicle, ship, or aircraft in breach of a prohibition or restriction imposed under this Act; or
+- (c) contravene or fail to comply with [section 17O(2)](#DLM104635), which requires a person to be authorised by a concession in order to carry out certain activities in conservation areas; or
+- (d) contravene or fail to comply with [section 17ZF](#DLM104670), which relates to operating aircraft in conservation areas; or
+- (e) liberate an animal in a conservation area; or
+- (f) cause or allow an animal to enter a conservation area; or
+- (g) plant a plant, or sow or scatter the seed of a plant, or introduce a substance likely to be injurious to plants or animals, in a conservation area; or
+- (h) interfere with or damage historic or natural features of or in a conservation area; or
+- (i) erect a building, sign, hoarding, or structure in a conservation area; or
+- (j) construct an apparatus in a conservation area; or
+- (k) conduct an activity for which a concession is required under this Act in a conservation area without the required concession; or
+- (l) take or remove gravel, sand, stone, clay, limestone, or other similar natural resource other than as allowed by a concession under this Act or by another enactment.
+
+(2) A person must not dispose of a contaminant—
+
+- (a) into or onto a conservation area; or
+- (b) that spills, drifts, or blows into or onto or percolates or washes into or onto a conservation area.
+
+(3) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51S: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+### Miscellaneous infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150675"></a>
+
+#### 51T Management of marginal strips
+
+(1) A manager of a marginal strip must not—
+
+- (a) damage, or cause to be damaged, the marginal strip or any part of it; or
+- (b) use the marginal strip for any purpose contrary to a provision of, or a requirement imposed under, [Part 4A](#DLM104697).
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51T: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150677"></a>
+
+#### 51U Failure to produce permits, etc, on demand
+
+(1) A person who does any act that, under this Act, requires a permit, concession, right, or other authority must produce the appropriate authority if requested to do so by a warranted officer.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51U: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150679"></a>
+
+### Subpart 2 Procedural matters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150681"></a>
+
+#### 51V Proceedings for infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice under [section 51X](#LMS150685).
+
+(2) If an infringement notice has been issued under [section 51X](#LMS150685), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 51V: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150683"></a>
+
+#### 51W Who may issue infringement notices
+
+(1) The Director-General may authorise a warranted officer, in writing, to issue infringement notices under this Act.
+
+(2) The Director of the New Zealand Fish and Game Council may authorise a fish and game ranger, in writing, to issue infringement notices under this Act.
+
+(3) The Director of the New Zealand Fish and Game Council must not authorise an honorary fish and game ranger to issue infringement notices under this Act.
+
+(4) The Director of the New Zealand Fish and Game Council—
+
+- (a) must, in exercising the power in subsection (2), comply with the national compliance and enforcement policy approved by the Minister under [section 26HA](#LMS150235); and
+- (b) may not exercise the power in subsection (2) if no such policy has been approved.
+
+(5) The Director of the New Zealand Fish and Game Council must not delegate the power in subsection (2).
+
+(6) In this section, **honorary fish and game ranger** means a person appointed in an honorary capacity under [section 26FA(2)](#DLM104989).
+
+<details><summary>Amendment history</summary>
+
+- Section 51W: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150685"></a>
+
+#### 51X Infringement notices
+
+(1) A warranted officer or fish and game ranger authorised under [section 51W](#LMS150683) (an **issuer**) may issue an infringement notice to a person if the issuer believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The issuer may deliver the infringement notice (or a copy of it) in person to the person alleged to have committed an infringement offence or send the notice by post addressed to that person’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) An infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 51X: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150700"></a>
+
+#### 51Y Reminder notices
+
+A reminder notice must be in the prescribed form, and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 51Y: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150702"></a>
+
+#### 51Z Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 51Z: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS150704"></a>
+
+#### 51ZA Penalties for infringement offences
+
+A person who commits an infringement offence is liable on conviction to—
+
+- (a) the infringement fee prescribed in regulations for that offence; or
+- (b) a fine imposed by a court not exceeding the maximum fine prescribed in regulations for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 51ZA: inserted, on 21 December 2018, by [section 13](../2018/61-conservation-infringement-system-act-2018.md#DLM7116144) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -7329,6 +7998,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 1](../2018/61-conservation-infringement-system-act-2018.md#DLM7116129)
 
 Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): Part 4 [subpart 7](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7382259)
 
