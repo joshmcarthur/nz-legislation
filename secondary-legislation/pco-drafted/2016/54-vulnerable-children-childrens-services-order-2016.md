@@ -1,5 +1,5 @@
 ---
-title: "Vulnerable Children (Children's Services) Order 2016"
+title: "Children’s (Children's Services) Order 2016"
 work: "secondary-legislation/pco-drafted/2016/54"
 number: "LI 2016/54"
 made: "2016-03-07"
@@ -8,9 +8,13 @@ gazetted: "2016-03-10"
 
 <a id="DLM6741306"></a>
 
-# Vulnerable Children (Children's Services) Order 2016
+# Children’s (Children's Services) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/54-vulnerable-children-childrens-services-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/54-vulnerable-children-childrens-services-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/54-vulnerable-children-childrens-services-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/54/en/2016-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/54-vulnerable-children-childrens-services-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/54-vulnerable-children-childrens-services-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/54-vulnerable-children-childrens-services-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/54/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 December 2018
+
+**Former title:** Vulnerable Children (Children's Services) Order 2016
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +24,19 @@ At Wellington this 7th day of March 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-This order is made under [section 15(2)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501651) of the Vulnerable Children Act 2014 on the advice and with the consent of the Executive Council.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by Oranga Tamariki—Ministry for Children.
+
+<details><summary>Amendment history</summary>
+
+- Order name: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
+
+This order is made under [section 15(2)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501651) of the [Vulnerable Children Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600) on the advice and with the consent of the Executive Council.
 
 **Order**
 
@@ -28,7 +44,13 @@ This order is made under [section 15(2)](../../../act/public/2014/40-vulnerable-
 
 #### 1 Title
 
-This order is the Vulnerable Children (Children's Services) Order 2016.
+This order is the Children’s (Children's Services) Order 2016.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM6741311"></a>
 
@@ -40,7 +62,13 @@ This order comes into force on 18 April 2016.
 
 #### 3 Interpretation
 
-In this order, **Act** means the [Vulnerable Children Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600).
+In this order, **Act** means the [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600).
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM6739497"></a>
 
@@ -70,35 +98,24 @@ Services to support adult victims of crime
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6741315"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 18 April 2016, is made under the [Vulnerable Children Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501600) (the **Act**).
-
-This order prescribes the following services for the purposes of paragraph (c)(ii) of the definition of children’s services in [section 15(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501651) of the Act:
-
-- adult addiction services (including alcohol, drug, and gambling addiction services):
-- adult disability services:
-- adult mental health services:
-- family violence services:
-- services to support adult victims of crime.
-
-Those services are children’s services if they—
-
-- are provided to adults living in households that include 1 or more children; and
-- affect significantly, or may affect significantly, any 1 or more aspects of the well-being of those children.
-
-The effect of this order is that—
-
-- a prescribed State service (defined in [section 15(1)](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501651) of the Act to include the Ministries of Education, Health, Justice, Māori Development, and Social Development, the Ministry of Business, Innovation, and Employment, and the New Zealand Police) that provides any of those children’s services will need to have in place a child protection policy and to review that policy every 3 years:
-- a prescribed State service or a District Health Board that enters into a contract or funding arrangement with a provider of any of those children’s services must ensure that the provider has in place a child protection policy and reviews that policy every 3 years:
-- a school board that, on or after 30 June 2016 (or any earlier date on which [section 18](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501668) of the Act comes into force), enters into a contract or funding arrangement with a provider of any of those children’s services must ensure that the provider has in place a child protection policy and reviews that policy every 3 years.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 March 2016.
 
-This order is administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Children’s (Children's Services) Order 2016 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Children’s Amendment Act 2018 (2018 No 58): [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640)
