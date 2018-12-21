@@ -9,9 +9,9 @@ assent: "1978-10-19"
 
 # Marine Mammals Protection Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 20 October 1978
 
@@ -76,6 +76,13 @@ An Act to make provision for the protection, conservation, and management of mar
 
 **human-induced mortality** means the death of any marine mammal that can be attributed directly or indirectly to any human activity
 
+**infringement fee**, in relation to an infringement offence, means the infringement fee for the offence prescribed in regulations made under this Act
+
+**infringement offence** means—
+
+- (a) an offence against [section 27A](#LMS149096); or
+- (b) an offence against regulations made under this Act that is declared by regulations to be an infringement offence
+
 **international agreement** means any bilateral or multilateral treaty, convention, or agreement, to which New Zealand is a party, and any understanding concluded by the Government of New Zealand and the Government of any other country
 
 **marine mammal** includes—
@@ -129,6 +136,8 @@ An Act to make provision for the protection, conservation, and management of mar
 - Section 2(1) **fishing-related mortality**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 2(1) **hovercraft**: substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) **human-induced mortality**: inserted, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) **infringement fee**: inserted, on 21 December 2018, by [section 15](../2018/61-conservation-infringement-system-act-2018.md#DLM7116189) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 2(1) **infringement offence**: inserted, on 21 December 2018, by [section 15](../2018/61-conservation-infringement-system-act-2018.md#DLM7116189) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 2(1) **Inspector of Sea Fishing**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **Minister**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **New Zealand fisheries waters**: amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
@@ -815,16 +824,24 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 26 Defences in respect of certain offences
 
-(1) Where any person (not being a New Zealand citizen) is charged with any offence under this Act, it shall be a defence to the charge if the defendant proves that the act or omission constituting the offence took place beyond the outer limits of New Zealand fisheries waters or, not being an offence concerning the importing of any marine mammal or marine mammal product, relates only to marine mammals taken beyond those outer limits.
+(1) Where any person (not being a New Zealand citizen) is proceeded against in respect of any offence under this Act, it shall be a defence to the proceedings if the defendant proves that the act or omission constituting the offence took place beyond the outer limits of New Zealand fisheries waters or, not being an offence concerning the importing of any marine mammal or marine mammal product, relates only to marine mammals taken beyond those outer limits.
 
-(2) Where any New Zealand citizen is charged with any offence under this Act, it shall be a defence to the charge if the defendant proves that the act or omission constituting the offence took place beyond the outer limits of New Zealand fisheries waters and did not contravene any international agreement to which effect had been given by regulations made under [section 28](#DLM25382) or by any other enactment.
+(2) Where any New Zealand citizen is proceeded against in respect of any offence under this Act, it shall be a defence to the proceedings if the defendant proves that the act or omission constituting the offence took place beyond the outer limits of New Zealand fisheries waters and did not contravene any international agreement to which effect had been given by regulations made under [section 28](#DLM25382) or by any other enactment.
 
-(3) Where any person is charged with any offence under this Act, it shall be a defence to the charge if the defendant proves that the act or omission constituting the offence took place in circumstances of stress or emergency and was necessary for the preservation, protection, or maintenance of human life.
+(3) Where any person is proceeded against in respect of any offence under this Act, it shall be a defence to the proceedings if the defendant proves that the act or omission constituting the offence took place in circumstances of stress or emergency and was necessary for the preservation, protection, or maintenance of human life.
 
-(4) Where any person is charged with killing or injuring any marine mammal contrary to the provisions of this Act or any regulations made under it and the provisions of subsection (1) or subsection (2) or subsection (3) do not apply in the circumstances of the case, it shall be a defence to the charge if the defendant proves that the death of or injury to the marine mammal was accidental, or incidental, and that the requirements of [section 16](#DLM25350) were complied with.
+(4) Where any person is proceeded against in respect of killing or injuring any marine mammal contrary to the provisions of this Act or any regulations made under it and the provisions of subsection (1) or subsection (2) or subsection (3) do not apply in the circumstances of the case, it shall be a defence to the proceedings if the defendant proves that the death of or injury to the marine mammal was accidental, or incidental, and that the requirements of [section 16](#DLM25350) were complied with.
 
 <details><summary>Amendment history</summary>
 
+- Section 26(1): amended, on 21 December 2018, by [section 16(a)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 26(1): amended, on 21 December 2018, by [section 16(b)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 26(2): amended, on 21 December 2018, by [section 16(a)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 26(2): amended, on 21 December 2018, by [section 16(b)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 26(3): amended, on 21 December 2018, by [section 16(a)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 26(3): amended, on 21 December 2018, by [section 16(b)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 26(4): amended, on 21 December 2018, by [section 16(a)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 26(4): amended, on 21 December 2018, by [section 16(b)](../2018/61-conservation-infringement-system-act-2018.md#DLM7116194) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 - Section 26(4): amended, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 
 </details>
@@ -833,11 +850,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 26A Sentence of community work
 
-A court may sentence any individual who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
+A court may sentence any individual who is convicted of an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002 apply with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 25 October 2013, by [section 43](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469539) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 26A: amended, on 21 December 2018, by [section 17](../2018/61-conservation-infringement-system-act-2018.md#DLM7116195) of the Conservation (Infringement System) Act 2018 (2018 No 61).
 
 </details>
 
@@ -846,6 +864,157 @@ A court may sentence any individual who commits an offence against this Act to a
 #### 27 Liability for causing officer to incur expense
 
 Where any person causes an officer to incur any expense that he would not otherwise have incurred, by failing to comply with or acting in contravention of any provision of this Act or any regulations made under it, or by failing to comply with or acting in contravention of any order or direction or requirement or conditions reasonably and properly given or imposed in accordance with this Act or any such regulations, that person shall reimburse the Crown for the amount of any such expense that is reasonably and properly incurred, and that amount shall be recoverable from that person as a debt due to the Crown.
+
+<a id="LMS149096"></a>
+
+#### 27A Infringement offences
+
+(1) A person must not—
+
+- (a) take, possess, export, import, have on board any vessel, vehicle, aircraft, or hovercraft, or have control of any marine mammal otherwise than under this Act or a permit; or
+- (b) fail to give the Director-General information that the person is required to give under [section 10(1)](#DLM25335); or
+- (c) except under the authority of any enactment, place or leave any structure or trap or chemical or other substance in any place where a marine mammal is or is likely to be and that injures or harms, or is likely to injure or harm, any marine mammal; or
+- (d) use any vehicle, vessel, aircraft, or hovercraft to herd or harass any marine mammal; or
+- (e) contravene or fail to comply with any notice, direction, restriction, requirement, or condition given, made, or imposed under this Act or under any regulations made under this Act.
+
+(2) A person who fails to comply with this section commits an infringement offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149100"></a>
+
+#### 27B Relationship between infringement offences and other offences
+
+Nothing in [section 27A](#LMS149096) prevents the prosecution of, and conviction for, an offence in any other section of this Act (instead of proceeding under section 27A).
+
+<details><summary>Amendment history</summary>
+
+- Section 27B: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149121"></a>
+
+#### 27C Proceedings for infringement offences
+
+(1) A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice under [section 27E](#LMS149134).
+
+(2) If an infringement notice has been issued under [section 27E](#LMS149134), proceedings for the offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, and in that case the provisions of that section apply with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 27C: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149132"></a>
+
+#### 27D Who may issue infringement notices
+
+The Director-General may authorise a warranted officer, in writing, to issue infringement notices under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 27D: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149134"></a>
+
+#### 27E Infringement notices
+
+(1) A warranted officer authorised under [section 27D](#LMS149132) may issue an infringement notice to a person if the warranted officer believes on reasonable grounds that the person is committing, or has committed, an infringement offence.
+
+(2) The warranted officer may deliver the infringement notice (or a copy of it) in person to the person alleged to have committed an infringement offence or send the notice by post addressed to that person’s last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent by post to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) An infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+<details><summary>Amendment history</summary>
+
+- Section 27E: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149144"></a>
+
+#### 27F Reminder notices
+
+A reminder notice must be in the prescribed form, and must include the same particulars, or substantially the same particulars, as the infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 27F: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149150"></a>
+
+#### 27G Forfeiture for infringement offence
+
+(1) A marine mammal in respect of which an infringement offence is committed is forfeited to the Crown if—
+
+- (a) the infringement fee for the offence is paid:
+- (b) a copy of a reminder notice in respect of the infringement offence is filed or a reminder notice is deemed to have been filed in a court under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957, as the case requires, within 6 months after the time when the offence is alleged to have been committed:
+- (c) the informant and the person enter into an arrangement under [section 21(3A)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 allowing the person to pay the relevant infringement fee by instalments:
+- (d) the person is found guilty, or admits the commission, of the infringement offence.
+
+(2) In addition, the court may order that any vessels, vehicles, aircraft, hovercraft, gear, nets, tackle, equipment, or apparatus used in respect of the commission of the infringement offence be forfeited to the Crown if—
+
+- (a) proceedings in respect of an infringement offence against [section 27A(1)(a)](#LMS149096) are commenced by the filing of a charging document under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); and
+- (b) a person is found guilty, or admits the commission, of the infringement offence.
+
+(3) Items that are forfeited to the Crown may be disposed of as the Minister thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 27G: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149158"></a>
+
+#### 27H Payment of infringement fees
+
+All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 27H: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
+
+<a id="LMS149160"></a>
+
+#### 27I Penalties for infringement offences
+
+A person who commits an infringement offence is liable on conviction to—
+
+- (a) the infringement fee prescribed in regulations for that offence; or
+- (b) a fine imposed by a court not exceeding the maximum fine prescribed in regulations for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 27I: inserted, on 21 December 2018, by [section 18](../2018/61-conservation-infringement-system-act-2018.md#DLM7116196) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
 
 <a id="DLM25382"></a>
 
@@ -862,6 +1031,11 @@ Where any person causes an officer to incur any expense that he would not otherw
 - (g) giving effect to the terms of any international agreement to which New Zealand is a party:
 - (h) regulating, prohibiting, or restricting the sale, distribution, custody, carriage, packaging, handling, or use of any marine mammal, marine mammal product, or any product containing anything derived from a marine mammal:
 - (i) regulating, prohibiting, or restricting the keeping of any marine mammal, marine mammal product, or any product containing anything derived from a marine mammal:
+- (ia) prescribing infringement offences for the contravention of regulations made under this Act:
+- (ib) prescribing penalties for infringement offences, which,—
+  - (i) in the case of infringement fees, must not be more than $1,000; and
+  - (ii) in the case of maximum fines, must not be more than twice the amount of the infringement fee for the offence:
+- (ic) prescribing information to be included in infringement notices and reminder notices:
 - (j) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) The Governor-General may, from time to time by Order in Council, make such regulations as the Governor-General in Council thinks necessary or expedient for the protection, conservation, or management of any marine mammal.
@@ -869,6 +1043,14 @@ Where any person causes an officer to incur any expense that he would not otherw
 (3) Any regulations under this section may apply generally throughout New Zealand or New Zealand fisheries waters or may be made to apply only within such area or areas as may be specified in the regulations.
 
 (4) Any regulations under this section may confer on the Minister or on the Director-General power to issue, in such manner as may be prescribed, instructions, orders, requirements, permits, authorities, or notices for the purpose of ensuring the protection, management, or conservation of any marine mammal and, where the regulations so provide, any such instruction, order, requirement, permit, authority, or notice shall have effect according to its tenor and shall be complied with by all persons affected by it.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1)(ia): inserted, on 21 December 2018, by [section 19](../2018/61-conservation-infringement-system-act-2018.md#DLM7116206) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 28(1)(ib): inserted, on 21 December 2018, by [section 19](../2018/61-conservation-infringement-system-act-2018.md#DLM7116206) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+- Section 28(1)(ic): inserted, on 21 December 2018, by [section 19](../2018/61-conservation-infringement-system-act-2018.md#DLM7116206) of the Conservation (Infringement System) Act 2018 (2018 No 61).
+
+</details>
 
 <a id="DLM25383"></a>
 
@@ -992,6 +1174,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Conservation (Infringement System) Act 2018 (2018 No 61): [Part 2](../2018/61-conservation-infringement-system-act-2018.md#DLM7116186)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
