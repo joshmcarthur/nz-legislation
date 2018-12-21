@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2018
+**Version as at:** 21 December 2018
 
 **Assent:** 16 May 2004
 
@@ -240,7 +240,7 @@ This Act binds the Crown.
 
 #### 6 Application of clean slate scheme
 
-(1) The clean slate scheme applies (except as provided in [section 31(3)](../2014/40-vulnerable-children-act-2014.md#DLM5501715) of the Vulnerable Children Act 2014) to every question asked about, and every request made for the disclosure of, an eligible individual's criminal record or information about an eligible individual's criminal record whether asked or made on or after the commencement of this Act.
+(1) The clean slate scheme applies (except as provided in [section 31(3)](../2014/40-vulnerable-children-act-2014.md#DLM5501715) of the Children’s Act 2014) to every question asked about, and every request made for the disclosure of, an eligible individual's criminal record or information about an eligible individual's criminal record whether asked or made on or after the commencement of this Act.
 
 (2) The clean slate scheme applies—
 
@@ -249,6 +249,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 21 December 2018, by [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children's Amendment Act 2018 (2018 No 58).
 - Section 6(1): amended, on 1 July 2015, by [section 44(2)](../2014/40-vulnerable-children-act-2014.md#DLM5501732) of the Vulnerable Children Act 2014 (2014 No 40).
 
 </details>
@@ -652,6 +653,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children's Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640)
 
 Family Violence (Amendments) Act 2018 (2018 No 47): [section 39](../2018/47-family-violence-amendments-act-2018.md#LMS113514)
 
