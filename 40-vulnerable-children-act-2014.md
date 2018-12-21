@@ -1,5 +1,5 @@
 ---
-title: "Vulnerable Children Act 2014"
+title: "Children’s Act 2014"
 work: "act/public/2014/40"
 number: "2014 No 40"
 assent: "2014-06-30"
@@ -7,11 +7,13 @@ assent: "2014-06-30"
 
 <a id="DLM5501600"></a>
 
-# Vulnerable Children Act 2014
+# Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 21 December 2018
+
+**Former title:** Vulnerable Children Act 2014
 
 **Assent:** 30 June 2014
 
@@ -23,13 +25,25 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by Oranga Tamariki—Ministry for Children and the Ministry of Education.
 
+<details><summary>Amendment history</summary>
+
+- Act name: amended, on 21 December 2018, by [section 5](../2018/58-childrens-amendment-act-2018.md#LMS131570) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
 The Parliament of New Zealand enacts as follows:
 
 <a id="DLM5501621"></a>
 
 #### 1 Title
 
-This Act is the Vulnerable Children Act 2014.
+This Act is the Children’s Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 1: amended, on 21 December 2018, by [section 5](../2018/58-childrens-amendment-act-2018.md#LMS131570) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM5501622"></a>
 
@@ -47,17 +61,41 @@ This Act is the Vulnerable Children Act 2014.
 
 </details>
 
+<a id="LMS149395"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS150156) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 21 December 2018, by [section 6](../2018/58-childrens-amendment-act-2018.md#LMS131573) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
 <a id="DLM5501624"></a>
 
 #### 3 Act binds the Crown
 
 (1) This Act binds the Crown.
 
-(2) Subsection (1) is subject to [section 11](#DLM5501646) (effect of vulnerable children’s plan), [section 20](#DLM5501670) (effect of child protection policy), and [section 22](#DLM5501673) (application to Crown Organisations for offences relating to safety checking of children's workers).
+(2) Subsection (1) is subject to [section 12](#DLM5501647) (effect of strategy and plan), [section 20](#DLM5501670) (effect of child protection policy), and [section 22](#DLM5501673) (application to Crown Organisations for offences relating to safety checking of children's workers).
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): amended, on 21 December 2018, by [section 7](../2018/58-childrens-amendment-act-2018.md#LMS131575) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM5501623"></a>
 
-## Part 1 Government priorities for vulnerable children and vulnerable children’s plan
+## Part 1 Strategy for improving children’s well-being and oranga tamariki action plan
+
+<details><summary>Amendment history</summary>
+
+- Part 1: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM5501626"></a>
 
@@ -65,8 +103,26 @@ This Act is the Vulnerable Children Act 2014.
 
 The purpose of this Part is to—
 
-- (a) support the Government's setting of priorities for improving the well-being of vulnerable children; and
-- (b) ensure that children’s agencies work together to improve the well-being of vulnerable children.
+- (a) require the Government to adopt, publish, and review a strategy for improving the well-being of children; and
+- (b) ensure that children’s agencies work together to improve the well-being of particular groups of children.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS149745"></a>
+
+#### 4A Treaty of Waitangi (Tiriti o Waitangi)
+
+The duties of the responsible Minister set out in [sections 6D(1)(d)](#LMS150084) and [7C(2)(a)](#LMS150092) are imposed in order to recognise and provide a practical commitment to the Treaty of Waitangi (te Tiriti o Waitangi).
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM5501627"></a>
 
@@ -74,188 +130,481 @@ The purpose of this Part is to—
 
 (1) In this Part, unless the context otherwise requires,—
 
-**child** means a person who—
+**child** means any of the following:
 
-- (a) is under the age of 18 years; and
-- (b) is not married or in a civil union
+- (a) a person who is under the age of 18 years:
+- (b) a person who is under the age of 21 years and has been in care (as defined in this subsection):
+- (c) a person who is under the age of 25 years and is receiving transition support from the department under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Oranga Tamariki Act 1989
 
-**children’s agencies** mean those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
+**children’s agencies** means those departments of State or instruments of the Crown that are, with the authority of the Prime Minister, for the time being responsible (alone, or with 1 or more other departments or instruments) for the administration of all or any provisions of 1 or more of the following Acts:
 
-- (a) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (a) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
 - (b) [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
 - (c) [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
-- (d) [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100):
-- (e) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341):
-- (f) any other Act or Acts for the time being prescribed under subsection (2)
+- (d) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (e) [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100):
+- (f) [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102):
+- (g) any other Act or Acts for the time being prescribed under subsection (2)
+
+**Children’s Commissioner** means the Children’s Commissioner continued under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children’s Commissioner Act 2003
 
 **children’s Ministers** means the Ministers of the Crown who for the time being—
 
 - (a) have relevant portfolio responsibilities for 1 or more of the children’s agencies (but excluding all related Associate Ministers of the Crown, if any); or
-- (b) are designated by the Prime Minister as children's Ministers for the purpose of this Part
+- (b) are designated by the Prime Minister as children’s Ministers for the purpose of this Part
 
-**responsible Minister** means the Minister of the Crown for the time being designated by the Prime Minister as the responsible Minister for the purpose of this Part
+**core populations of interest to the department** means the following groups of children:
 
-**vulnerable children** means children of the kind or kinds (that may be or, as the case requires, have been and are currently) identified as vulnerable in the setting of Government priorities under [section 7](#DLM5501642)
+- (a) children who have early risk factors for future involvement in the statutory care, protection, and youth justice systems under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (b) children who are all or any of the following:
+  - (i) children receiving assistance from the department (whether or not they are children in need of care or protection) under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act (which relates to care and protection):
+  - (ii) children who are subject to a custody order, an order appointing a person specified in [section 110(1)(a) to (e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act as their sole guardian, or an agreement for care, under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act:
+  - (iii) children who are subject to proceedings or orders under [Part 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of that Act (which relates to youth justice), or who are remanded in the custody of the chief executive of the department under [section 173](../2011/81-criminal-procedure-act-2011.md#DLM3360302) or [174](../2011/81-criminal-procedure-act-2011.md#DLM3360303) of the Criminal Procedure Act 2011:
+  - (iv) children receiving transition support from the department under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Oranga Tamariki Act 1989:
+- (c) children who are any persons who are under the age of 21 years and who have been in care (as defined in this subsection)
 
-**vulnerable children’s plan** means the plan prepared, approved, published, and from time to time amended or replaced, under this Part.
+**department** means the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-(2) The Governor-General may, by Order in Council, prescribe any other Act or Acts for the purposes of paragraph (f) of the definition of children's agencies in subsection (1).
+**financial year** means a period of 12 months commencing on 1 July and ending with 30 June
+
+**household**, for a child, has the same meaning as the term **child’s household** in [section 5](../2018/57-child-poverty-reduction-act-2018.md#LMS8362) of the Child Poverty Reduction Act 2018
+
+**in care**, for a child, means that the child is—
+
+- (a) placed or detained in the custody or care of the chief executive of the department, a person, a body, or an organisation under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (b) remanded in the custody of the chief executive of the department under [section 173](../2011/81-criminal-procedure-act-2011.md#DLM3360302) or [174](../2011/81-criminal-procedure-act-2011.md#DLM3360303) of the Criminal Procedure Act 2011; or
+- (c) detained in a residence under [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004
+
+**oranga tamariki action plan** means the plan prepared, approved, published, and from time to time amended or replaced, under this Part
+
+**plan Minister** means the Minister of the Crown for the time being designated by the Prime Minister as the responsible Minister for all purposes related to the oranga tamariki action plan (for example, approving it, or approving any amendment to it or replacement of it, or receiving any report in respect of it)
+
+**responsible Minister** means the Minister of the Crown for the time being designated by the Prime Minister as the responsible Minister for the purposes of this Part (except all purposes related to the oranga tamariki action plan)
+
+**strategy** means the strategy adopted, and from time to time changed, under this Part
+
+**UNCROC** means the United Nations Convention on the Rights of the Child (a copy of the English text of which is set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children’s Commissioner Act 2003)
+
+**UNCRPD** means the United Nations Convention on the Rights of Persons with Disabilities.
+
+(2) The Governor-General may, by Order in Council, prescribe any other Act or Acts for the purposes of paragraph (g) of the definition of children’s agencies in subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 5 **children’s agencies** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 5: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+### Strategy for improving children’s well-being
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
 
 </details>
 
 <a id="DLM5501640"></a>
 
-#### 6 Improving the well-being of vulnerable children
+#### 6 Adoption of strategy
 
-In this Part, **improving the well-being of vulnerable children**, in relation to the setting of Government priorities under [section 7](#DLM5501642) and the preparation of the vulnerable children’s plan under [section 8](#DLM5501643), means promoting the best interests of vulnerable children (having regard to the whole of their lives), including (without limitation) taking measures aimed at—
+(1) The responsible Minister must, after consulting the children’s Ministers, adopt a strategy to address—
 
-- (a) protecting them from abuse and neglect:
-- (b) improving their physical and mental health and their cultural and emotional well-being:
-- (c) improving their education and training and their participation in recreation and cultural activities:
-- (d) strengthening their connection to their families, whānau, hapū, and iwi, or other culturally recognised family group:
-- (e) increasing their participation in decision making about them, and their contribution to society:
-- (f) improving their social and economic well-being.
+- (a) improving the well-being of all children; and
+- (b) improving, as a particular focus, the well-being of children with greater needs; and
+- (c) reducing child poverty and mitigating impacts of child poverty and of socio-economic disadvantage experienced by children; and
+- (d) improving the well-being of the core populations of interest to the department.
+
+(2) The responsible Minister may, after consulting with the children’s Ministers, change a strategy adopted under this section.
+
+(3) Subsections (1) and (2) do not limit or affect consultation with any other Ministers that the responsible Minister considers it appropriate to consult on the strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS149968"></a>
+
+#### 6A Strategy and international obligations
+
+(1) The strategy is intended to help New Zealand meet its international obligations relating to children.
+
+(2) Those obligations include New Zealand’s obligations relating to children under the UNCROC and the UNCRPD.
+
+(3) However, this Part does not, in and of itself, give domestic legal effect to, or implement in New Zealand law, any of those obligations.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS149970"></a>
+
+#### 6B Policy-related principles Minister must have regard to before strategy adopted or changed
+
+(1) Before adopting a strategy, or changing a strategy adopted, under [section 6](#DLM5501640), the responsible Minister must have regard to the following policy-related principles:
+
+- (a) policies should be informed by evidence about their expected effectiveness in achieving the social and economic outcomes sought by the strategy:
+- (b) policies should prevent or minimise negative social outcomes and, if they do occur, should address them as early as possible:
+- (c) the Government should evaluate the effectiveness of policies.
+
+(2) In this section, **policies** means policies implemented, or to be implemented, by the Government to achieve the outcomes sought by the strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 6B: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS149973"></a>
+
+#### 6C Child-related principles Minister must have regard to before strategy adopted or changed
+
+Before adopting a strategy, or changing a strategy adopted, under [section 6](#DLM5501640), the responsible Minister must have regard to the following child-related principles:
+
+- (a) children’s intrinsic value and inherent dignity should be acknowledged:
+- (b) children’s rights in New Zealand law (including children’s rights in New Zealand law that are derived from the UNCROC or the UNCRPD) must be respected and upheld:
+- (c) children should be viewed in the context of their families, whānau, hapū, and iwi, other culturally recognised family groups, and communities.
+
+<details><summary>Amendment history</summary>
+
+- Section 6C: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150084"></a>
+
+#### 6D Other consultation before strategy adopted or changed
+
+(1) Before adopting a strategy, or changing a strategy adopted, under [section 6](#DLM5501640), the responsible Minister must consult, on the proposed strategy or change to the strategy,—
+
+- (a) any children, or representatives of children, that the responsible Minister considers appropriate (in order to ensure that children’s views on the proposed strategy or change are taken into account); and
+- (b) the Children’s Commissioner; and
+- (c) the Minister of the Crown who is responsible for the Ministry of Māori Development; and
+- (d) any representatives of Māori (for example, of iwi, and of Māori organisations) that the responsible Minister considers appropriate.
+
+(2) Subsection (1) does not limit or affect consultation with any other organisations, or any other individuals, that the responsible Minister considers it appropriate to consult on the strategy.
+
+<details><summary>Amendment history</summary>
+
+- Section 6D: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150086"></a>
+
+#### 6E Publication and status of strategy
+
+(1) A strategy, or changes to a strategy, adopted under [section 6](#DLM5501640) (for example, after a review under [section 7A](#LMS150088)), must—
+
+- (a) be notified in the *Gazette*; and
+- (b) be published on, and available at all reasonable times from, an Internet site maintained by or on behalf of the children’s agencies.
+
+(2) The *Gazette* notice required by subsection (1)(a) need not contain or set out the strategy or changes, but must specify details of the Internet site referred to in subsection (1)(b).
+
+(3) An instrument recording, or a notice notifying, a strategy, or changes to a strategy, adopted under [section 6](#DLM5501640), is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6E: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM5501642"></a>
 
-#### 7 Government priorities for vulnerable children
+#### 7 Content of strategy
 
-(1) The responsible Minister may from time to time, after consulting the children’s Ministers, set Government priorities for improving the well-being of vulnerable children.
+(1) The strategy must include outcomes sought—
 
-(2) Priorities, and changes to priorities, set under this section must be set, or as soon as practicable recorded, in writing.
+- (a) under [section 6(1)(a), (b), and (d)](#DLM5501640); and
+- (b) in particular, under [section 6(1)(c)](#DLM5501640) (which relates to reducing child poverty and mitigating impacts of child poverty and of socio-economic disadvantage).
 
-(3) An instrument recording priorities set or changed under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) The strategy must indicate—
+
+- (a) the extent to which the outcomes included in the strategy are measurable:
+- (b) how the measurable outcomes will be measured, including by analysing disparities of outcome for—
+  - (i) children in poverty; and
+  - (ii) children who, compared with all children, are children with socio-economic disadvantage:
+- (c) if 1 or more earlier strategies have been adopted under [section 6](#DLM5501640), the policies that the Government has implemented, after the adoption of the last of those earlier strategies, to achieve the well-being outcomes sought by the last of those strategies, and any steps that the Government has taken to evaluate the effectiveness of those policies:
+- (d) the policies that the Government intends to implement, after the adoption of the strategy, to achieve the outcomes sought by that strategy, and any steps that the Government intends to take to evaluate the effectiveness of those policies.
+
+(3) The strategy must include an assessment of the likely effect of Government policies whose aim is or includes all or any of the following:
+
+- (a) reducing child poverty:
+- (b) mitigating impacts of child poverty or of socio-economic disadvantage experienced by children.
+
+(4) The assessment required by subsection (3) must address the following matters:
+
+- (a) economic changes likely to arise from the implementation of the policies:
+- (b) how the impact of the policies may be affected by any economic changes external to the policies.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150088"></a>
+
+#### 7A Duty to review strategy
+
+The responsible Minister must, in consultation with the children’s Ministers, complete a review of the strategy—
+
+- (a) within 3 years after the date of its first adoption under [section 6](#DLM5501640); and
+- (b) thereafter within 3 years after the date of completion of the most recent review of it under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150090"></a>
+
+#### 7B Duty to prepare and publish annual report on progress in achieving strategy’s outcomes
+
+(1) The responsible Minister must, within 9 months after a financial year, prepare a report on achievement, during that year, of the outcomes that the strategy indicates are sought, during that year, for children identified in the strategy.
+
+(2) Before finalising the report, the responsible Minister must consult the children’s Ministers on a draft of the report.
+
+(3) As soon as is reasonably practicable after the report is prepared, the responsible Minister must ensure that it is—
+
+- (a) presented to the House of Representatives; and
+- (b) published on 1 or more Internet sites maintained by or on behalf of the children’s agencies.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150092"></a>
+
+#### 7C Annual report: analysis of identified populations
+
+(1) The report required by [section 7B](#LMS150090) must include analysis of the identified populations.
+
+(2) The **identified populations** are the following children who are living in households in New Zealand:
+
+- (a) Māori children; and
+- (b) any groups identified for the report under subsection (3).
+
+(3) The responsible Minister may identify for the report 1 or more groups of other children, analysis of whom may help achieve outcomes sought by the strategy.
+
+(4) Examples of groups of other children who may be identified are Pacific children, disabled children, and children with a disabled parent, guardian, or caregiver.
+
+(5) However, this section does not require the report to include analysis of the identified populations if, or so far as, available data is not reasonably adequate to enable that analysis to be done using the relevant statistical methodology.
+
+<details><summary>Amendment history</summary>
+
+- Section 7C: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+### Oranga tamariki action plan
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150097"></a>
+
+#### 7D Purpose of plan
+
+The purpose of the oranga tamariki action plan is to indicate how the chief executives of the children’s agencies will work together to improve the well-being of the core populations of interest to the department.
+
+<details><summary>Amendment history</summary>
+
+- Section 7D: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM5501643"></a>
 
-#### 8 Preparation of vulnerable children’s plan
+#### 8 Preparation of plan
 
-(1) The chief executives of the children’s agencies must after priorities are set or changed under [section 7](#DLM5501642) work together, under the co-ordination of the chief executive of the department responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), to do both of the following no later than a date specified (under this subsection and, if applicable, [section 12(1)(b)](#DLM5501647)) by the responsible Minister:
+(1) The chief executives of the children’s agencies must, after the strategy is adopted or changed under [section 6](#DLM5501640), work together, under the co-ordination of the chief executive of the department, to do both of the following no later than a date specified (under this subsection and, if applicable, [section 10A(1)(b)](#LMS150113)) by the plan Minister:
 
-- (a) develop a draft vulnerable children’s plan; and
-- (b) submit it to the responsible Minister for approval.
+- (a) develop a draft oranga tamariki action plan; and
+- (b) submit it to the plan Minister for approval.
 
-(2) The responsible Minister must, after consulting the children’s Ministers about the draft plan,—
+(2) The plan Minister must, after consulting the children’s Ministers about the draft plan,—
 
 - (a) approve the draft plan; or
 - (b) refer it to the chief executives of the children’s agencies for reconsideration, together with the Minister’s reasons for referring it back to the chief executives.
 
-(3) The chief executives, on receiving a referral under subsection (2)(b), must reconsider the draft plan and, as soon as practicable, submit a revised draft plan to the Minister for approval under subsection (1).
-
-(4) The vulnerable children’s plan must, after it is approved by the responsible Minister, be published (with, or without, any related reports accompanying the draft plan submitted for approval under subsection (1)(b))—
-
-- (a) in the *Gazette*; or
-- (b) by 1 or more other means of publication (for example, on Internet sites maintained by or on behalf of children's agencies) each of which has been approved by the responsible Minister and notified in the *Gazette*.
+(3) The chief executives, on receiving a referral under subsection (2)(b), must reconsider the draft plan and, as soon as is reasonably practicable, submit a revised draft plan to the plan Minister for approval under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 14 July 2017, by [section 4](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329313) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 8: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150100"></a>
+
+#### 8A Publication and status of plan
+
+(1) The oranga tamariki action plan must, after it is approved by the plan Minister,—
+
+- (a) be notified in the *Gazette*; and
+- (b) be published on, and available at all reasonable times from, an Internet site maintained by or on behalf of the children’s agencies.
+
+(2) The *Gazette* notice required by subsection (1)(a) need not contain or set out the oranga tamariki action plan, but must specify details of the Internet site referred to in subsection (1)(b).
+
+(3) The oranga tamariki action plan may be published under subsection (1)(b) with, or without, any related reports accompanying the draft plan submitted for approval under [section 8(1)(b)](#DLM5501643).
+
+(4) An instrument recording, or a notice notifying, an oranga tamariki action plan, or changes to one, approved under [section 8](#DLM5501643), is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
 
 </details>
 
 <a id="DLM5501644"></a>
 
-#### 9 Content of vulnerable children’s plan
+#### 9 Content of plan
 
-(1) The vulnerable children’s plan (and any draft of it) must set out steps that will be taken by chief executives of the children’s agencies to work together to achieve the Government’s priorities for improving the well-being of vulnerable children.
+(1) The oranga tamariki action plan (and any draft of it)—
 
-(2) Without limiting subsection (1), the vulnerable children’s plan (and any draft of it) must—
+- (a) must set out the steps that the chief executives of the children’s agencies will take to work together to achieve the outcomes that the strategy sets out for the core populations of interest to the department; and
+- (b) may set out any other steps that the chief executives have decided that they will take to work together to improve the well-being of those groups.
 
-- (a) set out the outcomes aligned with the Government’s priorities to be achieved in relation to children and young persons who have early risk factors for future involvement in the statutory care, protection, and youth justice systems under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
-- (b) set out the steps that the chief executives of the children’s agencies will take to achieve those outcomes:
-- (c) apply to children and young persons receiving assistance or in care or receiving transition support from the department (irrespective of whether those persons are in need of care or protection) under [Parts 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) and [7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Oranga Tamariki Act 1989 and to children and young persons who are subject to proceedings or orders under [Part 4](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of that Act (which relates to youth justice):
-- (d) specify the steps that the chief executives of the children’s agencies will take to improve the well-being of children and young persons referred to in paragraph (c), including—
-  - (i) participation by the children’s agencies (and any contracted or related service providers) in assessment, planning, and decision making in relation to those children and young persons:
-  - (ii) the provision of services (including any contracted or related services where appropriate) to those children and young persons:
-- (e) apply also to any other persons aged less than 21 years who have been in care under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or who are eligible for support under [section 386A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483) of that Act:
-- (f) set out the steps that the chief executives of the children’s agencies will take to improve the well-being of persons aged under 21 years referred to in paragraph (e).
+(2) The chief executives must consider how the steps to be set out in the plan will promote the best interests of the core populations of interest to the department (having regard to the whole of their lives), including (without limitation) by—
 
-(3) In this section, **in care** has the same meaning as in [section 7(4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149444) of the Oranga Tamariki Act 1989.
+- (a) protecting them from abuse and neglect:
+- (b) improving their physical and mental health and their cultural and emotional well-being:
+- (c) improving their education and training and their participation in recreation and cultural activities:
+- (d) strengthening their connection to their families, whānau, hapū, and iwi, or other culturally recognised family group:
+- (e) increasing their participation in decision making about them, and their contribution to, and participation in, society:
+- (f) improving their social and economic well-being (for example, by reducing, or mitigating the impacts of, poverty).
+
+(3) The steps to improve the well-being of children specified in paragraph (b) of the definition in [section 5(1)](#DLM5501627) of core populations of interest to the department must include—
+
+- (a) participation by the children’s agencies (and any contracted or related service providers, where appropriate) in assessment, planning, and decision making in relation to those children:
+- (b) the provision of services (including any contracted or related services where appropriate) to those children.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(2): inserted, on 14 July 2017, by [section 5](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329314) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
-- Section 9(3): inserted, on 14 July 2017, by [section 5](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329314) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 9: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
 
 </details>
 
 <a id="DLM5501645"></a>
 
-#### 10 Duration of vulnerable children’s plan
+#### 10 Duration of plan
 
-The vulnerable children’s plan—
+The oranga tamariki action plan—
 
 - (a) comes into effect on a date (after the date on which it is approved) specified in it for the purpose; and
-- (b) continues in force until it is amended or replaced under [section 12](#DLM5501647).
-
-<a id="DLM5501646"></a>
-
-#### 11 Effect of vulnerable children’s plan
-
-(1) Once the vulnerable children’s plan has come into effect, the chief executive of each children’s agency must—
-
-- (a) report (jointly with each of the other chief executives of the children’s agencies) to the responsible Minister, by a date in each year specified by the responsible Minister, on whether the agency has, or on the extent to which the agency has, before that date (and after the periods covered by all earlier reports, if any, under this paragraph), implemented the plan while it has been in force and the progress that has been made in achieving the outcomes set out in the plan; and
-- (b) ensure that a copy of every implementation report required by paragraph (a) is included in the agency's next annual report (under [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 or another enactment) and is available on an Internet site maintained by or on behalf of the agency.
-
-(2) The vulnerable children’s plan—
-
-- (a) does not—
-  - (i) create legal rules; or
-  - (ii) create any legal right enforceable in a court of law; or
-  - (iii) affect or limit the way in which a chief executive or other person is required to exercise a statutory power of decision; or
-  - (iv) affect the interpretation of any enactment or the operation of a rule of law; and
-- (b) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(3) Subsection (2) overrides [section 13(1)](#DLM5501648).
+- (b) continues in force until it is amended or replaced under [section 10A](#LMS150113).
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1)(a): amended, on 14 July 2017, by [section 6](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329316) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 10: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150113"></a>
+
+#### 10A Review and amendment or replacement of plan
+
+(1) The chief executives of the children’s agencies must, working together, review the plan, within a time specified by the plan Minister, if—
+
+- (a) the strategy adopted from time to time under [section 6](#DLM5501640) changes; or
+- (b) the plan Minister so directs.
+
+(2) When reviewing the oranga tamariki action plan, the chief executives must—
+
+- (a) consider whether the plan is still consistent with the current strategy adopted under [section 6](#DLM5501640); and
+- (b) if the chief executives consider it appropriate, recommend to the plan Minister that he or she—
+  - (i) approve amendments to the plan; or
+  - (ii) approve a new plan.
+
+(3) [Sections 8(2) and (3)](#DLM5501643) and [8A](#LMS150100) apply with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="DLM5501646"></a>
+
+#### 11 Implementation reports
+
+Once the oranga tamariki action plan has come into effect, the chief executive of each children’s agency must—
+
+- (a) report (jointly with each of the other chief executives of the children’s agencies) to the plan Minister, by a date in each year specified by the plan Minister, on whether the agency has, or on the extent to which the agency has, before that date (and after the periods covered by all earlier reports, if any, under this paragraph), implemented the plan while it has been in force; and
+- (b) ensure that a copy of every implementation report required by paragraph (a) is included in the agency’s next annual report (under [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 or another enactment) and is available on an Internet site maintained by or on behalf of the agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+### Effect and accountabilities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
 
 </details>
 
 <a id="DLM5501647"></a>
 
-#### 12 Review and amendment or replacement of plan
+#### 12 Effect of strategy and plan
 
-(1) The chief executives of the children’s agencies must, working together,—
+(1) The strategy and the oranga tamariki action plan do not—
 
-- (a) review the vulnerable children’s plan—
-  - (i) within 3 years of the date of its first approval under [section 8](#DLM5501643); and
-  - (ii) thereafter within 3 years of the date of each review of the plan under this section; and
-- (b) review the plan, within a time specified by the responsible Minister, if at any time the Government priorities set from time to time under [section 7](#DLM5501642) change.
+- (a) create legal rules; or
+- (b) create any legal right enforceable in a court of law; or
+- (c) affect or limit the way in which a person (for example, a Minister of the Crown or chief executive of a department of State) is required to exercise a statutory power of decision; or
+- (d) affect the interpretation of any enactment or the operation of a rule of law; or
+- (e) restrict the ability of the Crown to exercise its powers and perform its functions and duties in accordance with the law and Government policy, for example, the ability to—
+  - (i) introduce legislation and change Government policy; and
+  - (ii) interact with or consult a person the Crown considers appropriate; or
+- (f) restrict the responsibilities of a Minister of the Crown or a department of State.
 
-(2) When reviewing the vulnerable children’s plan, the chief executives must—
+(2) Subsection (1) overrides [section 13(1)](#DLM5501648).
 
-- (a) consider whether the plan is still consistent with current Government priorities set under [section 7](#DLM5501642); and
-- (b) if the chief executives consider it appropriate, recommend to the responsible Minister that he or she—
-  - (i) approve amendments to the plan; or
-  - (ii) approve a new plan.
+<details><summary>Amendment history</summary>
 
-(3) [Section 8(2) to (4)](#DLM5501643) applies with any necessary modifications.
+- Section 12: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM5501648"></a>
 
 #### 13 Accountabilities
 
-(1) For the purposes of the operation of the legislative and executive branches of Government, in the setting and achieving of Government priorities in relation to vulnerable children, and in any matter relating to the vulnerable children’s plan,—
+(1) For the purposes of the operation of the legislative and executive branches of Government,—
 
-- (a) the responsible Minister is the Minister of the Crown who is accountable, both to Parliament and the Executive; and
-- (b) the chief executive of each of the children’s agencies is accountable to the responsible Minister.
+- (a) in the adopting and implementation of the strategy for improving the well-being of children, the responsible Minister is the Minister of the Crown who is accountable, both to Parliament and the Executive; and
+- (b) in any matter relating to the oranga tamariki action plan, the plan Minister is the Minister of the Crown who is accountable, both to Parliament and the Executive; and
+- (c) in any matter relating to the oranga tamariki action plan, the chief executive of each of the children’s agencies is accountable to the plan Minister.
 
 (2) Subsection (1)—
 
 - (a) does not limit or affect—
-  - (i) [section 11(2)](#DLM5501646) of this Act; or
+  - (i) [section 12(1)](#DLM5501647) of this Act; or
   - (ii) the operation of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808); or
   - (iii) the independence of the Commissioner of Police (as affirmed by [sections 8(e)](../2008/72-policing-act-2008.md#DLM1102186) and [16(2)](../2008/72-policing-act-2008.md#DLM1102195) of the Policing Act 2008); but
-- (b) overrides any contrary other law (for example, [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988).
+- (b) overrides any other law to the contrary.
 
-(3) A duty, function, or power of the responsible Minister, or of the chief executive of a children’s agency, is affected by this Part only to the extent necessary to give effect to subsection (1) (as overridden by [section 11(2)](#DLM5501646)).
+(3) A duty, function, or power of the responsible Minister or the plan Minister, or of the chief executive of a children’s agency, is affected by this Part only to the extent necessary to give effect to subsection (1) (as overridden by [section 12(1)](#DLM5501647)).
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 21 December 2018, by [section 8](../2018/58-childrens-amendment-act-2018.md#LMS131636) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
 
 <a id="DLM6157400"></a>
 
@@ -833,6 +1182,39 @@ OIC LI 2015/107 2015-07-01
 
 Part 3 brought into force on 1 July 2015. See section 2(2) and (3)
 
+<a id="LMS150156"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS149395)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 21 December 2018, by [section 9](../2018/58-childrens-amendment-act-2018.md#LMS131638) of the Children's Amendment Act 2018 (2018 No 58).
+
+</details>
+
+<a id="LMS150160"></a>
+
+## Part 1 Children’s Amendment Act 2018
+
+<a id="LMS150158"></a>
+
+#### 1 Strategy
+
+A strategy is required by [section 6](#DLM5501640) to be adopted before the first anniversary of the day on which the [Children’s Amendment Act 2018](../2018/58-childrens-amendment-act-2018.md#LMS131561) comes into force.
+
+<a id="LMS150159"></a>
+
+#### 2 Annual report on progress in achieving strategy’s outcomes
+
+(1) The annual report is required by [section 7B](#LMS150090) only for and after the first full financial year after the date of the strategy’s first adoption under [section 6](#DLM5501640).
+
+(2) However, the first annual report under [section 7B](#LMS150090) may (as well as covering that first full financial year) also cover a period—
+
+- (a) on or after the date of the strategy’s first adoption under [section 6](#DLM5501640); and
+- (b) before that full financial year.
+
 <a id="DLM6006325"></a>
 
 ## Schedule 1 Regulated services
@@ -1016,6 +1398,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Children's Amendment Act 2018](../2018/58-childrens-amendment-act-2018.md#LMS131561) (2018 No 58)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
