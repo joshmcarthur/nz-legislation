@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 December 2018
 
 Silvia Cartwright, Governor-General
 
@@ -1642,7 +1642,7 @@ A transaction does not require consent for the purposes of [section 10(1)(a)](..
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 March 2013, by [regulation 4](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000403) of the Overseas Investment (Australia) Amendment Regulations 2013 (SR 2013/4).
+- Heading: revoked, on 30 December 2018, by [regulation 4](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119480) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
 </details>
 
@@ -1650,14 +1650,13 @@ A transaction does not require consent for the purposes of [section 10(1)(a)](..
 
 #### 61 Exemptions in Schedule 5 apply
 
-The exemptions in [Schedule 5](#DLM5051606) apply to certain overseas investment transactions entered into on or after 1 March 2013.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 61: inserted, as regulation 36A, on 1 March 2013, by [regulation 4](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000403) of the Overseas Investment (Australia) Amendment Regulations 2013 (SR 2013/4).
-- Regulation 61 regulation number: replaced, on 22 October 2018, by [regulation 5](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76980) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
+- Regulation 61: revoked, on 30 December 2018, by [regulation 4](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119480) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
 </details>
+
+*\[Revoked\]*
 
 ### Exemption from definition of overseas person
 
@@ -2459,6 +2458,839 @@ In this subpart, **Singaporean investor**—
 
 </details>
 
+<a id="LMS151369"></a>
+
+## Part 5 Alternative monetary thresholds for overseas investments in significant business assets
+
+<details><summary>Amendment history</summary>
+
+- Part 5: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151288"></a>
+
+### Subpart 1 Introduction and definitions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151192"></a>
+
+#### 84 Introduction to Part 5
+
+(1) This Part, which is made under [section 61A](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS152218) of the Act, provides for alternative monetary thresholds under [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets).
+
+(2) The details of the alternative monetary thresholds are in [subparts 2](#LMS151327) and [3](#LMS151368).
+
+(3) [Subpart 2](#LMS151327) relates to the following:
+
+- (a) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership done at Santiago on 8 March 2018 (the **CPTPP Agreement**):
+- (b) the Free Trade Agreement between New Zealand and the Republic of Korea done at Seoul on 23 March 2015 (the **Korea FTA**):
+- (c) the Agreement between New Zealand and the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu on Economic Cooperation done at Wellington on 10 July 2013 (**ANZTEC**):
+- (d) the New Zealand–Hong Kong, China Closer Economic Partnership Agreement done at Hong Kong on 29 March 2010 (the **Hong Kong CEP**):
+- (e) the Free Trade Agreement between the Government of New Zealand and the Government of the People’s Republic of China done at Beijing on 7 April 2008 (the **China FTA**):
+- (f) the Trans-Pacific Strategic Economic Partnership Agreement done at Wellington on 18 July 2005 (the **P4 Agreement**).
+
+(4) [Subpart 3](#LMS151368) relates to the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement done at Wellington on 16 February 2011 (the **Australian CER Investment Protocol**).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151271"></a>
+
+#### 85 Definitions
+
+(1) In this Part, unless the context otherwise requires,—
+
+**ANZTEC** is to be read in accordance with [regulation 84(3)(c)](#LMS151192)
+
+**Australian CER Investment Protocol** is to be read in accordance with [regulation 84(4)](#LMS151192)
+
+**Brunei branch** means a branch of an enterprise if the branch—
+
+- (a) is located in the Brunei territory; and
+- (b) is carrying out business activities in the Brunei territory
+
+**Brunei enterprise** means an enterprise constituted or organised under the law of Brunei Darussalam
+
+**Brunei individual** means a natural person who is a national of Brunei Darussalam under its laws
+
+**Brunei territory** means the territory of Brunei Darussalam as defined by the definition of territory in Annex 2.A of the P4 Agreement
+
+**Chile branch** means a branch of an enterprise if the branch—
+
+- (a) is located in the Chile territory; and
+- (b) is carrying out business activities in the Chile territory
+
+**Chile enterprise** means an enterprise constituted or organised under the law of the Republic of Chile
+
+**Chile individual** means a natural person who is a national of the Republic of Chile as defined under Article 10 of the Constitución Política de la República de Chile
+
+**Chile territory** means the territory of the Republic of Chile as defined by the definition of territory in Annex 2.A of the P4 Agreement
+
+**China branch** means a branch of an enterprise if the branch—
+
+- (a) is located in the China customs territory; and
+- (b) is carrying out business activities in the China customs territory
+
+**China customs territory** means the entire customs territory of the People’s Republic of China
+
+**China enterprise** means an enterprise that is constituted or organised under the law of the People’s Republic of China
+
+**China FTA** is to be read in accordance with [regulation 84(3)(e)](#LMS151192)
+
+**China individual** means a natural person who is a national or permanent resident of the People’s Republic of China under its laws
+
+**CPTPP Agreement** is to be read in accordance with [regulation 84(3)(a)](#LMS151192)
+
+**enterprise** means any of the following, whether acting for profit or not:
+
+- (a) a body corporate:
+- (b) a trust (including a unit trust):
+- (c) a partnership:
+- (d) a sole proprietorship:
+- (e) a joint venture:
+- (f) any other unincorporated body of persons
+
+**Hong Kong area** means the Hong Kong Special Administrative Region of the People’s Republic of China, together with the Shenzhen Bay Port Hong Kong Port Area
+
+**Hong Kong branch** means a branch of an enterprise if the branch—
+
+- (a) is located in the Hong Kong area; and
+- (b) is carrying out business activities in the Hong Kong area
+
+**Hong Kong CEP** is to be read in accordance with [regulation 84(3)(d)](#LMS151192)
+
+**Hong Kong enterprise** means an enterprise that is constituted or organised under the law of the Hong Kong Special Administrative Region of the People’s Republic of China
+
+**Hong Kong individual** means a natural person who is a permanent resident of the Hong Kong Special Administrative Region of the People’s Republic of China under its domestic law
+
+**Korea FTA** is to be read in accordance with [regulation 84(3)(b)](#LMS151192)
+
+**non-NZ enterprise** means an enterprise that is neither constituted nor organised under the law of New Zealand
+
+**non-NZ government investor** means—
+
+- (a) the government, or any part of the government (including regional or local government), of—
+  - (i) a territory other than New Zealand; or
+  - (ii) a part of a territory other than a part of New Zealand; or
+- (b) a relevant government enterprise; or
+- (c) a person who is acting—
+  - (i) as an agent, a trustee, or a representative of a non-NZ government investor; or
+  - (ii) in any way on behalf of a non-NZ government investor; or
+  - (iii) subject to the direction, control, or influence of a non-NZ government investor
+
+**NZ branch** means a branch of an enterprise if the branch is located in New Zealand
+
+**NZ individual** means—
+
+- (a) a New Zealand citizen; or
+- (b) a natural person who is ordinarily resident in New Zealand
+
+**ownership and control test** is to be read in accordance with regulation 86
+
+**P4 Agreement** is to be read in accordance with [regulation 84(3)(f)](#LMS151192)
+
+**relevant government enterprise** is to be read in accordance with [regulation 87](#LMS151287)
+
+**relevant investor**, in relation to a transaction, means—
+
+- (a) an overseas person if, as a result of the transaction and either alone or with any other person, the overseas person—
+  - (i) acquires rights or interests in securities of a person; or
+  - (ii) establishes a business in New Zealand; or
+  - (iii) acquires property (including goodwill and other intangible assets) in New Zealand used in carrying on business in New Zealand (whether by 1 transaction or a series of related or linked transactions); or
+- (b) an associate of an overseas person if, as a result of the transaction and either alone or with any other person, the associate—
+  - (i) acquires rights or interests in securities of a person; or
+  - (ii) establishes a business in New Zealand; or
+  - (iii) acquires property (including goodwill and other intangible assets) in New Zealand used in carrying on business in New Zealand (whether by 1 transaction or a series of related or linked transactions)
+
+**type 1 investor** is to be read in accordance with [regulation 90](#LMS151295)
+
+**type 2 investor** is to be read in accordance with [regulation 92(1)](#LMS151306)
+
+**type 3 investor** is to be read in accordance with [regulation 94(1)](#LMS151319)
+
+**type 4 investor** is to be read in accordance with [regulation 96(1)](#LMS151326)
+
+**type A branch** means a branch of an enterprise if the branch—
+
+- (a) is located in a type A territory; and
+- (b) is carrying out business activities in that type A territory
+
+**type A enterprise** means an enterprise that is constituted or organised under the law of any of the following:
+
+- (a) any of the following parties to the CPTPP Agreement:
+  - (i) Australia:
+  - (ii) Canada:
+  - (iii) Japan:
+  - (iv) Mexico:
+  - (v) Singapore:
+- (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
+- (c) the Republic of Korea
+
+**type A individual** means a natural person who is any of the following:
+
+- (a) a national of any of the following parties to the CPTPP Agreement as defined by the definition of natural person who has the nationality of a Party in Annex 1-A of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
+  - (i) Australia:
+  - (ii) Canada:
+  - (iii) Japan:
+  - (iv) Mexico:
+  - (v) Singapore:
+- (b) a person who is a permanent resident of a party to the CPTPP Agreement listed in paragraph (a):
+- (c) a person who is a citizen or permanent resident under the laws of the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
+- (d) a national of the Republic of Korea as defined by paragraph (a) of the definition of national in Article 1.5 of the Korea FTA
+
+**type A territory** means any of the following:
+
+- (a) the territory for any of the following parties to the CPTPP Agreement as defined by the definition of territory in Annex 1-A of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
+  - (i) Australia:
+  - (ii) Canada:
+  - (iii) Japan:
+  - (iv) Mexico:
+  - (v) Singapore:
+- (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
+- (c) the territory for the Republic of Korea as defined by paragraph (a) of the definition of territory in Article 1.5 of the Korea FTA.
+
+(2) *See* [regulation 98](#LMS151348) for further definitions that apply in [subpart 3](#LMS151368).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 85: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151280"></a>
+
+#### 86 Definition of ownership and control test
+
+(1) For the purposes of this Part, an enterprise meets the **ownership and control test** (subject to subclauses (3) to (5)) if—
+
+- (a) the enterprise is a body corporate (**S**) and a qualifying individual or individuals have, directly or indirectly,—
+  - (i) a beneficial entitlement to, or a beneficial interest in, more than 75% of S’s securities; and
+  - (ii) the power to control the composition of more than 75% of S’s governing body; and
+  - (iii) the right to exercise, or to control the exercise of, more than 75% of the voting power at a meeting of S; or
+- (b) the enterprise is a trust (**T**) that is not a unit trust and—
+  - (i) more than 75% of T’s governing body are qualifying individuals; and
+  - (ii) a qualifying individual or individuals have, directly or indirectly, a beneficial entitlement to, or a beneficial interest in, more than 75% of T’s trust property; and
+  - (iii) more than 75% of the persons having, directly or indirectly, the right to amend, or to control the amendment of, T’s trust deed are qualifying individuals; and
+  - (iv) more than 75% of the persons having, directly or indirectly, the right to control the composition of T’s governing body are qualifying individuals; or
+- (c) the enterprise is a unit trust (**U**) and—
+  - (i) the manager or trustee (or both) is a qualifying individual; and
+  - (ii) a qualifying individual or individuals have, directly or indirectly, a beneficial entitlement to, or a beneficial interest in, more than 75% of U’s trust property; or
+- (d) the enterprise is a partnership, an unincorporated joint venture, or any other unincorporated body of persons (**V**) that is not a trust and—
+  - (i) more than 75% of V’s partners or members are qualifying individuals; and
+  - (ii) a qualifying individual or individuals have, directly or indirectly,—
+    - (A) a beneficial entitlement to, or a beneficial interest in, more than 75% of V’s profits or assets (including on V’s winding up); and
+    - (B) the right to exercise, or to control the exercise of, more than 75% of the voting power at a meeting of V.
+
+(2) In subclause (1), **qualifying individual** means—
+
+- (a) an NZ individual or a type A individual, if this regulation is being applied for the purposes of [regulation 90(a)(ii)(B) or (iii)(B)](#LMS151295); or
+- (b) an NZ individual, a type A individual, a Hong Kong individual, a Brunei individual, or a Chile individual, if this regulation is being applied for the purposes of [regulation 92(1)(a)(ii)(B) or (iii)(B)](#LMS151306); or
+- (c) an NZ individual, a type A individual, a Hong Kong individual, a China individual, a Brunei individual, or a Chile individual, if this regulation is being applied for the purposes of [regulation 94(1)(a)(ii)(B) or (iii)(B)](#LMS151319); or
+- (d) an NZ individual, a type A individual, or a China individual, if this regulation is being applied for the purposes of [regulation 96(1)(a)(ii)(B) or (iii)(B)](#LMS151326); or
+- (e) an NZ individual or an Australian individual (as defined in [regulation 98(1)](#LMS151348)), if this regulation is being applied for the purposes of [regulation 100(a)(ii)(B) or (iii)(B)](#LMS151355).
+
+(3) An enterprise cannot meet the **ownership and control test** in relation to a transaction if, in relation to the transaction, the enterprise—
+
+- (a) is an agent, a trustee, or a representative of an overseas person who is not a qualifying investor; or
+- (b) acts in any way on behalf of an overseas person who is not a qualifying investor; or
+- (c) is subject to the direction, control, or influence of an overseas person who is not a qualifying investor.
+
+(4) In subclause (3), references to an enterprise include, if the enterprise is a trust, the trustees of the trust.
+
+(5) In subclause (3), **qualifying investor** means—
+
+- (a) a type 1 investor, if this regulation is being applied for the purposes of [regulation 90(a)(ii)(B) or (iii)(B)](#LMS151295); or
+- (b) a type 2 investor, if this regulation is being applied for the purposes of [regulation 92(1)(a)(ii)(B) or (iii)(B)](#LMS151306); or
+- (c) a type 3 investor, if this regulation is being applied for the purposes of [regulation 94(1)(a)(ii)(B) or (iii)(B)](#LMS151319); or
+- (d) a type 4 investor, if this regulation is being applied for the purposes of [regulation 96(1)(a)(ii)(B) or (iii)(B)](#LMS151326); or
+- (e) an Australian non-government investor (as defined in [regulation 98(1)](#LMS151348)), if this regulation is being applied for the purposes of [regulation 100(a)(ii)(B) or (iii)(B)](#LMS151355).
+
+(6) *See* the example in [regulation 72(3)](#LMS109805).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151287"></a>
+
+#### 87 Definition of relevant government enterprise
+
+(1) In this Part, **relevant government enterprise** means—
+
+- (a) a body corporate (**W**), if a relevant government investor or investors have, directly or indirectly,—
+  - (i) a beneficial entitlement to, or a beneficial interest in, 25% or more of W’s securities; or
+  - (ii) the power to control the composition of 25% or more of W’s governing body; or
+  - (iii) the right to exercise, or to control the exercise of, 25% or more of the voting power at a meeting of W; or
+- (b) a trust (**X**) that is not a unit trust, if—
+  - (i) 25% or more of X’s governing body are relevant government investors; or
+  - (ii) a relevant government investor or investors have, directly or indirectly, a beneficial entitlement to, or a beneficial interest in, 25% or more of X’s trust property; or
+  - (iii) 25% or more of the persons having, directly or indirectly, the right to amend, or to control the amendment of, X’s trust deed are relevant government investors; or
+  - (iv) 25% or more of the persons having, directly or indirectly, the right to control the composition of X’s governing body are relevant government investors; or
+- (c) a unit trust (**Y**), if—
+  - (i) the manager or trustee (or both) is a relevant government investor; or
+  - (ii) a relevant government investor or investors have, directly or indirectly, a beneficial entitlement to, or a beneficial interest in, 25% or more of Y’s trust property; or
+- (d) a partnership, an unincorporated joint venture, or any other unincorporated body of persons (**Z**), if Z is not a trust and—
+  - (i) 25% or more of Z’s partners or members are relevant government investors; or
+  - (ii) a relevant government investor or investors have, directly or indirectly,—
+    - (A) a beneficial entitlement to, or a beneficial interest in, 25% or more of Z’s profits or assets (including on Z’s winding up); or
+    - (B) the right to exercise, or to control the exercise of, 25% or more of the voting power at a meeting of Z.
+
+(2) In subclause (1), **relevant government investor** means a non-NZ government investor or an associate of a non-NZ government investor, subject to [regulation 98(2)](#LMS151348).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151327"></a>
+
+### Subpart 2 Implementation of CPTPP Agreement, Korea FTA, ANZTEC, Hong Kong CEP, China FTA, and P4 Agreement
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151289"></a>
+
+#### 88 Introduction to subpart 2 and interaction between regulations in Part 5
+
+(1) The purpose of this subpart is to implement obligations in the CPTPP Agreement, the Korea FTA, ANZTEC, the Hong Kong CEP, the China FTA, and the P4 Agreement.
+
+(2) For that purpose, this subpart is to be applied subject to the exclusions contained in the following provisions:
+
+- (a) Article 9.12.6 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) as incorporated into the CPTPP Agreement by Article 1.1 of that agreement:
+- (b) Articles 10.3.3 and 10.15.5 of the Korea FTA:
+- (c) Articles 3.3 and 9.5 of Chapter 12 of ANZTEC:
+- (d) Article 2 of Chapter 13 of the Hong Kong CEP:
+- (e) Articles 105 and 137.5 of the China FTA:
+- (f) Article 12.3 of the P4 Agreement.
+
+(3) This subpart is subject to [regulation 97(2) and (3)](#LMS151328) (which deals with the interaction between this subpart and [subpart 3](#LMS151368)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Type 1 investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151293"></a>
+
+#### 89 Alternative monetary thresholds for overseas investments in significant business assets by type 1 investors
+
+(1) This regulation applies to a transaction if every relevant investor either is a type 1 investor or is not an overseas person.
+
+(2) In applying [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets) to the transaction,—
+
+- (a) an alternative monetary threshold of $200 million applies in subsection (1)(a)(ii), subject to subclause (3); and
+- (b) an alternative monetary threshold of $200 million applies in subsection (1)(b)(ii) and (c).
+
+(3) Subclause (2)(a) does not apply to the acquisition by a type 1 investor (**Z**) of rights or interests in securities of a person (**A**) if—
+
+- (a) an associate of Z has—
+  - (i) a beneficial entitlement to, or a beneficial interest in, any of A’s securities; or
+  - (ii) the power to control (otherwise than indirectly through Z) the composition of A’s governing body to any extent; or
+  - (iii) a right to exercise, or to control the exercise of, any voting power (other than voting power of Z) at a meeting of A; and
+- (b) that associate is an overseas person and is not a type 1 investor.
+
+(4) *See* the examples in [regulation 75](#LMS109823).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151295"></a>
+
+#### 90 Definition of type 1 investor
+
+In this Part, **type 1 investor**—
+
+- (a) means—
+  - (i) a type A individual; or
+  - (ii) a type A enterprise, if the enterprise—
+    - (A) has substantial business activities in a type A territory; or
+    - (B) meets the ownership and control test; or
+  - (iii) a non-NZ enterprise that is acting through a type A branch of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory; or
+    - (B) the enterprise meets the ownership and control test; but
+- (b) does not include—
+  - (i) a non-NZ government investor; or
+  - (ii) an enterprise that is acting through an NZ branch of the enterprise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Type 2 investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151299"></a>
+
+#### 91 Alternative monetary thresholds for overseas investments in significant business assets by type 2 investors
+
+(1) This regulation applies to a transaction if every relevant investor either is a type 2 investor or is not an overseas person.
+
+(2) In applying [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets) to the transaction,—
+
+- (a) an alternative monetary threshold of $200 million applies in subsection (1)(a)(ii), subject to subclause (3); and
+- (b) an alternative monetary threshold of $200 million applies in subsection (1)(b)(ii) and (c).
+
+(3) Subclause (2)(a) does not apply to the acquisition by a type 2 investor (**Z**) of rights or interests in securities of a person (**A**) if—
+
+- (a) an associate of Z has—
+  - (i) a beneficial entitlement to, or a beneficial interest in, any of A’s securities; or
+  - (ii) the power to control (otherwise than indirectly through Z) the composition of A’s governing body to any extent; or
+  - (iii) a right to exercise, or to control the exercise of, any voting power (other than voting power of Z) at a meeting of A; and
+- (b) that associate is an overseas person and is not a type 2 investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 91: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151306"></a>
+
+#### 92 Definition of type 2 investor
+
+(1) In this Part, **type 2 investor**—
+
+- (a) means any of the following who is also a type 2 service supplier:
+  - (i) a type A individual or a Hong Kong individual or a Brunei individual or a Chile individual:
+  - (ii) a type A enterprise or a Hong Kong enterprise or a Brunei enterprise or a Chile enterprise if the enterprise—
+    - (A) has substantial business activities in a type A territory or the Hong Kong area or the Brunei territory or the Chile territory; or
+    - (B) meets the ownership and control test:
+  - (iii) a non-NZ enterprise that is acting through a type A branch or a Hong Kong branch or a Brunei branch or a Chile branch of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory or the Hong Kong area or the Brunei territory or the Chile territory; or
+    - (B) the enterprise meets the ownership and control test; but
+- (b) does not include—
+  - (i) a non-NZ government investor; or
+  - (ii) an enterprise that is acting through an NZ branch of the enterprise.
+
+(2) In subclause (1)(a), **type 2 service supplier** means a person who—
+
+- (a) is supplying, or seeking to supply, a service in New Zealand; and
+- (b) for the purpose of doing that,—
+  - (i) is investing to establish in New Zealand a commercial presence through which the person will supply the service; or
+  - (ii) is investing in a commercial presence that the person has already established in New Zealand and through which the person is supplying, or will supply, the service.
+
+(3) In subclause (2),—
+
+**commercial presence** means any type of business or professional establishment, including through the constitution, acquisition, or maintenance of an enterprise, including a representative office within the Hong Kong area, the Brunei territory, or the Chile territory for the purpose of supplying a service
+
+**supply**, in relation to a service, includes the production, distribution, marketing, sale, and delivery of a service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 92: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Type 3 investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151310"></a>
+
+#### 93 Alternative monetary thresholds for overseas investments in significant business assets by type 3 investors
+
+(1) This regulation applies to a transaction if every relevant investor either is a type 3 investor or is not an overseas person.
+
+(2) In applying [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets) to the transaction,—
+
+- (a) an alternative monetary threshold of $200 million applies in subsection (1)(a)(ii), subject to subclause (3); and
+- (b) an alternative monetary threshold of $200 million applies in subsection (1)(b)(ii) and (c).
+
+(3) Subclause (2)(a) does not apply to the acquisition by a type 3 investor (**Z**) of rights or interests in securities of a person (**A**) if—
+
+- (a) an associate of Z has—
+  - (i) a beneficial entitlement to, or a beneficial interest in, any of A’s securities; or
+  - (ii) the power to control (otherwise than indirectly through Z) the composition of A’s governing body to any extent; or
+  - (iii) a right to exercise, or to control the exercise of, any voting power (other than voting power of Z) at a meeting of A; and
+- (b) that associate is an overseas person and is not a type 3 investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 93: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151319"></a>
+
+#### 94 Definition of type 3 investor
+
+(1) In this Part, **type 3 investor**—
+
+- (a) means any of the following who is also a type 3 service supplier:
+  - (i) a type A individual, a Hong Kong individual, a China individual, a Brunei individual, or a Chile individual:
+  - (ii) a type A enterprise, a Hong Kong enterprise, a China enterprise, a Brunei enterprise, or a Chile enterprise if the enterprise—
+    - (A) has substantial business activities in a type A territory, the Hong Kong area, the China customs territory, the Brunei territory, or the Chile territory; or
+    - (B) meets the ownership and control test:
+  - (iii) a non-NZ enterprise that is acting through a type A branch, a Hong Kong branch, a China branch, a Brunei branch, or a Chile branch of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory, the Hong Kong area, the China customs territory, the Brunei territory, or the Chile territory; or
+    - (B) the enterprise meets the ownership and control test; but
+- (b) does not include—
+  - (i) a non-NZ government investor; or
+  - (ii) an enterprise that is acting through an NZ branch of the enterprise.
+
+(2) In subclause (1)(a), **type 3 service supplier** means a person who—
+
+- (a) is supplying, or seeking to supply, an Annex 9 service in New Zealand; and
+- (b) for the purpose of doing that,—
+  - (i) is investing to establish in New Zealand a commercial presence through which the person will supply the Annex 9 service; or
+  - (ii) is investing in a commercial presence that the person has already established in New Zealand and through which the person is supplying, or will supply, the Annex 9 service.
+
+(3) In subclause (2),—
+
+**Annex 9 service** means a service within a sector set out in the column titled “Sector” in Annex 9 of the China FTA (which relates to trade in services)
+
+**commercial presence** is to be read in accordance with the definition of that term in Article 103 of the China FTA (which relates to trade in services)
+
+**supply**, in relation to a service, is to be read in accordance with the definition of supply of a service in Article 103 of the China FTA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 94: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Type 4 investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151323"></a>
+
+#### 95 Alternative monetary thresholds for overseas investments in significant business assets by type 4 investors
+
+(1) This regulation applies to a transaction if every relevant investor either is a type 4 investor or is not an overseas person.
+
+(2) In applying [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets) to the transaction,—
+
+- (a) an alternative monetary threshold of $200 million applies in subsection (1)(a)(ii), subject to subclause (3); and
+- (b) an alternative monetary threshold of $200 million applies in subsection (1)(b)(ii) and (c).
+
+(3) Subclause (2)(a) does not apply to the acquisition by a type 4 investor (**Z**) of rights or interests in securities of a person (**A**) if—
+
+- (a) an associate of Z has—
+  - (i) a beneficial entitlement to, or a beneficial interest in, any of A’s securities; or
+  - (ii) the power to control (otherwise than indirectly through Z) the composition of A’s governing body to any extent; or
+  - (iii) a right to exercise, or to control the exercise of, any voting power (other than voting power of Z) at a meeting of A; and
+- (b) that associate is an overseas person and is not a type 4 investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 95: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151326"></a>
+
+#### 96 Definition of type 4 investor
+
+(1) In this Part, **type 4 investor**—
+
+- (a) means—
+  - (i) a type A individual or a China individual; or
+  - (ii) a type A enterprise or a China enterprise, if the enterprise—
+    - (A) has substantial business activities in a type A territory or the China customs territory; or
+    - (B) meets the ownership and control test; or
+  - (iii) a non-NZ enterprise that is acting through a type A branch, or a China branch, of the enterprise if—
+    - (A) the branch has substantial business activities in a type A territory or the China customs territory; or
+    - (B) the enterprise meets the ownership and control test; but
+- (b) does not include—
+  - (i) a person who is acting for the purpose of supplying, or seeking to supply, a service in New Zealand; or
+  - (ii) a non-NZ government investor; or
+  - (iii) an enterprise that is acting through an NZ branch of the enterprise.
+
+(2) In subclause (1)(b)(i), **supply**, in relation to a service, is to be read in accordance with the definition of supply of a service in Article 103 of the China FTA (which relates to trade in services).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 96: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151368"></a>
+
+### Subpart 3 Implementation of Australian CER Investment Protocol
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151328"></a>
+
+#### 97 Introduction to subpart 3 and interaction between regulations in Part 5
+
+(1) The purpose of this subpart is to implement obligations in the Australian CER Investment Protocol.
+
+(2) Subclause (3) applies if more than 1 regulation in this Part applies to a transaction.
+
+(3) [Regulation 99](#LMS151353) overrides [subpart 2](#LMS151327) and [regulation 101](#LMS151360) if, or to the extent to which, it gives an alternative monetary threshold for the transaction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 97: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151348"></a>
+
+#### 98 Definitions for subpart 3
+
+(1) In this subpart, unless the context otherwise requires,—
+
+**Australia** does not include its external territories
+
+**Australian branch** means a branch of an enterprise if the branch—
+
+- (a) is located in Australia; and
+- (b) is carrying out business activities in Australia
+
+**Australian enterprise** means an enterprise that is constituted or organised under Australian law
+
+**Australian government investor** is to be read in accordance with [regulation 102(1)](#LMS151363)
+
+**Australian individual** means a natural person who is, under Australian law,—
+
+- (a) an Australian citizen; or
+- (b) a permanent resident of Australia
+
+**Australian non-government investor** is to be read in accordance with [regulation 100](#LMS151355)
+
+**GDP implicit price deflator index value** is to be read in accordance with [regulation 103(1)](#LMS151367)
+
+**March 2012 value** is to be read in accordance with [regulation 103(2)](#LMS151367)
+
+**non-ANZ government investor** means—
+
+- (a) the government, or any part of the government (including regional or local government), of—
+  - (i) a territory other than Australia or New Zealand; or
+  - (ii) a part of a territory other than a part of Australia or New Zealand; or
+- (b) a relevant government enterprise; or
+- (c) a person who is acting—
+  - (i) as an agent, a trustee, or a representative of a non-ANZ government investor; or
+  - (ii) in any way on behalf of a non-ANZ government investor; or
+  - (iii) subject to the direction, control, or influence of a non-ANZ government investor.
+
+(2) In applying [regulation 87(1)](#LMS151287) for the purposes of paragraph (b) of the definition of non-ANZ government investor in subclause (1), **relevant government investor** means a non-ANZ government investor or an associate of a non-ANZ government investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 98: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Australian non-government investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151353"></a>
+
+#### 99 Alternative monetary thresholds for overseas investments in significant business assets by Australian non-government investors
+
+(1) This regulation applies to a transaction if every relevant investor either is an Australian non-government investor or is not an overseas person.
+
+(2) In applying [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets) to the transaction,—
+
+- (a) an alternative monetary threshold of the amount given by subclause (3) applies in subsection (1)(a)(ii), subject to subclause (5); and
+- (b) an alternative monetary threshold of the amount given by subclause (3) applies in subsection (1)(b)(ii) and (c).
+
+(3) The amount to be used under subclause (2)(a) and (b) is determined on the following basis:
+
+- (a) the amount is $477 million for 2013:
+- (b) for each subsequent year starting with 1 January, the amount is the higher of the following:
+  - (i) the amount given by the formula in subclause (4) (rounded to the nearest $1 million):
+  - (ii) the amount for the previous year.
+
+(4) The formula is—
+
+($477 million × GDP implicit price deflator index value) ÷ March 2012 value
+
+(5) Subclause (2)(a) does not apply to the acquisition by an Australian non-government investor (**Z**) of rights or interests in securities of a person (**A**) if—
+
+- (a) an associate of Z has—
+  - (i) a beneficial entitlement to, or a beneficial interest in, any of A’s securities; or
+  - (ii) the power to control (otherwise than indirectly through Z) the composition of A’s governing body to any extent; or
+  - (iii) a right to exercise, or to control the exercise of, any voting power (other than voting power of Z) at a meeting of A; and
+- (b) that associate is an overseas person and is not an Australian non-government investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 99: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151355"></a>
+
+#### 100 Definition of Australian non-government investor
+
+In this subpart, **Australian non-government investor**—
+
+- (a) means—
+  - (i) an Australian individual; or
+  - (ii) an Australian enterprise, if the enterprise—
+    - (A) carries on substantive business operations in Australia; or
+    - (B) meets the ownership and control test; or
+  - (iii) a non-NZ enterprise that is acting through an Australian branch of the enterprise if—
+    - (A) the branch carries on substantive business operations in Australia; or
+    - (B) the enterprise meets the ownership and control test; but
+- (b) does not include—
+  - (i) an Australian government investor; or
+  - (ii) a non-ANZ government investor; or
+  - (iii) an enterprise that is acting through an NZ branch of the enterprise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 100: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Australian government investors
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151360"></a>
+
+#### 101 Alternative monetary thresholds for overseas investments in significant business assets by Australian government investors
+
+(1) This regulation applies to a transaction if every relevant investor is 1 of the following:
+
+- (a) an Australian government investor:
+- (b) an Australian non-government investor:
+- (c) not an overseas person.
+
+(2) In applying [section 13](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act (overseas investments in significant business assets) to the transaction,—
+
+- (a) an alternative monetary threshold of the amount given by subclause (3) applies in subsection (1)(a)(ii), subject to subclause (5); and
+- (b) an alternative monetary threshold of the amount given by subclause (3) applies in subsection (1)(b)(ii) and (c).
+
+(3) The amount to be used under subclause (2)(a) and (b) is determined on the following basis:
+
+- (a) the amount is $100 million for 2013:
+- (b) for each subsequent year starting with 1 January, the amount is the higher of the following:
+  - (i) the amount given by the formula in subclause (4) (rounded to the nearest $1 million):
+  - (ii) the amount for the previous year.
+
+(4) The formula is—
+
+($100 million × GDP implicit price deflator index value) ÷ March 2012 value
+
+(5) Subclause (2)(a) does not apply to the acquisition by an Australian non-government investor or an Australian government investor (**Z**) of rights or interests in securities of a person (**A**) if—
+
+- (a) an associate of Z has—
+  - (i) a beneficial entitlement to, or a beneficial interest in, any of A’s securities; or
+  - (ii) the power to control (otherwise than indirectly through Z) the composition of A’s governing body to any extent; or
+  - (iii) a right to exercise, or to control the exercise of, any voting power (other than voting power of Z) at a meeting of A; and
+- (b) that associate is an overseas person and is neither an Australian non-government investor nor an Australian government investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 101: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151363"></a>
+
+#### 102 Definition of Australian government investor
+
+(1) In this subpart, **Australian government investor**—
+
+- (a) means—
+  - (i) the Australian Government; or
+  - (ii) an Australian enterprise in which the Australian Government has a 25% or more ownership or control interest; or
+  - (iii) a non-NZ enterprise that is acting through an Australian branch of the enterprise, if the Australian Government has a 25% or more ownership or control interest in the enterprise; but
+- (b) does not include—
+  - (i) a non-ANZ government investor; or
+  - (ii) an enterprise that is acting through an NZ branch of the enterprise.
+
+(2) In subclause (1)(a), **Australian Government** includes—
+
+- (a) the Crown in right of Australia; and
+- (b) an Australian State or territory; and
+- (c) Australian regional or local government.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 102: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+### Supplementary provision
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151367"></a>
+
+#### 103 Supplementary provision relating to Australian investments
+
+(1) The **GDP implicit price deflator index value** to be used in the calculations in [regulations 99(4)](#LMS151353) and [101(4)](#LMS151360) is the first value published by Statistics New Zealand in the implicit price deflator table in the quarterly gross domestic product release for the most recent year ended on 31 March.
+
+(2) For the purposes of [regulations 99(4)](#LMS151353) and [101(4)](#LMS151360), **March 2012 value** means the latest version of the GDP implicit price deflator index value for the year ended on 31 March 2012 as published by Statistics New Zealand.
+
+(3) The regulator must, each year,—
+
+- (a) publish the amounts given by [regulations 99(3)](#LMS151353) and [101(3)](#LMS151360) for that year on an Internet site maintained by or on behalf of the regulator; and
+- (b) notify those amounts in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 103: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
 <a id="DLM341953"></a>
 
 ## Part 3 Miscellaneous
@@ -2605,6 +3437,22 @@ In this subpart, **Singaporean investor**—
 #### 4 Existing transactions: benefit to New Zealand test relating to sensitive land that will be used for forestry activities
 
 Despite [clause 3](#LMS110425), these regulations, as amended by the [Overseas Investment Amendment Regulations 2018](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76969), apply to an application that is to be considered under the benefit to New Zealand test applying [section 16A(3)](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS110592) of the Act, or in accordance with section 16A(4) of the Act, under [clause 2](../../../act/public/2005/82-overseas-investment-act-2005.md#LMS111965) of Schedule 1AA of the Act.
+
+<a id="LMS151443"></a>
+
+## Part 4 Provision relating to Overseas Investment (CPTPP) Amendment Regulations 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 30 December 2018, by [regulation 6](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119669) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+<a id="LMS151444"></a>
+
+#### 5 Transitional provision relating to application
+
+The amendments to these regulations made by the [Overseas Investment (CPTPP) Amendment Regulations 2018](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119473) apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of those regulations.
 
 <a id="DLM341958"></a>
 
@@ -2830,7 +3678,7 @@ Infratil Limited
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: inserted, on 1 March 2013, by [regulation 5](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000405) of the Overseas Investment (Australia) Amendment Regulations 2013 (SR 2013/4).
+- Schedule 5: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
 </details>
 
@@ -2838,192 +3686,157 @@ Infratil Limited
 
 #### 1 Overview of schedule
 
-(1) This schedule implements certain obligations in the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement signed at Wellington on 16 February 2011 in respect of certain investments in New Zealand significant business assets by Australian investors.
+<details><summary>Amendment history</summary>
 
-(2) This clause is intended only as a guide to the general scheme and effect of this schedule.
+- Schedule 5 clause 1: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5051608"></a>
 
 #### 2 Interpretation of schedule
 
-In this schedule, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**Australia** does not include its external territories
+- Schedule 5 clause 2: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
-**Australian entity** means an enterprise located in Australia that is constituted or organised under Australian law
+</details>
 
-**Australian Government** includes—
-
-- (a) the Crown in right of Australia; and
-- (b) an Australian State or territory; and
-- (c) Australian regional or local government
-
-**Australian Government investor** has the meaning set out in [clause 8](#DLM5051652)
-
-**Australian individual** means an individual who is, under Australian law,—
-
-- (a) an Australian citizen; or
-- (b) a permanent resident of Australia
-
-**Australian investor** means an Australian non-Government investor or an Australian Government investor
-
-**Australian non-Government investor** has the meaning set out in [clause 5](#DLM5051644)
-
-**branch** means an enterprise located in Australia that is constituted or organised under the law of any country other than Australia
-
-**enterprise** means any of the following, whether acting for profit or not:
-
-- (a) a body corporate:
-- (b) a trust (including a unit trust):
-- (c) a partnership:
-- (d) a sole proprietorship:
-- (e) a joint venture:
-- (f) any other unincorporated body of persons
-
-**foreign Government investor** means 1 or more of the following:
-
-- (a) the Government, or any part of the Government (including regional or local government), of a country, or a part of a country, other than Australia or New Zealand:
-- (b) an enterprise in relation to which an investor referred to in paragraph (a) has a 25% or more ownership or control interest
-
-**GDP implicit price deflator index value** has the meaning set out in [clause 9](#DLM5051655)
-
-**March 2012 value** has the meaning set out in [clause 10](#DLM5051656)
-
-**specified investor** has the meaning set out in [clause 5(2)](#DLM5051644)
-
-**threshold for Australian Government investments** has the meaning set out in [clause 7](#DLM5051649)
-
-**threshold for Australian non-Government investments** has the meaning set out in [clause 4](#DLM5051641).
+*\[Revoked\]*
 
 ### Australian non-Government investments in significant business assets
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
 
 <a id="DLM5051640"></a>
 
 #### 3 Consent not required for certain Australian non-Government investments
 
-(1) An overseas investment in significant business assets by an Australian non-Government investor is exempt from the requirement in [section 10(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358014) of the Act for consent if the following conditions are met:
+<details><summary>Amendment history</summary>
 
-- (a) the transaction would not be an overseas investment in significant business assets under the Act if the references in [section 13(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act to $100 million were references to the threshold for Australian non-Government investments; and
-- (b) as a result of the transaction, no overseas person or associate of an overseas person (either alone or together with its associates) acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, other than an Australian non-Government investor.
+- Schedule 5 clause 3: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
-(2) For the purposes of subclause (1)(b), a person (**P**) does not acquire rights or interests in securities, or establish a business, or acquire property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, only because the Australian non-Government investor (**S**) is a subsidiary of P.
+</details>
 
-(3) However, subclause (2) does not apply if P is an Australian Government investor, or a foreign Government investor, with a 25% or more ownership or control interest in S.
+*\[Revoked\]*
 
 <a id="DLM5051641"></a>
 
 #### 4 Threshold for Australian non-Government investments
 
-(1) The threshold for Australian non-Government investments is—
+<details><summary>Amendment history</summary>
 
-- (a) $477 million until the close of 31 December 2013:
-- (b) in each subsequent year beginning on 1 January, the greater of—
-  - (i) a new threshold calculated in accordance with subclause (2); and
-  - (ii) the previous year's threshold.
+- Schedule 5 clause 4: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
-(2) The new threshold for the purposes of subclause (1)(b)(i) must be calculated using the following formula (and rounded to the nearest $1 million):
+</details>
 
-($477 million × GDP implicit price deflator index value) ÷ March 2012 value
+*\[Revoked\]*
 
 <a id="DLM5051644"></a>
 
 #### 5 Meaning of Australian non-Government investor
 
-(1) In this schedule, **Australian non-Government investor** means an investor that acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, as a result of an overseas investment and that—
+<details><summary>Amendment history</summary>
 
-- (a) is—
-  - (i) an Australian individual; or
-  - (ii) an Australian entity or branch—
-    - (A) that carries on substantive business operations in Australia; or
-    - (B) in relation to which 1 or more specified investors, directly or indirectly, have a more than 75% ownership or control interest; and
-- (b) is not an Australian Government investor or a foreign Government investor.
+- Schedule 5 clause 5: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
-(2) In this clause, **specified investor** means 1 or more of the following:
+</details>
 
-- (a) 1 or more Australian individuals:
-- (b) 1 or more individuals who are New Zealand citizens or who are ordinarily resident in New Zealand.
-
-(3) In this clause, a person (**A**) has a more than 75% ownership or control interest in another person (**B**) if A has—
-
-- (a) a beneficial entitlement to, or a beneficial interest in, more than 75% of B’s securities; or
-- (b) the power to control the composition of more than 75% of the governing body of B; or
-- (c) the right to exercise or control the exercise of more than 75% of the voting power at a meeting of B.
-
-(4) Despite subclause (1), a person (**C**) is not an Australian non-Government investor if C, in relation to the overseas investment,—
-
-- (a) is an agent, trustee, or representative of an overseas person that is not an Australian non-Government investor (**D**); or
-- (b) acts in any way on behalf of D; or
-- (c) is subject to D's direction, control, or influence.
+*\[Revoked\]*
 
 ### Australian Government investments in significant business assets
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
 
 <a id="DLM5051648"></a>
 
 #### 6 Consent not required for certain Australian Government investments
 
-(1) An overseas investment in significant business assets by an Australian Government investor is exempt from the requirement in [section 10(1)(b)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358014) of the Act for consent if the following conditions are met:
+<details><summary>Amendment history</summary>
 
-- (a) the transaction would not be an overseas investment in significant business assets under the Act if the references in [section 13(1)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act to $100 million were references to the threshold for Australian Government investments; and
-- (b) as a result of the transaction, no overseas person or associate of an overseas person (either alone or together with its associates) acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, other than an Australian investor.
+- Schedule 5 clause 6: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
-(2) For the purposes of subclause (1)(b), a person (**P**) does not acquire rights or interests in securities, or establish a business, or acquire property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, only because the Australian Government investor (**S**) is a subsidiary of P.
+</details>
 
-(3) However, subclause (2) does not apply if P is a foreign Government investor with a 25% or more ownership or control interest in S.
+*\[Revoked\]*
 
 <a id="DLM5051649"></a>
 
 #### 7 Threshold for Australian Government investments
 
-(1) The threshold for Australian Government investments is—
+<details><summary>Amendment history</summary>
 
-- (a) $100 million until the close of 31 December 2013:
-- (b) in each subsequent year beginning on 1 January, the greater of—
-  - (i) a new threshold calculated in accordance with subclause (2); and
-  - (ii) the previous year's threshold.
+- Schedule 5 clause 7: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
-(2) The new amount for the purposes of subclause (1)(b)(i) must be calculated using the following formula (and rounded to the nearest $1 million):
+</details>
 
-($100 million × GDP implicit price deflator index value) ÷ March 2012 value
+*\[Revoked\]*
 
 <a id="DLM5051652"></a>
 
 #### 8 Meaning of Australian Government investor
 
-(1) In this schedule, **Australian Government investor** means an investor that acquires rights or interests in securities, or establishes a business, or acquires property, as referred to in [section 13(1)(a) to (c)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358019) of the Act, as a result of an overseas investment and that—
+<details><summary>Amendment history</summary>
 
-- (a) is—
-  - (i) the Australian Government; or
-  - (ii) an Australian entity or branch in relation to which the Australian Government has a 25% or more ownership or control interest; and
-- (b) is not a foreign Government investor.
+- Schedule 5 clause 8: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
 
-(2) Despite subclause (1), a person (**C**) is not an Australian Government investor if C, in relation to the overseas investment,—
+</details>
 
-- (a) is an agent, trustee, or representative of an overseas person that is not an Australian Government investor (**D**); or
-- (b) acts in any way on behalf of D; or
-- (c) is subject to D's direction, control, or influence.
+*\[Revoked\]*
 
 ### Miscellaneous provisions about indexing
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
 
 <a id="DLM5051655"></a>
 
 #### 9 Meaning of GDP implicit price deflator index value
 
-The GDP implicit price deflator index value to be used in the calculations in [clauses 4](#DLM5051641) and [7](#DLM5051649) is the first value published by Statistics New Zealand in the implicit price deflator table in the quarterly gross domestic product release for the most recent year ended on 31 March.
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 9: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5051656"></a>
 
 #### 10 Meaning of March 2012 value
 
-For the purposes of [clauses 4(2)](#DLM5051641) and [7(2)](#DLM5051649), **March 2012 value** means the latest version of the GDP implicit price deflator index value for the year ended on 31 March 2012 as published by Statistics New Zealand.
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 10: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5051658"></a>
 
 #### 11 Publication of thresholds
 
-The regulator must, each year,—
+<details><summary>Amendment history</summary>
 
-- (a) publish the threshold for Australian non-Government investments and the threshold for Australian Government investments for that year on an Internet site maintained by or on behalf of the regulator; and
-- (b) notify those thresholds in the *Gazette*.
+- Schedule 5 clause 11: revoked, on 30 December 2018, by [regulation 7](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119670) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+
+</details>
+
+*\[Revoked\]*
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -3091,7 +3904,7 @@ Pursuant to section 61(1)(d) of the Overseas Investment Act 2005, His Excellency
 
 #### 1 Title
 
-These regulations are the Overseas Investment Amendment Regulations 2008.
+These regulations are the [Overseas Investment Amendment Regulations 2008](../2008/48-overseas-investment-amendment-regulations-2008.md#DLM1181200).
 
 <a id="LMS76360"></a>
 
@@ -3215,6 +4028,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Overseas Investment (CPTPP) Amendment Regulations 2018](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119473) (LI 2018/224)
+
 [Overseas Investment Amendment Regulations (No 2) 2018](../2018/198-overseas-investment-amendment-regulations-no-2-2018.md#LMS100708) (LI 2018/198)
 
 [Overseas Investment Amendment Regulations 2018](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76969) (LI 2018/154)
@@ -3226,8 +4041,6 @@ Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-l
 [Overseas Investment Amendment Regulations (No 2) 2016](../2016/302-overseas-investment-amendment-regulations-no-2-2016.md#DLM7059217) (LI 2016/302)
 
 [Overseas Investment Amendment Regulations 2016](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845748) (LI 2016/101)
-
-[Overseas Investment (Australia) Amendment Regulations 2013](../2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM4219400) (SR 2013/4)
 
 [Overseas Investment Amendment Regulations 2010](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410100) (SR 2010/455)
 
