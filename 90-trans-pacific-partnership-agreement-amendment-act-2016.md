@@ -9,9 +9,9 @@ assent: "2016-11-21"
 
 # Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 October 2018
+**Version as at:** 30 December 2018
 
 **Former title:** Trans-Pacific Partnership Agreement Amendment Act 2016
 
@@ -64,6 +64,7 @@ The Parliament of New Zealand enacts as follows:
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 26 October 2018, by [section 6](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54752) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 2(1): sections 3, 9–27, 29–37, 37A–37G, 40(1), (2), (5), (6), 44(1)–(4), (9), 71, 72, 77, 89, 90(2), 91(2), and Parts 4–6, 8, 10, 11 brought into force, on 30 December 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/227-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-amendment.md#LMS118665) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 Commencement Order 2018 (LI 2018/227).
 
 </details>
 
@@ -3115,6 +3116,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/227-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-amendment.md#LMS118661) (LI 2018/227)
 
 [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41)
 
