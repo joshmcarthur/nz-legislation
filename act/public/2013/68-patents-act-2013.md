@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 30 December 2018
 
 **Assent:** 13 September 2013
 
@@ -366,6 +366,11 @@ Patents Act 1977 s 2(2) (UK)
   - (ii) any person from whom the patentee or nominated person derives title:
   - (iii) any person with the consent of the patentee or nominated person:
   - (iv) any person with the consent of any person from whom the patentee or nominated person derives title.
+- (f) that disclosure occurred during the 1-year period immediately preceding the patent date and the disclosure was made by any of the following persons:
+  - (i) the patentee or nominated person:
+  - (ii) any person from whom the patentee or nominated person derives title:
+  - (iii) any person with the consent of the patentee or nominated person:
+  - (iv) any person with the consent of any person from whom the patentee or nominated person derives title.
 
 (2) For the purposes of this section,—
 
@@ -377,6 +382,12 @@ Patents Act 1977 s 2(2) (UK)
 **specified exhibition** means an exhibition (whether held in New Zealand or elsewhere) that is declared to be an international or industrial exhibition by the Commissioner in a notice that is publicly notified.
 
 1953 No 64 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md); Patents Act 1977 s 2(4), (5) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(f): inserted, on 30 December 2018, by [section 72](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838346) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 <a id="DLM1419217"></a>
 
@@ -5183,6 +5194,28 @@ Arrangement between the Government of Australia and the Government of New Zealan
 
 Arrangement between the Government of Australia and the Government of New Zealand Relating to Trans-Tasman Regulation of Patent Attorneys, 2013 cl 9.12
 
+<a id="LMS151165"></a>
+
+## Part 2 Transitional and savings provisions arising from Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 30 December 2018, by [section 77](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838388) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
+<a id="LMS151168"></a>
+
+#### 4 New 1-year grace period applies only to public disclosures that occur on or after commencement
+
+[Section 9(1)(f)](#DLM1419212) applies only to disclosures that occur on or after the commencement of [section 72](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838346) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 30 December 2018, by [section 77](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838388) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
 <a id="DLM1419679"></a>
 
 ## Schedule Consequential amendments
@@ -5195,13 +5228,13 @@ Arrangement between the Government of Australia and the Government of New Zealan
 
 <a id="DLM1419681"></a>
 
-#### [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) (1969 No 52)
+#### Administration Act 1969 (1969 No 52)
 
 [Section 67(1)](../1969/52-administration-act-1969.md#DLM393067): omit “section 86 of the Patents Act 1953” and substitute “section 167 of the Patents Act 2013”.
 
 <a id="DLM1419682"></a>
 
-#### [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (1986 No 5)
+#### Commerce Act 1986 (1986 No 5)
 
 [Section 45(2)(a)](../1986/5-commerce-act-1986.md#DLM88410): repeal and substitute:
 
@@ -5211,7 +5244,7 @@ Arrangement between the Government of Australia and the Government of New Zealan
 
 <a id="DLM1419683"></a>
 
-#### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+#### Copyright Act 1994 (1994 No 143)
 
 [Section 74(1)](../1994/143-copyright-act-1994.md#DLM346216): repeal and substitute:
 
@@ -5230,7 +5263,7 @@ Arrangement between the Government of Australia and the Government of New Zealan
 
 <a id="DLM1419684"></a>
 
-#### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
+#### Crown Proceedings Act 1950 (1950 No 54)
 
 [Section 7(1)](../1950/54-crown-proceedings-act-1950.md#DLM261925): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
@@ -5240,13 +5273,13 @@ Arrangement between the Government of Australia and the Government of New Zealan
 
 <a id="DLM1419685"></a>
 
-#### [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) (2001 No 51)
+#### Dairy Industry Restructuring Act 2001 (2001 No 51)
 
 [Section 108(5)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109502): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
 <a id="DLM1419686"></a>
 
-#### [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) (1953 No 65)
+#### Designs Act 1953 (1953 No 65)
 
 Definition of **Journal** in [section 2(1)](../1953/65-designs-act-1953.md#DLM281076): repeal and substitute:
 
@@ -5355,13 +5388,13 @@ Definition of **Journal** in [section 2(1)](../1953/65-designs-act-1953.md#DLM28
 
 <a id="DLM1419694"></a>
 
-#### [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) (1988 No 110)
+#### Disputes Tribunals Act 1988 (1988 No 110)
 
 Definition of **intellectual property** in [section 2](../1988/110-disputes-tribunals-act-1988.md#DLM133287): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
 <a id="DLM1419696"></a>
 
-#### [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) (2000 No 24)
+#### Employment Relations Act 2000 (2000 No 24)
 
 [Section 161(1)](../2000/24-employment-relations-act-2000.md#DLM60939): insert after paragraph (q):
 
@@ -5370,13 +5403,13 @@ Definition of **intellectual property** in [section 2](../1988/110-disputes-trib
 
 <a id="DLM1419697"></a>
 
-#### [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357) (1981 No 47)
+#### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
 Paragraph (f) of the definition of **registering authority** in [section 2](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51363): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
 <a id="DLM5516618"></a>
 
-#### [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) (2010 No 110)
+#### Limitation Act 2010 (2010 No 110)
 
 [Section 5(1)](../2010/110-limitation-act-2010.md#DLM2033190): insert after paragraph (b):
 
@@ -5384,7 +5417,7 @@ Paragraph (f) of the definition of **registering authority** in [section 2](../1
 
 <a id="DLM5516619"></a>
 
-#### [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (1953 No 64)
+#### Patents Act 1953 (1953 No 64)
 
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md): insert in its appropriate alphabetical order:
 
@@ -5422,7 +5455,7 @@ New section 2A: insert the following section after section 2:
 
 <a id="DLM1419705"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 Part 1 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit the item relating to the Patents Act and substitute:
 
@@ -5433,13 +5466,13 @@ Part 1 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM1419707"></a>
 
-#### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
+#### Public Works Act 1981 (1981 No 35)
 
 Definition of **intellectual property** in [section 2](../1981/35-public-works-act-1981.md#DLM45433): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
 <a id="DLM5516626"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 Item relating to the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) in Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307): omit the items relating to sections 25(6) and 26(8).
 
@@ -5451,7 +5484,7 @@ Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307): in
 
 <a id="DLM1419712"></a>
 
-#### [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) (2002 No 49)
+#### Trade Marks Act 2002 (2002 No 49)
 
 [Section 56](../2002/49-trade-marks-act-2002.md#DLM164624): repeal and substitute:
 
@@ -5514,7 +5547,7 @@ The heading above [section 199(l)](../2002/49-trade-marks-act-2002.md#DLM165253)
 
 <a id="DLM1419717"></a>
 
-#### [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) (1997 No 60)
+#### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 [Schedule 1](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411384): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
@@ -5524,7 +5557,7 @@ The heading above [section 199(l)](../2002/49-trade-marks-act-2002.md#DLM165253)
 
 <a id="DLM5519700"></a>
 
-#### [Defence Regulations 1990](../../../secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md#DLM136572) (SR 1990/78)
+#### Defence Regulations 1990 (SR 1990/78)
 
 [Regulation 24(1)](../../../secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md#DLM137441): omit “in the New Zealand Patent Office” and substitute “with the Commissioner of Patents”.
 
@@ -5538,7 +5571,7 @@ Schedule 2, clause (b): omit “at the Patent Office” and substitute “with t
 
 <a id="DLM5519701"></a>
 
-#### [Designs Regulations 1954](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md#DLM8146) (SR 1954/224)
+#### Designs Regulations 1954 (SR 1954/224)
 
 [Regulation 4](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md#DLM8176): omit “to the Patent Office” and substitute “under regulation 3”.
 
@@ -5548,13 +5581,13 @@ Schedule 2, clause (b): omit “at the Patent Office” and substitute “with t
 
 <a id="DLM5519702"></a>
 
-#### [Patents, Designs, and Trade Marks Convention Order 2012](../../../secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md#DLM4606221) (SR 2012/189)
+#### Patents, Designs, and Trade Marks Convention Order 2012 (SR 2012/189)
 
 [Clause 3](../../../secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md#DLM4606210): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
 <a id="DLM1419723"></a>
 
-#### [Patents (United States of America) Regulations 1956](../../../secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md#DLM10283) (SR 1956/159)
+#### Patents (United States of America) Regulations 1956 (SR 1956/159)
 
 [Regulation 3](../../../secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md#DLM10289): omit “Patents Act 1953 or the Patents Regulations 1954” and substitute “Patents Act 2013 or regulations made under that Act”.
 
@@ -5564,7 +5597,7 @@ Schedule 2, clause (b): omit “at the Patent Office” and substitute “with t
 
 <a id="DLM1419724"></a>
 
-#### [Trade Marks Regulations 2003](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md#DLM200880) (SR 2003/187)
+#### Trade Marks Regulations 2003 (SR 2003/187)
 
 Definition of **filing date** in [regulation 3](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md#DLM200886): omit “Patent Office” and substitute “Intellectual Property Office of New Zealand”.
 
@@ -5589,6 +5622,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 10](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962233)
+
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 7](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838343) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41))
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
