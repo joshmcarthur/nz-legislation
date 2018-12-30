@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 30 December 2018
 
 Michael Hardie Boys, Governor General
 
@@ -3773,6 +3773,58 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 
 </details>
 
+### Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership parties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [regulation 4](../2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md#LMS118913) of the Customs and Excise (Rules of Origin for CPTPP Goods) Amendment Regulations 2018 (LI 2018/233).
+
+</details>
+
+<a id="LMS151060"></a>
+
+#### 51ZZE Interpretation
+
+In [regulation 51ZZF](#LMS151061), unless the context otherwise requires,—
+
+**CPTPP Agreement** means the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018
+
+**CPTPP party** means a country that is declared by Order in Council under [section 7A(1)(baa)](../../../act/public/1988/155-tariff-act-1988.md#DLM137084) of the Tariff Act 1988 to be a specified CPTPP party for the purposes of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZE: inserted, on 30 December 2018, by [regulation 4](../2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md#LMS118913) of the Customs and Excise (Rules of Origin for CPTPP Goods) Amendment Regulations 2018 (LI 2018/233).
+
+</details>
+
+<a id="LMS151061"></a>
+
+#### 51ZZF Originating goods
+
+(1) Particular goods are treated for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) as being the produce or manufacture of a CPTPP party if the goods meet all applicable requirements set out in the following provisions of the CPTPP Agreement:
+
+- (a) Chapter 3: Rules of Origin and Origin Procedures:
+- (b) Chapter 4: Textile and Apparel Goods:
+- (c) Annex 3-D: Product-Specific Rules of Origin:
+- (d) Appendix 1 to Annex 3-D: Provisions Related to the Product-Specific Rules of Origin for Certain Vehicles and Parts of Vehicles:
+- (e) Annex 4-A: Textiles and Apparel Product-Specific Rules of Origin:
+- (f) Appendix 1 to Annex 4-A: Short Supply List of Products.
+
+(2) In the case of Chilean textiles exported to New Zealand under the CPTPP Agreement,—
+
+- (a) the de minimis exclusion for elastomeric yarns in Article 4.2.4 of the CPTPP Agreement does not apply:
+- (b) the Chapter Notes in Annex 4-A (Chapters 61 to 63) of the CPTPP Agreement regarding sewing thread and narrow elastic bands do not apply:
+- (c) the product-specific rules set out in Annex 4-A (Chapters 50 to 62) of the CPTPP Agreement are replaced by—
+  - (i) the CTH rule for yarns:
+  - (ii) the CTH rule for fabric:
+  - (iii) the CC rule for apparel (cut and sew rule).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZF: inserted, on 30 December 2018, by [regulation 4](../2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md#LMS118913) of the Customs and Excise (Rules of Origin for CPTPP Goods) Amendment Regulations 2018 (LI 2018/233).
+
+</details>
+
 <a id="DLM221240"></a>
 
 ## Part 7 Excise and excise-equivalent duties
@@ -6020,7 +6072,7 @@ Goods classified in the following Tariff subheadings may be considered remanufac
 
 ## Schedule 6 Goods to which regulation 51U applies
 
-[r 5lU](#DLM221230)
+[r 51U](#DLM221230)
 
 <details><summary>Amendment history</summary>
 
@@ -6235,6 +6287,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Rules of Origin for CPTPP Goods) Amendment Regulations 2018](../2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md#LMS118899) (LI 2018/233)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
