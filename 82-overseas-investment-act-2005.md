@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2018-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2018
+**Version as at:** 30 December 2018
 
 **Assent:** 21 June 2005
 
@@ -125,7 +125,7 @@ The purpose of this Act is to acknowledge that it is a privilege for overseas pe
 
 **Commission** means the Overseas Investment Commission
 
-**commitment to reside in New Zealand test** means the test set out in Part 2 of Schedule 2
+**commitment to reside in New Zealand test** means the test set out in [Part 2](#LMS112329) of Schedule 2
 
 **consent** means a consent granted under this Act for an overseas investment transaction
 
@@ -590,13 +590,21 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 
 - (a) the acquisition by an overseas person, or an associate of an overseas person, of rights or interests in securities of a person (**A**) if—
   - (i) as a result of the acquisition, the overseas person or the associate (either alone or together with its associates) has a 25% or more ownership or control interest in A or an increase in an existing 25% or more ownership or control interest in A; and
-  - (ii) the value of the securities or consideration provided, or the value of the assets of A or A and its 25% or more subsidiaries, exceeds $100 million; or
+  - (ii) the value of the securities or consideration provided, or the value of the assets of A or A and its 25% or more subsidiaries, exceeds $100 million or an alternative monetary threshold that applies in accordance with regulations made under [section 61A](#LMS152218); or
 - (b) the establishment by an overseas person, or an associate of an overseas person, of a business in New Zealand (either alone or with any other person) if—
   - (i) the business is carried on for more than 90 days in any year (whether consecutively or in aggregate); and
-  - (ii) the total expenditure expected to be incurred, before commencing the business, in establishing that business exceeds $100 million; or
-- (c) the acquisition by an overseas person, or an associate of an overseas person, of property (including goodwill and other intangible assets) in New Zealand used in carrying on business in New Zealand (whether by 1 transaction or a series of related or linked transactions) if the total value of consideration provided exceeds $100 million.
+  - (ii) the total expenditure expected to be incurred, before commencing the business, in establishing that business exceeds $100 million or an alternative monetary threshold that applies in accordance with regulations made under [section 61A](#LMS152218); or
+- (c) the acquisition by an overseas person, or an associate of an overseas person, of property (including goodwill and other intangible assets) in New Zealand used in carrying on business in New Zealand (whether by 1 transaction or a series of related or linked transactions) if the total value of consideration provided exceeds $100 million or an alternative monetary threshold that applies in accordance with regulations made under [section 61A](#LMS152218).
 
 (2) However, an overseas person that was lawfully carrying on business in New Zealand on 15 January 1996 (which was when the Overseas Investment Regulations 1995 came into force) does not require consent for an overseas investment in significant business assets described in subsection (1)(b) if the investment requires consent only because it comes within that paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(a)(ii): amended, on 30 December 2018, by [section 68](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838339) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 13(1)(b)(ii): amended, on 30 December 2018, by [section 68](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838339) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 13(1)(c): amended, on 30 December 2018, by [section 68](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838339) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 ### Criteria for consent
 
@@ -638,7 +646,7 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 
 - (a) the investor test is met (unless the overseas investment is exempt from this criterion under subsection (3)):
 - (b) if the relevant land is residential (but not otherwise sensitive) land,—
-  - (i) 1 or more of the following tests in [Schedule 2](#DLM358557) are met:
+  - (i) 1 or more of the following tests in [Schedule 2](#LMS112371) are met:
     - (A) the commitment to reside in New Zealand test:
     - (B) the increased housing test:
     - (C) the non-residential use test:
@@ -2156,7 +2164,7 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - (f) prescribing maximum bonds to be charged under [section 25](#DLM358037), a means by which bonds may be calculated or ascertained, or a rate at which bonds may be calculated or ascertained, for the purpose of meeting estimated reasonable costs of Ministers and the regulator in monitoring compliance with a condition or conditions of consent or exemption, and providing for the payment, and repayment if conditions are met, of those bonds:
 - (g) prescribing maximum administrative penalties to be charged by the regulator, a means by which administrative penalties may be calculated or ascertained, or a rate at which administrative penalties may be calculated or ascertained, for the purposes of [sections 52](#DLM358072) and [53](#DLM358073):
 - (h) exempting or providing for exemptions from, or waivers, refunds, or discounting of, fees, charges, amounts, or administrative penalties:
-- (i) implementing obligations that have entered into force for New Zealand before the commencement of [section 46](#DLM358062) of the Overseas Investment Amendment Act 2018 under any international agreements to which New Zealand is a party and that relate to either or both of overseas investments in sensitive land and overseas investments in significant business assets:
+- (i) implementing obligations that have entered into force for New Zealand before the commencement of [section 46](#DLM358062) of the Overseas Investment Amendment Act 2018 under any international agreements to which New Zealand is a party and that relate to overseas investments in sensitive land:
 - (j) specifying types of overseas persons for the purposes of [clauses 4(2)(d)](#LMS112303) and [7](#LMS112324) of Schedule 2 where necessary to implement obligations that have entered into force for New Zealand before the commencement of [section 46](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 under any international agreements to which New Zealand is a party and that relate to overseas investments in sensitive land:
 - (ja) prescribing, for the purposes of [clauses 7](#LMS112324) and [8](#LMS112326) of Schedule 2,—
   - (i) the process for considering whether a person remains committed to residing in New Zealand, including relevant factors (which may be non-exhaustive):
@@ -2179,11 +2187,41 @@ The court must not refuse to make an order under [sections 47 to 51](#DLM358064)
 - Section 61(1)(c): replaced, on 22 October 2018, by [section 46(3)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)(ca): inserted, on 22 October 2018, by [section 46(3)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)(i): replaced, on 22 October 2018, by [section 46(4)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 61(1)(i): amended, on 30 December 2018, by [section 68A](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#LMS113892) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 61(1)(j): replaced, on 22 October 2018, by [section 46(4)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)(ja): inserted, on 22 October 2018, by [section 46(4)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)(jb): inserted, on 22 October 2018, by [section 46(4)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(1)(ka): inserted, on 22 October 2018, by [section 46(5)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 61(2): replaced, on 22 October 2018, by [section 46(6)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+
+</details>
+
+<a id="LMS152218"></a>
+
+#### 61A Regulations regarding alternative monetary thresholds for overseas investments in significant business assets
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations in order to implement obligations in all or any of the following international agreements in respect of certain overseas investments in New Zealand in significant business assets by certain investors:
+
+- (aaa) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018:
+- (a) the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016:
+- (b) the Free Trade Agreement between New Zealand and the Republic of Korea done at Seoul on 23 March 2015:
+- (c) the Agreement between New Zealand and the Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu on Economic Cooperation done at Wellington on 10 July 2013:
+- (d) the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement done at Wellington on 16 February 2011:
+- (e) the New Zealand–Hong Kong, China Closer Economic Partnership Agreement done at Hong Kong on 29 March 2010:
+- (f) the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008:
+- (g) the Trans-Pacific Strategic Economic Partnership Agreement, done at Wellington on 18 July 2005.
+
+(2) Regulations made under subsection (1) may provide for alternative monetary thresholds under [section 13](#DLM358019) that apply, on terms and conditions (if any), to 1 or more classes of transactions, persons, interests, rights, and assets.
+
+(3) The Minister must be satisfied, before making a recommendation under this section, that the regulations do not provide for an alternative monetary threshold that is higher than the amount provided for in the relevant international agreement referred to in subsection (1), but the text of the regulations may otherwise differ from the text of an agreement.
+
+(4) Regulations made under subsection (1) may incorporate by reference any provisions of an international agreement referred to in that subsection.
+
+(5) Regulations made under subsection (1) may be made only to implement obligations in an international agreement that has entered into force for New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 61A: inserted, on 30 December 2018, by [section 69](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838340) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -2607,7 +2645,7 @@ The transaction does not require consent under this Act because the transaction 
 
 (2) Despite [clause 1](#LMS111964),—
 
-- (a) an application for consent for the transaction may be considered under the benefit to New Zealand test applying [section 16A(3)](#LMS110592) or in accordance with section 16A(4), as inserted by the Overseas Investment Amendment Act 2018; and
+- (a) an application for consent for the transaction may be considered under the benefit to New Zealand test applying [section 16A(3)](#LMS110592) or in accordance with section 16A(4), as inserted by the [Overseas Investment Amendment Act 2018](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512901); and
 - (b) the other provisions of this Act, as amended by the [Overseas Investment Amendment Act 2018](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512901), apply accordingly.
 
 (3) [Clause 1(4) and (5)](#LMS111964) applies for the purposes of this clause.
@@ -2744,6 +2782,34 @@ The transaction does not require consent under this Act because the transaction 
 - (c) present the report to the House of Representatives as soon as practicable after it has been prepared.
 
 (2) The review must be started within 2 years after the commencement of this clause.
+
+<a id="LMS152260"></a>
+
+## Part 2 Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 30 December 2018, by [section 70](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838342) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
+<a id="LMS152257"></a>
+
+#### 11 Application
+
+The amendments to the Act made by the [Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838004), and the regulations made under [section 61A](#LMS152218), apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
+
+<a id="LMS152258"></a>
+
+#### 12 No refunds
+
+No person is entitled to a refund of any fee or charge paid to the regulator for a matter under Schedule 2 of the Overseas Investment Regulations 2005 on the ground that regulations made under [section 61A](#LMS152218) mean that the matter is no longer relevant (for example, that a consent that had been applied for is no longer required).
+
+<a id="LMS152259"></a>
+
+#### 13 Validation of exemptions for Australian investors
+
+Nothing in the [Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838004) affects the validity of the [Overseas Investment (Australia) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM4219400), which are also declared to have been lawfully made and to be and always have been valid.
 
 <a id="DLM358552"></a>
 
@@ -3795,6 +3861,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Overseas Investment Amendment Act 2018](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512901) (2018 No 25)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
+
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 6](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838334) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41) and [Overseas Investment Amendment Act 2018](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512901) (2018 No 25))
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
