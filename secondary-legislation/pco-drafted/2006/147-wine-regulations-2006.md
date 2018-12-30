@@ -10,9 +10,9 @@ gazetted: "2006-06-15"
 
 # Wine Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 30 December 2018
 
 Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [sections 119](../../../act/public/2003/114-wine-act-2003.md#DLM223280), [129(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223299), and [130(4)](../../../act/public/2003/114-wine-act-2003.md#DLM223800) of the Wine Act 2003, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 119](../../../act/public/2003/114-wine-act-2003.md#DLM223280), [129(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223299), and [130(4)](../../../act/public/2003/114-wine-act-2003.md#DLM223800) of the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -132,6 +132,20 @@ For the purposes of [section 130](../../../act/public/2003/114-wine-act-2003.md#
 - (c) the area where the grapes are grown (not including country of origin).
 
 (2) The Director-General may, by specification, specify requirements as to the labelling of grape variety, vintage, and area where grapes are grown.
+
+<a id="LMS150956"></a>
+
+#### 8A Labelling of grape ice wine for export
+
+(1) After the expiry of the transitional period, no person may export grape wine that is labelled as Icewine, ice wine, ice-wine, or a similar variation of those terms unless the grape wine is made exclusively from grapes naturally frozen on the vine.
+
+(2) In subclause (1), **transitional period** means the period of 3 years beginning with the date on which [section 106](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838455) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (which inserts this regulation) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 30 December 2018, by [section 106](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838455) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 <a id="DLM385329"></a>
 
@@ -267,11 +281,18 @@ The fees and charges set out in [Schedule 1](#DLM385344) and the levies set out 
 
 #### 18 Offences
 
-(1) Failure to comply with any of [regulations 7(1)](#DLM385327), [8(1)](#DLM385328), [9(1)](#DLM385329), [10(1)](#DLM385331), [11(1), (2), (3), and (4)](#DLM385332), [12(1)](#DLM385333), and [14(1) and (2)](#DLM385335) constitutes an offence for the purposes of [section 103(1)(b)](../../../act/public/2003/114-wine-act-2003.md#DLM223257) of the Act.
+(1) Failure to comply with any of [regulations 7(1)](#DLM385327), [8(1)](#DLM385328), [8A](#LMS150956), [9(1)](#DLM385329), [10(1)](#DLM385331), [11(1), (2), (3), and (4)](#DLM385332), [12(1)](#DLM385333), and [14(1) and (2)](#DLM385335) constitutes an offence for the purposes of [section 103(1)(b)](../../../act/public/2003/114-wine-act-2003.md#DLM223257) of the Act.
 
-(2) Any person who fails to comply with specifications made under or for the purposes of any of [regulations 7](#DLM385327), [8](#DLM385328), [9](#DLM385329), [10](#DLM385331), [11](#DLM385332), and [12](#DLM385333) commits an offence.
+(2) Any person who fails to comply with specifications made under or for the purposes of any of [regulations 7](#DLM385327), [8](#DLM385328), [8A](#LMS150956), [9](#DLM385329), [10](#DLM385331), [11](#DLM385332), and [12](#DLM385333) commits an offence.
 
 (3) An offence under subclause (2) constitutes an offence for the purposes of [section 103(1)(b)](../../../act/public/2003/114-wine-act-2003.md#DLM223257) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1): amended, on 30 December 2018, by [section 107(1)](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838458) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Regulation 18(2): amended, on 30 December 2018, by [section 107(2)](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838458) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 ### Revocations
 
@@ -405,6 +426,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 11](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838452) (as amended by Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41))
 
 [Wine Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) (LI 2015/97)
 
