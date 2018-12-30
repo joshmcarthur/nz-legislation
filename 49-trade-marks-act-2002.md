@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 30 December 2018
 
 **Assent:** 4 December 2002
 
@@ -1813,12 +1813,23 @@ If the licensee commences proceedings under [section 103](#DLM165001),—
 
 #### 106 Types of relief available for infringement of registered trade mark
 
-If an application is made to the court for relief, the relief that the court may grant includes—
+(1) If an application is made to the court for relief, the relief that the court may grant includes—
 
 - (a) an injunction on any terms that the court thinks fit:
 - (b) either damages or an account of profits.
 
+(2) If an application is made to the court for relief, the court may grant such additional damages as the justice of the case requires, having regard to all the circumstances and, in particular, to—
+
+- (a) the flagrancy of the infringement; and
+- (b) any benefit accruing to the defendant by reason of the infringement.
+
 Trade Marks Act 1998 s 31(2) (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): inserted, on 30 December 2018, by [section 93](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838428) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 <a id="DLM165007"></a>
 
@@ -1842,7 +1853,18 @@ In claiming damages for infringement of a collective trade mark, the collective 
 - (a) to erase, remove, or obliterate the offending sign from the infringing goods, infringing material, or infringing object; or
 - (b) if it is not reasonably practicable to erase, remove, or obliterate, the offending sign, to destroy the infringing goods, infringing material, or infringing object.
 
+(3) Despite subsections (1) and (2), if any infringing goods are counterfeit goods (as defined in [section 135](#DLM165046)), the court must, unless the court is satisfied that there are exceptional circumstances, make an order that requires the person who has infringed to—
+
+- (a) destroy the goods; or
+- (b) deliver the goods to any person the court may direct (being a person who will destroy the goods).
+
 Trade Marks Act 1998 s 32 (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Section 108(3): inserted, on 30 December 2018, by [section 94](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838429) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 ### Orders for delivery up in civil proceedings
 
@@ -3010,23 +3032,92 @@ In this subpart and [section 204](#DLM165260), unless the context otherwise requ
 
 **control of the Customs** is to be read in accordance with the definition of subject to the control of Customs in [section 6](../2018/4-customs-and-excise-act-2018.md#DLM7039191) of the Customs and Excise Act 2018
 
+**counterfeit goods** means, in relation to a registered trade mark, infringing goods that bear a sign—
+
+- (a) that is identical with the registered trade mark and that is used in relation to any goods in respect of which the trade mark is registered; or
+- (b) that is similar to the registered trade mark and that is used in relation to any goods in respect of which the trade mark is registered, if use of the sign would be likely to deceive
+
 **Customs** means the New Zealand Customs Service
 
 **Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
+**exporter** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+
+**importer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **infringing sign** means a sign that is—
 
 - (a) identical with a trade mark in respect of which a notice has been given under [section 137](#DLM165059) and is used on or in physical relation to goods that are identical with goods in respect of which the trade mark is registered; or
 - (b) identical with such a trade mark and is used on or in physical relation to goods that are similar to goods in respect of which the trade mark is registered, if that use would be likely to deceive or confuse; or
-- (c) similar to such a trade mark and is used on or in physical relation to goods that are identical with or similar to goods in respect of which the trade mark is registered, if such use would be likely to deceive or confuse.
+- (c) similar to such a trade mark and is used on or in physical relation to goods that are identical with or similar to goods in respect of which the trade mark is registered, if such use would be likely to deceive or confuse
+
+**specified goods** means goods imported, or to be exported, other than for private and domestic use.
 
 <details><summary>Amendment history</summary>
 
 - Section 135 **accepted notice**: inserted, on 16 September 2011, by [section 19](../2011/71-trade-marks-amendment-act-2011.md#DLM2290099) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 135 **chief executive**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 135 **control of the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 135 **counterfeit goods**: inserted, on 30 December 2018, by [section 95](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838430) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 135 **Customs**: inserted, on 16 September 2011, by [section 19](../2011/71-trade-marks-amendment-act-2011.md#DLM2290099) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 135 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 135 **exporter**: inserted, on 30 December 2018, by [section 95](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838430) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 135 **importer**: inserted, on 30 December 2018, by [section 95](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838430) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 135 **specified goods**: inserted, on 30 December 2018, by [section 95](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838430) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
+### Detention of goods suspected of bearing infringing sign
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 December 2018, by [section 96](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838439) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
+<a id="LMS151144"></a>
+
+#### 135A Detention of goods suspected of bearing infringing sign
+
+(1) Any goods in the control of the Customs may be detained in the custody of the chief executive or a Customs officer if a Customs officer has reasonable cause to suspect that the goods are goods on or in physical relation to which an infringing sign is used.
+
+(2) The chief executive must, as soon as is reasonably practicable after the goods are detained, take reasonable steps to notify the detention to—
+
+- (a) the owner of the trade mark (to enable that person to consider whether to give a notice under [section 137](#DLM165059)); and
+- (b) the importer or exporter from whom the goods have been detained, if that person is identified but was not present when the detention took place.
+
+(3) The detention of any goods under subsection (1) is not rendered illegal by a failure to serve notice under subsection (2)(a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 135A: inserted, on 30 December 2018, by [section 96](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838439) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
+<a id="LMS151149"></a>
+
+#### 135B Release of goods
+
+(1) The goods are no longer detained under [section 135A(1)](#LMS151144) if—
+
+- (a) no notice under [section 137](#DLM165059) is given in respect of the goods within 3 working days after the date on which notice was given under [section 135A(2)(a)](#LMS151144); or
+- (b) a notice under [section 137](#DLM165059) is given in respect of the goods within 3 working days after the date on which notice was given under [section 135A(2)(a)](#LMS151144) and—
+  - (i) the notice given under [section 137](#DLM165059) is subsequently accepted under [section 139](#DLM165061) and the goods are subsequently detained under [section 149](#DLM165074); or
+  - (ii) the notice given under [section 137](#DLM165059) is subsequently declined under [section 139](#DLM165061); or
+- (c) the chief executive considers that it is not reasonably practicable for notice to be given under [section 135A(2)(a)](#LMS151144); or
+- (d) the chief executive considers that there is no longer a reason to detain the goods.
+
+(2) The chief executive must release any goods no longer detained under [section 135A(1)](#LMS151144) to the person entitled to them.
+
+(3) However, the chief executive may release goods under subsection (2) only if the goods are not detained under [section 149](#DLM165074) and if—
+
+- (a) every legal requirement as to the importation or exportation of the goods is satisfied; and
+- (b) every requirement made under any regulations that require the deposit of a security is satisfied; and
+- (c) the release of the goods is not contrary to law.
+
+<details><summary>Amendment history</summary>
+
+- Section 135B: inserted, on 30 December 2018, by [section 96](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838439) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -3189,9 +3280,15 @@ The chief executive may reinstate an accepted notice suspended under [section 13
 
 #### 142 Application of sections 143 to 146
 
-Nothing in [sections 143 to 146](#DLM165066) applies to goods that have been imported for private and domestic use.
+[Sections 143 to 146](#DLM165066) apply only to specified goods.
 
 1953 No 66 s 54C(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 142: replaced, on 30 December 2018, by [section 97](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838443) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 <a id="DLM165066"></a>
 
@@ -3200,9 +3297,15 @@ Nothing in [sections 143 to 146](#DLM165066) applies to goods that have been imp
 The chief executive may conduct an investigation in order to establish whether or not the goods appear to be goods to which the notice relates if—
 
 - (a) a notice that has been accepted under [section 139](#DLM165061) is in force; and
-- (b) the chief executive considers that any imported goods that are in the control of Customs may be goods to which the notice relates.
+- (b) the chief executive considers that any goods that are in the control of Customs may be goods to which the notice relates.
 
 1953 No 66 s 54C(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 143(b): amended, on 30 December 2018, by [section 98](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838445) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 <a id="DLM165067"></a>
 
@@ -3259,13 +3362,13 @@ The detention of any goods under [section 149](#DLM165074) is not rendered illeg
 
 #### 149 Detention of goods bearing infringing sign
 
-(1) If the chief executive considers that any imported goods that are in the control of the Customs may be goods to which a notice accepted under [section 139](#DLM165061) relates, those goods must be detained in the custody of the chief executive or any Customs officer until—
+(1) If the chief executive considers that any goods that are in the control of the Customs may be goods to which a notice accepted under [section 139](#DLM165061) relates, those goods must be detained in the custody of the chief executive or any Customs officer until—
 
 - (a) the chief executive is served with an order made in proceedings under [section 152](#DLM165078) that the notice be discharged; or
 - (b) the chief executive is served with an order made in proceedings under [section 152](#DLM165078) that the goods be released; or
-- (c) any proceedings under [section 153](#DLM165079) in respect of those goods (including any appeal) are determined by a decision that the goods are not goods on or in physical relation to which an infringing sign is used that have been imported other than for private and domestic use; or
+- (c) any proceedings under [section 153](#DLM165079) in respect of those goods (including any appeal) are determined by a decision that the goods are not specified goods on or in physical relation to which an infringing sign is used; or
 - (d) any proceedings under [section 153](#DLM165079) in respect of those goods, including any appeal, are abandoned; or
-- (e) 10 working days have elapsed since notice was served under [section 147](#DLM165071) and the chief executive has not been served with notice of proceedings brought under [section 153](#DLM165079) by a person other than the importer or consignee.
+- (e) 10 working days have elapsed since notice was served under [section 147](#DLM165071) and the chief executive has not been served with notice of proceedings brought under [section 153](#DLM165079) by a person other than the importer or exporter.
 
 (2) Subject to [section 150](#DLM165075), on the occurrence of any of the matters specified in subsection (1)(a) to (e), the goods must be released to the person entitled to them.
 
@@ -3273,27 +3376,47 @@ The detention of any goods under [section 149](#DLM165074) is not rendered illeg
 
 1953 No 66 s 54F(1), (2)
 
+<details><summary>Amendment history</summary>
+
+- Section 149(1): amended, on 30 December 2018, by [section 99(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838446) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 149(1)(c): replaced, on 30 December 2018, by [section 99(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838446) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 149(1)(e): amended, on 30 December 2018, by [section 99(3)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838446) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
 <a id="DLM165075"></a>
 
 #### 150 When detained goods may be released
 
 The chief executive or any Customs officer must release any goods under [section 149](#DLM165074) if—
 
-- (a) every legal requirement as to importation of the goods is satisfied; and
+- (a) every legal requirement as to importation or exportation of the goods is satisfied; and
 - (b) every requirement made under any regulations that require the deposit of a security to be satisfied; and
 - (c) the release of the goods is not contrary to law.
 
 1953 No 66 s 54F(3)
 
+<details><summary>Amendment history</summary>
+
+- Section 150(a): amended, on 30 December 2018, by [section 100](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838447) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
 <a id="DLM165076"></a>
 
 #### 151 Forfeiture of goods by consent
 
-(1) If goods have been detained in the custody of the chief executive or a Customs officer, the importer or consignee of the goods may, by notice in writing to the chief executive, consent to the goods being forfeited to the Crown.
+(1) If goods have been detained in the custody of the chief executive or a Customs officer, the importer or exporter of the goods may, by notice in writing to the chief executive, consent to the goods being forfeited to the Crown.
 
 (2) On the giving of a notice under subsection (1), the goods are forfeited to the Crown.
 
 1953 No 66 s 54H
+
+<details><summary>Amendment history</summary>
+
+- Section 151(1): amended, on 30 December 2018, by [section 101](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838448) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 ### Proceedings relating to goods bearing infringing sign
 
@@ -3312,7 +3435,7 @@ The court may, on an application by any person, make an order that—
 
 #### 153 Proceedings to determine whether goods bear infringing sign
 
-(1) The court may, on an application by any person, make a decision whether or not goods to which a determination under [section 146](#DLM165070) relates are goods on, or in physical relation to, which an infringing sign is used that have been imported other than for private and domestic use.
+(1) The court may, on an application by any person, decide whether goods to which a determination under [section 146](#DLM165070) relates are specified goods on or in physical relation to which an infringing sign is used.
 
 (2) Notice of proceedings under subsection (1) must be served on the chief executive.
 
@@ -3330,11 +3453,17 @@ The court may, on an application by any person, make an order that—
 
 1953 No 66 s 54G(3)–(6)
 
+<details><summary>Amendment history</summary>
+
+- Section 153(1): replaced, on 30 December 2018, by [section 102](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838449) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
+
 <a id="DLM165080"></a>
 
 #### 154 Powers of court
 
-(1) If, in proceedings under [section 153](#DLM165079), the court decides that any goods that are the subject of a determination made under [section 146](#DLM165070) are goods on or in physical relation to which an infringing sign is used, that have been imported other than for private and domestic use, the court must make an order that the goods be—
+(1) If, in proceedings under [section 153](#DLM165079), the court decides that any goods that are the subject of a determination made under [section 146](#DLM165070) are specified goods on or in physical relation to which an infringing sign is used, the court must make an order that the goods be—
 
 - (a) forfeited to the Crown; or
 - (b) destroyed; or
@@ -3350,9 +3479,22 @@ The court may, on an application by any person, make an order that—
 - (a) direct that the goods be sold or otherwise dealt with, and the proceeds divided; and
 - (b) make any other order it thinks fit.
 
-(4) If, in proceedings under [section 153](#DLM165079), the court decides that goods to which a determination under [section 146](#DLM165070) relates are not goods on or in physical relation to which an infringing sign is used, that have been imported other than for private and domestic use, the court may make an order that a person who is a party to the proceedings pay compensation in such amount as the court thinks fit to the importer, consignee, or the owner of goods.
+(3A) Despite subsections (1) to (3), if the goods are counterfeit goods, the court must, unless the court is satisfied that there are exceptional circumstances, make an order that the goods be—
+
+- (a) destroyed; or
+- (b) delivered to any person the court may direct (being a person who will destroy the goods).
+
+(4) If, in proceedings under [section 153](#DLM165079), the court decides that goods to which a determination under [section 146](#DLM165070) relates are specified goods but that no infringing sign is used on or in physical relation to the goods, the court may make an order that a person who is a party to the proceedings pay compensation in such amount as the court thinks fit to the importer, exporter, or owner of the goods.
 
 1953 No 66 s 54I
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1): amended, on 30 December 2018, by [section 103(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838450) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 154(3A): inserted, on 30 December 2018, by [section 103(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838450) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 154(4): replaced, on 30 December 2018, by [section 103(3)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838450) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 ### Inspection of goods that bear infringing sign
 
@@ -3669,9 +3811,15 @@ A Customs officer to whom any document is produced for inspection under an order
 
 #### 157 Protection of persons acting under authority of Act
 
-(1) The Crown, the chief executive, or any Customs officer is not under any criminal or civil liability in respect of anything done or omitted to be done for the purposes of any of [sections 146 to 156](#DLM165070) or any regulations made for the purposes of those sections.
+(1) The Crown, the chief executive, or any Customs officer is not under any criminal or civil liability in respect of anything done or omitted to be done for the purposes of any of [sections 135A](#LMS151144), [135B](#LMS151149), and [146 to 156](#DLM165070) or any regulations made for the purposes of those sections.
 
 (2) Subsection (1) does not apply if the Crown, the chief executive, or the Customs officer has acted in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 157(1): amended, on 30 December 2018, by [section 104](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838451) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+
+</details>
 
 <a id="DLM165086"></a>
 
@@ -4701,6 +4849,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 11](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962237)
+
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 10](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838425)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
