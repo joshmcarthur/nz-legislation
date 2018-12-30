@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 30 December 2018
 
 **Assent:** 29 November 1988
 
@@ -46,6 +46,8 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 **ASEAN** means the Association of South East Asian Nations
 
 **chief executive**, in any provision, means the chief executive of the department responsible for the administration of that provision
+
+**CPTPP** means the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018
 
 **Customs** or **the Customs** has the meaning given to Customs by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
@@ -87,7 +89,11 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **specified AANZFTA party** means a country that is for the time being declared by Order in Council under [section 7A(1)(a)](#DLM137084) to be a specified AANZFTA party for the purposes of this Act
 
+**specified CPTPP party** means a country that is for the time being declared by Order in Council under [section 7A(1)(baa)](#DLM137084) to be a specified CPTPP party for the purposes of this Act
+
 **specified TPA party** means a country that is for the time being declared by Order in Council under [section 7A(1)(b)](#DLM137084) to be a specified TPA party for the purposes of this Act
+
+**specified TPP party** means a country that is for the time being declared by Order in Council under [section 7A(1)(ba)](#DLM137084) to be a specified TPP party for the purposes of this Act
 
 **Standard Tariff** means Standard Tariff comprised in Part 1 of the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -106,6 +112,8 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **TPA** means the Trans-Pacific Strategic Economic Partnership Agreement that was opened for signature by Brunei Darussalam, Chile, New Zealand, and Singapore on 15 June 2005
 
+**TPP** means the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016
+
 **Working Tariff Document** means the document maintained under that name by the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the Chief Executive of the New Zealand Customs Service.
 
 (2) *\[Repealed\]*
@@ -118,6 +126,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **chief executive**: replaced, on 26 March 2015, by [section 4(1)](../2015/36-tariff-amendment-act-2015.md#DLM6404920) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) **Collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Comptroller**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **CPTPP**: inserted, on 30 December 2018, by [section 79](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838396) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) **Customs** or **the Customs**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Customs** or **the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **Customs value** or **value**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -136,11 +145,14 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **Secretary**: repealed, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) **South Pacific Regional Trade and Economic Co-operation Agreement**: inserted, on 23 February 1995, by section 2 of the Tariff Amendment Act 1994 (1994 No 163).
 - Section 2(1) **specified AANZFTA party**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) **specified CPTPP party**: inserted, on 30 December 2018, by [section 79](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838396) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) **specified TPA party**: inserted, on 1 May 2006, by [section 5](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370785) of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) **specified TPA party**: amended, on 1 January 2010, by [section 5(3)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 2(1) **specified TPP party**: inserted, on 30 December 2018, by [section 79](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838396) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) **Standard Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) **Tariff**: substituted, on 1 January 2010, by [section 6(1)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) **TPA**: added, on 1 May 2006, by [section 5](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370785) of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+- Section 2(1) **TPP**: inserted, on 30 December 2018, by [section 79](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838396) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) **Working Tariff Document**: added, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(2): repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
@@ -162,7 +174,7 @@ This Act binds the Crown.
 
 #### 3 The Tariff
 
-(1) Duties must be levied, collected, and paid in accordance with the Tariff, or with a transitional safeguard measure or a provisional transitional safeguard measure, as the case may require, on goods to which this subsection applies.
+(1) Duties must be levied, collected, and paid in accordance with the Tariff, or with a transitional safeguard measure, an emergency action measure, or a provisional transitional safeguard measure, as the case may require, on goods to which this subsection applies.
 
 (2) Subsection (1) applies to goods that, after the commencement on 1 December 1988 of this Act, are—
 
@@ -172,9 +184,13 @@ This Act binds the Crown.
 
 (3) Subsection (1) is subject to the provisions of this Act.
 
+(4) In this section, **transitional safeguard measure**, **emergency action measure**, and **provisional transitional safeguard measure** have the same meanings as in [section 15A](#DLM137500).
+
 <details><summary>Amendment history</summary>
 
 - Section 3: substituted, on 1 January 2010, by [section 9(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 3(1): amended, on 30 December 2018, by [section 80(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838401) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 3(4): inserted, on 30 December 2018, by [section 80(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838401) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -269,6 +285,8 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 - (b) declare a country to be a specified TPA party for the purposes of this Act if the country—
   - (i) is a party to the TPA; or
   - (ii) is provisionally applying the terms of the TPA:
+- (baa) declare a country that is a party to the CPTPP to be a specified CPTPP party for the purposes of this Act:
+- (ba) declare a country that is a party to the TPP to be a specified TPP party for the purposes of this Act:
 - (c) declare a country to be, or not to be, a least developed country for the purposes of this Act:
 - (d) declare a country to be, or not to be, a less developed country for the purposes of this Act.
 
@@ -277,7 +295,7 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 - (a) declare that, in relation to any specified Tariff items, any rate of duty or exemption from duty otherwise applicable to that country is not to apply to that country:
 - (b) modify, in whole or in part, the Tariff rates of duty applicable to goods from that country.
 
-(3) No modification under subsection (2)(b) relating to a specified TPA party or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
+(3) No modification under subsection (2)(b) relating to a specified TPA party, a specified CPTPP party, a specified TPP party, or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
 
 - (a) necessary or advisable in the public interest; and
 - (b) consistent with New Zealand's international obligations.
@@ -287,6 +305,9 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 <details><summary>Amendment history</summary>
 
 - Section 7A: substituted, on 1 January 2010, by [section 6](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176053) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 7A(1)(baa): inserted, on 30 December 2018, by [section 81(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838405) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 7A(1)(ba): inserted, on 30 December 2018, by [section 81(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838405) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 7A(3): amended, on 30 December 2018, by [section 81(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838405) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -716,13 +737,19 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 **directly competitive goods**, in relation to any goods, means goods that, as a matter of fact and commercial common sense, are substitutable for imported goods
 
+**emergency action investigation** means an emergency action investigation started under [section 15B(1A)](#DLM137516)
+
+**emergency action measure** means an emergency action measure applied under [section 15F](#DLM137524)
+
 **free trade agreement** means—
 
 - (a) the Thai FTA; or
 - (b) the China FTA; or
 - (c) the AANZFTA and AANZFTA side instruments that relate to safeguards; or
 - (d) the Malaysia FTA; or
-- (e) the Republic of Korea FTA
+- (e) the Republic of Korea FTA; or
+- (f) the CPTPP; or
+- (g) the TPP
 
 **industry**, in relation to any goods, means—
 
@@ -744,44 +771,60 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 **Thai FTA** means the New Zealand–Thailand Closer Economic Partnership Agreement done at Bangkok on 19 April 2005
 
+**transitional safeguard investigation** means a transitional safeguard investigation started under [section 15B(1)](#DLM137516)
+
 **transitional safeguard measure** means a transitional safeguard measure applied under [section 15F](#DLM137524).
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15A **China FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15A **emergency action investigation**: inserted, on 30 December 2018, by [section 82(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A **emergency action measure**: inserted, on 30 December 2018, by [section 82(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A **free trade agreement**: substituted, on 1 October 2008, by [section 7(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15A **free trade agreement** paragraph (b): amended, on 1 January 2010, by [section 8](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176075) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A **free trade agreement** paragraph (c): added, on 1 January 2010, by [section 8](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176075) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A **free trade agreement** paragraph (c): amended, on 1 August 2010, by [section 4(1)](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728920) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A **free trade agreement** paragraph (d): replaced, on 20 December 2015, by [section 4(1)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
-- Section 15A **free trade agreement** paragraph (e): inserted, on 20 December 2015, by [section 4(1)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
+- Section 15A **free trade agreement** paragraph (e): replaced, on 30 December 2018, by [section 82(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A **free trade agreement** paragraph (f): inserted, on 30 December 2018, by [section 82(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15A **free trade agreement** paragraph (g): inserted, on 30 December 2018, by [section 82(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15A **Malaysia FTA**: inserted, on 1 August 2010, by [section 4(2)](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728920) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15A **Republic of Korea FTA**: inserted, on 20 December 2015, by [section 4(2)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A **Thai FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15A **transitional safeguard investigation**: inserted, on 30 December 2018, by [section 82(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838406) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
 <a id="DLM137516"></a>
 
-#### 15B Chief executive may undertake transitional safeguard investigation
+#### 15B Chief executive may undertake transitional safeguard or emergency action investigation
 
 (1) The chief executive may undertake a transitional safeguard investigation to ascertain whether goods that have been subject to tariff reduction or removal after the entry into force of a free trade agreement—
 
 - (a) are being imported in increased quantities (in absolute terms or relative to domestic production); and
 - (b) are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good.
 
-(2) The chief executive may undertake a transitional safeguard investigation—
+(1A) The chief executive may undertake an emergency action investigation to ascertain whether textile or apparel goods that have been subject to tariff reduction or removal after the entry into force of the CPTPP or the TPP—
+
+- (a) are being imported in increased quantities (in absolute terms or relative to the domestic market); and
+- (b) are causing, or threatening to cause, serious damage to an industry producing a like or directly competitive good.
+
+(2) The chief executive may undertake a transitional safeguard investigation or an emergency action investigation—
 
 - (a) either—
   - (i) after receiving a written request by or on behalf of an industry concerned, if the chief executive is satisfied that the request contains evidence to justify the investigation; or
   - (ii) on his or her own initiative; and
-- (b) only if the relevant free trade agreement provides for the application of a transitional safeguard measure.
+- (b) only if the relevant free trade agreement provides for the application of a transitional safeguard measure or an emergency action measure.
 
 <details><summary>Amendment history</summary>
 
 - Section 15B: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15B heading: amended, on 30 December 2018, by [section 83(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838414) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15B(1): amended, on 1 October 2008, by [section 8(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314234) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15B(1A): inserted, on 30 December 2018, by [section 83(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838414) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15B(2): amended, on 30 December 2018, by [section 83(3)(a)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838414) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15B(2)(b): amended, on 30 December 2018, by [section 83(3)(b)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838414) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15B(2)(b): amended, on 1 October 2008, by [section 8(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314234) of the Tariff Amendment Act 2008 (2008 No 49).
 
 </details>
@@ -790,11 +833,11 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 #### 15C Investigative procedures
 
-(1) Before any transitional safeguard investigation, the chief executive must specify administrative procedures for the conduct of transitional safeguard investigations that—
+(1) Before any transitional safeguard investigation or emergency action investigation, the chief executive must specify administrative procedures for the conduct of the investigation that—
 
 - (a) are consistent with New Zealand's international obligations; and
 - (b) include the following matters:
-  - (i) the provision of public notice of the investigation; and
+  - (i) the provision of public notice of the investigation, which must, in the case of an emergency action investigation, include the criteria for a finding of serious damage or a threat of serious damage; and
   - (ii) an opportunity for interested parties to respond to submissions of other parties; and
   - (iii) the treatment of confidential material provided by interested parties.
 
@@ -807,6 +850,9 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 <details><summary>Amendment history</summary>
 
 - Section 15C: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15C(1): amended, on 30 December 2018, by [section 84(1)(a)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838415) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15C(1): amended, on 30 December 2018, by [section 84(1)(b)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838415) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15C(1)(b)(i): amended, on 30 December 2018, by [section 84(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838415) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -814,16 +860,27 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 #### 15D Matters to be taken into account by chief executive
 
-When the chief executive is investigating, for the purposes of [section 15B](#DLM137516), whether the importation of goods subject to tariff reduction or removal is causing or threatens to cause serious injury to an industry, he or she must evaluate the following matters:
+(1) When the chief executive is investigating, for the purposes of [section 15B(1)](#DLM137516), whether the importation of goods subject to tariff reduction or removal is causing or threatens to cause serious injury to an industry, he or she must evaluate the following matters:
 
 - (a) the rate and amount of the increase in the volume of imports of the goods, in absolute terms and relative to domestic production; and
 - (b) the economic impact of the increased importation of the goods on the industry, including actual decline in output, sales, market share, profits, productivity, employment, and utilisation of production capacity; and
 - (c) factors other than the imports that have injured, or are injuring, the industry; and
 - (d) any other factors considered relevant to New Zealand's international obligations.
 
+(2) When the chief executive is investigating, for the purposes of [section 15B(1A)](#DLM137516), whether the importation of textile or apparel goods subject to tariff reduction or removal is causing or threatens to cause serious damage to an industry, he or she—
+
+- (a) must evaluate the following matters:
+  - (i) the rate and amount of the increase in the volume of imports of the goods, in absolute terms or relative to the domestic market; and
+  - (ii) the economic impact of the increased importation of the goods on the industry, including changes in output, market share, profits, productivity, employment, utilisation of capacity, inventories, exports, wages, domestic prices, and investment; and
+  - (iii) factors other than the imports that have damaged, or are damaging, the industry; and
+  - (iv) any other factors considered relevant to New Zealand’s international obligations; but
+- (b) must not consider changes in technology or consumer preference in New Zealand as factors supporting a determination that importation of textile or apparel goods subject to tariff reduction or removal is causing or threatens to cause serious damage to an industry.
+
 <details><summary>Amendment history</summary>
 
 - Section 15D: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15D(1): amended, on 30 December 2018, by [section 85(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838416) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15D(2): inserted, on 30 December 2018, by [section 85(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838416) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -846,19 +903,24 @@ When the chief executive is investigating, for the purposes of [section 15B](#DL
 
 <a id="DLM137524"></a>
 
-#### 15F Application of transitional safeguard measure
+#### 15F Application of transitional safeguard or emergency action measure
 
 (1) The Minister may decide to apply a transitional safeguard measure if he or she makes a determination, as a result of the investigation by the chief executive under [section 15B](#DLM137516), that goods—
 
 - (a) are being imported in increased quantities (in absolute terms or relative to domestic production); and
 - (b) are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good.
 
-(2) A transitional safeguard measure applies on and from—
+(1A) The Minister may decide to apply an emergency action measure if he or she makes a determination, as a result of the investigation by the chief executive under [section 15B](#DLM137516), that textile or apparel goods—
+
+- (a) are being imported in increased quantities (in absolute terms or relative to the domestic market); and
+- (b) are causing, or threatening to cause, serious damage to an industry producing a like or directly competitive good.
+
+(2) A transitional safeguard or emergency action measure applies on and from—
 
 - (a) the date specified in the measure (which may be a date before, on, or after the date on which the determination is made); or
-- (b) if no date is specified in the measure, the date on which the determination is made under subsection (1).
+- (b) if no date is specified in the measure, the date on which the determination is made under subsection (1) or (1A).
 
-(3) A transitional safeguard measure expires—
+(3) A transitional safeguard or emergency action measure expires—
 
 - (a) on the date specified in the measure; or
 - (b) at an earlier date (if any) specified by the Minister by notice in the *Gazette*.
@@ -866,27 +928,42 @@ When the chief executive is investigating, for the purposes of [section 15B](#DL
 (4) The Minister must ensure that—
 
 - (a) any transitional safeguard measure is applied only to the extent necessary to prevent or remedy serious injury and facilitate adjustment; and
-- (b) the nature, rate, extent, and duration of the transitional safeguard measure is consistent with New Zealand's international obligations as a party to the relevant free trade agreement; and
-- (c) any transitional safeguard measure is consistent with the provisions of the relevant free trade agreement; and
-- (d) any transitional safeguard measure is not inconsistent with New Zealand's other international obligations.
+- (aa) any emergency action measure is applied only to the extent necessary to prevent or remedy serious damage and facilitate adjustment; and
+- (b) the nature, rate, extent, and duration of the transitional safeguard or emergency action measure is consistent with New Zealand's international obligations as a party to the relevant free trade agreement; and
+- (c) any transitional safeguard or emergency action measure is consistent with the provisions of the relevant free trade agreement; and
+- (d) any transitional safeguard or emergency action measure is not inconsistent with New Zealand's other international obligations.
 
-(5) The Minister's decision to apply a transitional safeguard measure must be published as soon as practicable in the *Gazette*.
+(5) The Minister's decision to apply a transitional safeguard or emergency action measure must be published as soon as practicable in the *Gazette*.
 
-(6) A transitional safeguard measure, in the form of a duty, applied under subsection (5) is due and payable on the demand of the Customs on and from the date on which the measure applies under subsection (2).
+(6) A transitional safeguard or emergency action measure, in the form of a duty, applied under subsection (5) is due and payable on the demand of the Customs on and from the date on which the measure applies under subsection (2).
+
+(7) If the Minister applies an emergency action measure under this section, the chief executive must, in respect of each year or part of a year that the measure remains in force, provide a report to the affected CPTPP or TPP party, as the case may be, on the action.
 
 <details><summary>Amendment history</summary>
 
 - Section 15F: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15F heading: amended, on 30 December 2018, by [section 86(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(1A): inserted, on 30 December 2018, by [section 86(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(2): amended, on 30 December 2018, by [section 86(3)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(2)(b): amended, on 30 December 2018, by [section 86(4)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(3): amended, on 30 December 2018, by [section 86(5)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(4)(aa): inserted, on 30 December 2018, by [section 86(6)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(4)(b): amended, on 30 December 2018, by [section 86(7)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15F(4)(b): amended, on 1 October 2008, by [section 9(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314235) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15F(4)(c): amended, on 30 December 2018, by [section 86(7)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 15F(4)(c): amended, on 1 October 2008, by [section 9(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314235) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15F(4)(d): amended, on 30 December 2018, by [section 86(7)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(5): amended, on 30 December 2018, by [section 86(7)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(6): amended, on 30 December 2018, by [section 86(7)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15F(7): inserted, on 30 December 2018, by [section 86(8)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838417) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
 <a id="DLM137526"></a>
 
-#### 15G Extension of transitional safeguard measure
+#### 15G Extension of transitional safeguard or emergency action measure
 
-The Minister may extend a transitional safeguard measure applied under [section 15F](#DLM137524) if the extension is—
+The Minister may extend a transitional safeguard or emergency action measure applied under [section 15F](#DLM137524) if the extension is—
 
 - (a) consistent with the provisions of the relevant free trade agreement; and
 - (b) not inconsistent with New Zealand's other international obligations.
@@ -894,6 +971,8 @@ The Minister may extend a transitional safeguard measure applied under [section 
 <details><summary>Amendment history</summary>
 
 - Section 15G: substituted, on 1 October 2008, by [section 10](../2008/49-tariff-amendment-act-2008.md#DLM1314236) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15G heading: amended, on 30 December 2018, by [section 87(1)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838418) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 15G: amended, on 30 December 2018, by [section 87(2)](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838418) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -937,6 +1016,8 @@ The Minister may extend a transitional safeguard measure applied under [section 
 - (a) if an investigation under [section 15B](#DLM137516) concludes that no serious injury has been caused to an industry; or
 - (b) in any other case, to the extent (if any) that the Minister requires the duty to be refunded.
 
+(8) No provisional transitional safeguard measure may be applied under the CPTPP or the TPP.
+
 <details><summary>Amendment history</summary>
 
 - Section 15H: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
@@ -946,6 +1027,7 @@ The Minister may extend a transitional safeguard measure applied under [section 
 - Section 15H(1)(b)(ii): amended, on 1 August 2010, by [section 5](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728923) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15H(4)(b): amended, on 1 October 2008, by [section 11(3)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(4)(c): amended, on 1 October 2008, by [section 11(4)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(8): inserted, on 30 December 2018, by [section 88](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838419) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -1119,6 +1201,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 8](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838393) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41))
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
