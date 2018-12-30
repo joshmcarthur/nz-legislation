@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2018
+**Version as at:** 30 December 2018
 
 **Assent:** 10 June 1996
 
@@ -2987,6 +2987,17 @@ Any information withheld from any person in accordance with [section 9(2)(b)](..
 
 but in all cases must ensure the matter is carried out as promptly as is reasonable in the circumstances.
 
+(6) If the relevant CPTPP or TPP provision applies to an application to which subsection (1)(c) applies, the Authority must act under subsection (5) to extend (or further extend) the time limit given by subsection (1)(c) as the Authority considers appropriate to give effect to the relevant CPTPP or TPP provision.
+
+(7) An extension given for the purposes of subsection (6) applies for all submissions.
+
+(8) In subsection (6), **relevant CPTPP or TPP provision** means—
+
+- (a) Article 8.7.14 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) (technical barriers to trade: transparency: periods to comment on proposals):
+- (b) that provision as incorporated into the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018, by Article 1.1 of that agreement.
+
+(9) Subsection (4) does not apply where the Authority is acting under subsection (5) for the purposes of subsection (6).
+
 <details><summary>Amendment history</summary>
 
 - Section 59(1)(a): amended, on 5 September 2015, by [section 15(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564955) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -2998,6 +3009,10 @@ but in all cases must ensure the matter is carried out as promptly as is reasona
 - Section 59(3)(a): amended, on 5 September 2015, by [section 15(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564955) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 59(4): amended, on 31 December 2000, by [section 22(3)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79539) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 59(5): amended, on 31 December 2000, by [section 22(4)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79539) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 59(6): inserted, on 30 December 2018, by [section 58](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838293) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 59(7): inserted, on 30 December 2018, by [section 58](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838293) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 59(8): inserted, on 30 December 2018, by [section 58](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838293) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 59(9): inserted, on 30 December 2018, by [section 58](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838293) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 
 </details>
 
@@ -10166,6 +10181,8 @@ Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-f
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050700) (LI 2016/299)
+
+Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 4](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838290) (as amended by [Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41))
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464)
 
