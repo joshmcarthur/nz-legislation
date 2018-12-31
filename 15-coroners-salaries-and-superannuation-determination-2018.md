@@ -10,13 +10,19 @@ gazetted: "2018-02-22"
 
 # Coroners (Salaries and Superannuation) Determination 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/15/en/2018-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/15/en/2018-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2018
+**Version as at:** 31 December 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Coroners (Salaries and Superannuation) Determination 2018: expired, on 31 December 2018, by [clause 3](#LMS12953).
+
+</details>
 
 Pursuant to [section 110(1)](../../../act/public/2006/38-coroners-act-2006.md#DLM377862) of the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) and [section 12B(1)(f) and (2)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -218,5 +224,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Coroners (Salaries and Superannuation) Determination 2018 (LI 2018/15): [clause 3](#LMS12953)
 
 [Coroners (Salaries and Superannuation) Amendment Determination 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/241-coroners-salaries-and-superannuation-amendment-determination-2018.md) (LI 2018/241)
