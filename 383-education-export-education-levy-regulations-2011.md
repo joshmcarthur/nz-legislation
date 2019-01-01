@@ -10,9 +10,9 @@ gazetted: "2011-11-03"
 
 # Education (Export Education Levy) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/383/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/383/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 1 January 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Education.
 
-Pursuant to [section 238H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and in accordance with a recommendation of the Minister for Tertiary Education made after consultation with providers (as defined in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), makes the following regulations.
+Pursuant to [section 238H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and in accordance with a recommendation of the Minister for Tertiary Education made after consultation with providers (as defined in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), makes the following regulations.
 
 **Regulations**
 
@@ -79,13 +79,18 @@ In calculating the amount of levy payable under these regulations, no account ma
 
 #### 6 Amount of levy
 
-(1) The amount of levy payable for any year by each provider who is required to pay the levy is 0.45% of the tuition fees (exclusive of goods and services tax) received by the provider from international students in respect of that year.
+(1) The amount of levy payable for any year by each provider that is required to pay a levy is,—
+
+- (a) for a provider that is a registered private training establishment, 0.89% of the tuition fees received by the provider from international students in respect of that year; and
+- (b) for a provider that is not a registered private training establishment, 0.50% of the tuition fees received by the provider from international students in respect of that year.
 
 (2) The levy is not payable for fees paid by any student referred to in [regulation 5(2)(a) or (b)](#DLM4114304).
 
+(3) The levies in subclause (1) are exclusive of goods and services tax.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 6: replaced, on 30 May 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/76-education-export-education-levy-amendment-regulations-2017.md) of the Education (Export Education Levy) Amendment Regulations 2017 (LI 2017/76).
+- Regulation 6: replaced, on 1 January 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/245-education-export-education-levy-amendment-regulations-2018.md) of the Education (Export Education Levy) Amendment Regulations 2018 (LI 2018/245).
 
 </details>
 
@@ -172,5 +177,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Export Education Levy) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/245-education-export-education-levy-amendment-regulations-2018.md) (LI 2018/245)
 
 [Education (Export Education Levy) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/76-education-export-education-levy-amendment-regulations-2017.md) (LI 2017/76)
