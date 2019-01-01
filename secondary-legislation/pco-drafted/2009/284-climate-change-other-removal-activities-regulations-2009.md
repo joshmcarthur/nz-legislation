@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Other Removal Activities) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/284/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 January 2019
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -307,6 +307,64 @@ where—
 
 - Regulation 7C: inserted (with effect on 1 January 2011), on 1 February 2012, by [regulation 8](../2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md#DLM4077125) of the Climate Change (Other Removal Activities) Amendment Regulations 2011 (SR 2011/363).
 - Regulation 7C heading: amended, on 21 September 2017, by [regulation 8](../2017/247-climate-change-other-removal-activities-amendment-regulations-2017.md#DLM7403959) of the Climate Change (Other Removal Activities) Amendment Regulations 2017 (LI 2017/247).
+
+</details>
+
+### Production of liquid carbon dioxide for export
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2019, by [regulation 5](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87472) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
+
+</details>
+
+<a id="LMS152809"></a>
+
+#### 7D Application of regulations 7E and 7F
+
+A person must comply with [regulations 7E](#LMS152810) and [7F](#LMS152812) if—
+
+- (a) the person, in any year, is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in relation to an embedding activity; and
+- (b) the embedding activity carried out by the person is producing liquid carbon dioxide that is exported.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7D: inserted, on 1 January 2019, by [regulation 5](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87472) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
+
+</details>
+
+<a id="LMS152810"></a>
+
+#### 7E Collection of information for purpose of calculating removals from producing liquid carbon dioxide for export
+
+Information must be collected about—
+
+- (a) the total number of tonnes of liquid carbon dioxide exported in that year that was produced by the person; and
+- (b) if the person wishes to submit a return for a period other than a year under [section 66](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662496) of the Act, the total number of tonnes of liquid carbon dioxide exported in the other period that was produced by the person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7E: inserted, on 1 January 2019, by [regulation 5](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87472) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
+
+</details>
+
+<a id="LMS152812"></a>
+
+#### 7F Method of calculating removals by exporting liquid carbon dioxide
+
+Removals in relation to liquid carbon dioxide exported by the person in the year or other period covered by an emissions return must be calculated in accordance with the following formula:
+
+R = A x 1
+
+where—
+
+*A* is the total number of tonnes of liquid carbon dioxide produced by the person covered by the emissions return, as recorded under [regulation 7E](#LMS152810)
+
+*R* is the removals in tonnes from the exportation of liquid carbon dioxide for the year or other return period covered by the emissions return.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7F: inserted, on 1 January 2019, by [regulation 5](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87472) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
 
 </details>
 
@@ -1004,7 +1062,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [regulation 4](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87466)
+Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [Part 1](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87473)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
