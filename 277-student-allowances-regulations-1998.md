@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 January 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -71,6 +71,13 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **council**, in relation to a tertiary provider, means the governing body of that provider
 
+**Crown** means all or any of the following:
+
+- (a) the Sovereign in right of New Zealand:
+- (b) all Ministers of the Crown, and all departments of the Public Service specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, DHBs):
+- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of a DHB)
+
 **dependent student**, in relation to a parent whose income is being assessed, means a child of that parent—
 
 - (a) who is attending a full-time course at a tertiary provider or a secondary school; and
@@ -79,6 +86,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (d) in respect of whom an orphan's benefit is not paid; and
 - (e) in respect of whom an unsupported child's benefit is not paid; and
 - (f) who receives financial support from that parent
+
+**DHB** and **disability support services** have the same meanings as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **family scheme income** has the meaning given to it by the definition of that term in [section MA 8](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518423) of the Income Tax Act 2007 except that the calculation of the amount referred to in that definition must not include—
 
@@ -156,11 +165,14 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (vi) the lesser of the following amounts:
     - (A) the total of all amounts received by the student under merit grants:
     - (B) $750; or
-  - (vii) any student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, received by the student; and
+  - (vii) any student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, received by the student; or
+  - (viii) for a student with a disability (**A**), any direct payment of disability support made by or on behalf of the Crown to A, or a person on A’s behalf, for the purpose of purchasing or obtaining disability support services for A; and
 - (d) does not include any amount received by way of any tax credit under—
   - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
 - (e) does not include income from work that is a pre-requisite to a course
+
+**predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
 **programme** has the meaning set out in [regulation 2A](#DLM4733403)
 
@@ -215,7 +227,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (iv) the lesser of the following amounts:
     - (A) the total of all amounts received by the spouse or partner under merit grants:
     - (B) $750; or
-  - (v) any student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, received by the spouse or partner; and
+  - (v) any student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, received by the spouse or partner; or
+  - (vi) in relation to that student’s spouse or partner, being a spouse or partner with a disability (**B**), any direct payment of disability support made by or on behalf of the Crown to B, or a person on B’s behalf, for the purpose of purchasing or obtaining disability support services for B; and
 - (d) does not include any amount received by way of any tax credit under—
   - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
@@ -268,8 +281,10 @@ SR 1991/295 r 2
 - Regulation 2(1) **B-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **chief executive**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **Crown**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **dependent student** paragraph (a): amended, on 1 July 2015, by [regulation 4(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **dependent student** paragraph (b): amended, on 1 January 2009, by [regulation 4(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
+- Regulation 2(1) **DHB** and **disability support services**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **family scheme income**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **income limit**: revoked, on 1 September 2005, by [regulation 4(a)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
@@ -301,7 +316,9 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (c)(iii): amended, on 7 October 2004, by [regulation 3(1)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (c)(v): amended, on 7 October 2004, by [regulation 3(1)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (c)(vii): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Regulation 2(1) **personal income** paragraph (c)(viii): inserted, on 1 January 2019, by [regulation 4(2)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **personal income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(1)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
+- Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised course of study** paragraph (b)(ii): amended, on 28 September 2006, by [regulation 5(1)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
 - Regulation 2(1) **recognised programme** paragraph (a): amended, on 28 September 2006, by [regulation 5(2)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
@@ -326,6 +343,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(iv)(A): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **spousal or partner’s income** paragraph (c)(vi): inserted, on 1 January 2019, by [regulation 4(3)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **spousal or partner's income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(2)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -1684,6 +1702,26 @@ SR 1991/295 r 52
 - (a) continued by [regulation 3(a)](#DLM259987) (basic grant) or regulation 3(b) (independent circumstances grant); and
 - (b) granted in respect of a course of study commencing before, on, or after 1 January 2018.
 
+<a id="LMS152602"></a>
+
+## Part 3 Provision relating to Student Allowances Amendment Regulations (No 2) 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 January 2019, by [regulation 5](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83860) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
+
+</details>
+
+<a id="LMS152691"></a>
+
+#### 3 Amendments apply only to study starting on or after 1 January 2019
+
+(1) This clause applies to the amendments to these regulations made by [regulation 4](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018.
+
+(2) The amendments apply only to study starting on or after 1 January 2019.
+
+(3) Subclause (2) applies even if the enrolment concerned was applied for or permitted, or both, before 1 January 2019.
+
 <a id="DLM260819"></a>
 
 ## Schedule 2 Amounts of certain grants
@@ -2118,6 +2156,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
+
+[Student Allowances Amendment Regulations (No 2) 2018](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83841) (LI 2018/178)
 
 [Student Allowances Amendment Regulations 2018](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12614) (LI 2018/24)
 
