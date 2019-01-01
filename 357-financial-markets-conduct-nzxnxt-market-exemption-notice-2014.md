@@ -10,9 +10,17 @@ gazetted: "2014-11-27"
 
 # Financial Markets Conduct (NZX–NXT Market) Exemption Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/357-financial-markets-conduct-nzxnxt-market-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/357-financial-markets-conduct-nzxnxt-market-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/357-financial-markets-conduct-nzxnxt-market-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/357/en/2014-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/357-financial-markets-conduct-nzxnxt-market-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/357-financial-markets-conduct-nzxnxt-market-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/357-financial-markets-conduct-nzxnxt-market-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/357/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+**Version as at:** 1 January 2019
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -32,11 +40,17 @@ This notice comes into force on 1 December 2014.
 
 #### 3 Revocation
 
-This notice is revoked on the close of 30 November 2019.
+This notice is revoked on the close of 30 June 2019.
 
-2019-12-01
+2019-07-01
 
 [Financial Markets Conduct (NZX–NXT Market) Exemption Notice 2014](#DLM6315900)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 1 January 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/265-financial-markets-conduct-nzxnxt-market-exemption-amendment-notice-2018.md) of the Financial Markets Conduct (NZX–NXT Market) Exemption Amendment Notice 2018 (LI 2018/265).
+
+</details>
 
 <a id="DLM6315907"></a>
 
@@ -118,7 +132,7 @@ Every NXT issuer is exempted from [regulation 20(1)](326-financial-markets-condu
 
   NZX has appointed market makers and research providers for NXT. However, there is uncertainty as to the level of liquidity on NXT, which may affect your ability to sell shares when you want to.
 
-  This document gives you important information about this investment to help you decide whether you want to invest, but does not contain as much information as other PDSs prepared under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503). There is other useful information about this offer on \[*specify Internet site address of offer register*\]. \[*Name of issuer*\] has prepared this document in accordance with the Financial Markets Conduct Act 2013 and the [Financial Markets Conduct (NZX–NXT Market) Exemption Notice 2014](#DLM6315900). You can also seek advice from a financial adviser to help you to make an investment decision.
+  This document gives you important information about this investment to help you decide whether you want to invest, but does not contain as much information as other PDSs prepared under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503). There is other useful information about this offer on \[*specify Internet site address of offer register*\]. \[*Name of issuer*\] has prepared this document in accordance with the Financial Markets Conduct Act 2013 and the Financial Markets Conduct (NZX–NXT Market) Exemption Notice 2014. You can also seek advice from a financial adviser to help you to make an investment decision.
 
   ; and
 
@@ -308,6 +322,10 @@ Liam Mason, <br>General Counsel<br>Financial Markets Authority.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (NZX–NXT Market) Exemption Amendment Notice 2018**
+
 This notice, which comes into force on 1 December 2014 and is revoked on the close of 30 November 2019, exempts issuers on NZX’s NXT market from various product disclosure statement (**PDS**) and register entry requirements in the [Financial Markets Conduct Regulations 2014](326-financial-markets-conduct-regulations-2014.md#DLM6292900). The principal changes in respect of the PDS for an offer of shares by an NXT issuer are as follows:
 
 - a new warning statement about the risks of investing on the NXT market will be contained at the start of the PDS:
@@ -321,8 +339,28 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - substituting KOMs for prospective financial information in the PDS for NXT issuers is desirable and will provide for timely, accurate, and understandable information for investors to assist them to make decisions about whether to invest, or about their investment, in an NXT issuer. The exemption will facilitate disclosure aligned to the NXT market’s alternative continuous disclosure regime by allowing disclosure of KOMs rather than prospective financial information. It is also submitted by NZX that removing the requirement to disclose prospective financial information will remove a key barrier to listing for many issuers contemplating listing for the first time. In this regard, the exemption is necessary to promote innovation and flexibility in the financial markets and to remove the unnecessary compliance costs of prospective financial information; and
 - in the context of the NXT market, and its alternative disclosure regime, the FMA is satisfied that the exemptions are no broader than is reasonably necessary to achieve a simplified and consistent disclosure regime for the NXT market after 1 December 2014, and so are not broader than is reasonably necessary to address the matters that gave rise to the exemptions.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (NZX–NXT Market) Exemption Amendment Notice 2018**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 November 2014.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (NZX–NXT Market) Exemption Notice 2014 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (NZX–NXT Market) Exemption Amendment Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/265-financial-markets-conduct-nzxnxt-market-exemption-amendment-notice-2018.md) (LI 2018/265)
