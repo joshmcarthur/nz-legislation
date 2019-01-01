@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 January 2019
 
 Anand Satyanand, Governor-General
 
@@ -127,6 +127,30 @@ For the purposes of [section 27(1)](../../../act/public/2009/35-anti-money-laund
 <details><summary>Amendment history</summary>
 
 - Regulation 5A: inserted, on 30 June 2013, by [regulation 5](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211324) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+
+</details>
+
+### Definition of customer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2019, by [regulation 4](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69017) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+
+</details>
+
+<a id="LMS152437"></a>
+
+#### 5B Definition of customer
+
+For the purposes of paragraph (c) of the definition of customer in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, a **customer**, in relation to a real estate agent (as defined in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008)—
+
+- (a) means a client (as defined in [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008) of that real estate agent; and
+- (b) does not include any party to a real estate transaction on whose behalf the real estate agent is not carrying out real estate agency work; but
+- (c) despite paragraph (b), includes a person who conducts an occasional transaction with a real estate agent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5B: inserted, on 1 January 2019, by [regulation 4](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69017) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
 
 </details>
 
@@ -462,7 +486,7 @@ The only prescribed conditions of membership of a designated business group are 
 
 (1) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person’s business as one of the following:
 
-- (a) a real estate agent:
+- (a) *\[Revoked\]*
 - (b) an executor, an administrator, or a trustee in respect of services provided in the administration of an estate or, in the case of a trustee, in respect of services provided to beneficiaries of a family trust.
 
 (2) If subclause (1) applies to a person (**A**), it applies equally to any director, employee, agent, or other person while acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
@@ -470,7 +494,7 @@ The only prescribed conditions of membership of a designated business group are 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
-- Regulation 20(1)(a): amended, on 1 October 2018, by [regulation 13(2)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501865) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Regulation 20(1)(a): revoked, on 1 January 2019, by [regulation 13(3)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501865) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 
 </details>
 
@@ -488,9 +512,9 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 
 <a id="DLM5314615"></a>
 
-#### 21A Exclusion: licensed or registered auctioneers and providers of Internet auctions
+#### 21A Exclusion: providers of Internet auctions
 
-(1) It is declared that an auctioneer who is licensed or registered under an enactment is not a reporting entity, for the purposes of the Act, by reason only that the auctioneer carries out a relevant service in the ordinary course of the auctioneer's business of conducting auctions.
+(1) *\[Revoked\]*
 
 (2) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person provides relevant services in the ordinary course of the person's business as a provider of Internet auctions.
 
@@ -508,6 +532,33 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 <details><summary>Amendment history</summary>
 
 - Regulation 21A: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 21A heading: amended, on 1 January 2019, by [regulation 5(1)](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69018) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+- Regulation 21A(1): revoked, on 1 January 2019, by [regulation 5(2)](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69018) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+
+</details>
+
+<a id="LMS152431"></a>
+
+#### 21B Exclusion: persons carrying out property management activities
+
+(1) For the purposes of the definition of reporting entity in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, a person who carries out any property management activity is not a reporting entity by reason only that the person carries out property management activities.
+
+(2) In this regulation, **property management activity**—
+
+- (a) means—
+  - (i) acting, or offering to act, for reward in respect of the negotiation, grant, approval, or assignment of tenancies in relation to residential premises (within the meaning of [section 2(1)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986), irrespective of whether that activity is carried on by itself or in conjunction with other businesses; and
+  - (ii) in relation to any real property (whether residential premises, commercial premises, or other real property),—
+    - (A) collecting or offering to collect money payable for the use, maintenance, repair, improvement, or oversight of any property; and
+    - (B) holding or disbursing money received for the use, maintenance, repair, improvement, or oversight of any property; and
+    - (C) holding or disbursing money received for the advertising of, or negotiating the use of, any property; and
+- (b) includes advertising or negotiating, or any other act done directly or indirectly for the purpose of carrying out any activities referred to in paragraph (a); but
+- (c) despite paragraphs (a)(ii) and (b), does not include—
+  - (i) acting, or offering to act, for reward in respect of the negotiation, grant approval, or assignment of a tenancy agreement for commercial premises (whether described as a lease, tenancy agreement, right to occupy, or otherwise) in relation to commercial premises (within the meaning of [section 2(1)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986); or
+  - (ii) real estate agency work (within the meaning of [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21B: inserted, on 1 January 2019, by [regulation 6](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69021) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
 
 </details>
 
@@ -553,6 +604,26 @@ The Reserve Bank of New Zealand is declared not to be a reporting entity for the
 
 </details>
 
+### Timing of due diligence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 January 2019, by [regulation 7](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69024) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+
+</details>
+
+<a id="LMS152438"></a>
+
+#### 24A Time at which real estate agents must conduct customer due diligence
+
+For the purpose of [sections 14(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852), [18(3A)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612), and [22(6)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act, a real estate agent must conduct customer due diligence before the real estate agent enters into an agency agreement (within the meaning of [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008) with a customer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24A: inserted, on 1 January 2019, by [regulation 7](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69024) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+
+</details>
+
 ### Prescribed enactments
 
 <details><summary>Amendment history</summary>
@@ -594,6 +665,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69007) (LI 2018/125)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501894) (LI 2017/305)
 
