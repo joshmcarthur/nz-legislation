@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 January 2019
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -2582,7 +2582,7 @@ In this schedule—
 | **Class** | **Emissions** <br>**factor** | **Unit** |
 | --- | --- | --- |
 | Used or waste oil | 70.71 | tCO<sub>2</sub>e/TJ |
-| Used tyres | 136.27 | tCO<sub>2</sub>e/TJ |
+| Used tyres | 61.13 | tCO<sub>2</sub>e/TJ |
 | Municipal waste—biomass | 1.78 | tCO<sub>2</sub>e/TJ |
 | Municipal waste—non-biomass | 88.02 | tCO<sub>2</sub>e/TJ |
 
@@ -2626,21 +2626,22 @@ In this schedule—
 
 | **Class** | **Emissions factor** | **Unit** |
 | --- | --- | --- |
-| Cheal | 57.06 | tCO<sub>2</sub>e/TJ |
+| Cheal | 57.71 | tCO<sub>2</sub>e/TJ |
 | Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 85.58 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 85.19 | tCO<sub>2</sub>e/TJ |
 | Kowhai | 53.55 | tCO<sub>2</sub>e/TJ |
-| Kupe | 54.73 | tCO<sub>2</sub>e/TJ |
+| Kupe | 53.28 | tCO<sub>2</sub>e/TJ |
 | Maari | 53.48 | tCO<sub>2</sub>e/TJ |
-| McKee | 54.51 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 54.50 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.36 | tCO<sub>2</sub>e/TJ |
+| McKee | 54.46 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 54.73 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.32 | tCO<sub>2</sub>e/TJ |
 | Ngatoro–Kaimiro | 54.59 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 54.71 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 54.40 | tCO<sub>2</sub>e/TJ |
 | Rimū/Kauri | 52.03 | tCO<sub>2</sub>e/TJ |
-| Sidewinder | 53.41 | tCO<sub>2</sub>e/TJ |
+| Sidewinder | 52.89 | tCO<sub>2</sub>e/TJ |
 | Turangi | 55.02 | tCO<sub>2</sub>e/TJ |
-| National average | 53.87 | tCO<sub>2</sub>e/TJ |
+| Waihapa | 57.26 | tCO<sub>2</sub>e/TJ |
+| National average | 53.96 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
@@ -2659,8 +2660,9 @@ In this schedule—
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 7: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Schedule 2 table 7: amended, on 1 January 2019, by [regulation 7(1)](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87478) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
 - Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 10: replaced, on 1 January 2018, by [regulation 6](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404404) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
+- Schedule 2 table 10: replaced, on 1 January 2019, by [regulation 7(2)](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87478) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
 
 </details>
 
@@ -2846,7 +2848,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [regulation 8](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87479)
+Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [Part 2](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87480)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
