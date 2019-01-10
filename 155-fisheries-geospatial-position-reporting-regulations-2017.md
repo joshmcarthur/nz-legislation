@@ -10,7 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Geospatial Position Reporting) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/155/en/2017-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/155/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 January 2019
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 10th day of July 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509), [296ZI](../../../act/public/1996/88-fisheries-act-1996.md#DLM399596), [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599), and [304(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399935) of the Fisheries Act 1996—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+These regulations are made under [sections 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509), [296ZI](../../../act/public/1996/88-fisheries-act-1996.md#DLM399596), [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599), and [304(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399935) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) in relation to the item in [Schedule 2](#DLM7329746) of these regulations relating to the Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013, on the recommendation of the Minister for Primary Industries made after complying with [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the Fisheries Act 1996.
@@ -95,7 +103,7 @@ SR 1993/354 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) the place in which a geospatial position reporting device is to be installed and the method of installation:
 - (b) requirements as to the form, frequency, and detail of information to be supplied to the chief executive in relation to vessels or commercial fishers required to carry a geospatial position reporting device, and the places and times at which the information is to be supplied:
 - (c) the manner in which geospatial position reporting devices are to be registered in accordance with [regulation 7](#DLM7329761):
-- (d) the minimum standards and requirements for the operation of geospatial position reporting devices:
+- (d) the minimum standards and requirements for the operation of geospatial position reporting devices, including requirements relating to when those devices are to be operated:
 - (e) the minimum standards and requirements for the system used to transmit information from geospatial position reporting devices.
 
 (2) Different standards and requirements may be specified for different types of geospatial position reporting devices.
@@ -108,6 +116,12 @@ SR 1993/354 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) an up-to-date version of the circular.
 
 SR 1993/354 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(d): amended, on 10 January 2019, by [regulation 4](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140676) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+
+</details>
 
 <a id="DLM7329761"></a>
 
@@ -130,17 +144,26 @@ SR 1993/354 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 8 Responsibilities under these regulations
 
-Every operator and master of a vessel referred to in [regulation 5(1)](#DLM7329766) and every commercial fisher referred to in regulation 5(2) must ensure that—
+(1) Every operator and master of a vessel referred to in [regulation 5(1)](#DLM7329766) and every commercial fisher referred to in regulation 5(2) must ensure that—
 
 - (a) a geospatial position reporting device is carried and operated in accordance with [regulation 5](#DLM7329766); and
 - (b) the geospatial position reporting device is carried and operated in accordance with requirements specified under [regulation 6](#DLM7329753); and
 - (c) the geospatial position reporting device transmits information in accordance with the standards and requirements specified by the chief executive under [regulation 6](#DLM7329753); and
 - (d) the geospatial position reporting device is registered under [regulation 7](#DLM7329761); and
-- (e) by the most practicable means and at the first reasonable opportunity,—
-  - (i) the chief executive is notified if a geospatial position reporting device is removed from the vessel or the commercial fisher is no longer engaged in commercial fishing; and
-  - (ii) the chief executive is notified if a geospatial position reporting device fails to work properly.
+- (e) the chief executive is notified, by the most practicable means and at the first reasonable opportunity, if a geospatial position reporting device fails to work properly:
+- (f) any directions of the chief executive issued under subclause (2) are complied with.
+
+(2) The chief executive may issue to an operator and master of a vessel referred to in [regulation 5(1)](#DLM7329766) or a commercial fisher referred to in regulation 5(2) any direction that the chief executive considers is reasonably necessary for the purpose of managing any risks associated with a failure of a geospatial position reporting device to work properly.
 
 SR 1993/354 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1)(e): replaced, on 10 January 2019, by [regulation 5(1)](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140677) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+- Regulation 8(1)(f): inserted, on 10 January 2019, by [regulation 5(1)](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140677) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+- Regulation 8(2): inserted, on 10 January 2019, by [regulation 5(2)](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140677) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+
+</details>
 
 <a id="DLM7329780"></a>
 
@@ -152,9 +175,10 @@ SR 1993/354 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) without an exemption from the chief executive, fails to carry and operate any geospatial position reporting device in accordance with these regulations; or
 - (c) interferes with any geospatial position reporting device to such an extent that the device no longer complies with the standards and requirements specified under [regulation 6](#DLM7329753); or
 - (d) fails to notify the chief executive of any matter required by or under these regulations to be notified to the chief executive; or
-- (e) fails to register a geospatial reporting device under [regulation 7](#DLM7329761).
+- (e) fails to register a geospatial reporting device under [regulation 7](#DLM7329761); or
+- (f) fails to comply with a direction of the chief executive issued to that person in accordance with [regulation 8(2)](#DLM7329777).
 
-(2) However, a person does not commit an offence against subclause (1)(a) if the person removes the device following notification under [regulation 8(e)(i)](#DLM7329777) or (ii).
+(2) However, a person does not commit an offence against subclause (1)(a) if the person removes the device following notification under [regulation 8(e)](#DLM7329777).
 
 (3) A person who commits an offence against subclause (1) is liable on conviction—
 
@@ -162,6 +186,13 @@ SR 1993/354 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) if the offence is a continuing offence, to a further fine not exceeding $1,000 for each day on which the offence continues.
 
 SR 1993/354 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(f): inserted, on 10 January 2019, by [regulation 6(1)](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140678) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+- Regulation 9(2): amended, on 10 January 2019, by [regulation 6(2)](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140678) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+
+</details>
 
 <a id="DLM7239428"></a>
 
@@ -258,6 +289,30 @@ Automatic location communicators registered under [regulation 6](https://github.
 
 (5) If the vessel was not required by the former regulations to carry and operate an automatic location communicator, it is not required to carry and operate a geospatial position reporting device while the exemption continues in force.
 
+<a id="LMS153195"></a>
+
+## Part 2 Provisions relating to Fisheries (Geospatial Position Reporting) Amendment Regulations 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 10 January 2019, by [regulation 7](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140679) of the Fisheries (Geospatial Position Reporting) Amendment Regulations 2018 (LI 2018/260).
+
+</details>
+
+<a id="LMS153198"></a>
+
+#### 5 Date of required compliance with these regulations linked to date of required compliance with new reporting requirements
+
+(1) A commercial fisher who fishes without a vessel referred to in [regulation 5(1)](#DLM7329766) must comply with these regulations on and from the date on which the person is required to comply with the new reporting requirements (*see* [Part 3](154-fisheries-reporting-regulations-2017.md#LMS152919) of Schedule 1 of the Fisheries (Reporting) Regulations 2017).
+
+(2) Every operator and master of a vessel (except a tender deployed from any vessel using any purse seine net) that is or is to be used for commercial fishing by a permit holder must comply with these regulations on and from the date on which the permit holder is required to comply with the new reporting requirements (*see* [Part 3](154-fisheries-reporting-regulations-2017.md#LMS152919) of Schedule 1 of the Fisheries (Reporting) Regulations 2017).
+
+(3) In this clause,—
+
+**new reporting requirements** has the meaning given in [clause 51](154-fisheries-reporting-regulations-2017.md#LMS152914) of Schedule 1 of the Fisheries (Reporting) Regulations 2017
+
+**permit holder** means a person who holds a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act.
+
 <a id="DLM7329746"></a>
 
 ## Schedule 2 Consequential amendments to other enactments
@@ -266,7 +321,7 @@ Automatic location communicators registered under [regulation 6](https://github.
 
 <a id="DLM7330555"></a>
 
-#### [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406) (SR 2001/253)
+#### Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253)
 
 In [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412), revoke the definition of **automatic location communicator**.
 
@@ -280,13 +335,13 @@ In Schedule 2, revoke [clause 16](../2001/253-fisheries-commercial-fishing-regul
 
 <a id="DLM7330557"></a>
 
-#### [Fisheries (Demerit Points and Civil Penalties) Regulations 2001](../2001/283-fisheries-demerit-points-and-civil-penalties-regulations-2001.md#DLM85141) (SR 2001/283)
+#### Fisheries (Demerit Points and Civil Penalties) Regulations 2001 (SR 2001/283)
 
 In [Schedule 1](../2001/283-fisheries-demerit-points-and-civil-penalties-regulations-2001.md#DLM85160), item 16(10), replace “automatic location communicators” with “geospatial position reporting devices”.
 
 <a id="DLM7330558"></a>
 
-#### [Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) (SR 2013/333)
+#### Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013 (SR 2013/333)
 
 In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md), Part 2, replace paragraph (7) with:
 
@@ -370,4 +425,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 13 July 2017.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Geospatial Position Reporting) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fisheries (Geospatial Position Reporting) Amendment Regulations 2018](../2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md#LMS140669) (LI 2018/260)
