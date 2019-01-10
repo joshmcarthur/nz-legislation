@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2018-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2018
+**Version as at:** 10 January 2019
 
 Silvia Cartwright, Governor-General
 
@@ -58,12 +58,19 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Infringement offences
 
-(1) A person commits an infringement offence for the purposes of [sections 260A to 260C](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Act if the person—
+(1) A person commits an infringement offence for the purposes of [sections 260A to 260C](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Act if—
 
-- (a) commits an offence against any of the regulations; and
+- (a) the person commits an offence against any of the regulations; and
 - (b) the offence involves a contravention of, or failure to comply with, a provision listed in the first column of [Schedule 1](#DLM88657).
 
 (2) The various infringement offences are described in the second column of [Schedule 1](#DLM88657). In some cases, separate offences are prescribed in relation to the same provision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 10 January 2019, by [regulation 4(1)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141026) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Regulation 4(1)(a): amended, on 10 January 2019, by [regulation 4(2)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141026) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+
+</details>
 
 <a id="DLM88653"></a>
 
@@ -173,24 +180,36 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 | **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
-| [r 7(3)(a)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Failing to record the required information in a fish catch report immediately after fishing starts | 400 |
-| [r 7(3)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Failing to record the required information in a fish catch report immediately after fishing ends | 400 |
-| [r 7(3)(c)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Failing to record the required additional information in a fish catch report within 4 hours after fishing ends | 400 |
+| [r 7AAA(1)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152862) | Providing trip start report late | 750 |
+| [r 7AAA(2)(a)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152862) | Failing to record date and time that fishing trip starts | 400 |
+| [r 7AAA(2)(b)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152862) | Failing to record location of where fishing trip starts | 400 |
+| [r 7AAA(2)(c)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152862) | Failing to record additional information specified in circular | 400 |
+| [r 7AAAB(1)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152864) | Providing trip end report late | 750 |
+| [r 7AAAB(2)(a)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152864) | Failing to record date and time that fishing trip ends | 400 |
+| [r 7AAAB(2)(b)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152864) | Failing to record location of where fishing trip ends | 400 |
+| [r 7AAAB(2)(c)](../2017/154-fisheries-reporting-regulations-2017.md#LMS152864) | Failing to record additional information specified in circular | 400 |
+| [r 7(3)(a)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Failing to record the required information in a fish catch report immediately when fishing starts | 400 |
+| [r 7(3)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Failing to record the required information in a fish catch report immediately when fishing ends | 400 |
+| [r 7(3)(c)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Failing to record the required additional information in a fish catch report within 8 hours after fishing ends | 400 |
 | [r 7(3)(d)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Providing a fish catch report late, but before the close of the 14th day after the date on which it was due | 400 |
 | [r 7(3)(d)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324147) | Providing a fish catch report within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
 | [r 8(3)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324148) | Providing a non-fish species or protected fish species catch report late, but before the close of the 14th day after the date on which it was due | 400 |
 | [r 8(3)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324148) | Providing a non-fish species or protected fish species catch report within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
 | [r 9(3)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324149) | Providing a processing report late, but before the close of the 14th day after the date on which it was due | 400 |
 | [r 9(3)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324149) | Providing a processing report within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
-| [r 10(3)(a)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Failing to complete a disposal report within 1 hour after a disposal is finished | 400 |
+| [r 10(3)(a)(i)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Failing to complete a disposal report within 8 hours after fishing ends | 400 |
+| [r 10(3)(a)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Providing a disposal report late, but before the close of the 14th day after the date on which it was due | 400 |
+| [r 10(3)(a)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Providing a disposal report within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
+| [r 10(3)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Failing to complete and provide a disposal report at the same time processing report is due | 400 |
 | [r 10(3)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Providing a disposal report late, but before the close of the 14th day after the date on which it was due | 400 |
 | [r 10(3)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Providing a disposal report within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
+| [r 10(3)(c)(i)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Failing to complete disposal report within 1 hour after disposal is finished | 400 |
+| [r 10(3)(c)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Providing a disposal report late, but before the close of the 14th day after the date on which it was due | 400 |
+| [r 10(3)(c)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324150) | Providing a disposal report within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
 | [r 11(3)(a)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Failing to record the required information in a landing report immediately after a landing is finished | 400 |
-| [r 11(3)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Failing to record the required additional information in a landing report as soon as is practicable | 400 |
-| [r 11(3)(c)(i)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information late, but before the close of the 14th day after the date on which the information was due | 400 |
-| [r 11(3)(c)(i)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
-| [r 11(3)(c)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information late, but before the close of the 14th day after the date on which the information was due | 400 |
-| [r 11(3)(c)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
+| [r 11(3)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Failing to record the required information within 15 days after a landing is finished | 400 |
+| [r 11(3)(c)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information late, but before the close of the 14th day after the date on which the information was due | 400 |
+| [r 11(3)(c)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
 | [r 14(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324157) | Providing a monthly harvest return late, but before the close of the 20th day of the month in which it was due | 400 |
 | [r 14(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324157) | Providing a monthly harvest return within a period starting on the 21st day of the month in which it was due and ending on the 15th day of the following month | 750 |
 | [r 20(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324164) | Providing a licensed fish receiver return late, but before the close of the 20th day of the month in which it was due | 400 |
@@ -202,13 +221,12 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 | [r 35(1)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324190) | Failing to provide a licensed fish receiver details annual update form by the due date | 400 |
 | [r 35(3)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324190) | Failing to advise of updated licensed fish receiver details as soon as is practicable | 400 |
 | [r 36](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324193) | Failing to record identifying information in a report | 400 |
-| [r 39](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324196) | Failing to retain a report for at least 7 years | 400 |
 
 <a id="LMS74840"></a>
 
-##### Fisheries (Reporting) Regulations 2017
+##### Part 2 of Schedule 1 of Fisheries (Reporting) Regulations 2017
 
-In the period on and from 16 August 2018 to the close of 31 July 2020, the following infringement offences and infringement fees apply:
+The following infringement offences and infringement fees apply in respect of a person who is required to comply with [Part 2](../2017/154-fisheries-reporting-regulations-2017.md#LMS75053) of Schedule 1 of the Fisheries (Reporting) Regulations 2017:
 
 | **Provisions of Schedule 1** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
@@ -256,7 +274,14 @@ In the period on and from 16 August 2018 to the close of 31 July 2020, the follo
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Fisheries (Reporting) Regulations 2017: inserted, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
-- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 16 August 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) of the Fisheries (Transitional Reporting) Amendment Regulations 2018 (LI 2018/140).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(a)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(b)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(c)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(d)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(1)(e)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(2)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(3)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 10 January 2019, by [regulation 5(4)](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141027) of the Fisheries (Infringement Offences) Amendment Regulations 2018 (LI 2018/262).
 
 </details>
 
@@ -500,6 +525,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Infringement Offences) Amendment Regulations 2018](../2018/262-fisheries-infringement-offences-amendment-regulations-2018.md#LMS141020) (LI 2018/262)
 
 Fisheries (Transitional Reporting) Amendment Regulations 2018 (LI 2018/140): [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md)
 
