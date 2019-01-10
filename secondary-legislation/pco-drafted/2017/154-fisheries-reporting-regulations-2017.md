@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Reporting) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2018-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/154/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2018
+**Version as at:** 10 January 2019
 
 Patsy Reddy, Governor-General
 
@@ -31,7 +31,7 @@ These regulations are administered by the Ministry for Primary Industries.
 These regulations are made under [sections 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509), [297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599), and [304](../../../act/public/1996/88-fisheries-act-1996.md#DLM399935) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) in relation to the item in [Schedule 3](#DLM7324226) relating to the [Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md), on the recommendation of the Minister for Primary Industries made after complying with [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
+- (b) in relation to the item in [Schedule 3](#DLM7324226) relating to the [Fisheries (Transfer of Functions, Duties, and Powers to Commercial Fisheries Services Limited) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/333-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md), on the recommendation of the Minister for Primary Industries made after complying with [section 296B](../../../act/public/1996/88-fisheries-act-1996.md#DLM399509) of the Fisheries Act 1996.
 
 **Regulations**
 
@@ -111,13 +111,21 @@ In these regulations, unless the context otherwise requires,—
 - (a) means—
   - (i) a person who holds a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act:
   - (ii) a person who holds a high seas fishing permit issued under [section 113H](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Act; and
-- (b) includes a person who acts as an employee or agent of a person described in paragraph (a)
+- (b) includes a person—
+  - (i) who acts as an employee or agent of a person described in paragraph (a); and
+  - (ii) whose responsibilities include reporting functions under these regulations
 
 **related party** has the meaning given by [regulation 26(4)](#DLM7324173)
 
 **report** means a report or return of a kind described in [regulation 6](#DLM7324145)
 
 **type of fish** means the species or fishstock to which a fish belongs, whichever form of identification is required by a circular.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **permit holder** paragraph (b): replaced, on 10 January 2019, by [regulation 4](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140448) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324142"></a>
 
@@ -127,7 +135,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) in relation to fish taken using a vessel, except in the fresh waters within New Zealand,—
   - (i) the removal of a vessel containing fish from New Zealand fisheries waters for the purpose of moving the vessel to any place in New Zealand; or
-  - (ii) the removal or discharge of fish from a vessel (other than by placing the fish in a holding container); or
+  - (ii) the removal or discharge of fish from a vessel (other than by placing the fish in a holding pot in the sea); or
   - (iii) the removal of a vessel containing fish from New Zealand fisheries waters under an approval granted under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act; or
   - (iv) the disposal, or loss from the permit holder’s possession, of fish that had been placed in a holding container on land:
 - (b) in relation to fish taken without using a vessel, or taken using a vessel in the fresh waters within New Zealand,—
@@ -138,6 +146,12 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) the vessel ceases to be registered or is re-registered under the Act, for whatever reason and by whatever mechanism; or
 - (b) fish are held on board the vessel at the close of a fishing year and the vessel is operated by, or on behalf of, a person who, during the fishing year ending on that day, has held 100 000 kg or more of annual catch entitlement under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(a)(ii): amended, on 10 January 2019, by [regulation 5](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140449) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324144"></a>
 
@@ -153,6 +167,8 @@ The kinds of reports provided for by these regulations are—
 
 **Event reports**
 
+- (aaa) trip start reports (*see* [regulation 7AAA](#LMS152862)):
+- (aaab) trip end reports (*see* [regulation 7AAAB](#LMS152864)):
 - (a) fish catch reports (*see* [regulation 7](#DLM7324147)):
 - (b) non-fish species or protected fish species catch reports (*see* [regulation 8](#DLM7324148)):
 - (c) processing reports (*see* [regulation 9](#DLM7324149)):
@@ -175,15 +191,58 @@ The kinds of reports provided for by these regulations are—
 
 - (l) amendments to any of the reports referred to in paragraphs (a) to (k) (*see* [regulation 38](#DLM7324195)).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(aaa): inserted, on 10 January 2019, by [regulation 6](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140450) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 6(aaab): inserted, on 10 January 2019, by [regulation 6](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140450) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
+
 <a id="DLM7324146"></a>
 
 ## Part 1 Event reports
+
+<a id="LMS152862"></a>
+
+#### 7AAA Trip start reports
+
+(1) A permit holder must complete and provide a trip start report to the chief executive immediately after the start of each fishing trip.
+
+(2) The trip start report must record—
+
+- (a) the date and time that the fishing trip starts; and
+- (b) the location of where the fishing trip starts; and
+- (c) any additional information specified in a circular.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7AAA: inserted, on 10 January 2019, by [regulation 7](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140453) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
+
+<a id="LMS152864"></a>
+
+#### 7AAAB Trip end reports
+
+(1) A permit holder must complete and provide a trip end report to the chief executive immediately after the end of each fishing trip.
+
+(2) The trip end report must record—
+
+- (a) the date and time that the fishing trip ends; and
+- (b) the location of where the fishing trip ends; and
+- (c) any additional information specified in a circular.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7AAAB: inserted, on 10 January 2019, by [regulation 7](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140453) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324147"></a>
 
 #### 7 Fish catch reports
 
-(1) A permit holder must provide a fish catch report to the chief executive each time the permit holder fishes under their permit.
+(1) A permit holder must provide a fish catch report to the chief executive each time fishing is carried out under the permit.
 
 (2) The report must record—
 
@@ -194,18 +253,28 @@ The kinds of reports provided for by these regulations are—
 
 (3) The permit holder must—
 
-- (a) record the information referred to in subclause (2)(a) and (b) immediately after the fishing starts; and
-- (b) record the information referred to in subclause (2)(c) immediately after the fishing ends; and
-- (c) record the information referred to in subclause (2)(d) within 4 hours after the fishing ends; and
-- (d) provide the fish catch report to the chief executive before the close of the day on which the information referred to in paragraph (c) must be recorded.
+- (a) record the information referred to in subclause (2)(a) and (b) immediately when the fishing starts; and
+- (b) record the information referred to in subclause (2)(c) immediately when the fishing ends; and
+- (c) record the information referred to in subclause (2)(d) and complete the report within 8 hours after the fishing ends; and
+- (d) provide a fish catch report to the chief executive before the close of the day on which the report must be completed.
 
 (4) This regulation does not apply to fish that must be recorded in a report under [regulation 8](#DLM7324148).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): replaced, on 10 January 2019, by [regulation 8(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140454) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 7(3)(a): amended, on 10 January 2019, by [regulation 8(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140454) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 7(3)(b): amended, on 10 January 2019, by [regulation 8(3)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140454) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 7(3)(c): amended, on 10 January 2019, by [regulation 8(4)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140454) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 7(3)(d): replaced, on 10 January 2019, by [regulation 8(5)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140454) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324148"></a>
 
 #### 8 Non-fish species or protected fish species catch reports
 
-(1) A permit holder must provide a non-fish species or protected fish species catch report to the chief executive each time the permit holder catches (whether intentionally or not) 1 or both of the following:
+(1) A permit holder must provide a non-fish species or protected fish species catch report to the chief executive if the permit holder catches (whether intentionally or not) 1 or both of the following:
 
 - (a) a non-fish species that is specified in a circular:
 - (b) a fish species that is declared to be a protected fish species by a circular.
@@ -217,7 +286,17 @@ The kinds of reports provided for by these regulations are—
 - (c) the date, time, and location of the fishing; and
 - (d) any additional information specified in a circular.
 
-(3) The permit holder must complete and provide the report to the chief executive before the close of the day on which the permit holder becomes aware of the catch.
+(3) The permit holder must,—
+
+- (a) if required to complete a fish catch report, complete and provide the report at the same time as the fish catch report; and
+- (b) in any other case, complete and provide the report before the close of the day on which the permit holder becomes aware of the non-fish species or protected fish species catch.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 10 January 2019, by [regulation 9(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140455) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 8(3): replaced, on 10 January 2019, by [regulation 9(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140455) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324149"></a>
 
@@ -226,29 +305,38 @@ The kinds of reports provided for by these regulations are—
 (1) A permit holder must provide a processing report to the chief executive each time both of the following apply:
 
 - (a) the permit holder processes fish on board a vessel; and
-- (b) the vessel is on a fishing trip during which fishing operations of a kind specified in a circular have been undertaken.
+- (b) the vessel—
+  - (i) is of a size or class specified in a circular; and
+  - (ii) is on a fishing trip during which fishing operations of a kind specified in a circular have been undertaken.
 
-(2) The report must record—
+(2) The report must cover a period of not more than 24 hours and record—
 
 - (a) the date on which the fish is processed; and
 - (b) the types of fish processed and their quantities; and
 - (c) the processed states of the fish; and
 - (d) any additional information specified in a circular.
 
-(3) The permit holder must complete and provide the report to the chief executive—
+(3) The permit holder must complete and provide the report to the chief executive before the close of the day after the day covered by the report.
 
-- (a) before the close of the day covered by the report; or
-- (b) if the processing starts on one day and ends on another day, before the close of the day on which the processing ends.
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1)(b): replaced, on 10 January 2019, by [regulation 10(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140456) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 9(2): amended, on 10 January 2019, by [regulation 10(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140456) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 9(3): replaced, on 10 January 2019, by [regulation 10(3)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140456) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324150"></a>
 
 #### 10 Disposal reports
 
-(1) A permit holder must provide a disposal report to the chief executive each time the permit holder—
+(1) This regulation applies if a permit holder—
 
 - (a) returns, abandons, or accidentally loses fish to or in the sea or other waters; or
-- (b) stores fish in a holding pot in the sea or other waters; or
+- (b) stores fish in, or retrieves fish from, a holding pot in the sea or other waters; or
 - (c) uses fish (for example, as food or bait) during the trip on which the fish was taken.
+
+(1A) The permit holder must provide a disposal report to the chief executive in respect of the activities described in subclause (1).
 
 (2) The report must record,—
 
@@ -259,12 +347,26 @@ The kinds of reports provided for by these regulations are—
 - (b) for disposals under subclause (1)(b), the date, time, and location of the disposal; and
 - (c) for disposals specified in a circular, any additional information specified in a circular.
 
-(3) The permit holder must—
+(3) The permit holder must,—
 
-- (a) complete the report within 1 hour after the disposal is finished; and
-- (b) provide the report to the chief executive before the close of the day on which the report must be completed.
+- (a) if required to complete a fish catch report,—
+  - (i) complete the disposal report within 8 hours after the fishing ends; and
+  - (ii) provide the disposal report to the chief executive before the close of the day on which the report must be completed; or
+- (b) if required to complete and provide a processing report, complete and provide the disposal report at the same time; or
+- (c) in any other case,—
+  - (i) complete the disposal report within 1 hour after the disposal is finished; and
+  - (ii) provide the disposal report to the chief executive before the close of the day on which the report must be completed.
 
 (4) In this regulation, **disposal** means any of the actions described in subclause (1)(a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 10 January 2019, by [regulation 11(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140457) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 10(1)(b): amended, on 10 January 2019, by [regulation 11(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140457) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 10(1A): inserted, on 10 January 2019, by [regulation 11(3)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140457) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 10(3): replaced, on 10 January 2019, by [regulation 11(4)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140457) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324152"></a>
 
@@ -274,20 +376,27 @@ The kinds of reports provided for by these regulations are—
 
 (2) The report must record—
 
-- (a) the types of fish or fish product landed and their quantities; and
+- (a) the types of fish or fish product landed; and
+- (aa) the greenweight of the fish or fish product that is conveyed or sold to a licensed fish receiver; and
 - (b) the date of the landing; and
 - (c) the destination type code; and
 - (d) any additional information specified in a circular.
 
 (3) The permit holder must—
 
-- (a) record the information referred to in subclause (2)(a) to (c) immediately after the landing is finished; and
-- (b) record the information referred to in subclause (2)(d) as soon as is practicable; and
-- (c) provide to the chief executive—
-  - (i) the information referred to in paragraph (a) immediately after it is recorded; and
-  - (ii) the information referred to in paragraph (b) by the close of the day on which it must be recorded.
+- (a) record the information referred to in subclause (2)(a), (b), (c), and (d) immediately after the landing is finished; and
+- (b) record the information referred to in subclause (2)(aa) (if applicable) not later than 15 days after the landing is finished; and
+- (c) provide to the chief executive the information referred to in subclause (2) by the close of the day on which it must be recorded.
 
 (4) This regulation does not apply to a landing that is also a disposal for the purposes of [regulation 10](#DLM7324150).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(a): replaced, on 10 January 2019, by [regulation 12(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140458) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 11(2)(aa): inserted, on 10 January 2019, by [regulation 12(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140458) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 11(3): replaced, on 10 January 2019, by [regulation 12(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140458) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324153"></a>
 
@@ -302,6 +411,12 @@ The kinds of reports provided for by these regulations are—
 ## Part 2 Monthly reports
 
 ### Monthly harvest returns
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 10 January 2019, by [regulation 13](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140459) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324156"></a>
 
@@ -342,7 +457,9 @@ SR 2001/188 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) A return need not record—
 
-- (a) fish that is recorded in another report under these regulations and for which the appropriate destination type code is specified in a circular; or
+- (a) fish—
+  - (i) that is recorded in a disposal report or landing report; and
+  - (ii) for which the appropriate destination type code is specified in a circular as not to be recorded on a monthly harvest return; or
 - (b) fish that is on board a vessel whose fishing trip spans a month; or
 - (c) fish that is—
   - (i) taken outside New Zealand fisheries waters; and
@@ -354,10 +471,7 @@ SR 2001/188 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) include the fish in the monthly harvest return for the month in which the exception ceased to apply; and
 - (b) comply with subclause (1)(b).
 
-(5) If subclause (4) applies to fish that is initially landed by being transferred from one vessel to another, the fish must be recorded—
-
-- (a) by the person who took the fish; but
-- (b) in the monthly harvest return for the month in which the fish was subsequently landed.
+(5) *\[Revoked\]*
 
 (6) If no fish are required to be reported for a month, the return must—
 
@@ -367,11 +481,18 @@ SR 2001/188 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2001/188 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 14(3)(a): replaced, on 10 January 2019, by [regulation 14(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140460) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 14(5): revoked, on 10 January 2019, by [regulation 14(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140460) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
+
 <a id="DLM7324158"></a>
 
 #### 15 Monthly harvest returns must be provided using return books
 
-A person required to provide a monthly harvest return must—
+(1) A person required to provide a monthly harvest return must—
 
 - (a) obtain a return book for the return from the chief executive; and
 - (b) record the required information—
@@ -379,7 +500,21 @@ A person required to provide a monthly harvest return must—
   - (ii) in accordance with any notes of the kind described in [regulation 16(2)(a)(ii)](#DLM7324159); and
 - (c) provide to the chief executive the top, or original, copy of the information recorded.
 
+(2) This regulation expires and is revoked on 1 December 2019.
+
 SR 2001/188 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
+
+2019-12-01
+
+[Fisheries (Reporting) Regulations 2017](#DLM7324100)
+
+Regulations 15–18 revoke themselves on 1 December 2019 (see rr 15(2), 16(3), 17(2), 18(2))
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): inserted, on 10 January 2019, by [regulation 15](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140461) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324159"></a>
 
@@ -396,23 +531,47 @@ SR 2001/188 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) the forms in a return book; or
   - (ii) any material referred to in paragraph (a).
 
+(3) This regulation expires and is revoked on 1 December 2019.
+
 SR 2001/188 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(3): inserted, on 10 January 2019, by [regulation 16](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140462) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324160"></a>
 
 #### 17 Return books must be retained
 
-A permit holder must retain a return book for monthly harvest returns until the last form contained in the book is completed.
+(1) A permit holder must retain a return book for monthly harvest returns until the last form contained in the book is completed.
+
+(2) This regulation expires and is revoked on 1 December 2019.
 
 SR 2001/188 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2): inserted, on 10 January 2019, by [regulation 17](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140463) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324161"></a>
 
 #### 18 Chief executive may authorise monthly harvest returns to be sent to different places
 
-The chief executive may, on request, authorise a person in writing to send 1 or more of the person’s monthly harvest returns to a place other than the place notified by the chief executive under [section 295](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the Act.
+(1) The chief executive may, on request, authorise a person in writing to send 1 or more of the person’s monthly harvest returns to a place other than the place notified by the chief executive under [section 295](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the Act.
+
+(2) This regulation expires and is revoked on 1 December 2019.
 
 SR 2001/188 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(2): inserted, on 10 January 2019, by [regulation 18](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140464) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324162"></a>
 
@@ -434,7 +593,18 @@ SR 2001/188 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) *See* [regulation 41](#DLM7324199) for the obligation to comply with the electronic reporting requirements.
 
+(6) A person who is required to complete and provide a monthly harvest return to the chief executive—
+
+- (a) must do it electronically on or from 1 December 2019; and
+- (b) may do it electronically before that date.
+
 SR 2001/188 [r 41F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(6): inserted, on 10 January 2019, by [regulation 19](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140465) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 ### Licensed fish receiver returns
 
@@ -792,15 +962,13 @@ A report must record the information required by these regulations in the manner
 
 #### 39 Reports must be retained for 7 years
 
-(1) A person required to provide a report must retain a copy of the report for at least 7 years after the date of completion of the report.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) does not apply to—
+- Regulation 39: revoked, on 10 January 2019, by [regulation 20](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140466) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
 
-- (a) a monthly harvest return; or
-- (b) a licensed fish receiver return; or
-- (c) an amendment to a return referred to in paragraph (a) or (b).
+</details>
 
-SR 2001/188 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md)
+*\[Revoked\]*
 
 <a id="DLM7324197"></a>
 
@@ -839,10 +1007,20 @@ A person required to provide a report electronically must do so in accordance wi
 
 #### 43 Chief executive must be notified of technical failure, etc
 
-If a person to whom [regulation 41](#DLM7324199) applies is unable to provide the report by the applicable deadline due to an accident, or a mechanical or technical failure, the person must, as soon as practicable,—
+(1) If a person to whom [regulation 41](#DLM7324199) applies is unable to provide the report by the applicable deadline due to an accident, or a mechanical or technical failure, the person must, as soon as practicable,—
 
 - (a) notify the chief executive of the reason why the person is unable to provide the report by the deadline; and
+- (aa) comply with any directions given by the chief executive under subclause (2); and
 - (b) provide the chief executive with the report in accordance with [regulations 41](#DLM7324199) and [42](#DLM7324200).
+
+(2) The chief executive may issue to a person to whom [regulation 41](#DLM7324199) applies any directions that the chief executive considers reasonably necessary for the purpose of managing any risks caused by the report not being provided on time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1)(aa): inserted, on 10 January 2019, by [regulation 21(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140467) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 43(2): inserted, on 10 January 2019, by [regulation 21(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140467) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 ### Chief executive’s powers
 
@@ -918,7 +1096,9 @@ SR 2001/188 [r 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (iii) the computer file format of reports:
   - (iv) the encryption and security of files containing reports:
 - (d) specifying non-fish species or declaring protected fish species for the purposes of [regulation 8(1)(a) or (b)](#DLM7324148):
-- (e) specifying kinds of fishing operations for the purposes of [regulation 9(1)(b)](#DLM7324149):
+- (e) specifying, for the purposes of [regulation 9(1)(b)](#DLM7324149),—
+  - (i) kinds of fishing operations; and
+  - (ii) vessels of a size and class:
 - (f) specifying destination type codes for the purposes of [regulation 14(3)(a)](#DLM7324157).
 
 (2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent practicable, any persons considered by the chief executive to be representative of the classes of persons likely to be substantially affected by the circular.
@@ -927,6 +1107,12 @@ SR 2001/188 [r 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) notice of the issue, amendment, or revocation of a circular; and
 - (b) an up-to-date version of the circular.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1)(e): replaced, on 10 January 2019, by [regulation 22](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140468) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324207"></a>
 
@@ -940,7 +1126,7 @@ A person commits an offence if the person—
 
 **Low penalty**
 
-- (a) fails to comply with the requirements of any of [regulations 17](#DLM7324160), [25(2)](#DLM7324172), [34 to 37](#DLM7324189), [39](#DLM7324196), and [40](#DLM7324197):
+- (a) fails to comply with the requirements of any of [regulations 17](#DLM7324160), [25(2)](#DLM7324172), [34 to 37](#DLM7324189), and [40](#DLM7324197):
 
 **Medium penalty**
 
@@ -948,7 +1134,7 @@ A person commits an offence if the person—
 - (c) provides a return required by [regulation 14](#DLM7324157) or [20](#DLM7324164) late, but within 1 month after the date on which it was due:
 - (d) provides an annual audit report required by [regulation 25(1)](#DLM7324172) late, but within 2 months after the date on which it was due:
 - (e) carries out the first audit of a newly licensed fish receiver late, but within 1 month after the end of the period specified in [regulation 25(3)](#DLM7324172):
-- (f) fails to comply with the requirements of any of [regulations 7(3)(a) to (c)](#DLM7324147), [10(3)(a)](#DLM7324150), [11(3)(a) and (b)](#DLM7324152), [12](#DLM7324153), [19(4)](#DLM7324162), [21](#DLM7324165), [23(2)(b)](#DLM7324169), [24(3)](#DLM7324170), and [41 to 44](#DLM7324199):
+- (f) fails to comply with the requirements of any of [regulations 7(3)(a) to (c)](#DLM7324147), [10(3)(a) to (c)](#DLM7324150), [11(3)(a) and (b)](#DLM7324152), [12](#DLM7324153), [19(4)](#DLM7324162), [21](#DLM7324165), [23(2)(b)](#DLM7324169), [24(3)](#DLM7324170), and [41 to 44](#DLM7324199):
 
 **High penalty**
 
@@ -956,7 +1142,17 @@ A person commits an offence if the person—
 - (h) fails to provide a return required by [regulation 14](#DLM7324157) or [20](#DLM7324164) before, on, or within 1 month after the date on which it was due:
 - (i) fails to provide an annual audit report required by [regulation 25(1)](#DLM7324172) before, on, or within 2 months after the date on which it was due:
 - (j) fails to carry out the first audit of a newly licensed fish receiver before, at, or within 1 month after the end of the period specified in [regulation 25(3)](#DLM7324172):
-- (k) fails to comply with the requirements of any of [regulations 26 to 31](#DLM7324173) and [45(1)(b)](#DLM7324204).
+- (k) fails to comply with the requirements of any of regulations [7AAA(1)](#LMS152862), [7AAAB(1)](#LMS152864), [26 to 31](#DLM7324173), and [45(1)(b)](#DLM7324204):
+- (l) fails to comply with a direction of the chief executive issued to that person in accordance with [regulation 43(2)](#DLM7324201).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(a): amended, on 10 January 2019, by [regulation 23(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140469) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 48(f): amended, on 10 January 2019, by [regulation 23(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140469) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 48(k): amended, on 10 January 2019, by [regulation 23(3)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140469) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Regulation 48(l): inserted, on 10 January 2019, by [regulation 23(4)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140469) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
 
 <a id="DLM7324209"></a>
 
@@ -1048,23 +1244,26 @@ In this Part,—
 
 <a id="LMS74890"></a>
 
-#### 4 Provisions applying between 16 August 2018 and 31 July 2020
+#### 4 Provisions applying from 16 August 2018 to 9 January 2019
 
-In the period on and from 16 August 2018 to 31 July 2020, the provisions set out in [Part 2](#LMS75053) of this schedule apply, instead of [regulations 7 to 50](#DLM7324147), to every permit holder, except the holder of a permit under which a vessel that has an overall length that exceeds 28 m is being used in fishing with a trawl net.
+In the period on and from 16 August 2018 to 9 January 2019, the provisions set out in [Part 2](#LMS75053) of this schedule apply, instead of [regulations 7 to 50](#DLM7324147), to every permit holder, except the holder of a permit under which a vessel that has an overall length that exceeds 28 m is being used in fishing with a trawl net.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 4: inserted, on 16 August 2018, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) of the Fisheries (Transitional Reporting) Amendment Regulations 2018 (LI 2018/140).
+- Schedule 1 clause 4 heading: amended, on 10 January 2019, by [regulation 24(1)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140470) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+- Schedule 1 clause 4: amended, on 10 January 2019, by [regulation 24(2)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140470) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
 
 </details>
 
 <a id="LMS75053"></a>
 
-## Part 2 Provisions applying between 16 August 2018 and 31 July 2020
+## Part 2 Provisions applying between 16 August 2018 and 1 December 2019
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 2: inserted, on 16 August 2018, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) of the Fisheries (Transitional Reporting) Amendment Regulations 2018 (LI 2018/140).
+- Schedule 1 Part 2 heading: amended, on 10 January 2019, by [regulation 24(3)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140470) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
 
 </details>
 
@@ -2160,7 +2359,78 @@ SR 2001/188 [r 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 50 Schedules 2 and 3 of 2001 regulations
 
-In the period on and from 16 August 2018 to the close of 31 July 2020, [Schedules 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of the 2001 regulations, which set out forms and codes for reporting purposes, apply, for the purposes of [clauses 5](#LMS74994), [8](#LMS74998), [17](#LMS75009), [22](#LMS75015), and [30](#LMS75024) of subpart 1, with any necessary modifications as if those schedules had not been revoked.
+In the period on and from 16 August 2018 to the close of 1 December 2019, [Schedules 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) of the 2001 regulations, which set out forms and codes for reporting purposes, apply, for the purposes of [clauses 5](#LMS74994), [8](#LMS74998), [17](#LMS75009), [22](#LMS75015), and [30](#LMS75024) of subpart 1, with any necessary modifications as if those schedules had not been revoked.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 50: amended, on 10 January 2019, by [regulation 24(4)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140470) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
+
+<a id="LMS152919"></a>
+
+## Part 3 Provisions relating to these regulations as amended by the Fisheries (Reporting) Amendment Regulations 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 10 January 2019, by [regulation 24(5)](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140470) of the Fisheries (Reporting) Amendment Regulations 2018 (LI 2018/259).
+
+</details>
+
+<a id="LMS152914"></a>
+
+#### 51 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**ACE holdings** means annual catch entitlement
+
+**new reporting requirements** means [regulations 7 to 50](#DLM7324147) of the regulations as amended by the [Fisheries (Reporting) Amendment Regulations 2018](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140440)
+
+**permit** means a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act.
+
+<a id="LMS152916"></a>
+
+#### 52 How new reporting requirements apply to person who holds permit granted before 14 January 2019
+
+A person who holds a permit granted before 14 January 2019—
+
+- (a) must comply with the new reporting requirements on and from the date in column 3 of the table that corresponds to the permit holder’s total ACE holding as at 30 September 2017; and
+- (b) must comply with [Part 2](#LMS75053) of this Schedule before that date; but
+- (c) may, on and from the date specified in column 2 of the table, comply with the new reporting requirements instead of [Part 2](#LMS75053) of this Schedule.
+
+  | **Permit holder’s total ACE holding as at 30 September 2017** | **Permissible date** | **Compliance date** |
+  | --- | --- | --- |
+  | 2,000 tonnes and over | 14 January 2019 | 1 May 2019 |
+  | 180–1,999.99 tonnes | 1 May 2019 | 1 June 2019 |
+  | 45–179.99 tonnes | 1 June 2019 | 1 July 2019 |
+  | 24–44.99 tonnes | 1 July 2019 | 1 August 2019 |
+  | 11–23.99 tonnes | 1 August 2019 | 1 September 2019 |
+  | 4.50–10.99 tonnes | 1 September 2019 | 1 October 2019 |
+  | 1–4.49 tonnes | 1 October 2019 | 1 November 2019 |
+  | Less than 1 tonne | 1 November 2019 | 1 December 2019 |
+
+<a id="LMS152917"></a>
+
+#### 53 New reporting requirements apply to person who is granted permit on and from 14 January 2019
+
+(1) A person who is granted a permit on and from 14 January 2019 must comply with the new reporting requirements on and from the date that the permit is granted.
+
+(2) However, if that person held a permit between 1 October 2017 and 14 January 2019,—
+
+- (a) subclause (1) does not apply to the person; and
+- (b) the person must instead comply with the new reporting requirements on and from a date determined in accordance with [clause 52](#LMS152916), except that a person who did not have a total ACE holding as at 30 September 2017 must be treated as if their total ACE holding as at that date was less than 1 tonne.
+
+<a id="LMS152918"></a>
+
+#### 54 How new reporting requirements affect fishing under multiple permits
+
+(1) This clause applies if—
+
+- (a) a vessel is used for fishing by a permit holder who is required to comply with the new reporting requirements on and from a date determined in accordance with this Part (the **earliest compliance date)**; and
+- (b) that same vessel is used for fishing by 1 or more other permit holders who are required to comply with the new reporting requirements on and from a later date.
+
+(2) The new reporting requirements apply, on and from the earliest compliance date, to all permit holders who use the vessel to fish.
 
 <a id="DLM7324222"></a>
 
@@ -2375,5 +2645,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Reporting) Amendment Regulations 2018](../2018/259-fisheries-reporting-amendment-regulations-2018.md#LMS140440) (LI 2018/259)
 
 [Fisheries (Transitional Reporting) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) (LI 2018/140)
