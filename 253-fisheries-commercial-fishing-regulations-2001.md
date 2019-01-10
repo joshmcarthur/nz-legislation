@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2019-01-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 10 January 2019
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -1671,15 +1671,33 @@ SR 1986/215 r 47
 
 - (a) must be notified on an Internet site maintained by or on behalf of the Ministry; and
 - (b) may be given on the terms and conditions that the chief executive thinks fit (for example, relating to the areas in which the net may be used and the species that may be targeted); and
-- (c) is no longer in effect if any of those terms and conditions are not complied with.
+- (c) *\[Revoked\]*
 
-(4) A person who has been given an approval for the use of a trawl net may apply to vary 1 or more of the terms or conditions of the approval.
+(4) The terms and conditions of an approval may be varied by the chief executive—
 
-(5) *See* [clause 13A](#DLM7459358) of Schedule 2 for the fee that must be paid in relation to an application.
+- (a) on the application of the person who applied for the approval; or
+- (b) at the chief executive’s own initiative if satisfied that the variation is necessary to address a risk to ensuring sustainability that was not known at the time the approval was first given.
+
+(5) A variation of the terms and conditions of an approval—
+
+- (a) must be notified on an Internet site maintained by or on behalf of the Ministry; and
+- (b) takes effect 28 days after it is notified.
+
+(6) A person who uses a trawl net that has been approved under this regulation must comply with the terms and conditions of its approval (as varied from time to time).
+
+(7) If a person fails to comply with the terms and conditions of an approval, the approval ceases to have effect in respect of that person.
+
+(8) *See* [clause 13A](#DLM7459358) of Schedule 2 for the fee that must be paid in relation to an application.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 71A: inserted, on 1 October 2017, by [regulation 7](../2017/157-fisheries-trawling-amendment-regulations-2017.md#DLM7330591) of the Fisheries (Trawling) Amendment Regulations 2017 (LI 2017/157).
+- Regulation 71A(3)(c): revoked, on 10 January 2019, by [regulation 4(1)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
+- Regulation 71A(4): replaced, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
+- Regulation 71A(5): replaced, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
+- Regulation 71A(6): inserted, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
+- Regulation 71A(7): inserted, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
+- Regulation 71A(8): inserted, on 10 January 2019, by [regulation 4(2)](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141224) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
 
 </details>
 
@@ -2060,12 +2078,13 @@ SR 1986/215 r 56A
 
 (1) A person commits an offence who contravenes or fails to comply with [regulation 6](#DLM77026).
 
-(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), or [80A](#DLM6700827).
+(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), or [80A](#DLM6700827).
 
 (3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(2): amended, on 10 January 2019, by [regulation 5](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141225) of the Fisheries (Commercial Fishing) Amendment Regulations 2018 (LI 2018/261).
 - Regulation 84(2): amended, on 20 December 2015, by [regulation 8(1)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 84(2): amended, on 1 October 2013, by [regulation 7](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548031) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
 - Regulation 84(2): amended, on 1 October 2009, by [regulation 7(1)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
@@ -2716,7 +2735,7 @@ The space between adjacent letters that have sloping sides must not be more that
 
 Martin Bell,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the Legislation Act 2012.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 September 2001.
 
@@ -2735,6 +2754,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2018](../2018/261-fisheries-commercial-fishing-amendment-regulations-2018.md#LMS141217) (LI 2018/261)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2017](../2017/230-fisheries-commercial-fishing-amendment-regulations-2017.md#DLM7395906) (LI 2017/230)
 
@@ -2768,11 +2789,11 @@ Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2008](../2008/26-fisheries-commercial-fishing-amendment-regulations-2008.md#DLM1164924) (SR 2008/26)
 
-[Fisheries (Commercial Fishing Amendment Regulations (No 2) 2007](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972162) (SR 2007/252)
+[Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972162) (SR 2007/252)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2007](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426784) (SR 2007/32)
 
-[Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426784) (SR 2006/235)
+[Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006](../2006/235-fisheries-commercial-fishing-amendment-regulations-no-2-2006.md#DLM404509) (SR 2006/235)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 5) 2004](../2004/443-fisheries-commercial-fishing-amendment-regulations-no-5-2004.md#DLM305356) (SR 2004/443)
 
