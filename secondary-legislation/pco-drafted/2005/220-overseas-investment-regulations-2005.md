@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2019-01-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 14 January 2019
 
 Silvia Cartwright, Governor-General
 
@@ -2632,6 +2632,7 @@ In this subpart, **Singaporean investor**—
   - (iii) Japan:
   - (iv) Mexico:
   - (v) Singapore:
+  - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
 - (c) the Republic of Korea
 
@@ -2643,6 +2644,7 @@ In this subpart, **Singaporean investor**—
   - (iii) Japan:
   - (iv) Mexico:
   - (v) Singapore:
+  - (vi) Viet Nam:
 - (b) a person who is a permanent resident of a party to the CPTPP Agreement listed in paragraph (a):
 - (c) a person who is a citizen or permanent resident under the laws of the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
 - (d) a national of the Republic of Korea as defined by paragraph (a) of the definition of national in Article 1.5 of the Korea FTA
@@ -2655,6 +2657,7 @@ In this subpart, **Singaporean investor**—
   - (iii) Japan:
   - (iv) Mexico:
   - (v) Singapore:
+  - (vi) Viet Nam:
 - (b) the Separate Customs Territory of Taiwan, Penghu, Kinmen, and Matsu:
 - (c) the territory for the Republic of Korea as defined by paragraph (a) of the definition of territory in Article 1.5 of the Korea FTA.
 
@@ -2663,6 +2666,9 @@ In this subpart, **Singaporean investor**—
 <details><summary>Amendment history</summary>
 
 - Regulation 85: inserted, on 30 December 2018, by [regulation 5](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119666) of the Overseas Investment (CPTPP) Amendment Regulations 2018 (LI 2018/224).
+- Regulation 85(1) **type A enterprise** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(1)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A individual** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(2)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
+- Regulation 85(1) **type A territory** paragraph (a)(vi): inserted, on 14 January 2019, by [regulation 4(3)](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140744) of the Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018 (LI 2018/252).
 
 </details>
 
@@ -3674,7 +3680,7 @@ Infratil Limited
 
 ## Schedule 5 Exemptions for Australian investors from requirement for consent in respect of certain overseas investments in significant business assets
 
-[r 36A](#DLM5051601)
+[r 61](#DLM5051601)
 
 <details><summary>Amendment history</summary>
 
@@ -4027,6 +4033,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Overseas Investment (CPTPP–Viet Nam) Amendment Regulations 2018](../2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md#LMS140734) (LI 2018/252)
 
 [Overseas Investment (CPTPP) Amendment Regulations 2018](../2018/224-overseas-investment-cptpp-amendment-regulations-2018.md#LMS119473) (LI 2018/224)
 
