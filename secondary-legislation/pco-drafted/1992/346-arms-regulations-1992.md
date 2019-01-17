@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2019-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 17 January 2019
 
 Catherine A Tizard, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 7th day of December 1992
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the New Zealand Police.
 
-Pursuant to [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -40,6 +40,14 @@ Pursuant to [section 74](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (2) These regulations shall come into force on 11 December 1992.
 
+### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 January 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
 <a id="DLM168893"></a>
 
 #### 2 Interpretation
@@ -50,13 +58,45 @@ In these regulations, unless the context otherwise requires,—
 
 **armoury contractor** means a person who, under a contract with the Chief of Defence Force, is administering 1 or more defence armouries
 
-**defence area** has the meaning given to that term by section 2(1) of the Defence Act 1990
+**commissioned officer of Police** means a constable who is of or above the level of position of inspector
 
-**defence armoury** means an armoury of the New Zealand Defence Force.
+**defence area** has the meaning given to that term by [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**defence armoury** means an armoury of the New Zealand Defence Force
+
+**Internet site** means an Internet site maintained by, or on behalf of, the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2: substituted, on 15 June 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/155-arms-amendment-regulations-1998.md) of the Arms Amendment Regulations 1998 (SR 1998/155).
+- Regulation 2 **commissioned officer of Police**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 2 **Internet site**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153447"></a>
+
+#### 2A Provisions for making applications, etc, electronically through Internet site
+
+(1) A provision in these regulations for an application to be made electronically through an Internet site, or for some other thing to be done in that manner, applies only when the Commissioner, on an Internet site, offers to receive that application or permits that other thing to be done electronically through that Internet site.
+
+(2) Until the Commissioner makes that offer or gives that permission, and during any period when the Internet site is not accessible for any reason, the application must be made or the other thing must done in an alternative manner provided for in or under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 17 January 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153449"></a>
+
+#### 2B General qualification on provisions for making applications electronically through Internet site
+
+Despite a provision in these regulations for an application to be made electronically through an Internet site, a person must make their application under that provision in writing, in hard copy form, if a commissioned officer of Police requires them to do so (regardless of whether, at the time the requirement is made, the person has already commenced their application electronically through an Internet site).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2B: inserted, on 17 January 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 
 </details>
 
@@ -66,7 +106,15 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Application for dealer’s licence
 
-(1) Every application for a dealer’s licence shall be in writing and shall be signed by the applicant.
+(1) An application for a dealer’s licence must be made—
+
+- (a) in writing in hard copy form; or
+- (b) electronically through an Internet site.
+
+(1A) An application in writing in hard copy form must be—
+
+- (a) signed by the applicant; and
+- (b) delivered to the Arms Office nearest to the place of business named in the application.
 
 (2) The application shall state—
 
@@ -80,23 +128,50 @@ In these regulations, unless the context otherwise requires,—
 
 (3) Where the applicant wishes to carry on business at more than 1 address, the applicant shall apply for a separate licence in respect of each address.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): replaced, on 17 January 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 3(1A): inserted, on 17 January 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
 <a id="DLM169105"></a>
 
 #### 4 Place of application
 
-Every application for a dealer’s licence shall be delivered to the Arms Office nearest to the place of business named in the application.
+<details><summary>Amendment history</summary>
+
+- Regulation 4: revoked, on 17 January 2019, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM169106"></a>
 
 #### 5 Form of dealer’s licence
 
-The Commissioner may from time to time prescribe the form of a dealer’s licence.
+<details><summary>Amendment history</summary>
+
+- Regulation 5: revoked, on 17 January 2019, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM169107"></a>
 
 #### 6 Application in relation to gun show
 
-(1) Every application under [section 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall be in writing and shall be signed by the applicant.
+(1) A licensed dealer who wishes to apply for the consent of a commissioned officer of Police for the purposes of [section 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act must make that application—
+
+- (a) in writing in hard copy form; or
+- (b) electronically through an Internet site.
+
+(1A) An application in writing in hard copy form must be—
+
+- (a) signed by the applicant; and
+- (b) delivered to the Arms Office nearest to the place at which the gun show is to be held.
 
 (2) The application shall state—
 
@@ -104,7 +179,15 @@ The Commissioner may from time to time prescribe the form of a dealer’s licenc
 - (b) the address of the place at which the gun show is to be conducted; and
 - (c) the period (not exceeding 5 days) over which the gun show is to be held.
 
-(3) The application shall be delivered to the Arms Office nearest to the place at which the gun show is to be conducted.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): replaced, on 17 January 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 6(1A): inserted, on 17 January 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 6(3): revoked, on 17 January 2019, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM169108"></a>
 
@@ -139,16 +222,27 @@ The Commissioner may from time to time prescribe the form of a dealer’s licenc
 
 (6) The particulars stated in subclauses (2) to (5) must be recorded by the licensed dealer in the book required by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act to be kept by the licensed dealer at the place of business referred to in the licence.
 
-(7) The book must be so kept as to disclose readily the particulars required to be recorded in it.
+(7) If a licensed dealer keeps their book in hard copy form, it must be so kept as to disclose readily the particulars required to be recorded in it.
+
+(7A) The book may be kept as an electronic record if—
+
+- (a) the integrity of the particulars and the other information that must be entered into that record is maintained in a manner that ensures that the information remains complete and unaltered; and
+- (b) the licensed dealer has in place and maintains the systems and processes necessary to enable the licensed dealer to access and provide to a member of the Police, on request, the particulars and other information entered into that record, at any time during the 5-year period specified in subclause (10).
 
 (8) Each entry must be made at or immediately following the time of the transaction to which it relates.
 
-(9) Every book kept under [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act by a licensed dealer must be retained by the dealer for at least 5 years after the date of the last entry in it.
+(9) A licensed dealer who keeps their book under [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act in hard copy form must retain the book for at least 5 years from the date of the last entry in the book.
+
+(10) A licensed dealer who keeps their book as an electronic record must retain each record of the particulars and other information entered into that record in respect of an item to which this regulation applies for at least 5 years from the date on which the record is entered.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: replaced, on 11 December 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Regulation 7(4)(e): amended, on 11 December 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/465-arms-records-of-licensed-dealers-amendment-regulations-2013.md) of the Arms (Records of Licensed Dealers) Amendment Regulations 2013 (SR 2013/465).
+- Regulation 7(7): amended, on 17 January 2019, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 7(7A): inserted, on 17 January 2019, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 7(9): replaced, on 17 January 2019, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 7(10): inserted, on 17 January 2019, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 
 </details>
 
@@ -190,28 +284,40 @@ Every dealer’s licence shall be subject to the following conditions:
 
 <a id="DLM169112"></a>
 
-#### 10 Permits to import firearms, pistols, military style semi-automatic firearms, starting pistols, restricted airguns, or restricted weapons
+#### 10 Applications for permits to import firearms, pistols, military style semi-automatic firearms, starting pistols, restricted airguns, restricted weapons, or parts
 
-(1) Every application for a permit to import any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon into New Zealand shall be in writing and shall be signed by the applicant.
+(1) An application for a permit to import a firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon, or any part of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon into New Zealand must be made—
 
-(2) The application shall state—
+- (a) in writing in hard copy form, in accordance with subclause (2); or
+- (b) electronically through an Internet site.
+
+(2) An application in writing in hard copy form must be—
+
+- (a) signed by the applicant; and
+- (b) delivered to the Arms Office nearest to—
+  - (i) the applicant’s place of business; or
+  - (ii) the applicant’s residence; or
+  - (iii) the place at which the item proposed to be imported is to be landed in New Zealand.
+
+(3) The application must state—
 
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
-- (c) the quantity to be imported; and
-- (d) the description and country of origin of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon to be imported; and
-- (e) the name of the manufacturer of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; and
-- (f) the place at which the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon is to be landed in New Zealand; and
-- (g) where the application relates to a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon, the special reasons why the pistol, military style semi-automatic firearm, or restricted weapon should be allowed into New Zealand.
+- (c) a description of—
+  - (i) the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon that is to be imported:
+  - (ii) the part of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon that is to be imported; and
+- (d) in relation to each item described,—
+  - (i) its country of origin; and
+  - (ii) the quantity to be imported; and
+  - (iii) the name of the manufacturer; and
+  - (iv) the place at which the item is to be landed in New Zealand; and
+- (e) if the application is for a permit to import a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon, or any part of a pistol, military style semi-automatic firearm, or restricted weapon, the special reasons why that item should be allowed into New Zealand.
+
+(4) In this regulation, **New Zealand** has the same meaning as in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10 heading: amended, on 11 December 2013, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 10(1): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 10(2)(d): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 10(2)(e): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 10(2)(f): amended, on 11 December 2013, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 10(2)(g): amended, on 11 December 2013, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 10: replaced, on 17 January 2019, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 
 </details>
 
@@ -219,13 +325,13 @@ Every dealer’s licence shall be subject to the following conditions:
 
 #### 11 Place of application
 
-Every application for a permit to import any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon into New Zealand shall be delivered to the Arms Office nearest to the place of business or the place of residence of the applicant or the place at which the firearms are to be landed.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11: amended, on 11 December 2013, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 11: revoked, on 17 January 2019, by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM169114"></a>
 
@@ -246,27 +352,38 @@ Every application for a permit to import any firearm, pistol, military style sem
 
 #### 13 Notification of importation
 
-(1) Every person who imports any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon into New Zealand pursuant to a permit issued under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall, within 30 days after the day on which the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon is so imported, deliver notice in writing of the importation to the Arms Office from which the permit was issued.
+(1) This regulation applies to a person who imports one of the following items into New Zealand under a permit issued for the purposes of [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act:
 
-(2) The notice shall state—
+- (a) a firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; or
+- (b) a part of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon.
+
+(1A) Every person to whom this regulation applies must, within 30 days after the date on which the item is imported, notify the Police of the matters specified in subclause (2) by—
+
+- (a) delivering a notice in writing in hard copy form to the Arms Office from which the permit was issued if the application for the permit to import the item was made in writing in hard copy form; or
+- (b) lodging a notice electronically through an Internet site if the application for the permit to import the item was made electronically through an Internet site.
+
+(2) The matters that must be notified are—
 
 - (a) the full name of the applicant; and
 - (b) the address and occupation of the applicant; and
 - (c) the quantity imported; and
-- (d) the description and country of origin of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon imported, which description shall include the serial number or identification number of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; and
+- (d) the description and country of origin of the item imported, including the serial number or identification number of the item; and
 - (e) the name of the manufacturer of the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon; and
 - (f) the place at which the firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon was landed in New Zealand; and
 - (g) the date of importation; and
 - (h) the date on which and the place at which the permit under [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act was issued.
 
-(3) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes subclause (1).
+(3) Every person commits an offence and is liable on conviction to a fine not exceeding $400 who contravenes this regulation.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13(1): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
-- Regulation 13(2)(d): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 13(1): replaced, on 17 January 2019, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 13(1A): inserted, on 17 January 2019, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 13(2): amended, on 17 January 2019, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 13(2)(d): replaced, on 17 January 2019, by [regulation 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(3)(e): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Regulation 13(2)(f): amended, on 11 December 2013, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
+- Regulation 13(3): amended, on 17 January 2019, by [regulation 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 13(3): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -275,20 +392,27 @@ Every application for a permit to import any firearm, pistol, military style sem
 
 <a id="DLM169117"></a>
 
-#### 14 Applicants to undergo theoretical test
+#### 14 Applicant for firearms licence must undergo course of training and pass tests
 
 Every applicant for a firearms licence shall, unless a commissioned officer of Police otherwise directs,—
 
 - (a) undergo a course of training which is conducted by a member of the Police or a person approved for the purpose by a member of the Police and which is designed to teach the applicant to handle firearms safely; and
-- (b) pass such theoretical tests as may be required to determine the applicant’s ability to handle firearms safely (being tests conducted by a member of the Police or a person approved for the purpose by a member of the Police).
+- (b) pass such tests as may be required to determine the applicant’s ability to handle firearms safely (being tests conducted by a member of the Police or a person approved for the purpose by a member of the Police).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14 heading: amended, on 17 January 2019, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 14(b): amended, on 17 January 2019, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM169118"></a>
 
 #### 15 Supply of particulars for firearms licence
 
-(1) Every application for a firearms licence shall be in writing, and shall be signed by the applicant.
+(1) *\[Revoked\]*
 
-(2) The application shall state—
+(2) Every application for a firearms licence must state—
 
 - (a) the full name of the applicant; and
 - (b) the date of birth of the applicant; and
@@ -300,22 +424,46 @@ Every applicant for a firearms licence shall, unless a commissioned officer of P
 - (h) whether the applicant has been convicted of any offence, whether in New Zealand or any other country; and
 - (i) whether the applicant has previously made application to be issued with a firearms licence whether in New Zealand or any other country and has been refused.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): revoked, on 17 January 2019, by [regulation 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 15(2): amended, on 17 January 2019, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
 <a id="DLM169119"></a>
 
-#### 16 Place of application
+#### 16 Manner of application
 
-(1) An applicant for a firearms licence shall attend in person at an Arms Office and shall complete at that Arms Office his or her application for a firearms licence.
+(1) An application for a firearms licence must be made—
 
-(2) The Arms Office at which the applicant attends shall be either—
+- (a) in writing in hard copy form; or
+- (b) electronically through an Internet site.
 
-- (a) the Arms Office nearest to the applicant’s place of employment; or
-- (b) the Arms Office nearest to the applicant’s place of residence.
+(2) An application in writing in hard copy form must be—
+
+- (a) signed by the applicant; and
+- (b) delivered to—
+  - (i) the Arms Office nearest to the applicant’s place of employment; or
+  - (ii) the Arms Office nearest to the applicant’s place of residence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: replaced, on 17 January 2019, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM169120"></a>
 
 #### 17 Form of firearms licence
 
-The Commissioner may from time to time prescribe the form of a firearms licence.
+<details><summary>Amendment history</summary>
+
+- Regulation 17: revoked, on 17 January 2019, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM169121"></a>
 
@@ -364,7 +512,43 @@ Nothing in [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guid
 - (a) a dog training dummy launcher:
 - (b) an improvised explosive device disrupter.
 
-### Endorsements in respect of pistols
+### Endorsements in respect of pistols, military style semi-automatic firearms, and restricted weapons
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 17 January 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153528"></a>
+
+#### 20A Manner of applying for endorsement in respect of pistol or restricted weapon
+
+An application for an endorsement in respect of a pistol or restricted weapon under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act must be made—
+
+- (a) in writing in hard copy form; or
+- (b) electronically through an Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 17 January 2019, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153530"></a>
+
+#### 20B Manner of applying for endorsement in respect of military style semi-automatic firearm
+
+An application for an endorsement in respect of a military style semi-automatic firearm under [section 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act must be made—
+
+- (a) in writing in hard copy form; or
+- (b) electronically through an Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20B: inserted, on 17 January 2019, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM169126"></a>
 
@@ -375,6 +559,12 @@ Nothing in [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guid
 (2) The class of person specified in subclause (1) is in addition to the classes of persons specified in paragraphs (a) to (f) of [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
 
 ### Conditions of endorsements in respect of pistols and restricted weapons
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 January 2019, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM169128"></a>
 
@@ -400,13 +590,51 @@ that endorsement shall be subject to the condition that that person shall not un
 
 ### Endorsements in respect of pistols, military style semi-automatic firearms, and restricted weapons
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 January 2019, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
 <a id="DLM169130"></a>
 
 #### 23 Forms of endorsement
 
-The Commissioner may from time to time prescribe the form of any endorsement made on a firearms licence under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act.
+<details><summary>Amendment history</summary>
+
+- Regulation 23: revoked, on 17 January 2019, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+*\[Revoked\]*
 
 ### Permits to procure pistols, military style semi-automatic firearms, and restricted weapons
+
+<a id="LMS153545"></a>
+
+#### 23A Manner of applying for permit to procure
+
+(1) Every application for a permit to procure a pistol, military style semi-automatic firearm, or restricted weapon must be made—
+
+- (a) in writing in hard copy form; or
+- (b) electronically through an Internet site.
+
+(2) An application for a permit to procure an item described in subclause (1) may be made electronically through an Internet site only if—
+
+- (a) the person intending to apply for the permit through the Internet site has—
+  - (i) provided the information specified in [regulation 24(1)(d) to (g)](#DLM169132) to the Police through the Internet site; and
+  - (ii) received an application number; and
+  - (iii) provided that application number to the person intending to hand over possession of the item; and
+- (b) after receiving the application number, the person intending to hand over possession of the item has agreed to complete the transaction through the Internet site by doing the following through that site:
+  - (i) checking the information that the person intending to take possession of the item has provided under [regulation 24(1)(d) to (g)](#DLM169132) and confirming that it is correct; and
+  - (ii) providing a description of the item, including the make, model, calibre, and serial number or identification number (if it has one at that time) of the item; and
+  - (iii) confirming that they agree to provide through the Internet site the date of transfer of the item and the serial number or identification number of the item transferred (if that number has not already been provided under subparagraph (ii)) not later than 7 days after the date of the transfer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 17 January 2019, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM169132"></a>
 
@@ -428,16 +656,28 @@ The Commissioner may from time to time prescribe the form of any endorsement mad
 
 #### 25 Place of application
 
-Every application for a permit to procure a pistol, military style semi-automatic firearm, or restricted weapon shall be delivered to either—
+Every application in writing in hard copy form for a permit to procure a pistol, military style semi-automatic firearm, or restricted weapon shall be delivered to either—
 
 - (a) the Arms Office nearest to the applicant’s address; or
 - (b) the Arms Office nearest to the applicant’s place of employment.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25: amended, on 17 January 2019, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
 <a id="DLM169134"></a>
 
-#### 26 Delivery of permit
+#### 26 Delivery of permit in writing in hard copy form
 
-(1) Every person who pursuant to a permit to procure a pistol, military style semi-automatic firearm, or restricted weapon obtains possession of any pistol, military style semi-automatic firearm, or restricted weapon shall deliver the permit to the person handing over possession of the pistol, military style semi-automatic firearm, or restricted weapon.
+(1) This regulation applies when a person—
+
+- (a) applies in writing in hard copy form for a permit to procure a pistol, military style semi-automatic firearm, or restricted weapon; and
+- (b) is issued with the permit; and
+- (c) takes possession of that pistol, military style semi-automatic firearm, or restricted weapon under the permit.
+
+(1A) The person taking possession of the pistol, military style semi-automatic firearm, or restricted weapon must deliver the permit to the person handing over possession of that item.
 
 (2) The person handing over possession of the pistol, military style semi-automatic firearm, or restricted weapon—
 
@@ -449,6 +689,43 @@ Every application for a permit to procure a pistol, military style semi-automati
 - (b) shall then return the permit to the person obtaining possession of the pistol, military style semi-automatic firearm, or restricted weapon.
 
 (3) The person obtaining possession of the pistol, military style semi-automatic firearm, or restricted weapon shall forthwith return the permit to the Arms Office at which the permit was issued and, at that Arms Office, produce the pistol, military style semi-automatic firearm, or restricted weapon to a member of the Police for inspection.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26 heading: amended, on 17 January 2019, by [regulation 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 26(1): replaced, on 17 January 2019, by [regulation 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 26(1A): inserted, on 17 January 2019, by [regulation 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153554"></a>
+
+#### 26A Delivery of permit through Internet site
+
+(1) This regulation applies when—
+
+- (a) the parties to an intended transfer of possession of a pistol, military style semi-automatic firearm, or restricted weapon have completed the process set out in [regulation 23(2)](#DLM169130); and
+- (b) the person intending to take possession of the item is issued with a permit to procure that item and takes possession of it under the permit.
+
+(2) The person handing over possession of the pistol, military style semi-automatic firearm, or restricted weapon must notify the Police, through the Internet site, of the date of the transfer and the serial number or identification number of the item transferred (if that number has not already been provided under [regulation 23(2)(b)(ii)](#DLM169130)) not later than 7 days after the date of the transfer.
+
+(3) The person taking possession of the item must—
+
+- (a) notify the Police, through the Internet site, of the date on which the person took possession of the item, not later than 14 days after taking possession; and
+- (b) present it to the Police for inspection.
+
+(4) The item must be presented by displaying it to a member of the Police by means of a video telecommunications (or other) system recognised by the Police, in a manner that enables the member of the Police to determine whether it is the same as the item described in the person’s application for a permit to procure and verify the serial number or identification number provided to the Police by the person handing over possession.
+
+(5) However, if the member of the Police is unable to confirm to their satisfaction that the pistol, military style semi-automatic firearm, or restricted weapon that they are inspecting is the same as the item described, or unable to verify the serial number or identification number to their satisfaction,—
+
+- (a) the member of the Police may require the person to present the item for inspection at a specified Arms Office within 7 days; and
+- (b) the person obtaining possession must comply with that requirement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26A: inserted, on 17 January 2019, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM169135"></a>
 
@@ -486,6 +763,50 @@ Every application for a permit to procure a pistol, military style semi-automati
 
 (5) Every permit under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act and every firearms licence that is endorsed under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) or [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act shall be deemed to be issued subject to the condition that every person who is lawfully entitled to possession of a pistol, military style semi-automatic firearm, or restricted weapon by virtue of that permit or firearms licence (as so endorsed) will observe the provisions of this regulation to the extent that they are applicable to that person.
 
+### Authorisations for Commissioner to prescribe forms, etc, and give directions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153587"></a>
+
+#### 28A Applications, etc, in electronic form must comply with other prescribed requirements
+
+An application or other thing that, under these regulations, may be made or done electronically through an Internet site must be made or done in accordance with the requirements that the Commissioner prescribes under [regulation 28B](#LMS153591) (if any) as well as the requirements specified in these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28A: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153591"></a>
+
+#### 28B Commissioner may prescribe, approve, and require use of forms, etc
+
+The Commissioner may prescribe or approve forms (including electronic forms) of applications, permits, licences, endorsements, registers, and other documents required for the purposes of the Act and require that those forms be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28B: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
+<a id="LMS153661"></a>
+
+#### 28C Commissioner may direct who may issue licences, etc, and grant endorsements
+
+The Commissioner may direct that only certain members of the Police may issue permits or licences or grant endorsements under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28C: inserted, on 17 January 2019, by [regulation 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM169138"></a>
@@ -503,22 +824,51 @@ Every application for a permit to procure a pistol, military style semi-automati
 - (b) to tell the person in possession of the pistol, military style semi-automatic firearm, or restricted weapon that the power is being exercised pursuant to subclause (1); and
 - (c) if he or she is not in uniform, to produce on initial entry, and, if requested, at any subsequent time, evidence that he or she is a member of the Police.
 
+<a id="LMS153663"></a>
+
+#### 29A Endorsement on mail order for sale of firearm or ammunition
+
+A person who wishes to apply for a member of the Police to endorse a written order for a firearm or ammunition for the purposes of [section 43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act may submit the order—
+
+- (a) by delivering it in hard copy form to an Arms Office; or
+- (b) electronically through an Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29A: inserted, on 17 January 2019, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
+
 <a id="DLM169139"></a>
 
 #### 30 Photographs
 
-Where any person is required under [section 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act to supply, for the purposes of any application, a photograph or photographs of himself or herself,—
+(1) A person who is required to supply a photograph under [section 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act must supply a photograph that—
 
-- (a) each such photograph shall—
-  - (i) be 45 mm by 35 mm untrimmed:
-  - (ii) have been taken not more than 12 months before the date on which it is supplied:
-  - (iii) be a full front view of the face, head, and shoulders of the person, with the head filling most of the photograph:
-  - (iv) be of the person without a hat or head covering (except where the person’s religion requires the wearing of a hat or head covering):
-  - (v) have a plain, light-coloured background:
-  - (vi) be a colour photograph:
-  - (vii) be a good likeness of the person:
-  - (viii) be on good quality paper; and
-- (b) those photographs shall, where two photographs are required, be identical.
+- (a) has been taken not more than 12 months before the date on which the person supplies it; and
+- (b) is a full frontal view of the person’s face, head, and shoulders, with the head filling most of the photograph; and
+- (c) is of the person without a hat or head covering (except where the person’s religion requires the wearing of a hat or head covering); and
+- (d) has a plain, light-coloured background; and
+- (e) is a colour photograph; and
+- (f) is a good likeness of the person.
+
+(2) The requirements in subclauses (3) and (4) are additional to the requirements in subclause (1).
+
+(3) A person who makes an application in writing in hard copy form and is required to supply 1 or more photographs for the purposes of the application must comply with the following requirements:
+
+- (a) each photograph must be delivered by hand, in hard copy form, to the Arms Office at which the person is making, or has made, the application; and
+- (b) each photograph supplied must be—
+  - (i) 45 mm by 35 mm untrimmed; and
+  - (ii) on good-quality paper; and
+  - (iii) if the person is required to supply more than 1 photograph, identical to each other photograph supplied.
+
+(4) A person who makes an application electronically through an Internet site and is required to supply a photograph must supply, in the manner prescribed by the Commissioner, a digital photograph that complies with the requirements in subclause (1)(a) to (f) and any technical requirements prescribed by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: replaced, on 17 January 2019, by [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+
+</details>
 
 <a id="DLM2681801"></a>
 
@@ -682,13 +1032,15 @@ This is a reprint of the Arms Regulations 1992 that incorporates all the amendme
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Arms (Electronic Transactions) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) (LI 2018/271)
 
 Corrections Amendment Regulations 2017 (LI 2017/113): [regulation 6](../2017/113-corrections-amendment-regulations-2017.md#DLM7263615)
 
