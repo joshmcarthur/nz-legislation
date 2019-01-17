@@ -9,9 +9,9 @@ assent: "2000-02-27"
 
 # Hauraki Gulf Marine Park Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2018-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/1/en/2019-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2018
+**Version as at:** 17 January 2019
 
 **Assent:** 27 February 2000
 
@@ -127,7 +127,7 @@ In this Act, unless the context otherwise requires,—
 
 **Maori land** and **Maori customary land** have the same meaning as in [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
-**marine mammal sanctuary** has the same meaning as in the Marine Mammals Protection Act 1978
+**marine mammal sanctuary** has the same meaning as in the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
 **marine reserve** has the same meaning as in the Marine Reserves Act 1971
 
@@ -1004,6 +1004,8 @@ The land described as the Islington Bay Bach 80 property in [Part 2](../2014/52-
 
 The land described as the Islington Bay Hall property in [Part 2](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322764) of Schedule 3 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014.
 
+The land described as Maungauika in [Schedule 1](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322757) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014.
+
 The land described as Motukaraka in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
 
 The land described as Ororopupu in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396403) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018, with effect on and from the settlement date, as defined in [section 12(1)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396031) of that Act.
@@ -1016,6 +1018,7 @@ The land described as Te Tauroa in [Schedule 1](../2018/18-ngai-tai-ki-tamaki-cl
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 17 January 2019, by [section 164(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322753) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Schedule 5: amended, on 5 July 2018, by [section 72](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396239) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
 
 </details>
