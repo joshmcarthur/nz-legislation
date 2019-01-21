@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2019-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 21 January 2019
 
 Anand Satyanand, Governor-General
 
@@ -3915,7 +3915,7 @@ Every complaint made to the Board under [section 144](../../../act/public/1992/1
 
 (1) The fees specified in [Schedule 6](#DLM2763794) are payable to the Board in respect of the matters specified in that schedule.
 
-(2) The fees specified in [Schedule 6](#DLM2763794) are inclusive of goods and services tax.
+(2) The fees specified in [Schedule 6](#DLM2763794) are exclusive of goods and services tax.
 
 (3) The Board may waive, refund, or remit the whole or any part of a fee that would otherwise be payable to it in any of the following circumstances:
 
@@ -3929,6 +3929,7 @@ SR 1997/60 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 99(2): amended, on 21 January 2019, by [regulation 4](../2018/248-electricity-safety-amendment-regulations-2018.md#LMS130240) of the Electricity (Safety) Amendment Regulations 2018 (LI 2018/248).
 - Regulation 99(3)(e): inserted, on 1 July 2013, by [regulation 13](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747112) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
 </details>
@@ -5675,29 +5676,28 @@ The fee for arbitration (as referred to in [regulation 119](#DLM2763774)) is $80
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: replaced, on 1 July 2013, by [regulation 18](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747130) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Schedule 6: replaced, on 21 January 2019, by [regulation 5](../2018/248-electricity-safety-amendment-regulations-2018.md#LMS130241) of the Electricity (Safety) Amendment Regulations 2018 (LI 2018/248).
 
 </details>
 
 |  |  |
 | --- | --- |
-| **Function** | **Proposed fee**<br>**($) (GST inclusive)** |
-| Application for registration | 175 |
-| Application for registration (overseas-trained) | 350 |
-| Application for provisional licence | 91 |
-| Application for limited certificate | 91 |
-| Registration certificate | 57 |
-| Replacement certificate or licence | 57 |
-| Certified copy of entry in register | 57 |
-| Restoration of name to register | 114 |
-| Application for employer licence | 2,470 |
-| Application for written examination entry | 85 |
-| Application for remarking examination | 85 |
-| Return of examination script | 85 |
-| Application for late examination | 85 |
-| Application for practice assessment | 85 |
-| Annual practising licence applied for electronically | 60 |
-| Annual practising licence applied for manually | 95 |
+| **Function** | **Prescribed fee**<br>**($) (GST exclusive)** |
+| Application for registration | 304.35 |
+| Application for registration (overseas-trained) | 1,434.78 |
+| Application for, or renewal of, provisional licence | 113.04 |
+| Application for, or renewal of, limited certificate | 113.04 |
+| Registration certificate | 65.22 |
+| Replacement certificate or licence | 65.22 |
+| Certified copy of entry in register | 65.22 |
+| Restoration of name to register | 113.04 |
+| Application for, or renewal of, employer licence (fee per year of term) | 1,073.91 |
+| Application for written examination entry | 73.91 |
+| Application for remarking examination | 73.91 |
+| Return of examination script | 73.91 |
+| Application for late examination | 73.91 |
+| Application for practice assessment | 73.91 |
+| Application for, or renewal of, practising licence (fee per year of term) | 108.70 |
 
 <a id="DLM5343667"></a>
 
@@ -6528,6 +6528,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electricity (Safety) Amendment Regulations 2018](../2018/248-electricity-safety-amendment-regulations-2018.md#LMS130233) (LI 2018/248)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
