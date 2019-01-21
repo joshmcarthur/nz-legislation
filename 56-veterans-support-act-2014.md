@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 21 January 2019
 
 **Assent:** 7 August 2014
 
@@ -41,7 +41,7 @@ This Act is the Veterans' Support Act 2014.
 
 (3) The following provisions come into force on the day that is 16 months after the date on which this Act receives the Royal assent:
 
-- (a) Part [4](#DLM5537985) (Scheme Two):
+- (a) [Part 4](#DLM5537985) (Scheme Two):
 - (b) [subpart 4](#DLM5618923) of Part 5:
 - (c) [Schedule 2](#DLM5602265) (except [Part 1](#DLM5602266)).
 
@@ -63,7 +63,7 @@ This Act is the Veterans' Support Act 2014.
 - (b) entitlements for eligible veterans who suffer service-related injuries or illnesses; and
 - (c) entitlements for eligible spouses, partners, and dependants of severely impaired or deceased veterans.
 
-(2) The purpose of Part [2](#DLM5538052) is to promote positive veteran and claimant interaction with Veterans' Affairs New Zealand through the development and operation of a Code of Veterans' and Other Claimants' Rights.
+(2) The purpose of [Part 2](#DLM5538052) is to promote positive veteran and claimant interaction with Veterans' Affairs New Zealand through the development and operation of a Code of Veterans' and Other Claimants' Rights.
 
 <a id="DLM5537781"></a>
 
@@ -81,9 +81,9 @@ This Act is the Veterans' Support Act 2014.
 - (f) provides the process for how claims are to be decided and provides certain presumptions relating to fitness for service, the cause of injury or illness, and paired organs:
 - (g) provides for the indexation of certain entitlements.
 
-(3) Part [2](#DLM5538052) provides for a Code of Veterans' and Other Claimants' Rights.
+(3) [Part 2](#DLM5538052) provides for a Code of Veterans' and Other Claimants' Rights.
 
-(4) Part [3](#DLM5537946) (Scheme One) provides entitlements to veterans whose injury or illness is caused by, contributed to by, or aggravated by qualifying service before 1 April 1974 and their spouses, partners, children, and dependants. Certain veterans with qualifying service after 1 April 1974 are also included.
+(4) [Part 3](#DLM5537946) (Scheme One) provides entitlements to veterans whose injury or illness is caused by, contributed to by, or aggravated by qualifying service before 1 April 1974 and their spouses, partners, children, and dependants. Certain veterans with qualifying service after 1 April 1974 are also included.
 
 (5) The entitlements are—
 
@@ -140,6 +140,18 @@ This Act is the Veterans' Support Act 2014.
 - (a) is only a guide to the general scheme and effect of this Act; and
 - (b) does not limit or affect the other provisions of this Act.
 
+<a id="LMS153556"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM5546582) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 21 January 2019, by [section 9](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26076) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
+
 <a id="DLM5537782"></a>
 
 #### 5 Act to bind the Crown
@@ -150,7 +162,13 @@ This Act binds the Crown.
 
 #### 6 Application of provisions of this Act
 
-Schedule [1](#DLM5546582) contains application, transitional, and savings provisions that affect this Act's other provisions as from time to time amended, repealed, or repealed and replaced (*see* section [277](#DLM5546578)).
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 21 January 2019, by [section 10](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26077) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5600001"></a>
 
@@ -3331,7 +3349,7 @@ The explanatory note of an Order in Council made under [section 190(2)](#DLM5538
 
 - (a) who, on or after the date this subsection comes into force, makes an application to be paid a veteran’s pension in a specified Pacific country; and
 - (b) who is resident in the Cook Islands, Niue, or Tokelau on the date of the application; and
-- (c) who, before he or she left New Zealand to reside in one of the countries or in the territory specified in paragraph (b), met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the New Zealand Superannuation and Retirement Income Act 2001; and
+- (c) who has met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (d) who is resident in a specified Pacific country when each payment of the veteran’s pension is due to be paid to him or her.
 
 (5) If subsection (4) applies, an application to be paid a veteran’s pension in a specified Pacific country must be made in addition to an application to be paid a veteran’s pension under [section 297](../2018/32-social-security-act-2018.md#DLM6783764) (and regulations made under [section 438](../2018/32-social-security-act-2018.md#DLM6784010)) of the Social Security Act 2018.
@@ -3347,6 +3365,7 @@ The explanatory note of an Order in Council made under [section 190(2)](#DLM5538
 
 - Section 191(1): amended, on 1 July 2015, by [section 9(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 191(4): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 191(4)(c): amended, on 21 January 2019, by [section 11](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26078) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
 - Section 191(5): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 191(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 191(6): inserted, on 1 July 2015, by [section 9(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222924) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
@@ -4552,10 +4571,16 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (37) section [240](#DLM5559133) (procedure of appeal board):
 - (38) section [247](#DLM5538070) (procedure of advisory board):
 - (39) section [254](#DLM5538080) (procedure of advisory panel):
-- (40) Schedule [1](#DLM5546582) (application, savings, and transitional provisions):
+- (40) Schedule [1](#DLM5546582) (transitional, savings, and related provisions):
 - (41) Schedule [2](#DLM5602265) (entitlements).
 
 (2) The Governor-General may, by Order in Council, make regulations for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 265(1)(40): amended, on 21 January 2019, by [section 12](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26079) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
 
 <a id="DLM6209617"></a>
 
@@ -4788,7 +4813,13 @@ The [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### 277 Application, savings, and transitional provisions
 
-The application, savings, and transitional provisions set out in Schedule [1](#DLM5546582) have effect for the purposes of this Act.
+<details><summary>Amendment history</summary>
+
+- Section 277: repealed, on 21 January 2019, by [section 13](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26080) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5546587"></a>
 
@@ -4855,13 +4886,35 @@ Amend the enactments specified in Schedule [4](#DLM5546590) as set out in that s
 
 <a id="DLM5546582"></a>
 
-## Schedule 1 Application, savings, and transitional provisions
+## Schedule 1 Transitional, savings, and related provisions
 
-ss [6](#DLM5546580), [58](#DLM5998602), [71](#DLM5998606), [75](#DLM5998604), [80](#DLM5998607), [82](#DLM5998608), [277](#DLM5546578)
+[ss 4A](#LMS153556), [58](#DLM5998602), [71](#DLM5998606), [75](#DLM5998604), [80](#DLM5998607), [82](#DLM5998608)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 21 January 2019, by [section 14(1)](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26084) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+- Schedule 1 heading: amended, on 21 January 2019, by [section 14(2)](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26084) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+- Schedule 1 heading: amended, on 21 January 2019, by [section 14(3)](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26084) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
 
 <a id="DLM5618940"></a>
 
-## Part 1 Savings
+## Part 1 Provisions relating to this Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: replaced, on 21 January 2019, by [section 14(4)](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26084) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
+
+### Savings relating to this Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 January 2019, by [section 14(4)](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26084) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
 
 <a id="DLM5618941"></a>
 
@@ -4895,10 +4948,6 @@ Any review or appeal under the [War Pensions Act 1954](https://github.com/joshmc
 
 Any right of review or appeal under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) that existed but which had not been exercised at the commencement of this Act may be exercised and the review or appeal continued and concluded as if this Act had not been passed.
 
-<a id="DLM5618943"></a>
-
-## Part 2 Transitional provisions
-
 <a id="DLM5959335"></a>
 
 #### 6 War disablement pension
@@ -4919,6 +4968,14 @@ Any right of review or appeal under the [War Pensions Act 1954](https://github.c
 
 - (a) was not a rate of payment to which the veteran was entitled under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
 - (b) is no longer a rate of payment to which the veteran is entitled under this Act.
+
+### Transitional provisions relating to this Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 January 2019, by [section 14(5)](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26084) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
 
 <a id="DLM5996208"></a>
 
@@ -5036,6 +5093,38 @@ Any right of review or appeal under the [War Pensions Act 1954](https://github.c
 #### 15 Continuation of veteran’s pension
 
 A person who is receiving a veteran’s pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) immediately before the commencement of [Part 6](#DLM5537987) of this Act is entitled to continue receiving a veteran’s pension under Part 6 of this Act.
+
+<a id="DLM5618943"></a>
+
+## Part 2 Provisions relating to Social Assistance (Residency Qualification) Legislation Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 21 January 2019, by [section 14(6)](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26084) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
+
+<a id="LMS153596"></a>
+
+#### 16 Interpretation
+
+In this Part,—
+
+**2001 Act** means the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
+
+**2018 Act** means the [Social Assistance (Residency Qualification) Legislation Act 2018](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26056).
+
+<a id="LMS153597"></a>
+
+#### 17 Application of section 8(c) of the New Zealand Superannuation and Retirement Income Act 2001
+
+(1) This clause applies to a person who, on or after the date on which the 2018 Act comes into force, applies for a veteran’s pension.
+
+(2) In determining for the purposes of [section 161(1)(b) or (2)(a)](#DLM6209616), [162(1)(b) or (2)(a)](#DLM5538024), or [163(1)(a) or (2)(a)](#DLM5650803) of this Act whether the person is eligible to receive New Zealand superannuation and, specifically whether he or she meets the residential qualification under section 8(c) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+
+(3) In determining for the purposes of [section 163(1)(c)](#DLM5650803) of this Act whether a veteran, had he or she not died, would have been eligible to receive New Zealand superannuation and, specifically whether the veteran would have met the residential qualification under [section 8(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the veteran’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
+
+(4) In determining for the purposes of [section 191(4)(c)](#DLM5537707) whether a person has met the residential qualification for New Zealand superannuation under [section 8(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
 <a id="DLM5602265"></a>
 
@@ -7157,6 +7246,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45): [Part 2](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26085)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
