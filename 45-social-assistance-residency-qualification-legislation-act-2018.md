@@ -9,11 +9,19 @@ assent: "2018-11-12"
 
 # Social Assistance (Residency Qualification) Legislation Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/45/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/45/en/2019-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 January 2019
 
 **Assent:** 12 November 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -30,6 +38,12 @@ This Act is the Social Assistance (Residency Qualification) Legislation Act 2018
 (1) This Act comes into force on a date appointed by the Governor-General by Order in Council.
 
 (2) However, if this Act is not in force by the day that is 12 months after the date on which it receives the Royal assent, it comes into force on that day.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 21 January 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2018/254-social-assistance-residency-qualification-legislation-act-commencement-order.md#LMS129201) of the Social Assistance (Residency Qualification) Legislation Act Commencement Order 2018 (LI 2018/254).
+
+</details>
 
 <a id="LMS26072"></a>
 
@@ -203,20 +217,20 @@ Repeal [section 277](../2014/56-veterans-support-act-2014.md#DLM5546578).
 >
 > (4) In determining for the purposes of section 191(4)(c) whether a person has met the residential qualification for New Zealand superannuation under section 8(c) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
-**Legislative history**
+**Reprints notes**
 
-2018-03-29 Introduction (Bill 46–1)
+### 1 General
 
-2018-04-05 First reading and referral to Social Services and Community Committee
+This is a reprint of the Social Assistance (Residency Qualification) Legislation Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-08-16 Reported from Social Services and Community Committee
+### 2 Legal status
 
-2018-10-25 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-10-30 Committee of the whole House
+### 3 Editorial and format changes
 
-2018-11-06 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-11-12 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Social Development.
+[Social Assistance (Residency Qualification) Legislation Act Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/254-social-assistance-residency-qualification-legislation-act-commencement-order.md#LMS129197) (LI 2018/254)
