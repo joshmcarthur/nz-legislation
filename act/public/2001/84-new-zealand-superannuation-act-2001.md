@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-01-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 21 January 2019
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -206,6 +206,18 @@ In [Part 4](#DLM114879) and in [Schedule 6](#DLM115485), unless the context othe
 
 </details>
 
+<a id="LMS153472"></a>
+
+#### 5B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 21 January 2019, by [section 4](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26068) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
+
 <a id="DLM113984"></a>
 
 #### 6 Act binds the Crown
@@ -245,13 +257,18 @@ No person is entitled to New Zealand superannuation unless the person—
 
 - (a) is ordinarily resident in New Zealand on the date of application for New Zealand superannuation, unless [section 31(4)](#DLM114270) of this Act or [section 191(4)](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans’ Support Act 2014 applies; and
 - (b) has been both resident and present in New Zealand for a period or periods aggregating not less than 10 years since attaining the age of 20 years; and
-- (c) has also been both resident and present in New Zealand for a period or periods aggregating not less than 5 years since attaining the age of 50 years.
+- (c) has also been both resident and present for a period or periods aggregating not less than 5 years since attaining the age of 50 years in any 1 or more of—
+  - (i) New Zealand:
+  - (ii) the Cook Islands:
+  - (iii) Niue:
+  - (iv) Tokelau.
 
 1990 No 26 [s 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 8(a): replaced, on 1 July 2015, by [section 5](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222919) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 8(c): replaced, on 21 January 2019, by [section 5](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26069) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
 
 </details>
 
@@ -322,7 +339,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 (1) The rate of New Zealand superannuation payable to any person is the appropriate rate stated in clause 1 or clause 2 of [Schedule 1](#DLM115004).
 
-(2) A person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation may elect to receive the appropriate rate stated in either [clause 1](#DLM115004) or clause 2 of that schedule.
+(2) A person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation may elect to receive the appropriate rate stated in either clause 1 or clause 2 of that schedule.
 
 (3) However, an election to receive New Zealand superannuation under clause 2 of [Schedule 1](#DLM115004) does not take effect until the employment has ceased in a case where—
 
@@ -911,7 +928,7 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 
 - (a) who, on or after the date this subsection comes into force, makes an application to be paid New Zealand superannuation in a specified Pacific country; and
 - (b) who is resident in the Cook Islands, Niue, or Tokelau on the date of the application; and
-- (c) who, before he or she left New Zealand to reside in one of the countries or in the territory specified in paragraph (b), met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](#DLM113989); and
+- (c) who has met the residential qualifications for New Zealand superannuation set out in [section 8(b) and (c)](#DLM113989); and
 - (d) who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be paid to him or her.
 
 (5) If subsection (4) applies, an application to be paid New Zealand superannuation in a specified Pacific country must be made in addition to an application to be paid New Zealand superannuation under [section 297](../2018/32-social-security-act-2018.md#DLM6783764) (and regulations made under [section 438](../2018/32-social-security-act-2018.md#DLM6784010)) of the Social Security Act 2018.
@@ -927,6 +944,7 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 
 - Section 31(1): amended, on 1 July 2015, by [section 6(1)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(4): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
+- Section 31(4)(c): amended, on 21 January 2019, by [section 6](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26070) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
 - Section 31(5): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 31(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 31(6): inserted, on 1 July 2015, by [section 6(2)](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222920) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
@@ -1995,6 +2013,46 @@ Unless the context otherwise requires, any reference to the New Zealand Superann
 - Section 89: added, on 21 April 2005, by [section 7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 </details>
+
+<a id="LMS153483"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5B](#LMS153472)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 21 January 2019, by [section 7](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26071) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+
+</details>
+
+<a id="LMS153478"></a>
+
+## Part 1 Transitional, savings, and related provisions relating to Act as enacted or as amended prior to 2018
+
+<a id="LMS153477"></a>
+
+#### 1 Transitional, savings, and related provisions in body of Act
+
+In addition to the transitional, savings, and related provisions set out in this Schedule, other transitional, savings, and related provisions apply as set out in the body of this Act.
+
+<a id="LMS153482"></a>
+
+## Part 2 Provisions relating to Social Assistance (Residency Qualification) Legislation Act 2018
+
+<a id="LMS153480"></a>
+
+#### 2 Interpretation
+
+In this Part, **2018 Act** means the [Social Assistance (Residency Qualification) Legislation Act 2018](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26056).
+
+<a id="LMS153481"></a>
+
+#### 3 Application of section 8(c)
+
+(1) This clause applies to a person who, on or after the date on which the 2018 Act comes into force, applies for New Zealand superannuation.
+
+(2) In determining whether the person has met the residential qualification in [section 8(c)](#DLM113989), the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
 <a id="DLM115004"></a>
 
@@ -3139,6 +3197,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45): [Part 1](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26072)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
