@@ -10,15 +10,21 @@ gazetted: "2006-03-02"
 
 # Judicial Superannuation Determination 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/37/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/37/en/2019-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 24 January 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-Pursuant to [section 12B(2)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the Remuneration Authority Act 1977, the Remuneration Authority, after consultation with the Government Actuary, makes the following determination (to which is appended an explanatory memorandum).
+<details><summary>Amendment history</summary>
+
+- Judicial Superannuation Determination 2006: revoked (with effect on 1 January 2019), on 24 January 2019, by [clause 8(b)](../2019/5-judicial-superannuation-determination-2019.md#LMS148111) of the Judicial Superannuation Determination 2019 (LI 2019/5).
+
+</details>
+
+Pursuant to [section 12B(2)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after consultation with the Government Actuary, makes the following determination (to which is appended an explanatory memorandum).
 
 **Determination**
 
@@ -169,6 +175,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Superannuation Determination 2019 (LI 2019/5): [clause 8(b)](../2019/5-judicial-superannuation-determination-2019.md#LMS148111)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
