@@ -10,9 +10,9 @@ gazetted: "2018-02-22"
 
 # Coroners (Salaries and Superannuation) Determination 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/15/en/2018-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/15/en/2019-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2018
+**Version as at:** 24 January 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Coroners (Salaries and Superannuation) Determination 2018: expired, on 31 December 2018, by [clause 3](#LMS12953).
+- Coroners (Salaries and Superannuation) Determination 2018: revoked (with effect on 1 January 2019 and after expiring on 31 December 2018), on 24 January 2019, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/6-coroners-salaries-and-superannuation-determination-2019.md) of the Coroners (Salaries and Superannuation) Determination 2019 (LI 2019/6).
 
 </details>
 
@@ -225,6 +225,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Coroners (Salaries and Superannuation) Determination 2018 (LI 2018/15): [clause 3](#LMS12953)
+Coroners (Salaries and Superannuation) Determination 2019 (LI 2019/6): [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/6-coroners-salaries-and-superannuation-determination-2019.md)
 
 [Coroners (Salaries and Superannuation) Amendment Determination 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/241-coroners-salaries-and-superannuation-amendment-determination-2018.md) (LI 2018/241)
+
+Coroners (Salaries and Superannuation) Determination 2018 (LI 2018/15): [clause 3](#LMS12953)
