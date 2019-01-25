@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/136/en/2017-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/136-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/136/en/2019-01-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2017
+**Version as at:** 25 January 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the Fisheries Act 1996, the Secretary of Foreign Affairs and Trade gives the following notice.
+Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Secretary of Foreign Affairs and Trade gives the following notice.
 
 **Notice**
 
@@ -96,8 +96,17 @@ The conservation and management measures adopted by the Commission for the Conse
 - (n) Resolution on Reporting all Sources of Mortality of Southern Bluefin Tuna (adopted at CCSBT 19 in 2012):
 - (o) Protocol for Ecologically Related Species Working Group Data Exchange (adopted at CCSBT 19 in 2012):
 - (p) Resolution on Establishing a List of Vessels Presumed to have Carried Out Illegal, Unreported and Unregulated Fishing Activities for Southern Bluefin Tuna (adopted at CCSBT 20 in 2013, as amended at CCSBT 21 in 2014, CCSBT 23 in 2016, and CCSBT 24 in 2017):
-- (q) Resolution for a CCSBT Scheme for Minimum Standards for Inspection in Port (adopted at CCSBT 22 in 2015):
-- (r) Resolution on Large-scale Driftnet Fishing (adopted at CCSBT 23 in 2016).
+- (q) Resolution for a CCSBT Scheme for Minimum Standards for Inspection in Port (adopted at CCSBT 22 in 2015), and as amended at CCSBT 25 in 2018):
+- (r) Resolution on Large-scale Driftnet Fishing (adopted at CCSBT 23 in 2016):
+- (s) Resolution to Align CCSBT’s Ecologically Related Species measures with those of other tuna RFMOs (adopted at CCSBT 25 in 2018).
+
+<details><summary>Amendment history</summary>
+
+- Schedule paragraph (q): replaced, on 25 January 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/4-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice 2019 (LI 2019/4).
+- Schedule paragraph (r): replaced, on 25 January 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/4-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice 2019 (LI 2019/4).
+- Schedule paragraph (s): inserted, on 25 January 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/4-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) of the Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice 2019 (LI 2019/4).
+
+</details>
 
 Dated at Wellington this 11th day of May 2009.
 
@@ -122,5 +131,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/4-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (LI 2019/4)
 
 [Fisheries (High Seas Fishing Notifications—Commission for the Conservation of Southern Bluefin Tuna) Amendment Notice 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/283-fisheries-high-seas-fishing-notificationscommission-for-the-conservation-of.md) (LI 2017/283)
