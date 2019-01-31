@@ -10,7 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2017-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2019-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 January 2019
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 10th day of July 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) and [304](../../../act/public/1996/88-fisheries-act-1996.md#DLM399935) of the Fisheries Act 1996 on the advice and with the consent of the Executive Council.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+These regulations are made under [sections 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) and [304](../../../act/public/1996/88-fisheries-act-1996.md#DLM399935) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -399,7 +407,7 @@ For the purposes of [regulations 18(1)(b)](#DLM7328933) and [23(2)](#DLM7328927)
 
 #### 26 Offences and penalties
 
-(1) A person commits an offence if the person fails to comply with any of [regulations 6](#DLM7328419), [7](#DLM7328901), [9 to 12](#DLM7328415), [15](#DLM7328415), [20](#DLM7328929), [21](#DLM7328950), and [24](#DLM7328931).
+(1) A person commits an offence if the person fails to comply with any of [regulations 6](#DLM7328419), [7](#DLM7328901), [9 to 12](#DLM7328415), [15](#DLM7328961), [20](#DLM7328929), [21](#DLM7328950), and [24](#DLM7328931).
 
 (2) A person who commits an offence against this regulation is liable on conviction—
 
@@ -482,18 +490,26 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 
 #### 1 When these regulations apply in relation to different vessels
 
+(1AAA) These regulations apply in relation to vessels as follows:
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Regulations apply for the period** |  | **if the vessel is used for this fishing method** |  | **and the overall length of the vessel is** |
+| Starting on 1 October 2018 and ending on 31 January 2019 |  | Surface longlining |  | Any length |
+|  | Trawling |  | \<28 m |  |
+
 (1) These regulations apply in relation to vessels as follows:
 
 |  |  |  |
 | --- | --- | --- |
 | **Regulations apply on and from** | **if the vessel is used for this fishing method** | **and the overall length of the vessel is** |
-| 1 October 2018 | Surface longlining | Any length |
+| 1 August 2019 | Surface longlining | Any length |
 |  | Trawling | \<28 m |
-| 1 February 2019 | Bottom longlining | ≥7 m |
+| 1 August 2019 | Bottom longlining | ≥7 m |
 |  | Danish seining | Any length |
 |  | Purse seining | Any length |
 |  | Set netting | ≥7 m |
-| 1 July 2019 | Potting | Any length |
+| 1 August 2019 | Potting | Any length |
 |  | Trawling | ≥28 m |
 | 1 October 2019 | Dredging | Any length |
 |  | Trolling | Any length |
@@ -502,12 +518,6 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 |  | Any other fishing method | Any length |
 
 (2) If a vessel is used for more than 1 fishing method, a person must comply with these regulations only in relation to each fishing method to which these regulations have started to apply.
-
-**Example**
-
-**Example**
-
-A vessel 21 m in overall length is used for trawling and set netting. Beginning on 1 October 2018, a person must comply with these regulations in relation to any trawling done from the vessel. However, the person does not need to comply in relation to set netting done from the vessel until 1 February 2019.
 
 (3) In this clause,—
 
@@ -537,6 +547,16 @@ A vessel 21 m in overall length is used for trawling and set netting. Beginning 
 **trawling** has the meaning given by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
 
 **trolling** has the meaning given by [regulation 9](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM5789940) of the Fisheries (Amateur Fishing) Regulations 2013.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(1AAA): inserted, on 31 January 2019, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
+- Schedule 1 clause 1(1): amended, on 31 January 2019, by [regulation 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
+- Schedule 1 clause 1(1): amended, on 31 January 2019, by [regulation 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
+- Schedule 1 clause 1(1): amended, on 31 January 2019, by [regulation 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
+- Schedule 1 clause 1(2) example: revoked, on 31 January 2019, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
+
+</details>
 
 <a id="DLM7329274"></a>
 
@@ -606,4 +626,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 13 July 2017.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Electronic Monitoring on Vessels) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) (LI 2019/8)
