@@ -10,9 +10,9 @@ gazetted: "2009-09-10"
 
 # Bullseye Rules 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/258/en/2015-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/258/en/2019-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 February 2015
+**Version as at:** 11 February 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the New Zealand Lotteries Commission.
 
-Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Gambling Act 2003, the Minister of Internal Affairs approves the following rules, which were made by the New Zealand Lotteries Commission on 4 September 2009.
+Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), the Minister of Internal Affairs approves the following rules, which were made by the New Zealand Lotteries Commission on 4 September 2009.
 
 **Rules**
 
@@ -40,14 +40,19 @@ These rules come into force on 9 October 2009.
 
 #### 3 Application
 
-(1) These rules apply to Bullseye tickets, whether they are issued in printed form by a terminal or purchased electronically.
+(1) These rules apply to Bullseye tickets, whether they are issued in printed form by a terminal or issued electronically.
 
-(2) For the purpose of enabling Bullseye tickets to be purchased electronically, these rules apply subject to all necessary modifications.
+(2) For the purpose of enabling Bullseye tickets to be issued electronically, these rules apply subject to all necessary modifications.
 
-(3) Despite subclause (2),—
+(3) Despite subclause (2), an act that is described in these rules as being done electronically must be done in accordance with any additional instructions provided by the Commission, including any terms and conditions governing the use of the Commission’s Internet site.
 
-- (a) a reference in these rules to any act done electronically or anything in an electronic form must be read only as a reference to Bullseye tickets being purchased electronically; and
-- (b) an act that is described in these rules as being done electronically must be done in accordance with any additional instructions provided by the Commission, including any terms and conditions governing the use of the Commission's Internet site for the purchase of a ticket electronically.
+<details><summary>Amendment history</summary>
+
+- Rule 3(1): amended, on 11 February 2019, by [rule 4(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86601) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 3(2): amended, on 11 February 2019, by [rule 4(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86601) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 3(3): replaced, on 11 February 2019, by [rule 4(3)](../2019/2-bullseye-amendment-rules-2018.md#LMS86601) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+
+</details>
 
 <a id="DLM2322957"></a>
 
@@ -83,6 +88,11 @@ In these rules, unless the context otherwise requires,—
 
 **game** means a game of Bullseye beginning at the time ticket sales for the game commence and ending with a drawing on a date determined by the Commission before the game begins
 
+**issued electronically**, in relation to a ticket,—
+
+- (a) means a ticket issued by the Commission by electronic means; but
+- (b) does not include a ticket issued by any other retailer
+
 **maximum number of games** means the maximum number of consecutive games determined by the Commission under [rule 22(1)(a)(ii)](#DLM2329134)
 
 **multi-draw selection** means a selection for 2 or more consecutive games
@@ -111,11 +121,6 @@ In these rules, unless the context otherwise requires,—
 
 **prize reserve fund** means the fund established by the Commission under [rule 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) of the Lotto Rules 2000
 
-**purchased electronically**, in relation to a ticket,—
-
-- (a) means purchased from the Commission by electronic means; but
-- (b) does not include a purchase made from any other retailer
-
 **retailer**—
 
 - (a) means the Commission; and
@@ -134,7 +139,7 @@ In these rules, unless the context otherwise requires,—
 **ticket** means a ticket that—
 
 - (a) records selections, the game number or numbers, cost, and other information as determined by the Commission; and
-- (b) is either issued in printed form by a terminal or purchased electronically
+- (b) is either issued in printed form by a terminal or issued electronically
 
 **turnover**, in relation to a game, means the gross receipts from total ticket sales for that game, less the total of—
 
@@ -149,13 +154,15 @@ In these rules, unless the context otherwise requires,—
 - Rule 4 **advance selection**: inserted, on 5 February 2015, by [rule 4(1)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
 - Rule 4 **board**: replaced, on 5 February 2015, by [rule 4(2)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
 - Rule 4 **Commission**: amended, on 5 February 2015, by [rule 4(3)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
+- Rule 4 **issued electronically**: inserted, on 11 February 2019, by [rule 5(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86606) of the Bullseye Amendment Rules 2018 (LI 2019/2).
 - Rule 4 **mail order retailer**: revoked, on 5 February 2015, by [rule 4(4)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
 - Rule 4 **maximum number of games**: substituted, on 3 October 2010, by [rule 4(1)](../2010/276-bullseye-amendment-rules-2010.md#DLM3166207) of the Bullseye Amendment Rules 2010 (SR 2010/276).
 - Rule 4 **play it again selection**: inserted, on 5 February 2015, by [rule 4(5)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
 - Rule 4 **play it again ticket**: inserted, on 5 February 2015, by [rule 4(5)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
-- Rule 4 **purchased electronically** paragraph (b): amended, on 5 February 2015, by [rule 4(6)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
+- Rule 4 **purchased electronically**: revoked, on 11 February 2019, by [rule 5(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86606) of the Bullseye Amendment Rules 2018 (LI 2019/2).
 - Rule 4 **terminal**: amended, on 5 February 2015, by [rule 4(7)](../2015/4-bullseye-amendment-rules-2014.md#DLM6322328) of the Bullseye Amendment Rules 2014 (LI 2015/4).
 - Rule 4 **threshold amount**: substituted, on 3 October 2010, by [rule 4(2)](../2010/276-bullseye-amendment-rules-2010.md#DLM3166207) of the Bullseye Amendment Rules 2010 (SR 2010/276).
+- Rule 4 **ticket** paragraph (b): amended, on 11 February 2019, by [rule 5(3)](../2019/2-bullseye-amendment-rules-2018.md#LMS86606) of the Bullseye Amendment Rules 2018 (LI 2019/2).
 
 </details>
 
@@ -194,7 +201,8 @@ The Commission may permit players to make a selection by any 1 or more of the fo
   - (iii) by submitting a play it again ticket to a retailer for processing and requesting that the retailer—
     - (A) issue a ticket that records a selection that is identical to the selection recorded on the play it again ticket; or
     - (B) modify the selection that is recorded on the play it again ticket in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
-- (b) for a ticket purchased electronically,—
+  - (iv) by making the selection in an electronic manner permitted by the Commission and using that selection to request a ticket from the Commission’s computer system at a retail outlet:
+- (b) for a ticket issued electronically,—
   - (i) by making the selection electronically on a coupon and electronically submitting the coupon:
   - (ii) by making the selection electronically in any other manner permitted by the Commission:
   - (iii) by indicating electronically, in a manner permitted by the Commission, that the player wants a dip selection.
@@ -202,6 +210,8 @@ The Commission may permit players to make a selection by any 1 or more of the fo
 <details><summary>Amendment history</summary>
 
 - Rule 7: replaced, on 5 February 2015, by [rule 5](../2015/4-bullseye-amendment-rules-2014.md#DLM6322344) of the Bullseye Amendment Rules 2014 (LI 2015/4).
+- Rule 7(a)(iv): inserted, on 11 February 2019, by [rule 6(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86607) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 7(b): amended, on 11 February 2019, by [rule 6(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86607) of the Bullseye Amendment Rules 2018 (LI 2019/2).
 
 </details>
 
@@ -237,9 +247,16 @@ The Commission may permit players to make a selection by any 1 or more of the fo
 
 #### 10 Application of certain rules
 
-(1) This rule and [rules 11](#DLM2322712) to 17 apply to a ticket issued in printed form by a terminal, but only this rule and [rules 11](#DLM2322712), [13(1)](#DLM2322715) and (3), and [15](#DLM2322717) apply to a ticket purchased electronically.
+(1) This rule and [rules 11 to 17](#DLM2322712) apply to a ticket issued in printed form by a terminal, but only this rule and [rules 11](#DLM2322712), [13(1) and (3)](#DLM2322715), and [15](#DLM2322717) apply to a ticket issued electronically.
 
-(2) To avoid doubt, a ticket purchased electronically cannot be cancelled.
+(2) To avoid doubt, a ticket issued electronically cannot be cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 10(1): amended, on 11 February 2019, by [rule 7(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86608) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 10(2): amended, on 11 February 2019, by [rule 7(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86608) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+
+</details>
 
 <a id="DLM2322712"></a>
 
@@ -249,7 +266,16 @@ The Commission may permit players to make a selection by any 1 or more of the fo
 
 (2) A ticket is the only proof of a selection and is accordingly the only valid basis for claiming a prize.
 
-(3) A coupon has no monetary or prize value and does not in any circumstances constitute evidence of the purchase of a ticket or a selection.
+(3) The following items have no monetary or prize value and do not in any circumstances constitute evidence of the purchase of a ticket or a selection:
+
+- (a) a coupon:
+- (b) a selection made in an electronic manner.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11(3): replaced, on 11 February 2019, by [rule 8](../2019/2-bullseye-amendment-rules-2018.md#LMS86609) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+
+</details>
 
 <a id="DLM2322726"></a>
 
@@ -278,13 +304,19 @@ The Commission may permit players to make a selection by any 1 or more of the fo
 (1) A player is solely responsible for verifying that the selections recorded or displayed on the ticket correspond with those that the player made or requested and that the game number and date of drawing are correct, either, as the case may be,—
 
 - (a) by checking the ticket issued in printed form by a terminal; or
-- (b) before confirming the purchase of the ticket electronically.
+- (b) before confirming the purchase of the ticket that is to be issued electronically.
 
 (2) By accepting a ticket issued in printed form by a terminal, the player is taken to have accepted that the selections recorded on the ticket correspond with those that the player made or requested.
 
 (3) Neither the Commission nor any other retailer is in any circumstances liable for any errors or omissions in respect of the information recorded on any ticket (whether details of selection, game numbers, or otherwise).
 
 (4) Cancellation of a ticket under [rule 12](#DLM2322726) constitutes a player's or other claimant's only remedy if there is an error or omission on a ticket.
+
+<details><summary>Amendment history</summary>
+
+- Rule 13(1)(b): amended, on 11 February 2019, by [rule 9](../2019/2-bullseye-amendment-rules-2018.md#LMS86610) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+
+</details>
 
 <a id="DLM2329128"></a>
 
@@ -680,7 +712,7 @@ Each winning selection is eligible for 1 prize only.
 (2) For a ticket issued in printed form by a terminal,—
 
 - (a) the ticket must include 1 or more selections that are winning selections:
-- (b) the ticket must have been issued on behalf of the Commission by a retailer through a terminal in the authorised manner:
+- (b) the ticket must have been issued on behalf of the Commission through a terminal at a retail outlet in the authorised manner:
 - (c) the ticket must be intact and must not be mutilated, altered, unreadable, reconstituted, or tampered with in any manner:
 - (d) the information recorded on the ticket must correspond with the Commission’s computer record of prize winning tickets:
 - (e) each number on the ticket, whether a selection number, game number, or otherwise, must be fully legible:
@@ -691,7 +723,7 @@ Each winning selection is eligible for 1 prize only.
 - (j) the ticket must pass all additional confidential validation tests and security criteria established by the Commission:
 - (k) the ticket must not have been issued in return for a machine-completed coupon.
 
-(3) For a ticket purchased electronically,—
+(3) For a ticket issued electronically,—
 
 - (a) the ticket must include 1 or more selections that are winning selections:
 - (b) the information recorded on the ticket must correspond with the Commission’s computer record of prize winning tickets:
@@ -699,6 +731,13 @@ Each winning selection is eligible for 1 prize only.
 - (d) the ticket must not appear on the Commission’s computer record of cancelled tickets:
 - (e) all information appearing on the ticket must appear in the Commission’s official computer record of winning tickets, and a prize must not have already been paid in relation to another ticket with identical data:
 - (f) the ticket must pass all additional confidential validation tests and security criteria established by the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Rule 36(2)(b): amended, on 11 February 2019, by [rule 10(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86611) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 36(3): amended, on 11 February 2019, by [rule 10(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86611) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+
+</details>
 
 <a id="DLM2322723"></a>
 
@@ -726,16 +765,25 @@ Each winning selection is eligible for 1 prize only.
 
 <a id="DLM2329146"></a>
 
-#### 39 Prizes won through tickets purchased electronically
+#### 39 Prizes won through tickets issued electronically
 
-(1) Despite anything in this Part, the following provisions apply to all prizes won through tickets purchased electronically:
+(1) Despite anything in this Part, the following provisions apply to all prizes won through tickets issued electronically:
 
 - (a) prizes cannot be claimed from a retailer:
-- (b) monetary prizes will be credited to the purchaser:
+- (b) monetary prizes will be credited to the purchaser of a ticket:
 - (c) the purchaser must comply with the Commission’s terms and conditions for prizes:
 - (d) non-monetary prizes will be delivered to the purchaser’s nominated address.
 
-(2) [Rule 42](#DLM2322941) (which relates to prizes of more than $1,000) does not apply to prizes won through tickets purchased electronically, but the rest of the rules in this Part apply to those prizes.
+(2) [Rule 42](#DLM2322941) (which relates to prizes of more than $1,000) does not apply to prizes won through tickets issued electronically, but the rest of the rules in this Part apply to those prizes.
+
+<details><summary>Amendment history</summary>
+
+- Rule 39 heading: amended, on 11 February 2019, by [rule 11(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86612) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 39(1): amended, on 11 February 2019, by [rule 11(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86612) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 39(1)(b): amended, on 11 February 2019, by [rule 11(3)](../2019/2-bullseye-amendment-rules-2018.md#LMS86612) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 39(2): amended, on 11 February 2019, by [rule 11(4)](../2019/2-bullseye-amendment-rules-2018.md#LMS86612) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+
+</details>
 
 <a id="DLM2329147"></a>
 
@@ -809,18 +857,36 @@ Each winning selection is eligible for 1 prize only.
 
 #### 44 Bonus ticket
 
-(1) If the ticket validation requirements and the other requirements of these rules are satisfied in respect of a division 6 prize, that prize must not be paid and satisfied monetarily, but must instead be paid and satisfied by the issue, to the bearer of the ticket or, in the case of a ticket purchased electronically, to the purchaser of the ticket, of a bonus ticket with a selection for the game to be drawn next following the issue of the ticket.
+(1) If the ticket validation requirements and the other requirements of these rules are satisfied in respect of a division 6 prize, that prize must not be paid and satisfied monetarily.
 
-(2) A bonus ticket selection must be chosen randomly by the Commission’s computer system.
+(2) The prize must instead be paid and satisfied by the issue of a bonus ticket for the next Bullseye game following the issue of the ticket.
 
-(3) If, when the bearer of a ticket claims a division 6 prize or when the bearer of a bonus ticket presents that ticket for validation, there is no game on sale (or, for a ticket purchased electronically, the purchaser is eligible for a division 6 prize and there is no game on sale), then,—
+(3) The bonus ticket must be issued to,—
 
-- (a) instead of the prize being a bonus ticket, the prize must be the monetary equivalent; and
-- (b) the bonus ticket may be redeemed for its monetary value (which, in the case of a ticket purchased electronically, will be credited to the purchaser).
+- (a) in the case of a ticket issued in printed form, the bearer of a ticket with a division 6 winning selection:
+- (b) in the case of a ticket issued electronically, the purchaser of a ticket with a division 6 winning selection.
 
-(4) The monetary value for each division 6 winning selection is $2.
+(4) A bonus ticket must be chosen on a random basis by the Commission’s computer system.
 
-(5) A bonus ticket issued in printed form by a terminal to a player in accordance with subclause (1) may not be cancelled.
+(5) Despite subclause (1), when a person claims a division 6 prize but there is no game on sale,—
+
+- (a) in the case of a ticket issued in printed form, the prize must be the monetary equivalent:
+- (b) in the case of a ticket issued electronically, the prize credited to the purchaser must be the monetary equivalent.
+
+(6) Despite subclause (1), when a person presents a bonus ticket for validation but there is no game on sale,—
+
+- (a) in the case of a ticket issued in printed form, the bonus ticket may be redeemed for the monetary equivalent:
+- (b) in the case of a ticket issued electronically, the monetary equivalent must be credited to the purchaser.
+
+(7) The monetary value for each division 6 winning selection is $2.
+
+(8) A bonus ticket issued in printed form by a terminal to a player in accordance with subclause (1) may not be cancelled.
+
+<details><summary>Amendment history</summary>
+
+- Rule 44: replaced, on 11 February 2019, by [rule 12](../2019/2-bullseye-amendment-rules-2018.md#LMS86614) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+
+</details>
 
 <a id="DLM2329151"></a>
 
@@ -852,13 +918,15 @@ If the Commission decides to withdraw Bullseye it must, as soon as is reasonably
 - (a) within 12 months, to return for cancellation any ticket on which any multi-draw selections or advance game entries are recorded; and
 - (b) on the cancellation of that ticket, to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
 
-(3) If a ticket is not cancelled under subclause (2) within 12 months, the money paid to the Commission for the purchase of the ticket must be transferred into the prize reserve fund.
+(3) If a ticket is not cancelled under subclause (2) within 12 months, the money paid to the Commission for the issue of the ticket must be transferred into the prize reserve fund.
 
-(4) For a ticket purchased electronically, if, for any reason, a drawing for Bullseye to which a multi-draw selection relates is withdrawn or not held, the player is entitled to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
+(4) For a ticket issued electronically, if, for any reason, a drawing for Bullseye to which a multi-draw selection relates is withdrawn or not held, the player is entitled to a refund equal to the cost of his or her selections for each game for which a drawing was not held.
 
 <details><summary>Amendment history</summary>
 
 - Rule 47(2): amended, on 5 February 2015, by [rule 10](../2015/4-bullseye-amendment-rules-2014.md#DLM6322353) of the Bullseye Amendment Rules 2014 (LI 2015/4).
+- Rule 47(3): amended, on 11 February 2019, by [rule 13(1)](../2019/2-bullseye-amendment-rules-2018.md#LMS86615) of the Bullseye Amendment Rules 2018 (LI 2019/2).
+- Rule 47(4): amended, on 11 February 2019, by [rule 13(2)](../2019/2-bullseye-amendment-rules-2018.md#LMS86615) of the Bullseye Amendment Rules 2018 (LI 2019/2).
 
 </details>
 
@@ -922,6 +990,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Bullseye Amendment Rules 2018](../2019/2-bullseye-amendment-rules-2018.md#LMS86595) (LI 2019/2)
 
 [Bullseye Amendment Rules 2014](../2015/4-bullseye-amendment-rules-2014.md#DLM6322320) (LI 2015/4)
 
