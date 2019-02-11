@@ -10,9 +10,9 @@ gazetted: "1994-09-22"
 
 # Keno Rules 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/2015-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/2019-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 February 2015
+**Version as at:** 11 February 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the New Zealand Lotteries Commission.
 
-Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by section 3(1) of the Gaming and Lotteries Amendment Act 1987), the Minister of Internal Affairs hereby approves the Keno Rules 1994, which were made by the New Zealand Lotteries Commission on 14 September 1994, and of which a copy is set out in the [Schedule](#DLM195634).
+Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by section 3(1) of the Gaming and Lotteries Amendment Act 1987), the Minister of Internal Affairs hereby approves the [Keno Rules 1994](#DLM195630), which were made by the New Zealand Lotteries Commission on 14 September 1994, and of which a copy is set out in the [Schedule](#DLM195634).
 
 <a id="DLM195634"></a>
 
@@ -42,18 +42,18 @@ Pursuant to section 90 of the Gaming and Lotteries Act 1977 (as substituted by s
 
 #### 1A Application
 
-(1) These rules apply to keno tickets, whether they are issued in printed form by a terminal or purchased electronically.
+(1) These rules apply to keno tickets, whether they are issued in printed form by a terminal or issued electronically.
 
-(2) For the purpose of enabling keno tickets to be purchased electronically, these rules apply subject to all necessary modifications.
+(2) For the purpose of enabling keno tickets to be issued electronically, these rules apply subject to all necessary modifications.
 
-(3) Despite subclause (2),—
-
-- (a) a reference in these rules to any act done electronically or anything in an electronic form must be read only as a reference to keno tickets being purchased electronically; and
-- (b) an act that is described in these rules as being done electronically must be done in accordance with any additional instructions provided by the Commission, including any terms and conditions governing the use of the Commission's Internet site for the purchase of those tickets electronically.
+(3) Despite subclause (2), an act that is described in these rules as being done electronically must be done in accordance with any additional instructions provided by the Commission, including any terms and conditions governing the use of the Commission’s Internet site.
 
 <details><summary>Amendment history</summary>
 
 - Rule 1A: inserted, on 28 March 2008, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 1A(1): amended, on 11 February 2019, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 1A(2): amended, on 11 February 2019, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 1A(3): replaced, on 11 February 2019, by [rule 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -84,7 +84,7 @@ in a game specified by the Commission (being the game next following or up to su
 
 **coupon**, in relation to keno, means a coupon provided by the Commission in printed form or by electronic means for use in making a player’s selection or for use in making a player's systems selection or for indicating that the player wishes to make a computer generated selection or a computer generated systems selection, as the case may be
 
-**drawing** means the process used by the Commission to select on a random basis the winning numbers
+**drawing** means the process used by the Commission to select, on a random basis, the winning numbers, the multiplier, and any extraordinary prizes
 
 **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic
 
@@ -94,9 +94,24 @@ in a game specified by the Commission (being the game next following or up to su
 
 **game matrix** means the game matrix that, for the purposes of these rules, is determined by the Commission in accordance with [rule 13](#DLM196021)
 
+**issued electronically**, in relation to a ticket,—
+
+- (a) means a ticket issued by the Commission by electronic means; but
+- (b) does not include a ticket issued by any other retailer
+
 **keno** has the meaning given to it by [rule 3](#DLM196007)
 
 **match** means a selection matching all, some, or none of the winning numbers drawn in a game
+
+**multiplier** means the play type of keno (as described in the game design) in which a player—
+
+- (a) makes a selection in conjunction with selecting the multiplier option; and
+- (b) attempts to match their selection with the winning numbers; and
+- (c) if successful in matching their selection with the winning numbers, will have their prize for that selection multiplied by the multiplier amount drawn in the game
+
+**multiplier amount** means the amounts for the multiplier specified in the game design
+
+**multiplier option** means the election by a player to play the multiplier in a game
 
 **multi-draw selection** means a selection for 2 or more games of Keno
 
@@ -106,6 +121,11 @@ in a game specified by the Commission (being the game next following or up to su
 
 - (a) has been issued in printed form by a terminal; and
 - (b) the Commission has determined as being valid for the purpose of processing a new ticket
+
+**play type** means—
+
+- (a) standard keno:
+- (b) the multiplier (if offered by the Commission)
 
 **player** means any person participating in a game
 
@@ -119,18 +139,18 @@ in a game specified by the Commission (being the game next following or up to su
 
 **prize tier** means each quantity of numbers (including none) which may be matched within each prize group for which the Commission will pay a prize so that, where for example, the prize group is 6, there may be 4 prize tiers for matching 3, 4, 5, or 6 numbers
 
-**purchased electronically**, in relation to a ticket,—
-
-- (a) means purchased from the Commission by electronic means; but
-- (b) does not include a purchase made from any other retailer
-
 **range** means the numbers between 1 and the number from time to time determined by the Commission as being the highest number from which winning numbers will be drawn in respect of a particular game so that a range could be, for example, the numbers between 1 and 80 (inclusive) or the numbers between 1 and 70 (inclusive)
 
-**retailer** means any person, company, partnership, or association appointed by the Commission as a selling agent for keno
+**retailer**—
+
+- (a) means the Commission; and
+- (b) includes any person, company, partnership, or association appointed by the Commission as a selling agent for keno
 
 **Secretary** means the Secretary for Internal Affairs
 
-**selection** means the selection of numbers from the range made in accordance with these rules
+**selection** means the selection of numbers from the range of numbers for standard keno (as specified in the game design), and if the player has selected the multiplier option, includes that selection
+
+**standard keno** means the play type of keno (as described in the game design) in which a player attempts to match their selection with the winning numbers
 
 **syndicate** means any combination of persons, whether formal or informal, having as its purpose, or as one of its purposes, participation directly or indirectly in the prizes of any game
 
@@ -146,7 +166,7 @@ in a game specified by the Commission (being the game next following or up to su
 **ticket** means a ticket that—
 
 - (a) records selections, the game number or numbers, cost, and other information as determined by the Commission; and
-- (b) is either issued in printed form by a terminal or purchased electronically
+- (b) is either issued in printed form by a terminal or issued electronically
 
 **winning numbers** means the numbers drawn on a random basis from the range at each drawing and used to determine the winning selections.
 
@@ -155,17 +175,25 @@ in a game specified by the Commission (being the game next following or up to su
 - Rule 2 **Act**: replaced, on 5 February 2015, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **Commission**: amended, on 5 February 2015, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 2 **drawing**: replaced, on 11 February 2019, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 2 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 2 **issued electronically**: inserted, on 11 February 2019, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 2 **mail order retailers**: revoked, on 5 February 2015, by [rule 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **multiplier**: inserted, on 11 February 2019, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 2 **multiplier amount**: inserted, on 11 February 2019, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 2 **multiplier option**: inserted, on 11 February 2019, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 2 **multi-draw selection**: replaced, on 5 February 2015, by [rule 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **play it again selection**: inserted, on 5 February 2015, by [rule 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **play it again ticket**: inserted, on 5 February 2015, by [rule 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **play type**: inserted, on 11 February 2019, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 2 **Prize Reserve Fund**: substituted, on 9 January 1997, by [rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
-- Rule 2 **purchased electronically**: inserted, on 28 March 2008, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
-- Rule 2 **purchased electronically** paragraph (b): amended, on 5 February 2015, by [rule 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
-- Rule 2 **selection**: replaced, on 5 February 2015, by [rule 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 2 **purchased electronically**: revoked, on 11 February 2019, by [rule 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 2 **retailer**: replaced, on 11 February 2019, by [rule 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 2 **selection**: replaced, on 11 February 2019, by [rule 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 2 **standard keno**: inserted, on 11 February 2019, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 2 **terminal**: amended, on 5 February 2015, by [rule 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 2 **ticket**: substituted, on 28 March 2008, by [rule 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 2 **ticket** paragraph (b): amended, on 11 February 2019, by [rule 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -174,6 +202,20 @@ in a game specified by the Commission (being the game next following or up to su
 #### 3 Keno
 
 Keno is a New Zealand lottery in which each player endeavours to win prizes by selecting not more than a specified quantity of numbers from a given range of numbers and by matching with the winning numbers all or some or none of the numbers selected.
+
+<a id="LMS155386"></a>
+
+#### 3A Play types of keno offered by Commission
+
+(1) The Commission must offer standard keno.
+
+(2) In addition, the Commission may offer the multiplier.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3A: inserted, on 11 February 2019, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
 
 <a id="DLM196008"></a>
 
@@ -199,7 +241,8 @@ The Commission may, but is not required to, permit a player to make a selection 
   - (iii) by submitting a play it again ticket to a retailer for processing and requesting that the retailer—
     - (A) issue a ticket that records a selection that is identical to the selection recorded on the play it again ticket; or
     - (B) modify the selection that is recorded on the play it again ticket in a manner permitted by the Commission’s computer system and issue a ticket that records the modified selection:
-- (b) for a ticket purchased electronically,—
+  - (iv) by making the selection in an electronic manner permitted by the Commission and using that selection to request a ticket from the Commission’s computer system at a retail outlet:
+- (b) for a ticket issued electronically,—
   - (i) by making the selection electronically on a coupon and electronically submitting the coupon:
   - (ii) by making the selection electronically in any other manner permitted by the Commission:
   - (iii) by indicating electronically, in a manner permitted by the Commission, that the player wants a computer generated selection or a systems computer generated selection.
@@ -207,6 +250,8 @@ The Commission may, but is not required to, permit a player to make a selection 
 <details><summary>Amendment history</summary>
 
 - Rule 5: replaced, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 5(a)(iv): inserted, on 11 February 2019, by [rule 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 5(b): amended, on 11 February 2019, by [rule 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -228,13 +273,15 @@ The Commission may, but is not required to, permit a player to make a selection 
 
 #### 5B Application of rules 6 to 11
 
-(1) [Rules 6 to 11](#DLM196011) apply to a ticket issued in printed form by a terminal, but only [rules 6](#DLM196011), [8(1) and (3)](#DLM196014), and [9](#DLM196015) apply to a ticket purchased electronically.
+(1) [Rules 6 to 11](#DLM196011) apply to a ticket issued in printed form by a terminal, but only [rules 6](#DLM196011), [8(1) and (3)](#DLM196014), and [9](#DLM196015) apply to a ticket issued electronically.
 
-(2) To avoid doubt and for the purposes of [rule 7](#DLM196012), a ticket purchased electronically cannot be cancelled.
+(2) To avoid doubt and for the purposes of [rule 7](#DLM196012), a ticket issued electronically cannot be cancelled.
 
 <details><summary>Amendment history</summary>
 
 - Rule 5B: inserted, on 28 March 2008, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 5B(1): amended, on 11 February 2019, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 5B(2): amended, on 11 February 2019, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -246,7 +293,16 @@ The Commission may, but is not required to, permit a player to make a selection 
 
 (2) A ticket shall be the only proof of a selection and is accordingly the only valid basis for claiming a prize or prizes.
 
-(3) A coupon has no monetary or prize value and shall not in any circumstances constitute evidence of ticket purchase or of any selection.
+(3) The following items have no monetary or prize value and do not in any circumstances constitute evidence of a ticket or a selection:
+
+- (a) a coupon:
+- (b) a selection made in an electronic manner.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6(3): replaced, on 11 February 2019, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
 
 <a id="DLM196012"></a>
 
@@ -259,10 +315,13 @@ The Commission may, but is not required to, permit a player to make a selection 
 
 (2) On cancellation of a ticket the player shall be entitled to a refund from the retailer equal to the cost of the ticket.
 
+(3) If a ticket for a game is cancelled, all selections recorded on the ticket are cancelled.
+
 <details><summary>Amendment history</summary>
 
 - Rule 7(1): amended, on 5 February 2015, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 7(1): amended, on 19 November 1998, by [rule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/361-keno-amendment-rules-1998.md) of the Keno Amendment Rules 1998 (SR 1998/361).
+- Rule 7(3): inserted, on 11 February 2019, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -273,18 +332,20 @@ The Commission may, but is not required to, permit a player to make a selection 
 (1) It is the sole responsibility of a player to verify that the player selections or system selections recorded or displayed on the player’s ticket correspond with those that the player made or requested and that the game number and date of drawing are correct, either, as the case may be,—
 
 - (a) by checking the ticket issued in printed form by a terminal; or
-- (b) before confirming the purchase of the ticket electronically.
+- (b) before confirming the purchase of the ticket that is to be issued electronically.
 
 (2) By accepting a ticket issued in printed form by a terminal, the player shall be taken to have accepted that the player selections or the systems selections recorded on the ticket correspond with those marked on the coupon.
 
-(3) Neither the Commission nor any retailer shall in any circumstances be liable for any errors or omissions in respect of the information recorded on the ticket (whether details of selection, game numbers, or otherwise whatsoever).
+(3) Neither the Commission nor any other retailer shall in any circumstances be liable for any errors or omissions in respect of the information recorded on the ticket (whether details of selection, game numbers, or otherwise whatsoever).
 
 (4) Cancellation of a ticket pursuant to [rule 7](#DLM196012) constitutes a player's or other person's sole and exclusive remedy where there is an error or omission on a ticket.
 
 <details><summary>Amendment history</summary>
 
 - Rule 8(1): substituted, on 28 March 2008, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 8(1)(b): amended, on 11 February 2019, by [rule 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 8(2): amended, on 28 March 2008, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 8(3): amended, on 11 February 2019, by [rule 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -299,11 +360,14 @@ The Commission may, but is not required to, permit a player to make a selection 
 
 (2) In all other respects, the selections must be made in accordance with these rules.
 
+(2A) If, when making a selection, the player has selected the multiplier option with that selection and the player also wishes to make that selection a multi-draw selection, the Commission may require the player to select the multiplier option for the multi-draw selection.
+
 (3) If a ticket for a multi-draw selection that is issued in printed form by a terminal entitles the bearer of the ticket to be paid a prize, the bearer of the ticket must, on surrender of the ticket, be issued with a substitute ticket for any games entered that have not been drawn at the time the ticket is surrendered.
 
 <details><summary>Amendment history</summary>
 
 - Rule 9: replaced, on 5 February 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
+- Rule 9(2A): inserted, on 11 February 2019, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -395,6 +459,8 @@ The Commission may, but is not required to, permit a player to make a selection 
 (2) The game design shall specify—
 
 - (a) the game matrix for the game; and
+- (aa) the play type that a player may choose by way of a selection for the game (for example, the multiplier); and
+- (ab) the range and odds for the multiplier; and
 - (b) the combination of numbers a player may choose by way of a systems selection or a systems computer generated selection; and
 - (c) any restrictions on the making of a selection; and
 - (d) the close-off time for the returning for cancellation of tickets for the game; and
@@ -416,6 +482,8 @@ The Commission may, but is not required to, permit a player to make a selection 
 <details><summary>Amendment history</summary>
 
 - Rule 14(1): amended, on 1 July 2001, pursuant to [section 52](../../../act/public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Rule 14(2)(aa): inserted, on 11 February 2019, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 14(2)(ab): inserted, on 11 February 2019, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -435,7 +503,16 @@ Drawings shall be conducted in accordance with the Act, at times and places and 
 
 (1) Drawings shall be made using such equipment as the Commission may from time to time determine.
 
-(2) At each drawing the winning numbers shall be selected on a random basis by that equipment.
+(2) At each drawing, the following must be selected, on a random basis, by that equipment:
+
+- (a) the winning numbers; and
+- (b) the multiplier (if offered).
+
+<details><summary>Amendment history</summary>
+
+- Rule 16(2): replaced, on 11 February 2019, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
 
 <a id="DLM196026"></a>
 
@@ -456,7 +533,12 @@ Drawings shall be conducted in accordance with the Act, at times and places and 
 
 (1) Where all, some, or none of the numbers of a player selection, computer generated selection, systems selection, or systems computer generated selection match the winning numbers, the player will be entitled to the prize (if any) from time to time determined by the Commission as being payable for that prize tier.
 
-(2) Subject to subclause (3), the prize payable to a player will be that derived by multiplying the prize payable for that prize tier by the cost of selection.
+(1A) For the purposes of subclause (1), a player may be entitled to an extraordinary prize in accordance with [rule 22B](#LMS155436) that does not depend on matching the winning numbers.
+
+(2) Subject to subclauses (3) and (7), the prize payable to a player will be the prize derived as follows:
+
+- (a) if the player has not selected the multiplier option with that selection, by multiplying the prize for that prize tier by the cost of the selection:
+- (b) if the player has selected the multiplier option with that selection, by multiplying the prize for that prize tier for standard keno by the cost of the selection and then multiplying that total by the multiplier drawn in the game.
 
 (3) If the prizes payable for a game exceed the Commission's maximum liability for a particular prize group, prize tier, or game in accordance with the game design, then the Commission may effect a pro rata reduction of some or all prizes in that prize group, prize tier, or game.
 
@@ -465,6 +547,16 @@ Drawings shall be conducted in accordance with the Act, at times and places and 
 (5) Where pro rata reduced prizes are rounded down under subclause (4), the Commission may, in its discretion, pay into the Prize Reserve Fund all money left over after the rounding down.
 
 (6) When prizes in a draw are subject to a pro rata reduction, the Commission may decide that the jackpot for any particular prize tier will not be augmented in the next game.
+
+(7) To avoid doubt, if the prize determined by the Commission is a jackpot allocated under [rule 19](#DLM196028) or an extraordinary prize provided under [rule 22B](#LMS155436), subclauses (2) and (3) do not apply to those prizes.
+
+<details><summary>Amendment history</summary>
+
+- Rule 18(1A): inserted, on 11 February 2019, by [rule 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 18(2): replaced, on 11 February 2019, by [rule 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 18(7): inserted, on 11 February 2019, by [rule 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
 
 <a id="DLM196028"></a>
 
@@ -494,7 +586,9 @@ Drawings shall be conducted in accordance with the Act, at times and places and 
 
 - (a) the total available prizes for any game:
 - (b) some or all of the prize tiers in a game:
-- (c) any jackpot in a game.
+- (c) any jackpot in a game:
+- (d) another purpose in relation to a game:
+- (e) additional prizes provided in accordance with [section 246](../../../act/public/2003/51-gambling-act-2003.md#DLM209749) of the Act.
 
 (3) These rules allow the payment into the Prize Reserve Fund of sums of money and the allocation from the Prize Reserve Fund of sums of money, but do not otherwise affect the provisions of the [Lotto Rules 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md).
 
@@ -503,6 +597,8 @@ Drawings shall be conducted in accordance with the Act, at times and places and 
 - Rule 20(1): amended, on 9 January 1997, by [rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
 - Rule 20(1)(b): amended, on 5 February 2015, by [rule 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 - Rule 20(2): amended, on 9 January 1997, by [rule 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
+- Rule 20(2)(d): inserted, on 11 February 2019, by [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 20(2)(e): inserted, on 11 February 2019, by [rule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 20(3): added, on 9 January 1997, by [rule 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
 - Rule 20(3): amended, on 5 February 2015, by [rule 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) of the Keno Amendment Rules 2014 (LI 2015/2).
 
@@ -536,6 +632,53 @@ Each selection shall be eligible for 1 prize only.
 
 </details>
 
+<a id="LMS155434"></a>
+
+#### 22A Additional prizes
+
+(1) If the Commission determines under [section 246](../../../act/public/2003/51-gambling-act-2003.md#DLM209749) of the Act that additional prizes be distributed to a game of keno, a sum of money for those prizes must be allocated from the Prize Reserve Fund.
+
+(2) This rule is not affected by [rule 21](#DLM196033) (which provides that each selection is eligible for 1 prize only).
+
+<details><summary>Amendment history</summary>
+
+- Rule 22A: inserted, on 11 February 2019, by [rule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
+
+<a id="LMS155436"></a>
+
+#### 22B Extraordinary prizes
+
+(1) The Commission may—
+
+- (a) determine to conduct a draw for extraordinary prizes in a game; and
+- (b) determine—
+  - (i) the value of the extraordinary prizes to be distributed in accordance with the draw; and
+  - (ii) the class of player, or classes of players, that may enter the draw; and
+- (c) conduct the draw.
+
+(2) In subclause (1), **draw** means a draw that—
+
+- (a) may be entered by members of—
+  - (i) a particular class of players; or
+  - (ii) particular classes of players; or
+  - (iii) all classes of players; and
+- (b) determines the players entitled to extraordinary prizes—
+  - (i) by lot; or
+  - (ii) on a random basis; or
+  - (iii) wholly by chance.
+
+(3) Any sum or sums of money for an extraordinary prize must be allocated from the Prize Reserve Fund.
+
+(4) This rule is not affected by [rule 21](#DLM196033) (which provides that each selection is eligible for 1 prize only).
+
+<details><summary>Amendment history</summary>
+
+- Rule 22B: inserted, on 11 February 2019, by [rule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
+
 <a id="DLM196036"></a>
 
 ## Part 4 Payment of prizes and ticket validation requirements
@@ -566,7 +709,13 @@ Prizes that are won through tickets issued in printed form by a terminal shall, 
 
 (5) The surrender of a ticket to the Commission or to a retailer and the receipt by the bearer of the ticket of any prize money payable in respect of the ticket shall be a good and complete discharge of the Commission, notwithstanding any notice the Commission may have of the alleged right, title, interest, or claim of any other person or persons to the prize money.
 
-(6) Neither the Commission nor any retailer shall be responsible or liable as a result of the payment of a prize to the bearer of any lost or stolen ticket, whether or not advice of the loss or theft has been reported or notified to the Commission before payment of the prize.
+(6) Neither the Commission nor any other retailer shall be responsible or liable as a result of the payment of a prize to the bearer of any lost or stolen ticket, whether or not advice of the loss or theft has been reported or notified to the Commission before payment of the prize.
+
+<details><summary>Amendment history</summary>
+
+- Rule 24(6): amended, on 11 February 2019, by [rule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
 
 <a id="DLM196039"></a>
 
@@ -576,7 +725,7 @@ Prizes that are won through tickets issued in printed form by a terminal shall, 
 
 (2) For a ticket issued in printed form by a terminal,—
 
-- (a) the ticket must have been issued on behalf of the Commission by a retailer through a terminal in the authorised manner:
+- (a) the ticket must have been issued on behalf of the Commission through a terminal at a retail outlet in the authorised manner:
 - (b) the ticket must be intact and must not be mutilated, altered, unreadable, reconstituted, or tampered with in any manner:
 - (c) the information recorded on the ticket must correspond with the Commission’s computer record of prize winning tickets:
 - (d) each number and letter on the ticket, whether a selection number, game number, or other number must be fully legible:
@@ -587,7 +736,7 @@ Prizes that are won through tickets issued in printed form by a terminal shall, 
 - (i) the ticket must pass all additional confidential validation tests and security criteria established by the Commission:
 - (j) the ticket must not have been issued for a machine-completed coupon.
 
-(3) For a ticket purchased electronically,—
+(3) For a ticket issued electronically,—
 
 - (a) the information recorded on the ticket must correspond with the Commission’s computer record of prize winning tickets:
 - (b) the ticket must not be false or counterfeit:
@@ -598,6 +747,8 @@ Prizes that are won through tickets issued in printed form by a terminal shall, 
 <details><summary>Amendment history</summary>
 
 - Rule 25: substituted, on 28 March 2008, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 25(2)(a): amended, on 11 February 2019, by [rule 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 25(3): amended, on 11 February 2019, by [rule 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -669,20 +820,24 @@ shall be deemed to be void and ineligible for any prize.
 
 <a id="DLM1230833"></a>
 
-#### 29A Prizes won through tickets purchased electronically
+#### 29A Prizes won through tickets issued electronically
 
-(1) Despite anything in this Part, the following provisions apply to all prizes won through tickets purchased electronically:
+(1) Despite anything in this Part, the following provisions apply to all prizes won through tickets issued electronically:
 
 - (a) prizes cannot be claimed from a retailer:
-- (b) monetary prizes will be credited to the purchaser:
+- (b) monetary prizes will be credited to the purchaser of the ticket:
 - (c) the purchaser must comply with the Commission’s terms and conditions for prizes:
 - (d) non-monetary prizes will be delivered to the purchaser’s nominated address.
 
-(2) [Rule 32](#DLM196048) does not apply to prizes won through tickets purchased electronically, but the rest of the rules in this Part apply to those prizes.
+(2) [Rule 32](#DLM196048) does not apply to prizes won through tickets issued electronically, but the rest of the rules in this Part apply to those prizes.
 
 <details><summary>Amendment history</summary>
 
 - Rule 29A: inserted, on 28 March 2008, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) of the Keno Amendment Rules 2008 (SR 2008/80).
+- Rule 29A heading: amended, on 11 February 2019, by [rule 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 29A(1): amended, on 11 February 2019, by [rule 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 29A(1)(b): amended, on 11 February 2019, by [rule 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 29A(2): amended, on 11 February 2019, by [rule 20(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -708,11 +863,11 @@ All prizes must be claimed within 12 months from the date of the drawing at whic
 
 #### 32 Prizes of more than $1,000
 
-(1) Where the prize, or the aggregate of the prizes, that may be claimed on any one ticket is more than $1,000, a claimant may make a claim for payment either directly to the Commission or through a retailer. Payment of any such prize money shall be made only by the Commission.
+(1) Where the prize, or the aggregate of the prizes, that may be claimed on any one ticket is more than $1,000, a claimant may make a claim for payment either directly to the Commission or through another retailer. Payment of any such prize money shall be made only by the Commission.
 
 (2) Claims for prizes submitted directly to the Commission may be submitted either by mail (with stamped self-addressed envelope) or by personal presentation to the office of the Commission.
 
-(3) The procedure for prize claims made through a retailer shall be as follows:
+(3) The procedure for prize claims made through a retailer (other than the Commission) shall be as follows:
 
 - (a) the claimant shall sign the back of the ticket and present it to the retailer who shall process the ticket through the terminal to register the claim and then provide the claimant with a keno prize claim form:
 - (b) the claimant shall forthwith complete and return the keno prize claim form to the retailer:
@@ -734,7 +889,79 @@ All prizes must be claimed within 12 months from the date of the drawing at whic
 
 <details><summary>Amendment history</summary>
 
+- Rule 32(1): amended, on 11 February 2019, by [rule 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+- Rule 32(3): amended, on 11 February 2019, by [rule 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 - Rule 32(6): substituted, on 9 January 1997, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) of the Keno Rules 1994, Amendment No 1 (SR 1997/4).
+
+</details>
+
+<a id="LMS155665"></a>
+
+## Part 6A Withdrawal of keno or play type
+
+<details><summary>Amendment history</summary>
+
+- Part 6A: inserted, on 11 February 2019, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
+
+<a id="LMS155667"></a>
+
+#### 32A Commission may cease to offer keno or play type
+
+The Commission may, if it sees fit, at any time decide to cease to offer (**withdraw**) keno or any play type.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32A: inserted, on 11 February 2019, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
+
+<a id="LMS155669"></a>
+
+#### 32B Public announcement of withdrawal
+
+If the Commission decides to withdraw keno or any play type, it must, as soon as is reasonably practicable, announce to the public (in the manner the Commission sees fit) the date on which keno or the affected play type (as the case may be) will be withdrawn.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32B: inserted, on 11 February 2019, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
+
+<a id="LMS155671"></a>
+
+#### 32C Effect of announcement on advance selections and multi-draw selections
+
+(1) For a ticket issued in printed form by a terminal, if a player has made an advance selection or a multi-draw selection for a game of keno and keno or an affected play type is withdrawn, the player may—
+
+- (a) retain their ticket in relation to the game or games that will be held before the withdrawal; or
+- (b) obtain a refund for the selections that the player made in relation to the game or games for which a draw will be held before the withdrawal.
+
+(2) For a ticket issued in printed form by a terminal, if, for any reason, a drawing for keno or the affected play type to which an advance selection or a multi-draw selection relates is not held, a player, despite [rule 11(8)](#DLM196018), is entitled—
+
+- (a) to return for cancellation any ticket on which any advance selections or multi-draw selections are recorded within 12 months of the issue of the ticket; and
+- (b) on the cancellation of that ticket, to a refund equal to the cost of the player’s selections for each game for which a drawing was not held.
+
+(3) If a ticket is not cancelled under subclause (2) within 12 months, the money paid to the Commission for the purchase of the ticket must be paid into the Prize Reserve Fund.
+
+(4) For a ticket issued electronically, if, for any reason, a drawing for keno or an affected play type to which an advance selection or a multi-draw selection relates is withdrawn or not held, the player is entitled to a refund equal to the cost of the player’s selections for each game for which a drawing was not held.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32C: inserted, on 11 February 2019, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
+
+<a id="LMS155673"></a>
+
+#### 32D Payment into Prize Reserve Fund
+
+Any money that is not won in the last game of keno or an affected play type before its withdrawal must be paid into the Prize Reserve Fund.
+
+<details><summary>Amendment history</summary>
+
+- Rule 32D: inserted, on 11 February 2019, by [rule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
 
 </details>
 
@@ -746,12 +973,18 @@ All prizes must be claimed within 12 months from the date of the drawing at whic
 
 #### 33 Limitation of Commission's liability
 
-Neither the Commission nor any retailer shall, in any circumstances, be liable for any loss (direct or indirect) suffered by a player, bearer of a ticket, or any other person due to—
+Neither the Commission nor any other retailer shall, in any circumstances, be liable for any loss (direct or indirect) suffered by a player, bearer of a ticket, or any other person due to—
 
 - (a) the failure of, or damage or destruction to, the Commission's computer system or records; or
 - (b) delays, losses, errors, or omissions in or made by the postal or other delivery service or by the banking system; or
 - (c) any other action or event which prevents or hinders the issue of a valid ticket; or
 - (d) otherwise arising from participation in any game.
+
+<details><summary>Amendment history</summary>
+
+- Rule 33: amended, on 11 February 2019, by [rule 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) of the Keno Amendment Rules 2018 (LI 2019/1).
+
+</details>
 
 <a id="DLM196052"></a>
 
@@ -801,6 +1034,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Keno Amendment Rules 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) (LI 2019/1)
 
 [Keno Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) (LI 2015/2)
 
