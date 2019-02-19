@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Earthquake Commission Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2019-02-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 19 February 2019
 
 **Assent:** 10 August 1993
 
@@ -130,6 +130,18 @@ An Act to make provision with respect to the insurance of residential property a
 #### 3 Act to bind the Crown
 
 This Act shall bind the Crown.
+
+<a id="LMS159172"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS159184) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 19 February 2019, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306722"></a>
 
@@ -591,6 +603,40 @@ Where there is expressed or implied in any mortgage, lease, instrument, or docum
 
 ## Part 3 Miscellaneous provisions
 
+<a id="LMS159178"></a>
+
+#### 31A Collection and disclosure of information
+
+(1) The Commission may collect information for any of the following purposes:
+
+- (a) administering this Act:
+- (b) performing its functions:
+- (c) facilitating natural disaster preparedness, response, or recovery (including settlement of insurance claims by insurance companies).
+
+(2) Information collected by the Commission for any of the purposes referred to in subsection (1) is taken to have been collected—
+
+- (a) for all of those purposes; and
+- (b) if it is property-related information, for the purpose of making the information available (including to the public).
+
+(3) The Commission may make available any information in its possession if it believes on reasonable grounds that doing so is necessary to prevent or lessen a serious threat to public health or public safety or to the life or health of any individual.
+
+(4) This section does not limit the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other right the Commission may have to collect or disclose information.
+
+(5) In this section,—
+
+**property-related information** means information about property (whether generally or in relation to 1 or more identified properties), including information about—
+
+- (a) natural disaster damage to the property; and
+- (b) any claims made under this Act in relation to the property (including information about the assessed cost of replacing or reinstating damaged property, reinstatement methods, and settlement amounts)
+
+**serious threat** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 19 February 2019, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
+
 <a id="DLM306778"></a>
 
 #### 32 Power to inspect property, obtain information, and enter land
@@ -815,6 +861,36 @@ whichever is the earlier.
   - (ii) constitutes the main access way or part of the main access way to the building from the boundary of the land holding or is land supporting such access way or part; and
 - (d) all bridges and culverts situated within any area specified in paragraphs (a) to (c); and
 - (e) all retaining walls and their support systems within 60 metres, in a horizontal line, of the building which are necessary for the support or protection of any property referred to in any of paragraphs (a) to (c).
+
+<a id="LMS159184"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 3A](#LMS159172)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 19 February 2019, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
+
+<a id="LMS159183"></a>
+
+## Part 1 Provisions relating to Earthquake Commission Amendment Act 2019
+
+<a id="LMS159180"></a>
+
+#### 1 Collection and disclosure of information
+
+Information collected by the Commission before [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 comes into force is taken to have been collected for all of the purposes referred to in [section 31A(1) and (2)](#LMS159178).
+
+<a id="LMS159182"></a>
+
+#### 2 Reporting of claims
+
+(1) [Clauses 7](#DLM307154) and [13](#DLM307160) of Schedule 3, as in force before the commencement date, continue to apply in relation to a claim relating to natural disaster damage that occurred before that date.
+
+(2) In this clause, **commencement date** means the date on which [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 comes into force.
 
 <a id="DLM306794"></a>
 
@@ -1242,12 +1318,26 @@ Subject to [clauses 4](#DLM307151) and [5](#DLM307152), on the payment by the Co
 
 (1) On the occurrence of any natural disaster damage to any property insured under this Act, the insured person shall at his or her own expense—
 
-- (a) within 30 days (or such longer time as may be prescribed by regulations made under this Act) give notice thereof, either orally or in writing, to the Commission; and
+- (a) within the time allowed by subclause (2) give notice thereof, either orally or in writing, to the Commission; and
 - (b) as soon as practicable deliver to the Commission—
   - (i) a claim in writing for the natural disaster damage, including, in particular, such account as is reasonably practicable of all property lost or damaged, and of the respective amounts claimed in respect of each such item of property, having regard to their value at the time of the natural disaster damage; and
   - (ii) particulars in writing of all other insurances covering that property (if any).
 
-(2) Notwithstanding subclause (1), if natural disaster damage is not immediately apparent, or if the insured person is unable by his or her absence or incapacity, or by other disability suffered by him or her and proved to the satisfaction of the Commission, to give notice, or deliver a claim to the Commission, at or within the required time, it shall be sufficient compliance with this clause for notice to be given to the Commission as soon as the natural disaster damage is apparent or the insured person is able to do so, so long as the notice is given within 3 months (or such longer time as may be prescribed by regulations made under this Act) after the natural disaster damage has taken place, and the Commission is not prejudiced by the lapse of time.
+(2) The notice under subclause (1)(a) must be given to the Commission—
+
+- (a) not more than 3 months after the damage occurred (or any longer period prescribed by regulations made under this Act); or
+- (b) subject to subclause (2B), after the period set out in paragraph (a) has expired but not more than 2 years after the damage occurred (or any longer period prescribed by regulations made under this Act).
+
+(2A) However, the regulations may permit the Commission to accept notice given after the time limit applying under subclause (2)(b) if—
+
+- (a) either or both of the following apply:
+  - (i) the natural disaster damage could not reasonably have been discovered in time to enable the insured person (acting reasonably promptly) to give notice within the time limit applying under subclause (2)(b):
+  - (ii) the insured person is unable to give notice within the time limit applying under subclause (2)(b) because of absence, incapacity, or other disability; and
+- (b) the notice is given—
+  - (i) as soon as is reasonably practicable after the natural disaster damage is discovered or as soon as the insured person is reasonably able to give notice; and
+  - (ii) in any event, within the time specified in the regulations.
+
+(2B) If notice is given after the time limit applying under subclause (2)(a), the Commission may decline the claim if the lapse of time before the notice was given materially prejudices the Commission’s ability to assess the claim.
 
 (3) The insured person shall, at his or her own expense, give to the Commission—
 
@@ -1259,6 +1349,15 @@ which relate to a claim and the origin and cause of the natural disaster damage,
 (4) The insured person shall, at the request of the Commission, provide a statutory declaration of the truth of a claim and of any matter connected with it.
 
 (5) The Commission may appoint any person as its agent to receive any notices under this clause and to inquire into claims, but no settlement may be effected without the authority of the Commission. All expenses incurred by any such agent, with the approval of the Commission, shall be payable by the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7(1)(a): amended, on 19 February 2019, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Schedule 3 clause 7(2): replaced, on 19 February 2019, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Schedule 3 clause 7(2A): inserted, on 19 February 2019, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Schedule 3 clause 7(2B): inserted, on 19 February 2019, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM307155"></a>
 
@@ -1454,6 +1553,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Earthquake Commission Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) (2019 No 1)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
