@@ -9,7 +9,7 @@ assent: "2019-02-27"
 
 # Social Workers Registration Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/3/en/2019-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/3-social-workers-registration-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/3/en/2019-02-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 27 February 2019
 
@@ -1843,7 +1843,7 @@ Replace [section 138](../2003/17-social-workers-registration-act-2003.md#DLM1906
 
 (1) In the heading to [section 140](../2003/17-social-workers-registration-act-2003.md#DLM190641), delete “**restrictions or**”.
 
-(2) In [section 140](../2003/17-social-workers-registration-act-2003.md#DLM190641), delete “restrictions or”.
+(2) In [section 140](../2003/17-social-workers-registration-act-2003.md#DLM190641), delete “restriction or”.
 
 <a id="LMS109486"></a>
 
