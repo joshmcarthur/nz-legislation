@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2019-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 28 February 2019
 
 **Assent:** 20 October 1994
 
@@ -113,8 +113,8 @@ An Act to promote and protect the rights of health consumers and disability serv
 - (b) includes—
   - (i) a former health practitioner within the meaning of that section; and
   - (ii) a person who was conditionally or unconditionally registered, or has held a certificate of registration, under a former health registration enactment; and
-  - (iii) a person who is receiving training or gaining experience under the supervision of a health practitioner
-  - (iii) a registered social worker within the meaning of the [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914)
+  - (iii) a person who is receiving training or gaining experience under the supervision of a health practitioner; and
+  - (iv) a social worker within the meaning of the [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914)
 
 **health services**—
 
@@ -172,7 +172,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 - Section 2(1) **health care institution**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **health care institution** paragraph (c): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Section 2(1) **health practitioner**: inserted, on 18 September 2004, by [section 3(4)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
-- Section 2(1) **health practitioner** second paragraph (b)(iii): added, on 1 October 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **health practitioner** paragraph (b): replaced, on 28 February 2019, by [section 148(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396719) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 2(1) **health professional body**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) **health registration enactment**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) **health treatment**: inserted, on 1 November 2008, by [section 90(2)](../2008/28-human-tissue-act-2008.md#DLM1154304) of the Human Tissue Act 2008 (2008 No 28).
@@ -2043,6 +2043,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Workers Registration Legislation Act 2019 (2019 No 3): [section 148](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396719)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
