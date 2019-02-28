@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2019-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 28 February 2019
 
 **Assent:** 16 May 2004
 
@@ -526,6 +526,7 @@ This Act binds the Crown.
   - (i) in a position that involves the national security of New Zealand; or
   - (ii) as a Judge, Justice of the Peace, or Community Magistrate; or
   - (iii) as a Police employee, prison officer, probation officer, or security officer; or
+- (da) the Social Workers Registration Board is considering whether the eligible individual is a fit and proper person to be registered or to practise as a social worker under the [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914); or
 - (e) the eligible individual has made an application to act in a role predominantly involving the care and protection of, but not predominantly involving the delivery of education to, a child or young person (for example, a foster parent or a caregiver of children or young persons); or
 - (f) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to an investigation under [section 17](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149470) of the Oranga Tamariki Act 1989 of a report of ill-treatment or neglect of a child or young person or in relation to any procedure under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act arising from an investigation of that kind (including, without limitation, holding a family group conference or the Family Court’s consideration of an application for a declaration that a child or young person is in need of care or protection); or
 - (g) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a controlling public office or to any person undertaking research approved by a controlling public office.
@@ -536,6 +537,7 @@ This Act binds the Crown.
 - Section 19(3)(a)(iii): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 19(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)(d)(iii): amended, on 1 October 2008, by [section 123(2)](../2008/72-policing-act-2008.md#DLM1102361) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)(da): inserted, on 28 February 2019, by [section 149(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396721) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 19(3)(f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 19(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(3)(g): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
@@ -653,6 +655,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Workers Registration Legislation Act 2019 (2019 No 3): [section 149](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396721)
 
 Children's Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640)
 
