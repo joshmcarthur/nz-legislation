@@ -10,7 +10,9 @@ gazetted: "2015-11-12"
 
 # Passport (Fees) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/264/en/2015-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/264/en/2019-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2019
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 9th day of November 2015
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 40](../../../act/public/1992/92-passports-act-1992.md#DLM278339) of the Passports Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Department of Internal Affairs.
+
+Pursuant to [section 40](../../../act/public/1992/92-passports-act-1992.md#DLM278339) of the [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md#DLM277432), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -147,6 +155,12 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 
 [rr 4](#DLM6638972), [5](#DLM6638973)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: replaced, on 1 March 2019, by [regulation 4](../2019/9-passport-fees-amendment-regulations-2019.md#LMS135975) of the Passport (Fees) Amendment Regulations 2019 (LI 2019/9).
+
+</details>
+
 <a id="DLM6638980"></a>
 
 ### Part 1 Applications being lodged online
@@ -154,8 +168,8 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 |  |  |  |
 | --- | --- | --- |
 | **Item** |  | **Fee ($) (excluding GST)** |
-| 1 | For the issue of an adult passport | 156.52 |
-| 2 | For the issue of a child passport | 91.30 |
+| 1 | For the issue of an adult passport | 166.09 |
+| 2 | For the issue of a child passport | 96.52 |
 
 <a id="DLM6638982"></a>
 
@@ -164,11 +178,11 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 |  |  |  |
 | --- | --- | --- |
 | **Item** |  | **Fee ($) (excluding GST)** |
-| 1 | For the issue of an adult passport (not being an application described in item 3) | 156.52 |
-| 2 | For the issue of a child passport (not being an application described in item 3) | 91.30 |
+| 1 | For the issue of an adult passport (not being an application described in item 3) | 166.09 |
+| 2 | For the issue of a child passport (not being an application described in item 3) | 96.52 |
 | 3 | For the issue of a replacement passport on the surrender, before its expiry, of an emergency travel document | No fee |
-| 4 | For the issue of a certificate of identity | 91.30 |
-| 5 | For the issue of a refugee travel document | 91.30 |
+| 4 | For the issue of a certificate of identity | 96.52 |
+| 5 | For the issue of a refugee travel document | 96.52 |
 
 <a id="DLM6638984"></a>
 
@@ -177,8 +191,8 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 |  |  |  |
 | --- | --- | --- |
 | **Item** |  | **Fee ($) (excluding GST)** |
-| 1 | For the issue of an adult passport (not being an application described in item 3) | 229.00 |
-| 2 | For the issue of a child passport (not being an application described in item 3) | 134.00 |
+| 1 | For the issue of an adult passport (not being an application described in item 3) | 243.00 |
+| 2 | For the issue of a child passport (not being an application described in item 3) | 142.00 |
 | 3 | For the issue of a replacement passport on the surrender, before its expiry, of an emergency travel document | No fee |
 
 <a id="DLM6638986"></a>
@@ -188,7 +202,7 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 |  |  |
 | --- | --- |
 |  | **Fee ($) (excluding GST)** |
-| For the issue of an emergency travel document | 500.00 |
+| For the issue of an emergency travel document | 530.00 |
 
 <a id="DLM6638988"></a>
 
@@ -198,31 +212,35 @@ The [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legisl
 | --- | --- | --- | --- |
 | 1 | **Priority fee** |  |  |
 |  | For— |  |  |
-|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand | 156.52 |
-|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 229.00 |
+|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand | 166.09 |
+|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 243.00 |
 | 2 | **Callout fee** |  |  |
 |  | For— |  |  |
-|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand | 478.26 |
-|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 650.00 |
+|  | (a) | an application for the issue of a passport or certificate of identity being lodged in a passports office in New Zealand | 507.83 |
+|  | (b) | an application for the issue of a passport being lodged in a passports office in London or Sydney | 690.00 |
 | 3 | **Handling fee** |  |  |
 |  | For a New Zealand overseas mission to forward an application for a passport to a passports office in New Zealand, London, or Sydney |  | 50.00 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6638991"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 30 November 2015, the same day as the [Passports Amendment Act 2015.](../../../act/public/2015/89-passports-amendment-act-2015.md#DLM6506201) The changes made in that Act to the [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md#DLM277432) include extending the period for which an adult New Zealand passport is valid from 5 to 10 years, and the period for which a refugee travel document is valid from 2 to 5 years. As a consequence of those changes, these regulations increase the fees payable to the Secretary for Internal Affairs for the issue of a New Zealand travel document.
-
-These regulations maintain the same fee structure as in the [Passport (Fees) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) (which these regulations revoke), except that there is no longer a different fee payable by an applicant who has previously been issued with an adult passport.
-
-The new fees are set out in the [Schedule](#DLM6638979) of these regulations and are exclusive of GST. The fees payable for passport applications lodged online are set at the same rate as the standard fee for passport applications lodged in a New Zealand passports office. The new standard fee for an application lodged in a New Zealand passports office for the issue of an adult passport is $156.52 ($180 inclusive of GST) and for a child passport is $91.30 ($105 inclusive of GST). In the case of an urgent application lodged in a New Zealand passports office the priority fee increases from $133.33 to $156.52 (exclusive of GST) and the call-out fee from $444.44 to $478.26 (exclusive of GST).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 November 2015.
 
-These regulations are administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Passport (Fees) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Passport (Fees) Amendment Regulations 2019](../2019/9-passport-fees-amendment-regulations-2019.md#LMS135968) (LI 2019/9)
