@@ -10,9 +10,9 @@ gazetted: "2009-04-30"
 
 # Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/111/en/2018-02-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/111/en/2019-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 February 2018
+**Version as at:** 2 March 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the Fisheries Act 1996, the Secretary of Foreign Affairs and Trade gives the following notice.
+Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Secretary of Foreign Affairs and Trade gives the following notice.
 
 **Notice**
 
@@ -62,7 +62,7 @@ Copies of the Convention on the Conservation and Management of Highly Migratory 
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 8 February 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/5-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) of the Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2018 (LI 2018/5).
+- Schedule: replaced, on 2 March 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/46-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) of the Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2019 (LI 2019/46).
 
 </details>
 
@@ -72,13 +72,13 @@ The conservation and management measures adopted by the Western and Central Paci
 - (2) Resolution 2008-01: Resolution on aspirations of Small Island Developing States and Territories:
 - (3) Resolution 2012-01: Resolution on the best available science:
 - (4) Resolution 2017-01: Resolution on the provisional application of CMM 2017-01:
-- (5) CMM 2004-03: Specifications for the marking and identification of fishing vessels:
-- (6) CMM 2004-04: Resolution on conservation and management measures:
-- (7) CMM 2005-03: Conservation and management measure for North Pacific albacore:
-- (8) CMM 2006-04: Conservation and management measure for striped marlin in the Southwest Pacific:
-- (9) CMM 2006-07: Conservation and management measure for the regional observer programme:
-- (10) CMM 2006-08: Western and Central Pacific Fisheries Commission boarding and inspection procedures:
-- (11) CMM 2007-01: Conservation and management measure for the regional observer programme:
+- (5) Resolution 2018-01: Resolution on labour standards for crew on fishing vessels:
+- (6) CMM 2004-03: Specifications for the marking and identification of fishing vessels:
+- (7) CMM 2004-04: Resolution on conservation and management measures:
+- (8) CMM 2005-03: Conservation and management measure for North Pacific albacore:
+- (9) CMM 2006-04: Conservation and management measure for striped marlin in the Southwest Pacific:
+- (10) CMM 2006-07: Conservation and management measure for the regional observer programme:
+- (11) CMM 2006-08: Western and Central Pacific Fisheries Commission boarding and inspection procedures:
 - (12) CMM 2008-03: Conservation and management of sea turtles:
 - (13) CMM 2008-04: Conservation and management measure to prohibit the use of large scale driftnets on the high seas in the convention area:
 - (14) CMM 2009-02: Conservation and management measure on the application of high seas FAD closures and catch retention:
@@ -108,14 +108,16 @@ The conservation and management measures adopted by the Western and Central Paci
 - (38) CMM 2015-06: Conservation and management measure on a target reference point for WCPO skipjack tuna:
 - (39) CMM 2016-02: Conservation and management measure for the Eastern High Seas Pocket Special Management Area:
 - (40) CMM 2016-05: Conservation and management measure for Charter Notification Scheme:
-- (41) CMM 2017-01: Conservation and management measure for bigeye, yellowfin and skipjack tuna in the Western and Central Pacific Ocean:
-- (42) CMM 2017-02: Conservation and management measure on minimum standards for port State measures:
-- (43) CMM 2017-03: Conservation and management measure for the protection of WCPFC Regional Observer Programme Observers:
-- (44) CMM 2017-04: Conservation and management measure on marine pollution:
-- (45) CMM 2017-05: WCPFC record of fishing vessels and authorization to fish:
-- (46) CMM 2017-06: Conservation and management measure to mitigate the impact of fishing for highly migratory fish stocks on seabirds:
-- (47) CMM 2017-07: Conservation and management measure for Compliance Monitoring Scheme:
-- (48) CMM 2017-08: Conservation and management measure for Pacific bluefin tuna.
+- (41) CMM 2017-02: Conservation and management measure on minimum standards for port State measures:
+- (42) CMM 2017-03: Conservation and management measure for the protection of WCPFC Regional Observer Programme Observers:
+- (43) CMM 2017-04: Conservation and management measure on marine pollution:
+- (44) CMM 2018-01: Conservation and management measure for bigeye, yellowfin and skipjack tuna in the Western and Central Pacific Ocean:
+- (45) CMM 2018-02: Conservation and management measure for Pacific bluefin tuna:
+- (46) CMM 2018-03: Conservation and management measure to mitigate the impact of fishing for highly migratory fish stocks on seabirds:
+- (47) CMM 2018-04: Conservation and management measure of sea turtles (takes effect 1 January 2020):
+- (48) CMM 2018-05: Conservation and management measure for the Regional Observer Programme:
+- (49) CMM 2018-06: Conservation and management measure for WCPFC record of fishing vessels and authorisation to fish:
+- (50) CMM 2018-07: Conservation and management measure for Compliance Monitoring Scheme.
 
 Dated at Wellington this 27th day of April 2009.
 
@@ -141,4 +143,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/5-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) (LI 2018/5)
+[Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/46-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) (LI 2019/46)
