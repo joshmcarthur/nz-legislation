@@ -10,9 +10,9 @@ gazetted: "1974-07-04"
 
 # Food Hygiene Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2019-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 January 2017
+**Version as at:** 2 March 2019
 
 Denis Blundell, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Food Hygiene Regulations 1974: revoked, on the close of 1 March 2019, by [section 420(3)(a)](../../../act/public/2014/32-food-act-2014.md#DLM2996583) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839) and the Food and Drug Act 1969, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -438,7 +444,7 @@ No person shall use any premises as food premises except in accordance with the 
 - (b) the requirements of the [building code](../1992/150-building-regulations-1992.md#DLM162576) set out in Schedule 1 of the Building Regulations 1992 concerning buildings, drainage, and sanitation are complied with in respect of those premises; and
 - (c) the premises are cleaned sufficiently often and at regular intervals; and
 - (d) there is adequate supervision of the workers on the premises to prevent as far as practicable any breach of the requirements of these regulations; and
-- (e) no animal is permitted on the premises (except as otherwise provided in the Dog Control Act 1996); and
+- (e) no animal is permitted on the premises (except as otherwise provided in the [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md#DLM374409)); and
 - (f) all appliances (including benches, tables, trolleys, and other furniture) that come into direct contact with food are cleaned sufficiently often and at regular intervals; and
 - (g) all shelves and cupboards in which food or appliances are stored are at all times kept clean and free from rubbish; and
 - (h) all sweepings, ashes, trade waste, and rubbish are removed daily from inside the premises; and
@@ -1945,7 +1951,7 @@ No person shall use any premises for the retail sale of liquor unless all beer d
 
 may appeal against that decision or requirement to a District Court within 14 days after being notified in writing of the decision or requirement.
 
-(2) No appeal shall lie under subclause (1) against a refusal to register any premises, or to renew or revoke the registration of any premises, in accordance with the Health (Registration of Premises) Regulations 1966 (SR 1966/73).
+(2) No appeal shall lie under subclause (1) against a refusal to register any premises, or to renew or revoke the registration of any premises, in accordance with the [Health (Registration of Premises) Regulations 1966](../1966/73-health-registration-of-premises-regulations-1966.md#DLM23779) (SR 1966/73).
 
 (3) An appeal under this regulation shall be made by way of originating application in accordance with the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566), and shall be filed in the office of the court nearest to the place of business or employment of the appellant.
 
@@ -2226,6 +2232,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Health (Protection) Amendment Act 2016 (2016 No 35): [section 17](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459815)
 
+Food Act 2014 (2014 No 32): [section 420(3)(a)](../../../act/public/2014/32-food-act-2014.md#DLM2996583)
+
 [Food Hygiene Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/163-food-hygiene-amendment-regulations-2014.md) (LI 2014/163)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
@@ -2238,7 +2246,7 @@ Food Amendment Act 2002 (2002 No 26): [section 9(2)](https://github.com/joshmcar
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
 
-Food Hygiene Amendment Regulations 1997 (SR 1997/101)
+[Food Hygiene Amendment Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/101-food-hygiene-amendment-regulations-1997.md) (SR 1997/101)
 
 Dog Control Act 1996 (1996 No 13): [section 80](../../../act/public/1996/13-dog-control-act-1996.md#DLM375485)
 
