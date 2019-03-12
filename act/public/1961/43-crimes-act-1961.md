@@ -9,9 +9,9 @@ assent: "1961-10-31"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2019-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2018
+**Version as at:** 12 March 2019
 
 **Assent:** 1 November 1961
 
@@ -53,7 +53,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 [Part 6](#DLM328728)—Crimes affecting the administration of law and justice ([sections 99 to 122](#DLM328730))
 
-[Part 7](#DLM329034)—Crimes against religion, morality, and public welfare ([sections 123 to 150](#DLM329036))
+[Part 7](#DLM329034)—Crimes against morality and decency, sexual crimes, and crimes against public welfare ([sections 124 to 150](#DLM329038))
 
 [Part 8](#DLM329288)—Crimes against the person ([sections 150A to 210A](#DLM329290))
 
@@ -73,6 +73,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 <details><summary>Amendment history</summary>
 
+- Section 1(3): amended, on 12 March 2019, by [section 13](../2019/4-crimes-amendment-act-2019.md#LMS22756) of the Crimes Amendment Act 2019 (2019 No 4).
 - Section 1(3): amended, on 18 April 2012, by [section 325(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 1(3): amended, on 25 February 2012, by [section 4](../2012/8-crimes-amendment-act-2012.md#DLM4014007) of the Crimes Amendment Act 2012 (2012 No 8).
 - Section 1(3): amended, on 6 August 1979, by section 5 of the Crimes Amendment Act 1979 (1979 No 5).
@@ -269,6 +270,18 @@ For the purposes of this Act, a person shall be deemed to be ordinarily resident
 - (a) his or her home is in New Zealand; or
 - (b) he or she is residing in New Zealand with the intention of residing therein indefinitely; or
 - (c) having resided in New Zealand with the intention of establishing his or her home therein, or with the intention of residing in New Zealand indefinitely, he or she is outside New Zealand but has an intention to return to establish his or her home therein or to reside in New Zealand indefinitely.
+
+<a id="LMS170475"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS170495) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 12 March 2019, by [section 9](../2019/4-crimes-amendment-act-2019.md#LMS22754) of the Crimes Amendment Act 2019 (2019 No 4).
+
+</details>
 
 <a id="DLM328021"></a>
 
@@ -1444,13 +1457,13 @@ provided that it shall be a defence to a charge under this subsection to prove t
 
 (1) An accessory after the fact to an offence is one who, knowing any person to have been a party to the offence, receives, comforts, or assists that person or tampers with or actively suppresses any evidence against him or her, in order to enable him or her to escape after arrest or to avoid arrest or conviction.
 
-(2) No person whose spouse or civil union partner has been a party to an offence becomes an accessory after the fact to that offence by doing any act to which this section applies in order to enable the spouse or civil union partner, or the spouse, civil union partner, and any other person who has been a party to the offence, to escape after arrest or to avoid arrest or conviction.
+(2) *\[Repealed\]*
 
 1908 No 32 s 92; Criminal Code (1954) s 23 (Canada)
 
 <details><summary>Amendment history</summary>
 
-- Section 71(2): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 71(2): repealed, on 12 March 2019, by [section 4](../2019/4-crimes-amendment-act-2019.md#LMS22749) of the Crimes Amendment Act 2019 (2019 No 4).
 
 </details>
 
@@ -2913,23 +2926,33 @@ Every one is liable to imprisonment for a term not exceeding 5 years who—
 
 <a id="DLM329034"></a>
 
-## Part 7 Crimes against religion, morality, and public welfare
+## Part 7 Crimes against morality and decency, sexual crimes, and crimes against public welfare
+
+<details><summary>Amendment history</summary>
+
+- Part 7 heading: replaced, on 12 March 2019, by [section 13](../2019/4-crimes-amendment-act-2019.md#LMS22756) of the Crimes Amendment Act 2019 (2019 No 4).
+
+</details>
 
 ### Crime against religion
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 12 March 2019, by [section 13](../2019/4-crimes-amendment-act-2019.md#LMS22756) of the Crimes Amendment Act 2019 (2019 No 4).
+
+</details>
 
 <a id="DLM329036"></a>
 
 #### 123 Blasphemous libel
 
-(1) Every one is liable to imprisonment for a term not exceeding 1 year who publishes any blasphemous libel.
+<details><summary>Amendment history</summary>
 
-(2) Whether any particular published matter is or is not a blasphemous libel is a question of fact.
+- Section 123: repealed, on 12 March 2019, by [section 5](../2019/4-crimes-amendment-act-2019.md#LMS22750) of the Crimes Amendment Act 2019 (2019 No 4).
 
-(3) It is not an offence against this section to express in good faith and in decent language, or to attempt to establish by arguments used in good faith and conveyed in decent language, any opinion whatever on any religious subject.
+</details>
 
-(4) No one shall be prosecuted for an offence against this section without the leave of the Attorney-General, who before giving leave may make such inquiries as he or she thinks fit.
-
-1908 No 32 s 150
+*\[Repealed\]*
 
 ### Crimes against morality and decency
 
@@ -3881,15 +3904,13 @@ Homicide is the killing of a human being by another, directly or indirectly, by 
 
 #### 162 Death must be within a year and a day
 
-(1) No one is criminally responsible for the killing of another unless the death takes place within a year and a day after the cause of death.
+<details><summary>Amendment history</summary>
 
-(2) The period of a year and a day shall be reckoned inclusive of the day on which the last unlawful act contributing to the cause of death took place.
+- Section 162: repealed, on 12 March 2019, by [section 6](../2019/4-crimes-amendment-act-2019.md#LMS22751) of the Crimes Amendment Act 2019 (2019 No 4).
 
-(3) Where the cause of death is an omission to fulfil a legal duty, the period shall be reckoned inclusive of the day on which such omission ceased.
+</details>
 
-(4) Where death is in part caused by an unlawful act and in part by an omission, the period shall be reckoned inclusive of the day on which the last unlawful act took place or the omission ceased, whichever happened last.
-
-1908 No 32 s 177
+*\[Repealed\]*
 
 <a id="DLM329306"></a>
 
@@ -5640,9 +5661,21 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS170466"></a>
+
+#### 220A Theft of livestock and other animals
+
+A person commits theft and is liable to imprisonment for a term not exceeding 7 years if they steal any livestock or any other animal that is the property of any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 220A: inserted, on 12 March 2019, by [section 7](../2019/4-crimes-amendment-act-2019.md#LMS155086) of the Crimes Amendment Act 2019 (2019 No 4).
+
+</details>
+
 <a id="DLM330203"></a>
 
-#### 221 Theft of animals
+#### 221 Theft of parts of killed animals
 
 Every one commits theft if he or she kills any animal that is the property of any other person with intent to steal the carcass, skin, or plumage, or any other part, of the animal.
 
@@ -5651,6 +5684,7 @@ Every one commits theft if he or she kills any animal that is the property of an
 <details><summary>Amendment history</summary>
 
 - Section 221: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 221 heading: replaced, on 12 March 2019, by [section 10](../2019/4-crimes-amendment-act-2019.md#LMS155094) of the Crimes Amendment Act 2019 (2019 No 4).
 
 </details>
 
@@ -5674,7 +5708,7 @@ A person may be convicted of theft of another person's property even though thos
 
 #### 223 Punishment of theft
 
-Every one who commits theft is liable as follows:
+Every one who commits theft (except under [section 220A](#LMS170466)) is liable as follows:
 
 - (a) in the case of any offence against [section 220](#DLM330201), to imprisonment for a term not exceeding 7 years; or
 - (b) if the value of the property stolen exceeds $1,000, to imprisonment for a term not exceeding 7 years; or
@@ -5686,6 +5720,7 @@ Every one who commits theft is liable as follows:
 <details><summary>Amendment history</summary>
 
 - Section 223: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 223: amended, on 12 March 2019, by [section 11](../2019/4-crimes-amendment-act-2019.md#LMS155096) of the Crimes Amendment Act 2019 (2019 No 4).
 
 </details>
 
@@ -5875,6 +5910,31 @@ Every person is liable to imprisonment for a term not exceeding 3 years who, wit
 - Section 231: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 231(1)(a): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 231(1)(b): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+
+</details>
+
+<a id="LMS170472"></a>
+
+#### 231A Entry onto agricultural land with intent to commit imprisonable offence
+
+(1) A person commits an offence and is liable to imprisonment for a term not exceeding 10 years if they enter onto any land used for agricultural purposes, without authority and with intent to commit an imprisonable offence relating to any building or structure, livestock, animal, or machinery on that land.
+
+(2) For the purpose of this section,—
+
+- (a) entry onto land occurs as soon as any part of the body of the person entering onto the land, or any part of any instrument used by that person, is within the boundaries of the land; and
+- (b) everyone who gains entry onto land by any threat or artifice used for that purpose is to be treated as having entered without authority.
+
+(3) [Sections 232](#DLM330245) and [233](#DLM330247) apply to this section with any necessary modifications.
+
+(4) For the purpose of this section,—
+
+**agricultural purposes** includes (without limitation) the farming of livestock or crops, horticulture (including growing fruit, berries, or vegetables), viticulture, bee-keeping, and forest cultivation
+
+**land** does not include a building within the meaning given in [section 231](#DLM330242).
+
+<details><summary>Amendment history</summary>
+
+- Section 231A: inserted, on 12 March 2019, by [section 8](../2019/4-crimes-amendment-act-2019.md#LMS155092) of the Crimes Amendment Act 2019 (2019 No 4).
 
 </details>
 
@@ -9798,6 +9858,38 @@ If [sections 413](#DLM1402155) and [414](#DLM1402156) are inconsistent with any 
 
 </details>
 
+<a id="LMS170495"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#LMS170475)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 12 March 2019, by [section 12](../2019/4-crimes-amendment-act-2019.md#LMS22755) of the Crimes Amendment Act 2019 (2019 No 4).
+
+</details>
+
+<a id="LMS170494"></a>
+
+## Part 1 Provisions relating to Crimes Amendment Act 2019
+
+<a id="LMS170491"></a>
+
+#### 1 Immunity for spouses and civil union partners from prosecution as accessory after the fact
+
+(1) For the purpose of this clause, **repeal date** means the date on which the [Crimes Amendment Act 2019](../2019/4-crimes-amendment-act-2019.md#LMS22739) comes into force.
+
+(2) The immunity in [section 71(2)](#DLM328515) continues to apply on and after the repeal date if an act to which section 71(1) would otherwise apply was done before the repeal date.
+
+<a id="LMS170493"></a>
+
+#### 2 Limitation on prosecution for killing person if period between cause of death and death is more than a year and a day
+
+(1) For the purpose of this clause, **repeal date** means the date on which the [Crimes Amendment Act 2019](../2019/4-crimes-amendment-act-2019.md#LMS22739) comes into force.
+
+(2) The limitation on prosecution in [section 162](#DLM329305) continues to apply on and after the repeal date if an act to which section 162 applies is done, or an omission to which section 162 applies occurs, before the repeal date (irrespective of when the resulting death occurs).
+
 <a id="DLM332404"></a>
 
 ## Schedule 1 Carrying out of sentence of death
@@ -10450,6 +10542,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Crimes Amendment Act 2019](../2019/4-crimes-amendment-act-2019.md#LMS22739) (2019 No 4)
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
