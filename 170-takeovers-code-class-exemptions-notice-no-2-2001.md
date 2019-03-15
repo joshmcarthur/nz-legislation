@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2018-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2019-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2018
+**Version as at:** 15 March 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -137,32 +137,46 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <a id="DLM59512"></a>
 
-#### 5 Exemption for buyback that is not approved by shareholders: increased voting control eliminated within 6 months after increase
+#### 5 Exemption for buyback that is not approved by shareholders: increased voting control eliminated within 12 months after increase
 
 (1) Every person who increases voting control as a result of the acquisition by a code company of its own voting securities is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
 
 (2) The exemption is subject to the condition that—
 
 - (a) the person's increase in voting control is not exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code by [clause 4](#DLM59510); and
-- (b) the control percentage of the person is decreased within 6 months after the increase in the person's voting control to, or below, either—
+- (b) the control percentage of the person is decreased within 12 months after the increase in the person's voting control to, or below, either—
   - (i) the control percentage of the person immediately before the increase in the person's voting control; or
   - (ii) if—
     - (A) the person's control percentage immediately before the increase in the person's voting control was more than 50%, the maximum control percentage to which the person would have been entitled under [rule 7(e)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code at the time of the decrease had the increase not occurred; or
     - (B) the aggregate of the control percentages of the person and the person's associates immediately before that increase was less than 20%, 20% less the aggregate of the control percentages of the person's associates at the time of the decrease; and
 - (c) the additional voting rights of the person are not exercised before that decrease.
 
+<details><summary>Amendment history</summary>
+
+- Clause 5 heading: amended, on 15 March 2019, by [clause 4(1)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164651) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
+- Clause 5(2)(b): amended, on 15 March 2019, by [clause 4(2)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164651) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
+
+</details>
+
 <a id="DLM59513"></a>
 
-#### 6 Exemption for increased voting control within 6 months after buyback reduced control percentage
+#### 6 Exemption for increased voting control within 12 months after buyback reduced control percentage
 
 (1) Every person whose control percentage is, or has been, decreased as a result of the acquisition by a code company of its own voting securities is exempted from compliance with [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person's voting control after that decrease.
 
 (2) The exemption is subject to the condition that—
 
-- (a) the increase in the person's voting control occurs within 6 months after the decrease of the person's control percentage; and
+- (a) the increase in the person's voting control occurs within 12 months after the decrease of the person's control percentage; and
 - (b) the increase in the person's voting control does not result in the person's control percentage exceeding the lesser of—
   - (i) the percentage that exceeds by 5 the control percentage of the person immediately before the increase in the person's voting control, less any aggregate associate increase; or
   - (ii) the control percentage of the person immediately before its decrease, less any aggregate associate increase.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6 heading: amended, on 15 March 2019, by [clause 5(1)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164654) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
+- Clause 6(2)(a): amended, on 15 March 2019, by [clause 5(2)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164654) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
+
+</details>
 
 <a id="DLM59514"></a>
 
@@ -182,7 +196,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <a id="DLM59517"></a>
 
-#### 8 Exemption for allotments pursuant to pro rata offer or scheme: increased voting control eliminated within 6 months after increase
+#### 8 Exemption for allotments pursuant to pro rata offer or scheme: increased voting control eliminated within 12 months after increase
 
 (1) This clause applies if a code company makes an allotment of voting securities pursuant to—
 
@@ -201,7 +215,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 - (a) acquired no more than the allottee’s pro rata share of the securities offered; or
 - (b) if the allottee is a nominee company, bare trustee of a trust, or broker, acting for a beneficiary whose increase in voting control resulted in the person’s increase (or part of the person’s increase) in voting control, acquired on behalf of the beneficiary no more than the beneficiary’s pro rata share of the securities offered to the allottee.
 
-(5) Condition B is that the control percentage of the person is decreased within 6 months after the increase in the person’s voting control to, or below, either—
+(5) Condition B is that the control percentage of the person is decreased within 12 months after the increase in the person’s voting control to, or below, either—
 
 - (a) the control percentage of the person immediately before the increase in the person’s voting control; or
 - (b) if—
@@ -213,12 +227,14 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Clause 8: replaced, on 17 February 2017, by [clause 5](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099528) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+- Clause 8 heading: amended, on 15 March 2019, by [clause 6(1)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164655) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
+- Clause 8(5): amended, on 15 March 2019, by [clause 6(2)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164655) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
 
 </details>
 
 <a id="DLM7119418"></a>
 
-#### 8A Exemption for allotments pursuant to offer with accelerated features but otherwise pro rata: increased voting control eliminated within 6 months after increase
+#### 8A Exemption for allotments pursuant to offer with accelerated features but otherwise pro rata: increased voting control eliminated within 12 months after increase
 
 (1) This clause applies if a code company makes an allotment of voting securities pursuant to an offer that is—
 
@@ -241,12 +257,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Clause 8A: inserted, on 17 February 2017, by [clause 6](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099531) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+- Clause 8A heading: amended, on 15 March 2019, by [clause 7](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164656) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
 
 </details>
 
 <a id="DLM7119422"></a>
 
-#### 8B Exemption for allotments pursuant to certain offers with excluded overseas shareholders: increased voting control eliminated within 6 months after increase
+#### 8B Exemption for allotments pursuant to certain offers with excluded overseas shareholders: increased voting control eliminated within 12 months after increase
 
 (1) This clause applies if a code company makes an allotment of voting securities pursuant to an offer that would be of the kind described in [clause 8(1)(a)](#DLM59517) or [8A(1)](#DLM7119418) except that—
 
@@ -290,12 +307,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Clause 8B: replaced, on 15 September 2017, by [clause 5](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428122) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017 (LI 2017/266).
+- Clause 8B heading: amended, on 15 March 2019, by [clause 8](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164657) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
 
 </details>
 
 <a id="DLM7119430"></a>
 
-#### 8C Exemption for allotments pursuant to certain scheme with excluded overseas shareholders: increased voting control eliminated within 6 months after increase
+#### 8C Exemption for allotments pursuant to certain scheme with excluded overseas shareholders: increased voting control eliminated within 12 months after increase
 
 (1) This clause applies if a code company makes an allotment of voting securities pursuant to a scheme that would be of the kind described in [clause 8(1)(b)](#DLM59517) except that the terms of the scheme exclude 1 or more overseas shareholders from participating in the scheme.
 
@@ -306,12 +324,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Clause 8C: inserted, on 17 February 2017, by [clause 6](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099531) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+- Clause 8C heading: amended, on 15 March 2019, by [clause 9](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164658) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
 
 </details>
 
 <a id="DLM59519"></a>
 
-#### 9 Exemption for increased voting control within 6 months after allotments pursuant to clauses 8 to 8C offer or scheme result in reduced control percentage
+#### 9 Exemption for increased voting control within 12 months after allotments pursuant to clauses 8 to 8C offer or scheme result in reduced control percentage
 
 (1) This clause applies if a code company makes an allotment of voting securities pursuant to—
 
@@ -324,7 +343,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 (3) The exemption is subject to the condition that—
 
-- (a) the increase in the person’s voting control occurs within 6 months after the decrease of the person’s control percentage; and
+- (a) the increase in the person’s voting control occurs within 12 months after the decrease of the person’s control percentage; and
 - (b) either—
   - (i) the increase in the person’s voting control does not result in the person’s control percentage exceeding the control percentage of the person immediately before its decrease, less any aggregate associate increase; or
   - (ii) in the case of an offer with accelerated features, if, pursuant to the terms of that offer, some voting securities are allotted on a date or dates up to 2 months earlier than the date for allotment of all other voting securities under the offer, the increase in the person’s voting control does not result in the person’s control percentage exceeding the control percentage of the person immediately before the first allotment made under the offer, less any aggregate associate increase.
@@ -334,13 +353,15 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Clause 9: replaced, on 17 February 2017, by [clause 7](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099545) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+- Clause 9 heading: amended, on 15 March 2019, by [clause 10(1)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164659) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
 - Clause 9(1)(c): replaced, on 15 September 2017, by [clause 6](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428132) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017 (LI 2017/266).
+- Clause 9(3)(a): amended, on 15 March 2019, by [clause 10(2)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164659) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
 
 </details>
 
 <a id="DLM59520"></a>
 
-#### 10 Exemption for increased voting control within 6 months after allotments pursuant to other kind of offer or scheme result in reduced control percentage
+#### 10 Exemption for increased voting control within 12 months after allotments pursuant to other kind of offer or scheme result in reduced control percentage
 
 (1) This clause applies if a code company makes an allotment of voting securities other than an allotment pursuant to an offer or a scheme of one of the kinds described in [clause 9(1)(a) to (d)](#DLM59519).
 
@@ -348,7 +369,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 (3) The exemption is subject to the condition that—
 
-- (a) the increase in the person’s voting control occurs within 6 months after the decrease of the person’s control percentage; and
+- (a) the increase in the person’s voting control occurs within 12 months after the decrease of the person’s control percentage; and
 - (b) the increase in the person’s voting control does not result in the person’s control percentage exceeding the lesser of—
   - (i) the percentage that exceeds by 5 the control percentage of the person immediately before the increase in the person’s voting control, less any aggregate associate increase; or
   - (ii) the control percentage of the person immediately before its decrease, less any aggregate associate increase.
@@ -356,6 +377,8 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 <details><summary>Amendment history</summary>
 
 - Clause 10: replaced, on 17 February 2017, by [clause 7](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099545) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+- Clause 10 heading: amended, on 15 March 2019, by [clause 11(1)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164660) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
+- Clause 10(3)(a): amended, on 15 March 2019, by [clause 11(2)](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164660) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
 
 </details>
 
@@ -750,6 +773,26 @@ The Takeovers Code (Class Exemptions) Notice 2001 (SR 2001/133) is revoked.
 
 (2) [Clause 25F](#LMS15604), as in force immediately before the commencement of the [Takeovers Code (Class Exemptions) Amendment Notice 2018](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100191), continues to apply as if that notice had not been made to offers in respect of which the despatch notice is received before that commencement.
 
+<a id="LMS173298"></a>
+
+## Part 3 Provision relating to Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 15 March 2019, by [clause 12](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164661) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019 (LI 2019/47).
+
+</details>
+
+<a id="LMS173297"></a>
+
+#### 3 Transitional provision relating to matters before commencement
+
+(1) In this clause, **notice** means the [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164642).
+
+(2) [Clauses 5](#DLM59512) and [8 to 8C](#DLM59517), as in force immediately before the commencement of the notice, continue to apply, as if the notice had not been made, to increases in voting control occurring before that commencement.
+
+(3) [Clauses 6](#DLM59513), [9](#DLM59519), and [10](#DLM59520), as in force immediately before the commencement of the notice, continue to apply, as if the notice had not been made, to decreases in voting control occurring before that commencement.
+
 <a id="DLM3463304"></a>
 
 ## Schedule 1 Conditions of buyback exemption
@@ -967,6 +1010,7 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019**
 - **Takeovers Code (Class Exemptions) Amendment Notice 2018**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017**
@@ -1029,6 +1073,7 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019**
 - **Takeovers Code (Class Exemptions) Amendment Notice 2018**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018**
 - **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017**
@@ -1060,6 +1105,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2019](../2019/47-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2019.md#LMS164642) (LI 2019/47)
 
 Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210): [Part 1](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100208)
 
