@@ -10,9 +10,9 @@ gazetted: "2010-11-25"
 
 # Financial Service Providers (Exemptions) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2019-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 15 March 2019
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 44(1)(ab)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) and [79(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109605) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce in accordance with [section 44(1A)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of that Act, and on the recommendation of the Minister of Consumer Affairs in accordance with [section 79(1A)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109605) of that Act, makes the following regulations.
+Pursuant to [sections 44(1)(ab)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) and [79(1)(a)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109605) of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce in accordance with section 44(1A) of that Act, and on the recommendation of the Minister of Consumer Affairs in accordance with section 79(1A) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -306,6 +306,31 @@ The New Zealand Police is exempt from the application of the Act.
 
 </details>
 
+<a id="LMS173092"></a>
+
+#### 14D Exemption for lenders using peer-to-peer lending services
+
+(1) A person is exempt from the application of the Act in respect of the provision of credit under a credit contract entered into by means of a licensed peer-to-peer lending service.
+
+(2) However, the exemption does not apply to—
+
+- (a) a provider of the service:
+- (b) a person who—
+  - (i) is introduced (directly or indirectly) by a provider of the service to each other creditor under the contract; and
+  - (ii) holds property or exercises rights under the contract for the benefit, or on behalf, of each other creditor.
+
+(3) In this regulation,—
+
+**licensed** means licensed under [section 390](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091565) of the Financial Markets Conduct Act 2013
+
+**peer-to-peer lending service** has the same meaning as in [regulation 185](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293529) of the Financial Markets Conduct Regulations 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14D: inserted, on 15 March 2019, by [regulation 4](../2019/54-financial-service-providers-exemptions-amendment-regulations-2019.md#LMS169747) of the Financial Service Providers (Exemptions) Amendment Regulations 2019 (LI 2019/54).
+
+</details>
+
 <a id="DLM3362961"></a>
 
 ## Part 2 Exemption from obligation to be member of dispute resolution scheme
@@ -346,6 +371,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Exemptions) Amendment Regulations 2019](../2019/54-financial-service-providers-exemptions-amendment-regulations-2019.md#LMS169735) (LI 2019/54)
 
 [Financial Service Providers (Exemptions) Amendment Regulations 2015](../2015/84-financial-service-providers-exemptions-amendment-regulations-2015.md#DLM6457159) (LI 2015/84)
 
