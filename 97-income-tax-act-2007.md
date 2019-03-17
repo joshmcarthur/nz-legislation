@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 17 March 2019
 
 **Assent:** 1 November 2007
 
@@ -14334,6 +14334,26 @@ Income arising for a person under [section DZ 23(2)(b)](#DLM7279641) (Aircraft m
 <details><summary>Amendment history</summary>
 
 - Section CZ 34: inserted, on 1 April 2017, by [section 44](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832365) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="LMS173406"></a>
+
+#### CZ 35 Amounts derived by Te Kōwhatu Tū Moana
+
+**Exempt income**
+
+(1) Income derived by Te Kōwhatu Tū Moana (the **trust**) is exempt income of the trustees and beneficiaries of the trust if it is derived by the trust in the 6-month period starting on 17 March 2019.
+
+**Meaning**
+
+(2) In this section, **Te Kōwhatu Tū Moana** has the meaning given in [section 4](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#DLM6961722) of the New Plymouth District Council (Waitara Lands) Act 2018.
+
+beneficiary, exempt income, income, monthtrustee
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 35: inserted, on 17 March 2019, by [section 65(2)](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136093) of the New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)).
 
 </details>
 
@@ -130280,6 +130300,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 65](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136093)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
