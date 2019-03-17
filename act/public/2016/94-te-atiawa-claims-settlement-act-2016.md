@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Te Atiawa Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/94/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/94/en/2019-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 17 March 2019
 
 **Assent:** 5 December 2016
 
@@ -86,7 +86,7 @@ This Act binds the Crown.
 - (f) provides that the settlement of the historical claims is final; and
 - (g) provides for—
   - (i) the effect of the settlement of the historical claims on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
-  - (ii) a consequential amendment to the Treaty of Waitangi Act 1975; and
+  - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
   - (iv) the exclusion of the law against perpetuities; and
   - (v) access to the deed of settlement.
@@ -295,7 +295,7 @@ In this Act, unless the context otherwise requires,—
 
 **effective date** means the date that is 6 months after the settlement date
 
-**exclusive RFR land** has the meaning given in section 86
+**exclusive RFR land** has the meaning given in [section 86](#DLM6460284)
 
 **freshwater fisheries management plan** has the meaning given in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
@@ -313,7 +313,7 @@ In this Act, unless the context otherwise requires,—
 
 **national park management plan** has the meaning given to **management plan** in [section 2](../1980/66-national-parks-act-1980.md#DLM36968) of the National Parks Act 1980
 
-**non-exclusive RFR land** has the meaning given in [section 86](#DLM6460244)
+**non-exclusive RFR land** has the meaning given in [section 86](#DLM6460284)
 
 **overlay classification** has the meaning given in [section 43](#DLM6460192)
 
@@ -496,7 +496,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) The enactments are—
 
-- (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192307) of the Crown Forest Assets Act 1989:
+- (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
@@ -788,7 +788,7 @@ The only purposes of the statutory acknowledgement are—
 (3) The attachment of information to a statutory plan under this section is for the purpose of public information only and, unless adopted by the relevant consent authority as part of the statutory plan, the information is not—
 
 - (a) part of the statutory plan; or
-- (b) subject to the provisions of [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+- (b) subject to the provisions of [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991.
 
 <a id="DLM6460181"></a>
 
@@ -1238,7 +1238,7 @@ In this subpart,—
 
 (1) The [Paritutu Centennial Park Act 1968](../../local/1968/8-paritutu-centennial-park-act-1968.md#DLM66717) ceases to apply to Mataora (Round Rock), Motuotamatea (Snapper Rock), and Pararaki (Seagull Rock).
 
-(2) The declaration of Mataora (Round Rock), Motuotamatea (Snapper Rock), and Pararaki (Seagull Rock) as wildlife refuges under section 14 of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) is revoked.
+(2) The declaration of Mataora (Round Rock), Motuotamatea (Snapper Rock), and Pararaki (Seagull Rock) as wildlife refuges under [section 14](../1953/31-wildlife-act-1953.md#DLM277234) of the Wildlife Act 1953 is revoked.
 
 (3) [Section 7(1) and (3)](../1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md#DLM228912) of the Sugar Loaf Islands Marine Protected Area Act 1991 ceases to apply to Mataora (Round Rock), Motuotamatea (Snapper Rock), and Pararaki (Seagull Rock).
 
@@ -2025,7 +2025,7 @@ The Crown may dispose of RFR land—
 (4) The notice must be given immediately before the RFR landowner commences the processes under 1 of the following, as relevant:
 
 - (a) [section 52](../1948/64-land-act-1948.md#DLM251701) of the Land Act 1948; or
-- (b) section 23 of the New Zealand Railways Corporation Restructuring Act 1990; or
+- (b) [section 23](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) of the New Zealand Railways Corporation Restructuring Act 1990; or
 - (c) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 (providing the tests in section 40(1) of that Act are met); or
 - (d) any other enactment that regulates or applies to the disposal of the land.
 
@@ -2155,44 +2155,29 @@ This subpart does not limit the ability of the Crown, or a Crown body, to sell o
 
 ### Subpart 3 Waitara endowment land
 
+<details><summary>Amendment history</summary>
+
+- Subpart 3: repealed, on 17 March 2019, by [section 64(f)](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#DLM6961846) of the New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)).
+
+</details>
+
 <a id="DLM6460362"></a>
 
 #### 117 Waitara endowment land
-
-(1) This section applies to any Waitara endowment land transferred under any agreement that—
-
-- (a) is entered into by the trustees and the Council; and
-- (b) includes a statement to the effect that this section applies to the transfer of Waitara endowment land under the agreement.
-
-(2) [Sections 140](../2002/84-local-government-act-2002.md#DLM172969) and [141](../2002/84-local-government-act-2002.md#DLM172970) of the Local Government Act 2002 (which relate to the disposal of endowment land) do not apply.
-
-(3) The reservation of any land as a reserve subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked and [sections 24](../1977/66-reserves-act-1977.md#DLM444632) and [25](../1977/66-reserves-act-1977.md#DLM444648) of that Act (which relate to the revocation of reserves) do not apply to the revocation.
-
-(4) Immediately before registration of the transfer of the land from the Council to the trustees,—
-
-- (a) the [Waitara Borough Reserves Vesting Act 1909](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1909/42-waitara-borough-reserves-vesting-act-1909.md) ceases to apply to the land; and
-- (b) the [Waitara Harbour Act 1940](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md) ceases to apply to the land and to any proceeds from the sale of the land.
-
-(5) The transfer instrument must include a statement that the land is no longer subject to the Acts referred to in subsection (4).
-
-(6) The Registrar-General must, upon registration of the transfer, remove from the computer freehold register for the land any memorial stating that the land is subject to an Act referred to in subsection (4).
-
-(7) This section is repealed on the same day that the [Waitara Harbour Act 1940](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md) and the [Waitara Borough Reserves Vesting Act 1909](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1909/42-waitara-borough-reserves-vesting-act-1909.md) are repealed.
-
-(8) In this section,—
-
-**Council** means the New Plymouth District Council
-
-**Waitara endowment land** means the fee simple estate in any land that is vested in the Council by—
-
-- (a) the [Waitara Harbour Act 1940](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1940/6-waitara-harbour-act-1940.md):
-- (b) the [Waitara Borough Reserves Vesting Act 1909](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1909/42-waitara-borough-reserves-vesting-act-1909.md).
 
 New Plymouth District Council (Waitara Lands) Act
 
 [Te Atiawa Claims Settlement Act 2016](#DLM6460000)
 
 This section is to be repealed on the same date that the Waitara Harbour Act 1940 and Waitara Borough Reserves Vesting Act 1909 are repealed. Those Acts are to be repealed by the New Plymouth District Council (Waitara Lands) Act (currently Bill 174–1).
+
+<details><summary>Amendment history</summary>
+
+- Section 117: repealed, on 17 March 2019, by [section 64(f)](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#DLM6961846) of the New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6460367"></a>
 
@@ -2729,5 +2714,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 64(f)](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#DLM6961846)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
