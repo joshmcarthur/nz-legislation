@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2019-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 17 March 2019
 
 **Assent:** 3 December 1985
 
@@ -1305,7 +1305,7 @@ This Act shall bind the Crown.
 - Section 8(2F): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(3): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(3): amended, on 1 October 2016, by [section 54(1)(a)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 8(3): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(3): amended, on 25 November 2003, by [section 146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(3)(b): amended, on 1 October 2016, by [section 54(1)(b)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(3)(c): inserted, on 1 October 2016, by [section 54(1)(c)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -6549,6 +6549,20 @@ the supplier may increase the consideration for the supply by an amount equal to
 
 </details>
 
+<a id="LMS173455"></a>
+
+#### 78H Land in Waitara vested in Te Kōwhatu Tū Moana to be zero-rated
+
+(1) On the day on which land in Waitara vests in Te Kōwhatu Tū Moana under [subpart 2](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#DLM6961785) of Part 2 of the New Plymouth District Council (Waitara Lands) Act 2018, the vesting is treated as being a taxable supply that is charged with tax at the rate of 0%.
+
+(2) In this section, **Te Kōwhatu Tū Moana** has the meaning given in [section 4](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#DLM6961722) of the New Plymouth District Council (Waitara Lands) Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 78H: inserted, on 17 March 2019, by [section 66(2)](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136101) of the New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)).
+
+</details>
+
 <a id="DLM85543"></a>
 
 #### 79 Disclosure of information
@@ -7616,6 +7630,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 66](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136101)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
