@@ -9,11 +9,19 @@ assent: "2018-03-29"
 
 # Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2018-03-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 March 2019
 
 **Assent:** 29 March 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -181,6 +189,17 @@ In [section BF 1](../2007/97-income-tax-act-2007.md#DLM1512379), in the list of 
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](#DLM7175200) receives the Royal assent.
 
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 335](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145215) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 6(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 335](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145215) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="LMS21167"></a>
 
 #### 7 Section CB 16A amended (Main home exclusion for disposal within 2 years)
@@ -188,6 +207,17 @@ In [section BF 1](../2007/97-income-tax-act-2007.md#DLM1512379), in the list of 
 (1) In [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109), in the heading, replace “**2 years**” with “**5 years**”.
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](#DLM7175200) receives the Royal assent.
+
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 336](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145216) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 7(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 336](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145216) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="LMS12275"></a>
 
@@ -1043,6 +1073,17 @@ In [section CZ 9(1)(a)](../2007/97-income-tax-act-2007.md#DLM1513521), replace �
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](#DLM7175200) receives the Royal assent.
 
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 337](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145217) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 45(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 337](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145217) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="LMS21168"></a>
 
 #### 46 Section DB 18AB amended (Deduction cap: disposal of residential land within 2 years to associated persons)
@@ -1053,6 +1094,17 @@ In [section CZ 9(1)(a)](../2007/97-income-tax-act-2007.md#DLM1513521), replace �
 - (b) in subsection (1)(a), replace “2 years” with “5 years”.
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](#DLM7175200) receives the Royal assent.
+
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 338](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145218) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 46(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 338](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145218) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175284"></a>
 
@@ -1813,6 +1865,17 @@ In [section EX 73](../2007/97-income-tax-act-2007.md#DLM4886000), in the list of
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
 
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 339](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145219) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 93(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 339](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145219) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="DLM7175341"></a>
 
 #### 94 Section FC 2 amended (Transfer at market value)
@@ -1826,6 +1889,17 @@ In [section FC 2(3)](../2007/97-income-tax-act-2007.md#DLM1516380), after “Sec
 (1) In [section FC 9(2)](../2007/97-income-tax-act-2007.md#DLM6663140), replace “2 years” with “5 years”.
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
+
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 95(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 340](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145220) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 95(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 340](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145220) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="LMS12309"></a>
 
@@ -1919,6 +1993,17 @@ In [section FN 4(2)(a)](../2007/97-income-tax-act-2007.md#DLM1516752), replace �
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
 
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 341](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145221) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 107(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 341](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145221) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="LMS21169"></a>
 
 #### 108 Section FO 17 amended (Land)
@@ -1930,6 +2015,17 @@ In [section FN 4(2)(a)](../2007/97-income-tax-act-2007.md#DLM1516752), replace �
 - (c) in subsection (3), replace “2-year” with “5-year” in each place where it appears.
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
+
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 108(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 342](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145222) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 108(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 342](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145222) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175348"></a>
 
@@ -1959,6 +2055,17 @@ After [section GB 49](../2007/97-income-tax-act-2007.md#DLM1517064), insert:
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
 
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 110(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 343](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145223) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 110(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 343](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145223) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="LMS21151"></a>
 
 #### 111 Section GB 53 amended (Arrangements involving residential land: trusts)
@@ -1966,6 +2073,17 @@ After [section GB 49](../2007/97-income-tax-act-2007.md#DLM1517064), insert:
 (1) In [section GB 53 (1)(c)](../2007/97-income-tax-act-2007.md#DLM6663160), replace “2 years” with “5 years”.
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
+
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 111(3): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 344](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145224) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 111(4): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 344](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145224) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175353"></a>
 
@@ -2651,12 +2769,18 @@ In [section LD 3(2)(ac)](../2007/97-income-tax-act-2007.md#DLM1518022), replace 
 
 (1) In [section LD 4(1)(a)(i)](../2007/97-income-tax-act-2007.md#DLM2781407) replace “files by electronic means an employer monthly schedule and a PAYE income payment form” with “provides employment income information by electronic means”.
 
-(2) In [section LD 4(7)](../2007/97-income-tax-act-2007.md#DLM2781407) replace “24Q” with “15ZB”.
+(2) *\[Repealed\]*
 
 (3) In [section LD 4](../2007/97-income-tax-act-2007.md#DLM2781407), in the list of defined terms,—
 
 - (a) insert “employment income information”:
 - (b) delete “employer monthly schedule” and “PAYE income payment form”.
+
+<details><summary>Amendment history</summary>
+
+- Section 158(2): repealed, on 18 March 2019, by [section 345](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55685) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175410"></a>
 
@@ -3156,11 +3280,13 @@ In [section RC 19(2)(a)](../2007/97-income-tax-act-2007.md#DLM1519852), replace 
 
 #### 186 Section RD 2 amended (PAYE rules and their application)
 
-(1) In [section RD 2(1)(e)](../2007/97-income-tax-act-2007.md#DLM1519938), replace “sections 15C to 15M” with “sections 15C to 15F, 15J to 15L”.
+<details><summary>Amendment history</summary>
 
-(2) Replace [section RD 2(1)(e)](../2007/97-income-tax-act-2007.md#DLM1519938) with:
+- Section 186: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> - (e) sections 15C to 15F, 15J to 15L, 22AA, subparts 3C and 3D, section 133, Part 9, sections 167 to 169, and schedules 4 and 5 of the Tax Administration Act 1994.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS12343"></a>
 
@@ -3663,11 +3789,13 @@ In [section RD 51(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520091), replace 
 
 #### 215 Section RD 64 amended (ESCT rules and their application)
 
-(1) In [section RD 64(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520139), replace “sections 15C to 15M” with “sections 15C to 15F, 15J to 15L”.
+<details><summary>Amendment history</summary>
 
-(2) Replace [section RD 64(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520139) with:
+- Section 215: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-> - (c) sections 15C to 15F, 15J to 15L, 22AA, subparts 3C and 3D, section 47, Part 9, and schedules 4 and 5 of the Tax Administration Act 1994.
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS12351"></a>
 
@@ -3910,6 +4038,17 @@ In [section RF 2B(1)](../2007/97-income-tax-act-2007.md#DLM7226967), replace “
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
 
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 231(3): inserted, on 18 March 2019 (with effect on 29 March 2018), by [section 347](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145225) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 231(4): inserted, on 18 March 2019 (with effect on 29 March 2018), by [section 347](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145225) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="DLM7175487"></a>
 
 #### 232 Section RL 4 amended (How much RLWT?)
@@ -4014,7 +4153,7 @@ Replace [section RP 8](../2007/97-income-tax-act-2007.md#DLM1520516) with:
 
 #### 240 Section RP 14 amended (Collection, payment, and information requirements)
 
-(1) In [section RP 14(ab)](../2007/97-income-tax-act-2007.md#DLM1520529), replace “section 24Q” with “section 15ZB”.
+(1) *\[Repealed\]*
 
 (2) Replace [section RP 14(b)](../2007/97-income-tax-act-2007.md#DLM1520529) with:
 
@@ -4028,6 +4167,12 @@ Replace [section RP 8](../2007/97-income-tax-act-2007.md#DLM1520516) with:
 
 - (a) insert “employment income information”:
 - (b) delete “employer monthly schedule” and “PAYE income payment form”.
+
+<details><summary>Amendment history</summary>
+
+- Section 240(1): repealed, on 18 March 2019, by [section 348](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55687) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="LMS12357"></a>
 
@@ -4246,7 +4391,7 @@ After [section RZ 13](../2007/97-income-tax-act-2007.md#DLM7228612), insert:
 
 (51) In the definition of **offshore RLWT person**, paragraph (c), in the words before the subparagraphs, replace “a person” with “a person, other than a statutory trustee company”.
 
-(52) In the definition of **pay**, in paragraph (bb), replace “section 24Q” with “section 15ZB”.
+(52) *\[Repealed\]*
 
 (53) Insert, in appropriate alphabetical order:
 
@@ -4358,6 +4503,18 @@ After [section RZ 13](../2007/97-income-tax-act-2007.md#DLM7228612), insert:
 (90) Subsections (8), (12), (27), (31), (32), (39), (40), (57), (58), (61), (62), (63), (80), and (87) apply for the 2018–19 and later income years.
 
 (91) Subsections (4), (11), (16), (59), and (71) apply to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
+
+(92) Despite subsection (91), subsections (4), (11), (16), (59), and (71) do not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(93) Despite subsection (91), subsections (4), (11), (16), (59), and (71) do not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 243(52): repealed, on 18 March 2019, by [section 349(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55688) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 243(92): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 349(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55688) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 243(93): inserted (with effect on 29 March 2018), on 18 March 2019, by [section 349(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55688) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175589"></a>
 
@@ -4786,9 +4943,13 @@ In [section 14G](../1994/166-tax-administration-act-1994.md#DLM6866175), insert 
 
 #### 263 Section 15C amended (PAYE intermediaries and listed PAYE intermediaries)
 
-(1) In [section 15C](../1994/166-tax-administration-act-1994.md#DLM2459370), replace the section heading with “**PAYE intermediaries**”.
+<details><summary>Amendment history</summary>
 
-(2) Repeal [section 15C(2)](../1994/166-tax-administration-act-1994.md#DLM2459370).
+- Section 263: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7175653"></a>
 
@@ -4800,13 +4961,25 @@ In [section 15F(2)](../1994/166-tax-administration-act-1994.md#DLM1253854), repl
 
 #### 265 Sections 15G, 15H, and 15I repealed
 
-Repeal [sections 15G](../1994/166-tax-administration-act-1994.md#DLM1247636), [15H](../1994/166-tax-administration-act-1994.md#DLM1253857), and [15I](../1994/166-tax-administration-act-1994.md#DLM1247634).
+<details><summary>Amendment history</summary>
+
+- Section 265: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7175655"></a>
 
 #### 266 Section 15J amended (Employers’ arrangements with PAYE intermediaries)
 
-Repeal [section 15J(4)](../1994/166-tax-administration-act-1994.md#DLM1247638).
+<details><summary>Amendment history</summary>
+
+- Section 266: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7175656"></a>
 
@@ -4820,7 +4993,13 @@ Repeal [section 15J(4)](../1994/166-tax-administration-act-1994.md#DLM1247638).
 
 #### 268 Section 15M repealed (Subsidy claim forms)
 
-Repeal [section 15M](../1994/166-tax-administration-act-1994.md#DLM1253864).
+<details><summary>Amendment history</summary>
+
+- Section 268: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7175658"></a>
 
@@ -4838,7 +5017,13 @@ Replace the cross-heading before [section 21B](../1994/166-tax-administration-ac
 
 #### 271 Section 22 amended (Keeping of business and other records)
 
-In [section 22(2)(ke)](../1994/166-tax-administration-act-1994.md#DLM350462), replace “section 24Q” with “section 15ZB”.
+<details><summary>Amendment history</summary>
+
+- Section 271: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7175661"></a>
 
@@ -5291,7 +5476,13 @@ Repeal [sections 24L](../1994/166-tax-administration-act-1994.md#DLM1253929), [2
 
 #### 283 Cross-heading and section 24Q amended
 
-Renumber [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) as section 15ZB and insert the cross-heading “*Payroll donations*” before it.
+<details><summary>Amendment history</summary>
+
+- Section 283: repealed, on 18 March 2019, by [section 346](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55686) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7175707"></a>
 
@@ -5305,7 +5496,13 @@ Replace the cross-heading before [section 25A](../1994/166-tax-administration-ac
 
 (1) Renumber [section 25A](../1994/166-tax-administration-act-1994.md#DLM2878422) as section 26B.
 
-(2) In section 26B(2), replace “for the person.” with “for the person. If the Commissioner notifies the payer of the inconsistent rate, the Commissioner must notify the payee at the same time.”
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 285(2): repealed, on 18 March 2019, by [section 352](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55691) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175709"></a>
 
@@ -5858,6 +6055,17 @@ Repeal [sections 51](../1994/166-tax-administration-act-1994.md#DLM351555), [52]
 (1) In [section 54C(1)](../1994/166-tax-administration-act-1994.md#DLM6890401), in the words before the paragraphs, replace “2 years” with “5 years”.
 
 (2) Subsection (1) applies to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after the date on which the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 receives the Royal assent.
+
+(3) Despite subsection (2), subsection (1) does not apply to a person’s disposal of a freehold estate in residential land that the person acquired as the owner of a leasehold estate with a perpetual right of renewal, if the person was granted the leasehold estate before 29 March 2018.
+
+(4) Despite subsection (2), subsection (1) does not apply to a person’s disposal of an estate or interest in residential land that the person acquired as the result of the completion of a land development or subdivision, if before 29 March 2018 the person entered into the agreement under which they acquired the estate or interest upon the completion of the land development or subdivision.
+
+<details><summary>Amendment history</summary>
+
+- Section 321(3): inserted, on 18 March 2019 (with effect on 29 March 2018), by [section 353](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145226) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 321(4): inserted, on 18 March 2019 (with effect on 29 March 2018), by [section 353](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145226) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175767"></a>
 
@@ -7252,31 +7460,31 @@ In schedule 1, part D, replace [clause 4](../2007/97-income-tax-act-2007.md#DLM1
 
 <a id="LMS12412"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+#### Companies Act 1993
 
 In [schedule 7](../1993/105-companies-act-1993.md#DLM323545), clause 1(2)(aa), replace “section 24Q” with “section 15ZB”.
 
 <a id="LMS12413"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+#### Education Act 1989
 
 In [section 303(3F)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), in the definition of **standard tax**, replace “section 24B” with “schedule 5, part A, clause 4, table row 1”.
 
 <a id="LMS12414"></a>
 
-#### [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427)
+#### Housing Restructuring and Tenancy Matters Act 1992
 
 In [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435), in the definition of **standard tax**, replace “section 24B” with “schedule 5, part A, clause 4, table row 1”.
 
 <a id="LMS12415"></a>
 
-#### [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298)
+#### Insolvency Act 2006
 
 In [section 274(2)(aa)](../2006/55-insolvency-act-2006.md#DLM387286), replace “section 24Q” with “section 15ZB”.
 
 <a id="LMS12416"></a>
 
-#### [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
+#### New Zealand Superannuation and Retirement Income Act 2001
 
 In [section 15(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207), in the definition of **standard tax,** replace “section 24B” with “schedule 5, part A, clause 4, table row 1”.
 
@@ -7284,7 +7492,7 @@ In [schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004), it
 
 <a id="LMS12417"></a>
 
-#### [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)
+#### Veterans’ Support Act 2014
 
 In [section 170(2)](../2014/56-veterans-support-act-2014.md#DLM5538034), in the definition of **standard tax**, replace “section 24B” with “schedule 5, part A, clause 4, table row 1”.
 
@@ -7603,20 +7811,20 @@ In [section 170(2)](../2014/56-veterans-support-act-2014.md#DLM5538034), in the 
 > | 21 | The total amounts of income, tax withheld, credits, imputation ratio, and Maori authority ratio, as applicable, for the items in rows 8, 9, 14, 15, and 19 |
 > | 22 | Further information as required by the Commissioner |
 
-**Legislative history**
+**Reprints notes**
 
-2017-04-06 Introduction (Bill 249–1)
+### 1 General
 
-2017-05-24 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-02-20 Reported from Finance and Expenditure Committee (Bill 249–2)
+### 2 Legal status
 
-2018-02-27 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-03-20 Committee of the whole House (Bill 249–3)
+### 3 Editorial and format changes
 
-2018-03-27 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-03-29 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 334–354](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55684)
