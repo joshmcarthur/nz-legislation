@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Taxation Review Authorities Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 18 March 2019
 
 **Assent:** 20 December 1994
 
@@ -222,9 +222,15 @@ If any employee of the Crown is appointed as an Authority, that employee’s ser
 
 #### 12 Officers to maintain secrecy
 
-Every person (other than a person appointed as an Authority) engaged or employed in connection with the work of any Authority who is not also an officer of the Department, shall, for the purposes of [section 81](166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994, be deemed to be an officer of the Department, and shall make the declaration of fidelity and secrecy referred to in that section, and that section shall in every respect apply to that person as if the person were an officer of the Department.
+Every person (other than a person appointed as an Authority) engaged or employed in connection with the work of any Authority who is not also an officer of the Department, shall, for the purposes of [section 18(1)](166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994, be deemed to be an officer of the Department, and shall make the declaration of fidelity and secrecy referred to in that section, and that section shall in every respect apply to that person as if the person were an officer of the Department.
 
 1974 No 133 s 30
+
+<details><summary>Amendment history</summary>
+
+- Section 12: amended, on 18 March 2019, by [section 372](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55715) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM347477"></a>
 
@@ -822,6 +828,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 372](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55715)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 21](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374673)
 
