@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 18 March 2019
 
 **Assent:** 18 December 1991
 
@@ -1544,7 +1544,7 @@ Child Support (Assessment) Act 1989 s 56 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 38 heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 261(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116877) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 38(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 38(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(3): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 38(3)(a): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
@@ -3554,7 +3554,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 - (a) is of a bona fide professional or technical nature; and
 - (b) is intended for circulation among members of the legal profession, employees of the Crown, relationship counsellors, mediators, or social workers.
 
-(5) Nothing in [section 81](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this subpart—
+(5) Nothing in [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this subpart—
 
 - (a) with the leave of the Commissioner or the Family Court; or
 - (b) in accordance with subsection (4).
@@ -3565,6 +3565,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 - Section 89X(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 89X(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 89X(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89X(5): amended, on 18 March 2019, by [section 326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55674) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89X(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -4309,7 +4310,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 - (a) is of a bona fide professional or technical nature; and
 - (b) is intended for circulation among members of the legal profession, employees of the Crown, relationship counsellors, mediators, or social workers.
 
-(5) Nothing in [section 81](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
+(5) Nothing in [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
 
 - (a) with the leave of the Commissioner or the Family Court; or
 - (b) in accordance with subsection (4).
@@ -4320,6 +4321,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 - Section 96P(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 96P(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 96P(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 96P(5): amended, on 18 March 2019, by [section 326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55674) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 96P(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -4699,7 +4701,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 - (a) is of a bona fide professional or technical nature; and
 - (b) is intended for circulation among members of the legal profession, employees of the Crown, relationship counsellors, mediators, or social workers.
 
-(5) Nothing in [section 81](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
+(5) Nothing in [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
 
 - (a) with the leave of the Commissioner or the Family Court; or
 - (b) in accordance with subsection (4).
@@ -4710,6 +4712,7 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 - Section 96ZF(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 96ZF(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 96ZF(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 96ZF(5): amended, on 18 March 2019, by [section 326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55674) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 96ZF(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -8498,7 +8501,7 @@ For the purposes of this Part, unless the context otherwise requires,—
 
 (2) The Governor-General may, by the same or a subsequent Order in Council, specify the date on which any Order in Council made under subsection (1) is to come into force or cease to be in force, which in either case may be a date before or on or after the date on which the Order in Council is so made.
 
-(3) Where any agreement has effect under this section, the obligation as to secrecy imposed by any enactment, and in particular by [section 81](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994, shall not prevent the Commissioner or any authorised officer of the Inland Revenue Department from disclosing to any authorised officer of the government with which the agreement is made such information as is required to be disclosed under the agreement.
+(3) Where any agreement has effect under this section, the obligation as to secrecy imposed by any enactment, and in particular by [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994, shall not prevent the Commissioner or any authorised officer of the Inland Revenue Department from disclosing to any authorised officer of the government with which the agreement is made such information as is required to be disclosed under the agreement.
 
 1976 No 65 s 294
 
@@ -8506,6 +8509,7 @@ For the purposes of this Part, unless the context otherwise requires,—
 
 - Section 215(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 215(1)(a): amended, on 26 September 2006, by [section 39(1)](../2006/42-child-support-amendment-act-2006.md#DLM381364) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 215(3): amended, on 18 March 2019, by [section 326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55674) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 215(3): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 
 </details>
@@ -9167,7 +9171,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - (a) using information obtained under this Act for the purposes of carrying into effect the provisions of any of the Inland Revenue Acts; or
 - (b) using information obtained under any of the Inland Revenue Acts for the purposes of carrying into effect the provisions of this Act.
 
-(9) [Sections 81 to 87](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 shall not prevent officers of the Inland Revenue Department from advising persons who potentially are liable persons of the amount of child support that is likely to be payable by that person, based on the income of that person.
+(9) [sections 18 to 18J](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994 shall not prevent officers of the Inland Revenue Department from advising persons who potentially are liable persons of the amount of child support that is likely to be payable by that person, based on the income of that person.
 
 (10) *\[Repealed\]*
 
@@ -9198,6 +9202,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - Section 240(6)(b): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 240(6)(bb): inserted, on 26 September 2006, by [section 45(3)](../2006/42-child-support-amendment-act-2006.md#DLM381373) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 240(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 240(9): amended, on 18 March 2019, by [section 326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55674) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 240(9): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(9): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(10): repealed, on 31 August 2017, by [section 383(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -10669,6 +10674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55674)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
