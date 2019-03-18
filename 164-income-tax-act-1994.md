@@ -9,13 +9,13 @@ assent: "1994-12-20"
 
 # Income Tax Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/164-income-tax-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/164-income-tax-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/164/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2016
+**Version as at:** 18 March 2019
 
 **Assent:** 20 December 1994
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
 <details><summary>Amendment history</summary>
 
@@ -64,7 +64,11 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 - Section HH 4(7B): inserted (with effect on 1 April 1995 and applying for the 1995–96 and later income years), on 24 February 2016, by [section 291(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569774) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HH 4(7B): replaced (with effect on 1 April 1997 and applying for the 1997–98 and later income years), on 24 February 2016, by [section 291(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569774) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HH 4(7C): inserted (with effect on 1 April 1995 and applying for the 1995–96 and later income years), on 24 February 2016, by [section 291(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569774) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section HH 4(7C): replaced (with effect on 1 April 1997 and applying for the 1997–98 and later income years), on 24 February 2016, by [section 291(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392027) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HH 4(7C): replaced (with effect on 1 April 1997 and applying for the 1997–98 and later income years), on 24 February 2016, by [section 291(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569774) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section KD 2AB(1)(a): replaced, on 18 March 2019 (with effect on 1 July 2002), by [section 369](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55713) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section KD 2AB(1)(b): replaced, on 18 March 2019 (with effect on 1 July 2002), by [section 369](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55713) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 1(b): replaced, on 18 March 2019 (with effect on 1 April 2000), by [section 370](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145232) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MD 1B: inserted, on 18 March 2019 (with effect on 1 April 2000), by [section 371(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145234) (see [section 371(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145234) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section ME 1(2)(i): amended (with effect from 1 April 2002), on 19 December 2007, by [section 285](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172292) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 4(1)(a)(ii): amended (with effect on 1 April 1995), on 8 December 2009, by [section 164](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226714) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section MF 5(5B): inserted (with effect from 1 April 1997), on 19 December 2007, by [section 286(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172293) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -95,9 +99,13 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 see section 2
 
+<a id="LMS177004"></a>
+
 #### 1 Title
 
 This Act is the [Taxation (Business Taxation and Remedial Matters) Act 2007](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171700).
+
+<a id="LMS177005"></a>
 
 #### 2 Commencement
 
@@ -157,13 +165,17 @@ This Act is the [Taxation (Business Taxation and Remedial Matters) Act 2007](../
 
 - Section 2(20): amended (with effect from 19 December 2007), on 29 May 2008, by [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 2(21): amended (with effect from 19 December 2007), on 29 May 2008, by [section 60(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 2(22): sections 220(1), 293, 297 and 296 brought into force, on 8 August 2008, by the [Taxation (Business Taxation and Remedial Matters) Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/242-taxation-business-taxation-and-remedial-matters-act-commencement-order-2008.md#DLM1475200) (SR 2008/242).
+- Section 2(22): sections 220(1), 293, 297 and 296 brought into force, on 8 August 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/242-taxation-business-taxation-and-remedial-matters-act-commencement-order-2008.md#DLM1475205) of the Taxation (Business Taxation and Remedial Matters) Act Commencement Order 2008 (SR 2008/242).
 
 </details>
+
+<a id="LMS177013"></a>
 
 ## Part 3 Amendments to other Acts and Regulations
 
 ### Income Tax Act 1994
+
+<a id="LMS177007"></a>
 
 #### 282 Non-profit bodies' and charities' exempt income
 
@@ -177,6 +189,8 @@ This Act is the [Taxation (Business Taxation and Remedial Matters) Act 2007](../
 
 (5) Subsection (2) applies for the 2003–04 and later income years.
 
+<a id="LMS177008"></a>
+
 #### 283 Other exempt income
 
 (1) *Amendments incorporated in the principal Act*
@@ -187,11 +201,15 @@ This Act is the [Taxation (Business Taxation and Remedial Matters) Act 2007](../
 
 (4) Subsection (2) applies for the 2003–04 and later income years.
 
+<a id="LMS177009"></a>
+
 #### 284 What constitutes an interest in a foreign investment fund
 
 (1) *Amendment incorporated in the principal Act*
 
 (2) Subsection (1) applies for the 1995–96 and later income years.
+
+<a id="LMS177010"></a>
 
 #### 286 Use of credit to reduce dividend withholding payment, or use of debit to satisfy income tax liability
 
@@ -201,6 +219,8 @@ This Act is the [Taxation (Business Taxation and Remedial Matters) Act 2007](../
 
 (3) If subsection (1) does not apply to a person for an income year because of subsection (2), the person may treat subsection (1) as not existing.
 
+<a id="LMS177011"></a>
+
 #### 287 Use of consolidated group credit to reduce dividend withholding payment or use of group or individual debit to satisfy income tax liability
 
 (1) *Amendments incorporated in the principal Act*
@@ -208,6 +228,8 @@ This Act is the [Taxation (Business Taxation and Remedial Matters) Act 2007](../
 (2) Subsection (1) applies for a person for the 2005–06 and later income years, unless the person has, for the relevant income year, taken a tax position in a return of income furnished to the Commissioner before 17 May 2007 that ignores the existence of subsection (1).
 
 (3) If subsection (1) does not apply to a person for an income year because of subsection (2), the person may treat subsection (1) as not existing.
+
+<a id="LMS177012"></a>
 
 #### 288 Definitions
 
@@ -304,6 +326,8 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (32) Sections 33, 49, 55, 94, 132(1), (3), (5), and (6), 185, 186, 187, 189, 190, 193, 194, 199, 296(1), (5), and (7), 297(1), (3), and (4), 307, 310, 325, 326, 327, 372, 373, 374, 375, 380, 381(1), (3), and (5), 382, 386, 388(1), (3), and (4), 392, 396, 399(5) and (9), 400(1), (4), and (5), 402, 410, 411, 418, 420(2) and (4), 439, 445(2), (3), and (5), 447(1), (3), and (4), 449, 450, 451, 452(1), (2), (4), and (5), 454, 458, 459(2) and (4), 460(1), (5), and (6), 461(2) and (4), 467, 469(2) and (4), 483, 484, 557(6), (12), (20), (27), (33), (35), (46), (56), (65), (67), (72), (87), (90), (112), (113), (120), (122), (124), (151), (152), (153), (161), (162), (163), (168), (169), (172), (178), (189), (190), (194), (201), (205), (207), (218), and (226), 577(1) and (3), 629, and 663 come into force on 1 July 2010.
 
+<a id="LMS177015"></a>
+
 ## Part 6 Amendments to other Acts and regulations
 
 ### Income Tax Act 1994
@@ -372,17 +396,19 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 1995–96 and later income years.
 
-**Eprint notes**
+**Reprint notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Income Tax Act 1994 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this reprint
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 369–371](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55713)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 290–293](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392025)
 
