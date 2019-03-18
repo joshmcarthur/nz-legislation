@@ -10,9 +10,9 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 18 March 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -677,7 +677,13 @@ As soon as practicable after the directions hearing, the Registrar must send to 
 - (b) be subject to conditions at the discretion of the Authority; and
 - (c) be revoked or varied by the Authority at any time.
 
-(5) Neither the delivery to a publisher of a report authorised by this regulation nor the publication of such a report is a breach of [section 81](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 or of any declaration of fidelity and secrecy given under that Act.
+(5) Neither the delivery to a publisher of a report authorised by this regulation nor the publication of such a report is a breach of [section 18(1)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994 or of any declaration of fidelity and secrecy given under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(5): amended, on 18 March 2019, by [section 373](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55717) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM272240"></a>
 
@@ -826,6 +832,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 373](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55717)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
