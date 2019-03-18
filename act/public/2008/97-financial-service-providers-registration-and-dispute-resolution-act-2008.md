@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 18 March 2019
 
 **Assent:** 29 September 2008
 
@@ -217,7 +217,7 @@ In this Act, unless the context otherwise requires,—
 
 **senior manager** means, in relation to a financial service provider, a person who is not a director but occupies a position that allows the person to exercise significant influence over the management or administration of that provider (for example, a chief executive or a chief financial officer)
 
-**tax agent** has the meaning given by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+**tax agent** has the meaning given by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994 and, for the purposes of this Act, includes a representative and nominated person as those terms are defined in section 3(1) of the Tax Administration Act 1994
 
 **wholesale client** has the meaning set out in [section 49](#DLM1633910).
 
@@ -247,6 +247,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **reserve scheme**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **responsible financial service provider**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **retail client**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **tax agent**: amended, on 18 March 2019, by [section 368](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55711) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4 **wholesale client**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -1555,7 +1556,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 (1) A member of an approved dispute resolution scheme who, knowing that the member is subject to an order made under [section 49F](#DLM3080336), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
-(2) Nothing in this section applies to an order or part of an order of the District Court referred to in section [49F(4)](#DLM3080336).
+(2) Nothing in this section applies to an order or part of an order of the District Court referred to in [section 49F(4)](#DLM3080336).
 
 <details><summary>Amendment history</summary>
 
@@ -2296,7 +2297,7 @@ The enactment specified in [Schedule 1](#DLM1109607) is amended in the manner in
 
 <a id="DLM1109608"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 Part 1 of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): insert the following item in its appropriate alphabetical order:
 
@@ -2352,6 +2353,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 368](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55711)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 100](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971804)
 
