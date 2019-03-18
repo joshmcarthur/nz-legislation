@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 18 March 2019
 
 **Assent:** 27 September 2008
 
@@ -47,7 +47,7 @@ Sections 116 & 161A still to be brought into force by OIC.. Repealed without com
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): Part 1 and sections 7–13, 78–95, 152–155, and 163(1)–(6) brought into force, on 5 December 2008, by the [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412).
+- Section 2(2): Part 1 and sections 7–13, 78–95, 152–155, and 163(1)–(6) brought into force, on 5 December 2008, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) of the Financial Advisers Act Commencement Order 2008 (SR 2008/412).
 - Section 2(2): sections 16, 20D–20F, Part 3 (except sections 59–62 and 75D–77), sections 77A–77C, 103–113, 136, 137K, 137L, and Part 5 (except sections 152–155, 161, 163(1)–(6), 164–166, and 167) brought into force, on 16 August 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
 - Section 2(2): sections 20A, 20C, 32–35, 37, 45–49, 59–62, 75D–77, 77J–77M, 77P–77V, 96–102, and those sections of subpart 3 of Part 4 not already in force (except sections 114, 117, 120, 121, and 134B), and those sections of subpart 4 of Part 4 not already in force (except sections 137C–137E, and 137M–137S) brought into force, on 1 December 2010, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
 - Section 2(2): the rest of this Act brought into force, on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) of the Financial Advisers Act Commencement Order 2010 (SR 2010/232).
@@ -419,7 +419,7 @@ In this Act, unless the context otherwise requires,—
 
 **Takeovers Code** means the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) in force under the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508)
 
-**tax agent** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+**tax agent** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994 and, for the purposes of this Act, includes a representative and nominated person as those terms are defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
 **teacher** means a person in a teaching position in the general education system
 
@@ -529,6 +529,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **standard conditions**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **standard conditions**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 **statutory officer**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 **tax agent**: amended, on 18 March 2019, by [section 367](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55708) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5 **trust account**: repealed, on 1 July 2010, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **trustee corporation**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **wholesale client**: added, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -2433,7 +2434,7 @@ An application may be made to the FMA by—
 - (b) be accompanied by the prescribed fee (if any); and
 - (c) name the entities sought to be added as associated entities.
 
-(3) [Sections 67(3)](#DLM1584710) to (5) and [67A](#DLM3083144) apply with any necessary modifications.
+(3) [Sections 67(3) to (5)](#DLM1584710) and [67A](#DLM3083144) apply with any necessary modifications.
 
 (4) The QFE may withdraw the application at any time before it is determined.
 
@@ -4819,7 +4820,7 @@ A person who fails to comply with a direction of the FMA given under [section 49
 
 #### 137K Pecuniary order for contravening wholesale certification requirement or conduct obligations related to discretionary investment management service
 
-(1) The High Court may, on application by the FMA, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 5E](#DLM3082292) or a conduct obligation under any of sections [39 to 44](#DLM1584678).
+(1) The High Court may, on application by the FMA, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under [section 5E](#DLM3082292) or a conduct obligation under any of [sections 39 to 44](#DLM1584678).
 
 (2) The amount of the pecuniary penalty must not, in respect of each act or omission, exceed $100,000 in the case of an individual or $300,000 in the case of an entity.
 
@@ -5857,19 +5858,27 @@ OIC SR 2010/232 2011-07-01
 
 see section 2
 
+<a id="LMS168570"></a>
+
 #### 1 Title
 
 This Act is the [Financial Advisers Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/9-financial-advisers-amendment-act-2011.md).
 
+<a id="LMS168571"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 1 May 2011.
+
+<a id="LMS168572"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the Financial Advisers Act 2008.
 
 ### Transitional provisions
+
+<a id="LMS168574"></a>
 
 #### 13 Transitional provisions for general transfer of functions of Commissioner for Financial Advisers to FMA
 
@@ -5879,6 +5888,8 @@ On and from the date on which this Act comes into force, (except as specified in
 - (b) anything done or omitted to be done or that is to be done by, or in relation to, the Commissioner for Financial Advisers must be treated as having been done or omitted or to be done by, or in relation to, the FMA; and
 - (c) the FMA may complete any matter or thing that would, but for this Act, have been completed by the Commissioner for Financial Advisers; and
 - (d) any reference in an enactment (other than this Act), proceedings, or other thing (whether express or implied) to the Commissioner for Financial Advisers must be read as a reference to the FMA (unless the context otherwise requires).
+
+<a id="LMS168575"></a>
 
 #### 14 Functions of Commissioner for Financial Advisers as chair of disciplinary committee continue to reside with chair
 
@@ -5901,6 +5912,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 367](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55708)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 7](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962214)
 
