@@ -9,11 +9,19 @@ assent: "2018-06-27"
 
 # Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/16/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/16/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 March 2019
 
 **Assent:** 27 June 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1344,11 +1352,17 @@ In [section DB 7(3)(bb)](../2007/97-income-tax-act-2007.md#DLM1513586), replace 
 (3) Sections FH 3 and FH 4, as inserted by subsection (1), do not apply for a payment—
 
 - (a) under a financial instrument entered, on or before 6 September 2016, by a person who is—
-  - (i) a member of the New Zealand banking group of a registered bank, on terms intended to allow the financial instrument to qualify as capital for the purposes of the regulatory capital requirements imposed by the Reserve Bank of New Zealand under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or imposed under corresponding legislation of a country or territory outside New Zealand:
+  - (i) a member of the New Zealand banking group of a registered bank, or a person who has a fixed establishment that is a member of the New Zealand banking group of a registered bank, on terms intended to allow the financial instrument to qualify as capital for the purposes of the regulatory capital requirements imposed by the Reserve Bank of New Zealand under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or imposed under corresponding legislation of a country or territory outside New Zealand:
   - (ii) a licensed insurer, or a person associated with a licensed insurer, for the direct or indirect purpose of complying with regulatory capital requirements imposed as a condition of licence under the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), or imposed under corresponding legislation of a country or territory outside New Zealand; and
 - (b) before the first date on which the person has an unconditional right to call or otherwise cancel the financial instrument without penalty.
 
 (4) Section FH 11(2)(b) and (4), as inserted by subsection (1), apply for a payment in an income year beginning on or after 1 January 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(3)(a)(i): amended (with effect on 1 July 2018), on 18 March 2019, by [section 355](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS159122) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7505928"></a>
 
@@ -2298,20 +2312,20 @@ After [section 142G](../1994/166-tax-administration-act-1994.md#DLM356681), inse
 >
 > (11) For the purposes of this clause, a person or enterprise is closely related to an enterprise if, based on all the relevant facts and circumstances, 1 has control of the other or both are under the control of the same persons or enterprises. In any case, a person or enterprise shall be considered to be closely related to an enterprise if 1 possesses directly or indirectly more than 50% of the beneficial interest in the other (or, in the case of a company, more than 50% of the aggregate vote and value of the company’s shares or of the beneficial equity interest in the company) or if another person or enterprise possesses directly or indirectly more than 50% of the beneficial interest (or, in the case of a company, more than 50% of the aggregate vote and value of the company’s shares or of the beneficial equity interest in the company) in the person and the enterprise or in the 2 enterprises.
 
-**Legislative history**
+**Reprints notes**
 
-2017-12-06 Introduction (Bill 3–1)
+### 1 General
 
-2017-12-12 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-05-15 Reported from Finance and Expenditure Committee (Bill 3–2)
+### 2 Legal status
 
-2018-05-23 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-06-21 Committee of the whole House (Bill 3–3)
+### 3 Editorial and format changes
 
-2018-06-26 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-06-27 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 355](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS159122)
