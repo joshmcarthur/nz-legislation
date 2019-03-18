@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2019-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2019
+**Version as at:** 18 March 2019
 
 **Assent:** 3 December 1985
 
@@ -288,7 +288,9 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **provisional tax** means provisional tax as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, and the Office of the Clerk of the House of Representatives; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
+**public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament, the Parliamentary Service, the Office of the Clerk of the House of Representatives, public purpose Crown-controlled companies, and the New Zealand Lottery Grants Board; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
+
+**public purpose Crown-controlled company** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in [section EZ 68](../2007/97-income-tax-act-2007.md#DLM5505269) of the Income Tax Act 2007
 
@@ -487,8 +489,10 @@ where—
 - Section 2(1) **prize competition**: inserted, on 17 July 2013, by [section 120(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **provisional tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **public authority**: amended, on 18 March 2019, by [section 295(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55644) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 2(1) **public authority**: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by [section 704(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **public authority**: amended, on 10 April 1995, by section 2(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) **public purpose Crown-controlled company**: inserted, on 18 March 2019, by [section 295(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55644) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 2(1) **Railways assets and liabilities, Railways assets**, and **Railways liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **Railways vesting**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **refiner of fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -588,7 +592,7 @@ where—
 - (b) **market value interest** has the meaning set out in paragraph (a) of the definition of **market value interest** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
 - (c) **voting interest** has the meaning set out in paragraph (a) of the definition of **voting interest** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
-(4) For the purpose of subsection (1)(a) and (1)(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)(c) to (1)(i), person A is treated as holding anything held by person B.
+(4) For the purpose of subsection (1)(a) and (1)(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)(bb) to (1)(i), person A is treated as holding anything held by person B.
 
 (5) *\[Repealed\]*
 
@@ -618,6 +622,7 @@ where—
 - Section 2A(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2A(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(4): amended, on 18 March 2019, by [section 296](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55645) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 2A(5): repealed, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6): amended, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6)(b): substituted, on 1 April 2007, by [section 3(2)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
@@ -1001,7 +1006,9 @@ provided that this subsection shall not apply in respect of any payment received
 - (c) the supply of the contract of insurance is a supply that is chargeable with tax only because [sections 5B](#DLM82288) and [8(4B)](#DLM82299) apply to it; or
 - (d) the supply of the contract of insurance is a supply of remote services that is zero-rated under [section 11A(1)(x)](#DLM83012).
 
-(13A) For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under [section 41](../2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
+(13AA) If a registered person claims a deduction in accordance with [section 20(3) and (3K)](#DLM83479) for supplies of goods and services used in the course or furtherance of an activity that is not a taxable activity, and does not make an election under section 20(3KB) in relation to the activity before receiving a payment under a contract of insurance in the course or furtherance of the activity, subsection (13) applies to the payment as if the activity were a taxable activity of the registered person.
+
+(13A) For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under [section 41](../2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred with the intention of using the supply for making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
 (13B) For the purposes of this Act, where—
 
@@ -1044,6 +1051,8 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 (23) If [section 11(1)(mb)](#DLM82734) is treated as applying to a supply of goods and, after the date on which the relevant transaction is settled, it is found that the provision does not apply, the recipient of the supply is treated as if they were a supplier making, on the date of settlement, a supply of those goods that is chargeable with tax under [section 8(1)](#DLM82299).
 
 (24) If a supply that wholly or partly consists of land is made, and the supply includes the provision of services, the supply of the services is treated as a supply of goods for the purposes of [section 11(1)(mb)](#DLM82734).
+
+(24B) If a registered person claims a deduction in accordance with [section 20(3) and (3K)](#DLM83479) for supplies of goods and services used in the course or furtherance of an activity that is not a taxable activity, and does not make an election under section 20(3KB) in relation to the activity before making a supply of goods and services used in the course or furtherance of the activity, the supply is a taxable supply.
 
 (25) For the purposes of this Act, an amount charged for the late payment of an account is treated as being consideration for a supply of services in the course or furtherance of a taxable activity, whether the amount is described as a fee, penalty, or other charge. But this subsection does not apply to the extent to which the amount is penalty or default interest, or a charge in the nature of penalty or default interest, that is imposed under—
 
@@ -1139,6 +1148,8 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(13) proviso paragraph (c): inserted (with effect on 1 January 2005), on 2 November 2012, by [section 209(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(13) proviso paragraph (c): amended, on 1 October 2016, by [section 53(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(13) proviso paragraph (d): inserted, on 1 October 2016, by [section 53(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 5(13AA): inserted (with effect on 15 May 2018), on 18 March 2019, by [section 297(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145199) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 5(13A): amended (with effect on 1 April 2011), on 18 March 2019, by [section 297(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145199) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(13A): substituted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 5(13A): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 5(13B): inserted, on 2 September 1996 (applying to supplies made on or after 1 October 1986), by [section 52(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407441) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -1155,6 +1166,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(23): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(24B): inserted (with effect on 15 May 2018), on 18 March 2019, by [section 297(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145199) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by [section 209(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(26): inserted (with effect on 1 April 2003), on 2 November 2012, by [section 209(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(27): inserted, on 1 October 2016, by [section 53(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -1181,7 +1193,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 (1) For the purposes of this Act, the term **taxable activity** means—
 
 - (a) any activity which is carried on continuously or regularly by any person, whether or not for a pecuniary profit, and involves or is intended to involve, in whole or in part, the supply of goods and services to any other person for a consideration; and includes any such activity carried on in the form of a business, trade, manufacture, profession, vocation, association, or club:
-- (b) without limiting the generality of paragraph (a), the activities of any public authority or any local authority.
+- (b) without limiting the generality of paragraph (a), the activities of any public authority or any local authority or public purpose Crown-controlled company.
 
 (2) Anything done in connection with the beginning or ending, including a premature ending, of a taxable activity is treated as being carried out in the course or furtherance of the taxable activity.
 
@@ -1203,6 +1215,7 @@ For the purpose of the definition of output tax and [sections 8(1)](#DLM82299), 
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(b): amended, on 18 March 2019, by [section 298](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55646) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 6(1)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 6 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 6(2): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 87(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70881) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 6(3)(a): amended (with effect on 3 December 1985), on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -1533,9 +1546,9 @@ This Act shall bind the Crown.
 - (b) the supply is an associated supply; and
 - (c) the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to the recipient, being a person employed under a contract of service by the supplier.
 
-(3A) Subsection (3) does not apply to a supply if—
+(3A) Subsection (3) does not apply to a supply to the extent—
 
-- (a) the recipient acquired the supply for the principal purpose of making taxable supplies; and
+- (a) *\[Repealed\]*
 - (b) the recipient is entitled to make a deduction under [section 20(3)](#DLM83479) in respect of the supply, or would be entitled to make such a deduction if—
   - (i) the amount of the deduction were determined under [section 3A(3)(e)](#DLM81865) instead of under section 3A(3)(a):
   - (ii) there were consideration for the supply:
@@ -1554,12 +1567,12 @@ This Act shall bind the Crown.
   - (i) the supply is made by a person for consideration that is more than the open market value of the supply; and
   - (ii) the supplier and the recipient are associated persons.
 
-(3C) Subsection (3) does not apply to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand if—
+(3C) Subsection (3) does not apply to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand, or that is a supply of remote services for which the recipient is required to account for output tax under [section 20(3JC)](#DLM83479), if—
 
 - (a) the amount of the consideration for the supply is a deduction under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) for the recipient of the supply; or
 - (b) the amount of the consideration for the supply would have been a deduction under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) for the recipient of the supply if the recipient had given any consideration for the supply.
 
-(3D) Subsection (3) does not apply to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand if—
+(3D) Subsection (3) does not apply to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand, or that is a supply of remote services for which the recipient is required to account for output tax under [section 20(3JC)](#DLM83479), if—
 
 - (a) the recipient of the supply is a branch or division that is treated by [section 56B](#DLM84891) as being a separate person; and
 - (b) the amount of the consideration for the supply would have been a deduction under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) for the branch or division if—
@@ -1686,12 +1699,16 @@ amounts received from residents − prizes paid to residents.
 - Section 10(3)(b): substituted, on 3 April 2006, by [section 287(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3A): substituted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3A): amended, on 18 March 2019, by [section 299(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55647) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 10(3A)(a): repealed (with effect on 1 April 2011), on 18 March 2019, by [section 299(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55647) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 10(3AB): inserted, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by [section 287(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370724) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3B): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(3C): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3C): amended (with effect on 1 October 2016), on 18 March 2019, by [section 299(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55647) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 10(3C)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3C)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(3D): amended (with effect on 1 October 2016), on 18 March 2019, by [section 299(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55647) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 10(3D)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3E): inserted, on 1 January 2005, by [section 148(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -1863,7 +1880,7 @@ amounts received from residents − prizes paid to residents.
   - (i) the supply is to a person who is not the lessor supplying an interest in land under the lease agreement to the lessee; and
   - (ii) the supply is made under an arrangement that involves the lessee’s surrender of the interest in land to the lessor and the supply by the lessor of the interest in land under another lease agreement to a person other than the lessee; and
   - (iii) the supplies of the interest in land under the lease agreements meet the requirements set out in subsection (1)(mb):
-- (d) a registered person who is a non-profit body that is resident in New Zealand and acquires goods is treated, to the extent to which the person acquires the goods with an intention of using them other than for making exempt supplies, as acquiring the goods with the intention of using them for making taxable supplies.
+- (d) a registered person who is a non-profit body that is resident in New Zealand and acquires goods is treated, to the extent to which the person acquires the goods with an intention of using them other than for making exempt supplies, as acquiring the goods with the intention of using them in the course or furtherance of the taxable activity of the registered person, except if the registered person uses the goods solely in the course or furtherance of an activity for which the registered person makes an election under [section 20(3KB)](#DLM83479).
 
 (9) For the purpose of this section—
 
@@ -1938,6 +1955,7 @@ amounts received from residents − prizes paid to residents.
 - Section 11(8D)(b): replaced (with effect on 1 April 2011), on 30 March 2017, by [section 352(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832910) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)(c)(iii): amended, on 30 March 2017, by [section 352(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832910) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(8D)(d): inserted, on 30 March 2017, by [section 352(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832910) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11(8D)(d): amended, on 18 March 2019, by [section 300](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145200) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 11(9) **consumable stores**: inserted, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) **consumable stores** paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by [section 273(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) **foreign-going ship**: substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -2865,6 +2883,8 @@ provided that where a tax invoice or debit note or credit note in relation to th
   - (ii) input tax paid pursuant to [section 12](#DLM83048) during that taxable period:
   - (iii) input tax in relation to the supply of goods and services made during that taxable period to that registered person, not being a supply of goods and services to which subparagraph (i) applies:
   - (iv) any amount calculated in accordance with any one of [sections 25(2)(b)](#DLM83995), 25(5), [25AA(2)(b)](#DLM84314) or 25AA(3)(b), to the extent that a payment has been made in respect of that amount; and
+- (bb) in the case of a registered person, an amount equal to the tax fraction of an amount of regional fuel tax rebate the person pays under [section 65ZC](../2003/118-land-transport-management-act-2003.md#LMS56390) of the Land Transport Management Act 2003, except to the extent to which the amount is otherwise deducted under this section as input tax for the person; and
+- (bc) an amount equal to the tax fraction of a regional fuel tax rebate that the New Zealand Transport Agency pays to an unregistered person under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), except to the extent to which the amount is otherwise deducted under this section as input tax for the New Zealand Transport Agency; and
 - (c) *\[Repealed\]*
 - (d) an amount equal to the tax fraction of any payment made during the taxable period by that registered person to another person pursuant to any contract of insurance:
 
@@ -2973,7 +2993,25 @@ full input tax deduction × percentage intended use.
   - (ii) based on their percentage actual use of the services, account for output tax under subsection (4) for the proportion of the nominal GST component for any non-taxable use of the services:
 - (c) is required to account for output tax under paragraph (a) or (b), then the recipient must, for later adjustment periods, make adjustments under the apportionment rules set out in [sections 20G](#DLM5499529) and [21 to 21H](#DLM83898) in relation to the taxable supply referred to in paragraph (a) or (b).
 
-(3K) For the purposes of subsections (3), (3C), and (3J), and the definitions of **percentage actual use** and **percentage intended use** in [section 21G(1)](#DLM83947), to the extent to which a non-profit body that is resident in New Zealand uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
+(3K) If a registered person who is a non-profit body resident in New Zealand uses goods and services in the course or furtherance of an activity that is not a taxable activity, the goods and services are treated as being used in the course or furtherance of the taxable activity of the registered person—
+
+- (a) to the extent that the goods and services are not used for the making of exempt supplies; and
+- (b) if the goods and services are not excluded from the effect of this subsection by an election of the registered person under subsection (3KB).
+
+(3KB) If a registered person is a non-profit body resident in New Zealand that carries on an activity that is not a taxable activity and in the course or furtherance of the activity the registered person receives supplies of goods and services, for use solely in relation to the activity and to which subsection (3K) would apply in the absence of this subsection, and the registered person makes an election under this subsection,—
+
+- (a) the supplies used in the course or furtherance of the activity are excluded from the effect of subsection (3K) after a date (the **election date**), which must be before 1 April 2021 if the registered person claims a deduction in accordance with [section 20(3) and (3K)](#DLM83479) for supplies used in the course or furtherance of the activity; and
+- (b) each asset used in the activity is treated as being disposed of on the election date in the course or furtherance of the taxable activity and being reacquired on the election date for use in the course or furtherance of an activity that is not a taxable activity.
+
+(3KC) A registered person makes an election under subsection (3KB) for supplies used in relation to an activity by—
+
+- (a) notifying the Commissioner on or before the election date, in a way acceptable to the Commissioner, of—
+  - (i) the election; and
+  - (ii) the election date; and
+  - (iii) the information required by the Commissioner relating to the election; and
+- (b) including in a return for the taxable period in which the election date occurs an amount of output tax on the disposal of each asset referred to in subsection (3KB)(b) equal to the tax on a taxable supply having a value equal to the total of—
+  - (i) each amount, which may be estimated using a method acceptable to the Commissioner if adequate records are not available, that affects under subsection (3K) the calculation of the registered person’s input tax before the election date and is included in the cost of the asset; and
+  - (ii) each amount arising from the asset, which may be estimated using a method acceptable to the Commissioner if adequate records are not available, that affects under subsection (3K) the calculation of the registered person’s input tax before the election date and is included in the operating costs of the asset in the period of 7 years before the election date.
 
 (3L) For the purposes of subsection (3), for a non-resident person who is registered under [section 54B](#DLM6032729), input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
 
@@ -3035,6 +3073,8 @@ full input tax deduction × percentage intended use.
 - Section 20(3)(b)(iii): amended, on 25 November 2003, by [section 154(4)(d)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(b)(iii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(3)(b)(iv): substituted, on 25 November 2003, by [section 154(4)(e)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)(bb): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 301(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20(3)(bc): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 301(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(3)(c): repealed (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 20(3)(d): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)(d) proviso subparagraph (i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -3087,10 +3127,9 @@ full input tax deduction × percentage intended use.
 - Section 20(3J)(b): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 130(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3JB): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 130(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3JC): inserted, on 1 October 2016, by [section 60(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 20(3K): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3K): amended, on 30 March 2017, by [section 356(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832914) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 20(3K): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by [section 190(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736300) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 20(3K): amended, on 1 April 2014, by [section 130(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3K): replaced (with effect on 15 May 2018), on 18 March 2019, by [section 301(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20(3KB): inserted (with effect on 15 May 2018), on 18 March 2019, by [section 301(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20(3KC): inserted (with effect on 15 May 2018), on 18 March 2019, by [section 301(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145201) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(3L): inserted, on 1 April 2014, by [section 130(6)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3LB): inserted (with effect on 1 April 2014), on 30 June 2014, by [section 190(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736300) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(3LC): inserted (with effect on 1 April 2014), on 30 June 2014, by [section 190(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736300) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -3144,7 +3183,7 @@ shall be deemed to be goods and services acquired by the registered person for m
 - (ca) any assessment of a shortfall penalty under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (not being an assessment which is subsequently cancelled):
 - (d) any objection or challenge or appeal which, in the opinion of the Commissioner, is of an inconsequential or frivolous nature.
 
-(4) Any amount received by the registered person at any time, whether by way of reimbursement, award of the court, recovery, or otherwise howsoever in respect of goods and services deemed under this section to be acquired by the registered person for the principal purpose of making taxable supplies, shall be deemed to be supplied by that registered person in the course of a taxable activity in the taxable period in which it is received.
+(4) Any amount received by the registered person at any time, whether by way of reimbursement, award of the court, recovery, or otherwise howsoever in respect of goods and services deemed under this section to be acquired by the registered person with the intention of using the supply for making taxable supplies, shall be deemed to be supplied by that registered person in the course of a taxable activity in the taxable period in which it is received.
 
 <details><summary>Amendment history</summary>
 
@@ -3168,6 +3207,7 @@ shall be deemed to be goods and services acquired by the registered person for m
 - Section 20A(3)(c): amended, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 20A(3)(ca): inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 3(2)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 20A(3)(d): amended, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 3(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393228) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 20A(4): amended (with effect on 1 April 2011), on 18 March 2019, by [section 302](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145202) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -3343,7 +3383,7 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 
 (1) A registered person must ascertain at the end of an adjustment period whether an adjustment is required to be made for any percentage difference in a supply of goods or services for the period in relation to the actual use of those goods or services for making taxable supplies.
 
-(2) Despite subsection (1), the person is not required to make an adjustment if—
+(2) Despite subsection (1), the person is not permitted to make an adjustment if—
 
 - (a) [section 20(3D)](#DLM83479) applies to them:
 - (ab) the person is a non-resident who has incurred input tax as defined in [section 3A(1)(b)](#DLM81865) for goods and who—
@@ -3372,6 +3412,7 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21(2): amended, on 18 March 2019, by [section 303](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55648) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 21(2)(ab): inserted, on 30 March 2017, by [section 358(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832915) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(4B): inserted, on 30 March 2017, by [section 358(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832915) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 21(5): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 216](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986022) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -5061,7 +5102,7 @@ provided that the Commissioner shall not at any time cancel the registration of 
 
 (1) Subject to this Act, every registered person shall within 21 days notify the Commissioner of—
 
-- (a) any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
+- (a) any change in the name, address, or nature of the principal taxable activity or activities of that registered person:
 - (b) any change of address from which, or the name in which, any taxable activity is carried on by that registered person:
 - (c) any change whereby that registered person ceases to satisfy the conditions of [section 15(2)](#DLM83096):
 - (ca) any change whereby that registered person now satisfies the conditions of [section 15(4)](#DLM83096):
@@ -5078,6 +5119,7 @@ provided that paragraphs (a) to (cb) shall not apply to the notification of any 
 <details><summary>Amendment history</summary>
 
 - Section 53(1): amended, on 2 June 2016, by [section 194(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516248) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 53(1)(a): amended, on 18 March 2019, by [section 304](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55649) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 53(1)(c): substituted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)(c): amended (with effect on 1 October 2007), on 17 July 2013, by [section 139](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256427) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 53(1)(c): amended, on 1 October 2007, by [section 294](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -5222,12 +5264,14 @@ the Commissioner shall, by notice given to that member or that representative me
 
 - (a) any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
 - (b) all members of the group shall have the same taxable period pursuant to [sections 15 to 15E](#DLM83096) and the same accounting basis pursuant to [section 19](#DLM83446) or [section 19A](#DLM83449); and
-- (c) subject to paragraphs (db) and (dc), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
+- (c) subject to paragraph (db), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 - (d) any other taxable supply of goods and services by a member of the group shall be deemed to be a taxable supply by the representative member; and
 - (da) any supply of goods and services, other than a taxable supply, made by a member of the group, shall be deemed to be made by the representative member; and
 - (dab) subject to paragraph (c), any supply of goods and services to a member of the group is a supply to the representative member; and
-- (db) to the extent that goods and services acquired or produced or applied by any member of a group for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose other than that of making taxable supplies, that acquisition or production or application of those goods and services shall, for the purposes of [section 21(1)](#DLM83898), be deemed to have been made by the representative member of that group; and
-- (dc) to the extent that goods and services acquired or produced on or after 1 October 1986 by any member of a group other than for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose of making taxable supplies, that acquisition or production of those goods and services shall, for the purposes of [section 21E](#DLM83938), be deemed to have been made by the representative member of that group; and
+- (db) if goods and services are acquired, or produced, or applied, by a member of a group (the **new member**) before becoming a member of the group and there is a difference, for an adjustment period and the representative member, between the percentage intended use of the goods and services by the new member for making taxable supplies and the percentage actual use of the goods and services by the representative member of the group for making taxable supplies, the representative member of the group is deemed, for the purposes of [section 21(1)](#DLM83898), to have made—
+  - (i) the acquisition, or production, or application, of the goods and services by the new member with a percentage intended use for making taxable supplies equal to the percentage intended use of the new member; and
+  - (ii) the claims for input tax and adjustments of output tax, relating to the goods and services, made by the new member before becoming a member of the group; and
+- (dc) *\[Repealed\]*
 - (dd) any statement or other information provided to a member of the group under [section 78F](#DLM3645186) shall be deemed to be provided to the representative member; and
 - (de) any statement or other information provided by a member of the group under [section 78F](#DLM3645186) shall be deemed to be provided by the representative member; and
 - (e) any input tax paid or payable by a member of the group shall be deemed to be paid or payable by the representative member; and
@@ -5266,16 +5310,12 @@ the Commissioner may deem those registered persons to be members of a group, and
 - Section 55(7)(b): amended, on 1 October 2007, by [section 295](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370742) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 55(7)(b): amended, on 1 April 1991, by section 5(7) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 55(7)(c): substituted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)(c): amended (with effect on 1 April 2011), on 18 March 2019, by [section 305(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55650) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 55(7)(d): amended, on 1 January 2005, by [section 164(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(7)(da): inserted (with effect on 3 December 1985), on 8 August 1986, by section 29(3) of the Goods and Services Act Amendment Act 1986 (1986 No 43).
 - Section 55(7)(dab): inserted, on 1 January 2005, by [section 164(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(db): amended, on 25 November 2003, by [section 164(4)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): amended, on 25 November 2003, by [section 164(4)(b)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): amended, on 25 November 2003, by [section 164(4)(c)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(dc): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(dc): amended, on 25 November 2003, by [section 164(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(dc): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 110(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71247) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(7)(db): replaced (with effect on 1 April 2011), on 18 March 2019, by [section 305(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55650) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 55(7)(dc): repealed (with effect on 1 April 2011), on 18 March 2019, by [section 305(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55650) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 55(7)(dd): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 223(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986029) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 55(7)(de): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 223(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986029) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 55(7)(g): replaced, on 30 March 2017, by [section 369(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832926) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -6828,6 +6868,53 @@ provided that the time when that supply is made shall be determined solely by re
 
 </details>
 
+<a id="LMS176322"></a>
+
+#### 88 Valuation: non-profit body making certain supplies, deregistering, or acquiring certain assets of non-profit body
+
+(1) Subsection (2) applies to a registered person who—
+
+- (a) is a non-profit body resident in New Zealand; and
+- (b) makes in a taxable period a supply in the course or furtherance of an activity that is not a taxable activity; and
+- (c) before 15 May 2018, makes a return for the taxable period.
+
+(2) The registered person may not, on or after 15 May 2018, take a tax position relating to the supply that differs from the tax position taken in the return for the taxable period.
+
+(3) A person may make an election under subsection (4) if—
+
+- (a) the person is deregistered and deemed under [section 5(3)](#DLM81877) to supply goods and services on a date (the **supply date**) that is on or after 15 May 2018 and before 1 April 2021; and
+- (b) immediately before the supply date, the person uses the goods and services in the course or furtherance of an activity that is not a taxable activity and [section 20(3K)](#DLM83479) applies to the goods and services.
+
+(4) The registered person may elect under this subsection that the consideration in money for each supply under [section 5(3)](#DLM81877) of an asset is the total of—
+
+- (a) each amount, which may be estimated using a method acceptable to the Commissioner if adequate records are not available, that affects under [section 20(3K)](#DLM83479) the calculation of the registered person’s input tax before the supply date and is included in the cost for the registered owner of the asset supplied; and
+- (b) each amount arising from the asset, which may be estimated using a method acceptable to the Commissioner if adequate records are not available, that affects under [section 20(3K)](#DLM83479) the calculation of the registered person’s input tax before the supply date and is included in the operating costs of the asset in the period of 7 years before the supply date.
+
+(5) A registered person makes an election under subsection (4) by notifying the Commissioner in a way acceptable to the Commissioner—
+
+- (a) of the election, and the information required by the Commissioner relating to the election; and
+- (b) when the registered person provides the return for the taxable period that includes the supply date.
+
+(6) Subsection (7) applies to the amount of input tax for a registered person (the **recipient**) from a supply of secondhand goods if—
+
+- (a) the supply is of an asset formerly held by a non-profit body (the **original owner**) resident in New Zealand; and
+- (b) the recipient is—
+  - (i) associated with the original owner:
+  - (ii) a non-profit body:
+  - (iii) associated with a non-profit body; and
+- (c) an election under subsection (4) or [section 20(3KB)](#DLM83479) determined the output tax for the original owner on a supply of the asset; and
+- (d) the supply of the asset to the recipient occurs less than 5 years after the supply of the asset by the original owner.
+
+(7) Despite [section 3A(2) and (3)](#DLM81865), the input tax for the recipient does not exceed the output tax for the original owner on the supply of the asset by the original owner.
+
+(8) A person who is referred to in subsection (6) as the original owner for an asset, or who is an associate of the original owner and has access to the requested information, must provide details of the output tax for the original owner on the supply of the asset if requested by a person who is referred to in subsection (6) as the recipient of the asset.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: inserted (with effect on 15 May 2018), on 18 March 2019, by [section 306](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145204) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 **Goods and Services Tax Amendment Act (No 3) 1991**
 
 1991-06-28
@@ -7630,6 +7717,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 295–306](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55644)
 
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 66](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136101)
 
