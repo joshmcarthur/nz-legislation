@@ -10,9 +10,9 @@ gazetted: "2014-07-10"
 
 # Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2016
+**Version as at:** 18 March 2019
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry for the Environment.
 
-Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014: revoked, on 18 March 2019, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/16-canterbury-earthquake-christchurch-replacement-district-plan-order-revocation.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Order Revocation Order 2019 (LI 2019/16).
+
+</details>
+
+Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for the Environment made following the Canterbury Earthquake Recovery Review Panel's review of a draft of the order.
@@ -193,9 +199,9 @@ This order is revoked on the close of 30 June 2021.
   - (i) the parts of the existing district plans that the Natural Hazards (part) Stage 3 proposal will no longer replace as a consequence of the amendment (the **existing coastal hazards provisions**); and
   - (ii) any parts of the existing district plans that are necessary to enable the existing coastal hazards provisions to operate; and
 - (c) give public notice of the fact that the existing coastal hazards provisions will continue to apply and identifying those existing coastal hazards provisions; and
-- (d) commence, under [section 79](../../../act/public/1991/69-resource-management-act-1991.md#DLM233814) and [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240691) of the RMA, a review of the existing coastal hazards provisions.
+- (d) commence, under [section 79](../../../act/public/1991/69-resource-management-act-1991.md#DLM233814) and [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240686) of the RMA, a review of the existing coastal hazards provisions.
 
-(3) Nothing done by the hearings panel, and no submission received, on the proposed coastal hazards provisions before the commencement of this clause is effective for the purposes of the process under [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240691) of the RMA.
+(3) Nothing done by the hearings panel, and no submission received, on the proposed coastal hazards provisions before the commencement of this clause is effective for the purposes of the process under [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240686) of the RMA.
 
 (4) The public notice required by subclause (2)(c) must be given in the same way as a proposal must be notified under [clause 5](#DLM6189927) of Schedule 1.
 
@@ -425,7 +431,7 @@ This order is revoked on the close of 30 June 2021.
 
 (2) The proposal is deemed to have been approved by the council under [clause 17(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241290) of Schedule 1 of the RMA on and from—
 
-- (a) the date on which the appeal period expires, if no appeals relating to the proposal are made under [clause 19](#DLM6189932) of this order; or
+- (a) the date on which the appeal period expires, if no appeals relating to the proposal are made under [clause 19](#DLM6189997) of this order; or
 - (b) the date on which all appeals, including further appeals, relating to the proposal are determined, if appeals are made under [clause 19](#DLM6189997) of this order.
 
 <a id="DLM6189936"></a>
@@ -434,7 +440,7 @@ This order is revoked on the close of 30 June 2021.
 
 (1) As soon as is reasonably practicable after the date that a proposal is deemed to have been approved, the council must make the proposal operative as part of the replacement district plan by giving public notice in accordance with [clause 20](../../../act/public/1991/69-resource-management-act-1991.md#DLM241504) of Schedule 1 of the RMA.
 
-(2) On and from the day on which a proposal is made operative under subclause (1), that proposal replaces any parts of the existing district plans that were identified in the report of the hearings panel required by [clause 13(1)(c)](#DLM6189977) of Schedule 3.
+(2) On and from the day on which a proposal is made operative under subclause (1), that proposal replaces any parts of the existing district plans that were identified in the report of the hearings panel required by [clause 13(1)(c)](#DLM6191330) of Schedule 3.
 
 (3) The obligation on the council under subclause (1) does not limit the application of [section 86F](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414472) of the RMA (which relates to rules being treated as operative).
 
@@ -631,7 +637,7 @@ The [Local Government Official Information and Meetings Act 1987](../../../act/p
 
 (2) An evaluation report may not be challenged other than in a submission lodged under this schedule.
 
-(3) Subclause (2) applies instead of [section 32A](../../../act/public/1991/69-resource-management-act-1991.md#DLM232582) of the RMA.
+(3) Subclause (2) applies instead of [section 32A](../../../act/public/1991/69-resource-management-act-1991.md#DLM232591) of the RMA.
 
 <a id="DLM6189945"></a>
 
@@ -1296,6 +1302,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Canterbury Earthquake (Christchurch Replacement District Plan) Order Revocation Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/16-canterbury-earthquake-christchurch-replacement-district-plan-order-revocation.md) (LI 2019/16)
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
 
