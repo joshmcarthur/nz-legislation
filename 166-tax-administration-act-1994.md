@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 18 March 2019
 
 **Assent:** 20 December 1994
 
@@ -76,17 +76,25 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 **accepted software package** means a computer program or group of computer programs that is used for business, accounting, tax, or other purposes and is accepted by the Commissioner for use in communicating information to the Commissioner and receiving information from the Commissioner
 
+**accident compensation legislation** is defined in [section 143E(5)](#DLM356905) for the purposes of that section
+
 **accounting period**, in [section 107](#DLM354680), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **activities undertaken as an airport operator**, in [section 42](#DLM351328), has the meaning given to airport operator activities in [section HR 7](../2007/97-income-tax-act-2007.md#DLM1517669) of the Income Tax Act 2007
 
+**agency** is defined in section 18E(6) for the purposes of that section and section 18F
+
 **amount payable** is defined in [section 157(10)](#DLM356984) for the purposes of that section
+
+**applicant** is defined in schedule 7, part C, subpart 2, [clause 46(2)](#LMS185712) for the purposes of that clause
+
+**applicant information** is defined in schedule 7, part C, subpart 2, [clause 46(2)](#LMS185712) for the purposes of that clause
 
 **apply**, for a mode of communication, has the meaning set out in [section 14C](#DLM350165)
 
 **approved advisor group** is defined in [section 20B(5)](#DLM350419)
 
-**approved credit reporting agency** is defined in [section 85N](#DLM7227350) for the purposes of [Part 4](#DLM352408)
+**approved credit reporting agency** is defined in schedule 7, part C, subpart 1, [clause 33(10)](#LMS185644) for the purposes of that clause
 
 **approved organisation** is an organisation—
 
@@ -113,14 +121,16 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 - (d) an assessment of a refund due under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
 - (e) an amendment by the Commissioner of an assessment
 
-**authorised officer**—
+**authorised officer** is defined in the following clauses for the purposes of that clause:
 
-- (a) is defined in [section 82(9)](#DLM352455) for the purposes of that section:
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-- (e) is defined in [section 81(8)(aa)](#DLM352409) for the purposes of section 81(4)(y):
-- (f) is defined in [section 82AA(3)](#DLM6842034) for the purposes of that section
+- (a) schedule 7, part C, subpart 1, [clause 25(4)](#LMS185633):
+- (b) schedule 7, part C, subpart 2, [clause 41(9)](#LMS185669):
+- (c) schedule 7, part C, subpart 2, [clause 43(8)](#LMS185685):
+- (d) schedule 7, part C, subpart 2, [clause 45(7)](#LMS185703)
+
+**authorised officer of the Ministry** is defined in schedule 7, part C, subpart 2, [clause 44(6)](#LMS185696) for the purposes of that clause
+
+**authorised officer of the Police** is defined in schedule 7, part C, subpart 2, [clause 44(6)](#LMS185696) for the purposes of that clause
 
 **award** is defined in [section 130(6)](#DLM355677) for the purposes of that section
 
@@ -135,9 +145,9 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 **basis of exemption**, in [section 208(1)(f)](#DLM359063), is the basis of exemption referred to in [section 32E(2)](#DLM1258114)
 
-**beneficiary** is defined in [section 82(9)](#DLM352455) for the purposes of that section
+**beneficiary** is defined in schedule 7, part C, subpart 2, [clause 41(9)](#LMS185669) for the purposes of that clause
 
-**beneficiary information** is defined in [section 82(9)](#DLM352455) for the purposes of that section
+**beneficiary information** is defined in schedule 7, part C, subpart 2, [clause 41(9)](#LMS185669) for the purposes of that clause
 
 **bill of exchange**, in [section 144](#DLM356913), means a bill of exchange within the meaning of the [Bills of Exchange Act 1908](../1908/15-bills-of-exchange-act-1908.md#DLM137810); and includes a promissory note within the meaning of that Act, other than a bank note
 
@@ -162,6 +172,11 @@ as the context requires
 
 **challenge notice** means a notice issued by the Commissioner in accordance with [section 89P](#DLM3997033)
 
+**chief executive** is defined in the following clauses for the purpose of that clause:
+
+- (a) schedule 7, part C, subpart 1, [clause 35(4)](#LMS185652):
+- (b) schedule 7, part C, subpart 2, [clause 43(8)](#LMS185685)
+
 **civil penalty** means—
 
 - (a) a late filing penalty; or
@@ -181,6 +196,8 @@ as the context requires
 
 **commercial production**, in [section 91(1)(d)](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**Commission** is defined in schedule 7, part C, subpart 1, [clause 35(4)](#LMS185652) for the purposes of that clause
+
 **Commissioner of Inland Revenue**, or **Commissioner**, means the Commissioner of Inland Revenue appointed or deemed to have been appointed under this Act; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Commissioner
 
 **Commissioner-set instalment date** is defined in [section 139C](#DLM356158) for the purposes of that section
@@ -193,6 +210,8 @@ as the context requires
 - (b) does not include a private binding ruling
 
 **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under [section 89M(8)](#DLM353308) or [section 89M(11)](#DLM353308)
+
+**company** is defined in schedule 7, part C, subpart 1, [clause 35(4)](#LMS185652) for the purposes of that clause
 
 **competent authority**—
 
@@ -209,11 +228,11 @@ as the context requires
 
 **co-operative company**, in [section 64](#DLM351818), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**Corporation** is defined in [section 82(9)](#DLM352455) for the purposes of that section
+**Corporation** is defined in schedule 7, part C, subpart 2, [clause 41(9)](#LMS185669) for the purposes of that clause
 
 **correct tax position** means the correct tax position established under 1 or more tax laws
 
-**credit report** is defined in [section 85N](#DLM7227350) for the purposes of [Part 4](#DLM352408)
+**credit report** is defined in schedule 7, part C, subpart 1, [clause 33(11)](#LMS185644) for the purposes of that clause
 
 **CRS applied standard** means the CRS standard as modified by [section 185O](#DLM7330404) for the determination of requirements under this Act
 
@@ -307,13 +326,21 @@ under a tax law
 
 before being liable to pay a penalty or (in the case of paragraph (a)) interest under [Part 7](#DLM354985)
 
-**duty of the Commissioner** is defined in [section 81(8)](#DLM352409) for the purposes of section 81
+**earnings as a self-employed person** is defined in schedule 7, part C, subpart 2, [clause 42(3)](#LMS185676) for the purposes of that clause
 
-**earnings related compensation** is defined in [section 82(9)](#DLM352455) for the purposes of that section
+**earnings as a shareholder-employee** is defined in schedule 7, part C, subpart 2, [clause 42(3)](#LMS185676) for the purposes of that clause
 
-**employee** is defined in [section 46(7)](#DLM351398) for the purposes of that section
+**earnings-related compensation** is defined in schedule 7, part C, subpart 2, [clause 41(9)](#LMS185669) for the purposes of that clause
 
-**employer**, in [section 47](#DLM351529), has the same meaning as in paragraphs (c) and (d) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+**employee**—
+
+- (a) is defined in [section 46(7)](#DLM351398) for the purposes of that section:
+- (b) is defined in [section 143E(5)](#DLM356905) for the purposes of that section
+
+**employer**—
+
+- (a) in [section 47](#DLM351529), has the same meaning as in paragraphs (c) and (d) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (b) is defined in schedule 7, part C, subpart 2, [clause 42(3)](#LMS185676) for the purposes of that clause
 
 **encumbrance**, in respect of an estate or interest in land, means any trust, contract, easement, condition, or contingency affecting the same, and any restriction, however imposed, on the owner's power of user, alienation, or disposition
 
@@ -337,6 +364,10 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **FATCA agreement** means the *Agreement between the Government of New Zealand and the Government of the United States of America to Improve International Tax Compliance and to Implement FATCA*, commonly known as the intergovernmental agreement, which was brought into force for New Zealand by the [Double Tax Agreements (United States of America—FATCA) Order 2014](../../../secondary-legislation/pco-drafted/2014/209-double-tax-agreements-united-states-of-americafatca-order-2014.md#DLM6161652) (LI 2014/209), as amended from time to time
 
+**fines defaulter** is defined in schedule 7, part C, subpart 2, [clause 43(8)](#LMS185685) for the purposes of that clause
+
+**fines defaulter information** is defined in schedule 7, part C, subpart 2, [clause 43(8)](#LMS185685) for the purposes of that clause
+
 **first payment period**, in [section 47](#DLM351529) and [173](#DLM357920), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **FMA** means the Financial Markets Authority established under [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3231062) of the Financial Markets Authority Act 2011
@@ -348,7 +379,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **full and complete inspection**—
 
 - (a) includes use as evidence in court proceedings:
-- (b) does not include removal to make copies under [section 16B](#DLM350193)
+- (b) does not include removal to make copies under [sections 17C](#LMS181067) and [17D](#LMS181072)
 
 **gift-exempt body**, in [sections 32](#DLM350796), [58](#DLM351594), and [89](#DLM353134), means—
 
@@ -387,15 +418,13 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **information**, for the purpose of [Part 11B](#DLM6191600), includes a self-certification
 
-**information holder** is defined in [section 20B(1)](#DLM350419) for the purposes of [sections 20B to 20F](#DLM350419)
+**information demand** means a notice under [section 17B](#LMS181063)
 
-**information requisition** is defined in [section 21(8)](#DLM350437) for the purposes of that section
+**information holder** is defined in [section 20B(1)](#DLM350419) for the purposes of [sections 20B to 20F](#DLM350419)
 
 **initial late payment penalty** means a late payment penalty imposed under [section 139B(2)(a)](#DLM356138)
 
 **Inland Revenue Acts** means the Acts specified in [Schedule 1](#DLM359333) of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
-
-**Inland Revenue officer** is defined in [section 81(8)](#DLM352409) for the purposes of section 81
 
 **instalment date**, in [sections 120KB to 120KE](#DLM355312), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -409,7 +438,13 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **interest period** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
 
-**issuing officer** is defined in [sections 16(7)](#DLM350182) and [16C(8)](#DLM350195) for the purposes of those sections
+**issuing officer** is defined in [section 17D(6)](#LMS181072) for the purposes of that section
+
+**large multinational group**, for an income year or a period set by the Commissioner under [section 78G](#LMS57673), means a consolidated accounting group that, in the income year or period,—
+
+- (a) has a member resident in New Zealand or income with a source in New Zealand; and
+- (b) has a member resident in a country or territory other than New Zealand; and
+- (c) in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.53 of the OECD transfer pricing guidelines
 
 **late filing penalty** means a civil penalty imposed under [section 139A](#DLM356114) or [139AAA](#DLM1263084) for not providing on time a tax return described in section 139A(1) or 139AAA(1), as applicable
 
@@ -426,7 +461,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
   - (vii) interest on unpaid gaming machine duty under [section 12F](../1971/34-gaming-duties-act-1971.md#DLM399064) of the Gaming Duties Act 1971 for dutiable games played by means of gaming machines:
   - (viii) interest on unpaid casino duty under [section 12Q](../1971/34-gaming-duties-act-1971.md#DLM399251) of the Gaming Duties Act 1971 for casino wins
 
-**legal personal representative** is defined in [section 81](#DLM352409) for the purposes of that section
+**legal personal representative** is defined in schedule 7, part B, [clause 15(2)](#LMS185621) for the purposes of that clause
 
 **legal practitioner** is defined in [section 20](#DLM350415) for the purposes of that section
 
@@ -443,12 +478,22 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **Minister** means the Minister of Finance
 
+**Ministry** is defined in schedule 7, part C, subpart 2, [clause 44(6)](#LMS185696) for the purposes of that clause
+
 **natural person**—
 
 - (a) does not include a natural person who is acting in the capacity of trustee:
 - (b) for the purposes of [sections 177](#DLM358340) and [177A](#DLM358350), includes a natural person who is acting in the capacity of trustee
 
 **new provisional taxpayer** means a person who has an initial provisional tax liability as described in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**nominated person** means a person who—
+
+- (a) is nominated under [section 124F](#LMS184699) by another person to act on their behalf in relation to—
+  - (i) their tax affairs:
+  - (ii) their social policy entitlements and obligations; and
+- (b) is treated by the Commissioner as a nominated person; and
+- (c) does not later have their status as a nominated person disallowed by the Commissioner
 
 **non-exempt person** is defined in [section 53(1)](#DLM351576) for the purposes of that section and [section 27](#DLM350763)
 
@@ -480,7 +525,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **officer of the department** includes any person employed in the service of the department and any person employed in the service of the Government of any overseas country or territory who is for the time being attached or seconded to the department
 
-**offshore payment** is defined in [section 21(8)](#DLM350437) for the purposes of that section
+**offshore payment** is defined in [section 17F(7)](#LMS181087) for the purposes of that section
 
 **offshore person** means,—
 
@@ -496,6 +541,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (b) if the Commissioner sets a new due date for performing the tax obligation, on or before the new due date
 
 **outstanding tax**, in [sections 139BA](#DLM356156), [176](#DLM358332), [177](#DLM358340), [177A](#DLM358350), [177B](#DLM358355) and [177C](#DLM358357), means tax that is payable before or after a due date
+
+**parental leave** is defined in schedule 7, part C, subpart 2, [clause 46(2)](#LMS185712) for the purposes of that clause
 
 **passive income**, in the application of the CRS applied standard to a person or entity for a period, means an amount that is not income from a transaction entered into in the ordinary course of the business of a dealer in financial assets and that is—
 
@@ -523,11 +570,9 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 
 **permit area**, in [section 91(1)(d)](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**person incorrectly assumed to be a provisional taxpayer** is defined in [section 120K](#DLM355166) for the purposes of that section
+**permitted disclosure** is defined in [section 16C(5)](#DLM350195) for the purposes of [subpart 3A](#LMS179474) and [schedule 7](#LMS185719)
 
-**person to whom this section applies** is defined in [section 86(5)](#DLM352899) for the purposes of that section
-
-**person with access to restricted information** is defined in [section 87(5)](#DLM353116) for the purposes of that section
+**personal information** is defined in schedule 7, part C, subpart 2, [clause 45(7)](#LMS185703) for the purposes of that clause
 
 **petroleum mining operations**, in [section 91](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -546,7 +591,9 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 - (b) the payment is the largest payment derived by the employee in the pay period, if the employee derives payments in the period from 2 or more employers:
 - (c) the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
-**private dwelling** is defined in [section 16(7)](#DLM350182) for the purposes of that section
+**private domestic worker** is defined in schedule 7, part C, subpart 2, [clause 42(3)](#LMS185676) for the purposes of that clause
+
+**private dwelling** is defined in [section 17(5)](#DLM350197) for the purposes of that section and [section 17D](#LMS181072)
 
 **proceedings** means proceedings commenced before a hearing authority under [Part 8](#DLM355624) or [Part 8A](#DLM355922); and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
@@ -555,6 +602,8 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 **promoter** is defined in [section 141EC](#DLM356481)
 
 **property**, in [section 90](#DLM353323), has the same meaning as in paragraph (b) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**property or documents** is defined in [section 17(5)](#DLM350197) for the purposes of that section and [sections 16](#DLM350182) and [16B](#DLM350193)
 
 **proposed adjustment** means—
 
@@ -570,6 +619,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (c) what is the value of a thing:
 - (d) what is commercially acceptable practice, for the purposes of any provision of that Act that expressly refers to commercially acceptable practice
 
+**provider of digital services** means a person who provides digital services to enable another person who is a user of the services to communicate information to, and receive information from, the Commissioner
+
 **provisional tax associate** is defined in [section 120KBB(4)](#DLM7227374) for the purposes of [Part 7](#DLM354985)
 
 **provisional tax interest avoidance arrangement** is defined in [section 120KBB(4)](#DLM7227374) for the purposes of [Part 7](#DLM354985)
@@ -579,6 +630,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 **provisional tax payable** is defined in [section 139C](#DLM356158)
 
 **provisional taxpayer** means a person who is liable to pay provisional tax under [section RC 3](../2007/97-income-tax-act-2007.md#DLM1519805) of the Income Tax Act 2007
+
+**public services** is defined in [section 18E(5)](#LMS181144) for the purposes of that section and [sections 16B](#DLM350193) and [18F](#LMS181148)
 
 **ratio instalment date** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -607,7 +660,13 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **relinquishment**, in [section 91](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**reportable unpaid tax** is defined in [section 85N](#DLM7227350) for the purposes of [Part 4](#DLM352408)
+**reportable unpaid tax** is defined in schedule 7, part C, subpart 1, [clause 33(12)](#LMS185644) for the purposes of that clause
+
+**representative** means a person who—
+
+- (a) is eligible under [section 124D(2)](#LMS184697) to act as a representative; and
+- (b) is approved by the Commissioner as a representative; and
+- (c) does not later have their approval of representative status disallowed by the Commissioner
 
 **request**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
 
@@ -623,12 +682,20 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **response period** is defined in [section 89AB](#DLM2467684)
 
+**responsible department** is defined in schedule 7, part C, subpart 2, [clause 46(2)](#LMS185712) for the purposes of that clause
+
 **restricted information**, in [sections 87](#DLM353116) and [205](#DLM359057), means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
 
 **return period** means—
 
 - (a) the period covered by a tax return, or which would be covered by a tax return if one were provided:
 - (b) for a tax return that relates to a transaction, the time within which the transaction must be returned
+
+**revenue information** is defined in [section 16C(2)](#DLM350195) for the purposes of Part 3, [subpart 3A](#LMS179474) and [schedule 7](#LMS185719)
+
+**revenue law** is defined in [section 16C(1)](#DLM350195) for the purposes of Part 3, [subpart 3A](#LMS179474) and [schedule 7](#LMS185719)
+
+**revenue officer** is defined in [section 16C(4)](#DLM350195) for the purposes of Part 3, [subpart 3A](#LMS179474)
 
 **RWT exemption certificate** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -646,7 +713,17 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **security**, for the purposes of [section 7A](#DLM350142), means a security given to the Commissioner to secure the performance of a tax obligation, and includes a mortgage or charge or other encumbrance over, or pledge of, an asset or right, and a guarantee or indemnity
 
+**self-employed person** is defined in schedule 7, part C, subpart 2, [clause 42(3)](#LMS185676) for the purposes of that clause
+
+**sensitive revenue information** is defined in [section 16C(3)](#DLM350195) for the purposes of [Part 3](#DLM350180), [subpart 3A](#LMS179474) and [schedule 7](#LMS185719)
+
+**serious threat** is defined in [section 18J(2)](#LMS181163) for the purposes of that section
+
+**sex offence** is defined in schedule 7, part C, subpart 2, [clause 44(6)](#LMS185696) for the purposes of that clause
+
 **shortfall penalty** means a penalty imposed under any of [sections 141AA to 141K](#DLM356425) for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections
+
+**social security agreement** is defined in schedule 7, part C, subpart 2, [clause 45(7)](#LMS185703) for the purposes of that clause
 
 **special tax code certificate** means a special tax code certificate under [section 24F(1B)(b)](#DLM1253917)
 
@@ -736,10 +813,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **tax agent** means a person who—
 
-- (a) is eligible under [section 34B(2)](#DLM1189134) to be a tax agent; and
-- (b) is listed by the Commissioner as a tax agent—
-  - (i) before the date on which the [Taxation (Business Taxation and Remedial Matters) Act 2007](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171700) receives the Royal assent:
-  - (ii) on or after the date on which that Act receives the Royal assent, after the person applies under [section 34B](#DLM1189134) to be listed by the Commissioner; and
+- (a) is eligible under [section 124C(3)](#LMS184696) to be a tax agent; and
+- (b) is listed by the Commissioner as a tax agent; and
 - (c) is not later removed by the Commissioner from the list of tax agents
 
 **tax code certificate** means a tax code certificate under [section 24I(2)](#DLM1252635)
@@ -839,6 +914,27 @@ whether as principal, or as an agent or employee or officer of another person, o
 
 under the tax law
 
+**victim** is defined in schedule 7, part C, subpart 2, [clause 44(6)](#LMS185696) for the purposes of that clause
+
+**workplace legislation** means—
+
+- (a) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857):
+- (b) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
+- (c) [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
+- (d) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411):
+- (e) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+- (f) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md):
+- (g) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
+- (h) [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
+- (i) [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md):
+- (j) [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
+- (k) [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
+- (l) [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765):
+- (m) [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807):
+- (n) [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001):
+- (o) an Act under or in relation to which a labour inspector or an employee of WorkSafe New Zealand or designated agency exercise their functions:
+- (p) any regulations made under the Acts listed in paragraphs (a) to (o).
+
 (2) Unless the context otherwise requires, and having regard to the context where there is more than 1 definition of the same term, other terms used in this Act have the same meanings as they have in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 (3) *\[Repealed\]*
@@ -852,32 +948,34 @@ under the tax law
 - Section 3(1) **acceptable interpretation**: repealed, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **acceptable tax position**: inserted, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **accepted software package**: inserted, on 2 June 2016, by [section 76(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **accident compensation legislation**: inserted, on 18 March 2019, by [section 5(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **accounting period**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **activities as an airport operator**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **activities undertaken as an airport operator**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **activities undertaken as an airport operator**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **additional tax**: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by[section 3(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **agency**: inserted, on 18 March 2019, by [section 5(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **applicant**: inserted, on 18 March 2019, by [section 5(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **applicant information**: inserted, on 18 March 2019, by [section 5(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **apply**: inserted, on 2 June 2016, by [section 76(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **approved advisor group**: inserted, on 21 June 2005, by [section 120(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 3(1) **approved credit reporting agency**: inserted, on 1 April 2017, by [section 101(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **approved credit reporting agency**: replaced, on 18 March 2019, by [section 5(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **approved organisation**: inserted, on 1 October 2006, by [section 210(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **arrangement**: replaced, on 26 March 2003, by [section 82(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **ask**: inserted, on 2 June 2016, by [section 76(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **assessment**: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 82(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **assessment** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **assessment** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **authorised officer** paragraph (b): repealed, on 31 August 2017, by [section 299(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) **authorised officer** paragraph (c): repealed, on 31 August 2017, by [section 299(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) **authorised officer** paragraph (d): repealed, on 31 August 2017, by [section 299(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) **authorised officer** paragraph (e): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
-- Section 3(1) **authorised officer** paragraph (f): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 3(1) **authorised officer**: replaced, on 18 March 2019, by [section 5(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **authorised officer of the Ministry**: inserted, on 18 March 2019, by [section 5(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **authorised officer of the Police**: inserted, on 18 March 2019, by [section 5(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **authorised savings institution**: repealed, on 2 June 2016, by [section 76(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **bank account**: inserted, on 1 October 2015, by [section 4(2)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **base amount**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **base amount**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **basis of exemption**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **beneficiary**: replaced, on 31 August 2017, by [section 299(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) **beneficiary information**: replaced, on 31 August 2017, by [section 299(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **beneficiary**: replaced, on 18 March 2019, by [section 5(8)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **beneficiary information**: replaced, on 18 March 2019, by [section 5(9)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **benefit**: repealed, on 31 August 2017, by [section 299(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **benefit**: amended, on 31 August 2017, by [section 299(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **bill of exchange**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(4)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -893,6 +991,7 @@ under the tax law
 - Section 3(1) **challenge** paragraph (ab): inserted, on 29 August 2011, by [section 142(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **challenge notice**: inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 142(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **Charities Commission**: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 3(1) **chief executive**: inserted, on 18 March 2019, by [section 5(11)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **civil penalty**: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **civil penalty** paragraph (c): amended, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **civil penalty** paragraph (cb): inserted, on 26 March 2003, by [section 82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -903,12 +1002,13 @@ under the tax law
 - Section 3(1) **combined tax and earner premium deduction** or **combined tax and earner levy deduction**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **combined tax and earner-related payment**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **commercial production**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **Commission**: inserted, on 18 March 2019, by [section 5(12)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **Commissioner-set instalment date**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(7)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **Commissioner's official opinion**: inserted, on 7 September 2010, by [section 126(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **Commissioner’s official opinion** paragraph (a)(i): amended, on 2 June 2016, by [section 76(5)(a)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **Commissioner’s official opinion** paragraph (a)(ii): amended, on 2 June 2016, by [section 76(5)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **Commissioner's statement of position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(7)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **company**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **company**: inserted, on 18 March 2019, by [section 5(13)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **competent authority**: replaced, on 1 July 2014, by [section 151(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **competent objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(9)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **consideration**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -918,11 +1018,12 @@ under the tax law
 - Section 3(1) **contract payment**: inserted, on 21 December 2004, by [section 88(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) **contract payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **co-operative company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **Corporation**: replaced, on 18 March 2019, by [section 5(14)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **correct tax position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **CRS applied standard**: inserted, on 1 July 2017, by [section 9(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **CRS publication**: inserted, on 1 July 2017, by [section 9(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **CRS standard**: inserted, on 1 July 2017, by [section 9(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) **credit report**: inserted, on 1 April 2017, by [section 101(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **credit report**: replaced, on 18 March 2019, by [section 5(15)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **date interest starts**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **day of determination of final liability**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(11)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **day of determination of final liability** paragraph (a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -958,10 +1059,12 @@ under the tax law
 - Section 3(1) **dividend treated as interest**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **document**: inserted, on 29 August 2011, by [section 142(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) **due date**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(18)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **duty of the Commissioner**: inserted, on 29 August 2011, by [section 142(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 3(1) **employer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **employer**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) **employer**: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by [section 34(1)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68328) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
+- Section 3(1) **duty of the Commissioner**: repealed, on 18 March 2019, by [section 5(16)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **earnings as a self-employed person**: inserted, on 18 March 2019, by [section 5(17)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **earnings as a shareholder-employee**: inserted, on 18 March 2019, by [section 5(17)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **earnings-related compensation**: replaced, on 18 March 2019, by [section 5(18)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **employee**: replaced, on 18 March 2019, by [section 5(19)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **employer**: replaced, on 18 March 2019, by [section 5(20)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **encumbrance**: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **entitlement card**: repealed, on 31 August 2017, by [section 299(12)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **exceptional circumstance**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(20)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -978,6 +1081,8 @@ under the tax law
 - Section 3(1) **family tax credit**: repealed, on 24 May 1999 (applying on and after 1 October 1999), by [section 15](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30017) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 3(1) **family trust**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **FATCA agreement**: inserted, on 1 July 2017, by [section 9(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **fines defaulter**: inserted, on 18 March 2019, by [section 5(22)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **fines defaulter information**: inserted, on 18 March 2019, by [section 5(22)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **first instalment date**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(22)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **first PAYE period**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **first payment period**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -989,6 +1094,7 @@ under the tax law
 - Section 3(1) **fringe benefit**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **fringe benefit tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(23)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **full and complete inspection**: inserted, on 18 December 2006, by [section 169(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1) **full and complete inspection** paragraph (b): amended, on 18 March 2019, by [section 5(23)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **gift-exempt body** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **gift-exempt body** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **gift-exempt body** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1001,6 +1107,8 @@ under the tax law
 - Section 3(1) **GST ratio**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **hearing authority**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(24)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **holder**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **information demand**: inserted, on 18 March 2019, by [section 5(28)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **information requisition**: repealed, on 18 March 2019, by [section 5(29)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **implementation date**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **income statement**: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(f)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **income statement**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1015,7 +1123,7 @@ under the tax law
 - Section 3(1) **information holder**: inserted, on 21 June 2005, by [section 120(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **initial late payment penalty**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(28)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **initial late payment penalty**: amended, on 19 December 2007, by [section 188(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 3(1) **Inland Revenue officer**: inserted, on 29 August 2011, by [section 142(9)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) **Inland Revenue officer**: repealed, on 18 March 2019, by [section 5(30)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **instalment date**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **instalment date**: amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **instalment portion**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(30)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1028,8 +1136,9 @@ under the tax law
 - Section 3(1) **interest period**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(32)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **IR5 taxpayer**: repealed, on 24 February 2016, by [section 245(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) **issuer**: repealed, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(i)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) **issuing officer**: inserted, on 1 September 2013, by [section 302(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 3(1) **issuing officer**: replaced, on 18 March 2019, by [section 5(31)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **judicial officer**: repealed, on 1 September 2013, by [section 302(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 3(1) **large multinational group**: inserted, on 18 March 2019, by [section 5(32)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **late filing penalty**: replaced (with effect on 1 April 2008), on 6 October 2009, by [section 596(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) **late payment penalty**: replaced, on 20 May 1999 (applying on and after 1 April 1997), by [section 62(1)(d)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **late payment penalty** paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by [section 44(4)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86442) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
@@ -1038,14 +1147,17 @@ under the tax law
 - Section 3(1) **late payment penalty** paragraph (b)(iii): repealed, on 24 February 2016, by [section 245(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) **late payment penalty** paragraph (b)(iv): repealed, on 21 December 2010, by [section 143(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123562) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) **late payment penalty** paragraph (b)(viii): amended, on 21 December 2004, by[section 88(6)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) **legal personal representative**: replaced, on 18 March 2019, by [section 5(33)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **life insurer**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **maintain**: inserted, on 1 July 2017, by [section 9(6)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **Maori**: repealed, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 82(8)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **Maori authority distribution penalty tax**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **Ministry**: inserted, on 18 March 2019, by [section 5(34)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **natural person**: inserted, on 29 March 2018, by [section 261(11)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **new provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **new return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **New Zealand tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by[section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 3(1) **nominated person**: inserted, on 18 March 2019, by [section 5(35)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **non-qualifying objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(35)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **non-qualifying objection** paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **non-resident seasonal worker**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 151(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -1055,12 +1167,14 @@ under the tax law
 - Section 3(1) **notice of proposed adjustment** paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **notify**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **officer**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(37)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **offshore payment**: amended, on 18 March 2019, by [section 5(37)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **offshore person**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **on time**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(38)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **original return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **other income**: repealed, on 20 August 1997 (applying to tax on taxable income for 1998–99 and subsequent income years), by [section 12](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410786) of the Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
 - Section 3(1) **outstanding tax**: inserted, on 17 October 2002 (applying on and after 1 December 2002), by [section 73(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **paid**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(39)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **parental leave**: inserted, on 18 March 2019, by [section 5(39)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **passive income**: inserted, on 1 July 2017, by [section 9(7)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **PAYE period**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1071,9 +1185,13 @@ under the tax law
 - Section 3(1) **period of deferral** paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by[section 189(5)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **period of deferral** paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(5)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **permit area**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **permitted disclosure**: inserted, on 18 March 2019, by [section 5(40)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **person**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(44)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **person incorrectly assumed to be a provisional taxpayer**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(45)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **person incorrectly assumed to be a provisional taxpayer**: repealed, on 18 March 2019, by [section 5(41)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **person incorrectly assumed to be a taxpayer**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(45)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **person to whom this section applies**: repealed, on 18 March 2019, by [section 5(41)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **person with access to restricted information**: repealed, on 18 March 2019, by [section 5(41)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **personal information**: inserted, on 18 March 2019, by [section 5(42)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **petroleum mining operations**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **petroleum permit**: replaced (with effect on 1 April 2005), on 2 November 2012, by [section 170(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3(1) **petroleum permit**: amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 170(3)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -1083,18 +1201,23 @@ under the tax law
 - Section 3(1) **policyholder net loss**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **prescribed**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **primary employment earnings**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **private domestic worker**: inserted, on 18 March 2019, by [section 5(44)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **private dwelling**: replaced, on 18 March 2019, by [section 5(45)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **proceedings**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(46)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **professional trustee**: inserted, on 16 November 2015, by [section 20](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626808) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section 3(1) **promoter**: inserted, on 7 September 2010, by [section 126(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **property**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **property**: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(e)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **property or documents**: inserted, on 18 March 2019, by [section 5(46)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **proposed adjustment**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **proscribed question**: inserted, on 7 September 2010, by [section 126(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) **provider of digital services**: inserted, on 18 March 2019, by [section 5(48)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **provisional tax associate**: inserted, on 1 April 2017, by [section 101(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **provisional tax interest avoidance arrangement**: inserted, on 1 April 2017, by [section 101(6)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **provisional tax paid**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional tax payable**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **public services**: inserted, on 18 March 2019, by [section 5(49)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **qualifying person**: repealed, on 31 August 2017, by [section 299(13)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **qualifying resident foreign trustee**: repealed, on 21 February 2017, by [section 9(8)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **qualifying tax in dispute**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(48)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1110,7 +1233,8 @@ under the tax law
 - Section 3(1) **relative**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(5)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **relief company**: inserted, on 30 June 2014, by [section 151(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **relinquishment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) **reportable unpaid tax**: inserted, on 1 April 2017, by [section 101(7)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **reportable unpaid tax**: replaced, on 18 March 2019, by [section 5(52)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **representative**: inserted, on 18 March 2019, by [section 5(53)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **request**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **resident foreign trustee**: inserted, on 1 October 2006, by [section 210(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **resident foreign trustee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1119,10 +1243,12 @@ under the tax law
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **response period**: replaced (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 6 October 2009, by [section 596(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 3(1) **responsible department**: repealed, on 31 August 2017, by [section 299(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 3(1) **responsible department**: amended, on 31 August 2017, by [section 299(14)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 3(1) **responsible department**: inserted, on 18 March 2019, by [section 5(55)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **return period**: replaced, on 20 May 1999 (applying on and after 1 April 1999), by [section 62(1)(f)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) **revenue information**: inserted, on 18 March 2019, by [section 5(56)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **revenue law**: inserted, on 18 March 2019, by [section 5(56)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **revenue officer**: inserted, on 18 March 2019, by [section 5(56)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **RWT exemption certificate**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **RWT rate**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 126(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **second instalment date**: repealed, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(14)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1130,11 +1256,16 @@ under the tax law
 - Section 3(1) **second payment period**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **secondary employment earnings**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **security**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by [section 3(55)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **self-employed person**: inserted, on 18 March 2019, by [section 5(57)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **sensitive revenue information**: inserted, on 18 March 2019, by [section 5(58)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **serious threat**: inserted, on 18 March 2019, by [section 5(58)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **sex offence**: inserted, on 18 March 2019, by [section 5(58)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **separated person**: repealed, on 17 October 2002 (applying on 1 December 2002), by [section 73(6)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **settlement**: repealed, on 21 February 2017, by [section 9(9)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **settlor**: repealed, on 21 February 2017, by [section 9(10)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **shortfall penalty**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(56)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **shortfall penalty**: amended (with effect on 1 April 2005), on 21 June 2005, by [section 120(4)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) **social security agreement**: inserted, on 18 March 2019, by [section 5(60)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **special account**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **special tax code certificate**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **special tax code certificate**: amended, on 2 June 2016, by [section 76(10)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -1183,6 +1314,8 @@ under the tax law
 - Section 3(1) **tax advice document**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax advisor**: inserted, on 21 June 2005, by [section 120(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax agent**: replaced, on 19 December 2007, by [section 188(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **tax agent** paragraph (a): amended, on 18 March 2019, by [section 5(63)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 3(1) **tax agent** paragraph (b): replaced, on 18 March 2019, by [section 5(63)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **tax code certificate**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax code notification**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax contextual information**: inserted, on 21 June 2005, by [section 120(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -1235,7 +1368,9 @@ under the tax law
 - Section 3(1) **unacceptable tax position**: inserted, 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(10)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **underestimation penalty**: repealed, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 68(6)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **unpaid tax**: inserted, on 26 July 1996 (applying on and from 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(65)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **victim**: inserted, on 18 March 2019, by [section 5(67)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **withdrawal tax**: repealed, on 2 June 2016, by [section 76(13)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **workplace legislation**: inserted, on 18 March 2019, by [section 5(68)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3): repealed (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(4): repealed (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1447,7 +1582,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 (2) However, the Commissioner may not delegate to a person outside the Public Service (as described in [section 41(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) any of the following functions or powers:
 
-- (a) the Commissioner’s functions or powers in relation to obtaining information from and about taxpayers ([sections 16 to 21](#DLM350182) of this Act); and
+- (a) the Commissioner’s functions or powers in relation to obtaining information from and about taxpayers ([sections 16 to 17L](#DLM350182) of this Act); and
 - (b) the Commissioner’s functions or powers in relation to imposing civil and criminal penalties on taxpayers in various circumstances ([Part 9](#DLM356110) of this Act, [subpart 3](../2011/62-student-loan-scheme-act-2011.md#DLM3180329) of Part 4 of the Student Loan Scheme Act 2011, and [Part 12](../1991/142-child-support-act-1991.md#DLM257074) of the Child Support Act 1991); and
 - (c) the Commissioner’s functions or powers in relation to deducting amounts from payments due ([section 157](#DLM356984) of this Act, [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011 but in respect only of the powers in section 157 of this Act, and [section 154](../1991/142-child-support-act-1991.md#DLM256562) of the Child Support Act 1991); and
 - (d) the Commissioner’s functions or powers in relation to tax recovery agreements negotiated between the government of a territory outside New Zealand and the Government of New Zealand ([Part 10A](#DLM357923) of this Act).
@@ -1457,6 +1592,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 18 July 2013, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 7(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -1594,6 +1730,22 @@ There shall continue to be a department of State, to be known as the Inland Reve
 - Section 13B: inserted, on 2 June 2016, by [section 78](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516116) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 13B(1): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 13B(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+
+</details>
+
+<a id="DLM350168"></a>
+
+#### 13C Annual report
+
+(1) The Commissioner shall, as soon as practicable after the close of each financial year, furnish to the Minister a report on the administration of the Inland Revenue Acts during the financial year.
+
+(2) Every such report shall be laid before Parliament as soon as practicable after it has been received by the Minister.
+
+1974 No 133 s 22
+
+<details><summary>Amendment history</summary>
+
+- Section 13C (former section 15): renumbered, on 18 March 2019, by [section 7](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55265) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -1787,16 +1939,6 @@ For the purposes of [section 14F(2) and (4)](#DLM6866174), a person’s contact 
 
 </details>
 
-<a id="DLM350168"></a>
-
-#### 15 Annual report
-
-(1) The Commissioner shall, as soon as practicable after the close of each financial year, furnish to the Minister a report on the administration of the Inland Revenue Acts during the financial year.
-
-(2) Every such report shall be laid before Parliament as soon as practicable after it has been received by the Minister.
-
-1974 No 133 s 22
-
 <a id="DLM350169"></a>
 
 ## Part 2A Taxpayer's tax obligations
@@ -1853,525 +1995,7 @@ A taxpayer must do the following:
 
 <details><summary>Amendment history</summary>
 
-- Part 2B: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-### PAYE intermediaries
-
-<details><summary>Amendment history</summary>
-
-- Heading: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM2459370"></a>
-
-#### 15C PAYE intermediaries and listed PAYE intermediaries
-
-(1) A person who meets the requirements of [section 15F](#DLM1253854) may apply under [section 15D](#DLM2459371) to the Commissioner for approval to become a PAYE intermediary.
-
-(2) A PAYE intermediary may apply under [section 15G](#DLM1247636) to the Commissioner to become a listed PAYE intermediary. To make an application, the PAYE intermediary must meet, on a continuing basis, the requirements for a PAYE intermediary.
-
-2004 No 35 [ss NBA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15C: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM2459371"></a>
-
-#### 15D Application for approval as PAYE intermediary
-
-(1) In order to become a PAYE intermediary, a person must—
-
-- (a) meet the requirements of [section 15F](#DLM1253854); and
-- (b) have established a trust account that meets the requirements of [section RP 6](../2007/97-income-tax-act-2007.md#DLM1520511) of the Income Tax Act 2007; and
-- (c) operate systems to protect the personal information and payment details that are obtained in the course of running the account.
-
-(2) The Commissioner may approve an application if the Commissioner is satisfied that the applicant—
-
-- (a) will comply with the PAYE rules and the ESCT rules if they assume an employer’s obligations under those rules; and
-- (b) has systems to allow them to make payments and provide information in the format required by the Commissioner.
-
-(3) The Commissioner may approve a person as a PAYE intermediary for a set period.
-
-2004 No 35 [s NBA 2(1)(a)–(c), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15D: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM2459372"></a>
-
-#### 15E Revocation of approval
-
-(1) The Commissioner may revoke an approval given under [section 15D](#DLM2459371) if the person—
-
-- (a) does not comply with the PAYE rules:
-- (b) does not comply with the ESCT rules when they have assumed an employer’s obligations under those rules:
-- (c) is no longer fit to be a PAYE intermediary because they do not meet the requirements of [section 15F](#DLM1253854):
-- (d) when they are not a natural person, has been put into liquidation or receivership:
-- (e) when they are a company, is no longer registered in New Zealand.
-
-(2) If the Commissioner revokes an approval under subsection (1), the Commissioner must notify the person, and any employer for whom the person is a PAYE intermediary, of the revocation and its effective date. The effective date must not be less than 14 days from the date of notification.
-
-(3) A decision by the Commissioner under this section is not open to challenge.
-
-2004 No 35 [s NBA 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15E: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 15E(2): amended (with effect on 1 April 2008), on 24 February 2016, by [section 246](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391973) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-
-</details>
-
-<a id="DLM1253854"></a>
-
-#### 15F Fitness of applicants
-
-(1) This section applies for the purposes of [section 15D](#DLM2459371) to the following:
-
-- (a) an applicant who is a natural person or a corporation sole:
-- (b) each member of an applicant that is an unincorporated body:
-- (c) an officer of an applicant that is a body corporate:
-- (d) a principal of an applicant.
-
-(2) The applicant, member, officer, or principal, as applicable,—
-
-- (a) must not be a discharged or undischarged bankrupt; and
-- (b) must not have been convicted of an offence involving fraud; and
-- (c) must be eligible to be a company director.
-
-2004 No 35 [s NBA 2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15F: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 15F(2)(a): amended (with effect on 1 April 2008), on 29 March 2018, by [section 264](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175653) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 15F(2)(b): amended (with effect on 1 April 2008), on 29 March 2018, by [section 264](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175653) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-
-</details>
-
-<a id="DLM1247636"></a>
-
-#### 15G Application for approval as listed PAYE intermediary
-
-(1) In order to become a listed PAYE intermediary, a PAYE intermediary must—
-
-- (a) meet the requirements of [section 15D](#DLM2459371); and
-- (b) have completed and filed the returns of income required from them; and
-- (c) have paid the required amounts of tax due from them.
-
-(2) A PAYE intermediary is a listed PAYE intermediary only for a period that is no more than the period for which they have been approved as a PAYE intermediary.
-
-(3) On approval of an application under this section and before acting as a listed PAYE intermediary for an employer, the listed PAYE intermediary must inform an employer who contracts their services as a listed PAYE intermediary that the Commissioner does not guarantee payment by the intermediary to an employee of the employer, or the performance of a service provided by them.
-
-(4) The Commissioner may approve a PAYE intermediary as a listed PAYE intermediary for a set period.
-
-2004 No 35 [s NBB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15G: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1253857"></a>
-
-#### 15H Grounds for revocation of listing
-
-The Commissioner may revoke the listing of a listed PAYE intermediary if—
-
-- (a) an approval of the person as a PAYE intermediary is revoked:
-- (b) the person no longer meets the requirements of [section 15F](#DLM1253854):
-- (c) the person does not provide a subsidy claim form by the date and in the format required by the Commissioner:
-- (d) the person does not comply with an obligation of a listed PAYE intermediary:
-- (e) the Commissioner considers revocation is necessary in order to protect the integrity of the tax system.
-
-2004 No 35 [s NBB 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15H: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1247634"></a>
-
-#### 15I Procedure for revocation of listing
-
-(1) The Commissioner must notify a listed PAYE intermediary of an intended revocation under [section 15H](#DLM1253857), and must provide reasons for the intended revocation.
-
-(2) If the listed PAYE intermediary who is notified by the Commissioner under subsection (1) does not resolve the matters set out in the notice to the satisfaction of the Commissioner within 30 days of the date on which they are notified, the Commissioner may give 14 days' notice of revocation.
-
-(3) At the end of the 14-day notice period under subsection (2), the listing of the listed PAYE intermediary is revoked.
-
-(4) A decision by the Commissioner under this section is not open to challenge under [Part 8A](#DLM355922).
-
-2004 No 35 [s NBB 4(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15I: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1247638"></a>
-
-#### 15J Employers’ arrangements with PAYE intermediaries
-
-(1) An employer who wishes to enter an arrangement with a PAYE intermediary must notify the Commissioner of the proposed arrangement, providing—
-
-- (a) the name of the PAYE intermediary:
-- (b) the period for which the PAYE intermediary is to act for the employer:
-- (c) the bank account number of the PAYE intermediary into which the employer will deposit amounts:
-- (d) whether the proposed arrangement requires the PAYE intermediary to collect amounts under the ESCT rules.
-
-(2) On approval of the arrangement, the Commissioner must notify the employer, and the approval applies to pay periods that begin on or after 14 days after the date on which the notice is given.
-
-(3) An employer or a PAYE intermediary may end the arrangement by notifying the other party and the Commissioner. The notice must state the date that is after the notification for the end of the arrangement.
-
-(4) An employer or a listed PAYE intermediary may end an arrangement by notifying the other party and the Commissioner. The notice must state the date on which the arrangement is to end that must begin on or after 14 days after the date on which the notice is given.
-
-2004 No 35 [ss NBA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBA 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15J: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1247653"></a>
-
-#### 15K Privacy requirements
-
-The PAYE intermediary must operate and maintain systems to protect the personal information and payment details that they acquire in running the systems.
-
-2004 No 35 [s NBA 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15K: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1253862"></a>
-
-#### 15L Amended monthly schedules
-
-The PAYE intermediary may make an amended monthly schedule relating to the employee and a pay period, and is then responsible for the accuracy of the amendments.
-
-2004 No 35 [s NBA 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15L: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1253864"></a>
-
-#### 15M Subsidy claim forms
-
-(1) A listed PAYE intermediary must file a subsidy claim form within 1 month of the date of filing an employer monthly schedule to which the form relates.
-
-(2) The Commissioner may amend the details in a subsidy claim form to correct an error. The amendment must be made within 2 years of receiving the form.
-
-(3) For the purposes of subsection (2), the Commissioner must give the listed PAYE intermediary 14 days' notice of a proposed amendment.
-
-(4) For the purposes of [section 22](#DLM350462), a listed PAYE intermediary must keep the necessary records to verify the information in a subsidy claim form.
-
-2004 No 35 [ss NBB 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 5(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15M: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-### RWT proxies
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1253866"></a>
-
-#### 15N RWT proxies
-
-(1) If the requirements in subsection (2) are met, a person may choose to become an RWT proxy for a person who pays resident passive income that consists of a dividend by notifying the Commissioner.
-
-(2) The requirements are that—
-
-- (a) the person paying the resident passive income is a non-resident unit trust; and
-- (b) the person receiving the resident passive income is a natural person or a trustee of a qualifying trust who has asked the person referred to in subsection (1) to act as an RWT proxy in relation to the payment; and
-- (c) the person has agreed to act as the RWT proxy; and
-- (d) the payment of resident passive income is made while the notice is effective.
-
-(3) For the purposes of subsection (1), the notification to the Commissioner must contain the person’s election, their name, postal address, and the date from which the election applies.
-
-(4) The RWT proxy may cancel their election by notifying the Commissioner. The election stops applying from the later of—
-
-- (a) the date set out in the notice of cancellation:
-- (b) the date on which the Commissioner receives a notice of cancellation.
-
-2004 No 35 [s NF 2AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15N: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-### Tax pooling intermediaries
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1253868"></a>
-
-#### 15O Establishing tax pooling accounts
-
-A person who meets the requirements of [section 15R](#DLM1253876) may apply under [section 15Q](#DLM1253874) to the Commissioner to establish a tax pooling account.
-
-2004 No 35 [s MBA 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15O: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1253870"></a>
-
-#### 15P Role of Commissioner
-
-(1) The Commissioner is not required to oversee or audit the operation of a tax pooling account.
-
-(2) The Commissioner is not liable for any loss related to the operation of a tax pooling account through—
-
-- (a) the failure of a tax pooling intermediary to deposit in a tax pooling account an amount paid to them by a taxpayer:
-- (b) the unauthorised withdrawal by a tax pooling intermediary from a tax pooling account:
-- (c) the failure of a tax pooling intermediary to apply for a transfer of funds from a tax pooling account to a taxpayer’s tax account with the Commissioner.
-
-2004 No 35 [s MBA 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15P: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 15P(2)(c): amended, on 2 June 2016, by [section 80](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516126) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-
-</details>
-
-<a id="DLM1253874"></a>
-
-#### 15Q Applications to establish tax pooling accounts
-
-(1) In order to establish and maintain a tax pooling account, an intermediary must—
-
-- (a) hold the account in their name; and
-- (b) operate systems to protect the personal information and payment details that are obtained in the course of running the tax pooling account; and
-- (c) record the balance in the tax pooling account contributed by each taxpayer.
-
-(2) A tax pooling account continues until it is wound up under [section 15T](#DLM1247665).
-
-2004 No 35 [s MBA 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15Q: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1253876"></a>
-
-#### 15R Fitness of applicants
-
-(1) This section applies for the purposes of [section 15Q](#DLM1253874) to—
-
-- (a) an applicant who is a natural person; and
-- (b) an officer of an applicant who is not a natural person; and
-- (c) a principal of an applicant.
-
-(2) The applicant—
-
-- (a) must not be a discharged or undischarged bankrupt; or
-- (b) must not have been convicted of an offence involving dishonesty; or
-- (c) must be eligible to be a company director.
-
-2004 No 35 [s MBA 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15R: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1247667"></a>
-
-#### 15S Requirements for applications to establish tax pooling accounts
-
-(1) An application to establish a tax pooling account must contain—
-
-- (a) the applicant’s full name, address, and tax file number; and
-- (b) a statement that the applicant—
-  - (i) will operate systems that allow them to meet the requirements set out in [section 15Q(1)](#DLM1253874); and
-  - (ii) will maintain and operate the systems to meet those requirements; and
-- (c) confirmation that the applicant will establish a trust account into which they agree to pay amounts received in their role as intermediary; and
-- (d) an undertaking that, before acting as intermediary for a taxpayer, the applicant will inform the taxpayer of the following matters:
-  - (i) the operation of the tax pooling account is not subject to the Commissioner’s oversight or audit:
-  - (ii) the Commissioner has no liability for any loss related to the tax pooling account:
-  - (iii) the applicant is fit to operate the tax pooling account as required by [section 15R](#DLM1253876):
-  - (iv) the applicant has met the requirements set out in paragraphs (a) to (c).
-
-(2) The Commissioner may approve an application to establish a tax pooling account if the Commissioner is satisfied that the applicant—
-
-- (a) is able to operate the account correctly; and
-- (b) has systems to allow them to make payments and provide information in the format required by the Commissioner.
-
-2004 No 35 [s MBA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15S: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-<a id="DLM1247665"></a>
-
-#### 15T Winding up tax pooling accounts
-
-(1) An intermediary may wind up their tax pooling account at any time.
-
-(2) The Commissioner may require an intermediary to wind up their tax pooling account if—
-
-- (a) the intermediary’s actions are preventing a taxpayer from effectively managing their liability to pay provisional tax and use of money interest; or
-- (b) the intermediary is or has breached their obligations under this Part; or
-- (c) the tax pooling account is in deficit; or
-- (d) fewer than 100 taxpayers are, or are likely to be, making deposits in the tax pooling account; or
-- (e) the intermediary does not meet the requirements of [section 15Q](#DLM1253874); or
-- (f) when they are not a natural person, the intermediary has been put into liquidation or receivership.
-
-(3) For the purposes of subsection (2),—
-
-- (a) the Commissioner may require the winding up immediately or may set another date for the winding up:
-- (b) the Commissioner must give 30 days’ notice to the intermediary of any intended action using subsection (2)(d).
-
-(4) On the winding up of a tax pooling account, the Commissioner may refund the balance of the account to the former holder of the account, or may apply to a court for directions for the disposal of the balance of the account.
-
-2004 No 35 [s MBA 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
-<details><summary>Amendment history</summary>
-
-- Section 15T: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-</details>
-
-### AIM method
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-
-</details>
-
-<a id="LMS38106"></a>
-
-#### 15U Approval of approved AIM providers
-
-The Commissioner may approve a person as an approved AIM provider in relation to 1 or more of the person’s AIM-capable accounting systems (the **products**), if approving the person would not negatively affect the integrity of the tax system and the person makes a statutory declaration of the following matters and gives it to the Commissioner, namely a declaration:
-
-- (a) specifying the name of the products; and
-- (b) declaring that the person’s policy is to update the product regularly, to reflect changes in tax law or Commissioner’s requirements (for example: the software is updated to reflect a change in a determination by the Commissioner under [section 91AAX](#LMS38235)); and
-- (c) declaring any other matters required by the Commissioner to be declared for the purposes of assuring the Commissioner that the person’s product accurately calculates and communicates, in accordance with the Commissioner’s requirements, tax liabilities that are reasonably accurate assessments of tax liabilities for the relevant accounting income and expenditure.
-
-<details><summary>Amendment history</summary>
-
-- Section 15U: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-
-</details>
-
-<a id="LMS38107"></a>
-
-#### 15V Revocation of approval of AIM providers: Commissioner
-
-(1) The Commissioner’s approval of a person as an approved AIM provider under [section 15U](#LMS38106) is revoked if—
-
-- (a) anything in their statutory declaration under [section 15U](#LMS38106) is not true, or does not continue to be true after it is made; or
-- (b) revoking the approval positively affects the integrity of the tax system.
-
-(2) A revocation under subsection (1) does not take effect until the tax year after the tax year in which the Commissioner has notified the approved AIM provider of the revocation.
-
-(3) The Commissioner must consult the approved AIM provider before the approval is revoked.
-
-(4) The Commissioner may reverse a revocation before it takes effect, if the circumstances that gave rise to the revocation have been remedied by the approved AIM provider and there are no other circumstances requiring revocation under subsection (1).
-
-<details><summary>Amendment history</summary>
-
-- Section 15V: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-
-</details>
-
-<a id="LMS38108"></a>
-
-#### 15W Revocation of approval of AIM providers: provider
-
-(1) The Commissioner’s approval of a person as an approved AIM provider under [section 15U](#LMS38106) is revoked if the person notifies the Commissioner of the person’s choice to revoke the Commissioner’s approval.
-
-(2) A revocation under subsection (1) does not take effect until the tax year after the tax year in which the Commissioner has received notification of the revocation.
-
-(3) A person who has given notice under subsection (1) must immediately give notice of their choice to revoke to all end-users of the person’s products that will be affected by the revocation.
-
-<details><summary>Amendment history</summary>
-
-- Section 15W: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-
-</details>
-
-<a id="LMS38109"></a>
-
-#### 15X Publication of approval, revocation, etc
-
-The Commissioner may publish a notice in a publication chosen by the Commissioner in relation to any matter in [sections 15U](#LMS38106), [15V](#LMS38107), and [15W](#LMS38108).
-
-<details><summary>Amendment history</summary>
-
-- Section 15X: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-
-</details>
-
-<a id="LMS38110"></a>
-
-#### 15Y AIM method: approval of large business AIM-capable system
-
-For the purposes of [section RC 5(5B)(c)(iii)](../2007/97-income-tax-act-2007.md#DLM1519810) and the definition of **large business AIM-capable system** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, the Commissioner may approve an AIM-capable accounting system for use by a class of taxpayers with annual gross income of more than $5,000,000, if the Commissioner decides that there is minimal risk that the approval will result in less net revenue collectable from the class of taxpayers over time.
-
-<details><summary>Amendment history</summary>
-
-- Section 15Y: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-
-</details>
-
-<a id="LMS38111"></a>
-
-#### 15Z AIM method: approval of person over $5,000,000
-
-For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007, the Commissioner may approve a person’s continued use of an AIM-capable accounting system for tax years in which the person has annual gross income of more than $5,000,000, if the Commissioner decides that there is minimal risk that the approval will result in less net revenue collectable from the person over time.
-
-<details><summary>Amendment history</summary>
-
-- Section 15Z: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Part 2B heading: repealed, on 18 March 2019, by [section 9(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -2423,190 +2047,214 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 
 ## Part 3 Information, record-keeping, and returns
 
-### Commissioner's powers to obtain information
+<a id="LMS179474"></a>
 
-<a id="DLM350182"></a>
-
-#### 16 Commissioner may access premises to obtain information
-
-(1) Notwithstanding anything in any other Act, the Commissioner or any officer of the department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such documents.
-
-(2) Despite [sections 103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795) and 103(7) of the Search and Surveillance Act 2012, the occupier of land, or a building or place, that is entered or proposed to be entered by the Commissioner, or by an authorised officer, must—
-
-- (a) provide the Commissioner or the officer with all reasonable facilities and assistance for the effective exercise of powers under this section; and
-- (b) answer all proper questions relating to the effective exercise of powers under this section, orally or, if required by the Commissioner or the officer, in writing, or by statutory declaration.
-
-(2A) A person whom the Commissioner or an authorised officer considers necessary for the effective exercise of powers under this section may accompany the Commissioner or the authorised officer to a place.
-
-(3) Notwithstanding subsection (1), the Commissioner, an authorised officer, or a person accompanying the Commissioner or the authorised officer, shall not enter any private dwelling except with the consent of an occupier or pursuant to a warrant issued under subsection (4).
-
-(4) An issuing officer who, on application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, is satisfied that the exercise by the Commissioner or an authorised officer of his or her functions under this section requires physical access to a private dwelling may issue to the Commissioner or an authorised officer a warrant to enter that private dwelling.
-
-(5) *\[Repealed\]*
-
-(6) Every person exercising the power of entry conferred by a warrant issued under subsection (4) shall produce the warrant of authority and evidence of identity—
-
-- (a) on first entering the private dwelling; and
-- (b) whenever subsequently reasonably required to do so.
-
-(6A) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136801), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 (except [sections 102](../2012/24-search-and-surveillance-act-2012.md#DLM2136794), [103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136807), [118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355803)) apply.
-
-(7) In this section—
-
-**issuing officer** has the same meaning as in [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012
-
-**private dwelling** means any building or part of a building occupied as residential accommodation (including any garage, shed, and other building used in connection therewith); and includes any business premises that are or are within a private dwelling.
-
-1974 No 133 s 16
+### Subpart 3A Collection, use, and disclosure of revenue information
 
 <details><summary>Amendment history</summary>
 
-- Section 16 heading: replaced, on 26 March 2003, by [section 83(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(1): amended, on 29 August 2011, by [section 143(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388894) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16(1): amended, on 29 August 2011, by [section 143(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388894) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16(2): replaced, on 26 March 2003, by [section 83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(2): amended, on 1 September 2013, by [section 108(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 16(2): amended, on 1 September 2013, by [section 302(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 16(2A): inserted, on 26 March 2003, by [section 83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(3): amended, on 26 March 2003, by [section 83(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(4): amended, on 1 September 2013, by [section 302(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 16(4): amended, on 26 March 2003, by [section 83(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(5): repealed, on 1 September 2013, by [section 108(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 16(6A): inserted, on 1 September 2013, by [section 302(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 16(6A): amended, on 1 September 2013, by [section 108(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166102) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 16(7) **issuing officer**: inserted, on 1 September 2013, by [section 302(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 16(7) **judicial officer**: repealed, on 1 September 2013, by [section 302(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Subpart 3A heading: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Commissioner's powers to obtain information
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM350182"></a>
+
+#### 16 Purposes of subpart
+
+The purposes of this subpart are—
+
+- (a) to provide the Commissioner with the necessary powers to enable—
+  - (i) the collection of all taxes or duties imposed by the Inland Revenue Acts:
+  - (ii) the carrying into effect of any of the Inland Revenue Acts:
+  - (iii) the carrying out of functions lawfully conferred on the Commissioner:
+- (b) to enable the collection by the Commissioner of revenue information, including the power to—
+  - (i) gain access to property or documents; and
+  - (ii) remove documents to make copies; and
+  - (iii) remove and retain documents for review:
+- (c) to require a person or entity to produce documents or to provide or allow access to information to the Commissioner:
+- (d) to set out the Commissioner’s powers to copy, remove, or retain documents:
+- (e) to provide a regulation-making power for the regular collection of bulk data:
+- (f) to describe how revenue information may be used:
+- (g) to protect the confidentiality of sensitive revenue information:
+- (h) to facilitate efficient and effective government administration and law enforcement by allowing permitted disclosures of sensitive revenue information for certain specific or appropriate purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: replaced, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM350193"></a>
 
-#### 16B Power to remove and copy documents
+#### 16B Principles on which subpart based
 
-(1) The Commissioner, or an officer of the department authorised by the Commissioner, may remove documents accessed under [section 16](#DLM350182) to make copies.
+**Purpose of collection of revenue information**
 
-(2) Any copies of the documents removed must be made, and the documents returned, as soon as practicable.
+(1) The collection of revenue information may be made for 1 or more of the following purposes:
 
-(3) A copy of a document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
+- (a) to protect the integrity of the tax system:
+- (b) to carry into effect the revenue laws:
+- (c) to carry out or support a function lawfully conferred on the Commissioner:
+- (d) to encourage compliance with the revenue laws:
+- (e) for any other function lawfully conferred on the Commissioner.
 
-(4) The owner of a document that is removed under this section is entitled to inspect, and obtain a copy of, the document at the premises to which the document is removed—
+**Necessary or relevant for stated purposes**
 
-- (a) at the time the document is removed to the premises:
-- (b) at reasonable times subsequently.
+(2) In collecting revenue information, the Commissioner may access property or documents only if taking that action is—
+
+- (a) necessary or relevant for a purpose set out in subsection (1); and
+- (b) considered likely to provide the information required.
+
+**Protection of information**
+
+(3) Revenue information that is held by the Commissioner must be protected by such security safeguards as it is reasonable in the circumstances to take, against—
+
+- (a) loss:
+- (b) unauthorised instances of access, use, modification, or disclosure:
+- (c) misuse.
+
+**Non-disclosure of sensitive revenue information**
+
+(4) A revenue officer may not disclose sensitive revenue information unless the disclosure is a permitted disclosure made—
+
+- (a) for the purposes of carrying into effect a revenue law or carrying out a function lawfully conferred on the Commissioner:
+- (b) under certain agreements or regulations:
+- (c) to a person in relation to their own revenue information:
+- (d) for the following and certain other specified purposes:
+  - (i) public services purposes:
+  - (ii) international purposes:
+  - (iii) risk of harm purposes.
+
+**Collection of information**
+
+(5) For the purposes of subsection (2), the collection of information includes the compilation, collation, synthesis, or generation of information by the Commissioner.
+
+**Commissioner, authorised officers, accompanying persons, and particular offices**
+
+(6) For the purposes of this subpart, and [section 227F](#LMS185573),—
+
+- (a) a reference to the Commissioner includes a reference to an officer of the department authorised by the Commissioner:
+- (b) a reference to the Commissioner in [sections 17(1) and (2)](#DLM350197) and [17C(1)(d)](#LMS181067) includes a reference to an accompanying person:
+- (c) when a provision requires information to be produced, filed, or delivered to the Commissioner, the Commissioner may require that the information is produced, filed, or delivered to a particular office of the department.
 
 <details><summary>Amendment history</summary>
 
-- Section 16B: inserted, on 26 March 2003, by [section 84](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186595) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16B(1): amended, on 29 August 2011, by [section 144(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388895) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16B(2): amended, on 29 August 2011, by [section 144(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388895) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16B(3): amended, on 29 August 2011, by [section 144(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388895) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16B(4): amended, on 29 August 2011, by [section 144(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388895) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16B(4)(a): amended, on 29 August 2011, by [section 144(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388895) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 16B: replaced, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM350195"></a>
 
-#### 16C Power to remove and retain documents for inspection
+#### 16C Key terms
 
-(1) The Commissioner, an authorised officer, or a person accompanying the Commissioner or the authorised officer may remove documents from a place accessed under [section 16](#DLM350182) and retain them for a full and complete inspection if the Commissioner or the authorised officer has—
+**Meaning of revenue law**
 
-- (a) the consent of an occupier:
-- (b) a warrant issued under subsection (2).
+(1) For the purposes of this subpart and [schedule 7](#LMS185719), **revenue law** means—
 
-(2) An issuing officer may issue, to the Commissioner or an authorised officer, a warrant for the purpose of removing documents from a place and retaining them for a full and complete inspection if, on application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, the issuing officer is satisfied that the exercise by the Commissioner or an authorised officer of his or her functions under [section 16](#DLM350182) may require removing documents from a place and retaining them for a full and complete inspection.
+- (a) the Inland Revenue Acts:
+- (b) the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the Accident Insurance Act 1998, the Accident Rehabilitation and Compensation Insurance Act 1992, or the Accident Compensation Act 1982:
+- (c) the New Zealand Superannuation Act 1974:
+- (d) any Act that imposes taxes or duties payable to the Crown.
 
-(3) *\[Repealed\]*
+**Meaning of revenue information**
 
-(4) Every person exercising the power to remove and retain conferred by a warrant issued under subsection (2) must produce the warrant of authority and evidence of identity—
+(2) For the purposes of this subpart and [schedule 7](#LMS185719), **revenue information** means information that is acquired, obtained, accessed, received by, disclosed to, or held by the Commissioner—
 
-- (a) on first entering the place; and
-- (b) whenever subsequently reasonably required to do so.
+- (a) under or for the purposes of a revenue law:
+- (b) under an information-sharing agreement.
 
-(5) The owner of a document that is removed under this section is entitled to obtain a copy of the document at the premises to which the document is removed—
+**Meaning of sensitive revenue information**
 
-- (a) at the time the document is removed to the premises:
-- (b) at reasonable times subsequently.
+(3) For the purposes of this subpart and [schedule 7](#LMS185719), **sensitive revenue information**—
 
-(6) Documents retained under this section may be retained for so long as is necessary for a full and complete inspection.
+- (a) means revenue information that relates to the affairs of a person or entity—
+  - (i) that identifies, or is reasonably capable of being used to identify, the person or entity, whether directly or indirectly; or
+  - (ii) that might reasonably be regarded as private, commercially sensitive, or otherwise confidential; or
+  - (iii) the release of which could result in loss, harm, or prejudice to a person to whom or to which it relates:
+- (b) does not include aggregate or statistical data that may contain information about the person or entity to the extent to which the information does not meet the requirements of paragraph (a).
 
-(7) The Commissioner or an officer of the department authorised by the Commissioner may make copies of documents retained under this section, and a copy of a document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
+**Meaning of revenue officer**
 
-(8) The provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136801), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of the Search and Surveillance Act 2012 (except [sections 102](../2012/24-search-and-surveillance-act-2012.md#DLM2136794), [103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136807), [118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355803)) apply.
+(4) For the purposes of this subpart and [schedule 7](#LMS185719), a **revenue officer**—
 
-(9) In this section, **issuing officer** has the same meaning as in [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012.
+- (a) means a person who is employed in or seconded to Inland Revenue; and
+- (b) includes—
+  - (i) a person employed in the service of the Government of an overseas country or territory who is for the time being seconded to Inland Revenue:
+  - (ii) a person formerly employed in or seconded to Inland Revenue.
+
+**Meaning of permitted disclosure**
+
+(5) For the purposes of this subpart and [schedule 7](#LMS185719), **permitted disclosure** means the disclosure of an item of sensitive revenue information to another person as an exception to the rule of confidentiality set out in [section 18](#DLM350412). The purposes for which a revenue officer may disclose sensitive revenue information are set out in [sections 18D to 18J](#LMS181139) and [schedule 7](#LMS185719).
+
+**New Zealand superannuation**
+
+(6) For the purposes of subsection (1)(c), the New Zealand Superannuation Act 1974 includes Part 1 of the Superannuation Schemes Act 1976, and the New Zealand Superannuation Corporation includes the National Provident Fund Board in relation to its functions under that Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 16C: inserted, on 18 December 2006, by [section 173](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401589) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16C(1): amended, on 29 August 2011, by [section 145(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16C(2): amended, on 1 September 2013, by [section 302(8)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 16C(2): amended, on 1 September 2013, by [section 302(8)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 16C(2): amended, on 29 August 2011, by [section 145(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16C(3): repealed, on 1 September 2013, by [section 109(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166103) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 16C(5): amended, on 29 August 2011, by [section 145(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16C(5)(a): amended, on 29 August 2011, by [section 145(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16C(6): amended, on 29 August 2011, by [section 145(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16C(7): amended, on 29 August 2011, by [section 145(5)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16C(7): amended, on 29 August 2011, by [section 145(5)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388896) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16C(8): replaced, on 1 September 2013, by [section 302(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 16C(8): amended, on 1 September 2013, by [section 109(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166103) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 16C(9): inserted, on 1 September 2013, by [section 302(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 16C: replaced, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Collection of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM350197"></a>
 
-#### 17 Information to be furnished on request of Commissioner
+#### 17 Commissioner may obtain information by accessing property or documents
 
-(1) Every person (including any officer employed in or in connection with any department of the government or by any public authority, and any other public officer) shall, when required by the Commissioner, furnish any information in a manner acceptable to the Commissioner, and produce for inspection any documents which the Commissioner considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts or for any purpose relating to the administration or enforcement of any matter arising from or connected with any other function lawfully conferred on the Commissioner.
+**Access to property or documents**
 
-(1B) For the purpose of subsection (1), information or a document is treated as being in the knowledge, possession or control of a New Zealand resident if—
+(1) Despite anything in any other Act but subject to subsection (2), the Commissioner may access any property or documents for the purpose of inspecting a document, property, process, or matter that the Commissioner considers—
 
-- (a) the New Zealand resident controls, directly or indirectly, a non-resident; and
-- (b) the information or document is in the knowledge, possession or control of the non-resident.
+- (a) is necessary or relevant for the purposes and principles set out in [sections 16](#DLM350182) and [16B](#DLM350193):
+- (b) is likely to provide information that would otherwise be required for the purposes of the Inland Revenue Acts and any function lawfully conferred on the Commissioner.
 
-(1C) For the purpose of subsection (1B) and [sections 143(2)](#DLM356684) and [143A(2)](#DLM356691)—
+**Consents or warrants required for private dwellings**
 
-- (a) in determining whether a non-resident is controlled by a New Zealand resident, the New Zealand resident is treated as holding anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident; and
-- (b) a law of a foreign country that relates to the secrecy of information must be ignored.
+(2) The Commissioner must not enter a private dwelling to access any property or documents except with the consent of an occupier or under a warrant issued under [section 17D](#LMS181072).
 
-(1CB) For the purpose of subsection (1) and [sections 139AB](#LMS57676), [143(2)](#DLM356684) and [143A(2)](#DLM356691), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
+**Providing assistance and answering questions**
 
-(1D) If information is required, or documents must be produced, the Commissioner may require that the information be furnished, or the documents be produced, to a particular office of the department.
+(3) Despite [section 103(3)(b)(ii) and (7)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795) of the Search and Surveillance Act 2012, the occupier of land, or a building, or a place that the Commissioner enters, or proposes to enter, must—
 
-(2) *\[Repealed\]*
+- (a) provide the Commissioner with all reasonable facilities and assistance for the effective exercise of the powers under this section and [section 17C](#LMS181067); and
+- (b) answer all proper questions relating to the effective exercise of the powers under this section as, and in the manner, required by the Commissioner.
 
-(3) The Commissioner may, if the Commissioner considers it reasonable to do so, remove and retain any documents produced for inspection under this section for so long as is necessary for a full and complete inspection of those documents.
+**Accompanying persons**
 
-(4) Any person producing any documents which are retained by the Commissioner under subsection (3) shall, at all reasonable times and subject to such reasonable conditions as may be determined by the Commissioner, be entitled to inspect the retained documents and to obtain copies of them at the person's own expense.
+(4) A person whose presence at a place is considered by the Commissioner to be necessary for the effective exercise of the powers under this section may accompany the Commissioner to a place.
 
-(5) The Commissioner may require that any information or particulars furnished under this section shall be verified by statutory declaration or otherwise.
+**Definitions for this section**
 
-(6) The Commissioner may, without fee or reward, make extracts from or copies of any documents produced for inspection in accordance with this section.
+(5) In this section, and [sections 16](#DLM350182), [16B](#DLM350193), and [17D](#LMS181072),—
 
-1974 No 133 s 17
+**property or documents** includes—
+
+- (a) all lands, buildings, places, or other premises:
+- (b) a document, whether in the custody or under the control of a public officer, or a body corporate, or any other person
+
+**private dwelling** means a building or part of a building occupied as residential accommodation, and includes—
+
+- (a) a garage, shed, and other building used in connection with the private dwelling; and
+- (b) any business premises that are, or are within, a private dwelling.
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): amended, on 2 June 2016, by [section 81(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516127) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 17(1): amended, on 29 August 2011, by [section 146(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(1B): replaced, on 25 November 2003, by [section 105(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1B): amended, on 29 August 2011, by [section 146(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(1B)(b): amended, on 29 August 2011, by [section 146(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(1C): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 17(1C): amended, on 25 November 2003, by [section 105(2)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C)(a): replaced, on 1 April 2010, by [section 599(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 17(1CB): inserted, on 27 June 2018, by [section 56](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506028) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section 17(1D): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 17(1D): amended, on 2 June 2016, by [section 81(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516127) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 17(1D): amended, on 29 August 2011, by [section 146(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(2): repealed (applying for the income year after the income year in which the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is repealed, and later income years), on 27 February 2014, by [section 133(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 17(3): amended, on 29 August 2011, by [section 146(4)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(3): amended, on 29 August 2011, by [section 146(4)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(4): amended, on 29 August 2011, by [section 146(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 17(5): amended, on 2 June 2016, by [section 81(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516127) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 17(6): amended, on 29 August 2011, by [section 146(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 17: replaced, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -2614,129 +2262,892 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 
 #### 17A Court orders for production of information or return
 
-(1) The purpose of this section is to provide the Commissioner with an alternative remedy to prosecuting taxpayers for the offences of—
+<details><summary>Amendment history</summary>
 
-- (a) failing to provide the information required under [section 17](#DLM350197); or
-- (b) failing to provide tax returns required to be provided by the tax laws.
+- Section 17A: repealed, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-(2) If a person fails to provide information to the Commissioner as required by a notice under [section 17](#DLM350197) and within the time limit specified in the notice, the Commissioner may apply to the District Court for an order requiring the person to produce the information for review.
+</details>
 
-(3) If a taxpayer does not provide a tax return on time, the Commissioner may apply to the District Court for an order requiring the taxpayer to provide the tax return.
+*\[Repealed\]*
 
-(4) The Commissioner may apply in accordance with subsection (2) or subsection (3) as well as or instead of prosecuting the taxpayer.
+<a id="LMS181063"></a>
 
-(5) Notice of the application must be given by the Commissioner to—
+#### 17B Commissioner may require information or production of documents
 
-- (a) the person in respect of whom the order is sought; and
-- (b) any other person the District Court directs.
+**Requiring information or production of documents**
 
-(6) The Commissioner and each person who is given notice of an application is entitled to appear and to be heard on the hearing of the application.
+(1) A person must, when notified by the Commissioner in an information demand, provide any information that the Commissioner considers necessary or relevant for any purpose relating to—
 
-(7) The District Court may—
+- (a) the administration or enforcement of an Inland Revenue Act:
+- (b) the administration or enforcement of any matter arising from, or connected with, a function lawfully conferred on the Commissioner.
 
-- (a) order the information requested under [section 17](#DLM350197) to be produced to the District Court; and
-- (b) review the information to determine—
-  - (i) whether or not to make an order requiring the taxpayer to produce the information to the Commissioner; and
-  - (ii) whether or not the information is the subject of legal professional privilege (whether within the meaning of [section 20](#DLM350415) or otherwise at law); and
-  - (iii) whether or not the information is contained in a tax advice document; and
-  - (iv) if the information is contained in a tax advice document, whether or not the information is required to be disclosed under [section 20E](#DLM350429), [20F](#DLM350431), or [20G](#DLM350435).
+**Documents included**
 
-(8) If and to the extent that the District Court is satisfied that the information—
+(2) In this section and in [sections 17](#DLM350197), [17G](#LMS181090), and [17H](#LMS181097), a requirement to provide information includes a requirement to produce a document.
 
-- (a) is likely to be relevant for a purpose relating to the administration or enforcement of—
-  - (i) a tax law; or
-  - (ii) a matter arising from or connected with another function lawfully conferred on the Commissioner; and
-- (b) is not the subject of legal professional privilege (within the meaning of [section 20](#DLM350415) or otherwise at law),—
+**Requirements**
 
-the District Court may order the person named in the application to produce the information or any part of that information for review by the Commissioner.
+(3) The Commissioner may require that information provided under this section be—
 
-(9) The District Court may order the taxpayer named in the application to provide a tax return.
+- (a) verified by statutory declaration or otherwise:
+- (b) provided to a particular office of the Commissioner:
+- (c) provided in a manner acceptable to the Commissioner.
 
-(10) This section applies notwithstanding any enactment or rule of law that obliges taxpayers—
+**Persons included**
 
-- (a) not to disclose information or to keep information secret; or
-- (b) not to perform an obligation.
+(4) For the purposes of this section, a person includes—
 
-(11) Compliance with this section is not a breach of any enactment, rule, or obligation referred to in subsection (10).
+- (a) an officer employed in, or in connection with, a department of the government or a public authority:
+- (b) any other public officer.
 
-(12) No person is excused from producing information that is the subject of a court order—
+**Particular requirements for information demands and inquiries**
 
-- (a) on the ground that production of the information could or might prove a breach of a tax obligation or subject the taxpayer to a fine, penalty, or conviction; or
-- (b) on the ground that another privilege could otherwise be claimed by the taxpayer in relation to production of the information in proceedings in a court.
-
-(13) Information produced to the Commissioner for review as a result of a court order under this section—
-
-- (a) may be removed and retained by the Commissioner for so long as is necessary to undertake a full review:
-- (b) may be copied by the Commissioner, without liability for a fee or payment.
-
-(14) A person who is required to produce information for review under this section must, if the information is not kept in a document, make the necessary arrangements to ensure that the information can be viewed and copied.
-
-(15) In this section—
-
-**information** includes a document
-
-**taxpayer** includes a person (other than the Commissioner) referred to in subsection (2).
+(5) [Sections 17F to 17K](#LMS181087) set out some particular requirements for information demands and inquiries.
 
 <details><summary>Amendment history</summary>
 
-- Section 17A: inserted, on 1 October 1996, by [section 7(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392959) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 17A(2): amended, on 2 June 2016, by [section 82(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516128) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 17A(7)(b)(ii): amended, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iii): inserted, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iv): inserted, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(14): amended, on 2 June 2016, by [section 82(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516128) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 17A(15) **information**: amended, on 29 August 2011, by [section 147](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388898) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 17B: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181067"></a>
+
+#### 17C Commissioner’s powers in relation to documents
+
+**Taking extracts, making copies, removing for inspection**
+
+(1) In relation to a document accessed under [section 17](#DLM350197), provided under [section 17B](#LMS181063) or [17G](#LMS181090), or produced under [section 17H](#LMS181097), the Commissioner may—
+
+- (a) take an extract from the document:
+- (b) make a copy of the document:
+- (c) remove the document from a place to make a copy:
+- (d) remove the document from a place and retain it for a full and complete inspection.
+
+**Copying and returning documents**
+
+(2) When a document is removed and a copy made under subsection (1)(c), the copy must be made and the document then returned as soon as practicable.
+
+**Removing documents with consent or under warrant**
+
+(3) The Commissioner may remove and retain a document under subsection (1)(d) for a full and complete inspection for as long as is necessary to undertake the inspection if the Commissioner has—
+
+- (a) the consent of an occupier:
+- (b) a warrant issued under [section 17D](#LMS181072).
+
+**No charge for copies**
+
+(4) For the purposes of subsection (1)(a) to (c), the Commissioner may take an extract from or make a copy of a document without charge.
+
+**Owner’s inspection**
+
+(5) The owner of a document that is provided, accessed, or removed under subsection (1) may inspect and obtain a copy of the document at the premises to which it is removed—
+
+- (a) at the time the document is removed to the premises:
+- (b) at all reasonable times subsequently.
+
+**Evidence**
+
+(6) A copy of a document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
+
+<details><summary>Amendment history</summary>
+
+- Section 17C: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181072"></a>
+
+#### 17D Warrants
+
+**When this section applies**
+
+(1) This section applies for the purposes of [sections 17](#DLM350197) and [17C](#LMS181067) when—
+
+- (a) an application is made for a search warrant under Part 4, [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of the Search and Surveillance Act 2012 for a warrant to enter a private dwelling or to remove and retain a document from a place; and
+- (b) an issuing officer is satisfied that the issue of the warrant is required for the exercise of a function lawfully conferred on the Commissioner.
+
+**Warrants for entry**
+
+(2) The issuing officer may issue a warrant to the Commissioner to enter a private dwelling when physical access to the dwelling is required.
+
+**Warrants for removal of documents**
+
+(3) The issuing officer may issue a warrant to the Commissioner to remove a document from a place and retain it when a full and complete inspection of the document is required.
+
+**Exercising warrants**
+
+(4) A person exercising the power of entry conferred by a warrant issued under subsection (2) or a warrant for removal of a document under subsection (3) must produce the warrant and evidence of their identity on first entering the private dwelling or the place and whenever subsequently reasonably required to do so.
+
+**Relationship with Search and Surveillance Act 2012**
+
+(5) For the purposes of this section, and in [section 17(3)](#DLM350197), the provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136801), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of that Act, other than [sections 102](../2012/24-search-and-surveillance-act-2012.md#DLM2136794), [103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136807), [118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355803) apply.
+
+**Definition for this section**
+
+(6) In this section, **issuing officer** has the meaning given in [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 17D: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181081"></a>
+
+#### 17E Information or documents treated as in persons’ knowledge, possession, or control
+
+**Non-residents**
+
+(1) For the purposes of [sections 17B(1)](#LMS181063), [143(2)](#DLM356684), and [143A(2)](#DLM356691), information or a document that is in the knowledge, possession, or control of a non-resident is treated as being in the knowledge, possession, or control of a New Zealand resident if the New Zealand resident controls, directly or indirectly, the non-resident. For this purpose,—
+
+- (a) a New Zealand resident is treated as holding anything held by a person who—
+  - (i) is resident in New Zealand and is associated with the New Zealand resident:
+  - (ii) is a controlled foreign company and is associated with the New Zealand resident:
+- (b) a law of a foreign country that relates to the secrecy of information is ignored.
+
+**Large multinational groups**
+
+(2) For the purposes of [sections 17B(1)](#LMS181063), [139AB](#LMS57676), [143(2)](#DLM356684), and [143A(2)](#DLM356691), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
+
+<details><summary>Amendment history</summary>
+
+- Section 17E: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Particular information demands and inquiries
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181087"></a>
+
+#### 17F Commissioner may require information about offshore payments
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) the Commissioner notifies a person in an information demand that they are required under [section 17B](#LMS181063) to provide information relating to an offshore payment for which a deduction may be allowed; and
+- (b) the person fails to provide a response, or a sufficient response, to the information demand by the date that is 3 months after the information demand (the **demand date**).
+
+**Deduction disallowed**
+
+(2) The Commissioner may disallow the deduction, in whole or in part, in the course of making an assessment, and the person who has the deduction (**person A**) may not dispute the assessment in proceedings under [Part 8](#DLM355624) or [Part 8A](#DLM355922) unless they establish in the proceedings that a sufficient response to the information demand was provided within 3 months of the demand date, whether the response was provided by them or another person to whom an information demand was given.
+
+**Information not admissible in evidence**
+
+(3) In relation to an assessment referred to in subsection (2), when the information demand was given to person A, or to another person (**person B**) with a copy provided to person A, the information is not admissible in proceedings under [Part 8](#DLM355624) or [Part 8A](#DLM355922) in which a deduction for an offshore payment is at issue, except to the extent to which the evidence—
+
+- (a) is provided or identified in either person A or person B’s response to the information demand:
+- (b) is provided or identified in person A’s response to the copy of the information demand as described in subsection (6):
+- (c) is contained in other material in the possession of the Commissioner at the time the Commissioner issued the information demand and can reasonably be verified by the Commissioner.
+
+**Notice of insufficient response**
+
+(4) The rule against admissibility in subsection (3) applies only if the Commissioner gives person A a separate notice, before or at the time of making the assessment, stating that the Commissioner does not consider that either person A or person B has provided a sufficient response to the information demand.
+
+**Commissioner’s evidence**
+
+(5) Subsection (3) does not apply to prevent the Commissioner from producing any evidence in any proceedings.
+
+**Notices**
+
+(6) When a notice under subsection (1), (3), or (4) is given to person B, a copy must be provided to person A. A notice or copy of a notice given by the Commissioner to a person in their capacity as an agent for a partnership or as a partner in a partnership is treated as a notice given to every partner in the partnership.
+
+**Meaning of offshore payment**
+
+(7) For the purposes of this section, an **offshore payment**, for a person, means an amount of expenditure or loss incurred or purportedly incurred by them to—
+
+- (a) a person outside New Zealand; or
+- (b) a person, whether in or outside New Zealand, associated with, acting for or on behalf of, or in a fiduciary capacity in relation to, a person outside New Zealand; or
+- (c) a person in New Zealand who, in the opinion of the Commissioner, may in consequence of the expenditure or loss incurred by the taxpayer, whether or not in consequence of any other thing and whether or not as an immediate or eventual consequence, make a payment to—
+  - (i) a person outside New Zealand; or
+  - (ii) a person in New Zealand making a payment as described in this paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Section 17F: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181090"></a>
+
+#### 17G Commissioner may require information from large multinational groups
+
+**When this section applies**
+
+(1) This section applies when the Commissioner notifies a member of a large multinational group in an information demand that the member is required under [section 17B](#LMS181063) to provide information relating to the large multinational group or to a member of the large multinational group, and the member—
+
+- (a) fails to provide by the date that is 3 months after the information demand (the **demand date**) a response to the information demand:
+- (b) provides, by the demand date, a response that the Commissioner considers to be misleading because it contains misleading information or omits relevant information:
+- (c) provides, by the demand date, a response that the Commissioner considers omits information, whether or not in the knowledge, possession, or control of the member, required by the information demand for the calculation of—
+  - (i) an arm’s length amount for a cross-border transaction:
+  - (ii) an amount of profit attributable to a permanent establishment in New Zealand of the member or another member of the large multinational group:
+- (d) provides, by the demand date, a response that the Commissioner considers does not fulfil the requirements of the information demand.
+
+**Consequences of failing to provide satisfactory responses**
+
+(2) The Commissioner must notify the member by a further notice that if the member does not provide a satisfactory response to the information demand before the date (the **information deadline**) that is 1 month after the date of the further notice,—
+
+- (a) the Commissioner may rely on the information held by the Commissioner in exercising the Commissioner’s power to prosecute, penalise, assess, or reassess the member or other members of the large multinational group for a tax year to which the information required by the information demand relates; and
+- (b) information required by the information demand and not provided to the Commissioner by the information deadline will not be allowed as evidence for use by the member or other members of the large multinational group in a dispute concerning an action of the Commissioner referred to in paragraph (a).
+
+**Treatment of information in disputes**
+
+(3) If a member of a large multinational group disputes a prosecution, imposition of a penalty, assessment, or reassessment, relating to a tax year, and information that is required by an information demand and relates to the tax year is not provided to the Commissioner before the information deadline, the information that is not the subject of a court order under subsection (4) is not—
+
+- (a) allowed as evidence for use by the member in a disputes procedure under [Part 4A](#DLM353135):
+- (b) admissible as evidence for the member in proceedings under [Part 8](#DLM355624) or [Part 8A](#DLM355922), or other proceedings.
+
+**When court overrules treatment of information**
+
+(4) A member of a large multinational group is allowed to use information in a way that would otherwise be prevented by subsection (3) if a court or Authority—
+
+- (a) determines that obtaining the information in response to the information demand would have required an investment by the member of time and resources that would have been unreasonable in relation to the relevance of the information to the tax issues involved; and
+- (b) determines that admission of the evidence is necessary to avoid manifest injustice to the member; and
+- (c) orders that the information be allowed or admissible as evidence in the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 17G: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181097"></a>
+
+#### 17H Court may make order for provision of information
+
+**Applying to Court for orders**
+
+(1) When a person does not fully comply with an information demand under [section 17B](#LMS181063) or does not provide a tax return required under the Inland Revenue Acts, the Commissioner may apply to the District Court for an order requiring the person to provide the information or the tax return, as applicable.
+
+**Application as alternative remedy**
+
+(2) The Commissioner may make an application under subsection (1) as well as, or instead of, prosecuting the person.
+
+**Notifying persons affected**
+
+(3) The Commissioner must notify the person in relation to whom the order is sought of the application, and must notify any other person, as the Court directs.
+
+**Hearing**
+
+(4) The Commissioner and every person notified of the application is entitled to appear and be heard on the hearing of the application.
+
+**Court review**
+
+(5) The Court may—
+
+- (a) order the information to be provided to the Court; and
+- (b) review the information to determine—
+  - (i) whether to make an order requiring the person to provide the information to the Commissioner; and
+  - (ii) whether the information is the subject of legal professional privilege, whether within the meaning of [section 20](#DLM350415) or otherwise at law; and
+  - (iii) whether the information is contained in a tax advice document, and if so, whether it is required to be disclosed under [section 20E](#DLM350429), [20F](#DLM350431), or [20G](#DLM350435).
+
+**Court orders**
+
+(6) The Court may order the person named in the application to provide the information, or a part of the information, to the Commissioner if and to the extent to which the Court is satisfied that the information—
+
+- (a) is likely to be relevant for a purpose relating to the administration or enforcement of a revenue law or a matter arising from, or connected with, a function lawfully conferred on the Commissioner; and
+- (b) is not the subject of legal professional privilege, whether within the meaning of [section 20](#DLM350415) or otherwise at law.
+
+**Returns**
+
+(7) The Court may order the person named in the application to provide a tax return.
+
+**Undocumented information**
+
+(8) A person who is required to provide information under this section must, if the information is not kept in a document, make the necessary arrangements to ensure that the information can be viewed and copied.
+
+**Overriding provision**
+
+(9) This section applies despite any enactment or rule of law that may oblige a person to keep information secret, or not to disclose information, or not to perform an obligation. Compliance with a court order under this section is not a breach of the enactment, rule, or obligation.
+
+**No excuse**
+
+(10) A person is not excused from having to comply with this section on the ground that—
+
+- (a) providing the information could or might prove a breach of a tax obligation or subject the person to a fine, penalty, or conviction; or
+- (b) the person could claim another privilege in relation to the provision of the information in proceedings in a court.
+
+**Offences**
+
+(11) For offences under this section, *see* [section 143G](#DLM356909).
+
+<details><summary>Amendment history</summary>
+
+- Section 17H: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181100"></a>
+
+#### 17I Commissioner may conduct inquiries
+
+**When this section applies**
+
+(1) This section applies for the purposes of obtaining information—
+
+- (a) in relation to a person’s tax liability under an Inland Revenue Act:
+- (b) that is required—
+  - (i) for the purposes of the administration or enforcement of an Inland Revenue Act:
+  - (ii) in carrying out a function lawfully conferred on the Commissioner.
+
+**Inquiry by Commissioner**
+
+(2) The Commissioner may notify a person that they are required to attend and provide information to the Commissioner or to produce documents in their possession or control that contain the information or that the Commissioner considers are likely to contain the information.
+
+**Evidence**
+
+(3) The Commissioner may require a person to give evidence on oath, and orally or otherwise, and for that purpose, the Commissioner or an authorised officer may administer an oath.
+
+**Offences**
+
+(4) For offences under this section, *see* [section 143F](#DLM356907).
+
+<details><summary>Amendment history</summary>
+
+- Section 17I: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181103"></a>
+
+#### 17J Commissioner may apply for District Court Judge to conduct inquiries
+
+**When this section applies**
+
+(1) This section applies when the Commissioner considers that an inquiry is necessary for the purposes of obtaining information—
+
+- (a) in relation to a person’s tax liability under an Inland Revenue Act:
+- (b) that is required—
+  - (i) for the purposes of the administration or enforcement of an Inland Revenue Act:
+  - (ii) in carrying out a function lawfully conferred on the Commissioner.
+
+**Inquiries before District Court Judge**
+
+(2) The Commissioner may apply to a District Court Judge to hold an inquiry for the purposes of obtaining the information.
+
+**Summoning and examination of persons**
+
+(3) The Judge may—
+
+- (a) summon a person that the Commissioner or another interested person requires to be examined; and
+- (b) examine the person on oath in chambers regarding any matter relevant to the subject matter of the inquiry.
+
+**Judge’s jurisdiction and person’s rights**
+
+(4) The Judge has all jurisdiction and authority in relation to the summons and examination of the person that they would have in relation to a witness in a civil action within the Judge’s ordinary jurisdiction. Subject to the Inland Revenue Acts, the person has all the rights that the person would have and is subject to the liabilities that the person would be if the person were the witness.
+
+**Commissioner’s powers**
+
+(5) The Commissioner—
+
+- (a) may cross-examine a person summoned:
+- (b) may be represented by a barrister or solicitor who may examine, cross-examine, and re-examine a person summoned according to ordinary practice.
+
+**Persons interested**
+
+(6) A person interested in the subject matter of the inquiry may be represented and may examine, cross-examine, and re-examine a person summoned according to ordinary practice.
+
+**Statements**
+
+(7) The statement of a person examined under this section must be recorded in a document, signed by the person in the presence of the Judge, and delivered to the Commissioner. The statement does not form part of court records.
+
+**Offences**
+
+(8) For offences under this section, *see* [section 143F](#DLM356907).
+
+<details><summary>Amendment history</summary>
+
+- Section 17J: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181106"></a>
+
+#### 17K Questions and statements made in inquiries
+
+**When this section applies**
+
+(1) This section applies when a person is summoned and examined by either the Commissioner under [section 17I](#LMS181100) or a District Court Judge under [section 17J](#LMS181103).
+
+**No excuse**
+
+(2) No person summoned or examined is excused from answering a question on the ground that the answer may incriminate them or render them liable to a penalty or forfeiture.
+
+**Statements not admissible in evidence**
+
+(3) A statement made by a person in answer to a question put to them is not admissible in criminal proceedings against the person, except on a charge of perjury. The provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) which relate to perjury are applicable to an inquiry by the Commissioner under [section 17I](#LMS181100).
+
+**Travelling expenses**
+
+(4) A person who has been summoned is entitled to receive an amount on account of travelling expenses and loss of time. The amount is a reasonable amount determined by the Commissioner or the Judge, as applicable.
+
+**Offences**
+
+(5) For offences under this section, *see* [section 143F](#DLM356907).
+
+<details><summary>Amendment history</summary>
+
+- Section 17K: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181112"></a>
+
+#### 17L Regulations providing for regular collection of bulk data
+
+**What this section does**
+
+(1) This section provides a regulation-making power in relation to the administration of this Act and the other Inland Revenue Acts to authorise the Commissioner to collect bulk information in the form of datasets from a person who is the holder of the information if the collection of the information is considered necessary or relevant for a purpose relating to the administration or enforcement of a matter arising from or connected with a function lawfully conferred on the Commissioner.
+
+**Orders in Council**
+
+(2) The Governor-General may, by Order in Council on the recommendation of the Minister of Revenue, make regulations—
+
+- (a) authorising the Commissioner to collect on a continuing and regular basis, information in the form of datasets from a person, or a class of persons:
+- (b) prescribing—
+  - (i) the type of information that may be collected:
+  - (ii) the person or the class of persons to whom the regulations apply:
+  - (iii) the frequency of reporting by the person or class of persons:
+  - (iv) the form of the information:
+  - (v) the specifications for the reporting method that must be used:
+- (c) setting out the way in which the information is necessary for the purposes set out in subsection (1):
+- (d) specifying a person or class of persons who may be given an exemption from some or all of a requirement under paragraph (a), (b), or (c):
+- (e) prescribing how provisions of this Act or another Inland Revenue Act must be applied or modified for the purpose set out in [section 17B](#LMS181063).
+
+**Requirements**
+
+(3) The Minister may recommend the making of regulations under this section only if satisfied that—
+
+- (a) the regulations are necessary for a purpose relating to—
+  - (i) the administration or enforcement of any of the Inland Revenue Acts:
+  - (ii) the administration or enforcement of any matter arising from or connected with a function lawfully conferred on the Commissioner; and
+- (b) the proposed use of the information is consistent with the purposes of the Inland Revenue Acts; and
+- (c) the type and quantity of information collected is no more than is necessary for a purpose relating to—
+  - (i) the administration or enforcement of any of the Inland Revenue Acts:
+  - (ii) the administration or enforcement of any matter arising from or connected with a function lawfully conferred on the Commissioner; and
+- (d) the regulations do not unreasonably impinge on the privacy of individuals, and contain safeguards that adequately protect the privacy of individuals; and
+- (e) a consultative process has been undertaken that—
+  - (i) includes the distribution of draft regulations and an explanation of the way in which the regulations would meet the requirements of paragraphs (a), (b), (c), and (d) to the Privacy Commissioner, information holders, and other persons or organisations with whom the Commissioner considers it is reasonable to consult for the purposes of this section; and
+  - (ii) provides a period of consultation of at least 6 weeks.
+
+**Review**
+
+(4) Within the period of time set out in subsection (5), the Commissioner must—
+
+- (a) review the operation of this section; and
+- (b) assess the impact of this section, in consultation with the Privacy Commissioner; and
+- (c) consider whether amendments to the law are necessary or desirable, and in particular, whether this section is needed; and
+- (d) report the findings to the Minister of Revenue.
+
+**Timing of review**
+
+(5) The review must occur after the expiry of 5 years from the commencement of this section but before the expiry of 6 years from the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 17L: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Use of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181119"></a>
+
+#### 17M Use of information
+
+**Purposes**
+
+(1) Despite anything in any other Act, nothing prevents the Commissioner from—
+
+- (a) using information obtained under this Act for the purposes of—
+  - (i) carrying into effect any of the Inland Revenue Acts:
+  - (ii) carrying out or supporting a function lawfully conferred on the Commissioner; or
+- (b) using information obtained under any of the Inland Revenue Acts for the purposes of—
+  - (i) carrying into effect the provisions of this Act:
+  - (ii) carrying out or supporting a function lawfully conferred on the Commissioner.
+
+**Permitted disclosures**
+
+(2) For the purposes of subsection (1), the use of information by the Commissioner includes its use in a permitted disclosure.
+
+**Re-use of information**
+
+(3) In this section, the use of information includes the re-use of the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 17M: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Confidentiality of information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM350412"></a>
 
-#### 18 Inquiry before a District Court Judge
+#### 18 Confidentiality of sensitive revenue information
 
-(1) In any case in which the Commissioner deems it necessary to hold an inquiry for the purpose of obtaining any information with respect to the liability of any person for any tax or duty under any of the Inland Revenue Acts or any other information required for the purposes of the administration or enforcement of any of those Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, the Commissioner may apply in writing to a District Court Judge to hold an inquiry under this section.
+**Confidentiality requirements for revenue officers**
 
-(2) For the purposes of any such inquiry the District Court Judge may summon, and examine on oath touching any matter which is relevant to the subject matter of the inquiry, all persons whom the Commissioner or any other person interested requires to be so called and examined.
+(1) A revenue officer must keep confidential all sensitive revenue information and must not disclose the information unless the disclosure is a permitted disclosure that meets the requirements of [sections 18D to 18J](#LMS181139).
 
-(3) The District Court Judge shall have all such jurisdiction and authority touching the summoning and examination of any such person as the Judge would have in respect of a witness in a civil action within the Judge's ordinary jurisdiction; and the person so summoned and examined shall, subject to the Inland Revenue Acts, have all such rights and be subject to all such liabilities as the person would have and be subject to if the person were such a witness.
+**Confidentiality requirements for other persons**
 
-(4) The Commissioner and every person who is interested in the subject matter of the inquiry may be represented by a barrister or solicitor, who may examine, cross-examine, and re-examine, in accordance with the ordinary practice, any person so summoned:
+(2) A person, other than a revenue officer, who has access to, or obtains sensitive revenue information must keep it confidential and must not disclose the information unless the disclosure is—
 
-provided that every person so summoned may be cross-examined by the Commissioner or by the Commissioner's barrister or solicitor.
+- (a) authorised by the Commissioner as a permitted disclosure that meets the requirements of [sections 18D to 18J](#LMS181139):
+- (b) authorised by the Commissioner for a purpose, and only to the extent authorised:
+- (c) permitted under the agreement under which the information is accessed or obtained.
 
-(5) Every examination under this section shall take place in chambers.
+**Other revenue information**
 
-(6) The statement of every person so examined shall be taken down in writing, and signed by the person in the presence of the District Court Judge, and delivered to the Commissioner, and shall not form part of the records of the court.
+(3) Despite [sections 18D to 18J](#LMS181139) and [schedule 7](#LMS185719), the Commissioner is not required to disclose any item of revenue information if the release of the information would adversely affect the integrity of the tax system or would prejudice the maintenance of the law.
 
-(7) No person summoned or examined under this section shall be excused from answering any question on the ground that the answer may incriminate the person or render the person liable to any penalty or forfeiture.
+**Offences and penalties**
 
-(8) No statement made by any such person in answer to any question put to the person shall in criminal proceedings be admissible in evidence against the person, except upon a charge of perjury against the person in respect of the person's testimony upon that examination.
+(4) For the offences and related penalties,—
 
-(9) A person summoned under this section may receive out of money appropriated by Parliament for the purpose such sum on account of travelling expenses and loss of time as the District Court Judge thinks reasonable and orders accordingly.
+- (a) by revenue officers, *see* [section 143C](#DLM356901):
+- (b) by persons other than revenue officers, *see* [sections 143D to 143EB](#DLM356903).
 
-1974 No 133 s 18(1)–(8), (10)
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181130"></a>
+
+#### 18B Requirements for revenue officers and other persons
+
+**Declarations by revenue officers**
+
+(1) For the purposes of [section 18(1)](#DLM350412), before a revenue officer performs their first official duty as an officer, they must complete a declaration of confidentiality as prescribed by the Commissioner.
+
+**Certificates by other officers**
+
+(2) For the purposes of [section 18(2)](#DLM350412), a person, other than a revenue officer, who acquires, obtains, or has access to revenue information must complete a certificate of confidentiality as prescribed by the Commissioner. The certificate must be kept in a form acceptable to the Commissioner by the person, entity, or agency that employs, appoints, or contracts services from the person.
+
+**Making declarations**
+
+(3) The declaration under subsection (1) may be made before—
+
+- (a) the Commissioner; or
+- (b) a revenue officer; or
+- (c) a person authorised by or under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) to take statutory declarations.
+
+**Revenue officers treated as making declaration**
+
+(4) A revenue officer who has made a declaration described in subsection (1) under an earlier taxation secrecy or fidelity provision corresponding to this provision, or who was treated as making that declaration under an earlier provision, is treated as having made a declaration under this section.
+
+**Other persons treated as making declaration**
+
+(5) A person other than a revenue officer who has completed a certificate as described in subsection (2) under an earlier taxation secrecy or fidelity provision corresponding to this provision, or who was treated as completing that certificate under an earlier provision, is treated as having completed a certificate under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Permitted disclosures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181136"></a>
+
+#### 18C Permitted disclosures
+
+[Sections 18D to 18J](#LMS181139) provide exceptions to the rule of confidentiality set out in [section 18](#DLM350412). These exceptions are **permitted disclosures**.
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181139"></a>
+
+#### 18D Disclosures made in carrying into effect revenue laws
+
+**Carrying into effect revenue law**
+
+(1) [Section 18](#DLM350412) does not apply to a disclosure of sensitive revenue information that is made for the purpose of carrying into effect a revenue law as set out in schedule 7, [part A](#LMS185618).
+
+**Carrying out function conferred on Commissioner**
+
+(2) [Section 18](#DLM350412) does not apply if—
+
+- (a) a disclosure of sensitive revenue information is made in carrying out or supporting a function lawfully conferred on the Commissioner to—
+  - (i) administer the tax system:
+  - (ii) implement the tax system:
+  - (iii) improve, research, or reform the tax system; and
+- (b) the Commissioner considers the disclosure is reasonable for the purposes described in paragraph (a), having regard to—
+  - (i) the Commissioner’s obligation at all times to use best endeavours to protect the integrity of the tax system; and
+  - (ii) the importance of promoting compliance with the law, especially voluntary compliance; and
+  - (iii) the impact of the disclosure, personally or commercially or in some other way; and
+  - (iv) the resources available to the Commissioner; and
+  - (v) the public availability of the information.
+
+**Disclosures in co-located environments**
+
+(3) [Section 18](#DLM350412) does not apply to a disclosure of sensitive revenue information that a revenue officer—
+
+- (a) makes—
+  - (i) to a person who is a revenue officer or a person to whom [section 18B(2)](#LMS181130) applies; and
+  - (ii) at a place, and in conditions relating to the confidentiality of information, in which the Commissioner expects revenue officers to perform their duties; and
+- (b) does not intend, and takes the care that is reasonable in the place and conditions to prevent, the receipt of the information by the person receiving it.
+
+**Disclosures for court proceedings**
+
+(4) [Section 18](#DLM350412) does not apply to—
+
+- (a) prevent the disclosure of sensitive revenue information to a court or tribunal if the disclosure is necessary for the purpose of carrying into effect a revenue law:
+- (b) require a revenue officer to produce a document in a court or tribunal, or to disclose to a court or tribunal a matter or thing that comes to their notice in the performance of their duties.
+
+<details><summary>Amendment history</summary>
+
+- Section 18D: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181144"></a>
+
+#### 18E Disclosures made under information-sharing arrangements
+
+**Disclosure under agreements and regulations**
+
+(1) [Section 18](#DLM350412) does not apply to a disclosure of sensitive revenue information and other information, as applicable, that is made for the purpose of a disclosure under—
+
+- (a) an approved agreement under subsection (2):
+- (b) an agreement made under subsection (3):
+- (c) regulations made under [section 18F](#LMS181148).
+
+**Approved information-sharing agreements**
+
+(2) The Commissioner may provide information under an information-sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993. The information-sharing agreement—
+
+- (a) may relate to information that is sensitive revenue information, being personal information and other non-personal information:
+- (b) may extend a restricted information-sharing provision in an Inland Revenue Act, as contemplated by the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), without further authority than this section:
+- (c) includes an existing approved information-sharing agreement made under the authority of this Act that continues to be in force.
+
+**Disclosure by agreement when consent obtained**
+
+(3) The Commissioner may enter into an agreement to share certain information if—
+
+- (a) the agreement—
+  - (i) is made for public services purposes; and
+  - (ii) relates to the disclosure of sensitive revenue information held about a person or entity; and
+  - (iii) specifies appropriate conditions for the security and use of the information; and
+  - (iv) stipulates a process to ensure the consent is properly obtained and recorded; and
+- (b) the Commissioner has consulted the Privacy Commissioner on the terms of the agreement, and the Privacy Commissioner agrees that the disclosure is appropriate; and
+- (c) the person or entity consents to the disclosure of the information.
+
+**Inquiry into provenance of types of data**
+
+(4) Before proposing a new information-sharing agreement under subsection (2), a new consent agreement under subsection (3), or new regulations under [section 18F](#LMS181148), the Commissioner must—
+
+- (a) inquire into, and make an assessment of, the likely provenance of the types of data proposed to be shared; and
+- (b) consider whether particular conditions are required to be specified for the security and use of the information.
+
+**Meaning of public service**
+
+(5) In this section and [sections 16B](#DLM350193) and [18F](#LMS181148), **public service** means a public function or duty that is conferred or imposed on an agency described in subsection (6)—
+
+- (a) by or under law; or
+- (b) by a policy of the government.
+
+**Meaning of agency**
+
+(6) For the purposes of this section and [section 18F](#LMS181148), **agency**—
+
+- (a) has the meaning given in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 as it applies for the purposes of [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act:
+- (b) includes a private sector agency and a public sector agency as those terms are defined in [section 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 18E: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181148"></a>
+
+#### 18F Regulations for information-sharing for public services purposes
+
+**Regulations relating to provision of public services**
+
+(1) This section provides a regulation-making power for matters relating to the provision of public services in the sharing of revenue information or other information, as applicable, when—
+
+- (a) the sharing of the information is intended to improve the ability of the government to deliver efficient and effective services or enforce the law; and
+- (b) the information is more easily or more efficiently obtained from, or verified by, the Commissioner; and
+- (c) it is not unreasonable or impractical to require the Commissioner to deliver the information; and
+- (d) the nature of the sharing is proportionate, taking into account the purpose for which the information is proposed to be shared; and
+- (e) the person, entity, or agency receiving the information has adequate protection for the information; and
+- (f) the sharing of the information will not unduly inhibit the future provision of information to the Commissioner.
+
+**Regulations**
+
+(2) The Governor-General may, by Order in Council on the recommendation of the Minister of Revenue, make regulations—
+
+- (a) providing for the sharing of revenue information that the Commissioner holds with an agency; and
+- (b) prescribing—
+  - (i) the classes or types of revenue information that may be shared:
+  - (ii) how the information is to be provided or accessed:
+  - (iii) how the information is to be used:
+  - (iv) how the information must be stored, kept secure, or disposed of; and
+- (c) providing that the information-sharing arrangements under the regulations are monitored by the Privacy Commissioner; and
+- (d) specifying—
+  - (i) whether further disclosure of the information is permitted:
+  - (ii) whether review requirements are to be stipulated, including instances of breaches of confidentiality.
+
+**Requirements for making of regulations**
+
+(3) The Minister may recommend the making of regulations under this section only if satisfied that—
+
+- (a) the regulations are necessary to achieve the purpose set out in subsection (1); and
+- (b) the type and quantity of information to be shared under the regulations are no more than is necessary to facilitate the provision of effective and efficient services or enforce the law; and
+- (c) the regulations do not unreasonably impinge on the privacy of individuals and contain safeguards that adequately protect the privacy of individuals; and
+- (d) the mechanism used to share the information is the most appropriate mechanism, taking into account the type and quantity of the information to be shared; and
+- (e) a consultative process has been undertaken that—
+  - (i) includes the distribution of draft regulations and an explanation of the way in which the regulations would meet the requirements of paragraphs (a) to (d) to the Privacy Commissioner and other persons or organisations with whom the Commissioner considers it is reasonable to consult for the purposes of this section; and
+  - (ii) provides a period of consultation of at least 4 weeks.
+
+**Government agency communication**
+
+(4) An Order in Council made under the authority of this Act under [section 81BA](#DLM3997000) as repealed by the [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55109), to the extent to which it continues to be in force, is treated as a regulation made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 18F: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181151"></a>
+
+#### 18G Disclosures to persons and their representatives
+
+[Section 18](#DLM350412) does not apply to a disclosure of sensitive revenue information made to a person in relation to whom the information is held. The disclosure may be made to the person and also to the person’s representative as set out in schedule 7, [part B](#LMS185625).
+
+<details><summary>Amendment history</summary>
+
+- Section 18G: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181155"></a>
+
+#### 18H Disclosures to other agencies for certain specified purposes
+
+[Section 18](#DLM350412) does not apply to a disclosure of sensitive revenue information to certain agencies when the disclosure is made for certain specified purposes as set out in schedule 7, [part C](#LMS185714).
+
+<details><summary>Amendment history</summary>
+
+- Section 18H: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181159"></a>
+
+#### 18I Disclosures for international purposes
+
+[Section 18](#DLM350412) does not apply to a disclosure of sensitive revenue information that is made for the purposes of an international obligation of the Commissioner as set out in schedule 7, [part D](#LMS185718).
+
+<details><summary>Amendment history</summary>
+
+- Section 18I: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS181163"></a>
+
+#### 18J Disclosures for risk of harm purposes
+
+**Serious threat to health and safety**
+
+(1) [Section 18](#DLM350412) does not apply to a disclosure of sensitive revenue information that is made when disclosure is necessary to prevent or lessen a serious threat to—
+
+- (a) public health or public safety:
+- (b) the life or health of a person.
+
+**Meaning of serious threat**
+
+(2) For the purposes of this section, **serious threat** means a threat that the Commissioner reasonably believes to be serious having regard to—
+
+- (a) the likelihood of the threat being realised; and
+- (b) the severity of the consequences if the threat is realised; and
+- (c) the time at which the threat may be realised.
+
+<details><summary>Amendment history</summary>
+
+- Section 18J: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM353134"></a>
+
+#### 18K Commissioner to notify Minister where funds of gift-exempt body applied for non-charitable purpose, etc
+
+In any case where the Commissioner has reason to believe that the funds of any gift-exempt body might be or are being applied for a purpose that is not charitable, benevolent, philanthropic, or cultural, the Commissioner shall, notwithstanding [section 18(1)](#DLM350412), without revealing the identity of the maker of any donation to the gift-exempt body, notify the Minister accordingly.
+
+1976 No 65 s 432A(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 18K (former section 89): renumbered, on 18 March 2019, by [section 50](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55370) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 18K heading: amended, on 2 June 2016, by [section 128(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516177) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 18K: amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 18K: amended, on 2 June 2016, by [section 128(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516177) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM350413"></a>
 
 #### 19 Inquiry by Commissioner
 
-(1) The Commissioner may, for the purpose of obtaining any information with respect to the liability of any person for any tax or duty under any of the Inland Revenue Acts or any other information required for the purposes of the administration or enforcement of any of those Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, by notice, require any person to attend and give evidence before the Commissioner or before any officer of the department authorised by the Commissioner in that behalf, and to produce all documents in the custody or under the control of that person which contain or which the Commissioner or the authorised officer considers likely to contain any such information.
+<details><summary>Amendment history</summary>
 
-(2) The Commissioner may require any such evidence to be given on oath and either orally or in writing, and for that purpose the Commissioner or the authorised officer may administer an oath.
+- Section 19: repealed, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-(3) No person summoned or examined under this section shall be excused from answering any question on the ground that the answer may incriminate the person or render the person liable to any penalty or forfeiture.
+</details>
 
-(4) No statement made by any such person in answer to any question put to the person shall in criminal proceedings be admissible against the person, except upon a charge of perjury against the person in respect of the person's testimony upon that examination.
+*\[Repealed\]*
 
-(5) The provisions of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) which relate to perjury are applicable to any inquiry under this section.
+<a id="LMS179730"></a>
 
-(6) A person required to attend before the Commissioner or an authorised officer may receive out of money appropriated by Parliament for the purpose such sum on account of travelling expenses and loss of time as the Commissioner thinks reasonable and orders accordingly.
-
-1974 No 133 s 19(1), (2), (2A), (2B), (4), (5)
+### Subpart 3AB Tax advice documents
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1): amended, on 29 August 2011, by [section 148](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389000) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 19(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Subpart 3AB heading: inserted, on 18 March 2019, by [section 11](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55316) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -2744,7 +3155,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 #### 20 Privilege for confidential communications between legal practitioners and their clients
 
-(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 19](#DLM350182), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), and [17I](#LMS181100), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
 
 - (a) it is a confidential communication passing between—
   - (i) a legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
@@ -2759,9 +3170,9 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 (3) Where the information or document consists wholly or partly of, or relates wholly or partly to investment receipts (being receipts arising or accruing on or after 1 April 1975 from any money lodged at any time with a legal practitioner for investment) of any person or persons (whether the legal practitioner, the practitioner's client or clients, or any other person or persons), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
-(4) Except as provided in subsection (1), no information or document shall for the purposes of [sections 16 to 19](#DLM350182), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907) be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and the practitioner's client.
+(4) Except as provided in subsection (1), no information or document shall for the purposes of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), and [17I](#LMS181100), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907) be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and the practitioner's client.
 
-(5) Where any person refuses to disclose any information or document on the ground that it is privileged under this section, the Commissioner or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the District Court Judge may require the information or document to be produced to the District Court Judge. An application under this subsection may be made in the course of an inquiry under [section 18](#DLM350412) to the District Court Judge who is holding the inquiry.
+(5) Where any person refuses to disclose any information or document on the ground that it is privileged under this section, the Commissioner or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the District Court Judge may require the information or document to be produced to the District Court Judge. An application under this subsection may be made in the course of an inquiry under [section 17J](#LMS181103) to the District Court Judge who is holding the inquiry.
 
 (6) Subject to subsection (3), this section shall apply to information and documents made or brought into existence whether before or after the commencement of this Act.
 
@@ -2772,6 +3183,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 <details><summary>Amendment history</summary>
 
 - Section 20 heading: replaced (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 20(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(1): amended, on 1 September 2013, by [section 302(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by [section 149(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(1): amended, on 26 July 1996, by [section 8](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392960) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -2780,10 +3192,11 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20(2): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(3): amended, on 29 August 2011, by [section 149(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(3): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 20(4): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(4): amended, on 29 August 2011, by [section 149(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(4): amended, on 26 July 1996, by [section 8](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392960) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(5): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(5): amended, on 29 August 2011, by [section 149(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20(5): amended (with effect on 1 April 1995), on 12 December 1995, by section 3(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 20(6): amended, on 29 August 2011, by [section 149(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(7): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
@@ -2793,7 +3206,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 #### 20B No requirement to disclose tax advice document
 
-(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), a person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16 to 19](#DLM350182) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), a person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), and [17I](#LMS181100) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
 
 (2) A document is eligible to be a tax advice document for a person if the document—
 
@@ -2823,6 +3236,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 <details><summary>Amendment history</summary>
 
 - Section 20B: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of requirement is given after 21 June 2005), by [section 122(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356032) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20B(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20B(1): amended, on 1 September 2013, by [section 302(11)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20B(1): amended, on 29 August 2011, by [section 150(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389002) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20B(1): amended, on 6 October 2009, by [section 600(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401597) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -2905,14 +3319,14 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 (4) A claim that a document is a tax advice document for a person must be made—
 
-- (a) if the requirement to disclose information is under [section 16](#DLM350182) or under section 16 and either of [sections 16B](#DLM350193) and [16C](#DLM350195)—
+- (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) or [17C](#LMS181067)—
   - (i) on the day on which the Commissioner or an officer of the department exercises the right of inspection or removal that leads to the claim:
   - (ii) by a later date to which the Commissioner agrees:
-- (b) if the requirement to disclose information is under [section 17](#DLM350197), by the date that is the later of the following:
+- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17C](#LMS181067), by the date that is the later of the following:
   - (i) the date that is given by the Commissioner in the request for disclosure of the information:
   - (ii) the date that is 28 days after the date of the request by the Commissioner for disclosure of the information:
-- (c) if the requirement to disclose information is under [section 17A](#DLM350404) or [section 18](#DLM350412), by the date on which the court requires the production of information:
-- (d) if the requirement to disclose information is under [section 19](#DLM350413), by the date on which the Commissioner requires the production of information:
+- (c) if the requirement to disclose information is under [section 17H](#LMS181097), [17J](#LMS181103), or [17K](#LMS181106), by the date on which the court requires the production of information:
+- (d) if the requirement to disclose information is under [section 17I](#LMS181100), by the date on which the Commissioner requires the production of information:
 - (e) if the requirement to disclose information is under a discovery obligation, by the date by which the discovery obligation requires the disclosure of information.
 
 (5) If a tax advisor acting on behalf of a person claims that a document is a tax advice document for the person, the claim must include notification by the tax advisor that the tax advisor is authorised to act on behalf of the person for the purposes of [sections 20C to 20G](#DLM350424).
@@ -2933,7 +3347,10 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20D(3)(d): amended, on 29 August 2011, by [section 152(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(3)(e): amended, on 29 August 2011, by [section 152(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(4): amended, on 29 August 2011, by [section 152(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20D(4)(a): amended, on 18 December 2006, by [section 174](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401591) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 20D(4)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20D(4)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20D(4)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20D(4)(d): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)(d): amended, on 6 October 2009, by [section 602(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401599) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(4)(e): inserted, on 6 October 2009, by [section 602(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401599) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(5): amended, on 2 June 2016, by [section 85](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516131) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -2967,12 +3384,12 @@ An information holder who is required to disclose information in relation to a p
 
 (2) A disclosure under subsection (1) of a description of tax contextual information from a document must be made—
 
-- (a) if the requirement to disclose information is under [section 16](#DLM350182) or under section 16 and either of [sections 16B](#DLM350193) and [16C](#DLM350195), by the date that is determined by the Commissioner:
-- (b) if the requirement to disclose information is under [section 17](#DLM350197) and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
+- (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) or [17C](#LMS181067), by the date that is determined by the Commissioner:
+- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17C](#LMS181067) and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
   - (i) the date that is given by the Commissioner in the requirement for disclosure of the description:
   - (ii) the date that is 28 days after the date of the requirement by the Commissioner for disclosure of the description:
-- (c) if the requirement to disclose information is under [section 17A](#DLM350404) or [section 18](#DLM350412), by the date on which the court requires the production of information:
-- (d) if the requirement to disclose information is under [section 19](#DLM350413), by the date on which the Commissioner requires the production of information:
+- (c) if the requirement to disclose information is under [section 17H](#LMS181097), [17J](#LMS181103), or [17K](#LMS181106), by the date on which the court requires the production of information:
+- (d) if the requirement to disclose information is under [section 17I](#LMS181100), by the date on which the Commissioner requires the production of information:
 - (e) if the requirement to disclose information is under a discovery obligation, by the date by which the discovery obligation requires the disclosure of information.
 
 (3) **Tax contextual information** for a tax advice document for a person is—
@@ -3007,7 +3424,10 @@ An information holder who is required to disclose information in relation to a p
 - Section 20F: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by [section 122(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356032) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 20F(1): amended, on 29 August 2011, by [section 154(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389006) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20F(2): amended, on 29 August 2011, by [section 154(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389006) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20F(2)(a): amended, on 18 December 2006, by [section 175](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401592) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 20F(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20F(2)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20F(2)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20F(2)(d): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20F(2)(d): amended, on 6 October 2009, by [section 603(1)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20F(2)(e): inserted, on 6 October 2009, by [section 603(1)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20F(5): amended, on 6 October 2009, by [section 603(2)](#DLM1401600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -3027,7 +3447,7 @@ An information holder who is required to disclose information in relation to a p
 
 (2) For the purposes of determining an application under this section, the District Court Judge, court, or Taxation Review Authority may require the document to be produced to the District Court Judge, court, or Taxation Review Authority.
 
-(3) An application under this section may be made in the course of an inquiry under [section 18](#DLM350412) to the District Court Judge who is holding the inquiry.
+(3) An application under this section may be made in the course of an inquiry under [section 17J](#LMS181103) to the District Court Judge who is holding the inquiry.
 
 (4) An application under this section may be made in the course of proceedings before a court or Taxation Review Authority.
 
@@ -3043,6 +3463,7 @@ An information holder who is required to disclose information in relation to a p
 - Section 20G(1)(b): replaced, on 6 October 2009, by [section 604(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20G(2): amended, on 29 August 2011, by [section 155(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389007) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(2): amended, on 6 October 2009, by [section 604(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20G(3): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20G(4): inserted, on 6 October 2009, by [section 604(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -3051,121 +3472,25 @@ An information holder who is required to disclose information in relation to a p
 
 #### 21 Information requisitions in relation to offshore payments
 
-(1) Where the Commissioner gives an information requisition to any person and the requisition concerns, wholly or in part, a deduction claimed by a taxpayer in respect of any offshore payment of the taxpayer, and—
-
-- (a) where the requisition was given to the taxpayer, the taxpayer fails to respond to the requisition, so far as that requisition relates to the offshore payment, within 90 days of the date of the mailing of the requisition; or
-- (b) where the requisition was given to a person other than the taxpayer, the person fails to respond to the requisition, so far as that requisition relates to the offshore payment, within 90 days of the date of the mailing of the requisition and the taxpayer fails to respond to the copy of the requisition required to be given to the taxpayer under subsection (6), so far as that requisition relates to the offshore payment, within 90 days of the date of the mailing of the copy of the requisition to the taxpayer,—
-
-the Commissioner may wholly or partly deny, in the course of making any assessment in respect of the taxpayer, the deduction claimed by the taxpayer in respect of the offshore payment and the assessment, to the extent of the deduction claimed by the taxpayer in respect of the offshore payment, shall not be disputed in any proceedings under [Part 8](#DLM355624) or [Part 8A](#DLM355922), notwithstanding the inclusion in any notice of objection or document filed in the proceedings of any ground or grounds objecting to or challenging the denial of the deduction, unless the taxpayer first establishes, in the proceedings,—
-
-- (c) where the requisition in which the offshore payment is referred to was given to the taxpayer, that the taxpayer responded to the requisition in relation to the offshore payment within 90 days of the date of the mailing of the requisition; or
-- (d) where the requisition in which the offshore payment is referred to was given to a person other than the taxpayer, that—
-  - (i) the person responded to the requisition in relation to the offshore payment within 90 days of the date of the mailing of the requisition; or
-  - (ii) the taxpayer responded to the copy of the requisition required to be given to the taxpayer under subsection (6) in relation to the offshore payment within 90 days of the date of the mailing of the requisition.
-
-(2) Where the Commissioner gives an information requisition to any person and the requisition concerns, either wholly or in part, a deduction claimed by a taxpayer in respect of any offshore payment and the person responds to the requisition, any evidence concerning the offshore payment that relates to any information or material sought by the Commissioner in the requisition shall not be admissible in any proceedings under [Part 8](#DLM355624) or [Part 8A](#DLM355922) in which any deduction in respect of the offshore payment is in issue, except to the extent to which—
-
-- (a) such evidence is provided or is referred to or is otherwise identified in the person's response to the requisition or in any other material in the possession of the Commissioner when the Commissioner gave the requisition to the person and is able to be verified by the Commissioner; or
-- (b) such evidence is provided to the Commissioner by the taxpayer, if the requisition was given to a person other than the taxpayer, within 90 days of the date of the mailing of the copy of the requisition required to be given to the taxpayer under subsection (6) and is able to be verified by the Commissioner.
-
-(3) Nothing in subsection (2) shall prevent the Commissioner from adducing any evidence in any proceedings.
-
-(4) Subsection (2) shall not apply unless the Commissioner, by a separate notice issued prior to or contemporaneously with a notice of assessment, notifies the taxpayer claiming a deduction in respect of any offshore payment referred to in any requisition that the Commissioner considers that,—
-
-- (a) the taxpayer; or
-- (b) if the requisition was given to a person other than the taxpayer, the person to whom the requisition was given,—
-
-has not furnished sufficient information or material to sustain a deduction claimed by the taxpayer in respect of any offshore payment referred to in the requisition.
-
-(5) For the purposes of this section,—
-
-- (a) any requisition; and
-- (b) any notice given by the Commissioner under subsection (6)—
-
-that is given by the Commissioner to a person that is—
-
-- (c) an agent for a partnership; or
-- (d) a partner in a partnership,—
-
-shall be deemed to be given by the Commissioner to every partner in the partnership.
-
-(6) A copy of every notice given under subsection (1) or subsection (2), if given to a person other than the taxpayer who has claimed a deduction in respect of an offshore payment, shall be given to the taxpayer who has claimed a deduction in respect of the offshore payment; and, for the purposes of [section 14](#DLM350156), every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the taxpayer.
-
-(7) For the purposes of this section, a response to a requisition or a copy of that response shall be deemed not to include an actual response which does not fulfil the requirements of the Commissioner under [section 17](#DLM350197) set out in the requisition.
-
-(8) In this section—
-
-**information requisition**, or **requisition**, in relation to any person, means a notice—
-
-- (a) given by the Commissioner to the person giving notice of the exercise by the Commissioner of any power under [section 17](#DLM350197); and
-- (b) requiring the person to furnish any information or produce for inspection any documents or verify by statutory declaration or otherwise any information or particulars as specified in the notice
-
-**offshore payment**, in relation to a taxpayer, means an amount of expenditure or loss incurred or purportedly incurred by the taxpayer on or after 1 August 1986 to—
-
-- (a) a person outside New Zealand; or
-- (b) a person (whether in or outside New Zealand) associated with or acting for or on behalf of or in a fiduciary capacity in relation to a person outside New Zealand; or
-- (c) a person in New Zealand who, in the opinion of the Commissioner, may in consequence of the expenditure or loss incurred by the taxpayer (whether or not in consequence of any other thing and whether or not as an immediate or eventual consequence) make a payment—
-  - (i) to a person outside New Zealand; or
-  - (ii) to a person of the kind first referred to in this paragraph.
-
-1976 No 65 s 21A
-
 <details><summary>Amendment history</summary>
 
-- Section 21(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 21(1): amended, on 1 October 1996, by [section 9(1)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on 1 October 1996, by [section 9(1)(b)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on 1 October 1996, by [section 9(1)(c)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on 1 October 1996, by [section 9(1)(d)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 21(2): amended, on 1 October 1996, by [section 9(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(2): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(4): amended, on 2 June 2016, by [section 86](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516132) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 21(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 21(4): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(6): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 21(8) **assessment**: repealed, on 1 October 1996, by [section 9(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(8) **information requisition**, or **requisition**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 21(8) **information requisition**, or **requisition** paragraph (b): amended, on 29 August 2011, by [section 156](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389008) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 21: repealed, on 18 March 2019, by [section 13](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55318) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS57670"></a>
 
 #### 21BA Information required to be provided by large multinational group
 
-(1) This section applies if the Commissioner notifies a member of a large multinational group by a notice (the **information demand**) that the member is required under [section 17](#DLM350197) to provide information relating to the large multinational group or to a member of the large multinational group, and the member—
-
-- (a) fails to provide, by the date that is 3 months after the information demand (the **demand date**), a response to the information demand:
-- (b) provides, by the demand date, a response that the Commissioner considers to be misleading because it contains misleading information or omits relevant information:
-- (c) provides, by the demand date, a response that the Commissioner considers omits information, whether or not in the knowledge, possession, or control of the member, required by the information demand for the calculation of—
-  - (i) an arm’s length amount for a cross-border transaction:
-  - (ii) an amount of profit attributable to a permanent establishment in New Zealand of the member or another member of the large multinational group:
-- (d) provides, by the demand date, a response that the Commissioner considers does not fulfil the requirements of the information demand.
-
-(2) The Commissioner must notify the member by a further notice that if the member does not provide a satisfactory response to the information demand before the date (the **information deadline**) that is 1 month after the date of the further notice,—
-
-- (a) the Commissioner may rely on the information held by the Commissioner in exercising the Commissioner’s powers to prosecute, penalise, assess, or reassess the member or other members of the large multinational group for a tax year to which the information required by the information demand relates; and
-- (b) information required by the information demand and not provided to the Commissioner by the information deadline will not be allowed as evidence for use by the member or other member of the large multinational group in a dispute concerning an action of the Commissioner referred to in paragraph (a).
-
-(3) If a member of a large multinational group disputes a prosecution, imposition of a penalty, assessment, or reassessment, relating to a tax year, and information that is required by an information demand and relates to the tax year is not provided to the Commissioner before the information deadline, the information that is not the subject of a court order under subsection (4) is not—
-
-- (a) allowed as evidence for use by the member in a disputes procedure under [Part 4A](#DLM353135):
-- (b) admissible as evidence for the member in proceedings under [Part 8](#DLM355624) or [Part 8A](#DLM355922), or other proceedings.
-
-(4) A member of a large multinational group is allowed to use information in a way that would otherwise be prevented by subsection (3) if a court or Authority—
-
-- (a) determines that obtaining the information in response to the information demand would have required an investment by the member of time and resources that would have been unreasonable in relation to the relevance of the information to the tax issues involved; and
-- (b) determines that admission of the evidence is necessary to avoid manifest injustice to the member; and
-- (c) orders that the information be allowed or admissible as evidence in the proceedings.
-
 <details><summary>Amendment history</summary>
 
-- Section 21BA: inserted, on 27 June 2018, by [section 57](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506029) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section 21BA: repealed, on 18 March 2019, by [section 14](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55319) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 ### Taxpayer's obligations to keep records
 
@@ -3586,10 +3911,10 @@ provided that this subsection shall not require retention of any records, pay sh
 - (a) **M** for primary employment earnings when the employee is not entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
 - (ab) **ME** for primary employment earnings when the employee is entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
 - (b) *\[Repealed\]*
-- (bb) **SB** for secondary employment earnings for an employee whose annual income is not more than $14,000:
-- (c) **S** for secondary employment earnings for an employee whose annual income is more than $14,000 but not more than $48,000:
-- (d) **SH** for secondary employment earnings for an employee whose annual income is more than $48,000 but is not more than $70,000:
-- (e) **ST** for secondary employment earnings for an employee whose annual income is more than $70,000:
+- (bb) **SB** for secondary employment earnings for an employee whose total PAYE income payments are not more than $14,000:
+- (c) **S** for secondary employment earnings for an employee whose total PAYE income payments are more than $14,000 but not more than $48,000:
+- (d) **SH** for secondary employment earnings for an employee whose total PAYE income payments are more than $48,000 but is not more than $70,000:
+- (e) **ST** for secondary employment earnings for an employee whose total PAYE income payments are more than $70,000:
 - (f) **CAE** for salary or wages for employment as a casual agricultural employee:
 - (g) **EDW** for salary or wages for employment as an election day worker:
 - (gb) **NSW** for salary or wages for employment as a non-resident seasonal worker.
@@ -3620,10 +3945,14 @@ provided that this subsection shall not require retention of any records, pay sh
 - Section 24B(3)(ab): inserted, on 1 April 2009, by [section 39(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(b): repealed, on 1 April 2013 (applying for the 2013–14 and later tax years), by [section 10(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482535) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 24B(3)(bb): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 130(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226650) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 24B(3)(bb): amended, on 18 March 2019, by [section 21](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55344) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)(c): replaced, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)(c): amended, on 18 March 2019, by [section 21](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55344) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)(c): amended (with effect on 1 April 2010), on 29 March 2018, by [section 278(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175692) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 24B(3)(d): replaced, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)(d): amended, on 18 March 2019, by [section 21](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55344) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)(e): replaced, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)(e): amended, on 18 March 2019, by [section 21](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55344) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3)(gb): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by [section 607(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401604) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 24B(3)(h): repealed, on 2 June 2016, by [section 88(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516134) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24B(3B): inserted, on 2 June 2016, by [section 88(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516134) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -3919,7 +4248,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 #### 24LB Schedular tax rate elected by payee
 
-(1) A person who is entitled to receive a schedular payment (the **payee**) may choose the tax rate, to 1 decimal place, to be applied to the payment for the purposes of section RD 10B(3)(a) of the Income Tax Act 2007 (the **elected rate**).
+(1) A person who is entitled to receive a schedular payment (the **payee**) may choose the tax rate, to 1 decimal place, to be applied to the payment for the purposes of [section RD 10B(3)(a)](../2007/97-income-tax-act-2007.md#DLM7273014) of the Income Tax Act 2007 (the **elected rate**).
 
 (2) The elected rate must be a minimum of—
 
@@ -4327,17 +4656,20 @@ A person who receives a payment of resident passive income, that is interest, mu
 
 (1) An investor in a multi-rate PIE must notify the PIE of their tax file number within 6 weeks of the date on which they become an investor in the PIE.
 
-(2) Subsection (1) does not apply to an investor who—
+(2) Subsection (1) does not apply to—
 
-- (a) is non-resident; and
-- (b) does not have a tax file number; and
-- (c) provides the equivalent of their tax file number for the country or territory where they reside for tax purposes, or a declaration if they are unable to provide this number.
+- (a) an investor who—
+  - (i) is non-resident; and
+  - (ii) does not have a tax file number; and
+  - (iii) provides the equivalent of their tax file number for the country or territory where they reside for tax purposes, or a declaration if they are unable to provide this number:
+- (b) an investor in a multi-rate PIE that is listed on a recognised exchange in New Zealand.
 
 (3) Despite subsection (2), if an investor in a multi-rate PIE is a non-resident who becomes a resident, the investor must immediately notify the PIE that they have become resident. The 6-week period referred to in subsection (1) starts to run from the date of the notification of residency.
 
 <details><summary>Amendment history</summary>
 
 - Section 28B: replaced, on 1 April 2018, by [section 290](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175734) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 28B(2): replaced (with effect on 1 April 2018), on 18 March 2019, by [section 28](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145058) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -4620,7 +4952,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - (a) by 31 May after the end of the tax year, if the PIE is not a superannuation fund or retirement savings scheme; or
 - (b) by 30 June after the end of the tax year, if the PIE is a superannuation fund or retirement savings scheme.
 
-(5) The PIE must, at least once in a tax year, ask an investor to provide their tax rate under [sections HM 56 to HM 59](../2007/97-income-tax-act-2007.md#DLM2888834) of that Act. However, this subsection does not apply in relation to a foreign investment PIE and a notified foreign investor.
+(5) The PIE must, at least once in a tax year, ask an investor to provide their tax rate under [sections HM 56 to HM 58](../2007/97-income-tax-act-2007.md#DLM2888834) of that Act. However, this subsection does not apply in relation to a foreign investment PIE and a notified foreign investor.
 
 (6) The PIE must ask a person when they become an investor to provide their tax file number to the PIE. For each investor for whom no tax file number is held, the PIE must, at least once in a tax year, ask the investor to provide their tax file number.
 
@@ -4643,7 +4975,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - Section 31C(2C): inserted, on 29 August 2011, by [section 159(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(3): replaced, on 1 April 2011, by [section 144](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425824) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 31C(4): replaced, on 1 April 2011, by [section 144](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425824) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 31C(5): amended, on 29 August 2011, by [section 159(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(5): amended, on 18 March 2019, by [section 29](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55352) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 31C(7): inserted, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(8): inserted, on 29 August 2011, by [section 159(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819756) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(9): inserted, on 17 July 2013, by [section 111](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256415) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -4773,7 +5105,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
   - (i) who has met their obligation to file a return of income under the Inland Revenue Acts within the time allowed; and
   - (ii) whose annual gross income for the tax year for which they last filed a return of income is more than $2,000,000:
 - (j) a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
-- (k) a person who derives in a tax year an amount that is exempt income under [sections CW 38(2)](../2007/97-income-tax-act-2007.md#DLM1513260), [CW 39(2)](../2007/97-income-tax-act-2007.md#DLM1513263), [CW 40 to CW 52](../2007/97-income-tax-act-2007.md#DLM1513267), and [CW 64](../2007/97-income-tax-act-2007.md#DLM1513324) of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
+- (k) a person who derives in a tax year an amount that is exempt income under [sections CW 38(2)](../2007/97-income-tax-act-2007.md#DLM1513260), [CW 38B(2)](../2007/97-income-tax-act-2007.md#LMS179105), [CW 39(2)](../2007/97-income-tax-act-2007.md#DLM1513263), [CW 40 to CW 52](../2007/97-income-tax-act-2007.md#DLM1513267), and [CW 64](../2007/97-income-tax-act-2007.md#DLM1513324) of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
 - (kb) a Board of Trustees that is constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (kc) a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (kd) a tertiary education subsidiary that derives exempt income under [section CW 55BA](../2007/97-income-tax-act-2007.md#DLM1777033) of the Income Tax Act 2007:
@@ -4795,6 +5127,7 @@ A life insurer (the **transferor**) that transfers a life insurance policy to an
 - Section 32E(2)(ec): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(ed): inserted, on 6 October 2009, by [section 616(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(i)(ii): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 616(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)(k): amended, on 18 March 2019, by [section 30](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55353) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 32E(2)(k): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 29 March 2018, by [section 293(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175738) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 32E(2)(kb): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)(kc): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -5257,78 +5590,13 @@ A return purporting to be made by or on behalf of any person shall for all purpo
 
 #### 34B Commissioner to list tax agents
 
-(1) The Commissioner must compile and maintain a list of persons who are tax agents.
-
-(2) A person is eligible to be a tax agent if the person—
-
-- (a) prepares the returns of income required to be furnished for 10 or more taxpayers; and
-- (b) is one of the following:
-  - (i) a practitioner carrying on a professional public practice:
-  - (ii) a person carrying on a business or occupation in which returns of income are prepared:
-  - (iii) the Māori Trustee.
-
-(3) A person who is not a tax agent and who is eligible to be a tax agent may give a notice (the **application**) to the Commissioner in a form approved by the Commissioner—
-
-- (a) stating that the person wishes to be listed as a tax agent; and
-- (b) providing the information required by subsection (11), if the person is not a natural person; and
-- (c) providing any other information required by the Commissioner.
-
-(4) The Commissioner may request further information from the person (the **applicant**) making the application and obtain information relating to the applicant from other persons before deciding whether to list the applicant as a tax agent.
-
-(5) The Commissioner must list the applicant as a tax agent if the Commissioner is satisfied by the available information that—
-
-- (a) the applicant is entitled to make the application; and
-- (b) listing the applicant as a tax agent would not adversely affect the integrity of the tax system.
-
-(6) An applicant is listed as a tax agent from the date given in the Commissioner's notice advising the applicant of the Commissioner's decision to list the applicant as a tax agent.
-
-(7) The Commissioner must refuse to list an applicant as a tax agent if the Commissioner is satisfied that—
-
-- (a) the applicant is not entitled to make the application:
-- (b) listing the applicant as a tax agent would adversely affect the integrity of the tax system.
-
-(8) The Commissioner may remove a person from the list of tax agents if the Commissioner is satisfied that—
-
-- (a) the applicant is not eligible to be a tax agent:
-- (b) continuing to list the applicant as a tax agent would adversely affect the integrity of the tax system.
-
-(9) Before refusing to put a person on the list of tax agents, or removing a person from the list, the Commissioner must—
-
-- (a) give notice to the person of the Commissioner's reasons for the proposed decision:
-- (b) consider any arguments against the proposed decision that are provided by the person within the period, beginning from the day of the notice,—
-  - (i) of 30 days, unless subparagraph (ii) or (iii) applies; or
-  - (ii) allowed by the Commissioner of less than 30 days, if the Commissioner considers such a period is necessary to protect the integrity of the tax system; or
-  - (iii) allowed by the Commissioner of more than 30 days, if the Commissioner considers such a period is appropriate in the circumstances.
-
-(10) A person listed as a tax agent is removed from the list on the date of the Commissioner's notice that advises the person of the Commissioner's decision to remove the person from the list.
-
-(11) An entity that is not a natural person must provide to the Commissioner the information described in subsection (12) if the entity—
-
-- (a) makes an application under subsection (3):
-- (b) is a tax agent who—
-  - (i) has not made an application under subsection (3) and has not previously provided information to the Commissioner as required by this subsection:
-  - (ii) has previously provided information to the Commissioner as required by this subsection and that information is inaccurate.
-
-(12) The information that subsection (11) requires an entity to provide to the Commissioner consists of the names of the following persons:
-
-- (a) each person having the duties of tax manager, chief financial officer, chief executive officer, or director, if the entity is a body corporate other than a closely-held company:
-- (b) each shareholder of the entity, if the entity is a closely-held company:
-- (c) each partner in the entity, if the entity is a partnership:
-- (d) each member of the entity, if the entity is an unincorporated body.
-
-(13) An entity that is a tax agent and is required by subsection (11) to provide information to the Commissioner must provide the information by—
-
-- (a) the day 12 months after the day on which the [Taxation (Business Taxation and Remedial Matters) Act 2007](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171700) receives the Royal assent, if the entity has not made an application under subsection (3) and has not previously provided information to the Commissioner as required by subsection (11):
-- (b) the end of the 12-month period beginning from the first day on which the information most recently provided to the Commissioner as required by subsection (11) is inaccurate.
-
 <details><summary>Amendment history</summary>
 
-- Section 34B: inserted, on 19 December 2007, by [section 199](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172159) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 34B(2)(b)(iii): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 34B(6): amended, on 2 June 2016, by [section 108(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516156) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 34B(10): amended, on 2 June 2016, by [section 108(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516156) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 34B: repealed, on 18 March 2019, by [section 33](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55356) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351125"></a>
 
@@ -6372,7 +6640,7 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 
 (7) In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007, be a PAYE income payment.
 
-(8) For the purposes of the new rules relating to the delivery of employment income information set out in [section 200](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175448) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, the Governor-General may, by Order in Council, on the recommendation of the Minister of Revenue, make regulations providing—
+(8) For the purposes of the new rules relating to the delivery of employment income information set out in [section 275](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175666) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, the Governor-General may, by Order in Council, on the recommendation of the Minister of Revenue, make regulations providing—
 
 - (a) the nature and type of errors that are able to be corrected by an employer or PAYE intermediary:
 - (b) the manner in which errors in employment income information may be corrected and the specifications for the correction of particular errors in employment income information:
@@ -6403,6 +6671,7 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 - Section 46(7): amended (with effect on 30 March 2017), on 29 March 2018, by [section 311](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12373) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 46(8): inserted, on 29 March 2018, by [section 312](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 46(8): amended (with effect on 29 March 2018), on 18 March 2019, by [section 42](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145059) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 46(9): inserted, on 29 March 2018, by [section 312](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -6422,7 +6691,7 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 
 (3) Where the Commissioner receives information from the Corporation, the Commissioner may cause a comparison of the information to be made with the information held by the Commissioner which relates to that person in order to assess the entitlement of that person, or of the person with whom that person lives in a marriage, civil union, or de facto relationship, to the child tax credit.
 
-(4) Notwithstanding [section 81](#DLM352409), access by a person to information in respect of that person provided to the Commissioner by the Corporation shall be governed by the provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Notwithstanding [section 18(1)](#DLM350412), access by a person to information in respect of that person provided to the Commissioner by the Corporation shall be governed by the provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
 (5) In this section,—
 
@@ -6445,6 +6714,7 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 - Section 46A(3): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(1)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 46A(4): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 46A(5) **child tax credit**: inserted, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(2)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 46A(5) **child tax credit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 46A(5) **Corporation**: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
@@ -7126,6 +7396,7 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 <details><summary>Amendment history</summary>
 
 - Section 55B: inserted, on 29 March 2018, by [section 323](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175768) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 55B(1): replaced (with effect on 29 March 2018), on 18 March 2019, by [section 44(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55366) (and see [section 44(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55366) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -8480,7 +8751,7 @@ is conclusive of whether an event referred to in this Part has occurred.
 
 (1) This section applies to applications made under [section MF 1](../2007/97-income-tax-act-2007.md#DLM1518577) of the Income Tax Act 2007.
 
-(2) An application by a person who wants to be paid their tax credit (other than a parental tax credit) by instalment must be made before the selected period starts.
+(2) An application by a person who wants to be paid their tax credit, other than a parental tax credit, by instalment must not be made after the selected period starts, unless the first day of the selected period is on or after the first day of the tax year in which the application is made.
 
 (3) A person who wants to be paid their parental tax credit by instalment must apply no later than 3 months after the date of the dependent child’s birth.
 
@@ -8493,6 +8764,7 @@ is conclusive of whether an event referred to in this Part has occurred.
 <details><summary>Amendment history</summary>
 
 - Section 80KA: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KA(2): replaced (with effect on 1 July 2018), on 18 March 2019, by [section 46](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145060) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -8686,7 +8958,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 - (a) is notified under [section 80KG](#DLM1258198); or
 - (b) considers that a notice of entitlement given to a person no longer applies; or
-- (c) is advised by the chief executive of the administering department, under an information sharing agreement referred to in [section 81A](#DLM5047800), that the person is also receiving a tax credit from the chief executive or will receive a tax credit from the chief executive.
+- (c) is advised by the chief executive of the administering department, under an information sharing agreement referred to in [section 18E(2)](#LMS181144), that the person is also receiving a tax credit from the chief executive or will receive a tax credit from the chief executive.
 
 (2) The Commissioner may, on notifying the person,—
 
@@ -8698,6 +8970,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 <details><summary>Amendment history</summary>
 
 - Section 80KH: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KH(1)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 80KH(1)(c): amended, on 31 August 2017, by [section 323](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030613) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -8755,7 +9028,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 #### 80KK Payment by instalment of family tax credit and Best Start tax credit (without abatement)
 
-(1) This section applies when the Commissioner considers, on the basis of information provided under an information sharing agreement referred to in [section 81A](#DLM5047800) by the chief executive, that a person is entitled to—
+(1) This section applies when the Commissioner considers, on the basis of information provided under an information sharing agreement referred to in [section 18E(2)](#LMS181144) by the chief executive, that a person is entitled to—
 
 - (a) the family tax credit:
 - (b) the Best Start tax credit.
@@ -8787,6 +9060,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 - Section 80KK: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80KK heading: amended, on 1 July 2018, by [section 31(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 80KK(1): amended, on 1 July 2018, by [section 31(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(1): amended, on 31 August 2017, by [section 324](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030614) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 80KK(1)(a): inserted, on 1 July 2018, by [section 31(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -8891,7 +9165,9 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
   - (i) the person is entitled to receive a WFF tax credit for which the amount of the family credit abatement or the Best Start credit abatement, as applicable, is zero; or
   - (ii) the chief executive is authorised by an Order in Council made under [section 225A](#DLM359315) to pay the person a WFF tax credit for which the family credit abatement or the Best Start credit abatement, as applicable, is more than zero.
 
-(2) When paying the income-tested benefit, the chief executive must pay to the person the WFF tax credit that the chief executive considers that the person is entitled to at the time of the payment.
+(2) When paying the income-tested benefit, the chief executive must pay to the person the WFF tax credit that the chief executive considers that the person is entitled to at the time of the payment, unless the chief executive and the Commissioner agree that the Commissioner will, and the chief executive will not, pay to the person, or each person in a class of persons to which the person belongs, the WFF tax credit that they are entitled to receive.
+
+(3) An agreement between the chief executive and the Commissioner referred to in subsection (2) may be terminated by agreement between the chief executive and the Commissioner.
 
 2004 No 35 [s KD 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -8902,7 +9178,9 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 - Section 80KN(1)(b)(i): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KN(1)(b)(ii): amended, on 1 July 2018, by [section 32(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512382) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KN(1)(b)(ii): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KN(2): amended (with effect on 1 July 2018), on 18 March 2019, by [section 48(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145061) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 80KN(2): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KN(3): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 48(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145061) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -9178,452 +9456,83 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 ## Part 4 Secrecy
 
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="DLM352409"></a>
 
 #### 81 Officers to maintain secrecy
 
-(1) An Inland Revenue officer must maintain, and must assist in maintaining, the secrecy of all matters relating to the legislation described in subsection (1C), and the officer must not communicate any such matter, except for the purpose of carrying into effect that legislation or under subsection (1B).
-
-(1B) Despite subsection (1), an Inland Revenue officer may communicate a matter if—
-
-- (a) the communication is for the purpose of executing or performing a duty of the Commissioner, or for the purpose of supporting the execution or performance of such a duty; and
-- (b) the Commissioner considers that such communication is reasonable with regard to the relevant purpose described in paragraph (a), and with regard to the following:
-  - (i) the Commissioner's obligation at all times to use best endeavours to protect the integrity of the tax system; and
-  - (ii) the importance of promoting compliance by taxpayers, especially voluntary compliance; and
-  - (iii) any personal or commercial impact of the communication; and
-  - (iv) the resources available to the Commissioner; and
-  - (v) the public availability of the information.
-
-(1BB) An Inland Revenue officer does not breach subsection (1) in relation to a communication of a matter by an Inland Revenue officer who—
-
-- (a) makes the communication to a person (the **recipient**) who is an Inland Revenue officer or a person to whom [section 87](#DLM353116) applies; and
-- (b) makes the communication at a place, and in conditions relating to the secrecy of information, in which the Commissioner expects Inland Revenue officers to perform their duties; and
-- (c) does not intend, and takes the care that is reasonable in the place and conditions to prevent, the receipt of the communication by the recipient.
-
-(1C) For the purposes of subsection (1), the legislation is—
-
-- (a) the Inland Revenue Acts, or another Act that is or was administered by or in Inland Revenue:
-- (b) the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the Accident Insurance Act 1998, the Accident Rehabilitation and Compensation Insurance Act 1992, or the Accident Compensation Act 1982:
-- (c) the New Zealand Superannuation Act 1974:
-- (d) any Act that imposes taxes or duties payable to the Crown.
-
-(1D) For the purposes of subsection (1), before an Inland Revenue officer performs their first official duty as an officer, they must make a declaration of secrecy and fidelity in the form prescribed by the Commissioner.
-
-(1E) The declaration may be made before—
-
-- (a) the Commissioner; or
-- (b) an officer of Inland Revenue; or
-- (c) a person authorised by or under the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) to take statutory declarations.
-
-(1F) An Inland Revenue officer who has made a declaration of secrecy or fidelity under an earlier taxation secrecy or fidelity section corresponding to this one, or who was treated as making such a declaration, is treated as having made a declaration to maintain secrecy and fidelity under this section.
-
-(2) *\[Repealed\]*
-
-(3) Without limiting the generality of subsections (1) and (1B), no officer of the department shall be required to produce in any court or tribunal any document or to divulge or communicate to any court or tribunal any matter or thing coming under the officer's notice in the performance of the officer's duties as an officer of the department, except when it is necessary to do so for the purpose of—
-
-- (a) carrying into effect—
-  - (i) the Inland Revenue Acts, including all Acts, whether repealed or not, at any time administered by the department; or
-  - (ii) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
-  - (iii) any other enactment imposing taxes or duties payable to the Crown; or
-- (b) carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974.
-
-(4) Nothing in subsection (1), (1B) or (3) shall be deemed to prohibit the Commissioner from—
-
-- (a) communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the department:
-
-  provided that no communication under this paragraph shall be made in respect of any person to whom any such money was payable, or by, or for, or on behalf of, whom any such money was entrusted, unless that person or that person's legal personal representative, or, where that person is a company, the authorised officer of that company, consents to the communication:
-
-- (b) divulging or communicating any matter or thing or producing in any court any document, that the Commissioner considers desirable for the purposes of any investigation into any suspected offence or prosecution under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), where the investigation or prosecution is in relation to any tax imposed or payable or any refund made or claimed under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), and any such matter or thing shall be deemed to be divulged or communicated and any such document shall be deemed to be produced for the purpose of carrying into effect the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
-- (c) divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any court any document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) of subsection (1)(a) or any other enactment imposing taxes or duties payable to the Crown:
-- (d) communicating to any officer, being an employee of Statistics New Zealand, any information, being information—
-  - (i) which that officer is authorised by that department to receive; and
-  - (ii) which the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that officer to carry out any official duty lawfully imposed on the officer by the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md):
-- (e) communicating to any officer, being an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information, being information—
-  - (i) which that officer is authorised by the Secretary (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to receive; and
-  - (ii) which the Commissioner considers is not undesirable to disclose and is essential to enable that officer to carry out any duty lawfully conferred on that officer relating to the preparation of taxation revenue forecasts:
-- (eb) communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
-  - (i) the person is authorised by the department or Ministry to receive; and
-  - (ii) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
-- (ec) communicating to a person who is an officer or employee of the Ministry of Business, Innovation, and Employment, WorkSafe New Zealand, or an agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015, information that—
-  - (i) the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
-  - (ii) the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation:
-- (f) communicating to any person, being an officer, employee, or agent of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
-  - (i) which the person is authorised by the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
-  - (ii) which is communicated to that person for the purposes of [section 82](#DLM352455) or [section 85A](#DLM352698) or [section 85K](#DLM352885):
-- (fa) communicating to any person, being an officer, employee, or agent of the Regulator for the purposes of the Accident Insurance Act 1998 any information, being information—
-  - (i) which the person is authorised by the Regulator to receive; and
-  - (ii) which is communicated to that person for the purposes of section 370 or section 371 of the Accident Insurance Act 1998:
-- (fb) communicating to any person, being a member, an employee, or an agent of the Board established by [section 8](../2005/39-charities-act-2005.md#DLM345011) of the Charities Act 2005 or the chief executive defined in [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of that Act, any information, being information—
-  - (i) that the person is authorised by that Board or chief executive to receive; and
-  - (ii) that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the powers of that Board or chief executive or the performance of their functions and duties under that Act:
-- (fc) communicating to a person who is a member, employee, or agent, of the New Zealand Customs Service, information that—
-  - (i) the person is authorised by the New Zealand Customs Service to receive; and
-  - (ii) relates to a person who is liable to pay financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
-  - (iii) the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in [sections 307](../2018/4-customs-and-excise-act-2018.md#DLM7039701) and [313](../2018/4-customs-and-excise-act-2018.md#DLM7039738) of the Customs and Excise Act 2018:
-- (g) communicating to an authorised person under [section 207](../2011/62-student-loan-scheme-act-2011.md#DLM3180418) of the Student Loan Scheme Act 2011 any information specified in subsection (1) of that section in accordance with subsection (1) of that section:
-- (gb) communicating to the chief executive of the New Zealand Customs Service under [section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
-- (gba) communicating to a contact person (within the meaning of [section 193A](../2011/62-student-loan-scheme-act-2011.md#DLM4428926) of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
-- (gbb) communicating to a person referred to in [section 209A(2)](../2011/62-student-loan-scheme-act-2011.md#DLM6847758) of the Student Loan Scheme Act 2011 any information specified in subsection (3) of that section for the purposes set out in subsection (1) of that section:
-- (gc) communicating to any authorised person (as defined in [section 98(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451274) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
-- (h) communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner:
-- (i) communicating to any person, or employee of that person, being a person engaged by the Commissioner for the performance of services necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner, such information as the Commissioner considers necessary for the performance of those services:
-- (j) communicating to a person information requested by the person if—
-  - (i) the information is statistical or other general information that is in the public interest to communicate; and
-  - (ii) the information does not reveal the identity of a taxpayer; and
-  - (iii) the Commissioner considers that it is reasonable to communicate the information with regard to the considerations described in subsection (1B)(b)(i) to (v):
-- (k) communicating any information to any authorised officer of the Government of any country or territory outside New Zealand where the application of a provision of any of the Inland Revenue Acts affecting the incidence of tax or duty is expressed to be conditional on the existence of a reciprocal law or concession in any such country or territory, or where under a provision in any of the Inland Revenue Acts a reciprocal arrangement has been made with the Government of any such country or territory affecting the incidence of tax or duty:
-
-  provided that any such communication shall be limited to such information as is necessary to enable that Government to give effect to the reciprocal law or concession or to the reciprocal arrangement:
-
-- (l) permitting a copy of, or details of and from, any document or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such document or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in a manner as the Commissioner prescribes in that behalf:
-
-  provided that no information shall be given under this paragraph unless the Commissioner—
-
-  - (i) is satisfied that such information is readily available in the department; and
-  - (ii) considers it reasonable and practicable to give that information:
-- (lb) communicating, to a person who is named under [section RP 18](../2007/97-income-tax-act-2007.md#DLM1520539) of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
-- (lc) communicating to a taxpayer whose return of income is being or has been prepared by another person as an agent of the taxpayer—
-  - (i) whether the person is listed as a tax agent:
-  - (ii) any decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
-- (ld) communicating information relating to a person (the **software client**), who uses an accepted software package to communicate information to, and receive information from, the Commissioner,—
-  - (i) to a person, or an employee or agent of a person, who maintains the accepted software package for the software client; and
-  - (ii) as a consequence of communicating the information to the software client using the accepted software package:
-- (m) publishing a product ruling issued under [Part 5A](#DLM353678):
-- (mb) publishing a list of organisations that are approved organisations:
-- (mc) publishing the name of a company that has given the Commissioner a notice under [section EX 33B(1)(b) or (2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
-- (n) communicating to any Registrar, in accordance with [section 104A](../1957/87-summary-proceedings-act-1957.md#DLM312600) of the Summary Proceedings Act 1957, any information required under subsection (1) of that section:
-- (nb) communicating, to a person (the **officer**) who is an officer or employee of a public sector agency, as defined in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information if—
-  - (i) the officer is authorised by the public sector agency to receive the information; and
-  - (ii) the information relates to a record of the voice of a person (the **client**), used by the Commissioner to verify the identity of the client, or relates to an analysis of the record; and
-  - (iii) the information is obtained, held, and communicated by the Commissioner for a purpose relating to verifying the identity of the client; and
-  - (iv) the public sector agency is authorised by the client to receive the information; and
-  - (v) the Minister of Revenue has been notified by the Commissioner that such information will be communicated to the public sector agency:
-- (o) *\[Repealed\]*
-- (ob) communicating to a relevant professional body appropriate details of a failure by 1 of its members to satisfy, as agent, a person’s liability to pay RLWT in accordance with the RLWT rules:
-- (p) communicating, for the purpose of [section 85F](#DLM352842), information to a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive the information by the chief executive of the New Zealand Film Commission:
-- (q) communicating, for the purpose of [section 85H](#DLM352871), information to a person who is an officer, employee, or agent of the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) and who is authorised to receive the information by the chief executive of that department:
-- (r) communicating to the FMA the following information, provided that the Commissioner considers it not undesirable to disclose the information and the information is reasonably necessary to enable the FMA to perform its duties or functions or exercise its powers:
-  - (i) individual or aggregate information relating to a member of a KiwiSaver scheme or a complying superannuation fund (as those terms are defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
-  - (ii) individual or aggregate information relating to a KiwiSaver scheme or a complying superannuation fund:
-  - (iii) information arising from the performance of the Commissioner's duties or functions, or the exercise of the Commissioner's powers, in relation to the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) or a provision of an Inland Revenue Act that is relevant to the KiwiSaver Act 2006:
-- (s) communicating to any person, being a member of the New Zealand Police, any information, being information—
-  - (i) that the person is authorised by the Commissioner of Police to receive; and
-  - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
-- (sa) allowing the Director-General of an intelligence and security agency (as defined in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017), or an employee of that intelligence and security agency authorised by the Director-General for that purpose, access to information specified in a permission given under [section 137](../2017/10-intelligence-and-security-act-2017.md#DLM6921160) or [138](../2017/10-intelligence-and-security-act-2017.md#DLM6921161) of the Intelligence and Security Act 2017:
-- (sb) communicating, for the purpose of [section 85M](#DLM7227349), information relating to some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to the Registrar of Companies:
-- (sc) communicating, for the purpose of [section 85N](#DLM7227350), information relating to a taxpayer and reportable unpaid tax to an approved credit reporting agency:
-- (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
-- (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section:
-- (v) communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 86](../2017/30-land-transfer-act-2017.md#DLM6640700) of the Land Transfer Act 2017 any information specified in subsection (1) of that section for the purpose set out in that subsection:
-- (w) communicating to an officer, employee, or agent of Callaghan Innovation, information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007:
-- (x) communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910), information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007:
-- (y) communicating to a person who is an authorised officer of the department for the time being responsible for the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) any information that is—
-  - (i) primary business data (as defined in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016) for inclusion in the New Zealand Business Number Register; or
-  - (ii) communicated for the purposes of [section 82AA](#DLM6842034):
-- (z) communicating to a person who is a member of the New Zealand Police or an officer, employee, or agent of the Department of Internal Affairs any information relating to a registration, or absence of registration, for a foreign trust that the person is authorised by the Commissioner of Police or the chief executive of the Department of Internal Affairs to receive.
-
-(5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
-
-(6) In this section, unless the context otherwise requires, **legal personal representative**, in relation to any person, means—
-
-- (a) the executor, original or by representation, or an administrator for the time being of a deceased person:
-- (b) any person who by order of court has been appointed as guardian or manager of the estate of any person:
-- (c) any other person who by order of court administers the estate of any person.
-
-(7) In this section **tax or duty**, **taxes or duties**, and **tax and duty** include any financial support within the meaning of the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) and any amount payable under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903).
-
-(8) In this section,—
-
-- (aa) in subsection (4)(y), **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section:
-- (a) **Inland Revenue officer**,—
-  - (i) means a person who is employed in the service of Inland Revenue; and
-  - (ii) includes—
-    - (A) a person employed in the service of the Government of an overseas country or territory who is for the time being attached or seconded to Inland Revenue:
-    - (B) a person formerly employed in the service of Inland Revenue:
-- (b) **duty of the Commissioner** includes a power of the Commissioner and also a function of the Commissioner, as well as anything done within the law to—
-  - (i) administer the tax system:
-  - (ii) implement the tax system:
-  - (iii) improve, research, or reform the tax system:
-- (c) **workplace legislation** means—
-  - (i) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857):
-  - (ii) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
-  - (iii) [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
-  - (iv) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411):
-  - (v) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
-  - (vi) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md):
-  - (vii) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
-  - (viii) [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
-  - (ix) [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md):
-  - (x) [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
-  - (xi) [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
-  - (xii) [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765):
-  - (xiii) [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807):
-  - (xiv) [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001):
-  - (xv) an Act under or in relation to which a labour inspector or an employee of WorkSafe New Zealand or a designated agency exercise their functions:
-  - (xvi) any regulations made under the Acts listed in subparagraphs (i) to (xv).
-
-1974 No 133 ss 2, 13(1), (2A), (3), (4), (6)
-
 <details><summary>Amendment history</summary>
 
-- Section 81(1): replaced, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(1B): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(1BB): inserted, on 2 June 2016, by [section 122(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(1C): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(1D): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(1E): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(1F): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(2): repealed, on 29 August 2011, by [section 162(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(3): amended, on 29 August 2011, by [section 162(3)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(3): amended, on 29 August 2011, by [section 162(3)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(3)(a)(ii): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 81(3)(a)(ii): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(4): amended, on 29 August 2011, by [section 162(4)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 81(4)(b): amended, on 29 August 2011, by [section 162(4)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(4)(c): amended, on 29 August 2011, by [section 162(4)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(4)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 81(4)(d): amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
-- Section 81(4)(eb): inserted, on 25 November 2003, by [section 117(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(ec): inserted, on 2 June 2016, by [section 122(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(4)(ec): amended (with effect on 2 June 2016), on 30 March 2017, by [section 325(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)(f): replaced, on 31 August 2017, by [section 325(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)(f)(i): amended, on 31 August 2017, by [section 325(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)(f)(ii): amended, on 31 August 2017, by [section 325(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(4)(fb): replaced, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
-- Section 81(4)(fc): inserted, on 8 August 2008, by [section 220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)(fc)(iii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
-- Section 81(4)(g): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 81(4)(g): amended, on 31 August 2017, by [section 325(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)(gb): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 81(4)(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 81(4)(gbb): inserted, on 14 May 2016, by [section 81(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656308) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 81(4)(gc): inserted, on 1 December 2009, by [section 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 81(4)(j): replaced, on 2 June 2016, by [section 122(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(4)(l): amended, on 2 June 2016, by [section 122(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(4)(l): amended, on 29 August 2011, by [section 162(4)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(4)(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 23(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431964) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 81(4)(lb): inserted, on 26 March 2003, by [section 106](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186724) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 81(4)(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 81(4)(lc): inserted, on 19 December 2007, by [section 220(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)(ld): inserted, on 2 June 2016, by [section 122(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(4)(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 81(4)(mb): inserted, on 1 October 2006, by [section 230(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 81(4)(mc): inserted, on 1 April 2007, by [section 189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 81(4)(n): inserted, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 81(4)(nb): inserted, on 2 June 2016, by [section 122(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 81(4)(o): repealed, on 31 August 2017, by [section 325(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81(4)(ob): inserted, on 1 July 2016, by [section 81(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656308) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 81(4)(p): replaced, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(q): inserted, on 21 June 2005, by [section 133](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81(4)(r): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 81(4)(r)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 81(4)(s): inserted, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 81(4)(s): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(sa): inserted, on 28 September 2017, by [section 334](../2017/10-intelligence-and-security-act-2017.md#DLM6921473) of the Intelligence and Security Act 2017 (2017 No 10).
-- Section 81(4)(sb): inserted, on 1 April 2017, by [section 110](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912646) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 81(4)(sc): inserted, on 1 April 2017, by [section 110](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912646) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 81(4)(t): inserted (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(u): inserted, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 81(4)(u): amended, on 1 April 2016, by [section 255(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 81(4)(v): inserted, on 1 October 2015, by [section 6](../2015/83-tax-administration-amendment-act-2015.md#DLM6581618) of the Tax Administration Amendment Act 2015 (2015 No 83).
-- Section 81(4)(v): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 81(4)(w): inserted, on 1 April 2016, by [section 255(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 81(4)(x): inserted, on 1 April 2016, by [section 255(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 81(4)(y): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
-- Section 81(4)(z): inserted, on 21 February 2017, by [section 12](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912456) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 81(7): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 81(8): inserted, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 81(8)(aa): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
-- Section 81(8)(c): inserted, on 2 June 2016, by [section 122(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 81: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5047800"></a>
 
 #### 81A Disclosure of information under approved information sharing agreement
 
-Despite any other enactment in the Inland Revenue Acts, the Commissioner may supply information under an information sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that is for the time being in force. The information sharing agreement may extend a restricted information sharing provision in an Inland Revenue Act, as contemplated by the Privacy Act 1993, without further authority than this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 81A: inserted, on 27 February 2013, by [section 4](../2013/2-tax-administration-amendment-act-2013.md#DLM5020507) of the Tax Administration Amendment Act 2013 (2013 No 2).
-- Section 81A: amended, on 30 March 2017, by [section 326](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832883) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 81A: amended, on 24 February 2016, by [section 256(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391985) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 81A: amended, on 24 February 2016, by [section 256(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391985) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 81A: amended (with effect on 27 February 2013), on 30 June 2014, by [section 157](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145416) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 81A: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3997000"></a>
 
 #### 81BA Government agency communication
 
-(1) Despite [section 81](#DLM352409), the Commissioner may communicate information held by the Inland Revenue Department to another government agency if it is reasonable and practicable for the Commissioner to retrieve the information, and—
-
-- (a) the government agency is lawfully able to collect the information, but the provision, collection, and verification of the information to or by the government agency is inefficient; and
-- (b) the government agency and the nature, type, or class of the information are specified in an Order in Council made under subsection (2); and
-- (c) the communication of the information complies with the conditions specified in an Order in Council made under subsection (2); and
-- (d) the Commissioner and the government agency have entered into a memorandum that states the purpose of the communication of the information, the use that may be made of the information, and the arrangements for the control, security, subsequent disclosure, and accuracy of the information, including access to it by taxpayers, as well as providing for the monitoring of the arrangements by the Privacy Commissioner or otherwise.
-
-(2) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister of Revenue, specify the following, for the purposes of subsection (1):
-
-- (a) a government agency to whom the Commissioner may communicate information, and the nature, type, or class of the information that may be communicated to that government agency:
-- (b) the conditions that a government agency specified under paragraph (a) and the Commissioner must comply with for the communication of the information specified under paragraph (a), including a date from which or in relation to which the communication may take place.
-
-(3) Before recommending the making of an Order in Council under subsection (2), the Minister of Revenue must—
-
-- (a) decide that the communication of the information under the proposed Order in Council will not unduly inhibit the provision of further information to Inland Revenue in the future; and
-- (b) consult—
-  - (i) the Privacy Commissioner; and
-  - (ii) the government agency that may be affected by the proposed Order in Council; and
-  - (iii) any organisation considered by the Minister of Revenue to represent the interests likely to be substantially affected by the proposed Order in Council; and
-- (c) take the results of the consultation under paragraph (b) into account.
-
-(4) After the expiry of 5 years, but before the expiry of 6 years, after the commencement of subsection (2), the Commissioner must—
-
-- (a) review the operation of this section; and
-- (b) assess the impact of this section, in consultation with the Privacy Commissioner; and
-- (c) consider whether any amendments to the law are necessary or desirable and, in particular, whether this section is needed; and
-- (d) report the findings to the Minister of Revenue.
-
-(5) The Minister of Revenue must present a copy of a report provided under subsection (4) to the House of Representatives as soon as practicable after receiving it.
-
-(6) The communication of information under this section is not subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 81BA: inserted, on 29 August 2011, by [section 163](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389013) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81BA: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352453"></a>
 
 #### 81B Disclosure of information concerning tax advisor or person acting as tax agent
 
-(1) Despite [section 81](#DLM352409), the Commissioner may supply information to an approved advisor group about an action or omission—
-
-- (a) by a person who is, or purports to be, a member of the approved advisor group; and
-- (b) that the Commissioner considers to be a breach of a member's responsibilities under [sections 20B to 20G](#DLM350419).
-
-(2) Despite [section 81](#DLM352409), the Commissioner may supply information about a person to an association or group if—
-
-- (a) the person is, or purports to be, a member of the association or group as a person who is in a business of preparing tax returns for other people; and
-- (b) the members of the association or group are subject to—
-  - (i) a professional code of conduct; and
-  - (ii) a disciplinary process that enforces compliance with the code of conduct; and
-- (c) the information—
-  - (i) is relevant to a decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
-  - (ii) in the Commissioner's opinion, is or would be relevant to a decision referred to in subparagraph (i).
-
 <details><summary>Amendment history</summary>
 
-- Section 81B: inserted, on 21 June 2005, by [section 134](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356055) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81B heading: replaced, on 19 December 2007, by [section 221(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81B(2): inserted, on 19 December 2007, by [section 221(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172189) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81B: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352455"></a>
 
 #### 82 Disclosure of information for matching purposes
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Corporation for the purposes of verifying—
-
-- (a) the entitlement or eligibility of any person to or for any earnings related compensation; or
-- (b) the amount of any earnings related compensation to which any person is or was entitled or for which any person is or was eligible; or
-- (c) whether any premium or levy is payable or the amount of any premium or levy payable by any person.
-
-(2) *\[Repealed\]*
-
-(3) For the purpose of this section, any officer or employee or agent of the Corporation authorised in that behalf by the Managing Director or chief executive of the Corporation may from time to time supply to the Commissioner any beneficiary information held by the Corporation.
-
-(4) Where, in relation to any person, beneficiary information is supplied to the Commissioner under subsection (3), the Commissioner may cause a comparison of that information to be made with any information held by the department and which relates to that person.
-
-(5) Where the result of any comparison carried out under subsection (4) indicates that any person who is receiving, or has received, earnings related compensation is or was, while receiving that compensation, receiving income from employment (including self-employment) the Commissioner may take action under subsection (6).
-
-(6) Where, in relation to any person, the circumstances referred to in subsection (5) apply, the Commissioner may, for the purpose of this section, supply to any authorised officer of the Corporation, all or any of the following information that is held by the department and that relates to the person:
-
-- (a) where the person is, or was, in employment while receiving any earnings related compensation,—
-  - (i) the date or dates on which that employment commenced:
-  - (ii) where applicable, the date or dates on which that employment ceased:
-  - (iii) the name and business address of each employer so employing that person:
-- (b) where the person is, or was, receiving any other income during any period in which they are receiving, or have received, any earnings related compensation, in circumstances where that other income may be taken into account in determining the person’s entitlement to or eligibility for that compensation, or in determining the amount of that compensation, the amount of that other income so received during that period.
-
-(7) Where the result of any comparison carried out under subsection (4) indicates that any person who is an applicant for earnings related compensation is receiving any income from any source, and that income may be taken into account in determining the person’s entitlement to or eligibility for that compensation, or in determining the amount of that compensation, the Commissioner may, for the purpose of this section, supply details of that income to any authorised officer of the Corporation.
-
-(7B) *\[Repealed\]*
-
-(8) The provisions of this section shall apply notwithstanding any other provision of this Act.
-
-(9) In this section, unless the context otherwise requires,—
-
-**authorised officer** means any officer, employee, or agent of the Corporation who is authorised by the Managing Director or chief executive of the Corporation to receive information supplied by the Commissioner under this section
-
-**beneficiary** means—
-
-- (a) a person who is receiving, or has received, earnings related compensation:
-- (b) an applicant for earnings related compensation
-
-**beneficiary information**, in relation to a beneficiary, means information that—
-
-- (a) identifies the beneficiary, which may include the beneficiary’s tax file number; and
-- (b) identifies any earnings related compensation that the beneficiary is receiving, or has received, or for which the beneficiary has applied, including, in the case of any earnings related compensation that the beneficiary is receiving or has received, the dates on which payment of the compensation commenced, and, where applicable, the date on which that payment ceased
-
-**Corporation** means the Accident Compensation Corporation or the Accident Rehabilitation and Compensation Insurance Corporation
-
-**earnings related compensation** means—
-
-- (a) compensation payable under the Accident Compensation Act 1982; and
-- (b) any compensation for loss of earnings payable under sections 38, 39, and 43 of the Accident Rehabilitation and Compensation Insurance Act 1992, and any vocational rehabilitation allowance payable under section 25 of that Act, and any compensation for loss of potential earning capacity payable under section 45 or section 46 of that Act, and any weekly compensation payable under section 58, section 59, or section 60 of that Act, and any payments continued to be paid under section 137, section 138, or section 145 of that Act (excluding any payments continued under section 143 of that Act in relation to section 68 of the Accident Compensation Act 1982):
-- (c) any weekly compensation payable under the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
-
-1974 No 133 s 13A
-
 <details><summary>Amendment history</summary>
 
-- Section 82(1): amended, on 31 August 2017, by [section 327(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(1): amended, on 21 December 2004, by [section 92(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326264) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 82(1)(a): amended, on 31 August 2017, by [section 327(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(1)(b): amended, on 31 August 2017, by [section 327(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(1)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 82(2): repealed, on 31 August 2017, by [section 327(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(3): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 82(4): amended, on 31 August 2017, by [section 327(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(5): replaced, on 31 August 2017, by [section 327(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(6): replaced, on 31 August 2017, by [section 327(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(7): replaced, on 31 August 2017, by [section 327(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(7B): repealed, on 31 August 2017, by [section 327(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(9) **authorised officer**: replaced, on 31 August 2017, by [section 327(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(9) **beneficiary**: replaced, on 31 August 2017, by [section 327(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(9) **beneficiary information**: replaced, on 31 August 2017, by [section 327(12)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(9) **benefit**: repealed, on 31 August 2017, by [section 327(13)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030616) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 82(9) **earnings related compensation** paragraph (c): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 82(9) **earnings related compensation** paragraph (c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 82(9) **earnings related compensation** paragraph (c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 82: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6842034"></a>
 
 #### 82AA Disclosure to ensure correct information included in New Zealand Business Number Register
 
-(1) This section authorises the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) to ensure that the correct primary business data (as defined in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016) for businesses and New Zealand Business Numbers is provided for inclusion in the New Zealand Business Number Register.
-
-(2) For the purposes of subsection (1), the Commissioner may supply an authorised officer of the department for the time being responsible for the administration of the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) information concerning primary business data to verify the correctness of the information to be included in the New Zealand Business Number Register.
-
-(3) In this section, **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 82AA: inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 82AA: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352494"></a>
 
@@ -9677,130 +9586,37 @@ Despite any other enactment in the Inland Revenue Acts, the Commissioner may sup
 
 #### 85A Disclosure of certain information in relation to fines defaulters
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Ministry of Justice for the purpose of establishing an information matching programme to enable the Ministry of Justice to locate any fines defaulter.
-
-(2) For the purpose of this section, any authorised officer of the Ministry of Justice may from time to time supply to the Commissioner any fines defaulter information held by that Ministry.
-
-(3) If, in relation to any fines defaulter, information is supplied by any authorised officer of the Ministry of Justice to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the fines defaulter.
-
-(4) If the Commissioner has information relating to the fines defaulter, the Commissioner may supply to an authorised officer of the Ministry of Justice all or any of the following information that is held by the Commissioner in relation to the fines defaulter:
-
-- (a) the last known address of the fines defaulter; and
-- (b) the last known telephone number of the fines defaulter; and
-- (c) the name of the last known employer of the fines defaulter; and
-- (d) the address of the last known employer of the fines defaulter; and
-- (e) the telephone number of the last known employer of the fines defaulter.
-
-(4A) For each item of information to be supplied under subsection (4), the Commissioner must include the date when the information was most recently updated.
-
-(5) The provisions of this section apply despite any other provision of this Act.
-
-(6) In this section, unless the context otherwise requires,—
-
-**authorised officer**, in relation to the Ministry of Justice, means any officer, employee, or agent of that Ministry who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
-
-**chief executive** means the chief executive of the Ministry of Justice
-
-**fines defaulter** means any person who is in default in the payment of—
-
-- (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
-- (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
-- (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
-- (d) *\[Repealed\]*
-- (e) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
-
-**fines defaulter information**—
-
-- (a) means information that identifies a fines defaulter; and
-- (b) includes—
-  - (i) the name, address, and telephone number of the fines defaulter; and
-  - (ii) the name, address, and telephone number of the employer of the fines defaulter.
-
 <details><summary>Amendment history</summary>
 
-- Section 85A: inserted, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 85A(1): amended, on 23 July 2011, by [section 4(1)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(2): amended, on 23 July 2011, by [section 4(2)(a)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(2): amended, on 23 July 2011, by [section 4(2)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(3): amended, on 23 July 2011, by [section 4(3)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(4): replaced, on 23 July 2011, by [section 4(4)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(4A): inserted, on 23 July 2011, by [section 4(4)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(a)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) **authorised officer**: amended, on 23 July 2011, by [section 4(5)(b)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) **chief executive**: amended, on 23 July 2011, by [section 4(6)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) **fines defaulter**: replaced, on 13 February 2012, by [section 4(7)](../2011/49-tax-administration-amendment-act-2011.md#DLM3558802) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) **fines defaulter** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 85A(6) **fines defaulter information**: replaced, on 10 April 2006, by [section 4(2)](../2006/14-tax-administration-amendment-act-2006.md#DLM372716) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352812"></a>
 
 #### 85B Disclosure of information for purposes of mutual assistance provision contained in social security agreement
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement.
-
-(2) For the purpose of this section, any authorised officer of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) may from time to time supply to the Commissioner any personal information supplied to that department by the Government of that country.
-
-(3) Where, in relation to any person, personal information is supplied in accordance with subsection (2) to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the person.
-
-(4) For the purpose of this section, where the Commissioner has information relating to the person, the Commissioner may supply to an authorised officer—
-
-- (a) any of the following information held by the Commissioner if that information is of a type specified in the agreement made under regulations made under [section 450](../2018/32-social-security-act-2018.md#DLM6784023) of the Social Security Act 2018:
-  - (i) the street address of the person; and
-  - (ii) the name and street address of the last known employer of the person; and
-  - (iii) where the result of a comparison carried out under subsection (3) indicates that the person is receiving, or has, during the previous tax year, received, any income from any source, the details of that income; and
-  - (iv) where the Commissioner knows the names and dates of birth of any dependent children of the person, those names and dates; and
-- (b) any other information held by the Commissioner that is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
-
-(5) Where the Commissioner has supplied information under subsection (4) to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
-
-(6) The provisions of this section apply despite any other provision of this Act.
-
-(7) In this section, unless the context otherwise requires,—
-
-**authorised officer** means any officer, employee, or agent of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) who is authorised by the chief executive of that department to supply information or receive information from the Commissioner under this section
-
-**personal information** means information that identifies an individual, which may include the individual's tax file number
-
-**social security agreement** means an agreement (for example, a Convention), or an alteration to an agreement,—
-
-- (a) in respect of which an Order in Council has been made under [section 380](../2018/32-social-security-act-2018.md#DLM6783894) (orders adopting reciprocity agreements) of the Social Security Act 2018; and
-- (b) that contains a mutual assistance provision for the Governments of New Zealand and the other country to supply each other with information for social security purposes.
-
 <details><summary>Amendment history</summary>
 
-- Section 85B: inserted, on 23 November 2000, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 85B(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 85B(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 85B(4)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 85B(4)(a)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 85B(4)(b): amended, on 5 December 2013, by [section 16(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 85B(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 85B(7) **authorised officer**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 85B(7) **social security agreement**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 85B: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352822"></a>
 
 #### 85C Use and supply of information supplied for purposes of section 85B
 
-Where information is supplied to the Commissioner under [section 85B(2)](#DLM352812), the Commissioner—
-
-- (a) may use that information for any of the following purposes:
-  - (i) the purposes set out in subsections (3) and (4) of that section:
-  - (ii) making an assessment of the amount of tax due by any person:
-  - (iii) detecting tax fraud or tax evasion:
-- (b) may not supply that information to any other country without the prior notified consent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) and subject to such conditions as that chief executive sets.
-
 <details><summary>Amendment history</summary>
 
-- Section 85C: inserted, on 23 November 2000, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 85C(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 85C(b): amended, on 2 June 2016, by [section 125](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516174) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 85C: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352824"></a>
 
@@ -9818,76 +9634,25 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 #### 85E Disclosure of information for assessment of levies
 
-(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
-
-(2) For the purposes of subsection (1), for the year commencing on 1 April 2002 and every subsequent year, on application by the chief executive of the Corporation, the Commissioner may, at any time, supply to any authorised officer of the Corporation all of the following information that is held by the department:
-
-- (a) the names, addresses, and ACC file numbers for employers, self-employed persons, private domestic workers, and shareholder-employees:
-- (b) the time at which an employer or a private domestic worker became or ceased to become an employer or a private domestic worker:
-- (c) the time at which a self-employed person commenced or ceased business:
-- (d) the total amount paid in any year by an employer or a private domestic worker as earnings as an employee:
-- (e) in the case of a self-employed person, the earnings as a self-employed person:
-- (f) in the case of a shareholder-employee, the earnings as a shareholder-employee:
-- (g) whether an employer, self-employed person, private domestic worker, or shareholder-employee has a tax agent and, if so, the tax agent's name and contact details:
-- (h) in the case of an employer, self-employed person, private domestic worker, or shareholder-employee who is an individual, whether the individual is deceased and, if so,—
-  - (i) the individual's date of death; and
-  - (ii) the name and contact details of the administrator or executor of the individual's estate.
-
-(3) In this section,—
-
-**earnings as a self-employed person** has the meaning given to it by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001
-
-**earnings as a shareholder-employee** has the meaning given to it by [section 15](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100645) of the Accident Compensation Act 2001
-
-**earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
-
 <details><summary>Amendment history</summary>
 
-- Section 85E: inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 85E(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 85E(2): amended, on 2 June 2016, by [section 126](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516175) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 85E(2)(g): inserted, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 85E(2)(h): inserted, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 85E(3) **earnings as a self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 85E(3) **earnings as a shareholder-employee**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 85E(3) **earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 85E: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352842"></a>
 
 #### 85F Disclosure of information for verification of government screen production payment entitlement
 
-(1) The purpose of this section is to facilitate the exchange of information between the Commissioner and the Commission for the purpose of providing to the Commission information which the chief executive considers necessary to enable the Commission to determine the entitlement of a company to a government screen production payment.
-
-(2) For the purposes of subsection (1), on request from the chief executive, the Commissioner may, at any time, provide to any authorised officer of the Commission all of the following information that is held by the department:
-
-- (a) particulars relating to the amount of expenditure incurred in relation to a project that is the subject of an application for a government screen production payment:
-- (b) particulars relating to the amount of expenditure incurred in New Zealand in relation to a project that is the subject of an application for a government screen production payment:
-- (c) the Commissioner's opinion as to the accuracy of any information provided by an applicant in relation to the application for a government screen production payment.
-
-(3) In this section—
-
-**chief executive** means the person appointed under [section 13(1)](../1978/61-new-zealand-film-commission-act-1978.md#DLM22696) of the New Zealand Film Commission Act 1978
-
-**Commission** means the New Zealand Film Commission established by [section 3](../1978/61-new-zealand-film-commission-act-1978.md#DLM22663) of the New Zealand Film Commission Act 1978
-
-**company** means a company to which the definition of government screen production payment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 refers.
-
-(4) If any of the information specified in subsection (2) is not held by the department, the Commissioner may use any of the Commissioner's powers that are contained in [Part 3](#DLM350180) to obtain information.
-
 <details><summary>Amendment history</summary>
 
-- Section 85F: inserted, on 25 November 2003 (applying on and after 25 November 2003), by [section 118(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232686) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 85F heading: amended, on 6 October 2009, by [section 639(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(1): replaced, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(2): replaced, on 6 October 2009, by [section 639(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(3) **company**: amended (with effect on 6 October 2009), on 21 December 2010, by [section 151](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123570) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 85F(3) **company**: amended, on 6 October 2009, by [section 639(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(3) **company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 85F(3) **large budget screen production grant**: repealed, on 6 October 2009, by [section 639(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401639) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 85F: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352853"></a>
 
@@ -9929,403 +9694,121 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 #### 85H Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987
 
-(1) The purpose of this section is to facilitate the exchange of information between the Commissioner and the responsible department for the purposes of providing to the responsible department, applicant information that the Commissioner considers necessary to enable the responsible department to—
-
-- (a) verify an entitlement to parental leave payments or preterm baby payments:
-- (b) investigate possible overpayment of parental leave payments or preterm baby payments.
-
-(2) For the purpose of subsection (1), an employee or agent of the responsible department who is authorised to do so by the chief executive of the responsible department may from time to time supply to the Commissioner information that is held by the responsible department in relation to an applicant, or the spouse, civil union partner, or de facto partner of an applicant, for a parental leave payment or preterm baby payment.
-
-(3) For the purpose of subsection (1), the Commissioner may compare applicant information contained in an application for payment of paid parental leave or for preterm baby payments made under [section 71I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121584) of the Parental Leave and Employment Protection Act 1987, or compare applicant information supplied under subsection (2), and information held by the Commissioner that relates to the applicant.
-
-(4) Where the Commissioner has made a comparison under subsection (3), the Commissioner may communicate applicant information to the chief executive of the responsible department if the Commissioner considers the communication to be necessary for the purposes set out in subsection (1).
-
-(5) In this section and in [section 85I](#DLM352881),—
-
-**applicant** means a person who has made an application for a parental leave payment or preterm baby payment under [section 71I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121584) of the Parental Leave and Employment Protection Act 1987
-
-**applicant information**, for an applicant, means—
-
-- (a) information that relates to the circumstances of the applicant that are relevant to the eligibility of the applicant for parental leave payments or preterm baby payments under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
-- (b) the applicant's name and tax file number:
-- (c) the name and tax file number of the applicant's employer
-
-**parental leave** has the meaning in [section 2](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120117) of the Parental Leave and Employment Protection Act 1987
-
-**responsible department** means the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103).
-
 <details><summary>Amendment history</summary>
 
-- Section 85H: inserted, on 21 June 2005, by [section 135](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356057) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 85H(1)(a): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85H(1)(b): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85H(2): amended (with effect on 26 April 2005), on 29 March 2018, by [section 337](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175786) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 85H(2): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85H(3): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85H(5) **applicant**: amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85H(5) **applicant information** paragraph (a): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85H: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352881"></a>
 
 #### 85I Use of Parental Leave and Employment Protection Act 1987, Best Start tax credit, and parental tax credit information to determine entitlement
 
-(1) For the purpose of [section 71G(1)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121572) of the Parental Leave and Employment Protection Act 1987, if the Commissioner as a delegate under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of that Act receives an application for parental leave payments or preterm baby payments in relation to a child, the Commissioner may—
-
-- (a) compare applicant information and information held by the Commissioner:
-- (b) refuse the application for payment of parental leave or for preterm baby payments if a comparison under paragraph (a) indicates that the employee or his or her spouse has received a payment of parental tax credit in respect of the child.
-
-(2) The Commissioner may treat information obtained while acting as a delegate of the responsible department under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of the Parental Leave and Employment Protection Act 1987 as information obtained for the purposes of administering the Inland Revenue Acts.
-
-(3) The Commissioner may refuse or recover a parental tax credit under [section MD 11](../2007/97-income-tax-act-2007.md#DLM1518543) of the Income Tax Act 2007 or a Best Start tax credit under [section MG 1](../2007/97-income-tax-act-2007.md#LMS63782) of that Act, as applicable, in respect of a child if a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
-
 <details><summary>Amendment history</summary>
 
-- Section 85I: inserted, on 21 June 2005, by [section 135](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356057) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 85I heading: amended, on 1 July 2018, by [section 38(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512388) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section 85I(1): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85I(1)(b): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85I(3): amended, on 1 July 2018, by [section 38(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512388) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section 85I(3): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85I: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352883"></a>
 
 #### 85J Disclosure of information for administration of Australian wine producer rebate
 
-(1) The purpose of this section is to facilitate the exchange of information between the Commissioner and the Australian Taxation Office and the New Zealand Customs Service for the purpose of administering the entitlements of New Zealand resident wine producers to Australian wine producer rebates.
-
-(2) For the purposes of subsection (1), the Commissioner may at any time provide all information referred to in subsection (3) to a person who is—
-
-- (a) an officer, employee, or agent of the Australian Taxation Office or the New Zealand Customs Service; and
-- (b) authorised to receive the information by the chief executive officer of the Australian Taxation Office or the New Zealand Customs Service.
-
-(3) The information that may be provided under subsection (2) is all information relevant to—
-
-- (a) the claim by a New Zealand resident wine producer for payment of an Australian wine producer rebate in respect of wine produced in New Zealand that is sold in Australia:
-- (b) the approval or verification of the entitlement of a New Zealand resident wine producer to a payment of an Australian wine producer rebate.
-
 <details><summary>Amendment history</summary>
 
-- Section 85J: inserted, on 21 December 2005, by [section 11](../2005/121-taxation-urgent-measures-act-2005.md#DLM363021) of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
+- Section 85J: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352885"></a>
 
 #### 85K New Zealand Police and Ministry of Justice to provide information concerning sex offences for purposes of child support exemptions
 
-(1) The purpose of this section and [section 85L](#DLM352897) is to facilitate the exchange of information between the Inland Revenue Department and the New Zealand Police and between the Inland Revenue Department and the Ministry for the purpose of determining whether a person is eligible for an exemption under [subpart 4](../1991/142-child-support-act-1991.md#DLM254798) of Part 5A of the Child Support Act 1991.
-
-(2) For the purposes of this section,—
-
-- (a) the Commissioner of Police, or any authorised officer of the Police, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under [subpart 4](../1991/142-child-support-act-1991.md#DLM254798) of Part 5A of the Child Support Act 1991; and
-- (b) the chief executive of the Ministry, or any authorised officer of the Ministry, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under [subpart 4](../1991/142-child-support-act-1991.md#DLM254798) of Part 5A of the Child Support Act 1991.
-
-(3) For the purposes of subsection (2), the information that may be provided is—
-
-- (a) whether a particular person—
-  - (i) has been convicted of a sex offence; or
-  - (ii) has been proved to have committed a sex offence before the Youth Court; and
-- (b) details of that offence, including the type of offence and the date, or approximate date, when that offence was committed; and
-- (c) whether a particular person is the victim of that offence; and
-- (d) whether a conviction for that offence has been quashed; and
-- (e) whether a finding of the Youth Court that a sex offence has been committed has been reversed or set aside; and
-- (f) whether any court has ordered a new trial in relation to the matter; and
-- (g) any other particulars that the Commissioner considers relevant to the purpose of this section.
-
-(4) The information specified in subsection (3) must be provided to the best of the knowledge and belief of the person who provides the information if the person does not have certain knowledge of the relevant matters.
-
-(5) In this section and in [section 85L](#DLM352897), unless the context otherwise requires,—
-
-**authorised officer of the Ministry** means an officer of the Ministry who is authorised by the chief executive of the Ministry to provide information under this section
-
-**authorised officer of the Police** means a Police employee who is authorised by the Commissioner of Police to provide information under this section
-
-**Ministry** means the Ministry of Justice
-
-**sex offence** means an offence under any of [sections 127 to 144C](../1961/43-crimes-act-1961.md#DLM329049) of the Crimes Act 1961
-
-**victim** means the person against whom an offence is committed by another person.
-
 <details><summary>Amendment history</summary>
 
-- Section 85K: inserted, on 26 September 2006, by [section 52](../2006/42-child-support-amendment-act-2006.md#DLM381382) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 85K(3)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 85K(3)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 85K(5) **authorised officer of the Police**: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 85K: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352897"></a>
 
 #### 85L Use of information supplied under section 85K
 
-(1) If information is supplied to the Commissioner under [section 85K](#DLM352885), the Commissioner may use the information in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under [subpart 4](../1991/142-child-support-act-1991.md#DLM254798) of Part 5A of the Child Support Act 1991.
-
-(2) [Section 85K](#DLM352885) and this section apply despite any other provision of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 85L: inserted, on 26 September 2006, by [section 52](../2006/42-child-support-amendment-act-2006.md#DLM381382) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 85L: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7227349"></a>
 
 #### 85M Disclosure of information relating to some offences to the Registrar of Companies
 
-(1) The purpose of this section is to facilitate the exchange between the Commissioner and the Registrar of Companies (the **Registrar**) of information for the purpose of preventing, detecting, investigating, or providing evidence of, some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that have been, are being, or will be committed.
-
-(2) The Commissioner may communicate the information only if—
-
-- (a) the Commissioner or the Registrar reasonably suspects that—
-  - (i) an offence under [section 138A(1)](../1993/105-companies-act-1993.md#DLM6183100), [377](../1993/105-companies-act-1993.md#DLM323244), [382(4)](../1993/105-companies-act-1993.md#DLM323249), [383(6)](../1993/105-companies-act-1993.md#DLM323252), [385(9)](../1993/105-companies-act-1993.md#DLM323259), [385AA(9)](../1993/105-companies-act-1993.md#DLM6463614), or [386A(2)](../1993/105-companies-act-1993.md#DLM323263) of the Companies Act 1993 has been, is being, or will be committed; and
-  - (ii) the information is relevant for the purposes of preventing, detecting, investigating, or providing evidence of, the offence; and
-- (b) the Commissioner is satisfied that the information is readily available, that it is reasonable and practicable to communicate the information, and that communication of the information is in the public interest.
-
 <details><summary>Amendment history</summary>
 
-- Section 85M: inserted, on 1 April 2017, by [section 111](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912647) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 85M: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7227350"></a>
 
 #### 85N Disclosure of information to approved credit reporting agencies
 
-(1) The purpose of this section is to facilitate the exchange between the Commissioner and approved credit reporting agencies of information relating to a taxpayer’s reportable unpaid tax.
-
-(2) Subsections (4), (5), and (6) apply when—
-
-- (a) a taxpayer has an amount of reportable unpaid tax; and
-- (b) the Commissioner has formally notified the taxpayer that—
-  - (i) the taxpayer has reportable unpaid tax; and
-  - (ii) the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this section; and
-- (c) the Commissioner has made reasonable efforts to recover reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b); and
-- (d) 30 days after the formal notification under paragraph (b),—
-  - (i) the taxpayer has an amount of reportable unpaid tax that is greater than the amount prescribed, from time to time, by the Governor-General by Order in Council:
-  - (ii) the taxpayer has an amount of reportable unpaid tax that has been unpaid for a year, and, in the Commissioner’s judgement, the proportion of the unpaid amount to the taxpayer’s assessable income for that year is 30% or more.
-
-(3) Subsections (4), (5), and (6) also apply when—
-
-- (a) a taxpayer has an amount of reportable unpaid tax; and
-- (b) the Commissioner has formally notified the taxpayer that—
-  - (i) the taxpayer has reportable unpaid tax; and
-  - (ii) the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this section; and
-- (c) the Commissioner has formally notified the taxpayer under subsection (2)(b) twice in the year before the notice in paragraph (b) of this subsection, but did not communicate information relating to the taxpayer under subsection (4) or (5) in the year, because the taxpayer partially paid the total relevant amount of reportable unpaid tax; and
-- (d) the Commissioner has made reasonable efforts to recover an amount of reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b) of this subsection.
-
-(4) The Commissioner may communicate to an approved credit reporting agency information relating to the taxpayer and any amount of reportable unpaid tax for the purposes of—
-
-- (a) enabling the approved credit reporting agency to include information in the taxpayer’s credit report; and
-- (b) evidencing and maintaining the accuracy of the credit report in relation to the information.
-
-(5) The Commissioner may also communicate to an approved credit reporting agency information for the purposes described in subsection (4) if—
-
-- (a) the information relates to the taxpayer and any amount that would be reportable unpaid tax if it was not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner (the **instalment arrangement**); and
-- (b) the instalment arrangement was entered into by the Commissioner after the Commissioner has communicated to an approved credit reporting agency information relating to the taxpayer under subsection (4).
-
-(6) The Commissioner may not communicate to an approved credit reporting agency until the Commissioner has finished considering an application under [section 177](#DLM358340) or [183H](#DLM358776), if the application was made in the 30 days after the day on which the taxpayer is formally notified under subsection (2)(b) or (3)(b).
-
-(7) The Commissioner must publish annually, in a publication chosen by the Commissioner, the following:
-
-- (a) the number of taxpayers that the Commissioner has formally notified under this section in the previous tax year; and
-- (b) the number of taxpayers that the Commissioner has communicated information in relation to, under subsection (4) or (5), in the previous tax year; and
-- (c) the number of taxpayers that the Commissioner has formally notified and communicated information in relation to, under subsection (4) or (5), but who paid the total relevant amount of reportable unpaid tax in the previous tax year; and
-- (d) any other matter relating to the Commissioner’s use of this section that the Commissioner decides it is appropriate to publish, including revoking an approval under subsection (8).
-
-(8) The Commissioner may approve, or revoke the approval of, an organisation described in subsection (9)(a), if the approval or revocation positively affects the integrity of the tax system.
-
-(9) For the purposes of this Part, **approved credit reporting agency** means an organisation that—
-
-- (a) carries on a business of reporting to other organisations, for payment, information relevant to the assessment of a person’s creditworthiness; and
-- (b) is approved by the Commissioner under subsection (8); and
-- (c) the Commissioner has published the name of, in a publication chosen by the Commissioner.
-
-(10) For the purposes of this Part, **credit report** means credit information about a person that is disclosed by an approved credit reporting agency.
-
-(11) For the purposes of this Part, **reportable unpaid tax**—
-
-- (a) means, for a taxpayer, unpaid tax—
-  - (i) that results from liability for or excess refunds of income tax, excluding refunds under [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; and
-  - (ii) that results from liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903), amounts required to be deducted under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), ESCT, RSCT, or any tax credits under [Part L](../2007/97-income-tax-act-2007.md#DLM1517891) of the Income Tax Act 2007 excluding tax credits under [section LB 4](../2007/97-income-tax-act-2007.md#DLM1517921) of that Act; and
-  - (iii) that is not subject to a dispute or challenge under [Part 4A](#DLM353135) or [8A](#DLM355922) of this Act; and
-  - (iv) that is not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner; and
-- (b) includes, for a taxpayer, unpaid interest under [Part 7](#DLM354985) and unpaid civil penalties, to the extent to which they relate to an amount of reportable unpaid tax described in paragraph (a).
-
 <details><summary>Amendment history</summary>
 
-- Section 85N: inserted, on 1 April 2017, by [section 111](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912647) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 85N(2)(d)(i): $150,000 is the prescribed amount for the purposes of section 85N(2)(d)(i), on 29 June 2017, by [regulation 3](../../../secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md#DLM7256711) of the Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regulations 2017 (LI 2017/112).
+- Section 85N: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM352899"></a>
 
 #### 86 Other persons to maintain secrecy
 
-(1) Every person to whom this section applies shall, before the person acquires or has access to or is given any of the information referred to in subsection (5), certify in the manner prescribed in subsection (3) that the person has been shown, has read, and has understood the provisions of this section, and after that shall be bound to maintain and aid in maintaining the secrecy of all matters relating to—
-
-- (a) the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department; and
-- (b) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); and
-- (c) the New Zealand Superannuation Act 1974—
-
-which come to the person's knowledge through the agency of the Commissioner, and shall not, either while the person is or after the person ceases to be a person to whom this section applies, communicate such matters to any other person except for the purpose of carrying into effect the Accident Compensation Act 1982, or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998, or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or the New Zealand Superannuation Act 1974, as the case may be.
-
-(2) Without limiting the generality of subsection (1), no person to whom this section applies shall be required to produce in any court or tribunal any document or to divulge or communicate to any court or tribunal any matter or thing which the person may acquire or have access to or be given by way of information referred to in subsection (5), except when it is necessary to do so for the purpose of carrying into effect any provision of the Accident Compensation Act 1982, or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998, or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), or the New Zealand Superannuation Act 1974, as the case may be.
-
-(3) The certificate referred to in subsection (1) shall be given in and form part of a bound register to be kept in a secure place as a permanent record, and shall include the full name, address, and signature of the person giving the certificate and the date on which the certificate is given, and, in other respects, shall be in such form as the Commissioner may prescribe.
-
-(4) The register referred to in subsection (3) shall—
-
-- (a) where it contains certificates given by persons mentioned in subsection (5)(a), be kept by the Accident Compensation Corporation or the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation; and
-- (aa) where it contains certificates given by persons mentioned in subsection (5)(aa), be kept by the Regulator; and
-- (b) where it contains certificates given by persons mentioned in subsection (5)(b), be kept by the person, association, company, firm, body, or institution to whom or to which powers and functions have been delegated or subdelegated under the relevant provision referred to in subsection (5)(b); and
-- (c) where it contains certificates given by persons mentioned in subsection (5)(c), be kept by the New Zealand Superannuation Corporation; and
-- (d) where it contains certificates given by persons mentioned in subsection (5)(d), be kept by the person, association, company, firm, body, or institution to whom or to which powers and functions have been delegated or subdelegated under the relevant provision referred to in subsection (5)(d):
-
-provided that, when any such person, association, company, firm, body, or institution ceases to be a person, association, company, firm, body, or institution to whom or to which powers and functions are delegated or subdelegated under the relevant provision, the register kept by the person or entity, shall, as soon as practicable after that cessation, be deposited with the Commissioner.
-
-(5) In this section, **person to whom this section applies** means—
-
-- (a) a person who is or has been a member of, or who is or has been appointed or employed by, the Accident Compensation Corporation constituted under the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Corporation constituted under the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Compensation Corporation established under the Accident Insurance Act 1998 or continued by the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
-- (aa) a person who is or has been appointed or employed by the Regulator under the Accident Insurance Act 1998; or
-- (b) a person, association, company, firm, body, or institution to whom or to which powers and functions have been delegated or subdelegated under section 18 of the Accident Compensation Act 1982 or clause 28 of Schedule 2 of the Accident Rehabilitation and Compensation Insurance Act 1992 or clause 25 of Schedule 6 of the Accident Insurance Act 1998 or [clause 25](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106197) of Schedule 5 of the Accident Compensation Act 2001 and any officer, employee, or agent employed or appointed by that person, association, company, firm, body, or institution; or
-- (c) a person who is or has been a member of or who is or has been appointed or employed by the New Zealand Superannuation Corporation constituted under the New Zealand Superannuation Act 1974; or
-- (d) a person, association, company, firm, body, or institution to whom or to which powers and functions have been delegated or subdelegated under section 16 or section 17 of the New Zealand Superannuation Act 1974, and any officer, employee or agent employed or appointed by that person, association, company, firm, body, or institution,—
-
-and who by reason of that membership, appointment, or employment, or in the course of that membership, appointment, or employment, or by reason of, or in the course of carrying out, any powers, or functions under the delegation or subdelegation, as the case may be, may acquire or have access to or be given, through the agency of the Commissioner, any information which the Commissioner has obtained or which has been disclosed to the Commissioner under—
-
-- (e) the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department; or
-- (f) the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
-- (g) the New Zealand Superannuation Act 1974.
-
-(6) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
-
-1974 No 133 ss 13(6), 14
-
 <details><summary>Amendment history</summary>
 
-- Section 86(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 86(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(1)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 86(1)(b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86(1)(b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(2): amended, on 29 August 2011, by [section 164](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389015) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 86(2): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 86(2): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(4)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(4)(aa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(5)(a): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 86(5)(a): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86(5)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(5)(aa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(5)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 86(5)(b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86(5)(b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 86(5)(f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 86(5)(f): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86(5)(f): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 86: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM353116"></a>
 
 #### 87 Further secrecy requirements
 
-(1) Any person with access to restricted information shall—
-
-- (a) before he or she acquires or has access to or is given any restricted information, certify in the manner prescribed in subsection (3) that he or she has been shown, has read, and has understood the provisions of this section; and
-- (b) subsequently be bound to maintain and aid in maintaining the secrecy of all restricted information that comes to his or her knowledge, and shall not at any time communicate such information to any person, except—
-  - (i) for any purpose for which, and to the extent to which, the Commissioner authorises such disclosure; or
-  - (ii) in circumstances described in an information sharing agreement referred to in [section 81A](#DLM5047800).
-
-(2) Without limiting the generality of subsection (1), no person shall be required to produce in any court or tribunal any document, or to divulge or communicate to any court or tribunal any restricted information.
-
-(3) The certificate referred to in subsection (1) shall be given in the form prescribed by the Commissioner, and shall include the full name, address, and signature of the person giving the certificate and the date on which the certificate is given.
-
-(4) The certificate shall—
-
-- (a) where it is given by any person referred to in [section 81(4)(d)](#DLM352409), be kept by Statistics New Zealand as a permanent record:
-- (b) *\[Repealed\]*
-- (c) where it is given by any person referred to in [section 81(4)(f)](#DLM352409) who is an officer or employee or agent of the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation, be kept by that Corporation as a permanent record:
-- (d) where it is given by any person referred to in [section 81(4)(g)](#DLM352409) (being an employee of the loan manager under the Student Loan Scheme or an employee of any tertiary institution or the Secretary of Education or any employee of the Ministry of Education), be kept by the Secretary of Education as a permanent record:
-- (db) where it is given by any person referred to in [section 81(4)(gb)](#DLM352409), be kept by the New Zealand Customs Service as a permanent record:
-- (dc) where it is given to any authorised person (as defined in [section 98(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451274) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
-- (dd) where it is given by any person or agency referred to in an information sharing agreement, be kept by that person or agency as a permanent record:
-- (e) in any other case be kept by the Inland Revenue Department as a permanent record.
-
-(5) In this section, **person with access to restricted information** means any person who—
-
-- (a) acquires or has access to or is given restricted information—
-  - (i) through the agency of the Commissioner under any of paragraphs (d), (e), (eb), (f), (g), (gb), (gc), (h), (i) and (q) of [section 81(4)](#DLM352409); or
-  - (ii) by virtue of the person's access to the information processing and storage systems of the department; or
-  - (iii) under an information sharing agreement referred to in [section 81A](#DLM5047800); or
-- (ab) being a person, other than an Inland Revenue officer, who is employed by, or provides services to, a government agency and is required by the agency to perform their duties in a place, and with facilities, shared with Inland Revenue officers who are expected by the Commissioner to perform their duties in the place and with the facilities; or
-- (b) being a person who, by the nature of his or her physical access to the premises or the information processing and storage systems of the department may or is likely to have access to restricted information, has been required by the Commissioner to certify in the manner prescribed by subsection (3); or
-- (c) accompanies the Commissioner or an authorised officer, as permitted by [section 16(2A)](#DLM350182), to a place where the person may or is likely to have access to restricted information; or
-- (d) being a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive information provided under [section 85F](#DLM352842); or
-- (e) being a person employed in the department responsible for the administration of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) or a person employed by or in a repository approved under [section 26](../2005/40-public-records-act-2005.md#DLM345745) of the Public Records Act 2005, has access to public records in respect of which the department is subject to an obligation of secrecy under [section 81](#DLM352409).
-
-1974 No 133 s 15
-
 <details><summary>Amendment history</summary>
 
-- Section 87(1)(b): replaced, on 31 August 2017, by [section 333(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 87(2): amended, on 29 August 2011, by [section 165](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389016) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 87(4)(a): amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
-- Section 87(4)(b): repealed, on 31 August 2017, by [section 333(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 87(4)(c): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 87(4)(db): inserted, on 28 March 2007, by [section 44(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 87(4)(dc): inserted, on 1 December 2009, by [section 217(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 87(4)(dd): inserted, on 31 August 2017, by [section 333(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 87(5)(a)(i): amended, on 1 December 2009, by [section 217(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 87(5)(a)(i): amended, on 28 March 2007, by [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 87(5)(a)(i): amended, on 21 June 2005, by [section 136](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356068) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 87(5)(a)(i): amended, on 21 December 2004 (applying for secrecy certificates that are signed on or after 21 December 2004), by [section 94(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326270) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 87(5)(a)(iii): inserted, on 31 August 2017, by [section 333(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 87(5)(ab): inserted, on 2 June 2016, by [section 127](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516176) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 87(5)(b): amended, on 26 March 2003, by [section 107(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 87(5)(c): inserted, on 26 March 2003, by [section 107(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 87(5)(c): amended, on 25 November 2003 (applying on and after 25 November 2003), by [section 119(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232696) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 87(5)(d): replaced, on 6 October 2009, by [section 641](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401643) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 87(5)(e): inserted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
-- Section 87(5)(e): amended, on 1 February 2011, by [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 88: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM353130"></a>
 
 #### 88 Secrecy obligations not to prevent disclosure in arrangements for relief from double taxation and exchange of information
 
-Notwithstanding any obligation of secrecy imposed by any enactment, the Commissioner may disclose such information as is required to be disclosed under a double tax agreement or tax recovery agreement to a person authorised to receive such information under the law of the territory in relation to which the double tax agreement or tax recovery agreement has been made.
-
 <details><summary>Amendment history</summary>
 
-- Section 88: replaced, on 23 September 1997, by [section 72](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412694) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 88: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 72(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28948) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 88: repealed, on 18 March 2019, by [section 49](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55369) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
-<a id="DLM353134"></a>
-
-#### 89 Commissioner to notify Minister where funds of gift-exempt body applied for non-charitable purpose, etc
-
-In any case where the Commissioner has reason to believe that the funds of any gift-exempt body might be or are being applied for a purpose that is not charitable, benevolent, philanthropic, or cultural, the Commissioner shall, notwithstanding [section 81](#DLM352409), without revealing the identity of the maker of any donation to the gift-exempt body, notify the Minister accordingly.
-
-1976 No 65 s 432A(4)
-
-<details><summary>Amendment history</summary>
-
-- Section 89 heading: amended, on 2 June 2016, by [section 128(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516177) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 89: amended, on 2 June 2016, by [section 128(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516177) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-
-</details>
+*\[Repealed\]*
 
 <a id="DLM353135"></a>
 
@@ -10924,7 +10407,7 @@ is to be treated for all purposes under this Part as if it had been given within
   - (vi) during the disputes process, the disputant receives from the Commissioner a requirement under a statute to produce information relating to the dispute and fails to comply with the requirement within a period that is specified in the requirement:
   - (vii) *\[Repealed\]*
   - (viii) the disputant and the Commissioner agree, recording their agreement in a document, that they have reached a position in which the dispute would be resolved more efficiently by being submitted to the court or Taxation Review Authority without completion of the disputes process:
-  - (ix) the disputant and the Commissioner agree, recording their agreement in a document, to suspend proceedings in the dispute pending a decision in a test case referred to in [section 89O](#DLM353319).
+  - (ix) the disputant and the Commissioner agree, recording their agreement in a document, to suspend the disputes process pending a decision in a test case referred to in [section 89O](#DLM353319).
 
 (2) If this section applies, the Commissioner may not amend an assessment under [section 113](#DLM354948) before one of the following occurs:
 
@@ -10951,7 +10434,7 @@ is to be treated for all purposes under this Part as if it had been given within
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by [section 235(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)(c)(vii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 173(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389022) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89N(1)(c)(viii): amended, on 2 June 2016, by [section 133(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516182) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 89N(1)(c)(ix): amended, on 2 June 2016, by [section 133(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516182) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89N(1)(c)(ix): replaced, on 18 March 2019, by [section 53](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145062) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 89N(5): replaced, on 3 April 2006, by [section 235(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -12281,7 +11764,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 #### 91AAX Accounting and rate determinations relating to AIM method
 
-(1) The Commissioner may determine, for the purposes of section RC 7B(3)(a) of the Income Tax Act 2007, tax adjustments for accounting income and expenditure under the AIM method and tax rates for the calculation of tax liabilities under the AIM method.
+(1) The Commissioner may determine, for the purposes of [section RC 7B(3)(a)](../2007/97-income-tax-act-2007.md#LMS42723) of the Income Tax Act 2007, tax adjustments for accounting income and expenditure under the AIM method and tax rates for the calculation of tax liabilities under the AIM method.
 
 (2) In making a determination the Commissioner must have regard to—
 
@@ -12418,7 +11901,7 @@ In this Part—
   - (v) any of [sections 91AAF to 91AAM](#DLM353642) in relation to depreciation; or
   - (vi) [section EA 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 in relation to accrual expenditure; or
 - (ec) the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
-  - (i) [sections 90](#DLM353323) or [90AC](#DLM353362) in relation to a financial arrangement; or
+  - (i) [sections 90](#DLM353323) or [90AC](#DLM353362) in relation to a financial arrangement, other than as permitted by [section 91CC](#LMS186031); or
   - (ii) [section 90A](#DLM353391) in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
   - (iii) [section 91](#DLM353604) in relation to petroleum mining; or
   - (iv) [section 91AAD or 91AAE](#DLM353636) in relation to livestock; or
@@ -12429,6 +11912,21 @@ In this Part—
   - (ii) [section RD 24](../2007/97-income-tax-act-2007.md#DLM1519993) of the Income Tax Act 2007.
 
 (1A) The Commissioner may make a binding ruling under [section 91GB](#DLM354162).
+
+(1B) The Commissioner may make a binding ruling on how the record-keeping requirements of this Act apply. The provisions are—
+
+- (a) [section 15M](#DLM1253864):
+- (b) [section 17G](#LMS181090):
+- (c) [section 22](#DLM350462):
+- (d) section 22AA:
+- (e) section 22AAB:
+- (f) [section 22A](#DLM350707):
+- (g) [section 22B](#DLM350712):
+- (h) [section 24](#DLM350722):
+- (i) [section 26](#DLM350752):
+- (j) [section 32](#DLM350796):
+- (k) [section 87](#DLM353116):
+- (l) [section 152](#DLM356959).
 
 (2) The Commissioner may also make a binding ruling on how the Commissioner will exercise his or her discretion under a provision specified in subsection (1).
 
@@ -12458,13 +11956,66 @@ In this Part—
 - Section 91C(1)(eb): amended (with effect on 1 April 2008), on 8 December 2009, by [section 139(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(eb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(ec): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91C(1)(ec)(i): amended, on 18 March 2019, by [section 54(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(1)(f): amended (with effect on 1 April 2008), on 17 July 2013, by [section 113(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)(f): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by [section 230(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(i): amended (with effect on 1 April 2008), on 17 July 2013, by [section 113(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256417) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 91C(1)(f)(i): amended (with effect on 1 April 2005), on 19 December 2007 (applying for 2005–06 and later income years), by [section 230(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(1B): inserted, on 18 March 2019, by [section 54(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91C(1B)(b): replaced, on 18 March 2019, by [section 54(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55376) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91C(4): inserted, on 19 December 2007 (applying for 2008–09 income year and later income years), by [section 230(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172204) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="LMS184056"></a>
+
+#### 91CB Binding rulings on certain matters
+
+(1) The Commissioner may make a private ruling on whether a person meets the requirements of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) that affect or define the status of a person for the purposes of either or both those Acts. Examples include—
+
+- (a) whether a person carries on business through a permanent establishment or a fixed establishment:
+- (b) whether a person is resident or non-resident:
+- (c) whether 2 persons are associated:
+- (d) whether a person is a non-profit body for the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
+- (e) whether a person is a unit trust:
+- (f) whether a person is a portfolio investment entity.
+
+(2) The Commissioner may make a binding ruling on whether an item of property is—
+
+- (a) trading stock as that term is defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of that Act:
+- (b) revenue account property as that term is defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of that Act.
+
+(3) The Commissioner may make a binding ruling as to whether—
+
+- (a) an amount that a person derives from disposing of personal property is income of the person under [section CB 4](../2007/97-income-tax-act-2007.md#DLM1512409) of that Act:
+- (b) an amount that a person derives from disposing of land is income of the person under [section CB 6](../2007/97-income-tax-act-2007.md#DLM1512414) or [CB 7](../2007/97-income-tax-act-2007.md#DLM1512416) of that Act:
+- (c) despite paragraph (b) of the definition of **proscribed question**, the test of principal purpose of making taxable supplies in [sections 5(13A)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877), [10(3A)](../1985/141-goods-and-services-tax-act-1985.md#DLM82442), [20A(4)](../1985/141-goods-and-services-tax-act-1985.md#DLM83849), and [21HB(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM4008991) of the Goods and Services Tax Act 1985 is met.
+
+(4) Despite [sections 91E to 91EJ](#DLM353834), and [91F to 91FK](#DLM353898), a binding ruling made under this section does not require a reference to an arrangement in order for the application of the ruling to be effective.
+
+<details><summary>Amendment history</summary>
+
+- Section 91CB: inserted, on 18 March 2019, by [section 55](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55380) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS186031"></a>
+
+#### 91CC Binding rulings on certain determination matters
+
+(1) For the purposes of the financial arrangements rules in [subpart EW](../2007/97-income-tax-act-2007.md#DLM1515229) of the Income Tax Act 2007, the Commissioner may make a binding ruling on how a taxation law applies, or would apply, to a person and an arrangement in relation to the following matters:
+
+- (a) whether an amount is solely attributable to an excepted financial arrangement under [section EW 6](../2007/97-income-tax-act-2007.md#DLM1515245):
+- (b) the use of a spreading method described in [section EW 14(2)(aa) to (e)](../2007/97-income-tax-act-2007.md#DLM1515263) for the purposes of [sections EW 15E](../2007/97-income-tax-act-2007.md#DLM1629855) and [EW 15I](../2007/97-income-tax-act-2007.md#DLM1629867):
+- (c) the value of property or services referred to in [section EW 32(6)](../2007/97-income-tax-act-2007.md#DLM1515313).
+
+(2) For the purposes of subsection (1), it does not matter whether the arrangement is a single or recurring arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 91CC: inserted, on 18 March 2019, by [section 55](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55380) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -12651,11 +12202,13 @@ Anything that does not contain these statements is not a notice of withdrawal of
 
 (1) Subject to [section 91EF](#DLM353877), the Commissioner must make a private ruling on how a taxation law applies, or would apply, to a person and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
+(1B) The Commissioner may make a private ruling on the status of a person, item, or matter under [section 91CB](#LMS184056) otherwise than in relation to an arrangement.
+
 (2) The Commissioner may make a private ruling on how a taxation law applies to the arrangement described in an application whether or not reference was made to that taxation law in the application.
 
 (3) The Commissioner may decline to make a private ruling if—
 
-- (a) the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
+- (a) the Commissioner considers that the correctness of the ruling would depend on which conditions were stipulatedabout a future event or other matter; or
 - (b) the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 - (c) the applicant has outstanding debts relating to earlier binding ruling applications.
 
@@ -12663,7 +12216,7 @@ Anything that does not contain these statements is not a notice of withdrawal of
 
 (4) The Commissioner may not make a private ruling if—
 
-- (a) the application for the ruling would require the Commissioner to determine a proscribed question; or
+- (a) the application for the ruling would require the Commissioner to determine a proscribed question, other than a matter referred to in [section 91CB(3)](#LMS184056); or
 - (b) at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 - (c) the application is frivolous or vexatious; or
 - (d) the matter on which the ruling is sought—
@@ -12680,7 +12233,9 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - (i) in the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
 - (j) the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice.
 
-(4A) Subsection (4)(a) does not apply if the application for the ruling relates to how either [sections GC 6 to GC 14](../2007/97-income-tax-act-2007.md#DLM1517090) or [YD 5](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
+(4A) Subsection (4)(a) does not apply if the application for the ruling relates to how either [sections GC 6 to GC 19](../2007/97-income-tax-act-2007.md#DLM1517090) or [YD 5](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
+
+(4B) In this section and [sections 91EA to 91ED](#DLM353858), [91EH](#DLM353881), and [91EI](#DLM353885), a reference to an arrangement is ignored for the purposes of a ruling by the Commissioner under [section 91CB](#LMS184056) on the status of a person, item, or matter.
 
 (5) The Commissioner may not, before 1 April 1996 or such other date as may be specified by the Governor-General by Order in Council for the purposes of this subsection, make a private ruling on an arrangement if that arrangement was entered into before the date on which the Commissioner received the application for the ruling.
 
@@ -12691,12 +12246,14 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - Section 91E: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91E heading: amended, on 2 June 2016, by [section 142(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516191) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91E(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(1B): inserted, on 18 March 2019, by [section 57(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55381) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91E(3)(a): amended, on 18 March 2019, by [section 57(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55381) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(3)(b): amended, on 7 September 2010, by [section 154(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(b): amended (with effect on 1 October 1996), on 23 September 1997, by [section 75(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91E(3)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3B): inserted, on 2 November 2012, by [section 195](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985993) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 91E(4)(a): amended, on 7 September 2010, by [section 154(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91E(4)(a): amended, on 18 March 2019, by [section 57(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55381) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(4)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(d)(i): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(4)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(d)(ii): replaced, on 23 September 1997, by [section 75(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412698) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -12712,7 +12269,9 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - Section 91E(4)(j): amended, on 7 September 2010, by [section 154(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(4)(j): amended (with effect on 17 October 2002), on 25 November 2003, by [section 121](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232699) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 91E(4A): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(8)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4A): amended (with effect on 1 July 2018), on 18 March 2019, by [section 57(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55381) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91E(4B): inserted, on 18 March 2019, by [section 57(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55381) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91E(6): repealed, on 21 June 2005, by [section 141](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356075) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
 </details>
@@ -12759,6 +12318,8 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - (c) the private ruling states an assumption that the Commissioner made about a future event or other matter, and the assumption subsequently proves to be materially incorrect; or
 - (d) the Commissioner stipulates a condition that is not satisfied.
 
+(3) For the purposes of subsection (2), a private ruling ceases to apply to the person in relation to an arrangement and a tax type for the arrangement, from the date on which the relevant event described in subsection (2)(a), (b), and (d) occurs unless the ruling expressly provides otherwise.
+
 <details><summary>Amendment history</summary>
 
 - Section 91EB: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -12768,6 +12329,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - Section 91EB(2): amended, on 7 September 2010, by [section 156(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EB(2)(c): replaced, on 2 June 2016, by [section 143](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516192) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91EB(2)(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB(3): inserted, on 18 March 2019, by [section 59](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55383) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -12815,7 +12377,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - (d) state the propositions of law (if any) which are relevant to the issues raised in the application; and
 - (e) provide a draft ruling.
 
-(1B) In the case of an application for a private ruling that relates to how either [sections GC 6 to GC 14](../2007/97-income-tax-act-2007.md#DLM1517090) or [YD 5](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007 applies, or would apply, the applicant must state in a notice, signed by them and sent to the Commissioner at the same time as the application described in subsection (1), that—
+(1B) In the case of an application for a private ruling that relates to how either [sections GC 6 to GC 19](../2007/97-income-tax-act-2007.md#DLM1517090) or [YD 5](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007 applies, or would apply, the applicant must state in a notice, signed by them and sent to the Commissioner at the same time as the application described in subsection (1), that—
 
 - (a) they have examined the application; and
 - (b) to the best of their knowledge and belief, the information disclosed for the application is comprehensive.
@@ -12826,6 +12388,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 - Section 91ED: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91ED(1B): inserted, on 2 November 2012, by [section 196](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985994) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 91ED(1B): amended (with effect on 1 July 2018), on 18 March 2019, by [section 60](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145064) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -12844,21 +12407,27 @@ The Commissioner may at any time request further relevant information from an ap
 
 <a id="DLM353877"></a>
 
-#### 91EF Assumptions in making a private ruling
+#### 91EF Conditions on which private ruling based
 
-(1) If the Commissioner considers that the correctness of a private ruling would depend on assumptions being made about a future event or other matter, the Commissioner may—
+(1) If the Commissioner considers that the correctness of a private ruling would depend on conditions being stipulated about a future event or other matter, the Commissioner may—
 
-- (a) make the assumptions that the Commissioner considers to be most appropriate; or
+- (a) stipulate the conditions on which the Commissioner bases the ruling; or
 - (b) decline to make the ruling.
 
-(2) The Commissioner may not make assumptions about information which the applicant can provide.
+(2) *\[Repealed\]*
 
-(3) The Commissioner may make assumptions about the answer to a proscribed question, and making those assumptions is treated as not determining the proscribed question for the purposes of [section 91E(4)(a)](#DLM353834).
+(3) The Commissioner may stipulate conditions about the answer to a proscribed question, and stipulating the conditions is treated as not determining the proscribed question for the purposes of [section 91E(4)(a)](#DLM353834).
 
 <details><summary>Amendment history</summary>
 
 - Section 91EF: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91EF heading: replaced, on 18 March 2019, by [section 61(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55384) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EF(1): amended, on 18 March 2019, by [section 61(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55384) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EF(1)(a): replaced, on 18 March 2019, by [section 61(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55384) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EF(2): repealed, on 18 March 2019, by [section 61(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55384) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91EF(3): inserted, on 7 September 2010, by [section 157](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546407) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EF(3): amended, on 18 March 2019, by [section 61(5)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55384) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EF(3): amended, on 18 March 2019, by [section 61(5)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55384) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -12885,12 +12454,12 @@ Before the Commissioner makes a private ruling, the Commissioner must give the a
 - (b) the identity of the person, the taxation law, and the arrangement (which may be identified by reference to the arrangement in the application) to which the ruling applies; and
 - (c) how the taxation law applies to the arrangement and to the person; and
 - (d) the period or tax year for which the ruling applies; and
-- (e) assumptions that the Commissioner has made about future events or other matters that are material to the ruling; and
+- (e) *\[Repealed\]*
 - (f) conditions stipulated by the Commissioner.
 
 Anything that does not contain these statements is not a private ruling.
 
-(1B) The Commissioner may stipulate conditions about the answer to a proscribed question, and stipulating those conditions is treated as not determining the proscribed question for the purposes of [section 91E(4)(a)](#DLM353834).
+(1B) *\[Repealed\]*
 
 (2) The Commissioner shall notify the making of a private ruling by sending a copy of the ruling to the person or persons who applied for it.
 
@@ -12899,8 +12468,8 @@ Anything that does not contain these statements is not a private ruling.
 - Section 91EH: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91EH(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 86(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28967) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EH(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91EH(1)(e): replaced, on 2 June 2016, by [section 147](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516197) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 91EH(1B): inserted, on 7 September 2010, by [section 158](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546408) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EH(1)(e): repealed, on 18 March 2019, by [section 62(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55385) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91EH(1B): repealed, on 18 March 2019, by [section 62(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55385) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -12968,18 +12537,20 @@ Anything that does not contain these statements is not a private ruling.
 - (b) the Commissioner is satisfied that a private ruling cannot be made because it is not practicable to identify the taxpayers who may enter into the arrangement; and
 - (c) the characteristics of the taxpayers who may enter into the arrangement would not affect the content of the ruling.
 
+(1B) The Commissioner may make a product ruling on the status of a person, item, or matter under [section 91CB(2) or (3)](#LMS184056), whether in relation to an arrangement or not.
+
 (2) The Commissioner may make a product ruling on how a taxation law applies to the arrangement described in an application whether or not reference was made to that taxation law in the application.
 
 (3) The Commissioner may decline to make a product ruling if—
 
-- (a) the Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
+- (a) the Commissioner considers that the correctness of the ruling would depend on which conditions were stipulated about a future event or other matter; or
 - (b) the arrangement on which the ruling is sought, or a separately identifiable part of that arrangement, is substantially the same as an arrangement which is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
 - (bb) the applicant is a promoter who, in the Commissioner's opinion, did not comply with [section 91FD](#DLM354125) in relation to an earlier binding ruling application; or
 - (c) the applicant has outstanding debts relating to earlier binding ruling applications.
 
 (4) The Commissioner may not make a product ruling if—
 
-- (a) the application for the ruling would require the Commissioner to determine a proscribed question; or
+- (a) the application for the ruling would require the Commissioner to determine a proscribed question, other than a matter referred to in [section 91CB(3)](#LMS184056); or
 - (b) at the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
 - (c) the application is frivolous or vexatious; or
 - (d) the matter on which the ruling is sought is being dealt with, or in the Commissioner's opinion should be dealt with, by one or both competent authorities of the parties to a double tax agreement; or
@@ -12991,10 +12562,12 @@ Anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Section 91F: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91F(1B): inserted, on 18 March 2019, by [section 64(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55398) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91F(3)(a): amended, on 18 March 2019, by [section 64(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55398) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91F(3)(b): replaced, on 7 September 2010, by [section 160(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(3)(bb): inserted, on 7 September 2010, by [section 160(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91F(3)(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91F(4)(a): amended, on 7 September 2010, by [section 160(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546411) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(4)(a): amended, on 18 March 2019, by [section 64(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55398) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91F(4)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91F(4)(d): replaced, on 23 September 1997, by [section 76(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412699) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91F(4)(e): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 89(3)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28970) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -13036,27 +12609,32 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 #### 91FB Application of a product ruling
 
-(1) A product ruling on a taxation law for a tax type applies to an arrangement—
+(1) A product ruling on a taxation law for a tax type applies, whether in relation to an arrangement or otherwise,—
 
 - (a) only if the taxation law is expressly referred to in the ruling; and
 - (b) only for the period or tax year for which the ruling applies.
 
-(2) A product ruling does not apply to a tax type for an arrangement, to the extent to which, in relation to the tax type—
+(2) A product ruling does not apply to a tax type, whether in relation to an arrangement or otherwise, to the extent to which, in relation to the tax type—
 
 - (a) the arrangement is materially different from the arrangement identified in the ruling; or
 - (b) there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
 - (c) the product ruling states an assumption that the Commissioner made about a future event or other matter, and the assumption subsequently proves to be materially incorrect; or
 - (d) the Commissioner stipulates a condition that is not satisfied.
 
+(3) For the purposes of subsection (2), a product ruling ceases to apply to the person in relation to an arrangement and a tax type for the arrangement, from the date on which the relevant event described in subsection (2)(a), (b), and (d) occurs unless the ruling expressly provides otherwise.
+
 <details><summary>Amendment history</summary>
 
 - Section 91FB: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FB(1): amended, on 18 March 2019, by [section 65(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55399) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91FB(1): amended, on 7 September 2010, by [section 162(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546413) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FB(1)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FB(2): amended, on 18 March 2019, by [section 65(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55399) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91FB(2): amended, on 7 September 2010, by [section 162(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546413) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FB(2)(c): replaced, on 2 June 2016, by [section 149](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516200) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91FB(2)(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(3): inserted, on 18 March 2019, by [section 65(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55399) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -13067,7 +12645,8 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 (1) A person, in their own right or on behalf of a person who is yet to come into legal existence, may apply to the Commissioner for a product ruling on how a taxation law applies, or would apply—
 
 - (a) to an arrangement; or
-- (b) to the consumer of the product that is the subject of the ruling, and to the arrangement.
+- (b) to the consumer of the product that is the subject of the ruling, and to the arrangement; or
+- (c) to the person.
 
 (1A) A person making an application under subsection (1) or a prospective person, as the case may be, must intend to be a party to the proposed arrangement or a promoter of the proposed arrangement.
 
@@ -13084,6 +12663,8 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 - Section 91FC: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91FC(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FC(1)(b): amended, on 18 March 2019, by [section 66](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55400) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FC(1)(c): inserted, on 18 March 2019, by [section 66](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55400) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91FC(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FC(1A): amended, on 7 September 2010, by [section 163](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546414) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FC(1B): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 92(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28973) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -13132,21 +12713,25 @@ The Commissioner may at any time request further relevant information from an ap
 
 <a id="DLM354130"></a>
 
-#### 91FF Assumptions in making a product ruling
+#### 91FF Conditions on which product ruling based
 
-(1) If the Commissioner considers that the correctness of a product ruling would depend on assumptions being made about a future event or other matter, the Commissioner may—
+(1) If the Commissioner considers that the correctness of a product ruling would depend on conditions being stipulated about a future event or other matter, the Commissioner may—
 
-- (a) make the assumptions that the Commissioner considers to be most appropriate; or
+- (a) stipulate the conditions on which the Commissioner bases the ruling; or
 - (b) decline to make the ruling.
 
-(2) The Commissioner may not make assumptions about information which the applicant can provide.
+(2) *\[Repealed\]*
 
-(3) The Commissioner may make assumptions about the answer to a proscribed question, and making those assumptions is treated as not determining the proscribed question for the purposes of [section 91F(4)(a)](#DLM353898).
+(3) The Commissioner may stipulate conditions about the answer to a proscribed question other than a matter referred to in [section 91CB(3)](#LMS184056), and stipulating those conditions is treated as not determining the proscribed question for the purposes of [section 91F(4)(a)](#DLM353898).
 
 <details><summary>Amendment history</summary>
 
 - Section 91FF: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FF(3): inserted, on 7 September 2010, by [section 165](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546416) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FF heading: replaced, on 18 March 2019, by [section 67(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55401) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(1): amended, on 18 March 2019, by [section 67(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55401) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(1)(a): replaced, on 18 March 2019, by [section 67(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55401) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(2): repealed, on 18 March 2019, by [section 67(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55401) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FF(3): replaced, on 18 March 2019, by [section 67(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55401) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -13174,12 +12759,12 @@ Before the Commissioner makes a product ruling, the Commissioner must give the a
 - (c) the taxation law and the arrangement to which the ruling applies; and
 - (d) how the taxation law applies to the arrangement; and
 - (e) the period or tax year for which the ruling applies; and
-- (f) assumptions that the Commissioner has made about future events or other matters that are material to the application of the ruling; and
+- (f) *\[Repealed\]*
 - (g) conditions stipulated by the Commissioner.
 
 Anything that does not contain these statements is not a product ruling.
 
-(1B) The Commissioner may stipulate conditions about the answer to a proscribed question, and stipulating those conditions is treated as not determining the proscribed question for the purposes of [section 91F(4)(a)](#DLM353898).
+(1B) *\[Repealed\]*
 
 (2) The Commissioner must send a copy of the ruling to the applicant as soon as practicable after the date on which the ruling is made.
 
@@ -13201,8 +12786,8 @@ Anything that does not contain these statements is not a product ruling.
 
 - Section 91FH: replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FH(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91FH(1)(f): replaced, on 2 June 2016, by [section 152(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 91FH(1B): inserted, on 7 September 2010, by [section 166(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FH(1)(f): repealed, on 18 March 2019, by [section 68(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55402) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91FH(1B): repealed, on 18 March 2019, by [section 68(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55402) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 91FH(3): amended, on 2 June 2016, by [section 152(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91FH(4): amended, on 2 June 2016, by [section 152(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91FH(4)(a): amended, on 7 September 2010, by [section 166(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -13337,13 +12922,14 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 (3) The Commissioner may not make a status ruling if—
 
 - (a) the application is frivolous or vexatious; or
-- (b) the Commissioner considers that the correctness of the private or product ruling would depend on which assumptions were made about a future event or other matter; or
+- (b) the Commissioner considers that the correctness of a private or product ruling would depend on an understanding about a future event or other matter; or
 - (c) the Commissioner considers that it would be unreasonable to make a ruling in view of the resources available to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 91GB: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 97(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28981) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91GB heading: amended, on 2 June 2016, by [section 153](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516205) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 91GB(3)(b): replaced, on 18 March 2019, by [section 69](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55403) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -13833,7 +13419,7 @@ by the partnership or the other group of persons, as the case may be.
 - (a) in [sections 111](#DLM354936) and [113](#DLM354948), the term **taxpayer** included a company chargeable with imputation penalty tax; and
 - (b) in [section 113](#DLM354948), the term **tax already assessed** included any imputation penalty tax already assessed under this section.
 
-(4) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB1](../2007/97-income-tax-act-2007.md#DLM1512320)of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
+(4) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
 
 1976 No 65 s 394N(5)–(8)
 
@@ -14516,22 +14102,27 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 <a id="DLM2669326"></a>
 
-#### 113A Correction of minor errors in subsequent returns
+#### 113A Correction of certain errors in subsequent returns
 
 (1) This section applies for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) when—
 
-- (a) a person has provided a return in which the assessment of their liability for income tax, fringe benefit tax, or goods and services tax contains 1 or more minor errors; and
-- (b) the error was caused by a clear mistake, simple oversight, or mistaken understanding on the person's part; and
-- (c) for a single return, the total discrepancy in the assessment that is caused by the error is $1,000 or less.
+- (a) a person has provided a return in which the assessment of their liability for income tax, fringe benefit tax, or goods and services tax contains 1 or more errors; and
+- (b) for a single return, the total discrepancy in the assessment that is caused by the error is $1,000 or less.
 
-(2) The Commissioner may allow the person to correct the error in the next return that is due after the discovery of the error.
+(2) This section also applies for the purposes of this Act and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) when a person has provided a return in which the assessment of their liability for income tax, fringe benefit tax, or goods and services tax contains an error that, for the person, is not a material error.
 
-(3) For the purposes of subsection (1)(c), the liability the person has for income tax, fringe benefit tax, or goods and services tax is treated separately.
+(3) The person may correct the error in the next return that is due after the discovery of the error.
+
+(4) For the purposes of subsection (2) and in relation to a single return of a person, an error is not material if the total discrepancy in the assessment is equal to or less than the lower of—
+
+- (a) $10,000 of the person’s annual gross income or output tax, as applicable; and
+- (b) 2% of the person’s annual gross income or output tax, as applicable.
+
+(5) Subsection (3) does not apply to a person who applies the materiality threshold in subsection (4) in relation to an assessment of their liability for income tax, fringe benefit tax, or goods and services tax if their main purpose in applying the threshold is to delay the payment of tax.
 
 <details><summary>Amendment history</summary>
 
-- Section 113A: inserted, on 8 December 2009, by [section 140](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226660) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 113A(1)(c): amended, on 1 April 2017, by [section 112](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912650) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 113A: replaced, on 18 March 2019, by [section 76](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55410) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -14987,12 +14578,13 @@ where—
 
 #### 120F Interest priority and rights of Commissioner
 
-(1) If, for a return period,—
+(1) The Commissioner must apply amounts paid on account of a taxpayer’s liability for unpaid tax and interest for a return period using the following pattern and order:
 
-- (a) a taxpayer has unpaid tax to pay; and
-- (b) the taxpayer is liable to pay interest on the unpaid tax,—
-
-any payment the Commissioner receives or applies on account of the taxpayer's liability to pay the unpaid tax and interest for the return period must first be applied towards payment of the interest.
+- (a) apply against interest on the amount of unpaid tax that arises first for the return period (the **earliest unpaid tax**) until that interest is paid; then
+- (b) apply against the earliest unpaid tax, until that tax is paid; then
+- (c) apply against the interest on the amount of unpaid tax that arises next for the return period (the **next unpaid tax**) until that interest is paid; then
+- (d) apply against the next unpaid tax, until that tax is paid; then
+- (e) apply to each later arising interest and unpaid tax amount, interest first, in time order that relevant unpaid tax amount arises for the return period, until they are paid.
 
 (2) The Commissioner may apply interest payable by the Commissioner to a taxpayer towards the payment of the taxpayer's unpaid tax on or after the date the taxpayer furnishes their return of income.
 
@@ -15015,10 +14607,18 @@ the Commissioner may—
 
 as if the tax and the civil penalty were a single tax type.
 
+**Example**
+
+**Example for section 120F(1) (illustrative only)**
+
+On 1 September 2019, an assessment of $100 tax to pay is raised for the 2018–19 tax year. This amount incurs $5 use of money interest. On 1 September 2020 a re-assessment of $120 tax to pay is raised for the 2018–19 tax year along with an additional amount of $3 UOMI. The taxpayer pays the balance of $128. Payments are applied against the $5 use of money interest (i.e. interest on the earliest unpaid amount), then against the $100 tax. Next, payments are applied against the $3 use of money interest on $20 tax to pay, then against the $20 tax.
+
 <details><summary>Amendment history</summary>
 
 - Section 120F: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120F(1): replaced (with effect on 17 April 2018), on 18 March 2019, by [section 78(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55413) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120F(2): replaced, on 27 March 2001 (applying on and after 1 April 1998), by [section 48(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86446) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 120F example: inserted (with effect on 17 April 2018), on 18 March 2019, by [section 78(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55413) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -15110,6 +14710,8 @@ The Governor-General may from time to time, by Order in Council,—
 
 (2) A provisional taxpayer's residual income tax is due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007.
 
+(2B) Despite subsection (2), a provisional taxpayer’s residual income tax is due and payable in 3 instalments, on the dates of instalments B, D, and F for their corresponding income year, if [section RC 13(1)(b)](../2007/97-income-tax-act-2007.md#DLM1519839) or [RC 14(1)(b)](../2007/97-income-tax-act-2007.md#DLM1519841) of the Income Tax Act 2007 applies to the taxpayer.
+
 (3) If a provisional taxpayer uses a GST ratio to determine the amount of provisional tax payable, and an adjustment to a base amount referred to in [section RC 8](../2007/97-income-tax-act-2007.md#DLM1519816) of the Income Tax Act 2007 will, or is likely to, change the amount payable, the taxpayer may ask the Commissioner to make the adjustment and reassess their liability.
 
 (4) For the purposes of this section and [sections 120KBB to 120KE](#DLM7227374), **residual income tax** means a person's residual income tax for a tax year as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007—
@@ -15121,6 +14723,7 @@ The Governor-General may from time to time, by Order in Council,—
 
 - Section 120KB: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KB(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KB(2B): inserted (with effect on 1 October 2007), on 18 March 2019, by [section 79(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55414) (and see [section 79(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55414) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KB(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KB(4): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 114(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912653) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KB(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -15140,12 +14743,12 @@ The Governor-General may from time to time, by Order in Council,—
 - (c) all provisional tax associates of the person that are liable to pay provisional tax are either interest concession provisional taxpayers or use, for the tax year, the GST ratio method described in [section RC 5(6)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007; and
 - (d) there is no provisional tax interest avoidance arrangement in relation to the person.
 
-(2) If the person pays the amount of the instalments for the tax year other than the last 1, on or before those relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act,—
+(2) If the person pays the amount of the instalments for the tax year other than the last 1, on or before those relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2) and (2B)](#DLM355312) of this Act,—
 
 - (a) the person’s residual income tax for the tax year is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 for those relevant instalment dates; and
 - (b) the amount of their residual income tax minus the total amount of those relevant instalments for the tax year is due and payable on the last instalment date for the tax year. A negative amount is treated as overpaid tax on the last instalment date, with nothing due and payable on the date.
 
-(3) If the person fails to pay the amount of any instalments for the tax year other than the last 1 on or before the relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act,—
+(3) If the person fails to pay the amount of any instalments for the tax year other than the last 1 on or before the relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2) and (2B)](#DLM355312) of this Act,—
 
 - (a) the person’s residual income tax is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 for an instalment; and
 - (b) the amount of unpaid tax that a person has in relation to an instalment is equal to the lesser of the following amounts, treating a negative amount as zero:
@@ -15166,6 +14769,8 @@ The Governor-General may from time to time, by Order in Council,—
 <details><summary>Amendment history</summary>
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 115(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912654) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) (and see [section 80(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(4)(c)(iii): amended (with effect on 1 April 2017 and applying for the 2017–18 and later income years), on 29 March 2018, by [section 345(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12380) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -15179,12 +14784,12 @@ The Governor-General may from time to time, by Order in Council,—
 - (a) a person is liable to pay provisional tax for the tax year and uses the AIM method described in [section RC 5(5B)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007; and
 - (b) there is no provisional tax interest avoidance arrangement in relation to the person.
 
-(2) If the person pays the amount of all 6 or 12 instalments, as applicable, on the instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and RC 10B of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act,—
+(2) If the person pays the amount of all 6 or 12 instalments, as applicable, on the instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10B](../2007/97-income-tax-act-2007.md#LMS42733) of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act,—
 
 - (a) the person’s residual income tax for the tax year is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007; and
 - (b) the amount of their residual income tax minus the total amount paid in relation to the instalments for the tax year is due and payable in 1 instalment on their terminal tax date.
 
-(3) If the person fails to pay the amount of an instalment on the relevant instalment date for the tax year (a **failed instalment**) in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and RC 10B of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act, the person’s residual income tax for the tax year is not due and payable as set out in section RC 9 of the Income Tax Act 2007 for the instalment date.
+(3) If the person fails to pay the amount of an instalment on the relevant instalment date for the tax year (a **failed instalment**) in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10B](../2007/97-income-tax-act-2007.md#LMS42733) of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act, the person’s residual income tax for the tax year is not due and payable as set out in section RC 9 of the Income Tax Act 2007 for the instalment date.
 
 <details><summary>Amendment history</summary>
 
@@ -15320,7 +14925,7 @@ Estimation instalments: interest calculated on unpaid tax of:
 - (a) they have paid all instalments under 1 of the standard methods described in [section RC 5(2) or (3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 on or before the instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of that Act, or they have no obligation to pay provisional tax for the tax year under section RC 3(3) of that Act; and
 - (b) their residual income tax is less than $60,000 for the tax year; and
 - (c) they have not estimated their residual income tax under [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007 for the tax year; and
-- (cb) they have not used the AIM method under section RC 7B of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
+- (cb) they have not used the AIM method under [section RC 7B](../2007/97-income-tax-act-2007.md#LMS42723) of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
 - (d) they have not used a GST ratio under [section RC 8](../2007/97-income-tax-act-2007.md#DLM1519816) of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
 - (e) there is no provisional tax interest avoidance arrangement in relation to the person.
 
@@ -15397,11 +15002,11 @@ Estimation instalments: interest calculated on unpaid tax of:
 
 #### 120LB Meaning of unpaid tax and overpaid tax for certain transferees under AIM method
 
-(1) This section applies for the purposes of section RC 35B of the Income Tax Act 2007 when a provisional taxpayer who uses the AIM method to calculate and pay a provisional tax liability asks the Commissioner to transfer an overpayment of provisional tax to a shareholder who is an employee of the taxpayer.
+(1) This section applies for the purposes of [section RC 35B](../2007/97-income-tax-act-2007.md#LMS43935) of the Income Tax Act 2007 when a provisional taxpayer who uses the AIM method to calculate and pay a provisional tax liability asks the Commissioner to transfer an overpayment of provisional tax to a shareholder who is an employee of the taxpayer.
 
 (2) For the purposes of determining an amount of unpaid tax, overpaid tax, or interest under a provision of this Part—
 
-- (a) the total amount transferred to the person for the tax year under section RC 35B(2) is pro-rated against all their instalments for the tax year:
+- (a) the total amount transferred to the person for the tax year under [section RC 35B(2)](../2007/97-income-tax-act-2007.md#LMS43935) is pro-rated against all their instalments for the tax year:
 - (b) for an amount of unpaid tax or overpaid tax for an instalment, the pro-rated amount referred to in paragraph (a) is subtracted from the underpaid amount or added to the overpaid amount, as applicable:
 - (c) to the extent to which paragraph (b) does not apply for the pro-rated amount, the amount is overpaid tax for the instalment.
 
@@ -15715,7 +15320,7 @@ If the Commissioner is required to make a refund of overpaid RWT under [section 
 
 #### 120VB Interest on overpaid AIM method provisional tax
 
-No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355139) on an amount of AIM method provisional tax described in section RM 6B(2) of the Income Tax Act 2007.
+No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355139) on an amount of AIM method provisional tax described in [section RM 6B(2)](../2007/97-income-tax-act-2007.md#LMS42738) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -15809,35 +15414,847 @@ No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355
 
 *\[Repealed\]*
 
-<a id="DLM355624"></a>
+<a id="LMS184701"></a>
 
-## Part 8 Objections
-
-<a id="DLM355625"></a>
-
-#### 124A Application of Part 8
-
-(1) Despite [section 1(2)](#DLM348347), this Part applies to—
-
-- (a) every notice of assessment or reassessment issued by the Commissioner under a provision of the Inland Revenue Acts after 1 April 1995 and before 1 October 1996 for a particular item or matter, irrespective of the period to which the assessment or reassessment relates; and
-- (b) every notice of assessment issued by the Commissioner under a provision of the Inland Revenue Acts on or after 1 October 1996, if before that date, a taxpayer has made a competent objection to a notice of assessment that precedes the notice of reassessment for the same particular item or matter.
-
-(2) The Commissioner may, after being notified that the taxpayer agrees, specify that a notice of assessment or reassessment—
-
-- (a) issued before 1 October 1996, is to be treated as if it had been issued on or after that date (in which case the provisions of [Parts 4A](#DLM353135) and [8A](#DLM355922) are to apply to the notice); and
-- (b) issued on or after 1 October 1996, is to be treated as if it had been issued before that date (in which case the provisions of [Part 8](#DLM355624) are to continue to apply to the notice).
-
-(3) Despite [section 1(2)](#DLM348347), Part 3 of the Income Tax Act 1976 does not apply to a notice of assessment or reassessment issued on or after 1 April 1995.
+## Part 7B Third-party providers
 
 <details><summary>Amendment history</summary>
 
-- Section 124A: inserted, on 1 October 1996, by [section 37](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392990) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 124A(1): replaced, on 20 May 1999 (applying on and after 1 October 1996), by [section 104(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 124A(2): amended, on 2 June 2016, by [section 161](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516215) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 124A(3): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 104(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 124A(3): amended, on 10 October 2000 (applying on and after 20 May 1999), by [section 71(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70836) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Part 7B: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+<a id="LMS184694"></a>
+
+#### 124B What this Part does
+
+**What this Part does**
+
+(1) This Part sets out the classes of persons who—
+
+- (a) may apply to the Commissioner to be listed or approved, or may notify or inform the Commissioner of their status as, a provider of services to other persons in relation to—
+  - (i) their tax affairs:
+  - (ii) their social policy entitlements and obligations:
+- (b) may be nominated by a person to act on their behalf in relation to—
+  - (i) their tax affairs:
+  - (ii) their social policy entitlements and obligations:
+- (c) may notify the Commissioner of their intermediary status in relation to certain tax types.
+
+**Classes**
+
+(2) The classes are—
+
+- (a) tax agents, *see* [section 124C](#LMS184696):
+- (b) representatives, *see* [section 124D](#LMS184697):
+- (c) nominated persons, *see* [section 124F](#LMS184699):
+- (d) PAYE intermediaries, *see* [sections 124H to 124R](#DLM2459370):
+- (e) tax pooling intermediaries, *see* [sections 124S to 124X](#DLM1253868):
+- (f) approved AIM providers, *see* [sections 124Y to 124ZE](#LMS38106):
+- (g) RWT proxies, *see* [section 124ZF](#DLM1253866).
+
+<details><summary>Amendment history</summary>
+
+- Section 124B: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Tax agents, representatives, and nominated persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS184696"></a>
+
+#### 124C Tax agents
+
+**Listing**
+
+(1) The Commissioner must compile and maintain a list of persons who are tax agents.
+
+**Applying for listing as tax agent**
+
+(2) A person may apply to the Commissioner to be listed as a tax agent if they—
+
+- (a) meet the requirements of subsection (3); and
+- (b) for a person who is not a natural person, provide the information required under [section 124E](#LMS184698).
+
+**Eligibility requirements**
+
+(3) A person is eligible to be listed as a tax agent if they—
+
+- (a) prepare the returns of income required to be filed for 10 or more other persons; and
+- (b) are—
+  - (i) a person carrying on a professional public practice:
+  - (ii) a person carrying on a business, occupation, or employment in which returns of income are prepared and filed:
+  - (iii) the Maori Trustee.
+
+**Requirement to list**
+
+(4) The Commissioner must list the person as a tax agent if the Commissioner is satisfied by the available information that—
+
+- (a) the person meets the requirements of subsection (3); and
+- (b) listing the person as a tax agent would not adversely affect the integrity of the tax system.
+
+**Notification of listing**
+
+(5) The Commissioner must notify the person when they are listed and the listing takes effect on a date set out in the notice.
+
+**Notification of refusal to list**
+
+(6) For the notification requirements applying when a person does not meet the eligibility requirements, or does not provide the required information under subsection (2)(b) or meet the requirements of subsection (4)(b), *see* [section 124G(1) and (5)](#LMS184700).
+
+<details><summary>Amendment history</summary>
+
+- Section 124C: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS184697"></a>
+
+#### 124D Representatives
+
+**Requirements for representatives**
+
+(1) A person (a **representative**) may represent another person, acting on their behalf in relation to their tax affairs or their social policy entitlements and obligations, or both, if they—
+
+- (a) meet the requirements of subsection (2); and
+- (b) for a person who is not a natural person, provide the information required under [section 124E(1) and (3)](#LMS184698); and
+- (c) are approved as a representative by the Commissioner under subsection (3).
+
+**Eligibility requirements**
+
+(2) A person is eligible to be a representative if they—
+
+- (a) have signed authorities to act for 10 or more other persons in relation to their tax affairs or social policy entitlements and obligations, or both; and
+- (b) are—
+  - (i) a person in a business, occupation, or employment in which they act on behalf of other persons in relation to their tax affairs or social policy entitlements and obligations, or both:
+  - (ii) a person carrying on a professional public practice dealing in matters relating to tax and social policy assistance:
+  - (iii) a person in a business, occupation, or employment in which they provide budget advisory services to other persons or claim entitlements to social policy assistance on behalf of other persons.
+
+**Requirement to approve**
+
+(3) The Commissioner must approve the person as representing another person if the Commissioner is satisfied by the available information that—
+
+- (a) the person meets the requirements of subsection (2); and
+- (b) approving the person as a representative would not adversely affect the integrity of the tax system.
+
+**Notification of approval**
+
+(4) The Commissioner must notify the person when they have been approved as a representative under subsection (3), and the approval takes effect on a date set out in the notice.
+
+**Notification of removal of status**
+
+(5) For the notification requirements applying when a person does not meet the eligibility requirements, or does not provide the required information under subsection (1)(b) or meet the requirements of subsection (3)(b), *see* [section 124G(2) and (6)](#LMS184700).
+
+**Example**
+
+**Examples**
+
+For the purposes of [section 124D(2)(b)](#LMS184697), examples of the activities that might be undertaken by a representative are—
+
+- filing and preparing tax returns
+- setting up instalment arrangements
+- managing a person’s correspondence with Inland Revenue.
+
+<details><summary>Amendment history</summary>
+
+- Section 124D: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS184698"></a>
+
+#### 124E Information requirements for tax agents and representatives
+
+**Information requirements for certain entities**
+
+(1) If the person applying to be a tax agent or a representative is not a natural person, they must provide the Commissioner with the names of the following:
+
+- (a) for an entity that is a body corporate other than a closely-held company, each person who has the duties of tax manager, chief financial officer, chief executive officer, or director:
+- (b) for a closely-held company, each shareholder:
+- (c) for a partnership, each partner:
+- (d) for an unincorporated body, each member.
+
+**No previous information or inaccurate information**
+
+(2) Subsection (1) also applies when a tax agent or a representative is a person other than a natural person who—
+
+- (a) has not previously provided the information referred to in subsection (1) to the Commissioner:
+- (b) has previously provided the information referred to in subsection (1) but the information is no longer accurate.
+
+**Further information**
+
+(3) In relation to both natural persons and persons other than natural persons, before deciding whether to list a person as a tax agent or to approve a person as a representative, the Commissioner may ask them for further information in relation to their application, and may obtain information relating to them from other persons.
+
+**Changes in information**
+
+(4) In relation to the requirement to provide names under subsection (1), the person must notify the Commissioner of any changes in the information held by the Commissioner. The notification must be made within 12 months after the date of the change of person, shareholder, partner, or member, as applicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 124E: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS184699"></a>
+
+#### 124F Nominated persons
+
+**Requirements for nominated persons**
+
+(1) A person may nominate another person (a **nominated person**) to act for them in relation to their tax affairs or social policy entitlements and obligations, or both, by—
+
+- (a) informing the Commissioner of the nomination; and
+- (b) providing the following information:
+  - (i) their name, contact address, and tax file number; and
+  - (ii) the name of the nominated person, and any other information that may lead the Commissioner to be satisfied about the identity of the nominated person; and
+  - (iii) the relevant tax types or social policy entitlements and obligations in relation to which the nominated person intends to act for them; and
+  - (iv) the relevant start and end dates, as applicable, applying in relation to the tax types and social policy entitlements and obligations.
+
+**When person making nomination is not natural person**
+
+(2) For the purposes of subsection (1), if the person making the nomination is not a natural person, they must provide the name and position of a natural person for the person who is making the nomination.
+
+<details><summary>Amendment history</summary>
+
+- Section 124F: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS184700"></a>
+
+#### 124G Refusal, removal, or disallowance of status of tax agents, representatives, and nominated persons
+
+**Refusal to list persons as tax agents**
+
+(1) The Commissioner must refuse to list a person on the list of tax agents if the Commissioner is satisfied that—
+
+- (a) the person does not meet a requirement of [section 124C(3)](#LMS184696):
+- (b) listing the person would adversely affect the integrity of the tax system.
+
+**Discretion to remove or to disallow persons as tax agents or representatives**
+
+(2) The Commissioner may remove a person from the list of tax agents, or may disallow a person’s approval as a representative, if the Commissioner considers that—
+
+- (a) the person does not meet the relevant eligibility requirements:
+- (b) continuing to allow the person to act on behalf of another person in relation to their tax affairs or their social policy entitlements and obligations, or both, would adversely affect the integrity of the tax system.
+
+**Discretion to disallow persons as nominated persons**
+
+(3) The Commissioner may disallow a person’s status as a nominated person if the Commissioner considers that—
+
+- (a) the person is not a person excluded under subsection (4) but who is acting—
+  - (i) in a fee-earning or other professional capacity for another person:
+  - (ii) for multiple persons, whether in a fee-earning or other capacity; and
+- (b) continuing to allow the person to act on behalf of another person in relation to their tax affairs or their social policy entitlements and obligations, or both, would adversely affect the integrity of the tax system.
+
+**Certain family members excluded**
+
+(4) For the purposes of subsection (3)(a), the persons excluded are—
+
+- (a) a spouse, civil union partner, or de facto partner:
+- (b) a relative, that is, another person connected with the person within 2 degrees of a relationship, whether by blood relationship or by adoption.
+
+**Notification of refusal to list**
+
+(5) For the purposes of subsection (1), the Commissioner must—
+
+- (a) notify the person of the refusal:
+- (b) consider any arguments that are provided within 30 days from the date of the notice or, if appropriate in the circumstances, a later date set by the Commissioner.
+
+**Notification of exercise of discretion to remove or disallow**
+
+(6) For the purposes of subsection (2) or (3), the Commissioner must—
+
+- (a) notify the person of the reasons for the exercise of the discretion:
+- (b) consider any arguments against the exercise of the discretion that are provided within 30 days from the date of the notice or, if appropriate in the circumstances, a later date set by the Commissioner.
+
+**Notification exceptions**
+
+(7) The requirement to notify a person under subsection (5)(a) or (6)(a) may be disregarded if the Commissioner considers it necessary in the circumstances to protect the integrity of the tax system.
+
+**Effective date**
+
+(8) The Commissioner must notify a person on taking an action described in subsection (5) or (6). The removal, refusal, or disallowance, as applicable, takes effect on the date of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 124G: inserted, on 18 March 2019, by [section 84](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55426) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### PAYE intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM2459370"></a>
+
+#### 124H PAYE intermediaries and listed PAYE intermediaries
+
+(1) A person who meets the requirements of [section 124K](#DLM1253854) may apply under [section 124I](#DLM2459371) to the Commissioner for approval to become a PAYE intermediary.
+
+(2) A PAYE intermediary may apply under [section 15G](#DLM1247636) to the Commissioner to become a listed PAYE intermediary. To make an application, the PAYE intermediary must meet, on a continuing basis, the requirements for a PAYE intermediary.
+
+2004 No 35 [ss NBA 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124H: inserted, as section 15C (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124H: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124H(1): amended, on 18 March 2019, by [section 85(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55427) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM2459371"></a>
+
+#### 124I Application for approval as PAYE intermediary
+
+(1) In order to become a PAYE intermediary, a person must—
+
+- (a) meet the requirements of [section 124K](#DLM1253854); and
+- (b) have established a trust account that meets the requirements of [section RP 6](../2007/97-income-tax-act-2007.md#DLM1520511) of the Income Tax Act 2007; and
+- (c) operate systems to protect the personal information and payment details that are obtained in the course of running the account.
+
+(2) The Commissioner may approve an application if the Commissioner is satisfied that the applicant—
+
+- (a) will comply with the PAYE rules and the ESCT rules if they assume an employer’s obligations under those rules; and
+- (b) has systems to allow them to make payments and provide information in the format required by the Commissioner.
+
+(3) The Commissioner may approve a person as a PAYE intermediary for a set period.
+
+2004 No 35 [s NBA 2(1)(a)–(c), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124I: inserted, as section 15D (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124I: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124I(1)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM2459372"></a>
+
+#### 124J Revocation of approval
+
+(1) The Commissioner may revoke an approval given under [section 124I](#DLM2459371) if the person—
+
+- (a) does not comply with the PAYE rules:
+- (b) does not comply with the ESCT rules when they have assumed an employer’s obligations under those rules:
+- (c) is no longer fit to be a PAYE intermediary because they do not meet the requirements of [section 124K](#DLM1253854):
+- (d) when they are not a natural person, has been put into liquidation or receivership:
+- (e) when they are a company, is no longer registered in New Zealand.
+
+(2) If the Commissioner revokes an approval under subsection (1), the Commissioner must notify the person, and any employer for whom the person is a PAYE intermediary, of the revocation and its effective date. The effective date must not be less than 14 days from the date of notification.
+
+(3) A decision by the Commissioner under this section is not open to challenge.
+
+2004 No 35 [s NBA 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124J: inserted, as section 15E (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124J: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124J(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124J(1)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124J(2): amended (with effect on 1 April 2008), on 24 February 2016, by [section 246](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391973) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM1253854"></a>
+
+#### 124K Fitness of applicants
+
+(1) This section applies for the purposes of [section 124I](#DLM2459371) to the following:
+
+- (a) an applicant who is a natural person or a corporation sole:
+- (b) each member of an applicant that is an unincorporated body:
+- (c) an officer of an applicant that is a body corporate:
+- (d) a principal of an applicant.
+
+(2) The applicant, member, officer, or principal, as applicable,—
+
+- (a) must not be a discharged or undischarged bankrupt; and
+- (b) must not have been convicted of an offence involving fraud; and
+- (c) must be eligible to be a company director.
+
+2004 No 35 [s NBA 2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124K: replaced, as section 15F (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124K: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124K(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124K(2)(a): amended (with effect on 1 April 2008), on 29 March 2018, by [section 264](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175653) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 124K(2)(b): amended (with effect on 1 April 2008), on 29 March 2018, by [section 264](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175653) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="DLM1247636"></a>
+
+#### 124L Application for approval as listed PAYE intermediary
+
+(1) In order to become a listed PAYE intermediary, a PAYE intermediary must—
+
+- (a) meet the requirements of [section 124I](#DLM2459371); and
+- (b) have completed and filed the returns of income required from them; and
+- (c) have paid the required amounts of tax due from them.
+
+(2) A PAYE intermediary is a listed PAYE intermediary only for a period that is no more than the period for which they have been approved as a PAYE intermediary.
+
+(3) On approval of an application under this section and before acting as a listed PAYE intermediary for an employer, the listed PAYE intermediary must inform an employer who contracts their services as a listed PAYE intermediary that the Commissioner does not guarantee payment by the intermediary to an employee of the employer, or the performance of a service provided by them.
+
+(4) The Commissioner may approve a PAYE intermediary as a listed PAYE intermediary for a set period.
+
+2004 No 35 [s NBB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124L: replaced, as section 15G (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124L: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124L(1)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1253857"></a>
+
+#### 124M Grounds for revocation of listing
+
+The Commissioner may revoke the listing of a listed PAYE intermediary if—
+
+- (a) an approval of the person as a PAYE intermediary is revoked:
+- (b) the person no longer meets the requirements of [section 124K](#DLM1253854):
+- (c) the person does not provide a subsidy claim form by the date and in the format required by the Commissioner:
+- (d) the person does not comply with an obligation of a listed PAYE intermediary:
+- (e) the Commissioner considers revocation is necessary in order to protect the integrity of the tax system.
+
+2004 No 35 [s NBB 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124M: replaced, as section 15H (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124M: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124M(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1247634"></a>
+
+#### 124N Procedure for revocation of listing
+
+(1) The Commissioner must notify a listed PAYE intermediary of an intended revocation under [section 124M](#DLM1253857), and must provide reasons for the intended revocation.
+
+(2) If the listed PAYE intermediary who is notified by the Commissioner under subsection (1) does not resolve the matters set out in the notice to the satisfaction of the Commissioner within 30 days of the date on which they are notified, the Commissioner may give 14 days' notice of revocation.
+
+(3) At the end of the 14-day notice period under subsection (2), the listing of the listed PAYE intermediary is revoked.
+
+(4) A decision by the Commissioner under this section is not open to challenge under [Part 8A](#DLM355922).
+
+2004 No 35 [s NBB 4(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124N: replaced, as section 15I (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124N: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124N(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1247638"></a>
+
+#### 124O Employers’ arrangements with PAYE intermediaries
+
+(1) An employer who wishes to enter an arrangement with a PAYE intermediary must notify the Commissioner of the proposed arrangement, providing—
+
+- (a) the name of the PAYE intermediary:
+- (b) the period for which the PAYE intermediary is to act for the employer:
+- (c) the bank account number of the PAYE intermediary into which the employer will deposit amounts:
+- (d) whether the proposed arrangement requires the PAYE intermediary to collect amounts under the ESCT rules.
+
+(1B) The notification requirements in subsection (1) are met if the PAYE intermediary provides the information set out in paragraphs (a) to (d).
+
+(2) On approval of the arrangement, the Commissioner must notify the employer, and the approval applies to pay periods that begin on or after 14 days after the date on which the notice is given.
+
+(3) An employer or a PAYE intermediary may end the arrangement by notifying the other party and the Commissioner. The notice must state the date that is after the notification for the end of the arrangement.
+
+(4) *\[Repealed\]*
+
+2004 No 35 [ss NBA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBA 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124O: replaced, as section 15J (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124O: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124O(1B): inserted, on 18 March 2019, by [section 87(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55429) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124O(4): repealed, on 18 March 2019, by [section 87(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55429) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1247653"></a>
+
+#### 124P Privacy requirements
+
+The PAYE intermediary must operate and maintain systems to protect the personal information and payment details that they acquire in running the systems.
+
+2004 No 35 [s NBA 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124P: replaced, as section 15K (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124P: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1253862"></a>
+
+#### 124Q Amended monthly schedules
+
+The PAYE intermediary may make an amended monthly schedule relating to the employee and a pay period, and is then responsible for the accuracy of the amendments.
+
+2004 No 35 [s NBA 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124Q: replaced, as section 15L (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124Q: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1253864"></a>
+
+#### 124R Subsidy claim forms
+
+(1) A listed PAYE intermediary must file a subsidy claim form within 1 month of the date of filing an employer monthly schedule to which the form relates.
+
+(2) The Commissioner may amend the details in a subsidy claim form to correct an error. The amendment must be made within 2 years of receiving the form.
+
+(3) For the purposes of subsection (2), the Commissioner must give the listed PAYE intermediary 14 days' notice of a proposed amendment.
+
+(4) For the purposes of [section 22](#DLM350462), a listed PAYE intermediary must keep the necessary records to verify the information in a subsidy claim form.
+
+2004 No 35 [ss NBB 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 5(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124R: replaced, as section 15M (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124R: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Tax pooling intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1253868"></a>
+
+#### 124S Establishing tax pooling accounts
+
+A person who meets the requirements of [section 124V](#DLM1253876) may apply under [section 124U](#DLM1253874) to the Commissioner to establish a tax pooling account.
+
+2004 No 35 [s MBA 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124S: replaced, as section 15O, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124S: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124S: amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1253870"></a>
+
+#### 124T Role of Commissioner
+
+(1) The Commissioner is not required to oversee or audit the operation of a tax pooling account.
+
+(2) The Commissioner is not liable for any loss related to the operation of a tax pooling account through—
+
+- (a) the failure of a tax pooling intermediary to deposit in a tax pooling account an amount paid to them by a taxpayer:
+- (b) the unauthorised withdrawal by a tax pooling intermediary from a tax pooling account:
+- (c) the failure of a tax pooling intermediary to apply for a transfer of funds from a tax pooling account to a taxpayer’s tax account with the Commissioner.
+
+2004 No 35 [s MBA 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124T: replaced, as section 15P, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124T: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124T(2)(c): amended, on 2 June 2016, by [section 80](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516126) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM1253874"></a>
+
+#### 124U Applications to establish tax pooling accounts
+
+(1) In order to establish and maintain a tax pooling account, an intermediary must—
+
+- (a) hold the account in their name; and
+- (b) operate systems to protect the personal information and payment details that are obtained in the course of running the tax pooling account; and
+- (c) record the balance in the tax pooling account contributed by each taxpayer.
+
+(2) A tax pooling account continues until it is wound up under [section 124X](#DLM1247665).
+
+2004 No 35 [s MBA 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124U: replaced, as section 15Q, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124U: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124U(2): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1253876"></a>
+
+#### 124V Fitness of applicants
+
+(1) This section applies for the purposes of[section 124U](#DLM1253874) to—
+
+- (a) an applicant who is a natural person; and
+- (b) an officer of an applicant who is not a natural person; and
+- (c) a principal of an applicant.
+
+(2) The applicant—
+
+- (a) must not be a discharged or undischarged bankrupt; or
+- (b) must not have been convicted of an offence involving dishonesty; or
+- (c) must be eligible to be a company director.
+
+2004 No 35 [s MBA 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124V: replaced, as section 15R, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124V: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124V(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1247667"></a>
+
+#### 124W Requirements for applications to establish tax pooling accounts
+
+(1) An application to establish a tax pooling account must contain—
+
+- (a) the applicant’s full name, address, and tax file number; and
+- (b) a statement that the applicant—
+  - (i) will operate systems that allow them to meet the requirements set out in [section 124U(1)](#DLM1253874); and
+  - (ii) will maintain and operate the systems to meet those requirements; and
+- (c) confirmation that the applicant will establish a trust account into which they agree to pay amounts received in their role as intermediary; and
+- (d) an undertaking that, before acting as intermediary for a taxpayer, the applicant will inform the taxpayer of the following matters:
+  - (i) the operation of the tax pooling account is not subject to the Commissioner’s oversight or audit:
+  - (ii) the Commissioner has no liability for any loss related to the tax pooling account:
+  - (iii) the applicant is fit to operate the tax pooling account as required by [section 124V](#DLM1253876):
+  - (iv) the applicant has met the requirements set out in paragraphs (a) to (c).
+
+(2) The Commissioner may approve an application to establish a tax pooling account if the Commissioner is satisfied that the applicant—
+
+- (a) is able to operate the account correctly; and
+- (b) has systems to allow them to make payments and provide information in the format required by the Commissioner.
+
+2004 No 35 [s MBA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124W: replaced, as section 15S, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124W: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124W(1)(b)(i): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124W(1)(d)(iii): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM1247665"></a>
+
+#### 124X Winding up tax pooling accounts
+
+(1) An intermediary may wind up their tax pooling account at any time.
+
+(2) The Commissioner may require an intermediary to wind up their tax pooling account if—
+
+- (a) the intermediary’s actions are preventing a taxpayer from effectively managing their liability to pay provisional tax and use of money interest; or
+- (b) the intermediary is or has breached their obligations under this Part; or
+- (c) the tax pooling account is in deficit; or
+- (d) fewer than 100 taxpayers are, or are likely to be, making deposits in the tax pooling account; or
+- (e) the intermediary does not meet the requirements of [section 124U](#DLM1253874); or
+- (f) when they are not a natural person, the intermediary has been put into liquidation or receivership.
+
+(3) For the purposes of subsection (2),—
+
+- (a) the Commissioner may require the winding up immediately or may set another date for the winding up:
+- (b) the Commissioner must give 30 days’ notice to the intermediary of any intended action using subsection (2)(d).
+
+(4) On the winding up of a tax pooling account, the Commissioner may refund the balance of the account to the former holder of the account, or may apply to a court for directions for the disposal of the balance of the account.
+
+2004 No 35 [s MBA 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124X: replaced, as section 15T, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124X: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124X(2)(e): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Approved AIM providers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Heading: amended, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS38106"></a>
+
+#### 124Y Approval of approved AIM providers
+
+The Commissioner may approve a person as an approved AIM provider in relation to 1 or more of the person’s AIM-capable accounting systems (the **products**), if approving the person would not negatively affect the integrity of the tax system and the person makes a statutory declaration of the following matters and gives it to the Commissioner, namely a declaration:
+
+- (a) specifying the name of the products; and
+- (b) declaring that the person’s policy is to update the product regularly, to reflect changes in tax law or Commissioner’s requirements (for example: the software is updated to reflect a change in a determination by the Commissioner under [section 91AAX](#LMS38235)); and
+- (c) declaring any other matters required by the Commissioner to be declared for the purposes of assuring the Commissioner that the person’s product accurately calculates and communicates, in accordance with the Commissioner’s requirements, tax liabilities that are reasonably accurate assessments of tax liabilities for the relevant accounting income and expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Section 124Y: inserted, as section 15U, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 124Y: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS38107"></a>
+
+#### 124Z Revocation of approval of AIM providers: Commissioner
+
+(1) The Commissioner’s approval of a person as an approved AIM provider under [section 124Y](#LMS38106) is revoked if—
+
+- (a) anything in their statutory declaration under [section 124Y](#LMS38106) is not true, or does not continue to be true after it is made; or
+- (b) revoking the approval positively affects the integrity of the tax system.
+
+(2) A revocation under subsection (1) does not take effect until the tax year after the tax year in which the Commissioner has notified the approved AIM provider of the revocation.
+
+(3) The Commissioner must consult the approved AIM provider before the approval is revoked.
+
+(4) The Commissioner may reverse a revocation before it takes effect, if the circumstances that gave rise to the revocation have been remedied by the approved AIM provider and there are no other circumstances requiring revocation under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 124Z: inserted, as section 15V, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 124Z: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124Z(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124Z(1)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS38108"></a>
+
+#### 124ZB Revocation of approval of AIM providers: provider
+
+(1) The Commissioner’s approval of a person as an approved AIM provider under [section 124Y](#LMS38106) is revoked if the person notifies the Commissioner of the person’s choice to revoke the Commissioner’s approval.
+
+(2) A revocation under subsection (1) does not take effect until the tax year after the tax year in which the Commissioner has received notification of the revocation.
+
+(3) A person who has given notice under subsection (1) must immediately give notice of their choice to revoke to all end-users of the person’s products that will be affected by the revocation.
+
+<details><summary>Amendment history</summary>
+
+- Section 124ZB: inserted, as section 15W, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 124ZB: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124ZB(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS38109"></a>
+
+#### 124ZC Publication of approval or revocation
+
+The Commissioner may publish a notice in a publication chosen by the Commissioner in relation to any matter in [sections 124Y](#LMS38106), [124Z](#LMS38107), and [124ZB](#LMS38108).
+
+<details><summary>Amendment history</summary>
+
+- Section 124ZC: inserted, as section 15X, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 124ZC: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124ZC heading: replaced, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 124ZC: amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS38110"></a>
+
+#### 124ZD AIM method: approval of large business AIM-capable system
+
+For the purposes of [section RC 5(5B)(c)(iii)](../2007/97-income-tax-act-2007.md#DLM1519810) and the definition of **large business AIM-capable system** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, the Commissioner may approve an AIM-capable accounting system for use by a class of taxpayers with annual gross income of more than $5,000,000, if the Commissioner decides that there is minimal risk that the approval will result in less net revenue collectable from the class of taxpayers over time.
+
+<details><summary>Amendment history</summary>
+
+- Section 124ZD: inserted, as section 15Y, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 124ZD: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS38111"></a>
+
+#### 124ZE AIM method: approval of person over $5,000,000
+
+For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007, the Commissioner may approve a person’s continued use of an AIM-capable accounting system for tax years in which the person has annual gross income of more than $5,000,000, if the Commissioner decides that there is minimal risk that the approval will result in less net revenue collectable from the person over time.
+
+<details><summary>Amendment history</summary>
+
+- Section 124ZE: inserted, as section 15Z, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 50(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912523) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 124ZE: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### RWT proxies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM1253866"></a>
+
+#### 124ZF RWT proxies
+
+(1) If the requirements in subsection (2) are met, a person may choose to become an RWT proxy for a person who pays resident passive income that consists of a dividend by notifying the Commissioner.
+
+(2) The requirements are that—
+
+- (a) the person paying the resident passive income is a non-resident unit trust; and
+- (b) the person receiving the resident passive income is a natural person or a trustee of a qualifying trust who has asked the person referred to in subsection (1) to act as an RWT proxy in relation to the payment; and
+- (c) the person has agreed to act as the RWT proxy; and
+- (d) the payment of resident passive income is made while the notice is effective.
+
+(3) For the purposes of subsection (1), the notification to the Commissioner must contain the person’s election, their name, postal address, and the date from which the election applies.
+
+(4) The RWT proxy may cancel their election by notifying the Commissioner. The election stops applying from the later of—
+
+- (a) the date set out in the notice of cancellation:
+- (b) the date on which the Commissioner receives a notice of cancellation.
+
+2004 No 35 [s NF 2AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 124ZF: replaced, as section 15N (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by [section 598(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 124ZF: renumbered, on 18 March 2019, by [section 9(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55267) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="DLM355624"></a>
+
+## Part 8 Objections
 
 <a id="DLM355630"></a>
 
@@ -15900,6 +16317,33 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - Section 125(j)(iv): amended, on 27 March 2001 (applying on and after 1 April 2002), by [section 49(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86447) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 125(j)(iv): amended, on 20 May 1999 (applying on and after 1 April 1999), by [section 105(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29302) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 125(k): amended, on 1 October 1996, by [section 38(b)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392991) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+</details>
+
+<a id="DLM355625"></a>
+
+#### 125A Application of Part 8
+
+(1) Despite [section 1(2)](#DLM348347), this Part applies to—
+
+- (a) every notice of assessment or reassessment issued by the Commissioner under a provision of the Inland Revenue Acts after 1 April 1995 and before 1 October 1996 for a particular item or matter, irrespective of the period to which the assessment or reassessment relates; and
+- (b) every notice of assessment issued by the Commissioner under a provision of the Inland Revenue Acts on or after 1 October 1996, if before that date, a taxpayer has made a competent objection to a notice of assessment that precedes the notice of reassessment for the same particular item or matter.
+
+(2) The Commissioner may, after being notified that the taxpayer agrees, specify that a notice of assessment or reassessment—
+
+- (a) issued before 1 October 1996, is to be treated as if it had been issued on or after that date (in which case the provisions of [Parts 4A](#DLM353135) and [8A](#DLM355922) are to apply to the notice); and
+- (b) issued on or after 1 October 1996, is to be treated as if it had been issued before that date (in which case the provisions of [Part 8](#DLM355624) are to continue to apply to the notice).
+
+(3) Despite [section 1(2)](#DLM348347), Part 3 of the Income Tax Act 1976 does not apply to a notice of assessment or reassessment issued on or after 1 April 1995.
+
+<details><summary>Amendment history</summary>
+
+- Section 125A: inserted, as section 124A, on 1 October 1996, by [section 37](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392990) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 125A: renumbered, on 18 March 2019, by [section 83](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55417) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 125A(1): replaced, as section 125A(1), on 20 May 1999 (applying on and after 1 October 1996), by [section 104(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 125A(2): amended, as section 124A(2), on 2 June 2016, by [section 161](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516215) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 125A(3): inserted, as section 124A(3), on 20 May 1999 (applying on and after 20 May 1999), by [section 104(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 125A(3): amended, as section 124A(3), on 10 October 2000 (applying on and after 20 May 1999), by [section 71(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70836) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
 
@@ -16106,9 +16550,9 @@ If an objection is not wholly allowed by the Commissioner, the objector may, wit
 - (a) confirm or cancel or vary the assessment, or reduce the amount of the assessment, or increase the amount of the assessment to the extent to which the Commissioner was empowered to make an assessment of an increased amount at the time the Commissioner made the assessment to which the objection relates, and that last-mentioned assessment shall be altered by the Commissioner to such extent as may be necessary to conform to that determination:
 - (b) make any assessment which the Commissioner was empowered to make at the time the Commissioner made the assessment to which the objection relates, or direct the Commissioner to make such an assessment, in which case an assessment shall be made by the Commissioner so as to conform to that direction.
 
-(2) Notwithstanding subsection (1), where the objection relates to a determination made under either [section 90(1)](#DLM353323) or [90AC(1)](#DLM353362) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the Authority shall not make a determination or alter the determination under subsection (1)(a) or subsection (1)(b) but may direct the Commissioner to alter the determination to such extent as may be necessary to conform to the decision of the Taxation Review Authority and with such effect as provided in either [section 90(6)](#DLM353323) or [sections 90AC(6)](#DLM353362) and [90AE](#DLM353388) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
+(2) Notwithstanding subsection (1), where the objection relates to a determination or binding ruling made under either [section 90(1)](#DLM353323) or [90AC(1)](#DLM353362) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the Authority shall not make a determination or binding ruling or alter the determination or ruling under subsection (1)(a) or subsection (1)(b) but may direct the Commissioner to alter the determination or ruling to such extent as may be necessary to conform to the decision of the Taxation Review Authority and with such effect as provided in either [section 90(6)](#DLM353323) or [sections 90AC(6)](#DLM353362) and [90AE](#DLM353388) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
 
-provided that no such fresh determination shall be issued by the Commissioner before the resolution of the appeal procedures.
+provided that no such fresh determination or ruling shall be issued by the Commissioner before the resolution of the appeal procedures.
 
 (3) The time bar shall not apply with respect to—
 
@@ -16119,8 +16563,11 @@ provided that no such fresh determination shall be issued by the Commissioner be
 
 <details><summary>Amendment history</summary>
 
+- Section 135(2): amended, on 18 March 2019, by [section 90(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55432) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 135(2): amended, on 18 March 2019, by [section 90(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55432) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 135(2): amended, on 20 May 1999 (applying on or after 20 May 1999), by [section 107(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29305) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 135(2): amended, on 20 May 1999 (applying on or after 20 May 1999), by [section 107(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29305) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 135(2) proviso: amended, on 18 March 2019, by [section 90(c)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55432) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 135(3)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
@@ -16214,9 +16661,9 @@ provided that when application is made for an extension of time more than 2 mont
 - (a) confirm or cancel or vary the assessment, or reduce the amount of the assessment, or increase the amount of the assessment to the extent to which the Commissioner was empowered to make an assessment of an increased amount at the time the Commissioner made the assessment to which the objection relates, and that last-mentioned assessment shall be amended by the Commissioner to such extent as may be necessary to conform to that determination:
 - (b) make any assessment which the Commissioner was empowered to make at the time the Commissioner made the assessment to which the objection relates, or direct the Commissioner to make such an assessment, in which case an assessment shall be made by the Commissioner so as to conform to that direction.
 
-(18) Notwithstanding subsection (17), where the objection relates to a determination made under [section 90(1)](#DLM353323) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or alter the determination under subsection (17)(a) or subsection (17)(b), but may direct the Commissioner to alter the determination to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in [section 90(6)](#DLM353323) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
+(18) Notwithstanding subsection (17), where the objection relates to a determination or binding ruling made under [section 90(1)](#DLM353323) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or binding ruling or alter the determination or ruling under subsection (17)(a) or subsection (17)(b), but may direct the Commissioner to alter the determination or ruling to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in [section 90(6)](#DLM353323) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
 
-provided that no such fresh determination shall be made by the Commissioner before the resolution of the appeal procedures.
+provided that no such fresh determination or ruling shall be made by the Commissioner before the resolution of the appeal procedures.
 
 (19) The time bar shall not apply with respect to—
 
@@ -16243,6 +16690,9 @@ the first-mentioned notice shall have effect as if it were a notice requiring th
 - Section 136(12): amended, on 2 June 2016, by [section 164(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516218) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(14): amended, on 2 June 2016, by [section 164(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516218) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(17)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(18): amended, on 18 March 2019, by [section 91(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55433) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 136(18): amended, on 18 March 2019, by [section 91(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55433) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 136(18) proviso: amended, on 18 March 2019, by [section 91(c)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55433) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 136(19)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
 </details>
@@ -17002,7 +17452,7 @@ The purposes of this Part are—
 (1) This section applies to a taxpayer if and to the extent to which the taxpayer does not pay by the default date an amount of tax (the **unpaid tax**), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
 
 - (a) the unpaid tax is provisional tax or a penalty relating to a failure to pay provisional tax:
-- (b) ignoring any failure to pay for which a penalty or interest is remitted under [section 183AA](#DLM3272817),  the Commissioner determines that the taxpayer has failed to pay on time an amount of tax due for payment in the period—
+- (b) ignoring any failure to pay for which a penalty or interest is remitted under [section 183AA](#DLM3272817), the Commissioner determines that the taxpayer has failed to pay on time an amount of tax due for payment in the period—
   - (i) beginning with the later of 1 April 2008 and the day 2 years before the default date; and
   - (ii) ending before the default date:
 - (c) ignoring any failure to pay for which a penalty or interest is remitted under [section 183AA](#DLM3272817), the Commissioner determines that the taxpayer has paid on time amounts of tax due for payment in the period referred to in paragraph (b) and—
@@ -17029,6 +17479,8 @@ The purposes of this Part are—
 
 - (a) GST for a GST return period ending within 8 days of 31 March 2017:
 - (b) GST for a GST return period ending after 31 March 2017:
+- (bb) further income tax under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870), [OB 66](../2007/97-income-tax-act-2007.md#DLM1518872), [OK 21](../2007/97-income-tax-act-2007.md#DLM1519396), or [OK 22](../2007/97-income-tax-act-2007.md#DLM1519398) of the Income Tax Act 2007 imposed for the 2018–19 and later income years:
+- (bc) imputation additional tax under [section OB 71](../2007/97-income-tax-act-2007.md#DLM1518890) or [OB 72](../2007/97-income-tax-act-2007.md#DLM1518894) of that Act imposed for the 2018–19 and later income years:
 - (c) provisional tax or income tax for the 2017–18 or later income years:
 - (d) described in [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits, and relates to the 2017–18 or later income years:
 - (e) civil penalties for tax and periods described in paragraphs (a) to (d).
@@ -17085,6 +17537,8 @@ The purposes of this Part are—
 - Section 139B(2): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2B): replaced, on 1 April 2017, by [section 120(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912662) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139B(2B)(bb): inserted (with effect on 1 April 2018), on 18 March 2019, by [section 95](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145069) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 139B(2B)(bc): inserted (with effect on 1 April 2018), on 18 March 2019, by [section 95](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145069) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 139B(3): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): replaced, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -17532,7 +17986,7 @@ the tax shortfalls arising from the taxpayer's tax positions are to be aggregate
 
 (1F) Subsection (1E) does not apply for a taxpayer that—
 
-- (a) is approved under section 45D:
+- (a) is approved under [section 124ZE](#LMS38111):
 - (b) uses a large business AIM-capable system.
 
 (2) A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, but ignoring the effect of [section RA 2](../2007/97-income-tax-act-2007.md#DLM1519728) of that Act, and the tax shortfall arising from the taxpayer's tax position is more than both—
@@ -17587,6 +18041,7 @@ that is shown as tax paid or payable, or as net losses of the taxpayer, or as a 
 - Section 141B(1D): inserted, on 7 September 2010 (applying if the relevant Commissioner's official opinion was given by the Commissioner on or after 7 September 2010), by [section 171(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546424) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 141B(1E): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 60(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912548) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 141B(1F): inserted, on 1 April 2018 (applying for the 2018–19 and later income years), by [section 60(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912548) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 141B(1F)(a): amended, on 18 March 2019 (immediately after being amended, with effect on 1 April 2018, by [section 96](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55437)), by [section 97](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55438) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 141B(2): replaced, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by [section 252(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172237) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(2): amended (with effect on 1 April 2008 and applying for tax positions taken on or after 1 April 2008), on 30 June 2014, by [section 170(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736257) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 141B(3): amended (with effect on 1 April 1997), on 23 September 1997, by [section 94(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412926) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -18577,7 +19032,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 (2) No person may be convicted of an offence against subsection (1)(b) for not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required by the Commissioner to provide the information—
 
 - (a) the person did not have the information in the person's knowledge, possession or control; and
-- (b) no non-resident, who under [section 17(1C)](#DLM350197) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
+- (b) no non-resident, who under [section 17E(1)](#LMS181081) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
 
 (2B) No person may be convicted of an offence against subsection (1)(ab) if the relevant failure to register occurred through no fault of the person.
 
@@ -18601,6 +19056,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 - Section 143(1B): amended, on 29 August 2011, by [section 182(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389030) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1C): inserted, on 1 October 2006, by [section 254](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370443) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 143(2): replaced, on 25 November 2003, by [section 133](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232914) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143(2)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 143(2B): inserted, on 1 July 2014, by [section 174(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736262) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(2C): inserted, on 1 July 2017, by [section 18](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912465) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by [section 36(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431988) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -18626,7 +19082,7 @@ The due date for payment, by a member of a large multinational group, of a penal
 (2) No person may be convicted of an offence against subsection (1)(ac) for knowingly failing to provide information, including a self-certification, to another person or against subsection (1)(b) for knowingly not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required to provide the information—
 
 - (a) the person did not have the information in the person's knowledge, possession or control; and
-- (b) no non-resident, who under [section 17(1C)](#DLM350197) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
+- (b) no non-resident, who under [section 17E(1)](#LMS181081) was controlled directly or indirectly by the person, had the information in the non-resident's knowledge, possession or control.
 
 (3) *\[Repealed\]*
 
@@ -18677,6 +19133,7 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A(2): replaced, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143A(2): amended, on 1 July 2017, by [section 19(2)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 143A(2): amended, on 1 July 2017, by [section 19(2)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912466) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 143A(2)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 143A(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 687(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401684) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 143A(5)(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -18729,9 +19186,9 @@ and does so—
 
 <a id="DLM356901"></a>
 
-#### 143C Offence for failure of officers of department to maintain secrecy
+#### 143C Offences related to disclosure of sensitive revenue information by revenue officers
 
-(1) A person who knowingly acts in contravention of a provision of [section 81](#DLM352409) commits an offence against this Act.
+(1) A person who knowingly acts in contravention of a provision of [section 18(1)](#DLM350412) or discloses revenue information in the circumstances described in section 18(3) commits an offence against this Act.
 
 (2) A person who is convicted of an offence under subsection (1) is liable to—
 
@@ -18742,48 +19199,88 @@ and does so—
 <details><summary>Amendment history</summary>
 
 - Section 143C: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143C heading: replaced, on 18 March 2019, by [section 100(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55442) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 143C(1): amended, on 18 March 2019, by [section 100(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55442) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM356903"></a>
 
-#### 143D Offence for failure of other persons to maintain secrecy
+#### 143D Offences related to disclosure of certain information by persons other than revenue officers
 
-(1) If a person—
+(1) This section applies in relation to a disclosure of information that the Commissioner has obtained under the Inland Revenue Acts or information that is obtained through a function lawfully conferred on the Commissioner to a person who is—
 
-- (a) to whom [section 86](#DLM352899) applies, being an employer or the principal of an agent, knowingly or negligently allows; or
-- (b) who is a director, manager, secretary, member, or principal officer of that employer or principal, or a person purporting to act in any of those capacities, knowingly allows—
+- (a) a person who acquires, has access to, or is given the information through—
+  - (i) the agency of the Commissioner under schedule 7, part A, [clauses 7](#LMS185611), [10](#LMS185614), [11](#LMS185615), and [12](#LMS185616), and part C, [clauses 21](#LMS185628), [22](#LMS185629), [34](#LMS185645), [41](#LMS185669), [43](#LMS185685), and [46](#LMS185712); or
+  - (ii) their access to the digital storage systems of the department; or
+  - (iii) their access to the information under an approved information-sharing agreement referred to in [section 18E(2)](#LMS181144); or
+- (b) a person, other than a revenue officer, who is employed by or provides services to a government agency and is required by the agency to perform their duties, and with facilities, shared with revenue officers who are expected by the Commissioner to perform their duties in the place and with the facilities; or
+- (c) a person who, by the nature of their physical access to the premises or digital storage systems of the department, may have, or is likely to have access to the information, and has been required by the Commissioner to sign a certificate under [section 18B(2)](#LMS181130); or
+- (d) a person who accompanies the Commissioner as described in [section 16B(6)(b)](#DLM350193) to a place where the person may or is likely to have access to the information; or
+- (e) a person employed in the department responsible for the administration of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) or a person employed by or in a repository approved under [section 26](../2005/40-public-records-act-2005.md#DLM345745) of that Act has access to public records in relation to which a confidentiality obligation exists under [section 18(1)](#DLM350412).
 
-an officer, employee, or agent of that employer or principal to acquire, have access to, or be given any of the information referred to in [section 86(5)](#DLM352899) before the officer, employee, or agent has given a certificate to the effect and in the manner prescribed in section 86, that employer or principal or, as the case may be, the director, manager, secretary, member, or principal officer, or person purporting to act in any of those capacities, commits an offence against this Act.
+(2) The person commits an offence if they—
 
-(2) A person who is convicted of an offence against subsection (1) is liable to a fine not exceeding $15,000.
+- (a) knowingly fail to comply with [section 18B(2)](#LMS181130) before they acquire, obtain, or have access to the information; or
+- (b) despite complying with [section 18B(2)](#LMS181130), knowingly disclose the information.
 
-(3) A person to whom [section 86](#DLM352899) applies who knowingly acts in contravention of a provision of that section commits an offence against this Act.
-
-(4) A person who is convicted of an offence against subsection (3) is liable to—
+(3) A person who is convicted of an offence under this section is liable to—
 
 - (a) imprisonment for a term not exceeding 6 months; or
 - (b) a fine not exceeding $15,000; or
 - (c) both.
 
-(5) Subsections (3) and (4) do not apply to an offence against subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 143D: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143D: replaced, on 18 March 2019, by [section 101](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55448) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 <a id="DLM356905"></a>
 
-#### 143E Secrecy requirements where information given by department
+#### 143E Offences related to disclosure of certain information to employees
 
-(1) A person commits an offence against this Act if the person—
+(1) For the purposes of [section 18(2)](#DLM350412), a person described in subsection (4) commits an offence if they—
 
-- (a) knowingly fails to comply with [section 87(1)(a)](#DLM353116) before acquiring or obtaining access to any restricted information; or
-- (b) having certified in the manner prescribed by [section 87(3)](#DLM353116), knowingly communicates any restricted information in contravention of section 87(1)(b).
+- (a) are a person who has access to, acquires, or obtains, information on a matter relating to a revenue law described in [section 16C(1)(a) to (c)](#DLM350195); and
+- (b) are an employer or principal of an agent (the **employer**); and
+- (c) knowingly or negligently allow an employee to acquire, have access to, or be given the information before the employee has signed a certificate of confidentiality referred to in [section 18B(2)](#LMS181130).
 
-(2) A person who is convicted of an offence against subsection (1) is liable to—
+(2) For the purposes of [section 18(2)](#DLM350412), a person commits an offence if they—
+
+- (a) are a person who has access to, acquires, or obtains information on a matter relating to a revenue law described in [section 16C(1)(a) to (c)](#DLM350195); and
+- (b) are a director, manager, secretary, member, or principal officer of the employer (the **director**), or is a person purporting to act in 1 or more of those capacities; and
+- (c) knowingly allow an employee to acquire, have access to, or be given revenue information before the employee has signed a certificate of confidentiality referred to in [section 18B(2)](#LMS181130).
+
+(3) A person who is convicted of an offence under subsection (1) or (2) is liable to a fine not exceeding $15,000.
+
+(4) The person is—
+
+- (a) a person who is or has been a member of, or who is appointed or employed by, the Accident Compensation Corporation; or
+- (b) a person who is or has been appointed or employed by the Regulator under the Accident Insurance Act 1998; or
+- (c) a person, association, company, firm, body, or institution to which powers and functions have been delegated or sub-delegated under accident compensation legislation; or
+- (d) an officer, employee, or agent of the person or other entity referred to in paragraph (c); or
+- (e) a person who is or has been a member of or who is or has been appointed or employed by the New Zealand Superannuation Corporation; or
+- (f) a person or entity referred to in paragraph (c) to which powers and functions have been delegated or sub-delegated under the New Zealand Superannuation Act 1974.
+
+(5) For the purposes of this section,—
+
+- (a) an **employee** includes an officer or agent of the employer:
+- (b) **accident compensation legislation** means the Accident Compensation Act 1982, the Accident Rehabilitation and Compensation Insurance Act 1992, the Accident Insurance Act 1998, the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+
+<details><summary>Amendment history</summary>
+
+- Section 143E: replaced, on 18 March 2019, by [section 101](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55448) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185136"></a>
+
+#### 143EB Offences related to disclosure of certain information by employers and directors
+
+(1) A person referred to in [section 143E(1) or (2)](#DLM356905) as the employer or the director commits an offence if they disclose information on matters relating to a revenue law described in [section 16C(1)(a) to (c)](#DLM350195) that comes to their knowledge through the agency of the Commissioner unless the disclosure is for the purpose of carrying into effect the relevant revenue law.
+
+(2) A person who is convicted of an offence under this section is liable to—
 
 - (a) imprisonment for a term not exceeding 6 months; or
 - (b) a fine not exceeding $15,000; or
@@ -18791,7 +19288,7 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 
 <details><summary>Amendment history</summary>
 
-- Section 143E: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143EB: inserted, on 18 March 2019, by [section 101](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55448) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -18801,12 +19298,12 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 
 (1) A person commits an offence against this Act if the person—
 
-- (a) is summoned under [section 18](#DLM350412) and refuses or wilfully neglects to appear before the District Court Judge or to take oath as a witness before the District Court Judge; or
-- (b) is sworn as a witness at an inquiry under [section 18](#DLM350412) and refuses or wilfully neglects to answer any question put to the person touching upon the subject matter of the inquiry; or
-- (c) is required to give evidence under [section 19](#DLM350413) and refuses or wilfully neglects to appear before the Commissioner or authorised officer or to take an oath as witness before the Commissioner or authorised officer; or
-- (d) is sworn as a witness at an inquiry under [section 19](#DLM350413) and refuses or wilfully neglects—
+- (a) is summoned under [section 17J](#LMS181103) and refuses or wilfully neglects to appear before the District Court Judge or to take oath as a witness before the District Court Judge; or
+- (b) is sworn as a witness at an inquiry under [section 17J](#LMS181103) and refuses or wilfully neglects to answer any question put to the person touching upon the subject matter of the inquiry; or
+- (c) is required to give evidence under [section 17I](#LMS181100) and refuses or wilfully neglects to appear before the Commissioner or authorised officer or to take an oath as witness before the Commissioner or authorised officer; or
+- (d) is sworn as a witness at an inquiry under [section 17I](#LMS181100) and refuses or wilfully neglects—
   - (i) to answer any question put to the person touching upon the subject matter of the inquiry; or
-  - (ii) to produce to the Commissioner or authorised officer a document required to be produced under [section 19(1)](#DLM350413).
+  - (ii) to produce to the Commissioner or authorised officer a document required to be produced under [section 17I(2)](#LMS181100).
 
 (2) A person who is convicted of an offence against subsection (1) is liable—
 
@@ -18826,6 +19323,11 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 <details><summary>Amendment history</summary>
 
 - Section 143F: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143F(1)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 143F(1)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 143F(1)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 143F(1)(d): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 143F(1)(d)(ii): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -18833,13 +19335,14 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 
 #### 143G Offence in relation to court orders
 
-(1) A person who fails to comply with the terms of a court order made under [section 17A](#DLM350404) commits an offence against this Act.
+(1) A person who fails to comply with the terms of a court order made under [section 17H](#LMS181097) commits an offence against this Act.
 
 (2) A person who is convicted of an offence under subsection (1) is liable to the same penalties that may be imposed under [section 212](../2016/49-district-court-act-2016.md#DLM6942601) of the District Court Act 2016 for offences to which that section applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 143G: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143G(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 143G(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -19008,13 +19511,15 @@ A natural person who is resident in New Zealand commits an offence against this 
 
 (4) The onus of proof in criminal proceedings relating to any matter or thing rests with the Commissioner.
 
-(5) The standard of proof for the purposes of an application for a court order under [section 17A](#DLM350404) is the balance of probabilities.
+(5) The standard of proof for the purposes of an application for a court order under [section 17H](#LMS181097) is the balance of probabilities.
 
-(6) The onus of proof for the purposes of an application for a court order under [section 17A](#DLM350404) rests with the Commissioner.
+(6) The onus of proof for the purposes of an application for a court order under [section 17H](#LMS181097) rests with the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 149A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 149A(5): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 149A(6): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -19044,8 +19549,8 @@ A natural person who is resident in New Zealand commits an offence against this 
 
 (4) In this section and in [sections 150A](#DLM356942), [150B](#DLM356945), and [152](#DLM356959), references—
 
-- (a) to an offence against [section 143A(1)(b)](#DLM356691) or [section 143H(1)](#DLM356911) means an offence relating to any of [sections 6 to 12](#DLM350134), [16 to 20](#DLM350182), [35](#DLM351125), [40](#DLM351184), [81 to 87](#DLM352409), [105](#DLM354671), [147](#DLM356923), [150C](#DLM356949), [224(1)](#DLM359307), and [227](#DLM359325); and
-- (b) to an offence against [section 147(1)](#DLM356923) means an offence relating to any of [sections 16 to 19](#DLM350182), [35](#DLM351125), and [40](#DLM351184),—
+- (a) to an offence against [section 143A(1)(b)](#DLM356691) or [section 143H(1)](#DLM356911) means an offence relating to any of [sections 6 to 12](#DLM350134), [16 to 18J](#DLM350182), [105](#DLM354671), [147](#DLM356923), [150C](#DLM356949), [224(1)](#DLM359307), and [227](#DLM359325); and
+- (b) to an offence against [section 147(1)](#DLM356923) means an offence relating to any of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), and [17I](#LMS181100), [35](#DLM351125), and [40](#DLM351184),—
 
 and references to [sections 143A(1)(b)](#DLM356691), [143H(1)](#DLM356911), and [147(1)](#DLM356923), are to be construed accordingly.
 
@@ -19055,6 +19560,8 @@ and references to [sections 143A(1)(b)](#DLM356691), [143H(1)](#DLM356911), and 
 - Section 150 heading: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 150(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 150(4)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 150(4)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -22491,6 +22998,38 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 </details>
 
+<a id="LMS188859"></a>
+
+#### 225AB Order in Council amending schedule 18B of Income Tax Act 2007
+
+(1) This section provides a power to amend, by Order in Council, the list of sales of bloodstock yearlings in [schedule 18B](../2007/97-income-tax-act-2007.md#LMS178893) of the Income Tax Act 2007 that meet the definition of a **premier yearling sale** in [section EC 39B(4)](../2007/97-income-tax-act-2007.md#LMS178791) of that Act.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, amend [schedule 18B](../2007/97-income-tax-act-2007.md#LMS178893) of that Act by—
+
+- (a) adding the name of a sale of bloodstock yearlings:
+- (b) substituting the name of a sale of bloodstock yearlings in recognition of a change in its name:
+- (c) removing the name of a sale of bloodstock yearlings.
+
+(3) Before recommending the making of an Order in Council to—
+
+- (a) add the name of a sale of bloodstock yearlings to [schedule 18B](../2007/97-income-tax-act-2007.md#LMS178893) of that Act, the Minister of Revenue must be satisfied that the sale—
+  - (i) is of bloodstock yearlings of interest to New Zealand resident and non-resident prospective buyers; and
+  - (ii) will be held in New Zealand:
+- (b) remove the name of a sale of bloodstock yearlings from [schedule 18B](../2007/97-income-tax-act-2007.md#LMS178893) of that Act, the Minister of Revenue must be satisfied that the sale—
+  - (i) is no longer of bloodstock yearlings of interest to New Zealand resident and non-resident prospective buyers:
+  - (ii) will no longer be held in New Zealand.
+
+(4) Before making a recommendation under subsection (2), the Minister of Revenue must—
+
+- (a) consult the Minister for Racing on the proposed amendment; and
+- (b) be satisfied that consultation has been undertaken on the proposed amendment that is appropriate and reasonable for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 225AB: inserted (with effect on 1 January 2019), on 18 March 2019, by [section 104](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145073) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="DLM1265215"></a>
 
 #### 225B Order in Council amending Schedule 27
@@ -22763,7 +23302,7 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 - (a) cause a taxpayer’s liability to be more than the liability they would have under this Act if no regulations were made under this section:
 - (b) alter or affect the application of—
   - (i) the care and management provisions in [sections 6](#DLM350134) and [6A](#DLM350137):
-  - (ii) the information provisions in [sections 16 to 21](#DLM350182):
+  - (ii) the information provisions in [sections 16 to 17L](#DLM350182):
   - (iii) the secrecy provisions in [Part 4](#DLM352408):
   - (iv) a shortfall penalty under [sections 141 to 141K](#DLM356406):
   - (v) a criminal penalty under [sections 143 to 148](#DLM356684):
@@ -22798,6 +23337,7 @@ This section and any unexpired regulations made under this section expire and ar
 <details><summary>Amendment history</summary>
 
 - Section 227B: inserted, on 21 February 2017, by [section 129](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034434) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 227B(3)(b)(ii): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -22848,6 +23388,27 @@ This section and any unexpired regulations made under this section expire and ar
 <details><summary>Amendment history</summary>
 
 - Section 227D: inserted, on 1 April 2018, by [section 370](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175814) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS185573"></a>
+
+#### 227F Transitional provisions related to information disclosures
+
+(1) [Subpart 3A](#LMS179474), [sections 16 to 17K](#DLM350182) are sections 16 to 19, 21 and 21BA of the Tax Administration Act 1994 in rewritten form and are intended to have the same effect. Subsection (3) overrides this subsection.
+
+(2) Unless a limit in subsection (3) applies, in circumstances where the meaning of a taxation law that comes into force at the commencement of this Act (the **new law**) is unclear or gives rise to absurdity,—
+
+- (a) the wording of a taxation law that is replaced in part by [section 13C](#DLM350168) of this Act and that corresponds to a new law (the **old law**) must be used to determine the correct meaning of the new law; and
+- (b) it can be assumed that a corresponding old law provision exists for each new law provision.
+
+(3) Subsections (1) and (2) do not apply in the case of a new law that is amended after the commencement of this Act, with effect from the date on which the amendment comes into force.
+
+(4) For the avoidance of doubt, in relation to permitted disclosures under [schedule 7](#LMS185719), the authorisation of a specific disclosure under an exception set out in the schedule does not affect the general rule that confidentiality, as set out in [section 18](#DLM350412), applies only to sensitive revenue information.
+
+<details><summary>Amendment history</summary>
+
+- Section 227F: inserted, on 18 March 2019, by [section 106](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55452) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -22990,6 +23551,1071 @@ Tax Administration Act 1994
 - 23 In Section VIII, subparagraph D(4), the term **Reportable Jurisdiction** means a jurisdiction identified as a reportable jurisdiction by the Governor-General by Order in Council and not subject at the time to a suspension under an Order in Council or a determination of the Commissioner.
 - 24 In Section VIII, subparagraph D(5), the term **Participating Jurisdiction** includes New Zealand in addition to jurisdictions determined by the Commissioner to be participating jurisdictions.
 - 25 In Section VIII, subparagraph E(4), the definition of the term **Related Entity** is the replacement definition given in paragraph 82 of the Commentary on Section VIII.
+
+<a id="LMS185719"></a>
+
+## Schedule 7 Disclosure rules
+
+[ss 18–18J](#DLM350412)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185605"></a>
+
+#### 1 Parts A to D
+
+This schedule contains the following parts:
+
+- (a) [part A](#LMS185618): Disclosures for carrying into effect revenue laws:
+- (b) [part B](#LMS185625): Disclosures to persons or their representatives:
+- (c) [part C](#LMS185714): Disclosures to certain agencies for certain purposes:
+- (d) [part D](#LMS185718): Disclosures for purposes of international arrangements.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 1: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185618"></a>
+
+## Part A Disclosures for carrying into effect revenue laws
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part A: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185606"></a>
+
+#### 2 Disclosures for purpose of carrying into effect revenue laws
+
+[Section 18](#DLM350412) does not prevent the disclosure of sensitive revenue information—
+
+- (a) for the purpose of carrying into effect a revenue law, or performing or supporting a function lawfully conferred on the Commissioner under a revenue law; and
+- (b) to a person or entity specified in [clauses 3 to 13](#LMS185607) about the matter described in the provision; and
+- (c) subject to any conditions set out in the provision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 2: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185607"></a>
+
+#### 3 Tax advisors or persons acting as tax agents
+
+(1) Despite [section 18](#DLM350412), the Commissioner may supply information to an approved advisor group about an action or omission—
+
+- (a) by a person who is, or purports to be, a member of the approved advisor group; and
+- (b) that the Commissioner considers to be a breach of a member’s responsibilities under [sections 20 to 20G](#DLM350415).
+
+(2) Despite [section 18](#DLM350412), the Commissioner may supply information about a person to an association or group if—
+
+- (a) the person is, or purports to be, a member of the association or group as a person who is in a business of preparing tax returns for other people; and
+- (b) the members of the association or group are subject to—
+  - (i) a professional code of conduct; and
+  - (ii) a disciplinary process that enforces compliance with the code of conduct; and
+- (c) the information—
+  - (i) is relevant to a decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
+  - (ii) in the Commissioner’s opinion, is or would be relevant to a decision referred to in subparagraph (i).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185608"></a>
+
+#### 4 Misappropriation of money
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the department to another person or by any person in respect of money entrusted to that person by, or on behalf of, another person for payment to the department: provided that no communication under this clause shall be made in respect of any person to whom such money was payable, or by, or for, or on behalf of, whom any such money was entrusted, unless that person or that person’s legal personal representative, or, where that person is a company, the authorised officer of that company, consents to the communication.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 4: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185609"></a>
+
+#### 5 Offences under Crimes Act 1961
+
+[Section 18](#DLM350412) does not prevent the Commissioner divulging or communicating any matter or thing or producing in any court any document, that the Commissioner considers desirable for the purposes of any investigation into any suspected offence or prosecution under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), where the investigation or prosecution is in relation to any tax imposed or payable or any refund made or claimed under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), and any such matter or thing shall be deemed to be divulged or communicated and any such document shall be deemed to be produced for the purpose of carrying into effect the Goods and Services Tax Act 1985.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 5: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185610"></a>
+
+#### 6 Civil recovery action
+
+[Section 18](#DLM350412) does not prevent communicating to any authorised person (as defined in [section 98(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451274) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 6: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185611"></a>
+
+#### 7 Offences under revenue laws
+
+[Section 18](#DLM350412) does not prevent the Commissioner divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any court any document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected Inland Revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such document shall be deemed to be produced, for the purpose of carrying into effect the revenue laws or any other enactment imposing taxes or duties payable to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 7: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185612"></a>
+
+#### 8 Child support: arrival and departure information
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person who is a member, employee, or agent, of the New Zealand Customs Service, information that—
+
+- (a) the person is authorised by the New Zealand Customs Service to receive; and
+- (b) relates to a person who is liable to pay financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
+- (c) the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in [sections 307](../2018/4-customs-and-excise-act-2018.md#DLM7039701) and [313](../2018/4-customs-and-excise-act-2018.md#DLM7039738) of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 8: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185613"></a>
+
+#### 9 Student loans
+
+[Section 18](#DLM350412) does not prevent the Commissioner—
+
+- (a) communicating to an authorised person under [section 207](../2011/62-student-loan-scheme-act-2011.md#DLM3180418) of the Student Loan Scheme Act 2011 any information specified in subsection (1) of that section in accordance with subsection (1) of that section:
+- (b) communicating to the chief executive of the New Zealand Customs Service under [section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
+- (c) communicating to a contact person (within the meaning of [section 193A](../2011/62-student-loan-scheme-act-2011.md#DLM4428926) of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
+- (d) communicating to a person referred to in [section 209A(2)](../2011/62-student-loan-scheme-act-2011.md#DLM6847758) of the Student Loan Scheme Act 2011 any information specified in subsection (3) of that section for the purposes set out in subsection (1) of that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 9: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185614"></a>
+
+#### 10 Data processing
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 10: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185615"></a>
+
+#### 11 Services necessary for effective administration of revenue laws
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to any person, or employee of that person, being a person engaged by the Commissioner for the performance of services necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner, such information as the Commissioner considers necessary for the performance of those services.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 11: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185616"></a>
+
+#### 12 Residential land withholding tax
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a relevant professional body appropriate details of a failure by 1 of its members to satisfy, as agent, a person’s liability to pay RLWT in accordance with the RLWT rules.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 12: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185617"></a>
+
+#### 13 Publishing certain items
+
+[Section 18](#DLM350412) does not prevent the Commissioner—
+
+- (a) publishing a product ruling issued under [Part 5A](#DLM353678):
+- (b) publishing a list of organisations that are approved organisations:
+- (c) publishing the name of a company that has given the Commissioner a notice under [section EX 33B(1)(b) or (2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 13: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185625"></a>
+
+## Part B Disclosures to persons or their representatives
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part B: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185619"></a>
+
+#### 14 Disclosures to persons or their representatives
+
+[Section 18](#DLM350412) does not prevent the disclosure of sensitive revenue information to a person specified in [clauses 15 to 18](#LMS185621) about the matter described in the provision, subject to any conditions set out in the provision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 14: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185621"></a>
+
+#### 15 Persons in relation to whom information held and their representatives
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner permitting a copy of, or details of and from, any document or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such document or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in a manner as the Commissioner prescribes in that behalf: provided that no information shall be given under this clause unless the Commissioner—
+
+- (a) is satisfied that such information is readily available in the department; and
+- (b) considers it reasonable and practicable to give that information.
+
+(2) In this clause, unless the context otherwise requires, **legal personal representative**, in relation to any person, means—
+
+- (a) the executor, original or by representation, or an administrator for the time being of a deceased person:
+- (b) any person who by order of court has been appointed as guardian or manager of the estate of any person:
+- (c) any other person who by order of court administers the estate of any person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 15: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185622"></a>
+
+#### 16 Third-party providers
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to—
+
+- (a) a taxpayer whose return of income is being or has been prepared by another person as a tax agent of the taxpayer—
+  - (i) whether the person is listed as a tax agent:
+  - (ii) a decision of the Commissioner refusing to list the person as a tax agent or removing the person from the list of tax agents:
+- (b) a person who is named under [section RP 18](../2007/97-income-tax-act-2007.md#DLM1520539) of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner’s records:
+- (c) a person when another person is acting on their behalf in relation to their tax affairs or social policy entitlements and obligations, or both, as either a representative or a nominated person—
+  - (i) whether approval of the person’s status, or their continued status, as a representative is disallowed:
+  - (ii) whether the person’s status as a nominated person is disallowed:
+  - (iii) a decision of the Commissioner refusing to approve the person’s status or disallowing the person’s status:
+- (d) an employer for whom a PAYE intermediary is acting, a revocation of approval under [section 124J](#DLM2459372):
+- (e) a person who uses the software provided by an approved AIM provider, a revocation of their approval under [section 124V](#DLM1253876):
+- (f) a person for whom an RWT proxy is acting, a breach of the requirements set out in [section 124ZB(2)](#LMS38108).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 16: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185623"></a>
+
+#### 17 Software clients
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating information relating to a person (the **software client**) who uses an accepted software package to communicate information to, and receive information from, the Commissioner,—
+
+- (a) to a person, or an employee or agent of a person, who maintains the accepted software package for the software client; and
+- (b) as a consequence of communicating the information to the software client using the accepted software package.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 17: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185624"></a>
+
+#### 18 Digital services providers
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating information about a person (**person A**) to another person who is listed by the Commissioner in a publication chosen by the Commissioner as an accepted provider of digital services when person A uses the digital services to communicate with the Commissioner and the disclosure is a consequence of that communication.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 18: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185714"></a>
+
+## Part C Disclosures to certain agencies for certain purposes
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part C: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185657"></a>
+
+### Subpart 1 Disclosures to certain agencies
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part C subpart 1: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185626"></a>
+
+#### 19 Disclosures to certain agencies and exchanges of information
+
+[Section 18](#DLM350412) does not prevent the disclosure of sensitive revenue information to a person or entity specified in [clauses 20 to 39](#LMS185627) about the matter described in the provision, subject to any conditions set out in the provision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 19: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185627"></a>
+
+#### 20 Statistics New Zealand
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to any officer, being an employee of Statistics New Zealand, any information, being information that—
+
+- (a) the officer is authorised by that department to receive; and
+- (b) the disclosure of which is made for the purposes of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md); and
+- (c) the Commissioner considers is not undesirable to disclose.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 20: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185628"></a>
+
+#### 21 The Treasury
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to any officer, being an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information, being information that—
+
+- (a) the officer is authorised by the Secretary (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of that Act) to receive; and
+- (b) the Commissioner considers is not undesirable to disclose and is essential to enable that officer to carry out any duty lawfully conferred on that officer relating to the preparation of taxation revenue forecasts.
+
+(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to any officer, being an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 21: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185629"></a>
+
+#### 22 Intelligence and security agencies
+
+[Section 18](#DLM350412) does not prevent the Commissioner allowing the Director-General of an intelligence and security agency (as defined in [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830) of the Intelligence and Security Act 2017), or an employee of that intelligence and security agency authorised by the Director-General for that purpose, access to information specified in a permission given under [section 137](../2017/10-intelligence-and-security-act-2017.md#DLM6921160) or [138](../2017/10-intelligence-and-security-act-2017.md#DLM6921161) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 22: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185630"></a>
+
+#### 23 Government agencies: AML/CFT purposes
+
+[Section 18](#DLM350412) does not prevent the Commissioner disclosing to a government agency or an AML/CFT supervisor (as defined in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009) information supplied or obtained under an enactment referred to in [section 140(2)(k), (l), and (v)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044) of that Act that is necessary or desirable for the purpose of ensuring compliance with AML/CFT legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 23: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185631"></a>
+
+#### 24 New Zealand Customs Service: value of imported goods
+
+[Section 18](#DLM350412) does not prevent the Commissioner disclosing to the chief executive of the New Zealand Customs Service information for the purpose of assessing the suitability of an arrangement relating to the use of provisional values under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), including the determination of an application to use provisional values.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 24: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185633"></a>
+
+#### 25 Business, Innovation, and Employment: New Zealand business number
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to a person who is an authorised officer of the department for the time being responsible for the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) any information that—
+
+- (a) is primary business data (as defined in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of that Act) for inclusion in the New Zealand Business Number Register; or
+- (b) is communicated for the purposes of subclauses (2) and (3).
+
+(2) This clause authorises the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) to ensure that the correct primary business data (as defined in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of that Act) for businesses and New Zealand Business Numbers is provided for inclusion in the New Zealand Business Number Register.
+
+(3) For the purposes of subclause (2), the Commissioner may supply an authorised officer of the department for the time being responsible for the administration of the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) information concerning primary business data to verify the correctness of the information to be included in the New Zealand Business Number Register.
+
+(4) In this clause, **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 25: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185634"></a>
+
+#### 26 Agencies for workplace safety
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015, information that—
+
+- (a) the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
+- (b) the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 26: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185635"></a>
+
+#### 27 Agencies for charities regulation
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to any person, being a member, an employee, or an agent of the Board established by [section 8](../2005/39-charities-act-2005.md#DLM345011) of the Charities Act 2005 or the chief executive defined in [section 4(1)](../2005/39-charities-act-2005.md#DLM344376) of that Act, any information, being information that—
+
+- (a) the person is authorised by that Board or chief executive to receive; and
+- (b) the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the powers of that Board or chief executive or the performance of their functions and duties under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 27: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185636"></a>
+
+#### 28 Agencies for foreign trusts regulation
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person who is an officer, employee, or agent of the Department of Internal Affairs or the New Zealand Police any information relating to a registration, or absence of registration, for a foreign trust that the person is authorised by the Commissioner of Police or the chief executive of the Department of Internal Affairs to receive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 28: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185637"></a>
+
+#### 29 Government agencies: voice recognition analysis
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person (the **officer**) who is an officer or employee of a public sector agency, as defined in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information if—
+
+- (a) the officer is authorised by the public sector agency to receive the information; and
+- (b) the information relates to a record of the voice of a person (the **client**), used by the Commissioner to verify the identity of the client, or relates to an analysis of the record; and
+- (c) the information is obtained, held, and communicated by the Commissioner for a purpose relating to verifying the identity of the client; and
+- (d) the public sector agency is authorised by the client to receive the information; and
+- (e) the Minister of Revenue has been notified by the Commissioner that such information will be communicated to the public sector agency.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 29: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185638"></a>
+
+#### 30 Financial Markets Authority: KiwiSaver information
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to the Financial Markets Authority the following information, provided that the Commissioner considers it not undesirable to disclose the information and the information is reasonably necessary to enable the FMA to perform its duties or functions or exercise its powers:
+
+- (a) individual or aggregate information relating to a member of a KiwiSaver scheme or a complying superannuation fund (as those terms are defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
+- (b) individual or aggregate information relating to a KiwiSaver scheme or a complying superannuation fund:
+- (c) information arising from the performance of the Commissioner’s duties or functions, or the exercise of the Commissioner’s powers, in relation to the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) or a provision of an Inland Revenue Act that is relevant to the KiwiSaver Act 2006.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 30: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185639"></a>
+
+#### 31 Land Information New Zealand
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 31: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185640"></a>
+
+#### 32 Registrars of courts
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to any Registrar, in accordance with [section 104A](../1957/87-summary-proceedings-act-1957.md#DLM312600) of the Summary Proceedings Act 1957, any information required under subsection (1) of that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 32: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185644"></a>
+
+#### 33 Credit reporting agencies
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating information relating to a taxpayer and reportable unpaid tax to an approved credit reporting agency.
+
+(2) The purpose of this clause is to facilitate the exchange between the Commissioner and approved credit reporting agencies of information relating to a taxpayer’s reportable unpaid tax.
+
+(3) Subclauses (5), (6), and (7) apply when—
+
+- (a) a taxpayer has an amount of reportable unpaid tax; and
+- (b) the Commissioner has formally notified the taxpayer that—
+  - (i) the taxpayer has reportable unpaid tax; and
+  - (ii) the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this clause; and
+- (c) the Commissioner has made reasonable efforts to recover reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b); and
+- (d) 30 days after the formal notification under paragraph (b),—
+  - (i) the taxpayer has an amount of reportable unpaid tax that is greater than the amount prescribed, from time to time, by the Governor-General by Order in Council:
+  - (ii) the taxpayer has an amount of reportable unpaid tax that has been unpaid for a year, and, in the Commissioner’s judgement, the proportion of the unpaid amount to the taxpayer’s assessable income for that year is 30% or more.
+
+(4) Subclauses (5), (6), and (7) also apply when—
+
+- (a) a taxpayer has an amount of reportable unpaid tax; and
+- (b) the Commissioner has formally notified the taxpayer that—
+  - (i) the taxpayer has reportable unpaid tax; and
+  - (ii) the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this clause; and
+- (c) the Commissioner has formally notified the taxpayer under subclause (3)(b) twice in the year before the notice in paragraph (b) of this subclause, but did not communicate information relating to the taxpayer under subclause (5) or (6) in the year, because the taxpayer partially paid the total relevant amount of reportable unpaid tax; and
+- (d) the Commissioner has made reasonable efforts to recover an amount of reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b) of this subclause.
+
+(5) The Commissioner may communicate to an approved credit reporting agency information relating to the taxpayer and any amount of reportable unpaid tax for the purposes of—
+
+- (a) enabling the approved credit reporting agency to include information in the taxpayer’s credit report; and
+- (b) evidencing and maintaining the accuracy of the credit report in relation to the information.
+
+(6) The Commissioner may also communicate to an approved credit reporting agency information for the purposes described in subclause (5) if—
+
+- (a) the information relates to the taxpayer and any amount that would be reportable unpaid tax if it was not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner (the **instalment arrangement**); and
+- (b) the instalment arrangement was entered into by the Commissioner after the Commissioner has communicated to an approved credit reporting agency information relating to the taxpayer under subclause (5).
+
+(7) The Commissioner may not communicate to an approved credit reporting agency until the Commissioner has finished considering an application under [section 177](#DLM358340) or [183H](#DLM358776), if the application was made in the 30 days after the day on which the taxpayer is formally notified under subclause (3)(b) or (4)(b).
+
+(8) The Commissioner must publish annually, in a publication chosen by the Commissioner, the following:
+
+- (a) the number of taxpayers that the Commissioner has formally notified under this clause in the previous tax year; and
+- (b) the number of taxpayers that the Commissioner has communicated information in relation to, under subclause (5) or (6), in the previous tax year; and
+- (c) the number of taxpayers that the Commissioner has formally notified and communicated information in relation to, under subclause (5) or (6), but who paid the total relevant amount of reportable unpaid tax in the previous tax year; and
+- (d) any other matter relating to the Commissioner’s use of this clause that the Commissioner decides it is appropriate to publish, including revoking an approval under subclause (9).
+
+(9) The Commissioner may approve, or revoke the approval of, an organisation described in subclause (10)(a), if the approval or revocation positively affects the integrity of the tax system.
+
+(10) For the purposes of this clause, **approved credit reporting agency** means an organisation that—
+
+- (a) carries on a business of reporting to other organisations, for payment, information relevant to the assessment of a person’s creditworthiness; and
+- (b) is approved by the Commissioner under subclause (9); and
+- (c) the Commissioner has published the name of, in a publication chosen by the Commissioner.
+
+(11) For the purposes of this clause, **credit report** means credit information about a person that is disclosed by an approved credit reporting agency.
+
+(12) For the purposes of this clause, **reportable unpaid tax**—
+
+- (a) means, for a taxpayer, unpaid tax—
+  - (i) that results from liability for or excess refunds of income tax, excluding refunds under [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; and
+  - (ii) that results from liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903), amounts required to be deducted under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), ESCT, RSCT, or any tax credits under [Part L](../2007/97-income-tax-act-2007.md#DLM1517891) of the Income Tax Act 2007 excluding tax credits under [section LB 4](../2007/97-income-tax-act-2007.md#DLM1517921) of that Act; and
+  - (iii) that is not subject to a dispute or challenge under [Part 4A](#DLM353135) or [8A](#DLM355922) of this Act; and
+  - (iv) that is not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner; and
+- (b) includes, for a taxpayer, unpaid interest under [Part 7](#DLM354985) and unpaid civil penalties, to the extent to which they relate to an amount of reportable unpaid tax described in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 33: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185645"></a>
+
+#### 34 Agencies for gambling levy
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
+
+- (a) the person is authorised by the department or Ministry to receive; and
+- (b) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 34: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185652"></a>
+
+#### 35 NZ Film Commission: government screen production payments
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating information to a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive the information by the chief executive of the New Zealand Film Commission.
+
+(2) The purpose of this clause is to facilitate the exchange of information between the Commissioner and the Commission for the purpose of providing to the Commission information which the chief executive considers necessary to enable the Commission to determine the entitlement of a company to a government screen production payment.
+
+(3) For the purposes of subclause (2), on request from the chief executive, the Commissioner may, at any time, provide to any authorised officer of the Commission all of the following information that is held by the department:
+
+- (a) particulars relating to the amount of expenditure incurred in relation to a project that is the subject of an application for a government screen production payment:
+- (b) particulars relating to the amount of expenditure incurred in New Zealand in relation to a project that is the subject of an application for a government screen production payment:
+- (c) the Commissioner’s opinion as to the accuracy of any information provided by an applicant in relation to the application for a government screen production payment.
+
+(4) In this clause,—
+
+**chief executive** means the person appointed under [section 13(1)](../1978/61-new-zealand-film-commission-act-1978.md#DLM22696) of the New Zealand Film Commission Act 1978
+
+**Commission** means the New Zealand Film Commission established by [section 3](../1978/61-new-zealand-film-commission-act-1978.md#DLM22663) of the New Zealand Film Commission Act 1978
+
+**company** means a company to which the definition of government screen production payment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 refers.
+
+(5) If any of the information specified in subclause (3) is not held by the department, the Commissioner may use any of the Commissioner’s powers that are contained in Part 3, [subpart 3A](#LMS179474) to obtain information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 35: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185653"></a>
+
+#### 36 Registrar of Companies: offences under Companies Act 1993
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating information relating to some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to the Registrar of Companies.
+
+(2) The purpose of this clause is to facilitate the exchange between the Commissioner and the Registrar of Companies (the **Registrar**) of information for the purpose of preventing, detecting, investigating, or providing evidence of, some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that have been, are being, or will be committed.
+
+(3) The Commissioner may communicate the information only if—
+
+- (a) the Commissioner or the Registrar reasonably suspects that—
+  - (i) an offence under [section 138A(1)](../1993/105-companies-act-1993.md#DLM6183100), [377](../1993/105-companies-act-1993.md#DLM323244), [382(4)](../1993/105-companies-act-1993.md#DLM323249), [383(6)](../1993/105-companies-act-1993.md#DLM323252), [385(9)](../1993/105-companies-act-1993.md#DLM323259), [385AA(9)](../1993/105-companies-act-1993.md#DLM6463614), or [386A(2)](../1993/105-companies-act-1993.md#DLM323263) of the Companies Act 1993 has been, is being, or will be committed; and
+  - (ii) the information is relevant for the purposes of preventing, detecting, investigating, or providing evidence of, the offence; and
+- (b) the Commissioner is satisfied that the information is readily available, that it is reasonable and practicable to communicate the information, and that communication of the information is in the public interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 36: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185654"></a>
+
+#### 37 KiwiSaver providers: KiwiSaver details
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person’s fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 37: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185655"></a>
+
+#### 38 Agencies for research and development
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of Callaghan Innovation, information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
+
+(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910), information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 38: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185656"></a>
+
+#### 39 Agencies for Australian wine producer rebate
+
+(1) The purpose of this clause is to facilitate the exchange of information between the Commissioner and the Australian Taxation Office and the New Zealand Customs Service for the purpose of administering the entitlements of New Zealand resident wine producers to Australian wine producer rebates.
+
+(2) [Section 18](#DLM350412) does not prevent the Commissioner providing all information referred to in subclause (3) to a person who is—
+
+- (a) an officer, employee, or agent of the Australian Taxation Office or the New Zealand Customs Service; and
+- (b) authorised to receive the information by the chief executive officer of the Australian Taxation Office or the New Zealand Customs Service.
+
+(3) The information that may be provided under subclause (2) is all information relevant to—
+
+- (a) the claim by a New Zealand resident wine producer for payment of an Australian wine producer rebate in respect of wine produced in New Zealand that is sold in Australia:
+- (b) the approval or verification of the entitlement of a New Zealand resident wine producer to a payment of an Australian wine producer rebate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 39: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185713"></a>
+
+### Subpart 2 Disclosures in provisions related to exchanges of information
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part C subpart 2: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185658"></a>
+
+#### 40 Disclosures in exchanges of information
+
+[Section 18](#DLM350412) does not prevent the Commissioner from disclosing sensitive revenue information to a person or entity specified in [clauses 41 to 46](#LMS185669) about the matter described in the provision in an exchange of information, subject to any conditions set out in the provision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 40: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185669"></a>
+
+#### 41 Accident Compensation Corporation: earnings-related payments
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to any person, being an officer, employee, or agent of the Accident Compensation Corporation, any information, being information that—
+
+- (a) the person is authorised by the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
+- (b) is communicated to that person for the purposes of subclauses (2) to (9).
+
+(2) The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the Corporation for the purposes of verifying—
+
+- (a) the entitlement or eligibility of any person to or for any earnings-related compensation; or
+- (b) the amount of any earnings-related compensation to which any person is or was entitled or for which any person is or was eligible; or
+- (c) whether any premium or levy is payable or the amount of any premium or levy payable by any person.
+
+(3) For the purpose of this clause, any officer or employee or agent of the Corporation authorised in that behalf by the Managing Director or chief executive of the Corporation may from time to time supply to the Commissioner any beneficiary information held by the Corporation.
+
+(4) Where, in relation to any person, beneficiary information is supplied to the Commissioner under subclause (3), the Commissioner may cause a comparison of that information to be made with any information held by the department and which relates to that person.
+
+(5) Where the result of any comparison carried out under subclause (4) indicates that any person who is receiving, or has received, earnings-related compensation is or was, while receiving that compensation, receiving income from employment (including self-employment) the Commissioner may take action under subclause (6).
+
+(6) Where, in relation to any person, the circumstances referred to in subclause (5) apply, the Commissioner may, for the purpose of this clause, supply to any authorised officer of the Corporation, all or any of the following information that is held by the department and that relates to the person:
+
+- (a) where the person is, or was, in employment while receiving any earnings-related compensation,—
+  - (i) the date or dates on which that employment commenced:
+  - (ii) where applicable, the date or dates on which that employment ceased:
+  - (iii) the name and business address of each employer so employing that person:
+- (b) where the person is, or was, receiving any other income during any period in which they are receiving, or have received, any earnings-related compensation, in circumstances where that other income may be taken into account in determining the person’s entitlement to or eligibility for that compensation, or in determining the amount of that compensation, the amount of that other income so received during that period.
+
+(7) Where the result of any comparison carried out under subclause (4) indicates that any person who is an applicant for earnings-related compensation is receiving any income from any source, and that income may be taken into account in determining the person’s entitlement to or eligibility for that compensation, or in determining the amount of that compensation, the Commissioner may, for the purpose of this clause, supply details of that income to any authorised officer of the Corporation.
+
+(8) The provisions of this clause shall apply notwithstanding any other provision of this Act.
+
+(9) In this clause, unless the context otherwise requires,—
+
+**authorised officer** means any officer, employee, or agent of the Corporation who is authorised by the Managing Director or chief executive of the Corporation to receive information supplied by the Commissioner under this clause
+
+**beneficiary** means—
+
+- (a) a person who is receiving, or has received, earnings-related compensation:
+- (b) an applicant for earnings-related compensation
+
+**beneficiary information**, in relation to a beneficiary, means information that—
+
+- (a) identifies the beneficiary, which may include the beneficiary’s tax file number; and
+- (b) identifies any earnings-related compensation that the beneficiary is receiving, or has received, or for which the beneficiary has applied, including, in the case of any earnings-related compensation that the beneficiary is receiving or has received, the dates on which payment of the compensation commenced, and, where applicable, the date on which that payment ceased
+
+**Corporation** means the Accident Compensation Corporation or the Accident Rehabilitation and Compensation Insurance Corporation
+
+**earnings-related compensation** means—
+
+- (a) compensation payable under the Accident Compensation Act 1982:
+- (b) any compensation for loss of earnings payable under sections 38, 39, and 43 of the Accident Rehabilitation and Compensation Insurance Act 1992, and any vocational rehabilitation allowance payable under section 25 of that Act, and any compensation for loss of potential earning capacity payable under section 45 or 46 of that Act, and any weekly compensation payable under section 58, 59, or 60 of that Act, and any payments continued to be paid under section 137, 138, or 145 of that Act (excluding any payments continued under section 143 of that Act in relation to section 68 of the Accident Compensation Act 1982):
+- (c) any weekly compensation payable under the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 41: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185676"></a>
+
+#### 42 Accident Compensation Corporation: levies
+
+(1) The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+
+(2) For the purposes of subclause (1), for the year commencing on 1 April 2002 and every subsequent year, on application by the chief executive of the Corporation, [section 18](#DLM350412) does not prevent the Commissioner supplying to any authorised officer of the Corporation all of the following information that is held by the department:
+
+- (a) the names, addresses, and ACC file numbers for employers, self-employed persons, private domestic workers, and shareholder-employees:
+- (b) the time at which an employer or a private domestic worker became or ceased to become an employer or a private domestic worker:
+- (c) the time at which a self-employed person commenced or ceased business:
+- (d) the total amount paid in any year by an employer or a private domestic worker as earnings as an employee:
+- (e) in the case of a self-employed person, the earnings as a self-employed person:
+- (f) in the case of a shareholder-employee, the earnings as a shareholder-employee:
+- (g) whether an employer, self-employed person, private domestic worker, or shareholder-employee has a tax agent and, if so, the tax agent’s name and contact details:
+- (h) in the case of an employer, self-employed person, private domestic worker, or shareholder-employee who is an individual, whether the individual is deceased and, if so,—
+  - (i) the individual’s date of death; and
+  - (ii) the name and contact details of the administrator or executor of the individual’s estate.
+
+(3) In this clause,—
+
+**earnings as a self-employed person** has the meaning given to it by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001
+
+**earnings as a shareholder-employee** has the meaning given to it by [section 15](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100645) of the Accident Compensation Act 2001
+
+**earnings as an employee, employer, private domestic worker, and self-employed person** have the meanings given to them by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 42: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185685"></a>
+
+#### 43 Justice: fines defaulters
+
+(1) Section 18 does not prevent the Commissioner communicating to any person, being an officer, employee, or agent of the Ministry of Justice, any information, being information that—
+
+- (a) the person is authorised by the chief executive of the Ministry of Justice to receive; and
+- (b) is communicated to that person for the purposes of subclauses (2) to (8).
+
+(2) The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the Ministry of Justice for the purpose of establishing an information matching programme to enable the Ministry of Justice to locate any fines defaulter.
+
+(3) For the purpose of this clause, any authorised officer of the Ministry of Justice may from time to time supply to the Commissioner any fines defaulter information held by that Ministry.
+
+(4) If, in relation to any fines defaulter, information is supplied by any authorised officer of the Ministry of Justice to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner that relates to the fines defaulter.
+
+(5) If the Commissioner has information relating to the fines defaulter, the Commissioner may supply to an authorised officer of the Ministry of Justice all or any of the following information that is held by the Commissioner in relation to the fines defaulter:
+
+- (a) the last known address of the fines defaulter; and
+- (b) the last known telephone number of the fines defaulter; and
+- (c) the name of the last known employer of the fines defaulter; and
+- (d) the address of the last known employer of the fines defaulter; and
+- (e) the telephone number of the last known employer of the fines defaulter.
+
+(6) For each item of information to be supplied under subclause (5), the Commissioner must include the date when the information was most recently updated.
+
+(7) The provisions of this clause apply despite any other provision of this Act.
+
+(8) In this clause, unless the context otherwise requires,—
+
+**authorised officer**, in relation to the Ministry of Justice, means any officer, employee, or agent of that Ministry who is authorised by the chief executive to supply information to or receive information from the Commissioner under this clause
+
+**chief executive** means the chief executive of the Ministry of Justice
+
+**fines defaulter** means any person who is in default in the payment of—
+
+- (a) a fine within the meaning of [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957:
+- (b) a fine to which [section 19](../1961/43-crimes-act-1961.md#DLM328088) of the Crimes Act 1961 applies:
+- (c) a fine to which [section 43](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) or [45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040) of the Misuse of Drugs Amendment Act 1978 applies:
+- (d) any amount payable under [section 138A(1)](../2002/9-sentencing-act-2002.md#DLM2602799) of the Sentencing Act 2002
+
+**fines defaulter information**—
+
+- (a) means information that identifies a fines defaulter; and
+- (b) includes—
+  - (i) the name, address, and telephone number of the fines defaulter; and
+  - (ii) the name, address, and telephone number of the employer of the fines defaulter.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 43: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185696"></a>
+
+#### 44 Justice and Police: child support exemptions
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to any person, being an officer, employee, or agent of the Ministry of Justice or the New Zealand Police, any information, being information that—
+
+- (a) the person is authorised by the chief executive of the Ministry of Justice or the Commissioner of Police to receive; and
+- (b) is communicated to that person for the purposes of subclauses (2) to (8).
+
+(2) The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the New Zealand Police and between the Inland Revenue Department and the Ministry for the purpose of determining whether a person is eligible for an exemption under [Part 5A](../1991/142-child-support-act-1991.md#DLM254712), subpart 4 of the Child Support Act 1991.
+
+(3) For the purposes of this clause,—
+
+- (a) the Commissioner of Police, or any authorised officer of the Police, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subclause (4) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner’s duties, powers, or functions under [Part 5A](../1991/142-child-support-act-1991.md#DLM254712), subpart 4 of the Child Support Act 1991; and
+- (b) the chief executive of the Ministry, or any authorised officer of the Ministry, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subclause (4) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner’s duties, powers, or functions under [Part 5A](../1991/142-child-support-act-1991.md#DLM254712), subpart 4 of the Child Support Act 1991.
+
+(4) For the purposes of subclause (3), the information that may be provided is—
+
+- (a) whether a particular person—
+  - (i) has been convicted of a sex offence; or
+  - (ii) has been proved to have committed a sex offence before the Youth Court; and
+- (b) details of that offence, including the type of offence and the date, or approximate date, when that offence was committed; and
+- (c) whether a particular person is the victim of that offence; and
+- (d) whether a conviction for that offence has been quashed; and
+- (e) whether a finding of the Youth Court that a sex offence has been committed has been reversed or set aside; and
+- (f) whether any court has ordered a new trial in relation to the matter; and
+- (g) any other particulars that the Commissioner considers relevant to the purpose of this clause.
+
+(5) The information specified in subclause (4) must be provided to the best of the knowledge and belief of the person who provides the information if the person does not have certain knowledge of the relevant matters.
+
+(6) In this clause, unless the context otherwise requires,—
+
+**authorised officer of the Ministry** means an officer of the Ministry who is authorised by the chief executive of the Ministry to provide information under this clause
+
+**authorised officer of the Police** means a Police employee who is authorised by the Commissioner of Police to provide information under this clause
+
+**Ministry** means the Ministry of Justice
+
+**sex offence** means an offence under any of [sections 127 to 144C](../1961/43-crimes-act-1961.md#DLM329049) of the Crimes Act 1961
+
+**victim** means the person against whom an offence is committed by another person.
+
+(7) If information is supplied to the Commissioner under this clause, the Commissioner may use the information in connection with the exercise or performance of any of the Commissioner’s duties, powers, or functions under [Part 5A](../1991/142-child-support-act-1991.md#DLM254712), subpart 4 of the Child Support Act 1991.
+
+(8) This clause applies despite any other provision of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 44: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185703"></a>
+
+#### 45 Social Development: social security agreements
+
+(1) The purpose of this clause is to facilitate the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) for the purpose of giving assistance to the Government of a country with which New Zealand has a social security agreement.
+
+(2) For the purpose of this clause, any authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may from time to time supply to the Commissioner any personal information supplied to that department by the Government of that country.
+
+(3) Where, in relation to any person, personal information is supplied in accordance with subclause (2) to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the person.
+
+(4) For the purpose of this clause, where the Commissioner has information relating to the person, the Commissioner may supply to an authorised officer—
+
+- (a) any of the following information held by the Commissioner if that information is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990:
+  - (i) the street address of the person; and
+  - (ii) the name and street address of the last known employer of the person; and
+  - (iii) where the result of a comparison carried out under subclause (3) indicates that the person is receiving, or has, during the previous tax year, received, any income from any source, the details of that income; and
+  - (iv) where the Commissioner knows the names and dates of birth of any dependent children of the person, those names and dates; and
+- (b) any other information held by the Commissioner that is of a type specified in the agreement made under [section 19C(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+
+(5) Where the Commissioner has supplied information under subclause (4) to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
+
+(6) The provisions of this clause apply despite any other provision of this Act.
+
+(7) In this clause, unless the context otherwise requires,—
+
+**authorised officer** means any officer, employee, or agent of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) who is authorised by the chief executive of that department to supply information or receive information from the Commissioner under this clause
+
+**personal information** means information that identifies an individual, which may include the individual’s tax file number
+
+**social security agreement** means an agreement or convention or alteration to an agreement or convention—
+
+- (a) in respect of which an Order in Council has been made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990; and
+- (b) that contains a mutual assistance provision of a kind referred to in [section 19A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of that Act.
+
+(8) Where information is supplied to the Commissioner under this clause, the Commissioner—
+
+- (a) may use that information for any of the following purposes:
+  - (i) the purposes set out in subclauses (3) and (4):
+  - (ii) making an assessment of the amount of tax due by any person:
+  - (iii) detecting tax fraud or tax evasion:
+- (b) may not supply that information to any other country without the prior notified consent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and subject to such conditions as that chief executive sets.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 45: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185712"></a>
+
+#### 46 Business, Innovation, and Employment: parental leave payments
+
+(1) [Section 18](#DLM350412) does not prevent the Commissioner communicating information to a person who is an officer, employee, or agent of the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) and who is authorised to receive the information by the chief executive of that department.
+
+(2) In this clause,—
+
+**applicant** means a person who has made an application for a parental leave payment or preterm baby payment under [section 71I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121584) of the Parental Leave and Employment Protection Act 1987
+
+**applicant information**, for an applicant, means—
+
+- (a) information that relates to the circumstances of the applicant that are relevant to the eligibility of the applicant for parental leave payments or preterm baby payments under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
+- (b) the applicant’s name and tax file number:
+- (c) the name and tax file number of the applicant’s employer
+
+**parental leave** has the meaning in [section 2](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120117) of the Parental Leave and Employment Protection Act 1987
+
+**responsible department** means the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103).
+
+(3) For the purpose of [section 71G(1)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121572) of the Parental Leave and Employment Protection Act 1987, if the Commissioner as a delegate under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of that Act receives an application for parental leave payments or preterm baby payments in relation to a child, the Commissioner may—
+
+- (a) compare applicant information and information held by the Commissioner:
+- (b) refuse the application for payment of parental leave or for preterm baby payments if a comparison under paragraph (a) indicates that the employee or his or her spouse has received a payment of parental tax credit in respect of the child.
+
+(4) The Commissioner may treat information obtained while acting as a delegate of the responsible department under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of that Act as information obtained for the purposes of administering the Inland Revenue Acts.
+
+(5) The Commissioner may refuse or recover a parental tax credit under [section MD 11](../2007/97-income-tax-act-2007.md#DLM1518543) of the Income Tax Act 2007 in respect of a child if a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 46: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185718"></a>
+
+## Part D Disclosures for purposes of international arrangements
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part D: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185715"></a>
+
+#### 47 Disclosures for purposes of international arrangements
+
+[Section 18](#DLM350412) does not prevent the Commissioner from disclosing sensitive revenue information to a person or entity specified in [clauses 48](#LMS185716) and [49](#LMS185717) about the matter described in the provision for the purposes of international arrangements, subject to any conditions set out in the provision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 47: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185716"></a>
+
+#### 48 Reciprocal laws or arrangements
+
+[Section 18](#DLM350412) does not prevent the Commissioner communicating any information to any authorised officer of the Government of any country or territory outside New Zealand where the application of a provision of any of the Inland Revenue Acts affecting the incidence of tax or duty is expressed to be conditional on the existence of a reciprocal law or concession in any such country or territory, or where under a provision in any of the Inland Revenue Acts a reciprocal arrangement has been made with the Government of any such country or territory affecting the incidence of tax or duty: provided that any such communication shall be limited to such information as is necessary to enable that Government to give effect to the reciprocal law or concession or to the reciprocal arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 48: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS185717"></a>
+
+#### 49 Arrangements for relief of double taxation
+
+[Section 18](#DLM350412) does not prevent the Commissioner disclosing such information as is required to be disclosed under a double tax agreement or tax recovery agreement to a person authorised to receive such information under the law of the territory in relation to which the double tax agreement or tax recovery agreement has been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 49: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 **Tax Administration Amendment Act (No 2) 1996**
 
@@ -23949,6 +25575,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [Part 2](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55457)
+
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): [Part 2](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506026)
@@ -23957,19 +25585,13 @@ Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): 
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 3](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175609)
 
-Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
-
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 25–40](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512373)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
-Taxation (Disclosure of Information to Approved Credit Reporting Agencies) Regulations 2017 (LI 2017/112): [regulation 3](../../../secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md#DLM7256711)
-
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 298–343](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832862)
-
-Intelligence and Security Act 2017 (2017 No 10): [section 334](../2017/10-intelligence-and-security-act-2017.md#DLM6921473)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
@@ -23982,8 +25604,6 @@ Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-a
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811), [Part 2](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516099)
 
 Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 4](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656301)
-
-New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
 Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
 
@@ -24001,19 +25621,13 @@ Cheque Duty Repeal Act 2014 (2014 No 29): [section 5(4)](../2014/29-cheque-duty-
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 133–139](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430)
 
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
-
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
-
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 107–118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166101)
 
 State Sector Amendment Act 2013 (2013 No 49): [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
 
 Student Loan Scheme Amendment Act 2013 (2013 No 10): [section 52](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029)
-
-[Tax Administration Amendment Act 2013](../2013/2-tax-administration-amendment-act-2013.md#DLM5020500) (2013 No 2)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -24025,8 +25639,6 @@ Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 2](../2012/38-taxation-b
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Part 2](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324213)
 
-Student Loan Scheme Amendment Act 2012 (2012 No 32): [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083)
-
 Search and Surveillance Act 2012 (2012 No 24): [section 302](../2012/24-search-and-surveillance-act-2012.md#DLM2137078)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -24035,13 +25647,9 @@ Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [Part 
 
 Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
-[Tax Administration Amendment Act 2011](../2011/49-tax-administration-amendment-act-2011.md#DLM3558805) (2011 No 49)
-
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): [section 12](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691731)
 
 Financial Markets Authority Act 2011 (2011 No 5): [sections 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793), [85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795)
-
-Public Records Amendment Act (No 2) 2010 (2010 No 133): [section 19](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431136)
 
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): [Part 3](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123560), [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614)
 
@@ -24059,17 +25667,11 @@ Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 6
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
-Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): [section 10](../2009/42-sentencing-offender-levy-amendment-act-2009.md#DLM2251002)
-
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 2](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401562)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
-Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473), [217](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474)
-
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 16](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944), [17](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945), [26](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964), [39](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987), [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988)
-
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [11](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033), [18](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046), [55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
 
@@ -24087,11 +25689,7 @@ Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 44](https://github
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [Part 2](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401581)
 
-Child Support Amendment Act 2006 (2006 No 42): [sections 51](../2006/42-child-support-amendment-act-2006.md#DLM381381), [52](../2006/42-child-support-amendment-act-2006.md#DLM381382)
-
 KiwiSaver Act 2006 (2006 No 40): [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482)
-
-[Tax Administration Amendment Act 2006](../2006/14-tax-administration-amendment-act-2006.md#DLM372709) (2006 No 14)
 
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): [Part 2](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370258)
 
@@ -24100,8 +25698,6 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-a
 Taxation (Urgent Measures) Act 2005 (2005 No 121): [sections 9–11](../2005/121-taxation-urgent-measures-act-2005.md#DLM363018)
 
 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): [Part 3](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356018)
-
-Public Records Act 2005 (2005 No 40): [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105)
 
 Charities Act 2005 (2005 No 39): [sections 70](../2005/39-charities-act-2005.md#DLM345510), [71](../2005/39-charities-act-2005.md#DLM345513)
 
@@ -24122,8 +25718,6 @@ Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118)
 
 Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): [Part 2](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86440)
-
-Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md)
 
 Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): [Part 2](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70816)
 
@@ -24148,10 +25742,6 @@ Accident Insurance Act 1998 (1998 No 114): section 416
 Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107): [Part 2](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433488)
 
 Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): [Part 1](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431920)
-
-Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)
-
-Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872)
 
 Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
 
@@ -24178,7 +25768,5 @@ Tax Administration Amendment Act (No 2) 1995 (1995 No 72)
 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [section 6(1)(b)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
 
 Tax Administration Amendment Act 1995 (1995 No 24)
-
-Statistics Amendment Act 1994 (1994 No 159): [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
