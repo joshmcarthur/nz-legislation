@@ -9,11 +9,19 @@ assent: "2017-12-20"
 
 # Families Package (Income Tax and Benefits) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/51/en/2017-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/51/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 March 2019
 
 **Assent:** 20 December 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department and Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,9 +41,9 @@ This Act is the Families Package (Income Tax and Benefits) Act 2017.
 
 (3) [Section 46](#DLM7512399) is treated as coming into force on 29 May 2017.
 
-(4) [Sections 48](#DLM7512402), [50](#DLM7512404), [52](#DLM7512406), [55](#DLM7512409), [56](#DLM7512418), and [58](#DLM7512421) come into force on 1 April 2018.
+(4) Sections [52](#DLM7512406), [55](#DLM7512409), [56](#DLM7512418), and [58](#DLM7512421) come into force on 1 April 2018.
 
-(5) [Sections 49](#DLM7512403), [51](#DLM7512405), and [57](#DLM7512419) come into force on 1 April 2019.
+(5) *\[Repealed\]*
 
 (6) [Subpart 1](#DLM7512423) of Part 2 (winter energy payment) comes into force on 1 July 2018.
 
@@ -44,6 +52,13 @@ This Act is the Families Package (Income Tax and Benefits) Act 2017.
 (8) [Subpart 3](#DLM7512454) of Part 2 (accommodation supplement areas (fixing as on 26 June 2017)) comes into force on the day after the date on which this Act receives the Royal assent.
 
 (9) [Subpart 4](#DLM7512462) of Part 2 (accommodation supplement areas (regulations)) comes into force immediately after the commencement (immediately after the start of 1 April 2018) of [clause 5(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(4): amended (with effect on 20 December 2017), on 18 March 2019, by [section 357(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55695) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 2(5): repealed (with effect on 20 December 2017), on 18 March 2019, by [section 357(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55695) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7512319"></a>
 
@@ -186,7 +201,7 @@ In [section MC 11(1)](../2007/97-income-tax-act-2007.md#DLM1518498), in the word
 
 #### 17 Section MD 11 amended (Entitlement to parental tax credit)
 
-After [section MD 11(1)(a)](../2007/97-income-tax-act-2007.md#DLM1518498), insert:
+After [section MD 11(1)(a)](../2007/97-income-tax-act-2007.md#DLM1518543), insert:
 
 > - (ab) the dependent child is born before 1 July 2018, and, if the expected due date for the dependent child is on or after 1 July 2018, the person has elected in writing to apply this section; and
 
@@ -721,61 +736,49 @@ re section 2(4): only sections 48, 50, 52, 55, 56
 
 #### 48 Section MD 3 amended (Calculation of family tax credit)
 
-(1) Replace [section MD 3(4)](../2007/97-income-tax-act-2007.md#DLM1518515), other than the heading, with:
+<details><summary>Amendment history</summary>
 
-> (4) **Prescribed amount** is the sum of the following amounts:
->
-> - (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
->   - (i) $5,614, if the child is younger than 16:
->   - (ii) $5,734, if the child is 16 or older:
->   - (iii) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
-> - (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
->   - (i) $4,397, if the child is younger than 13:
->   - (ii) $4,514, if the child is 13, 14, or 15:
->   - (iii) $4,745, if the child is 16 or older:
->   - (iv) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
->   - (v) a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
+- Section 48: repealed (with effect on 20 December 2017), on 18 March 2019, by [section 358](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55696) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-(2) This section applies for the 2018–19 and later tax years.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7512403"></a>
 
 #### 49 Section MD 3 amended (Calculation of family tax credit)
 
-(1) Replace [section MD 3(4)(a) and (b)](../2007/97-income-tax-act-2007.md#DLM1518515) with:
+<details><summary>Amendment history</summary>
 
-> - (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, $5,878; and
-> - (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, $4,745.
+- Section 49: repealed (with effect on 20 December 2017), on 18 March 2019, by [section 358](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55696) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-(2) In [section MD 3(6)](../2007/97-income-tax-act-2007.md#DLM1518515), replace “subsection (4)(a)(i) and (ii), and (b)(i) to (iii)” with “subsection (4)(a) and (b)”.
+</details>
 
-(3) This section applies for the 2019–20 and later tax years.
-
-2019-04-01
-
-[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
-
-re section 2(5): only sections 49, 51 and 57
+*\[Repealed\]*
 
 <a id="DLM7512404"></a>
 
 #### 50 Section MD 13 amended (Calculation of family credit abatement)
 
-(1) In [section MD 13(3)(a)(i)](../2007/97-income-tax-act-2007.md#DLM1518553), replace “\$36,350, 22.5 cents” with “\$41,116, 24.38 cents”.
+<details><summary>Amendment history</summary>
 
-(2) In [section MD 13(3)(a)(ii)](../2007/97-income-tax-act-2007.md#DLM1518553), replace “\$36,350, 22.5 cents” with “\$41,116, 24.38 cents”.
+- Section 50: repealed (with effect on 20 December 2017), on 18 March 2019, by [section 358](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55696) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-(3) This section applies for the 2018–19 and later tax years.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7512405"></a>
 
 #### 51 Section MD 13 amended (Calculation of family credit abatement)
 
-(1) In [section MD 13(3)(a)(i)](../2007/97-income-tax-act-2007.md#DLM1518553), replace “\$41,116, 24.38 cents” with “\$42,700, 25 cents”.
+<details><summary>Amendment history</summary>
 
-(2) In [section MD 13(3)(a)(ii)](../2007/97-income-tax-act-2007.md#DLM1518553), replace “\$41,116, 24.38 cents” with “\$42,700, 25 cents”.
+- Section 51: repealed (with effect on 20 December 2017), on 18 March 2019, by [section 358](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55696) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-(3) This section applies for the 2019–20 and later tax years.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7512406"></a>
 
@@ -969,13 +972,13 @@ Before [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593), insert:
 
 #### 57 Section MF 7 amended (Orders in Council)
 
-(1) In [section MF 7(1)(a)](../2007/97-income-tax-act-2007.md#DLM1518597), in the words before the subparagraphs, replace “section MD 3(4)(a)(i) and (b)(i) and (ii)” with “section MD 3(4)(a) and (b)”.
+<details><summary>Amendment history</summary>
 
-(2) Repeal [section MF 7(1)(ab)](../2007/97-income-tax-act-2007.md#DLM1518597).
+- Section 57: repealed (with effect on 20 December 2017), on 18 March 2019, by [section 358](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55696) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
-(3) Repeal [section MF 7(2C)](../2007/97-income-tax-act-2007.md#DLM1518597).
+</details>
 
-(4) This section applies for the 2019–20 and later tax years.
+*\[Repealed\]*
 
 ### Amendments to Taxation (Annual Rates and Budget Measures) Act 2011
 
@@ -1375,7 +1378,7 @@ In Schedule 18, Part 1, [clause 1](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM7512491"></a>
 
-#### [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) (2011 No 4)
+#### Legal Services Act 2011 (2011 No 4)
 
 In Schedule 1, after [clause 2(1)(c)(v)](../2011/4-legal-services-act-2011.md#DLM3143027), insert:
 
@@ -1391,16 +1394,26 @@ In Schedule 1, after [clause 2(1)(c)](../2011/4-legal-services-act-2011.md#DLM31
 
 <a id="DLM7512492"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definition of **benefit**, after paragraph (b)(iii), insert:
 
 > - (iiia) a winter energy payment payable under Part 1KA of that Act; or
 
-**Legislative history**
+**Reprints notes**
 
-2017-12-14 Introduction (Bill 4–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2017-12-20 Royal assent
+This is a reprint of the Families Package (Income Tax and Benefits) Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Inland Revenue Department and Ministry of Social Development.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 357](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55695), [358](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55696)
