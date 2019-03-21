@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 21 March 2019
 
 **Assent:** 29 May 2001
 
@@ -37,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Local Electoral Act 2001 (except section 135) brought into force, on 1 July 2001, by the [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
+- Section 2: Local Electoral Act 2001 (except section 135) brought into force, on 1 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) of the Local Electoral Act Commencement Order 2001 (SR 2001/144).
 - Section 2: section 135 brought into force, on 25 December 2002, by [section 42(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
@@ -77,6 +77,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 (1) The principles that this Act is designed to implement are the following:
 
+- (aa) representative and substantial electoral participation in local elections and polls:
 - (a) fair and effective representation for individuals and communities:
 - (b) all qualified persons have a reasonable and equal opportunity to—
   - (i) cast an informed vote:
@@ -92,6 +93,12 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 (2) Local authorities, electoral officers, and other electoral officials must, in making decisions under this Act or any other enactment, take into account those principles specified in subsection (1) that are applicable (if any), so far as is practicable in the circumstances.
 
 (3) This section does not override any other provision in this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(aa): inserted, on 21 March 2019, by [section 9](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49042) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
 
 <a id="DLM93309"></a>
 
@@ -4511,7 +4518,7 @@ A candidate who files a return under [section 112A](#DLM5324009) that is false i
 
 #### 115 When members come into office
 
-(1) Candidates at a triennial general election who are declared to be elected come into office on the day after the day on which the official result of the election is declared by public notice under [section 86](#DLM94704).
+(1) A candidate who is declared to be elected comes into office on the day after the day on which the official result of the election is declared by public notice under [section 86](#DLM94704).
 
 (2) *\[Repealed\]*
 
@@ -4519,7 +4526,7 @@ A candidate who files a return under [section 112A](#DLM5324009) that is false i
 
 <details><summary>Amendment history</summary>
 
-- Section 115(1): replaced, on 29 June 2013, by [section 38](../2013/40-local-electoral-amendment-act-2013.md#DLM4803592) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 115(1): replaced, on 21 March 2019, by [section 10](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49044) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 115(2): repealed, on 29 June 2013, by [section 38](../2013/40-local-electoral-amendment-act-2013.md#DLM4803592) of the Local Electoral Amendment Act 2013 (2013 No 40).
 
 </details>
@@ -5803,15 +5810,21 @@ Place:
 
 see section 2
 
+<a id="LMS161616"></a>
+
 #### 1 Title
 
 (1) This Act is the [Local Electoral Amendment Act 2002](../2002/85-local-electoral-amendment-act-2002.md#DLM179983).
 
 (2) In this Act, the Local Electoral Act 2001 is called “the principal Act”.
 
+<a id="LMS161617"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<a id="LMS161619"></a>
 
 #### 50 Declaration of Single Transferable Voting to be electoral system
 
@@ -5827,6 +5840,8 @@ This Act comes into force on the day after the date on which this Act receives t
 - (a) Meek's method of counting votes; or
 - (b) on and after the commencement of this section, the New Zealand method of counting single transferable votes.
 
+<a id="LMS161620"></a>
+
 #### 54 Transitional provision relating to polls on electoral systems
 
 (1) Any valid demand under section 29(1) of the principal Act (as it read before the commencement of this section) in respect of which no poll has been held before the commencement of this section must be treated, on and after the commencement of this section, as if it had been made under section 29(1) of the principal Act (as amended by section 11 of this Act).
@@ -5836,6 +5851,8 @@ This Act comes into force on the day after the date on which this Act receives t
 (3) Any resolution made under section 31(1) of the principal Act (as it read before the commencement of this section) in respect of which no poll has been held before the commencement of this section must be treated, on and after the commencement of this section, as if it had been made under section 31(1) of the principal Act (as substituted by section 13 of this Act).
 
 (4) On and after the commencement of this section, any poll held under section 33 of the principal Act (as it read before the commencement of this section) takes effect as if it had been held under section 33 of the principal Act (as amended by section 15 of this Act).
+
+<a id="LMS161621"></a>
 
 #### 55 Certain determinations to remain in effect
 
@@ -5847,25 +5864,37 @@ A determination that, immediately before the commencement of this section, was i
 
 see section 2
 
+<a id="LMS161622"></a>
+
 #### 1 Title
 
 This Act is the [Local Electoral Amendment Act 2013](../2013/40-local-electoral-amendment-act-2013.md#DLM4803501).
+
+<a id="LMS161623"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS161630"></a>
+
 ## Part 1 Amendments to principal Act
+
+<a id="LMS161625"></a>
 
 #### 3 Principal Act
 
 This Part amends the Local Electoral Act 2001 (the **principal Act**).
+
+<a id="LMS161626"></a>
 
 #### 44 Transitional provision for representation review processes
 
 (1) This section applies if a resolution under section 19H, 19I, 19J, or 19N of the principal Act, or a determination under section 19R of the principal Act, would affect the 2013 triennial general election of members of a territorial authority, regional council, or community board.
 
 (2) The principal Act applies in relation to the resolution or determination as if section 19V had not been amended by this Part.
+
+<a id="LMS161629"></a>
 
 #### 45 Transitional provision for donations received before commencement of Act
 
@@ -5900,6 +5929,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 2](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49045)
 
 Electoral Amendment Act 2017 (2017 No 9): [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
