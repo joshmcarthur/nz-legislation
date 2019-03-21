@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 March 2019
 
 **Assent:** 2 May 1996
 
@@ -43,14 +43,7 @@ An Act—
 
 In this Act, unless the context otherwise requires,—
 
-**disability assist dog** means a dog certified by one of the following organisations as being a dog trained to assist (or as being a dog in training to assist) a person with a disability:
-
-- (a) Hearing Dogs for Deaf People New Zealand:
-- (b) Mobility Assistance Dogs Trust:
-- (c) New Zealand Epilepsy Assist Dogs Trust:
-- (d) Royal New Zealand Foundation of the Blind:
-- (e) Top Dog Companion Trust:
-- (f) an organisation specified in an Order in Council made under [section 78D](#DLM375482)
+**disability assist dog** means a dog certified by one of the organisations listed in [Schedule 5](#LMS175895) as being a dog that has been trained (or is being trained) to assist a person with a disability
 
 **district** means the district of a territorial authority
 
@@ -145,7 +138,7 @@ but does not include any person who has seized or taken custody of the dog under
 <details><summary>Amendment history</summary>
 
 - Section 2 **companion dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 2 **disability assist dog**: inserted, on 28 June 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 **disability assist dog**: replaced, on 21 March 2019, by [section 4](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49034) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2 **district**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **guide dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **hearing ear dog**: repealed, on 28 June 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
@@ -400,18 +393,18 @@ All money received and retained by a territorial authority under this Act shall 
 - (f) the number of dog related complaints received by the territorial authority in the previous year and the nature of those complaints:
 - (g) the number of prosecutions taken by the territorial authority under this Act.
 
-(3) The territorial authority must give public notice of the report—
+(3) The territorial authority must—
 
-- (a) by means of a notice published in—
-  - (i) 1 or more daily newspapers circulating in the territorial authority district; or
-  - (ii) 1 or more other newspapers that have at least an equivalent circulation in that district to the daily newspapers circulating in that district; and
-- (b) by any means that the territorial authority thinks desirable in the circumstances.
+- (a) give public notice, as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002, of the report; and
+- (b) make the report publicly available, as described in [section 5(3)](../2002/84-local-government-act-2002.md#DLM170881) of that Act.
 
-(4) The territorial authority must also, within 1 month after adopting the report, send a copy of it to the Secretary for Local Government.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 10A: inserted, on 1 December 2003, by [section 6](../2003/119-dog-control-amendment-act-2003.md#DLM229337) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 10A(3): replaced, on 21 March 2019, by [section 5](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49035) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 10A(4): repealed, on 21 March 2019, by [section 5](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49035) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -1121,7 +1114,7 @@ No territorial authority shall give its consent under [section 32(1)(f)](#DLM374
 
 <details><summary>Amendment history</summary>
 
-- Section 33(b): amended, on 1 December 2003, by [section 20](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 33(b): amended, on 1 December 2003, by [section 20](../2003/119-dog-control-amendment-act-2003.md#DLM229366) of the Dog Control Amendment Act 2003 (2003 No 119).
 
 </details>
 
@@ -2864,15 +2857,18 @@ Notwithstanding anything in [section 73](../1989/44-public-finance-act-1989.md#D
 
 <a id="DLM375482"></a>
 
-#### 78D Regulations authorising organisation to certify dogs as disability assist dogs
+#### 78D Regulations amending Schedule 5
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify an organisation as an organisation that may certify dogs as disability assist dogs.
+(1) The Governor-General may, by Order in Council, amend [Schedule 5](#LMS175895) by—
 
-(2) The Minister must not make a recommendation under subsection (1) unless he or she has consulted the Minister for Disability Issues.
+- (a) adding or removing the name of an organisation that is authorised to certify a dog as being a dog that has been trained (or is being trained) to assist a person with a disability; or
+- (b) amending an item in that schedule referring to an organisation.
+
+(2) Regulations under this section may be made only on the recommendation of the Minister after the Minister has consulted the Minister for Disability Issues.
 
 <details><summary>Amendment history</summary>
 
-- Section 78D: inserted, on 28 June 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 78D: replaced, on 21 March 2019, by [section 6](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49037) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -3070,17 +3066,43 @@ American Pit Bull Terrier
 
 </details>
 
+<a id="LMS175895"></a>
+
+## Schedule 5 Organisations authorised to certify dogs as disability assist dogs
+
+[ss 2](#DLM374415), [78D](#DLM375482)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 21 March 2019, by [section 7](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49038) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
+
+Hearing Dogs for Deaf People New Zealand
+
+Mobility Assistance Dogs Trust
+
+New Zealand Epilepsy Assist Dogs Trust
+
+Royal New Zealand Foundation of the Blind Incorporated
+
+Top Dog Companion Trust
+
 **Dog Control Amendment Act 2003**
 
 2003-11-17
 
 see section 2
 
+<a id="LMS119864"></a>
+
 #### 1 Title
 
 (1) This Act is the [Dog Control Amendment Act 2003](../2003/119-dog-control-amendment-act-2003.md#DLM229322).
 
 (2) In this Act, the Dog Control Act 1996 is called “the principal Act”.
+
+<a id="LMS119865"></a>
 
 #### 2 Commencement
 
@@ -3098,7 +3120,11 @@ see section 2
 
 </details>
 
+<a id="LMS119867"></a>
+
 ## Part 5 Other related amendments
+
+<a id="LMS119866"></a>
 
 #### 47 Transitional provision
 
@@ -3110,13 +3136,19 @@ A territorial authority must, before 1 September 2004, review its policy on dogs
 
 see section 2
 
+<a id="LMS119868"></a>
+
 #### 1 Title
 
 This Act is the [Dog Control Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md).
 
+<a id="LMS119869"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS119870"></a>
 
 #### 5 Duty of territorial authorities to adopt policy on dogs
 
@@ -3144,6 +3176,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 1](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49039)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
