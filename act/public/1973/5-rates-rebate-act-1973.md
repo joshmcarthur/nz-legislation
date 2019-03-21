@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 21 March 2019
 
 **Assent:** 13 June 1973
 
@@ -57,12 +57,19 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - (c) includes, in the case of a ratepayer who carries on any business as a self-employed person, the amount that would be the ratepayer's net income in the preceding tax year (within the meaning of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)) if the only income for that year of the ratepayer was derived in carrying on that business; but
 - (d) does not include—
   - (i) any capital money received from any source:
-  - (ii) any war widows' pensions or war disablement pension:
+  - (ii) any payment made under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) other than—
+    - (A) weekly income compensation; or
+    - (B) weekly compensation (whether for a veteran or the veteran’s family); or
+    - (C) veteran’s pension; or
+    - (D) retirement lump sum; or
+    - (E) children’s pension; or
+    - (F) dependant’s pension:
   - (iii) any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) determines is analogous to a payment described in subparagraph (ii):
   - (iv) any money received as a grant to meet funeral expenses:
   - (v) any money paid in respect of any military decoration and received by the recipient of such decoration:
   - (vi) any family tax credit payable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
-  - (vii) any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or a veteran's pension under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or a veteran's pension under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
+  - (vii) any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or a veteran's pension under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or a veteran's pension under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), being salary or wages earned in respect of a period before the date of commencement of that benefit or pension:
+  - (viii) any winter energy payment received under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -126,6 +133,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **income** paragraph (c): replaced, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 2(1) **income** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **income** paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **income** paragraph (d)(ii): replaced, on 21 March 2019, by [section 34(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49095) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **income** paragraph (d)(iii): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **income** paragraph (d)(iii): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) **income** paragraph (d)(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -136,6 +144,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 2(1) **income** paragraph (d)(vii): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) **income** paragraph (d)(viii): inserted, on 21 March 2019, by [section 34(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49095) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **operator**: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 4(2)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM6836009) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 2(1) **partner**: inserted, on 1 July 2006, by [section 5(4)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -302,7 +311,7 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 (1) This section applies to a resident of a retirement village—
 
-- (a) who has a residential unit in the retirement village that is not separately rated; and
+- (a) who has a residential unit in the retirement village but is not a ratepayer in respect of that unit; and
 - (b) who contributes to the outgoings of the retirement village.
 
 (2) A resident may apply for a refund of the amount of the rates contribution that the resident would be entitled to receive as a rebate under section 3 if—
@@ -343,6 +352,7 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 5](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515106) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
+- Section 7A(1)(a): replaced, on 21 March 2019, by [section 35](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49096) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -529,6 +539,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 7](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49097)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
