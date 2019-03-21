@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 21 March 2019
 
 **Assent:** 8 November 1974
 
@@ -179,9 +179,9 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 
 **public work** means any public work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)
 
-**rate records** means rate records under the Local Government (Rating) Act 2002
+**rate records** means rate records under the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393)
 
-**rateable value**, in relation to any property, means its rateable value within the meaning of the Local Government (Rating) Act 2002
+**rateable value**, in relation to any property, means its rateable value within the meaning of the [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393)
 
 **ratepayer**, in relation to any property, means a person whose name appears for the time being in the “Occupiers” column of the rate record for that property
 
@@ -11055,7 +11055,7 @@ the council may construct the crossing and recover the cost from him.
 
 (8) A declaration (including a modified declaration) may be revoked or varied by a subsequent declaration using the procedure in subsection (1), and that subsection applies with all necessary modifications.
 
-(9) For the purposes of subsection (1), the public notice required by [section 83(1)(e)](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002 must explain the right of appeal under subsection (3).
+(9) When the special consultative procedure is used for the purposes of subsection (1), the council must, in addition to the matters referred to in [section 83(1)(b)(i) to (iii)](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002, ensure that an explanation of the right of appeal under subsection (3) is publicly available.
 
 (10) In this section,—
 
@@ -11068,6 +11068,7 @@ the council may construct the crossing and recover the cost from him.
 <details><summary>Amendment history</summary>
 
 - Section 336: replaced, on 7 July 2004, by [section 9](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303988) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 336(9): replaced, on 21 March 2019, by [section 12](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49048) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -23608,6 +23609,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 3](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49049)
+
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
@@ -23698,7 +23701,7 @@ Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-ab
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
-Local Government Amendment Act 1998 (1998 No 89)
+[Local Government Amendment Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/89-local-government-amendment-act-1998.md) (1998 No 89)
 
 Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
 
@@ -23730,7 +23733,7 @@ Local Government Amendment Act (No 2) 1992 (1992 No 71)
 
 Energy Companies Act 1992 (1992 No 56): [section 89(1), (2)](../1992/56-energy-companies-act-1992.md#DLM268381)
 
-Local Government Amendment Act 1992 (1992 No 42)
+[Local Government Amendment Act 1992](../1992/42-local-government-amendment-act-1992.md#DLM261626) (1992 No 42)
 
 Building Act 1991 (1991 No 150): section 92(1)
 
