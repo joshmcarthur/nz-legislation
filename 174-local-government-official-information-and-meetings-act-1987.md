@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 March 2019
 
 **Assent:** 17 July 1987
 
@@ -56,6 +56,8 @@ An Act to make official information held by local authorities more freely availa
   - (ii) any legislative instrument within the meaning of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) made by Order in Council; and
 - (b) in relation to [section 54](#DLM123610), includes any bylaw, standing order, or rule of procedure of any local authority
 
+**Internet site**, in relation to a particular local authority, means an Internet site that is maintained by, or on behalf of, the local authority and to which the public has free access
+
 **local authority**—
 
 - (a) for the purposes of [Parts 1 to 6](#DLM122284), means those local authorities and public bodies named or specified in [Schedule 1](#DLM123616); and
@@ -92,7 +94,12 @@ and, in both cases, includes—
 
 **presiding member** means the Chairman or presiding member of a local authority; and includes the Mayor of a borough; and also includes any person acting as the Chairman or presiding member of a local authority or of any committee or subcommittee of a local authority
 
-**publicly notified** means notified in some newspaper circulating in the district, or, where there is no such newspaper in general circulation, means notified on printed placards affixed to public places in the district
+**publicly notified** means made known by means of a notice that—
+
+- (a) is made publicly available, until any opportunity for review or appeal in relation to the matter notified has lapsed, on the local authority’s Internet site; and
+- (b) is published in at least—
+  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
+  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district
 
 **statutory officer** means a person—
 
@@ -103,7 +110,8 @@ and, in both cases, includes—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
-- (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
+- (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
+- (c) a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
 
 (2) *\[Repealed\]*
 
@@ -118,9 +126,13 @@ and, in both cases, includes—
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **enactment** paragraph (a)(ii): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 2(1) **Internet site**: inserted, on 21 March 2019, by [section 29(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **official information** paragraph (b): amended, on 1 July 1993, by [section 2(1)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): added, on 1 July 1993, by [section 2(2)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 2(1) **publicly notified**: replaced, on 21 March 2019, by [section 29(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(1) **working day** paragraph (b): replaced, on 21 March 2019, by [section 29(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 2(1) **working day** paragraph (c): inserted, on 21 March 2019, by [section 29(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(2): repealed, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 2(4): substituted, on 1 July 1993, by [section 2(3)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(5): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1180,9 +1192,12 @@ The only provisions of this Part that apply to the following local authorities a
 
 (2) Where any meeting of a local authority is to be held on or after the 21st day of any month, the local authority may, instead of causing that meeting to be publicly notified in accordance with subsection (1), cause that meeting to be publicly notified not more than 10 nor less than 5 working days before the day on which the meeting is to be held.
 
-(3) Where any extraordinary meeting of a local authority is called and notice of that meeting cannot be given in the manner required or permitted by this section, the local authority shall cause that meeting and the general nature of business to be transacted at that meeting to be publicly notified or otherwise advertised as soon as practicable before the meeting is to be held.
+(3) If an extraordinary or emergency meeting of a local authority is called and cannot be publicly notified in the manner required or permitted by subsections (1) and (2), the local authority must cause that meeting and the general nature of business to be transacted at that meeting—
 
-(4) Where any extraordinary meeting of a local authority is called and notice of that meeting cannot be given in the manner required or permitted by subsection (3), the local authority or person calling the meeting must cause to be given such public notice of the meeting and the business to be transacted at the meeting as is reasonable in the circumstances.
+- (a) to be publicly notified as soon as practicable before the meeting is to be held; or
+- (b) if it is not practicable to publish a notice in newspapers before the meeting, to be notified as soon as practicable on the local authority’s Internet site and in any other manner that is reasonable in the circumstances.
+
+(4) *\[Repealed\]*
 
 (5) No meeting of any local authority shall be invalid merely because that meeting was not publicly notified in accordance with this section.
 
@@ -1204,8 +1219,8 @@ The only provisions of this Part that apply to the following local authorities a
 <details><summary>Amendment history</summary>
 
 - Section 46: substituted, on 1 October 1991, by section 4(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
-- Section 46(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 46(4): substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 46(3): replaced, on 21 March 2019, by [section 30](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49086) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 46(4): repealed, on 21 March 2019, by [section 30](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49086) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 46(8)(a): substituted, on 13 March 1996, by [section 11](../1996/4-national-parks-amendment-act-1996.md#DLM373634) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 46(8)(b): repealed, on 1 April 2000, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Section 46(8)(d): added, on 1 January 2000, by [section 196(1)](../1999/142-animal-welfare-act-1999.md#DLM51967) of the Animal Welfare Act 1999 (1999 No 142).
@@ -1951,6 +1966,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 5](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49087)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
