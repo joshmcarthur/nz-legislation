@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 21 March 2019
 
 **Assent:** 30 March 2002
 
@@ -553,7 +553,7 @@ Two or more rating units must be treated as 1 unit for setting a rate if those u
 - (a) the information in relation to the rate that would otherwise have been required to be included in the local authority’s funding impact statement; and
 - (b) a statement of the nature of the unforeseen and urgent need for revenue and the reasons why that need cannot reasonably be met by any other means, having regard to the manner in which the local authority has, in its long-term plan, allocated the costs of the activities or groups of activities to which the need for revenue relates.
 
-(5) The local authority must, within 20 working days after making a resolution, send a copy of it to the Secretary of Local Government.
+(5) A local authority must, within 20 working days after making a resolution, make the resolution publicly available on an Internet site maintained by it or on its behalf to which the public has free access.
 
 1988 No 97 ss 109–111
 
@@ -566,6 +566,7 @@ Two or more rating units must be treated as 1 unit for setting a rate if those u
 - Section 23(3)(a): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 23(4): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 23(4)(b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 23(5): replaced, on 21 March 2019, by [section 32](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49090) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -4756,6 +4757,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 6](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49091)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
