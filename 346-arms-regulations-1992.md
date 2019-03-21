@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2019-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 January 2019
+**Version as at:** 21 March 2019
 
 Catherine A Tizard, Governor-General
 
@@ -66,11 +66,14 @@ In these regulations, unless the context otherwise requires,—
 
 **Internet site** means an Internet site maintained by, or on behalf of, the Commissioner.
 
+**reclassified MSSA** means a firearm that is a military style semi-automatic firearm as a consequence of the [Arms (Military Style Semi-automatic Firearms) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/55-arms-military-style-semi-automatic-firearms-order-2019.md)
+
 <details><summary>Amendment history</summary>
 
 - Regulation 2: substituted, on 15 June 1998, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/155-arms-amendment-regulations-1998.md) of the Arms Amendment Regulations 1998 (SR 1998/155).
 - Regulation 2 **commissioned officer of Police**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 2 **Internet site**: inserted, on 17 January 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
+- Regulation 2 **reclassified MSSA**: inserted, at 3 pm on 21 March 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/56-arms-amendment-regulations-2019.md) of the Arms Amendment Regulations 2019 (LI 2019/56).
 
 </details>
 
@@ -215,6 +218,8 @@ Despite a provision in these regulations for an application to be made electroni
 - (d) except in the case of a restricted airgun delivered to a person who is of or over the age of 18 years, the number of the firearms licence of the person to whom the item is delivered; and
 - (e) in the case of a pistol, military style semi-automatic firearm, or restricted weapon delivered to a person who requires a permit to procure it, the date and place of issue of the permit.
 
+(4A) On or before 8 April 2019, every licensed dealer must record, in respect of any reclassified MSSA for which the dealer keeps other particulars under any of subclauses (2) to (4), that the item is classified as a military style semi-automatic firearm.
+
 (5) Every licensed dealer must record, in respect of every airgun delivered to a person who is between 16 and 18 years of age,—
 
 - (a) the person's name and address; and
@@ -239,6 +244,7 @@ Despite a provision in these regulations for an application to be made electroni
 
 - Regulation 7: replaced, on 11 December 2013, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/117-arms-military-style-semi-automatic-firearms-and-import-controls-amendment-act.md) of the Arms (Military Style Semi-automatic Firearms and Import Controls) Amendment Act 2012 (2012 No 117).
 - Regulation 7(4)(e): amended, on 11 December 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/465-arms-records-of-licensed-dealers-amendment-regulations-2013.md) of the Arms (Records of Licensed Dealers) Amendment Regulations 2013 (SR 2013/465).
+- Regulation 7(4A): inserted, at 3 pm on 21 March 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/56-arms-amendment-regulations-2019.md) of the Arms Amendment Regulations 2019 (LI 2019/56).
 - Regulation 7(7): amended, on 17 January 2019, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 7(7A): inserted, on 17 January 2019, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
 - Regulation 7(9): replaced, on 17 January 2019, by [regulation 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) of the Arms (Electronic Transactions) Amendment Regulations 2018 (LI 2018/271).
@@ -807,6 +813,29 @@ The Commissioner may direct that only certain members of the Police may issue pe
 
 </details>
 
+### Amnesty scheme for reclassified MSSAs
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, at 3 pm on 21 March 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/56-arms-amendment-regulations-2019.md) of the Arms Amendment Regulations 2019 (LI 2019/56).
+
+</details>
+
+<a id="LMS176286"></a>
+
+#### 28D Exclusion from section 50(1) of Act for reclassified MSSAs delivered to Police or sold or otherwise disposed of in accordance with Act
+
+Nothing in [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act applies to a reclassified MSSA that is—
+
+- (a) delivered to a member of the Police; or
+- (b) sold or otherwise disposed of in accordance with the provisions of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 28D: inserted, at 3 pm on 21 March 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/56-arms-amendment-regulations-2019.md) of the Arms Amendment Regulations 2019 (LI 2019/56).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM169138"></a>
@@ -1020,7 +1049,7 @@ The Arms Regulations 1984 (SR 1984/121) and the Arms Regulations 1984, Amendment
 
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 December 1992.
 
@@ -1039,6 +1068,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Arms Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/56-arms-amendment-regulations-2019.md) (LI 2019/56)
 
 [Arms (Electronic Transactions) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/271-arms-electronic-transactions-amendment-regulations-2018.md) (LI 2018/271)
 
