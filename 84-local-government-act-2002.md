@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 21 March 2019
 
 **Assent:** 24 December 2002
 
@@ -140,6 +140,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **group of activities** means 1 or more related activities provided by, or on behalf of, a local authority or council-controlled organisation
 
+**Internet site**, in relation to a local authority or other person or entity, means an Internet site that is maintained by, or on behalf of, the local authority, person, or entity and to which the public has free access
+
 **land value** has the meaning set out in [section 2](../1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
 
 **local authority** means a regional council or territorial authority
@@ -194,12 +196,12 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **operating expenses** and **operating revenues** have the same meaning as under generally accepted accounting practice
 
-**public notice**, in relation to a notice given by a local authority,—
+**public notice**, in relation to a notice given by a local authority, means one that—
 
-- (a) means a notice published in—
-  - (i) 1 or more daily newspapers circulating in the region or district of the local authority; or
-  - (ii) 1 or more other newspapers that have at least an equivalent circulation in that region or district to the daily newspapers circulating in that region or district; and
-- (b) includes any other public notice that the local authority thinks desirable in the circumstances
+- (a) is made publicly available, until any opportunity for review or appeal in relation to the matter notified has lapsed, on the local authority’s Internet site; and
+- (b) is published in at least—
+  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
+  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district
 
 **publicly available**, in relation to a document or other information, has the meaning set out in subsection (3)
 
@@ -273,11 +275,10 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **working day** means a day of the week other than—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
-- (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
-- (b) a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
-- (c) if 1 January falls on a Friday, the following Monday; and
-- (d) if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday.
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
+- (d) a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
 
 (2) The meaning given to the term **community** by subsection (1) does not apply in relation to—
 
@@ -289,7 +290,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 (3) If a local authority or a council-controlled organisation is required under this Act to make a document or other information publicly available, it must take reasonable steps to—
 
-- (a) ensure that the document or other information or a copy of the document or other information is accessible to the general public in a manner appropriate to the purpose of the document or other information, including, where practicable, on an Internet site maintained by or on behalf of the local authority; and
+- (a) ensure that the document or other information or a copy of the document or other information is accessible to the general public in a manner appropriate to the purpose of the document or other information, including, where practicable, on the local authority’s Internet site; and
 - (b) publicise, in a manner appropriate to the purpose and significance of the document or other information, both the fact that the document or other information is available and the manner in which the document or other information may be accessed.
 
 <details><summary>Amendment history</summary>
@@ -310,6 +311,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **good-quality**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **governing body**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **Internet site**: inserted, on 21 March 2019, by [section 14(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 5(1) **land value**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **local board**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **local board agreement**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -323,6 +325,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **natural hazard**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **public notice**: replaced, on 21 March 2019, by [section 14(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 5(1) **publicly available**: amended, on 8 August 2014, by [section 4(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **rating unit**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **remuneration and employment policy**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
@@ -334,9 +337,10 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **statutory obligation**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **strategic asset** paragraph (a): amended, on 8 August 2014, by [section 4(6)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **waterworks**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5(1) **working day**: replaced, on 21 March 2019, by [section 14(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 5(2)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(3): replaced, on 8 August 2014, by [section 4(7)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(3)(a): amended, on 21 March 2019, by [section 14(4)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -1508,6 +1512,7 @@ A local authority must act in accordance with the following principles in relati
 - (b) providing advice to members of the local authority and to its community boards, if any; and
 - (c) ensuring that all responsibilities, duties, and powers delegated to him or her or to any person employed by the local authority, or imposed or conferred by an Act, regulation, or bylaw, are properly performed or exercised; and
 - (d) ensuring the effective and efficient management of the activities of the local authority; and
+- (da) facilitating and fostering representative and substantial elector participation in elections and polls held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
 - (e) maintaining systems to enable effective planning and accurate reporting of the financial and service performance of the local authority; and
 - (f) providing leadership for the staff of the local authority; and
 - (g) employing, on behalf of the local authority, the staff of the local authority (in accordance with any remuneration and employment policy); and
@@ -1531,6 +1536,7 @@ A local authority must act in accordance with the following principles in relati
 
 <details><summary>Amendment history</summary>
 
+- Section 42(2)(da): inserted, on 21 March 2019, by [section 15](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS119147) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 42(2)(g): amended, on 5 December 2012, by [section 22(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 42(2)(h): amended, on 5 December 2012, by [section 22(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499242) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 42(2A): inserted, on 8 August 2014, by [section 16](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706855) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -3016,13 +3022,7 @@ A summary of the information contained in a statement of proposal must—
 - (b) the significance of any matter; and
 - (c) the extent of the local authority's resources.
 
-(10) A local authority must, within 1 month after the adoption of its long-term plan,—
-
-- (a) make its long-term plan publicly available; and
-- (b) send copies of that plan to—
-  - (i) the Secretary; and
-  - (ii) the Auditor-General; and
-  - (iii) the Parliamentary Library.
+(10) A local authority must, within 1 month after the adoption of its long-term plan, make the plan publicly available.
 
 <details><summary>Amendment history</summary>
 
@@ -3038,8 +3038,7 @@ A summary of the information contained in a statement of proposal must—
 - Section 93(7): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 93(8): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 93(9): amended, on 7 July 2004, by [section 12](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303910) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
-- Section 93(10): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 93(10)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 93(10): replaced, on 21 March 2019, by [section 16](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49061) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -3094,7 +3093,7 @@ The purpose of the consultation document is to provide an effective basis for pu
   - (ii) the local authority's proposal, if any, for addressing the issue; and
   - (iii) the likely consequences of proceeding with the proposal on the local authority's rates, debt, and levels of service; and
 - (c) other matters of public interest relating to—
-  - (i) the proposed content of the local authority’s financial strategy (under [section 101A](#DLM3414327)) including, without limitation, the quantified limits on rates, rates increases, and borrowing in that strategy; and
+  - (i) the proposed content of the local authority’s financial strategy (under [section 101A](#DLM3414327)) including, without limitation, the quantified limits on rate increases and borrowing in that strategy; and
   - (ii) the proposed content of the local authority’s infrastructure strategy (under [section 101B](#DLM6236897)); and
 - (d) any significant changes that are proposed to the way the local authority funds its operating and capital expenditure requirements, including changes to the rating system described in [clause 15(3) and (4)](#DLM3419224) of Schedule 10; and
 - (e) using graphs or charts, the direction and scale of changes to the local authority’s rates and debt levels that will result from the proposed content of the long-term plan; and
@@ -3109,7 +3108,7 @@ The purpose of the consultation document is to provide an effective basis for pu
   - (ii) a full draft of any policy; or
   - (iii) a full draft of the local authority’s financial strategy or infrastructure strategy; or
   - (iv) any detailed information, whether described in [Part 1](#DLM3419209) of Schedule 10 or otherwise, that is not necessary or desirable for the purposes of subsections (1) and (2); and
-- (c) must state where members of the public may obtain information adopted by the local authority under [section 93G](#DLM6236844), which may include, for example, providing links or references to the relevant documents on an Internet site maintained by or on behalf of the local authority; and
+- (c) must state where members of the public may obtain information adopted by the local authority under [section 93G](#DLM6236844), which may include, for example, providing links or references to the relevant documents on the local authority’s Internet site; and
 - (d) may be given the title of the local authority’s choice, provided that the title or subtitle make reference to this being a consultation document for the proposed long-term plan for the relevant years.
 
 (4) The consultation document must contain a report from the Auditor-General on—
@@ -3122,6 +3121,8 @@ The purpose of the consultation document is to provide an effective basis for pu
 <details><summary>Amendment history</summary>
 
 - Section 93C: inserted, on 8 August 2014, by [section 31](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707206) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 93C(2)(c)(i): amended, on 21 March 2019, by [section 17(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49062) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 93C(3)(c): amended, on 21 March 2019, by [section 17(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49062) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -3260,13 +3261,7 @@ Before adopting a consultation document under [section 93A](#DLM6236838), the lo
 
 (6A) Except where subsection (5) requires otherwise, the local authority must comply with subsection (6)(b) and (c) by means of reference to, rather than duplication of, the long-term plan.
 
-(7) A local authority must, within 1 month after the adoption of its annual plan,—
-
-- (a) make its annual plan publicly available; and
-- (b) send copies of that plan to—
-  - (i) the Secretary; and
-  - (ii) the Auditor-General; and
-  - (iii) the Parliamentary Library.
+(7) A local authority must, within 1 month after the adoption of its annual plan, make the plan publicly available.
 
 1974 No 66 [s 223D(1), (3)–(5), (7)–(8)](../1974/66-local-government-act-1974.md#DLM419605)
 
@@ -3282,6 +3277,7 @@ Before adopting a consultation document under [section 93A](#DLM6236838), the lo
 - Section 95(6)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 95(6)(b): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 95(6A): inserted, on 8 August 2014, by [section 33(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707215) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 95(7): replaced, on 21 March 2019, by [section 18](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49063) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -3310,7 +3306,7 @@ Before adopting a consultation document under [section 93A](#DLM6236838), the lo
   - (i) a draft of the annual plan as proposed to be adopted; or
   - (ii) a full draft of any policy; or
   - (iii) any detailed information, whether described in [Part 2](#DLM3419227) of Schedule 10 or otherwise, that is not necessary or desirable for the purposes of subsections (1) and (2); and
-- (c) must state where members of the public may obtain the information held by the local authority that is relied on by the content of the consultation document, including by providing links or references to the relevant information on an Internet site maintained by or on behalf of the local authority; and
+- (c) must state where members of the public may obtain the information held by the local authority that is relied on by the content of the consultation document, including by providing links or references to the relevant information on the local authority’s Internet site; and
 - (d) may be given the title of the local authority’s choice, provided that the title or subtitle make reference to this being a consultation document for the proposed annual plan for the relevant year.
 
 (4) The local authority must adopt the information that is relied on by the content of the consultation document, as referred to in subsection (3)(c), before it adopts the consultation document.
@@ -3320,6 +3316,7 @@ Before adopting a consultation document under [section 93A](#DLM6236838), the lo
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 8 August 2014, by [section 34](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707216) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 95A(3)(c): amended, on 21 March 2019, by [section 19](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49064) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -3417,17 +3414,14 @@ If a local authority carries out consultation in relation to an amendment to a l
 
 (5) The summary must represent, fairly and consistently, the information regarding the major matters dealt with in the annual report.
 
-(6) A local authority must, within 1 month after the adoption of its annual report, send copies of that report and of the summary prepared under subsection (4)(b) to—
-
-- (a) the Secretary; and
-- (b) the Auditor-General; and
-- (c) the Parliamentary Library.
+(6) A local authority must, within 1 month after the adoption of its annual report, make the report and the summary prepared under subsection (4)(b) publicly available.
 
 1974 No 66 [s 223E(1), (2), (14), (15)(c)](../1974/66-local-government-act-1974.md#DLM419610)
 
 <details><summary>Amendment history</summary>
 
 - Section 98(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 98(6): replaced, on 21 March 2019, by [section 20](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49065) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -3544,7 +3538,7 @@ If a local authority carries out consultation in relation to an amendment to a l
   - (ii) the expected capital expenditure on network infrastructure, flood protection, and flood control works that is required to maintain existing levels of service currently provided by the local authority; and
   - (iii) other significant factors affecting the local authority's ability to maintain existing levels of service and to meet additional demands for services; and
 - (b) include a statement of the local authority's—
-  - (i) quantified limits on rates, rate increases, and borrowing; and
+  - (i) quantified limits on rate increases and borrowing; and
   - (ii) assessment of its ability to provide and maintain existing levels of service and to meet additional demands for services within those limits; and
 - (c) specify the local authority's policy on the giving of securities for its borrowing; and
 - (d) specify the local authority's objectives for holding and managing financial investments and equity securities and its quantified targets for returns on those investments and equity securities.
@@ -3554,6 +3548,7 @@ If a local authority carries out consultation in relation to an amendment to a l
 - Section 101A: inserted, on 27 November 2010, by [section 18](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922438) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 101A(2): replaced, on 8 August 2014, by [section 35(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707219) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 101A(3): amended, on 8 August 2014, by [section 35(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707219) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 101A(3)(b)(i): amended, on 21 March 2019, by [section 21](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49066) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -9158,7 +9153,7 @@ The purpose of rules made under [section 261B](#DLM3415420) is to provide standa
 (4) The Secretary must—
 
 - (a) make copies of the rules available for purchase at a reasonable price; and
-- (b) make copies of the rules available free of charge, at all reasonable times, on an Internet site maintained by, or on behalf of, the Secretary; and
+- (b) make copies of the rules available free of charge, at all reasonable times, on the Secretary’s Internet site; and
 - (c) give notice in the *Gazette* that—
   - (i) the rules have been made; and
   - (ii) copies of the rules may be purchased and the place at which they may be purchased; and
@@ -9169,6 +9164,7 @@ The purpose of rules made under [section 261B](#DLM3415420) is to provide standa
 <details><summary>Amendment history</summary>
 
 - Section 261B: inserted, on 27 November 2010, by [section 42](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922468) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 261B(4)(b): amended, on 21 March 2019, by [section 22](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49067) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -9259,7 +9255,7 @@ A rule made under [section 261B](#DLM3415420) is a disallowable instrument, but 
 
 - (a) must make copies of any material proposed to be incorporated by reference in the rule (or the proposed amendment to, or replacement of, material incorporated by reference in the rule) (the **proposed material**) available for inspection, free of charge, during working hours at the offices of the Secretary; and
 - (b) must make copies of the proposed material available for purchase at a reasonable price; and
-- (c) must make copies of the proposed material available, free of charge, on an Internet site maintained by or on behalf of the Secretary, unless doing so would infringe copyright; and
+- (c) must make copies of the proposed material available, free of charge, on the Secretary’s Internet site, unless doing so would infringe copyright; and
 - (d) may make copies of the proposed material available in any way that the Secretary considers appropriate in the circumstances; and
 - (e) must give notice in the *Gazette* stating—
   - (i) that the proposed material is available for inspection during working hours and free of charge, the place at which it can be inspected, and the period during which it can be inspected; and
@@ -9275,6 +9271,7 @@ A rule made under [section 261B](#DLM3415420) is a disallowable instrument, but 
 <details><summary>Amendment history</summary>
 
 - Section 261G: inserted, on 27 November 2010, by [section 42](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922468) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 261G(1)(c): amended, on 21 March 2019, by [section 23](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49068) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -9286,7 +9283,7 @@ A rule made under [section 261B](#DLM3415420) is a disallowable instrument, but 
 
 - (a) must make the material referred to in subsection (2) available for inspection during working hours, free of charge, at the offices of the Secretary; and
 - (b) must make copies of the incorporated material available for purchase at a reasonable price; and
-- (c) must make copies of the incorporated material available, free of charge, on an Internet site maintained by or on behalf of the Secretary, unless doing so would infringe copyright; and
+- (c) must make copies of the incorporated material available, free of charge, on the Secretary’s Internet site, unless doing so would infringe copyright; and
 - (d) may make copies of the incorporated material available in any other way that the Secretary considers appropriate in the circumstances; and
 - (e) must give notice in the *Gazette* stating—
   - (i) that the material is incorporated in the rule and the date on which the rule was made; and
@@ -9306,6 +9303,47 @@ A rule made under [section 261B](#DLM3415420) is a disallowable instrument, but 
 <details><summary>Amendment history</summary>
 
 - Section 261H: inserted, on 27 November 2010, by [section 42](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922468) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 261H(1)(c): amended, on 21 March 2019, by [section 24](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49069) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
+
+### Rules establishing requirements of form
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 March 2019, by [section 25](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49072) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
+
+<a id="LMS176068"></a>
+
+#### 261I Secretary may make rules establishing requirements of form
+
+(1) The Secretary may make rules establishing requirements of form for information or documents that a local authority is required under this Act or any other Act to make publicly available or to provide to anyone.
+
+(2) The purposes for which rules may be made under subsection (1) are—
+
+- (a) to ensure that information or documents that a local authority is required to make publicly available are widely accessible, including to persons with disabilities:
+- (b) to ensure that information that a local authority is required to make publicly available is presented in a reusable format to facilitate collation or research.
+
+(3) Before making any such rules, the Secretary must—
+
+- (a) consult every local authority; and
+- (b) publish in the *Gazette* a notice of his or her intention to make the rules; and
+- (c) give interested persons a reasonable time, which must be specified in the notice, to make submissions on the proposal.
+
+(4) After making such rules, the Secretary must—
+
+- (a) make the rules available, at all reasonable times, on the Secretary’s Internet site; and
+- (b) give notice in the *Gazette* stating that the rules have been made and are available on the Secretary’s Internet site and specifying the Internet site address.
+
+(5) Rules made under this section are effective 28 days after the date on which the notice is given in the *Gazette*, or on any later date that is specified in the rules.
+
+(6) A rule made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 261I: inserted, on 21 March 2019, by [section 25](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49072) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -12648,7 +12686,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (4) A local authority must hold meetings at the times and places that it appoints.
 
-(5) Unless [clause 22](#DLM175681) applies, the chief executive must give notice in writing to each member of the time and place of a meeting—
+(5) Unless [clause 22](#DLM175681) or [22A](#LMS176083) applies, the chief executive must give notice in writing to each member of the time and place of a meeting—
 
 - (a) not less than 14 days before the meeting; or
 - (b) if the local authority has adopted a schedule of meetings, not less than 14 days before the first meeting on the schedule.
@@ -12665,6 +12703,7 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 19(4): amended, on 7 July 2004, by [section 26(3)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 19(5): amended, on 21 March 2019, by [section 26(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49075) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Schedule 7 clause 19(5): amended, on 7 July 2004, by [section 26(4)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Schedule 7 clause 19(6): amended, on 7 July 2004, by [section 26(5)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 
@@ -12722,26 +12761,40 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 #### 22 Extraordinary meetings
 
-(1) Despite [clause 19(4) to (6)](#DLM175674), if a resolution or requisition specifies the time and place at which the meeting is to be held and the general nature of the business to be brought before the meeting, a meeting may be called by—
+(1) Despite [clause 19(4) to (6)](#DLM175674), an extraordinary meeting of a local authority may be called by—
 
 - (a) a resolution of the local authority; or
-- (b) a requisition in writing delivered to the chief executive and signed by—
+- (b) requisition in writing delivered to the chief executive and signed by—
   - (i) the mayor or chairperson; or
   - (ii) not less than one-third of the total membership of the local authority (including vacancies).
 
-(2) Despite [clause 19(4) to (6)](#DLM175674), if the business to be dealt with requires a meeting to be held at a time earlier than is allowed by the notice requirements specified in subclause (3), a meeting may be called by—
-
-- (a) the mayor or chairperson; or
-- (b) if the mayor or chairperson are unavailable, the chief executive.
-
-(3) Notice in writing of the time and place of the meeting called under subclause (1) and of the general nature of business must be given by the chief executive to each member of the local authority—
+(2) Notice in writing of the time and place of the meeting called under subclause (1) and of the general nature of business must be given by the chief executive to each member of the local authority—
 
 - (a) at least 3 working days before the day appointed for the meeting; or
 - (b) if the meeting is called by a resolution, within a lesser period of notice that is specified in the resolution, being not less than 24 hours.
 
-(4) Notice of the time and place of a meeting called under subclause (2) and of the matters in respect of which the meeting is being called must be given by the person calling the meeting or by another person on that person's behalf, by whatever means is reasonable in the circumstances, to each member of the local authority and to the chief executive at least 24 hours before the time appointed for the meeting.
+<details><summary>Amendment history</summary>
 
-1974 No 66 [ss 114F](../1974/66-local-government-act-1974.md#DLM418217), [114G](../1974/66-local-government-act-1974.md#DLM418221)
+- Schedule 7 clause 22: replaced, on 21 March 2019, by [section 26(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49075) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
+
+<a id="LMS176083"></a>
+
+#### 22A Emergency meetings
+
+(1) Despite [clause 19(4) to (6)](#DLM175674), if the business to be dealt with requires a meeting to be held at a time earlier than is allowed by the notice requirements of [clause 22(2)(a)](#DLM175681) and it is not practicable to call the meeting by resolution, an emergency meeting may be called by—
+
+- (a) the mayor or chairperson; or
+- (b) if the mayor and chairperson are unavailable, the chief executive.
+
+(2) Notice of the time and place of an emergency meeting and of the matters in respect of which the emergency meeting is being called must be given by the person calling the meeting or by another person on that person’s behalf, by whatever means is reasonable in the circumstances, to each member of the local authority and to the chief executive at least 24 hours before the time appointed for the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 22A: inserted, on 21 March 2019, by [section 26(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49075) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+
+</details>
 
 ### Conduct of meetings
 
@@ -13100,7 +13153,7 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 
 (2) Nothing in this clause restricts the power of a local authority to delegate to a committee or other subordinate decision-making body, community board, or member or officer of the local authority the power to do anything precedent to the exercise by the local authority (after consultation with the committee or body or person) of any power or duty specified in subclause (1).
 
-(3) A committee or other subordinate decision-making body, community board, or member or officer of the local authority may delegate any of its responsibilities, duties, or powers to a subcommittee or person, subject to any conditions, limitations, or prohibitions imposed by the local authority or by the committee or body or person that makes the original delegation.
+(3) A committee or other subordinate decision-making body, community board, or member or officer of the local authority may delegate any of its responsibilities, duties, or powers to a subcommittee or to another committee or subordinate decision-making body, community board, or member or officer of the local authority, but, to avoid doubt, if doing so is itself a sub-delegation, the power to so delegate is subject to any conditions, limitations, or prohibitions imposed in connection with the primary delegation.
 
 (4) A committee, subcommittee, other subordinate decision-making body, community board, or member or officer of the local authority to which or to whom any responsibilities, powers, or duties are delegated may, without confirmation by the local authority or committee or body or person that made the delegation, exercise or perform them in the like manner and with the same effect as the local authority could itself have exercised or performed them.
 
@@ -13121,7 +13174,7 @@ For the purposes of [clauses 32](#DLM176007), [32A](#DLM176010), and [32B](#DLM1
 - Schedule 7 clause 32(1)(f): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Schedule 7 clause 32(1)(g): repealed, on 7 July 2004, by [section 26(12)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
 - Schedule 7 clause 32(1)(h): inserted, on 5 December 2012, by [section 38(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499294) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Schedule 7 clause 32(3): amended, on 7 July 2004, by [section 26(13)](../2004/63-local-government-act-2002-amendment-act-2004.md#DLM303931) of the Local Government Act 2002 Amendment Act 2004 (2004 No 63).
+- Schedule 7 clause 32(3): replaced, on 21 March 2019, by [section 26(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49075) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -13769,11 +13822,12 @@ A long-term plan must include a local authority's revenue and financing policy a
 A long-term plan must contain—
 
 - (a) a summary (or other description) of the local authority’s significance and engagement policy under [section 76AA](#DLM6236805); and
-- (b) a reference to where the full policy can be found, which may be done by providing a link to the relevant document on an Internet site maintained by or on behalf of the local authority.
+- (b) a reference to where the full policy can be found, which may be done by providing a link to the relevant document on the local authority’s Internet site.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 10 clause 11: replaced, on 8 August 2014, by [section 72](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707309) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 10 clause 11(b): amended, on 21 March 2019, by [section 27](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49076) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 
 </details>
 
@@ -19557,6 +19611,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 4](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49077)
+
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 10](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
@@ -19580,8 +19636,6 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
-
-Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Local Government (Alcohol Reform) Amendment Act 2012](../2012/121-local-government-alcohol-reform-amendment-act-2012.md#DLM4925704) (2012 No 121)
 
