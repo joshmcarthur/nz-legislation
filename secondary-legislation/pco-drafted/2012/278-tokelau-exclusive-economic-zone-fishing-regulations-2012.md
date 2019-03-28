@@ -10,9 +10,9 @@ gazetted: "2012-09-27"
 
 # Tokelau (Exclusive Economic Zone) Fishing Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/278/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/278-tokelau-exclusive-economic-zone-fishing-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/278/en/2019-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 28 March 2019
 
 Jerry Mateparae, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 24th day of September 2012
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
-Pursuant to [sections 8](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20902) and [11](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20908) of the Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977 and [section 4](../../../act/public/1948/24-tokelau-islands-act-1948.md#DLM248025) of the Tokelau Act 1948, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 8](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20902) and [11](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20908) of the [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20058) and [section 4](../../../act/public/1948/24-tokelau-islands-act-1948.md#DLM248025) of the [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md#DLM247576), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -46,22 +46,24 @@ These regulations come into force on the 28th day after the date of their notifi
 
 <a id="DLM4756947"></a>
 
-#### 3 Interpretation
+#### 3 Interpretation (general)
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**access charge** means a charge payable under these regulations for a non-purse seine vessel to access the exclusive economic zone for periods of time in order to be used for fishing in accordance with a licence granted under [regulation 21](#DLM4756603)
+**access charge** means a charge payable under these regulations for a general fishing vessel to access the exclusive economic zone for periods of time in order to be used for fishing in accordance with a licence granted under [regulation 21](#DLM4756603)
 
 **Act** means the [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20058)
 
 **Administrator** means the Administrator of Tokelau
 
-**agency** means the body or person authorised by or under the Fisheries Treaty to issue a regional fishery licence
+**agency** means a body or person authorised to grant a regional fishery licence under a relevant international agreement or arrangement
 
 **aquatic life**—
 
 - (a) means any species of plant or animal life that, at any stage in its life history, must inhabit water, whether living or dead; and
 - (b) includes seabirds (whether or not in the aquatic environment)
+
+**buffer zone of Tokelau** means that part of the exclusive economic zone of Tokelau that is beyond and adjacent to the territorial sea, having as its outer limits a line measured seaward from the baseline described in [section 5](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20098) of the Act, every point of which is 25 nautical miles from the nearest point of the baseline
 
 **driftnet** means a gillnet or other net that—
 
@@ -75,36 +77,142 @@ These regulations come into force on the 28th day after the date of their notifi
 - (a) means the Treaty on Fisheries Between the Governments of Certain Pacific Island States and the Government of the United States of America done at Port Moresby on 2 April 1987 and the annexes and schedules of the Treaty; and
 - (b) includes any amendments to, or replacements of, the Treaty, the annexes, or the schedules that are, or will become, binding on New Zealand in respect of Tokelau
 
+**fishing activities** has the same meaning as in the Purse Seine VDS or the Longline VDS, as applicable
+
+**fishing entity** means a vessel owner who owns more than 1 vessel
+
 **fishing limit** means a limit on fishing specified by the Administrator by—
 
 - (a) reference to the number, or weight, of fish that may be caught; or
 - (b) reference to the species of fish, or the number, or weight, of the species of fish, that may be caught; or
-- (c) reference to the number of days on which non-purse seine vessels may fish within a specified period of time; or
+- (c) reference to the number of days on which general fishing vessels may fish within a specified period of time; or
 - (d) any other method that the Administrator considers appropriate in the circumstances
 
-**licence** means a licence—
+**general fishing vessel** means a foreign fishing craft other than—
 
-- (a) for a purse seine vessel that is granted under [regulation 16](#DLM4756606); or
-- (b) for a non-purse seine vessel that is granted under [regulation 21](#DLM4756603); or
-- (c) that is granted under [regulation 27](#DLM4756609) for a foreign fishing craft that holds a regional fishery licence
+- (a) a purse seine vessel:
+- (b) a longline vessel
+
+**licence**—
+
+- (a) means—
+  - (i) a licence for a purse seine vessel that is granted under [regulation 16](#DLM4756606); or
+  - (ii) a licence for a longline vessel that is granted under [regulation 20C](#LMS178003); or
+  - (iii) a licence for a general fishing vessel that is granted under [regulation 21](#DLM4756603); and
+- (b) includes a regional fishery licence that is treated as a licence referred to in paragraph (a)(i) or (ii)
+
+**longline** means a line that is deployed horizontally and to which branch lines and hooks are attached to attract pelagic species
+
+**Longline VDS** means the management scheme known as the Palau Arrangement for the Management of the Western Pacific Tuna Fishery – Management Scheme (Longline Vessel Day Scheme) established under the Palau Arrangement on 1 January 2015
+
+**longline vessel** means a foreign fishing craft that uses a longline to catch fish
 
 **New Zealand Government ship** means a ship that belongs to Her Majesty or is held by any person on behalf of, or for the benefit of, Her Majesty; but does not include a ship that is set aside for, or used by, the Armed Forces of New Zealand
 
-**non-purse seine vessel** means a foreign fishing craft that is not a purse seine vessel
+**Palau Arrangement**—
+
+- (a) means the international agreement known as the Palau Arrangement for the Management of the Western Pacific Fishery entered into on 2 October 1992; and
+- (b) includes the following management schemes established under that agreement:
+  - (i) the Purse Seine VDS:
+  - (ii) the Longline VDS
+
+**party**, in relation to the Palau Arrangement, includes Tokelau acting under the Tokelau Participation Arrangement
 
 **purse seine net** means a net that is operated from a vessel to encircle fish and drawn together at the bottom to enclose the fish
 
+**Purse Seine VDS** means the management scheme known as the Palau Arrangement for the Management of the Western Pacific Fishery – Management Scheme (Purse Seine Vessel Day Scheme) established under the Palau Arrangement on 1 December 2007
+
 **purse seine vessel** means a foreign fishing craft that uses a purse seine net to catch fish
 
-**regional fishery licence** means a licence issued by the agency in accordance with the Fisheries Treaty that permits a foreign fishing craft to fish in the exclusive economic zone
+**regional fishery licence** means a licence granted by an agency under a relevant international agreement or arrangement that permits a foreign fishing craft to carry out purse seine fishing activities or longline fishing activities in the exclusive economic zone
+
+**relevant international agreement or arrangement** means an international agreement or arrangement for the management of fishing that applies in the exclusive economic zone
 
 **seaweed** includes all kinds of algae and sea-grasses that grow in the exclusive economic zone at any stage of their life history, whether living or dead
 
+**subregional pooling arrangement** means an arrangement under the Purse Seine VDS or the Longline VDS under which vessel days are pooled by some parties to the Palau Arrangement for use in the exclusive economic zones of those parties
+
+**Tokelau Participation Arrangement** means the Arrangement for the Participation of Tokelau in the Palau Arrangement Vessel Day Scheme between the Participants to the Palau Arrangement and Tokelau, entered into at Alotau on 1 May 2012
+
+**Tokelau’s party allowable effort** (or **Tokelau’s PAE**), for a calendar year, means—
+
+- (a) for purse seine vessels, the total number of purse seine fishing days allocated to Tokelau for that year by agreement between the parties to the Palau Arrangement under the Purse Seine VDS:
+- (b) for longline vessels, the total number of longline fishing days allocated to Tokelau for that year by agreement between the parties to the Palau Arrangement under the Longline VDS
+
+**Tokelau’s total determined effort** (or **Tokelau’s TDE**), for a calendar year, means the total number of fishing days (in Tokelau’s PAE) that may be used for fishing activities in the exclusive economic zone, as determined by the Administrator,—
+
+- (a) for purse seine vessels, under [regulation 20A](#LMS177968):
+- (b) for longline vessels, under [regulation 20H](#LMS178009)
+
 **transhipment** means the transfer of fish, aquatic life, or seaweed from a fishing craft to another vessel
 
-**vessel day** has the same meaning as under the vessel day scheme operated by the Parties to the Nauru Agreement in accordance with the Palau Arrangement for the Management of the Western Pacific Purse Seine Fishery.
-
 (2) In these regulations, unless the context otherwise requires, **court**, **exclusive economic zone** and **zone**, **fish**, **fishing**, **fishing craft**, **foreign fishing craft**, **master**, **owner**, **take**, and **territorial sea** have the meanings given to them by [section 2](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20064) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 heading: amended, on 28 March 2019, by [regulation 4(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **access charge**: amended, on 28 March 2019, by [regulation 4(3)(a)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **agency**: replaced, on 28 March 2019, by [regulation 4(4)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **buffer zone of Tokelau**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **fishing activities**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **fishing entity**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **fishing limit** paragraph (c): amended, on 28 March 2019, by [regulation 4(3)(b)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **general fishing vessel**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **licence**: replaced, on 28 March 2019, by [regulation 4(5)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **longline**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **Longline VDS**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **longline vessel**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **non-purse seine fishing vessel**: revoked, on 28 March 2019, by [regulation 4(3)(c)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **Palau Arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **party**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **Purse Seine VDS**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **regional fishery licence**: replaced, on 28 March 2019, by [regulation 4(6)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **relevant international agreement or arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **subregional pooling arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **Tokelau Participation Arrangement**: inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **Tokelau’s party allowable effort** (or **Tokelau’s PAE**): inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **Tokelau’s total determined effort** (or **Tokelau’s TDE**): inserted, on 28 March 2019, by [regulation 4(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 3(1) **vessel day**: revoked, on 28 March 2019, by [regulation 4(3)(d)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157949) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS177616"></a>
+
+#### 3A Interpretation (available vessel days)
+
+(1) In these regulations, an **available vessel day**, for a foreign fishing craft in a calendar year, is a vessel day for that craft for that year that has not been used for fishing activities.
+
+(2) In this regulation, a **vessel day** for a purse seine vessel or a longline vessel that is licensed under these regulations (other than a vessel to which subclause (3) applies) is a fishing day that has been purchased for the vessel by its owner—
+
+- (a) in accordance with the strategy approved under [regulation 20](#DLM4756612) or [20G](#LMS178008), as applicable; or
+- (b) under a subregional pooling arrangement.
+
+(3) In this regulation, a **vessel day**, for a foreign fishing craft that has a regional fishery licence that is treated as a licence granted under these regulations, is a fishing day that has been obtained for the vessel in accordance with the relevant international agreement or arrangement under which the licence has been granted.
+
+(4) For the purposes of subclause (2),—
+
+- (a) **fishing day** has the same meaning as in the Purse Seine VDS or the Longline VDS, as applicable:
+- (b) a vessel day is **purchased** for the vessel by its owner—
+  - (i) if the owner (not being a fishing entity) purchases the vessel day for the vessel; or
+  - (ii) for a vessel that is part of a fleet owned by a fishing entity, if that entity allocates to the vessel a vessel day purchased for the fleet.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 28 March 2019, by [regulation 5](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157957) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS177619"></a>
+
+#### 3B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS178197) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 28 March 2019, by [regulation 5](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157957) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 ### Licensing authority appointment and operation
 
@@ -121,13 +229,21 @@ The Administrator is appointed as the licensing authority for the purposes of th
 When acting in his or her capacity as the licensing authority, the Administrator must,—
 
 - (a) by written notice, seek the views of the General Fono (or, if the General Fono is not in session, the Council for the Ongoing Government) before—
-  - (i) prescribing an aggregate number of vessel days in accordance with [regulation 20](#DLM4756612); or
+  - (i) determining the total determined effort for purse seine vessels in each calendar year under [regulation 20A](#LMS177968); or
+  - (ia) determining the total determined effort for longline vessels in each calendar year under [regulation 20H](#LMS178009); or
   - (ii) setting an aggregate fishing limit in accordance with [regulation 26](#DLM4756614); or
   - (iii) consenting to fishing for the purpose of fisheries research, experimentation, or sport, or imposing any conditions on that fishing, in accordance with [regulation 30(2)(a) and (b)](#DLM4756616); and
 - (b) have regard to any views the Administrator receives from the General Fono (or the Council for the Ongoing Government) in response to written notice given in accordance with paragraph (a), provided those views are received by the Administrator within—
   - (i) 10 working days of giving the written notice; or
   - (ii) if the circumstances require, a shorter period of time specified by the Administrator in the written notice; and
 - (c) have regard to the Arrangement for the Participation of Tokelau in the Palau Arrangement Vessel Day Scheme between the Participants to the Palau Arrangement and Tokelau.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(a)(i): replaced, on 28 March 2019, by [regulation 6](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157958) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 5(a)(ia): inserted, on 28 March 2019, by [regulation 6](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157958) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 ### Licensing of foreign fishing craft
 
@@ -143,7 +259,13 @@ No foreign fishing craft may be used for fishing in the exclusive economic zone 
 
 (1) An application for a licence must be made to the Administrator in the manner specified by the Administrator, either generally or in any particular case.
 
-(2) Subclause (1) is subject to [regulation 27](#DLM4756609).
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(2): revoked, on 28 March 2019, by [regulation 7](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157959) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756998"></a>
 
@@ -174,7 +296,12 @@ A requirement for an application for a licence, a licence, or any associated doc
 
 - (a) a driftnet must not be on board the craft while the craft is in the exclusive economic zone; and
 - (b) the craft must not use a driftnet for fishing in the exclusive economic zone; and
-- (c) the craft must not be used for fishing within the territorial sea; and
+- (c) the craft must not be used for fishing within the territorial sea or the buffer zone of Tokelau; and
+- (ca) the craft must not be used to target, harm, or interfere with cetaceans, sharks, seabirds, or turtles within the exclusive economic zone; and
+- (cb) the craft must not be used to engage in or support bottom-trawling activities within the exclusive economic zone; and
+- (cc) firearms, explosives, poisons, dyes, and narcotic or hazardous substances must not be used for fishing while the craft is within the exclusive economic zone; and
+- (cd) a purse seine net must not be set from the craft within 1 nautical mile of a whale shark (whether the whale shark is alive or dead); and
+- (ce) wire leaders and tracers must not be used on longlines used from the craft; and
 - (d) the Administrator may, by written invoice sent to the licensee of the craft, recover from the licensee reasonable costs incurred by the Administrator that arise from any or all of the activities in subclause (2).
 
 (2) The activities are—
@@ -191,6 +318,31 @@ A requirement for an application for a licence, a licence, or any associated doc
 - (b) any other person who is placed by the Administrator—
   - (i) on a foreign fishing craft that is licensed to fish in the exclusive economic zone; and
   - (ii) for the purposes of collecting reliable and accurate information for fisheries research, fisheries management, and fisheries enforcement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(c): amended, on 28 March 2019, by [regulation 8(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157960) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 10(1)(ca): inserted, on 28 March 2019, by [regulation 8(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157960) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 10(1)(cb): inserted, on 28 March 2019, by [regulation 8(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157960) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 10(1)(cc): inserted, on 28 March 2019, by [regulation 8(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157960) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 10(1)(cd): inserted, on 28 March 2019, by [regulation 8(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157960) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 10(1)(ce): inserted, on 28 March 2019, by [regulation 8(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157960) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS177937"></a>
+
+#### 10A Standard licence conditions imposed by Administrator
+
+(1) For the purpose of imposing conditions on a licence, the Administrator may determine standard conditions that apply to a type of licence.
+
+(2) Standard conditions apply to every licence of the relevant type unless the Administrator states otherwise when granting a licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 28 March 2019, by [regulation 9](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157962) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4757002"></a>
 
@@ -227,14 +379,23 @@ A requirement for an application for a licence, a licence, or any associated doc
 (2) However, subclause (1) applies only if—
 
 - (a) the Administrator is satisfied that the craft has been used for fishing in the exclusive economic zone in breach of any condition of the licence or of any law relating to fishing in the zone; or
-- (b) the Administrator is satisfied that the craft has been used in breach of a condition in [regulation 10(1)(a) or (c)](#DLM4756624); or
+- (b) the Administrator is satisfied that the craft has been used for fishing in the exclusive economic zone in breach of—
+  - (i) an implied condition of the licence set out in [regulation 10(1)(a), (b), (c), (ca), (cb), (cc), (cd), or (ce)](#DLM4756624); or
+  - (ii) an applicable condition of the licence determined by the Administrator under [regulation 10A](#LMS177937); or
 - (c) after reasonable attempts to do so, the Administrator has been unable to recover costs incurred in relation to the craft in accordance with [regulation 10(1)(d)](#DLM4756624); or
 - (d) a licensee, master, or crew member of the craft has been convicted of any offence against—
   - (i) the Act; or
   - (ii) these regulations; or
   - (iii) any other law relating to fishing in the exclusive economic zone.
 
-(3) [Regulations 19](#DLM4756627), [24](#DLM4756629), and [29](#DLM4756631) override this regulation.
+(3) [Regulations 19](#DLM4756627), [20F](#LMS178006), [24](#DLM4756629), and [29](#DLM4756631) override this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(2)(b): replaced, on 28 March 2019, by [regulation 10(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157963) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 13(3): amended, on 28 March 2019, by [regulation 10(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157963) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4757004"></a>
 
@@ -257,7 +418,13 @@ A requirement for an application for a licence, a licence, or any associated doc
 
 (4) The Administrator must not delegate the power of suspension or cancellation in this regulation to any other person.
 
-(5) [Regulations 19](#DLM4756627), [24](#DLM4756629), and [29](#DLM4756631) override this regulation.
+(5) [Regulations 19](#DLM4756627), [20F](#LMS178006), [24](#DLM4756629), and [29](#DLM4756631) override this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(5): amended, on 28 March 2019, by [regulation 11](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157964) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4757005"></a>
 
@@ -265,12 +432,19 @@ A requirement for an application for a licence, a licence, or any associated doc
 
 (1) A licence has no effect for a period during which it is suspended.
 
-(2) If a licence for a foreign fishing craft is cancelled,—
+(2) If a licence for a purse seine vessel or a longline vessel is cancelled under these regulations, any available vessel days for the vessel (*see* [regulation 3A](#LMS177616)) are forfeited to the Administrator without compensation.
 
-- (a) any vessel days purchased under the licence for the craft are automatically forfeited to the Administrator without compensation:
-- (b) any access charges paid for the craft are automatically forfeited to the Administrator without compensation.
+(3) If the licensed purse seine vessel or licensed longline vessel is owned by a fishing entity, the forfeiture applies to any available vessel days purchased by the entity for all licensed purse seine vessels or licensed longline vessels in the entity’s fleet.
 
-(3) This regulation applies to all licences that are suspended or cancelled in accordance with any provision of these regulations.
+(4) If a licence for a general fishing vessel is cancelled, any access charges paid for the craft are forfeited to the Administrator without compensation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): replaced, on 28 March 2019, by [regulation 12](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157965) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 15(3): replaced, on 28 March 2019, by [regulation 12](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157965) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 15(4): inserted, on 28 March 2019, by [regulation 12](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157965) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 ### Licensing of purse seine vessels
 
@@ -282,7 +456,7 @@ A requirement for an application for a licence, a licence, or any associated doc
 
 (2) The Administrator may—
 
-- (a) grant to the owner of the vessel a licence that permits the vessel to be used to fish in the exclusive economic zone provided that vessel days are purchased for that vessel in accordance with [regulation 20](#DLM4756612); or
+- (a) grant to the owner of the vessel a licence that permits the vessel to be used to carry out fishing activities in the exclusive economic zone if the vessel is registered on the register of licensed purse seine vessels that is established and maintained under the Purse Seine VDS; or
 - (b) refuse to grant a licence.
 
 (3) A licence may be granted under subclause (2)—
@@ -290,61 +464,286 @@ A requirement for an application for a licence, a licence, or any associated doc
 - (a) for a period specified in the licence; and
 - (b) subject to any conditions the Administrator thinks fit and specifies in the licence.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2)(a): replaced, on 28 March 2019, by [regulation 13](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157966) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
 <a id="DLM4757007"></a>
 
-#### 17 Fee for grant or renewal of licence to purse seine vessels
+#### 17 Licence fee
 
 (1) A fee of US$7,500 is payable to the Administrator, by every licensee, for—
 
 - (a) a licence granted under [regulation 16](#DLM4756606); and
 - (b) the renewal under [regulation 12](#DLM4756638) of a licence granted under [regulation 16](#DLM4756606).
 
-(2) The Administrator may refuse to issue a licence until the fee has been paid.
+(2) The Administrator may refuse to grant a licence until the fee has been paid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17 heading: replaced, on 28 March 2019, by [regulation 14(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157967) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 17(2): amended, on 28 March 2019, by [regulation 14(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157967) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756643"></a>
 
-#### 18 Condition of licence for purse seine vessels
+#### 18 Licence conditions: available vessel days
 
 (1) The condition in subclause (2) is implied in every licence granted under [regulation 16](#DLM4756606).
 
-(2) A purse seine vessel must not be used to fish in the exclusive economic zone in a calendar year for more than the number of vessel days purchased for the vessel for the calendar year.
+(2) The owner of a licensed purse seine vessel must ensure that the vessel is used to carry out fishing activities in the exclusive economic zone on available vessel days only.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18 heading: replaced, on 28 March 2019, by [regulation 15(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157968) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 18(2): replaced, on 28 March 2019, by [regulation 15(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157968) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756627"></a>
 
 #### 19 Cancellation of licence for breach of condition
 
-(1) If the Administrator is satisfied that a purse seine vessel for which a licence has been granted under [regulation 16](#DLM4756606) has been used in breach of the condition in [regulation 18](#DLM4756643), the Administrator must cancel that licence.
+(1) If the Administrator is satisfied that a purse seine vessel for which a licence has been granted under [regulation 16](#DLM4756606) has been used in breach of the condition in [regulation 18](#DLM4756643), the Administrator must without delay cancel the licence by written notice to the owner of the vessel.
 
-(2) If a licence is cancelled under subclause (1),—
+(2) The cancellation of the licence takes effect on the date of the notice.
 
-- (a) the cancellation is effective from the time and date on which the vessel first breached the condition; and
-- (b) the vessel is unlicensed from that time and date.
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 28 March 2019, by [regulation 16(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157969) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 19(2): replaced, on 28 March 2019, by [regulation 16(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157969) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756612"></a>
 
-#### 20 Vessel days for purse seine vessels
+#### 20 Administration of vessel days scheme
 
-(1) The Administrator may—
+(1) The Administrator must approve and administer a strategy—
 
-- (a) prescribe the aggregate number of vessel days that may be sold to purse seine vessels for the 2014 calendar year and for each later calendar year; and
-- (b) set the purchase price for a vessel day; and
-- (c) sell vessel days for a purse seine vessel for which a licence has been granted under [regulation 16](#DLM4756606).
+- (a) for transactions relating to the use of Tokelau’s TDE for purse seine vessels; and
+- (b) that enables Tokelau to participate in the Palau Arrangement in accordance with the Tokelau Participation Arrangement.
 
-(2) The purchase price set for a vessel day may vary for differing periods of time, circumstances, or vessels.
+(2) The strategy must—
 
-(3) However, the Administrator—
+- (a) apply for at least 1 calendar year (but no more than 5 calendar years); and
+- (b) be approved at least 5 months before the beginning of the first year to which the strategy applies.
 
-- (a) must not sell more than 1 000 vessel days (in aggregate) to purse seine vessels for the 2013 calendar year; and
-- (b) must not sell more than the prescribed aggregate number of vessel days to purse seine vessels for the 2014 and later calendar years; and
-- (c) may refuse to grant vessel days to a purse seine vessel until the total purchase price for the days purchased for the vessel has been received.
+(3) The strategy must provide for the following matters:
 
-### Licensing of non-purse seine vessels
+- (a) a minimum price and other conditions for the purchase of a vessel day (which may vary according to the circumstances of the purchase):
+- (b) the minimum price and other conditions that apply to the buy-back of an unused vessel day:
+- (c) any other matters that the Administrator considers necessary for the operation of the Purse Seine VDS.
+
+(4) In this regulation, **transaction** includes—
+
+- (a) the purchase of vessel days by vessel owners:
+- (b) the buy-back of unused vessel days from vessel owners:
+- (c) the transfer of vessel days by Tokelau, or to Tokelau, under the Purse Seine VDS:
+- (d) the allocation of vessel days by Tokelau to meet the terms of relevant international agreements and arrangements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: replaced, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS177968"></a>
+
+#### 20A Total determined effort
+
+(1) The Administrator must determine Tokelau’s total determined effort for purse seine vessels in each calendar year.
+
+(2) Tokelau’s TDE must not exceed Tokelau’s PAE for purse seine vessels for the applicable year.
+
+(3) The Administrator must determine Tokelau’s TDE for a calendar year at least 5 months before the beginning of that year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178001"></a>
+
+#### 20B Total determined effort not to be exceeded
+
+(1) The Administrator must ensure that the net effect of transactions in vessel days does not exceed Tokelau’s adjusted TDE at any time during a calendar year.
+
+(2) During each calendar year, the Administrator must monitor transactions in vessel days for the purposes of subclause (1).
+
+(3) In this regulation,—
+
+**net effect of transactions in vessel days** means the number of vessel days (in Tokelau’s TDE) that, when all transactions are taken into account, may be used in the exclusive economic zone
+
+**Tokelau’s adjusted TDE** means Tokelau’s TDE as adjusted by any transfers of vessel days under Article 7 of the Purse Seine VDS.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20B: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+### Licensing of longline vessels
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178003"></a>
+
+#### 20C Procedure for granting licence to longline vessel
+
+(1) The Administrator must consider each application that is made for a licence for a longline vessel.
+
+(2) The Administrator may—
+
+- (a) grant to the owner of the vessel a licence that permits the vessel to be used to carry out fishing activities in the exclusive economic zone if the vessel is registered on the register of licensed longline vessels that is established and maintained under the Longline VDS; or
+- (b) refuse to grant a licence.
+
+(3) A licence may be granted—
+
+- (a) for a period specified in the licence; and
+- (b) subject to any conditions that the Administrator thinks fit and specifies in the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20C: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178004"></a>
+
+#### 20D Licence fee
+
+(1) A licensee must pay a fee of US$5,000 to the Administrator for—
+
+- (a) a licence granted under [regulation 20C](#LMS178003); and
+- (b) the renewal under [regulation 12](#DLM4756638) of a licence granted under [regulation 20C](#LMS178003).
+
+(2) The Administrator may refuse to grant a licence until the fee has been paid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20D: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178005"></a>
+
+#### 20E Licence conditions: available vessel days
+
+(1) The condition set out in subclause (2) is implied in every licence granted under [regulation 20C](#LMS178003).
+
+(2) The owner of a licensed longline vessel must ensure that the vessel is used to carry out fishing activities in the exclusive economic zone on available vessel days only.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20E: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178006"></a>
+
+#### 20F Cancellation of licence for breach of condition
+
+(1) If the Administrator is satisfied that a longline vessel for which a licence has been granted under [regulation 20C](#LMS178003) has been used in breach of a condition in [regulation 20E](#LMS178005), the Administrator must without delay cancel the licence by written notice to the owner of the vessel.
+
+(2) The cancellation of the licence takes effect on the date of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20F: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178008"></a>
+
+#### 20G Administration of vessel days scheme
+
+(1) The Administrator must approve and administer a strategy—
+
+- (a) for transactions relating to the use of Tokelau’s TDE for longline vessels; and
+- (b) that enables Tokelau to participate in the Palau Arrangement in accordance with the Tokelau Participation Arrangement.
+
+(2) The strategy must—
+
+- (a) apply for at least 1 calendar year (but no more than 5 calendar years); and
+- (b) be approved at least 5 months before the beginning of the first year to which the strategy applies.
+
+(3) The strategy must provide for the following matters:
+
+- (a) a minimum price and other conditions for the purchase of a vessel day (which may vary according to the circumstances of the purchase):
+- (b) the minimum price and other conditions that apply to the buy-back of an unused vessel day:
+- (c) other matters that the Administrator considers necessary for the operation of the Longline VDS.
+
+(4) In this regulation, **transaction** includes—
+
+- (a) the purchase of vessel days by vessel owners:
+- (b) the buy-back of unused vessel days from vessel owners:
+- (c) the transfer of vessel days by Tokelau, or to Tokelau, under the Longline VDS:
+- (d) the allocation of vessel days by Tokelau to meet the terms of relevant international agreements and arrangements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20G: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178009"></a>
+
+#### 20H Total determined effort
+
+(1) The Administrator must determine Tokelau’s total determined effort for longline vessels in each calendar year.
+
+(2) Tokelau’s TDE must not exceed Tokelau’s PAE for longline vessels for the applicable year.
+
+(3) The Administrator must determine Tokelau’s TDE for a calendar year at least 5 months before the beginning of that year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20H: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178014"></a>
+
+#### 20I Total determined effort not to be exceeded
+
+(1) The Administrator must ensure that the net effect of transactions in vessel days does not exceed Tokelau’s adjusted TDE at any time during a calendar year.
+
+(2) During each calendar year, the Administrator must monitor transactions in vessel days for the purposes of subclause (1).
+
+(3) In this regulation,—
+
+**net effect of transactions in vessel days** means the number of vessel days (in Tokelau’s TDE) that, when all transactions are taken into account, may be used in the exclusive economic zone
+
+**Tokelau’s adjusted TDE** means Tokelau’s TDE as adjusted by transfers of vessel days under Article 6 of the Longline VDS
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20I: inserted, on 28 March 2019, by [regulation 17](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157991) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+### Licensing of general fishing vessels
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 28 March 2019, by [regulation 18](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157992) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756603"></a>
 
-#### 21 Procedure for granting licence to non-purse seine vessels
+#### 21 Procedure for granting licence to general fishing vessels
 
-(1) The Administrator must consider each application that is made for a licence for a non-purse seine vessel.
+(1) The Administrator must consider each application that is made for a licence for a general fishing vessel.
 
 (2) The Administrator may—
 
@@ -360,36 +759,64 @@ A requirement for an application for a licence, a licence, or any associated doc
 - (a) for a period specified in the licence; and
 - (b) subject to any conditions the Administrator thinks fit and specifies in the licence.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 21 heading: amended, on 28 March 2019, by [regulation 19(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157993) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 21(1): amended, on 28 March 2019, by [regulation 19(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157993) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
 <a id="DLM4757009"></a>
 
-#### 22 Fee for grant or renewal of licence to non-purse seine vessels
+#### 22 Licence fee
 
 (1) A fee of US$5,000 is payable to the Administrator, by every licensee, for—
 
 - (a) a licence granted under [regulation 21](#DLM4756603); and
 - (b) the renewal under [regulation 12](#DLM4756638) of a licence granted under [regulation 21](#DLM4756603).
 
-(2) The Administrator may refuse to issue a licence until the fee has been paid.
+(2) The Administrator may refuse to grant a licence until the fee has been paid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22 heading: replaced, on 28 March 2019, by [regulation 20(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157994) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 22(2): amended, on 28 March 2019, by [regulation 20(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157994) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756653"></a>
 
-#### 23 Conditions of licence for non-purse seine vessels
+#### 23 Licence conditions
 
 The following conditions are implied in every licence granted under [regulation 21](#DLM4756603):
 
-- (a) a non-purse seine vessel must not be used to fish in the exclusive economic zone during a period of time for which no access charge has been paid for the vessel; and
-- (b) a non-purse seine vessel must not be used to fish in the exclusive economic zone in a manner that breaches any fishing limit that is specified in the licence for the vessel.
+- (a) a general fishing vessel must not be used to fish in the exclusive economic zone during a period of time for which no access charge has been paid for the vessel; and
+- (b) a general fishing vessel must not be used to fish in the exclusive economic zone in a manner that breaches any fishing limit that is specified in the licence for the vessel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23 heading: replaced, on 28 March 2019, by [regulation 21(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157995) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 23(a): amended, on 28 March 2019, by [regulation 21(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157995) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 23(b): amended, on 28 March 2019, by [regulation 21(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157995) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756629"></a>
 
 #### 24 Cancellation of licence for breach of condition
 
-(1) If the Administrator is satisfied that a non-purse seine vessel for which a licence has been granted under [regulation 21](#DLM4756603) has been used in breach of a condition in [regulation 23](#DLM4756653), the Administrator must cancel that licence.
+(1) If the Administrator is satisfied that a general fishing vessel for which a licence has been granted under [regulation 21](#DLM4756603) has been used in breach of a condition in [regulation 23](#DLM4756653), the Administrator must cancel that licence.
 
 (2) If a licence is cancelled under subclause (1),—
 
 - (a) the cancellation is effective from the time and date on which the vessel first breached the condition; and
 - (b) the vessel is unlicensed from that time and date.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1): amended, on 28 March 2019, by [regulation 22](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157996) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756646"></a>
 
@@ -405,51 +832,130 @@ The following conditions are implied in every licence granted under [regulation 
 
 <a id="DLM4756614"></a>
 
-#### 26 Administrator may set aggregate fishing limits for non-purse seine vessels
+#### 26 Aggregate fishing limits
 
 (1) The Administrator may set 1 or more aggregate fishing limits for a specified period for—
 
-- (a) all non-purse seine vessels:
-- (b) a class of non-purse seine vessels.
+- (a) all general fishing vessels:
+- (b) a class of general fishing vessels.
 
-(2) The fishing limits specified in licences for non-purse seine vessels in accordance with [regulation 21(2)(a)(ii)](#DLM4756603) must not, in aggregate in the specified period, exceed an aggregate fishing limit set by the Administrator for all non-purse seine vessels.
+(2) The fishing limits specified in licences for general fishing vessels in accordance with [regulation 21(2)(a)(ii)](#DLM4756603) must not, in aggregate in the specified period, exceed an aggregate fishing limit set by the Administrator for all general fishing vessels.
 
-(3) The fishing limits specified in licences for a particular class of non-purse seine vessels in accordance with [regulation 21(2)(a)(ii)](#DLM4756603) must not, in aggregate in the specified period, exceed an aggregate fishing limit set by the Administrator for that class of non-purse seine vessels.
+(3) The fishing limits specified in licences for a particular class of general fishing vessels in accordance with [regulation 21(2)(a)(ii)](#DLM4756603) must not, in aggregate in the specified period, exceed an aggregate fishing limit set by the Administrator for that class of general fishing vessels.
 
-### Licensing of foreign fishing craft that hold regional fishery licence
+<details><summary>Amendment history</summary>
+
+- Regulation 26 heading: replaced, on 28 March 2019, by [regulation 23(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157997) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 26(1)(a): amended, on 28 March 2019, by [regulation 23(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157997) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 26(1)(b): amended, on 28 March 2019, by [regulation 23(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157997) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 26(2): amended, on 28 March 2019, by [regulation 23(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157997) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 26(3): amended, on 28 March 2019, by [regulation 23(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157997) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+### Foreign fishing craft with regional fishery licence
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 March 2019, by [regulation 24](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157999) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756609"></a>
 
-#### 27 Procedure for granting licence when regional fishery licence is granted by agency
+#### 27 Regional fishery licence deemed to be licence under these regulations
 
-(1) If the Administrator is notified by the agency that it has issued a regional fishery licence for a foreign fishing craft, the Administrator must grant to the owner of that craft a licence that permits the craft to fish in the exclusive economic zone.
+(1) If the Administrator is notified by an agency that it has granted a regional fishery licence for a foreign fishing craft, that licence is treated as a licence granted by the Administrator under these regulations.
 
-(2) A licence granted under subclause (1)—
+(2) In particular, if the regional fishery licence permits the foreign fishing craft to carry out, in the exclusive economic zone,—
 
-- (a) is valid only for the period of time that the regional fishery licence issued for the foreign fishing craft is valid; and
-- (b) may be granted subject to any conditions the Administrator thinks fit and specifies in the licence.
+- (a) purse seine fishing activities, the licence is treated as a licence granted under [regulation 16](#DLM4756606):
+- (b) longline fishing activities, the licence is treated as a licence granted under [regulation 20C](#LMS178003).
+
+(3) This regulation applies for the period of time for which the regional fishery licence is valid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: replaced, on 28 March 2019, by [regulation 25](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158004) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756659"></a>
 
-#### 28 Conditions of licence for foreign fishing craft issued with regional fishery licence
+#### 28 Conditions of deemed licence
 
-The following conditions are implied in every licence granted under [regulation 27](#DLM4756609):
+(1) A regional fishery licence that is treated as a licence granted under these regulations is subject to the following conditions—
 
-- (a) a foreign fishing craft must not be used to fish in the exclusive economic zone in a manner that breaches any term, condition, or requirement of the regional fishery licence issued for that craft; and
-- (b) a foreign fishing craft may be used to fish in the exclusive economic zone only for the period of time that the regional fishery licence issued for the foreign fishing craft is valid.
+- (a) all conditions implied by [regulation 10](#DLM4756624):
+- (b) all applicable standard conditions determined by the Administrator under [regulation 10A](#LMS177937):
+- (c) the condition implied by [regulation 18](#DLM4756643) or [20E](#LMS178005), as applicable:
+- (d) all conditions imposed by the agency that granted the regional fishery licence.
+
+(2) The conditions referred to in subclause (1)(d) apply only to the extent that they are consistent with the conditions referred to in subclause (1)(a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: replaced, on 28 March 2019, by [regulation 25](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158004) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756631"></a>
 
-#### 29 Cancellation of licence for breach of condition
+#### 29 Fee for access to exclusive economic zone
 
-(1) If the Administrator is satisfied that a foreign fishing craft for which a licence has been granted under [regulation 27](#DLM4756609) has been used in breach of a condition in [regulation 28](#DLM4756659), the Administrator must cancel that licence.
+The owner of a foreign fishing craft to which [regulation 27(1)](#DLM4756609) applies must pay to the Administrator any fee for access to the exclusive economic zone that is required to be paid by—
 
-(2) If a licence is cancelled under subclause (1),—
+- (a) the terms of the regional fishery licence; or
+- (b) the relevant international agreement or arrangement under which that licence was granted.
 
-- (a) the cancellation is effective from the time and date on which the craft first breached the condition; and
-- (b) the craft is unlicensed from that time and date.
+<details><summary>Amendment history</summary>
+
+- Regulation 29: replaced, on 28 March 2019, by [regulation 25](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158004) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178147"></a>
+
+#### 29A Suspension and cancellation of licence and forfeiture of access fee
+
+(1) If the Administrator is satisfied that a foreign fishing craft to which [regulation 27(1)](#DLM4756609) applies is being used in contravention of any condition of the licence referred to in [regulation 28(1)(a), (b), or (d)](#DLM4756659), the Administrator may request the agency that granted the regional fishery licence for the craft to suspend or cancel the licence so far as it applies to the exclusive economic zone.
+
+(2) If the Administrator is satisfied that a foreign fishing craft to which [regulation 27(1)](#DLM4756609) applies is being used in contravention of any condition of the licence referred to in [regulation 28(1)(c)](#DLM4756659), the Administrator must request the agency that granted the regional fishery licence for the craft to cancel the licence so far as it applies to the exclusive economic zone.
+
+(3) If the agency that granted a regional fishery licence cancels the licence on a request being made under this regulation, any fee that was paid under [regulation 29](#DLM4756631) is forfeited to the Administrator.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29A: inserted, on 28 March 2019, by [regulation 25](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158004) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 ### Permitted and prohibited activities
+
+<a id="LMS178157"></a>
+
+#### 29B Fishing from pleasure craft
+
+(1) A pleasure craft may be used for fishing in the exclusive economic zone—
+
+- (a) for the purpose of obtaining fresh fish for consumption by the crew and passengers; and
+- (b) if only handlines (including rod and reel) are used.
+
+(2) The prohibitions in [regulations 31](#DLM4757012), [34](#DLM4756689), and [35](#DLM4756691) apply to a pleasure craft in the exclusive economic zone.
+
+(3) A person must not carry out any of the activities set out as implied licence conditions in [regulation 10(1)(c) to (ce)](#DLM4756624) on a pleasure craft in the exclusive economic zone.
+
+(4) A person who breaches subclause (3) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(5) This regulation overrides [regulation 6](#DLM4756661).
+
+(6) In this regulation, **pleasure craft** means a foreign fishing craft that is navigating through the exclusive economic zone solely for the purposes of pleasure or recreation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29B: inserted, on 28 March 2019, by [regulation 26](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158007) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756616"></a>
 
@@ -467,7 +973,15 @@ The following conditions are implied in every licence granted under [regulation 
 - (b) the fishing is carried out in accordance with any conditions the Administrator thinks fit and specifies in his or her consent; and
 - (c) any fee the Administrator may impose on a craft that is to be used for fishing for the purpose of sport has been paid in full.
 
+(2A) The Administrator must cancel a consent given under subclause (2)(a) if the Administrator is satisfied that the craft has been used in breach of any condition of the consent.
+
 (3) This regulation overrides [regulation 6](#DLM4756661).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(2A): inserted, on 28 March 2019, by [regulation 27](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158008) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4757012"></a>
 
@@ -507,7 +1021,10 @@ The following conditions are implied in every licence granted under [regulation 
 
 (1) Fish, aquatic life, or seaweed must not be transhipped from a foreign fishing craft in the exclusive economic zone.
 
-(2) However, subclause (1) does not apply to a transhipment at the direction of the Administrator.
+(2) Subclause (1) does not apply to a transhipment that is—
+
+- (a) directed by the Administrator; or
+- (b) permitted under a valid licence.
 
 (3) If subclause (1) is breached, the licensee, the owner, the master, and each other crew member of the foreign fishing craft commit an offence and are liable on conviction to a fine not exceeding,—
 
@@ -518,6 +1035,7 @@ The following conditions are implied in every licence granted under [regulation 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 33(2): replaced, on 28 March 2019, by [regulation 28](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158009) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 33(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
 
 </details>
@@ -570,15 +1088,22 @@ In [regulations 37](#DLM4756663) and [38](#DLM4756665), **crew member** does not
 
 - (a) a licensee, an owner, or a master of a foreign fishing craft; or
 - (b) any observer who is on a foreign fishing craft in accordance with—
-  - (i) a condition specified in a licence in accordance with [regulation 16(3)(b)](#DLM4756606), [21(4)(b)](#DLM4756603), or [27(2)(b)](#DLM4756609); or
+  - (i) a condition specified in a licence in accordance with [regulation 16(3)(b)](#DLM4756606), [20C(3)(b)](#LMS178003), [21(4)(b)](#DLM4756603), or [28(1)(d)](#DLM4756659); or
   - (ii) a condition specified in a consent in accordance with [regulation 30(2)(b)](#DLM4756616); or
-  - (iii) the Fisheries Treaty.
+  - (iii) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(b)(i): amended, on 28 March 2019, by [regulation 29(1)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158010) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+- Regulation 36(b)(iii): revoked, on 28 March 2019, by [regulation 29(2)](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158010) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4756663"></a>
 
 #### 37 Offence for foreign fishing craft to fish without licence
 
-(1) If a foreign fishing craft that is not licensed under these regulations is used for fishing in the exclusive economic zone (otherwise than in accordance with [regulation 30](#DLM4756616)), the owner, the master, and each crew member of the craft commit an offence.
+(1) If a foreign fishing craft that is not licensed under these regulations is used for fishing in the exclusive economic zone (otherwise than in accordance with [regulation 29B](#LMS178157) or [30](#DLM4756616)), the owner, the master, and each crew member of the craft commit an offence.
 
 (2) Every owner or master of a foreign fishing craft who commits an offence against subclause (1) is liable on conviction to a fine not exceeding $100,000.
 
@@ -586,6 +1111,7 @@ In [regulations 37](#DLM4756663) and [38](#DLM4756665), **crew member** does not
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37(1): amended, on 28 March 2019, by [regulation 30](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158011) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
 - Regulation 37(2): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
 - Regulation 37(3): amended, on 1 July 2013, by [regulation 57](#DLM4756919).
 
@@ -847,7 +1373,7 @@ The Administrator may place 1 or more observers on any foreign fishing craft tha
 
 #### 53 Designation and appointment of authorised officers
 
-For the purposes of the [Act](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM20058) and these regulations,—
+For the purposes of the Act and these regulations,—
 
 - (a) the following persons are designated as authorised officers:
   - (i) the officer in command of any vessel or aircraft of the Armed Forces of New Zealand:
@@ -893,13 +1419,19 @@ The [Tokelau (Exclusive Economic Zone) Fishing Regulations 1988](https://github.
 
 #### 57 Consequential amendments to these regulations relating to Criminal Procedure Act 2011
 
-These regulations are amended as set out in the [Schedule](#DLM4756914) on the commencement date (within the meaning of [section 394](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011).
+These regulations are amended as set out in [Schedule 1](#DLM4756914) on the commencement date (within the meaning of [section 394](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865811) of the Criminal Procedure Act 2011).
 
 2013-07-01
 
 [Tokelau (Exclusive Economic Zone) Fishing Regulations 2012](#DLM4756941)
 
 Reg 57 comes into force on the commencement of section 394 of the Criminal Procedure Act 2011. Regulation 2013/162 brought section 394 into force.. A comment line has been placed in section 2 of the Criminal Procedure Act 2011, indicating that this amends-note will have to be updated once section 394 comes into force. T
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57: amended, on 28 March 2019, by [regulation 31](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158012) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4757033"></a>
 
@@ -919,11 +1451,73 @@ Reg 57 comes into force on the commencement of section 394 of the Criminal Proce
 
 Unless the context otherwise requires, all references in an enactment or document to the Council of Faipule must be read as a reference to the Council for the Ongoing Government.
 
+<a id="LMS178197"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3B](#LMS177619)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 28 March 2019, by [regulation 32](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158013) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178199"></a>
+
+## Part 1 Provisions relating to Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 28 March 2019, by [regulation 32](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158013) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178204"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**commencement date** means the date on which the [Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157897) come into force under [regulation 2](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157901) of those regulations
+
+**transition period** means the period between the commencement date and—
+
+- (a) the date specified by the Administrator at the request of the parties to the Palau Arrangement; or
+- (b) if no date is specified under paragraph (a), 31 December 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 28 March 2019, by [regulation 32](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158013) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
+<a id="LMS178226"></a>
+
+#### 2 Longline vessel days: Tokelau’s total determined effort
+
+During each calendar year of the transition period,—
+
+- (a) [regulation 20H](#LMS178009) does not apply; and
+- (b) Tokelau’s TDE for longline vessels is 5,000 vessel days.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 28 March 2019, by [regulation 32](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158013) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
+
 <a id="DLM4756914"></a>
 
-## Schedule Consequential amendments to these regulations relating to Criminal Procedure Act 2011
+## Schedule 1 Consequential amendments to these regulations relating to Criminal Procedure Act 2011
 
 [r 57](#DLM4756919)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 28 March 2019, by [regulation 33](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS158014) of the Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019 (LI 2019/26).
+
+</details>
 
 <a id="DLM4757035"></a>
 
@@ -1015,53 +1609,26 @@ In [regulation 51(5)](#DLM4757026), delete “summary”.
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Tokelau (Exclusive Economic Zone) Fishing Regulations 2012. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Tokelau (Exclusive Economic Zone) Fishing Amendment Regulations 2019](../2019/26-tokelau-exclusive-economic-zone-fishing-amendment-regulations-2019.md#LMS157897) (LI 2019/26)
 
 Tokelau (Exclusive Economic Zone) Fishing Regulations 2012 (SR 2012/278): [regulation 57](#DLM4756919)
