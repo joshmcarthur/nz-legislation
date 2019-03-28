@@ -10,9 +10,9 @@ gazetted: "2017-06-08"
 
 # Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2019-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 28 March 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -69,15 +69,27 @@ These regulations come into force on 1 July 2017.
 
 Andorra
 
+Antigua and Barbuda (1 April 2018)
+
 Argentina
+
+Aruba (1 April 2018)
 
 Australia
 
 Austria
 
+Azerbaijan (1 April 2018)
+
+Barbados (1 April 2018)
+
 Belgium
 
+Belize (1 April 2018)
+
 Brazil
+
+Brunei Darussalam (1 April 2018)
 
 Bulgaria
 
@@ -89,11 +101,21 @@ China
 
 Colombia
 
+Cook Islands (1 April 2018)
+
+Costa Rica (1 April 2018)
+
 Croatia
+
+Curaçao (1 April 2018)
+
+Cyprus (1 April 2018)
 
 Czech Republic
 
 Denmark
+
+Dominica (1 April 2018)
 
 Estonia
 
@@ -105,11 +127,15 @@ France
 
 Germany
 
+Ghana (1 April 2018)
+
 Gibraltar
 
 Greece
 
 Greenland
+
+Grenada (1 April 2018)
 
 Guernsey
 
@@ -139,11 +165,15 @@ Korea
 
 Latvia
 
+Lebanon (1 April 2018)
+
 Liechtenstein
 
 Lithuania
 
 Luxembourg
+
+Macao (1 April 2018)
 
 Malaysia
 
@@ -155,15 +185,35 @@ Mexico
 
 Monaco
 
+Montserrat (1 April 2018)
+
 Netherlands
 
+Nigeria (1 April 2018)
+
+Niue (1 April 2018)
+
 Norway
+
+Pakistan (1 April 2018)
+
+Panama (1 April 2018)
 
 Poland
 
 Portugal
 
+Romania (1 April 2018)
+
 Russian Federation
+
+Saint Kitts and Nevis (1 April 2018)
+
+Saint Lucia (1 April 2018)
+
+Saint Vincent and the Grenadines (1 April 2018)
+
+Samoa (1 April 2018)
 
 San Marino
 
@@ -172,6 +222,8 @@ Saudi Arabia
 Seychelles
 
 Singapore
+
+Sint Maarten (1 April 2018)
 
 Slovak Republic
 
@@ -183,12 +235,21 @@ Spain
 
 Sweden
 
+Switzerland (1 April 2018)
+
+Trinidad and Tobago (1 April 2018)
+
+Turkey (1 April 2018)
+
 United Kingdom
 
 Uruguay
 
+Vanuatu (1 April 2018)
+
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
 - Schedule: amended, on 29 March 2018, by [regulation 5](../2018/27-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS10020) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2018 (LI 2018/27).
 
 </details>
@@ -214,5 +275,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155638) (LI 2019/34)
 
 [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2018](../2018/27-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS10012) (LI 2018/27)
