@@ -9,9 +9,9 @@ assent: "2016-04-15"
 
 # New Zealand Business Number Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2019-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 30 March 2019
 
 **Assent:** 15 April 2016
 
@@ -705,39 +705,53 @@ Industrial and provident societies registered in accordance with [section 4](../
 
 [ss 20(2)(a)](#DLM6431573), [21](#DLM6431575), [22](#DLM6431576)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: replaced, on 30 March 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2018/273-new-zealand-business-number-primary-business-data-order-2018.md#LMS131447) of the New Zealand Business Number (Primary Business Data) Order 2018 (LI 2018/273).
+
+</details>
+
 <a id="DLM6431607"></a>
 
 ### Part 1 Public primary business data for corporate and public entities
 
 Legal entity name
 
-Trading name or names
+Trading name(s)
 
 Registered address
 
-Location identifier
+Trading area(s)
 
 NZBN
-
-Start date
 
 Kind of entity
 
 Status
+
+Industry classification
+
+Director(s)
+
+Owner(s)
+
+Website
 
 <a id="DLM6431608"></a>
 
 ### Part 2 Public primary business data for unincorporated entities
 
-Location identifier
+Trading area(s)
 
 NZBN
-
-Start date
 
 Kind of entity
 
 Status
+
+Industry classification
+
+Website
 
 <a id="DLM6606315"></a>
 
@@ -745,39 +759,35 @@ Status
 
 [ss 21](#DLM6431575), [22](#DLM6431576)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4: replaced, on 30 March 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2018/273-new-zealand-business-number-primary-business-data-order-2018.md#LMS131447) of the New Zealand Business Number (Primary Business Data) Order 2018 (LI 2018/273).
+
+</details>
+
 <a id="DLM6606316"></a>
 
 ### Part 1 Other primary business data for corporate and public entities
 
-Industry classification
+Phone number
 
-GST status
-
-GST effective date
+Email address
 
 Postal address
 
-Physical address
+Address for service
 
-Principal place of activity
+Office address
 
-Director(s)
+Delivery address
 
-Website
+Invoice address
 
-Phone number
+GST number
 
-Email
+Payment bank account number
 
-Other address(es)
-
-Australian Business Number
-
-Australian Company Number
-
-Australian service address
-
-Owner
+Australian Business Number (**ABN**)
 
 <a id="DLM6606317"></a>
 
@@ -785,39 +795,31 @@ Owner
 
 Legal entity name
 
-Industry classification
-
-GST status
-
-GST effective date
-
-Registered address
-
-Postal address
-
-Physical address
-
-Principal place of activity
+Trading name(s)
 
 Director(s)
 
-Website
-
-Trading name(s)
+Owner(s)
 
 Phone number
 
-Email
+Email address
 
-Other address(es)
+Postal address
 
-Australian Business Number
+Address for service
 
-Australian Company Number
+Office address
 
-Australian service address
+Delivery address
 
-Owner
+Invoice address
+
+GST number
+
+Payment bank account number
+
+Australian Business Number (**ABN**)
 
 <a id="DLM6431609"></a>
 
@@ -938,5 +940,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Business Number (Primary Business Data) Order 2018](../../../secondary-legislation/pco-drafted/2018/273-new-zealand-business-number-primary-business-data-order-2018.md#LMS131442) (LI 2018/273)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
