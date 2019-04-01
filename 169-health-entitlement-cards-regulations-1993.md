@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2018-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2018
+**Version as at:** 1 April 2019
 
 Catherine A Tizard, Governor-General
 
@@ -83,7 +83,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - (c) the income of a married or partnered person who is receiving residential care disability services:
 - (d) the income of a married or partnered person whose spouse or partner is receiving residential care disability services
 
-**full-time course** has the meaning given to it by regulation 2(1) of the Student Allowances Regulations 1998 (SR 1998/277)
+**full-time course** has the meaning given to it by [regulation 2(1)](../1998/277-student-allowances-regulations-1998.md#DLM259355) of the Student Allowances Regulations 1998 (SR 1998/277)
 
 **general medical practice** means a medical practice that—
 
@@ -145,7 +145,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **provider** means a provider of services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
-**recognised course of study** has the meaning given to it by regulation 2(1) of the Student Allowances Regulations 1998 (SR 1998/277)
+**recognised course of study** has the meaning given to it by [regulation 2(1)](../1998/277-student-allowances-regulations-1998.md#DLM259355) of the Student Allowances Regulations 1998 (SR 1998/277)
 
 **residential care disability services** has the meaning given to residential care services in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
@@ -183,7 +183,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **tenant**  has the meaning given in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992
 
-**tertiary institution** means a tertiary provider within the meaning of regulation 2(1) of the Student Allowances Regulations 1998 (SR 1998/277).
+**tertiary institution** means a tertiary provider within the meaning of [regulation 2(1)](../1998/277-student-allowances-regulations-1998.md#DLM259355) of the Student Allowances Regulations 1998 (SR 1998/277).
 
 (2) Except as provided otherwise in these regulations or where the context otherwise requires, expressions defined in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the Act shall have the same meanings in these regulations.
 
@@ -406,7 +406,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
   - (v) a veteran’s pension:
   - (vi) a youth payment:
   - (vii) a young parent payment:
-  - (viii) an accommodation supplement payable under [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+  - (viii) an accommodation supplement:
 - (ab) a person who is receiving weekly income compensation under [subpart 4](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act:
 - (b) a child in respect of whom an orphan’s benefit, an unsupported child’s benefit, or a child disability allowance is payable under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102):
 - (ba) a tenant of social housing:
@@ -424,7 +424,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - (e) a superannuitant whose superannuation income is of or less than the appropriate amount specified in subclause (5A):
 - (f) a student whose family income is of or less than the appropriate amount specified in subclause (5), and who—
   - (i) is ordinarily resident in New Zealand; and
-  - (ii) is undertaking a recognised course of study in a full-time course at a tertiary institution (other than a secondary school) within the meaning of the Student Allowances Regulations 1998 (SR 1998/277):
+  - (ii) is undertaking a recognised course of study in a full-time course at a tertiary institution (other than a secondary school) within the meaning of the [Student Allowances Regulations 1998](../1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277):
 - (g) a person who is receiving residential care disability services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), and who has had his or her financial means assessed under the [Residential Care and Disability Support Services Act 2018](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
 (2) *\[Revoked\]*
@@ -440,23 +440,23 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (5) For the purposes of this regulation, the appropriate amount of family income is—
 
-- (a) for a single person living in shared accommodation, $26,688 per annum:
-- (b) for a single person living alone, $28,322 per annum:
-- (c) for a married or partnered person, $42,352 per annum.
+- (a) for a single person living in shared accommodation, $27,139 per annum:
+- (b) for a single person living alone, $28,801 per annum:
+- (c) for a married or partnered person, $43,068 per annum.
 
 (5A) For the purposes of subclause (1)(e), the appropriate amount of superannuation income is,—
 
-- (a) for a single person living in shared accommodation, $27,571 per annum:
-- (b) for a single person living alone, $29,299 per annum:
-- (c) for a married or partnered person, $43,872 per annum.
+- (a) for a single person living in shared accommodation, $28,174 per annum:
+- (b) for a single person living alone, $29,943 per annum:
+- (c) for a married or partnered person, $44,877 per annum.
 
 (6) For the purposes of this regulation, the appropriate amount of family credit income is—
 
-- (a) for a 2-person family, $51,730 per annum:
-- (b) for a 3-person family, $63,675 per annum:
-- (c) for a 4-person family, $73,461 per annum:
-- (d) for a 5-person family, $83,074 per annum:
-- (e) for a family with 6 or more persons, $93,653 for the first 6 people, plus a further $9,490 per annum for each additional person.
+- (a) for a 2-person family, $52,605 per annum:
+- (b) for a 3-person family, $64,752 per annum:
+- (c) for a 4-person family, $74,703 per annum:
+- (d) for a 5-person family, $84,478 per annum:
+- (e) for a family with 6 or more persons, $95,236 for the first 6 people, plus a further $9,651 per annum for each additional person.
 
 (7) For the purposes of subclause (6), **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for 1 or more dependent children who are part of the group, and the dependent children who are part of the group.
 
@@ -465,6 +465,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(1): substituted, on 1 February 1999, by [regulation 6(1)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 8(1)(a): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 8(1)(a)(viii): inserted, on 1 December 2018, by [regulation 6(1)](../2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md#LMS95295) of the Health Entitlement Cards Amendment Regulations (No 2) 2018 (LI 2018/205).
+- Regulation 8(1)(a)(viii): amended, on 1 April 2019, by [regulation 4(1)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
 - Regulation 8(1)(ab): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(b): replaced, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 8(1)(ba): inserted, on 1 December 2018, by [regulation 6(2)](../2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md#LMS95295) of the Health Entitlement Cards Amendment Regulations (No 2) 2018 (LI 2018/205).
@@ -495,23 +496,23 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 8(5): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(5)(a): amended, on 1 April 2018, by [regulation 4(1)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(5)(a): amended, on 1 April 2019, by [regulation 4(2)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
 - Regulation 8(5)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(b): amended, on 1 April 2018, by [regulation 4(2)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(5)(b): amended, on 1 April 2019, by [regulation 4(3)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
 - Regulation 8(5)(b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(5)(c): amended, on 1 April 2018, by [regulation 4(3)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(5)(c): amended, on 1 April 2019, by [regulation 4(4)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
 - Regulation 8(5)(c): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 8(5A): inserted, on 1 April 2016, by [regulation 4(2)](../2016/44-health-entitlement-cards-amendment-regulations-2016.md#DLM6746254) of the Health Entitlement Cards Amendment Regulations 2016 (LI 2016/44).
-- Regulation 8(5A)(a): amended, on 1 April 2018, by [regulation 4(4)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(5A)(b): amended, on 1 April 2018, by [regulation 4(5)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(5A)(c): amended, on 1 April 2018, by [regulation 4(6)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(5A)(a): amended, on 1 April 2019, by [regulation 4(5)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
+- Regulation 8(5A)(b): amended, on 1 April 2019, by [regulation 4(6)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
+- Regulation 8(5A)(c): amended, on 1 April 2019, by [regulation 4(7)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
 - Regulation 8(6): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(6)(a): amended, on 1 July 2018, by [regulation 6(2)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(6)(b): amended, on 1 July 2018, by [regulation 6(3)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(6)(c): amended, on 1 July 2018, by [regulation 6(4)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(6)(d): amended, on 1 July 2018, by [regulation 6(5)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(6)(a): amended, on 1 April 2019, by [regulation 4(8)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
+- Regulation 8(6)(b): amended, on 1 April 2019, by [regulation 4(9)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
+- Regulation 8(6)(c): amended, on 1 April 2019, by [regulation 4(10)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
+- Regulation 8(6)(d): amended, on 1 April 2019, by [regulation 4(11)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
 - Regulation 8(6)(e): substituted, on 1 February 1999, by [regulation 6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 8(6)(e): amended, on 1 July 2018, by [regulation 6(6)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(6)(e): amended, on 1 April 2019, by [regulation 4(12)](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157436) of the Health Entitlement Cards Amendment Regulations 2019 (LI 2019/31).
 - Regulation 8(7): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 
 </details>
@@ -998,6 +999,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Health Entitlement Cards Amendment Regulations 2019](../2019/31-health-entitlement-cards-amendment-regulations-2019.md#LMS157429) (LI 2019/31)
 
 [Health Entitlement Cards Amendment Regulations (No 2) 2018](../2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md#LMS95282) (LI 2018/205)
 
