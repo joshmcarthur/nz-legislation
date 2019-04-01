@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/5/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 1 April 2019
 
 **Assent:** 29 March 2018
 
@@ -1664,7 +1664,7 @@ In [section EW 13(2)](../2007/97-income-tax-act-2007.md#DLM1515261), replace “
 
 #### 80 Section EW 31 amended (Base price adjustment formula)
 
-(1) Replace section [EW 31(7)(b)](../2007/97-income-tax-act-2007.md#DLM1515304) with:
+(1) Replace [section EW 31(7)(b)](../2007/97-income-tax-act-2007.md#DLM1515304) with:
 
 > - (b) non-integral fees, if the relevant method is—
 >   - (i) the IFRS financial reporting method in section EW 15D:
@@ -4844,7 +4844,7 @@ See s 2(38)
 
 (5) Insert, in appropriate alphabetical order:
 
-> **employment income information** is defined in section 23C for the purposes of subpart 3C, sections 15L, 23, 36, 47, 80D, 139A, 139AA(4), 141AA, 141ED, 142, 142G, and 227C, and schedules 3 and 4
+> **employment income information** is defined in section 23C for the purposes of subpart 3C, sections 23, 36, 47, 80D, 124Q, 139A, 139AA(4), 141AA, 141ED, 142, 142G, and 227C, and schedules 3 and 4
 
 (6) Insert, in appropriate alphabetical order:
 
@@ -4931,6 +4931,12 @@ See s 2(38)
 >   - (ii) overstates a tax benefit, credit, or advantage of any type or description whatever by or benefiting the taxpayer or another person; but
 > - (b) for a person that has taken a tax position for section 46(6B) (the **tax position**) and has not made an election under section RD 7B of the Income Tax Act 2007, the amount of tax that they would have been liable to pay, if they had made an election under section RD 7B of that Act for the period, for the difference between the tax position and the correct tax position
 
+<details><summary>Amendment history</summary>
+
+- Section 261(5): amended, on 1 April 2019, by [section 350](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55689) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="LMS12368"></a>
 
 #### 262 Section 14G amended (Contact addresses)
@@ -4985,9 +4991,16 @@ In [section 15F(2)](../1994/166-tax-administration-act-1994.md#DLM1253854), repl
 
 #### 267 Section 15L amended (Amended monthly schedules)
 
-(1) In [section 15L](../1994/166-tax-administration-act-1994.md#DLM1253862), replace the section heading with “**Amended employment income information**”.
+(1) In section 124Q, replace the section heading with “**Amended employment income information**”.
 
-(2) In [section 15L](../1994/166-tax-administration-act-1994.md#DLM1253862), replace “make an amended monthly schedule relating to the employee and a pay period” with “provide the amended employment income information relating to the employee and a payday”.
+(2) In section 124Q, replace “make an amended monthly schedule relating to the employee and a pay period” with “provide the amended employment income information relating to the employee and a payday”.
+
+<details><summary>Amendment history</summary>
+
+- Section 267(1): amended, on 1 April 2019, by [section 351](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55690) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 267(2): amended, on 1 April 2019, by [section 351](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55690) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175657"></a>
 
@@ -7462,7 +7475,7 @@ In schedule 1, part D, replace [clause 4](../2007/97-income-tax-act-2007.md#DLM1
 
 #### Companies Act 1993
 
-In [schedule 7](../1993/105-companies-act-1993.md#DLM323545), clause 1(2)(aa), replace “section 24Q” with “section 15ZB”.
+In [schedule 7](../1993/105-companies-act-1993.md#DLM323545), clause 1(2)(aa), replace “section 24Q” with “section 169B”.
 
 <a id="LMS12413"></a>
 
@@ -7480,7 +7493,7 @@ In [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435), in the d
 
 #### Insolvency Act 2006
 
-In [section 274(2)(aa)](../2006/55-insolvency-act-2006.md#DLM387286), replace “section 24Q” with “section 15ZB”.
+In [section 274(2)(aa)](../2006/55-insolvency-act-2006.md#DLM387286), replace “section 24Q” with “section 169B”.
 
 <a id="LMS12416"></a>
 
@@ -7495,6 +7508,13 @@ In [schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004), it
 #### Veterans’ Support Act 2014
 
 In [section 170(2)](../2014/56-veterans-support-act-2014.md#DLM5538034), in the definition of **standard tax**, replace “section 24B” with “schedule 5, part A, clause 4, table row 1”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 April 2019, by [section 354(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55692) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 2: amended, on 1 April 2019, by [section 354(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55692) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM7175913"></a>
 
@@ -7827,4 +7847,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 334–354](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55684)
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 335–354](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145215)
