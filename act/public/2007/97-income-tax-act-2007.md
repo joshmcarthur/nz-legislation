@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 1 April 2019
 
 **Assent:** 1 November 2007
 
@@ -344,13 +344,14 @@ amount, income, income tax liability, multi-rate PIE, schedular income, schedula
 
 **Flowchart B4: Satisfying income tax liability**
 
-![This diagram is a flow chart showing the completion of the process shown in Flowcharts B2 and B3. It begins with the income tax liability from section BC 6. Sections BC 8(2) and LA 4 set off credits, in the prescribed order, against the income tax liability. If the result is negative, it leads to surplus credits under section BC 8(4) and then to section LA 5. If the result is positive, it leads to terminal tax under section BC 8(3) and then to tax payments under Part R.](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_8_fig.flowchart_b4_gph.86_v1.jpg)
+![This diagram is a flow chart showing the completion of the process shown in Flowcharts B2 and B3. It begins with the income tax liability from section BC 6. Sections BC 8(2) and LA 4 set off credits, in the prescribed order, against the income tax liability. If the result is negative, it leads to surplus credits under section BC 8(4) and then to section LA 5. If the result is positive, it leads to terminal tax under section BC 8(3) and then to tax payments under Part R.](97-income-tax-act-2007/incomebc7flowchartb4v2.jpg)
 
 <details><summary>Amendment history</summary>
 
 - Section BC 7(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BC 7(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 4(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BC 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 4(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Flowchart B4: amended, on 1 April 2019, by [section 5](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110244) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
 
@@ -5043,6 +5044,23 @@ income, pay, replacement payment, returning share transfer
 
 (1B) *\[Repealed\]*
 
+**Unrepaid overpayments**
+
+(1C) A person who receives an amount that is an unrepaid PAYE income overpayment is treated as deriving the amount in connection with their employment or service—
+
+- (a) for the income year in which they receive the amount, if paragraph (b) does not apply; or
+- (b) on the payday for which the employment income information of the employer who paid the amount to the person includes an upwards adjustment for the amount under regulations made under [section 23N](../1994/166-tax-administration-act-1994.md#LMS191848) of the Tax Administration Act 1994.
+
+**Repaid overpayments**
+
+(1D) An amount received by a person that is a PAYE-related overpayment is not income of the person to the extent to which—
+
+- (a) the amount has been repaid to the employer who paid the amount to the person:
+- (b) the amount is repayable to that employer by the person under an agreement between them and none of the following apply:
+  - (i) the person breaches the agreement and does not remedy the breach within 2 months:
+  - (ii) that employer considers that the person will not comply with the agreement in the future:
+- (c) the amount is recoverable under [section 248](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of the Accident Compensation Act 2001.
+
 **Meaning of accommodation**
 
 (2) For the purposes of this section, and [sections CE 1B to CE 1E](#DLM6439711), [CW 16B to CW 16F](#DLM6439779), [CW 17CB](#DLM6440600), [CZ 23](#DLM4483203), [CZ 29](#DLM6193211), and [CZ 30](#DLM6193227) (which relate to accommodation provided in connection with employment), **accommodation**—
@@ -5065,6 +5083,10 @@ income, pay, replacement payment, returning share transfer
   - (ii) pays an amount for the employee's accommodation at a distant workplace:
 - (b) in [sections CW 16B to CW 16F](#DLM6439779), [CZ 29](#DLM6193211), and [CZ 30](#DLM6193227), includes a company that is part of the same group of companies as the employer.
 
+**Persons on shadow payrolls**
+
+(3B) A PAYE income payment that is paid by a non-resident employer to a person who undertakes employment services in New Zealand but who remains on the employer’s payroll system in a country or territory outside New Zealand is treated as derived by the person on the 20th day after payment when the employer chooses to deliver their employment income information under [section 23J(3)](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994.
+
 **Amendment of exclusions by Order in Council**
 
 (4) For the purposes of subsection (2), the Governor-General may by Order in Council make regulations to add to the types of accommodation that are excluded by paragraph (b) of the definition of **accommodation** from the rules relating to accommodation provided in connection with employment.
@@ -5076,7 +5098,7 @@ income, pay, replacement payment, returning share transfer
 - (a) come into force on a date that is not earlier than 1 April 2015:
 - (b) apply for income years that do not precede the 2015–16 income year.
 
-accommodation, amount, employee share scheme, expenditure on account of an employee, extra pay, income, salary or wages
+accommodation, amount, employee share scheme, employer, employment income information, expenditure on account of an employee, extra pay, income, income year, New Zealand, non-resident, payday, PAYE income payment, PAYE-related overpayment, salary or wages, unrepaid PAYE income overpayment
 
 2004 No 35 s [CE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -5088,17 +5110,32 @@ accommodation, amount, employee share scheme, expenditure on account of an emplo
 - Section CE 1(1)(d): amended, on 29 September 2018, by [section 17(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1(1B) heading: repealed, on 1 April 2015, pursuant to [section 14(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(1B): repealed, on 1 April 2015, by [section 14(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(1C) heading: inserted, on 1 April 2019, by [section 132(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1(1C): inserted, on 1 April 2019, by [section 132(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1(1D) heading: inserted, on 1 April 2019, by [section 132(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1(1D): inserted, on 1 April 2019, by [section 132(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CE 1(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 24(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1(2): replaced, on 1 April 2015, by [section 14(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3) heading: inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(3): inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1(3B) heading: inserted, on 1 April 2019, by [section 17(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1(3B): inserted, on 1 April 2019, by [section 17(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1(4) heading: inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(4): inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5) heading: inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5): inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 24(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1 list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 17(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **employer**: inserted, on 1 April 2019, by [section 17(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 17(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **income year**: inserted, on 1 April 2019, by [section 132(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1 list of defined terms **New Zealand**: inserted, on 1 April 2019, by [section 17(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **non-resident**: inserted, on 1 April 2019, by [section 17(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **payday**: inserted, on 1 April 2019, by [section 132(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CE 1 list of defined terms **PAYE income payment**: inserted, on 1 April 2019, by [section 17(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **PAYE-related overpayment**: inserted, on 1 April 2019, by [section 132(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CE 1 list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 17(3)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 132(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55476) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -5324,20 +5361,29 @@ benefit before reduction × offshore period ÷ earning period.
 
 **When subsection (8) applies**
 
-(7) Subsection (8) applies when an employer to whom [section RD 22(2B)](#DLM1519988) (Returns for amounts of tax paid to Commissioner) and [section 46(1)](../1994/166-tax-administration-act-1994.md#DLM351398) of the Tax Administration Act 1994 apply—
-
-- (a) has made an election under [section RD 7B](#DLM7269557) (Treatment of certain benefits under employee share schemes) to withhold and pay an amount of tax in relation to a benefit received by an employee share scheme beneficiary under this section; or
-- (b) is required to furnish an employer monthly schedule under [section 46(6B)](../1994/166-tax-administration-act-1994.md#DLM351398) of the Tax Administration Act 1994 in relation to a benefit received by an employee share scheme beneficiary under this section.
+(7) Subsection (8) applies when an employer is required to provide employment income information under [sections RD 22(3)](#DLM1519988) (Providing employment income information to Commissioner) and [23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) of the Tax Administration Act 1994, as modified by [section 23K](../1994/166-tax-administration-act-1994.md#LMS191845) of that Act, in relation to a benefit received under an employee share scheme.
 
 **Deferral of income recognition**
 
-(8) Despite [section CE 1(1)(d)](#DLM1512779), the employee share scheme beneficiary is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
+(8) Despite [section CE 1(1)(d)](#DLM1512779), the employee share scheme beneficiary is treated as deriving employment income in relation to the benefit on the ESS deferral date.
 
-amount, amount of tax, consideration, deduction, employee, employee share scheme, employee share scheme beneficiary, employer, employer monthly schedule, employment income, foreign-sourced amount, income, market value, non-residents’ foreign-sourced income, pay, PAYE income payment form period, replacement employee share scheme, resident in New Zealand, share, share scheme taxing date
+**Meaning of ESS deferral date**
+
+(9) For the purposes of this section and [sections RD 6](#DLM1519950) and [RD 7B](#DLM7269557) (which relate to employee share schemes), the **ESS deferral date** is the 20th day after the share scheme taxing date for the employee share scheme beneficiary.
+
+amount, amount of tax, consideration, deduction, employee, employee share scheme, employee share scheme beneficiary, employer, employment income, employment income information, ESS deferral date, foreign-sourced amount, income, market value, non-residents’ foreign-sourced income, pay, replacement employee share scheme, resident in New Zealand, share, share scheme taxing date
 
 <details><summary>Amendment history</summary>
 
 - Section CE 2: replaced, on 29 September 2018, by [section 19](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175226) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(7): replaced, on 1 April 2019, by [section 20(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(8): amended, on 1 April 2019, by [section 20(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(9) heading: inserted, on 1 April 2019, by [section 20(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2(9): inserted, on 1 April 2019, by [section 20(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 20(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 20(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms **ESS deferral date**: inserted, on 1 April 2019, by [section 20(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2 list of defined terms **PAYE income payment form period**: repealed, on 1 April 2019, by [section 20(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -10927,7 +10973,7 @@ amount, exempt income, income
 
 **Definition**
 
-(5) In this section and [sections CW 42](#DLM1513271) and [CW 43](#DLM1513273), **tax charity** means,—
+(5) **Tax charity** means,—
 
 - (a) a trustee, a society, or an institution, registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (b) a trustee, a society, or an institution (the **entity**), that—
@@ -10950,6 +10996,7 @@ amount, business, charitable purpose, council-controlled organisation, day of fi
 - Section CW 41(4): substituted, on 1 April 2008, by [section 331](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172401) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 41(5) heading: added, on 1 July 2008, by [section 20(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(5): added, on 1 July 2008, by [section 20(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(5): amended, on 1 April 2019, by [section 140](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145095) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 41(5)(a): amended, on 29 March 2018 (with effect on 1 July 2008), by [section 37(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12286) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 41(5)(b): amended, on 29 March 2018 (with effect on 1 July 2008), by [section 37(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12286) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 41(5)(c): amended, on 29 March 2018 (with effect on 1 July 2008), by [section 37(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12286) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -12064,6 +12111,7 @@ employee, employer, fringe benefit, subsidised transport
 
 - (a) as an employee share loan:
 - (b) under a share purchase scheme:
+- (bb) as an amount that is a PAYE-related overpayment:
 - (c) *\[Repealed\]*
 - (d) as an advance of salary and wages, if,—
   - (i) in the period for which the employer is required to forward a return to the Commissioner under [sections RD 25 to RD 63](#DLM1519997) (which relate to fringe benefit tax), the total outstanding of such advances to the employee is no more than $2,000; and
@@ -12073,13 +12121,15 @@ employee, employer, fringe benefit, subsidised transport
 
 (3) The employer provides a fringe benefit in a tax year in which the loan is owing. The circumstances in which a loan is owing include a case in which, under the arrangement for the loan, an amount is payable in the future, or would be payable in the future if a particular event happened, and the employee or an associated person is or would be liable to pay the amount.
 
-amount, arrangement, associated person, employee, employee share loan, employer, employment-related loan, fringe benefit, income, pay, share purchase scheme, tax year
+amount, arrangement, associated person, employee, employee share loan, employer, employment-related loan, fringe benefit, income, pay, PAYE-related overpayment, share purchase scheme, tax year
 
 2004 No 35 s [CX 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CX 10(2)(bb): inserted, on 1 April 2019, by [section 143(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55485) (and see [section 143(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55485) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CX 10(2)(c): repealed, on 1 April 2011, by [section 16(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CX 10 list of defined terms **PAYE-related overpayment**: inserted, on 1 April 2019, by [section 143(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55485) (and see [section 143(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55485) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CX 10 list of defined terms **superannuation fund**: repealed, on 1 April 2011, by [section 16(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186401) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -12551,11 +12601,27 @@ employee, fringe benefit, income tax, income year, PAYE income payment, quarter
 
 #### CX 27 Assistance with tax returns
 
-An employer’s assistance with the preparation of an employee’s income statement or return of income is not a fringe benefit when the expenditure incurred in providing the assistance is expenditure for which the employee would have been allowed a deduction, if it had been incurred by the employee, under [section DB 3](#DLM1513576) (Determining tax liabilities).
+**Not fringe benefit**
 
-deduction, employee, employer, fringe benefit, income statement, return of income
+(1) An employer’s assistance with the preparation of an employee’s return of income is not a fringe benefit when the expenditure incurred in providing the assistance is expenditure for which the employee would have been allowed a deduction, if it had been incurred by the employee, under [section DB 3](#DLM1513576) (Determining tax liabilities).
+
+**Employees’ returns of income**
+
+(2) For the purposes of this section, an employee’s return of income includes the income information held by the Commissioner and set out in the employee’s pre-populated account referred to in [section 22D(5)](../1994/166-tax-administration-act-1994.md#LMS191588) of the Tax Administration Act 1994.
+
+deduction, employee, employer, fringe benefit, return of income
 
 2004 No 35 s [CX 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 27(1) heading: inserted, on 1 April 2019, by [section 144(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55486) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CX 27(1): amended, on 1 April 2019, by [section 144(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55486) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CX 27(2) heading: inserted, on 1 April 2019, by [section 144(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55486) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CX 27(2): inserted, on 1 April 2019, by [section 144(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55486) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CX 27 list of defined terms **income statement**: repealed, on 1 April 2019, by [section 144(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55486) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM1513391"></a>
 
@@ -13482,15 +13548,28 @@ amount, exempt income, income year, non-complying trust, taxable distribution
 
 **When this section applies**
 
-(1) This section applies for the purposes of [section FM 8](#DLM1516642) (Transactions between group companies: income) when a company that is part of a consolidated group derives an amount from a transaction or arrangement with another company that is part of the same group and the amount would not be income if the group were 1 company.
+(1) This section applies when a company that is part of a consolidated group derives an amount referred to in [section FM 8(3)](#DLM1516642) (Transactions between group companies: income) from a transaction or arrangement with another company that is part of the same group and the amount would not be income if the group were 1 company.
 
 **Excluded income**
 
-(2) The amount is excluded income of the company.
+(1B) An amount that is referred to in [section FM 8(2)](#DLM1516642) and not in section FM 8(3) is excluded income.
+
+**Excluded income**
+
+(2) To the extent to which the amount is not an amount referred to in [section FM 8(3)(d)](#DLM1516642), the amount is excluded income of the company.
 
 amount, company, consolidated group, excluded income, income
 
 2004 No 35 s [HB 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 60(1): replaced, on 1 April 2019, by [section 41(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) (and see [section 41(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CX 60(1B) heading: inserted, on 1 April 2019, by [section 146(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) (and see [section 146(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CX 60(1B): inserted, on 1 April 2019, by [section 146(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) (and see [section 146(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CX 60(2): amended, on 1 April 2019, by [section 41(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Avoidance arrangements
 
@@ -28669,7 +28748,8 @@ amount, deduction, depreciation loss, dispose, improvement, lease, lessee, own, 
 (1) **Depreciable property** is property that, in normal circumstances, might reasonably be expected to decline in value while it is used or available for use—
 
 - (a) in deriving assessable income; or
-- (b) in carrying on a business for the purpose of deriving assessable income.
+- (b) in carrying on a business for the purpose of deriving assessable income; or
+- (c) in deriving exempt income, and it is used in performing research and development activities.
 
 Subsections (2) to (4) expand on this subsection.
 
@@ -28692,9 +28772,17 @@ Subsections (2) to (4) expand on this subsection.
 
 (4) For the purposes of this subpart, a person who owns a geothermal well is, for the geothermal energy proving period, treated as acquiring the well as property that declines in value and is to be available for use in carrying on a business for the purpose of deriving assessable income.
 
-acquire, assessable income, business, depreciable intangible property, depreciable property, geothermal energy proving period, geothermal well, property
+acquire, assessable income, business, depreciable intangible property, depreciable property, geothermal energy proving period, geothermal well, property, research and development activities
 
 2004 No 35 s [EE 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 6(1)(b): amended, on 1 April 2019, by [section 6(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110245) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section EE 6(1)(c): inserted, on 1 April 2019, by [section 6(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110245) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section EE 6 list of defined terms **research and development activities**: inserted, on 1 April 2019, by [section 6(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110245) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
 
 <a id="DLM1514512"></a>
 
@@ -53125,7 +53213,7 @@ amount, associated person, business, company, deduction, double tax agreement, e
 
 - (a) financial arrangements entered into by a natural person, or an excess debt entity, or another member of the New Zealand group, if the financial arrangement—
   - (i) provides funds to the natural person, the entity, or another member of the group; and
-  - (ii) gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction; and:
+  - (ii) gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction; and
   - (iii) the deduction is not denied under [section FH 3](#LMS65823) (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under [section FH 7](#LMS65831) or [FH 11](#LMS65839) (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 - (b) fixed-rate foreign equity or fixed-rate shares that are—
   - (i) issued by the entity or another member of the New Zealand group; and
@@ -55969,7 +56057,8 @@ amount, company, consolidated group, income year
 - (b) an amount arising under [section EW 31](#DLM1515304) (Base price adjustment formula) from—
   - (i) the disposal of a financial arrangement to which the financial arrangements rules apply; or
   - (ii) the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not consolidated group companies for the whole term of the arrangement; or
-- (c) a dividend under [section CD 4(1)](#DLM1512548) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under [section FM 35](#DLM1516725) as part of the consolidated group.
+- (c) a dividend under [section CD 4(1)](#DLM1512548) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under [section FM 35](#DLM1516725) as part of the consolidated group; or
+- (d) the amount of a dividend derived by a local authority from an entity referred to in [section CW 10(3)](#DLM1513148) (Dividend within New Zealand wholly-owned group).
 
 amount, arrangement, company, consolidated group, dividend, excluded income, financial arrangement, financial arrangements rules, income, money lent, pay, trading stock
 
@@ -55978,6 +56067,8 @@ amount, arrangement, company, consolidated group, dividend, excluded income, fin
 <details><summary>Amendment history</summary>
 
 - Section FM 8(3)(b)(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years, except for a tax position that is inconsistent with subsection (1) and is taken in a tax return filed before 14 September 2011), by [section 72(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985860) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FM 8(3)(c): amended, on 1 April 2019, by [section 100(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) (and see [section 100(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section FM 8(3)(d): inserted, on 1 April 2019, by [section 100(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) (and see [section 100(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12313) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -60357,6 +60448,65 @@ arrangement, assessable income, associated, business, double tax agreement, good
 - Section GB 54(1)(h)(ii): amended (with effect on 1 July 2018), on 18 March 2019, by [section 204(2)(c)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145151) (and see [section 204(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145151) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GB 54(1)(h)(iii): amended (with effect on 1 July 2018), on 18 March 2019, by [section 204(2)(d)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145151) (and see [section 204(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145151) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section GB 54(1)(i): amended (with effect on 1 July 2018), on 18 March 2019, by [section 204(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145151) (and see [section 204(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145151) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Arrangements involving tax credits for charitable or other public benefit gifts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 205](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55524) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS192378"></a>
+
+#### GB 55 Arrangements involving tax credits for charitable or other public benefit gifts
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person enters into an arrangement; and
+- (b) the arrangement has a purpose or effect of defeating the intent and application of [section LD 1](#DLM1518016) (Tax credits for charitable or other public benefit gifts).
+
+**Credit reduced**
+
+(2) A tax credit under [section LD 1](#DLM1518016) is reduced to the amount that the Commissioner considers would have arisen had the arrangement not occurred.
+
+amount, arrangement, Commissioner, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section GB 55: inserted, on 1 April 2019, by [section 205](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55524) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Arrangements involving research and development tax credits
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 7](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110249) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199595"></a>
+
+#### GB 56 Arrangements involving research and development tax credits
+
+**When this section applies**
+
+(1) This section applies when an arrangement has a purpose or effect, not being a merely incidental purpose or effect, of defeating the intent and application of [subpart LY](#LMS199262) (Research and development tax credits).
+
+**Credit reduced**
+
+(2) A person’s entitlement to a research and development tax credit is reduced to the amount that the Commissioner thinks appropriate, whether or not the person is a party to the arrangement.
+
+arrangement, eligible research and development expenditure, goods, research and development tax credit, services
+
+<details><summary>Amendment history</summary>
+
+- Section GB 56: inserted, on 1 April 2019, by [section 7](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110249) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
 
@@ -67196,7 +67346,7 @@ company, exit level, foreign PIE equivalent, investor, life fund PIE, life insur
 
 (4) Each investor’s interest in the investment as a proportion of the value of their entitlement must not differ from the average value for the group and the investment by 2.5% or more unless—
 
-- (a) the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it; and:
+- (a) the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it; and
 - (b) the excess in any difference between the proportion for the investor and the average value for the group arises from differences between the notified investor rates of those investors in the group.
 
 **Supplementary dividends**
@@ -70889,38 +71039,37 @@ charitable purposes, consideration, financial arrangement, financial arrangement
 
 (1) This section applies to—
 
-- (a) a person (**person A**) who—
+- (a) a person who—
   - (i) is registered on the register of charitable entities under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) for a period; and
   - (ii) derives exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to charities) in the same period; and
   - (iii) is deregistered as a charitable entity on the end date:
-- (b) a person (**person B**) who derives exempt income under [section CW 42](#DLM1513271) for a period that comes to an end on the end date.
+- (b) *\[Repealed\]*
 
 **When this section does not apply**
 
 (2) This section does not apply if—
 
-- (a) for person A, they are re-registered on the register of charitable entities within 1 year of the end date:
-- (b) for person B, they meet the requirements of [section CW 42(1)](#DLM1513271) within 1 year of the end date.
+- (a) the person is re-registered on the register of charitable entities within 1 year of the end date:
+- (b) the person’s end date arises because they are a company and shares in them are disposed of, and the disposal is for market value consideration:
+- (c) the person would, but for this paragraph, have $10,000 or less income under this section on their end date.
 
 **Treatment of income**
 
-(3) Person A or person B, as applicable, has an amount of income derived on the day that is 1 year after the end date that is equal to the value of assets that the person held on the end date less the liabilities of the person on that date, but ignoring—
+(3) The person has an amount of income derived on the day that is 1 year after the end date that is equal to the current market value, on the end date, of assets that the person has on the end date less the current market value, on the end date, of liabilities that the person has on the end date, but ignoring:
 
 - (a) assets that are disposed of or transferred within 1 year of the end date, together with any rights and obligations, to another person—
   - (i) for charitable purposes:
-  - (ii) in accordance with the person’s rules described in subsection (4):
+  - (ii) in accordance with the person’s rules set out in the register of charitable entities immediately before the person’s removal from the register:
 - (b) assets received from the Crown—
   - (i) to settle a Treaty of Waitangi claim:
   - (ii) in accordance with the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463):
-- (c) assets other than money gifted or left to the person when they met the requirements to derive exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271):
-- (d) assets that are land set apart in a Maori reservation for the purposes of a marae or meeting place under [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of the Te Ture Whenua Maori Act 1993.
+- (c) assets that are not money and are gifted or bequeathed to the person when they met the requirements to derive exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271):
+- (d) assets that are land set apart in a Maori reservation for the purposes of a marae or meeting place under [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of the Te Ture Whenua Maori Act 1993:
+- (e) assets that are shares in companies, if this section applies to the companies and their end dates are the same as the person’s end date.
 
 **Person’s rules**
 
-(4) In subsection (3)(a)(ii), the person’s rules are, as appropriate—
-
-- (a) for person A, the person’s rules set out in the register of charitable entities immediately before the person’s removal from the register:
-- (b) for person B, the governing instrument that applies immediately before the end date.
+(4) *\[Repealed\]*
 
 **Negative amounts**
 
@@ -70935,19 +71084,38 @@ charitable purposes, consideration, financial arrangement, financial arrangement
   - (i) all assets of any kind; and
   - (ii) all liabilities, including debts, charges, duties, contracts, or other obligations, whether present, future, actual, contingent, payable, or to be observed or performed in New Zealand or elsewhere.
 
-**Meaning of end date**
+**Definitions**
 
-(7) In this section, **end date** means—
+(7) In this section,—
 
-- (a) for person A, the day of final decision:
-- (b) for person B, the day on which the requirements of [section CW 42(1)](#DLM1513271) are no longer met.
+**end date** means, for a person, the day of final decision
 
-amount, asset, charitable purpose, day of final decision, end date, exempt income, income, liabilities, New Zealand, real property, share, year
+**current market value** means—
+
+- (a) for an asset or liability for which [section HR 11](#DLM6200526) gives a value for the purposes of this Act, that value:
+- (b) for an asset or liability for which [section HR 11](#DLM6200526) does not give a value for the purposes of this Act,—
+  - (i) the market value of the asset or liability; but
+  - (ii) if the person uses the Public Benefit Entity International Not-for-Profit Accounting Standard 17 (the **standard**), the fair value of the asset or liability under the standard.
+
+amount, asset, charitable purpose, current market value, day of final decision, end date, exempt income, income, liabilities, New Zealand, real property, share, year
 
 <details><summary>Amendment history</summary>
 
 - Section HR 12: replaced, on 29 March 2018 (with effect on 6 April 2016), by [section 137](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175379) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HR 12(1)(a): amended, on 1 April 2019, by [section 226(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(1)(b): repealed, on 1 April 2019, by [section 226(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(2) heading: replaced, on 1 April 2019, by [section 226(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(2): replaced, on 1 April 2019, by [section 226(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(3): amended, on 1 April 2019, by [section 226(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(3)(a)(ii): replaced, on 1 April 2019, by [section 226(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(3)(c): amended, on 1 April 2019, by [section 226(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section HR 12(3)(d): inserted (with effect on 14 April 2014), on 18 March 2019, by [section 226(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(3)(e): inserted, on 1 April 2019, by [section 226(8)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(4) heading: repealed, on 1 April 2019, pursuant to [section 226(9)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(4): repealed, on 1 April 2019, by [section 226(9)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(7) heading: replaced, on 1 April 2019, by [section 226(10)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12(7): replaced, on 1 April 2019, by [section 226(10)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HR 12 list of defined terms **current market value**: inserted, on 1 April 2019, by [section 226(11)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55560) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -71655,40 +71823,40 @@ amount, company, corresponding income year, loss balance, net income, non-comply
 
 **Priority uses**
 
-(1) A person’s loss balance carried forward under [section IA 3(4)](#DLM1517691) to a tax year, and a person’s unused specified activity net loss, must—
+(1) A person’s loss balance carried forward under [section IA 3(4)](#DLM1517691) to a tax year, must—
 
 - (a) first, be subtracted from their net income, so far as it extends, for the tax year; and
-- (b) secondly, to the extent of a remaining loss balance carried forward under [section IA 2(2)](#DLM1517687), or the amount of unused specified activity net loss referred to in section IA 2(4)(g), be included in their tax loss for the tax year.
+- (b) secondly, to the extent of a remaining loss balance carried forward under [section IA 2(2)](#DLM1517687), be included in their tax loss for the tax year.
 
 **Unused specified activity net losses subtracted before loss balance**
 
-(1B) In subsection (1)(a), the unused specified activity net loss is subtracted from net income before the loss balance.
+(1B) *\[Repealed\]*
 
 **Order for unused specified activity net losses**
 
-(1C) In subsection (1)(a), the unused specified activity net loss is subtracted in the order in which it arose. The order in which it arose is to be determined by applying [section IA 9(4)](#DLM1517711) to the unused specified activity net loss as if it were a tax loss component referred to in that section.
+(1C) *\[Repealed\]*
 
 **Relationship with other provisions in this subpart**
 
 (2) [Sections IA 5](#DLM1517695) and [IA 8 to IA 10](#DLM1517708) override this section.
 
-company, loss balance, net income, tax loss, tax loss component, tax year, unused specified activity net loss
+company, loss balance, net income, tax loss, tax year
 
 2004 No 35 s [IE 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section IA 4(1): amended, on 1 April 2018, by [section 141(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section IA 4(1)(b): amended, on 1 April 2018, by [section 141(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1): amended, on 1 April 2019, by [section 142(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) (and see [section 142(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1)(b): amended, on 1 April 2019, by [section 142(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) (and see [section 142(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 4(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 56(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226550) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 4(1B) heading: inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section IA 4(1B): inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section IA 4(1C) heading: inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section IA 4(1C): inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1B) heading: repealed, on 1 April 2019, pursuant to [section 142(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) (and see [section 142(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1B): repealed, on 1 April 2019, by [section 142(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) (and see [section 142(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1C) heading: repealed, on 1 April 2019, pursuant to [section 142(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) (and see [section 142(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1C): repealed, on 1 April 2019, by [section 142(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) (and see [section 142(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 4(2) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 56(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226550) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 4(2): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 56(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226550) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 4 list of defined terms **tax loss component**: inserted, on 1 April 2018, by [section 141(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section IA 4 list of defined terms **unused specified activity net loss**: inserted, on 1 April 2018, by [section 141(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4 list of defined terms **tax loss component**: repealed, on 1 April 2019, by [section 142(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4 list of defined terms **unused specified activity net loss**: repealed, on 1 April 2019, by [section 142(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175393) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -73965,15 +74133,26 @@ amount, income tax liability, tax year, terminal tax, total tax credit
 - (a) first, a non-refundable tax credit:
 - (b) second, a tax credit for a supplementary dividend:
 - (c) third, a tax credit for an imputation credit:
-- (d) fourth, a refundable tax credit.
+- (cb) fourth, a research and development tax credit under [section LY 1(3)(b)](#LMS199229):
+- (cc) fifth, a research and development tax credit under [section LY 1(3)(a)](#LMS199229):
+- (d) sixth, a refundable tax credit.
 
 **Remaining tax credits**
 
 (2) A person who has satisfied their income tax liability under subsection (1) must deal with their remaining tax credits for the tax year under [section LA 5](#DLM1517901).
 
-imputation credit, income tax liability, non-refundable tax credit, refundable tax credit, supplementary dividend, tax credit, tax year, total tax credit
+imputation credit, income tax liability, non-refundable tax credit, refundable tax credit, research and development tax credit, supplementary dividend, tax credit, tax year, total tax credit
 
 2004 No 35 ss [BC 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [BC 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [BC 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [KD 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 3A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LE 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section LA 4(1)(cb): inserted, on 1 April 2019, by [section 8(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110250) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 4(1)(cc): inserted, on 1 April 2019, by [section 8(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110250) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 4(1)(d): amended, on 1 April 2019, by [section 8(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110250) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 4 list of defined terms **research and development tax credit**: inserted, on 1 April 2019, by [section 8(3)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110250) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
 
 <a id="DLM1517901"></a>
 
@@ -73995,17 +74174,34 @@ imputation credit, income tax liability, non-refundable tax credit, refundable t
 
 (4) A person uses a tax credit for an imputation credit by applying [section LE 2](#DLM1518028), [LE 2B](#DLM3113117), or [LE 3](#DLM1518034) (which relate to the use of remaining tax credits).
 
+**Research and development tax credits**
+
+(4B) A person’s research and development tax credit is used by—
+
+- (a) first, the Commissioner refunding the tax credit up to a maximum of $255,000, by treating it as a refundable tax credit and applying [section LA 6(2)](#DLM1517903), if the person—
+  - (i) meets the corporate eligibility criteria in [section MX 2](#DLM6767137) (Corporate eligibility criteria); and
+  - (ii) meets the wage intensity criteria in [section MX 3](#DLM6767139) (Wage intensity criteria); and
+  - (iii) does not derive exempt income, ignoring exempt income under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to income from dividends); and
+  - (iv) is not associated with a person that derives exempt income, ignoring exempt income under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148):
+- (b) secondly, applying [section LY 8](#LMS199257) (Carry forward for remaining research and development tax credits), to the extent to which paragraph (a) does not apply to the tax credit.
+
 **Refundable credits**
 
 (5) The Commissioner refunds a refundable tax credit by applying [section LA 6](#DLM1517903), [LA 7](#DLM1517905), or [LA 8](#DLM1517907).
 
-Commissioner, foreign attributed income, foreign income tax, imputation credit, income tax, non-refundable tax credit, refundable tax credit, supplementary dividend, tax credit
+associated person, Commissioner, exempt income, foreign attributed income, foreign income tax, imputation credit, income tax, listed company, non-refundable tax credit, refundable tax credit, research and development tax credit, supplementary dividend, tax credit
 
 2004 No 35 ss [BC 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [BC 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section LA 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by [section 85](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186429) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section LA 5(4B) heading: inserted, on 1 April 2019, by [section 9(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 5(4B): inserted, on 1 April 2019, by [section 9(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 5 list of defined terms **associated person**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 5 list of defined terms **exempt income**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 5 list of defined terms **listed company**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section LA 5 list of defined terms **research and development tax credit**: inserted, on 1 April 2019, by [section 9(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110251) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
 
@@ -74203,7 +74399,7 @@ amount, tax credit
 
 **When this section applies**
 
-(1) This section applies in a tax year when an employer provides the Commissioner with an employer monthly schedule that shows an amount of tax withheld from a PAYE income payment of a person who is an employee.
+(1) This section applies in a tax year when an employer provides the Commissioner with employment income information that shows an amount of tax withheld from a PAYE income payment of a person who is an employee.
 
 **Amount of credit**
 
@@ -74215,17 +74411,22 @@ amount, tax credit
 
 - (a) the employer is a close company; and
 - (b) the employer and the person are associated persons, or the employer and the spouse, civil union partner, or de facto partner of the person are associated persons; and
-- (c) the employer withheld the amount of tax for the PAYE income payment shown in the employer monthly schedule.
+- (c) the employer withheld the amount of tax for the PAYE income payment shown in their employment income information.
 
 **Exclusions**
 
-(4) The person's credit is extinguished if the Commissioner does not receive an employer monthly schedule for the relevant amount of tax, or when the relevant particulars of the schedule are incorrect. However, the credit is restored to the person if the relevant matter is corrected and, for the purposes of this section, it is as if the error had not been made.
+(4) The person's credit is extinguished if the Commissioner does not receive employment income information for the relevant amount of tax, or when the relevant particulars of the schedule are incorrect. However, the credit is restored to the person if the relevant matter is corrected and, for the purposes of this section, it is as if the error had not been made.
 
-amount, amount of tax, associated person, close company, Commissioner, employee, employer, employer monthly schedule, pay, PAYE income payment, tax credit
+amount, amount of tax, associated person, close company, Commissioner, employee, employer, employment income information, pay, PAYE income payment, tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section LB 1: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 312](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400837) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 1(1): amended, on 1 April 2019, by [section 153(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175404) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 1(3)(c): amended, on 1 April 2019, by [section 153(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175404) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 1(4): amended, on 1 April 2019, by [section 153(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175404) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 1 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 153(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175404) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 1 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 153(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175404) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -74966,7 +75167,7 @@ charitable or other public benefit gift, charitable purpose, community housing e
 (1) This section applies to a person who—
 
 - (a) is an employee whose employer—
-  - (i) files by electronic means an employer monthly schedule and a PAYE income payment form with particulars relating to the person's PAYE income payments for a pay period; and
+  - (i) provides employment income information by electronic means with particulars relating to the person's PAYE income payments for a pay period; and
   - (ii) agrees to offer payroll giving to their employees; and
 - (b) chooses to make a payroll donation in the pay period from an amount derived as pay.
 
@@ -74994,18 +75195,23 @@ total donations × 33⅓%.
 
 **Meaning of pay for payroll donation purposes**
 
-(7) For the purposes of this section, and [sections LD 8(1)](#DLM2781418) and [24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994, **pay**, for a person,—
+(7) For the purposes of this section, and [sections LD 8(1)](#DLM2781418) and [124ZG](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994, **pay**, for a person,—
 
 - (a) means an amount referred to in [section RD 5(1)(a) or (b)(i)](#DLM1519947) (Salary or wages); and
 - (b) includes any similar amount earned by an employee in the normal course of their employment; and
 - (c) *\[Repealed\]*
 
-amount, amount of tax, employee, employer, employer monthly schedule, employment, non-refundable tax credit, pay, pay period, PAYE income payment, PAYE income payment form, payroll donation, salary or wages, tax credit
+amount, amount of tax, employee, employer, employment, employment income information, non-refundable tax credit, pay, pay period, PAYE income payment, payroll donation, salary or wages, tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section LD 4: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 4(1)(a)(i): amended, on 1 April 2019, by [section 158(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LD 4(7): amended, on 1 April 2019, by [section 232](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55563) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LD 4(7)(c): repealed, on 7 January 2010, by [section 74](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516260) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LD 4 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 158(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LD 4 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 158(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LD 4 list of defined terms **PAYE income payment form**: repealed, on 1 April 2019, by [section 158(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175409) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -75021,18 +75227,22 @@ amount, amount of tax, employee, employer, employer monthly schedule, employment
 
 (2) The tax credit is extinguished if—
 
-- (a) the Commissioner does not receive an employer monthly schedule and PAYE income payment form for the relevant payroll donation:
+- (a) the Commissioner does not receive the employment income information relating to the relevant payroll donation:
 - (b) the relevant particulars filed are incorrect.
 
 **When matters corrected**
 
 (3) Despite subsection (2), the credit is restored to the person if the relevant matter is corrected and, for the purposes of this section, it is as if the error had never been made.
 
-amount, Commissioner, employer, employer monthly schedule, pay period, PAYE income payment form, payroll donation, tax credit
+amount, Commissioner, employer, employment income information, pay period, payroll donation, tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section LD 5: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 5(2)(a): amended, on 1 April 2019, by [section 159(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175410) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LD 5 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 159(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175410) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LD 5 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 159(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175410) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LD 5 list of defined terms **PAYE income payment form**: repealed, on 1 April 2019, by [section 159(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175410) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -77737,6 +77947,416 @@ amount, income, income year, interest, land, mineral miner, mining development e
 
 </details>
 
+<a id="LMS199262"></a>
+
+### Subpart LY Research and development tax credits
+
+<details><summary>Amendment history</summary>
+
+- Subpart LY: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199229"></a>
+
+#### LY 1 Research and development tax credits
+
+**Purpose**
+
+(1) The purpose of this subpart is to—
+
+- (a) provide a tax credit (a **research and development tax credit**) as an incentive to a person for performing, or contracting for the performance of, activities to create new knowledge, or new or improved processes, services, or goods; and
+- (b) ensure that activities, expenditure and losses do not inappropriately qualify for research and development tax credits.
+
+**General structure of this subpart**
+
+(2) In this subpart—
+
+- (a) **research and development activity** is defined in [section LY 2](#LMS199234), along with other key terms:
+- (b) [section LY 3](#LMS199236) provides when this subpart applies:
+- (c) the amount of a person’s research and development tax credit for a tax year is calculated under [section LY 4](#LMS199239) by reference to their expenditure or loss in relation to their research and development activities. [Sections LY 5](#LMS199242), [LY 6](#LMS199245), and [LY 7](#LMS199249) provide detailed rules as to what is eligible expenditure:
+- (d) [section LY 8](#LMS199257) provides for the carry forward of unused research and development tax credits from the current tax year:
+- (e) [section LY 9](#LMS199259) provides an empowering provision for the Governor-General to make Orders in Council to maintain the lists in [schedules 21](#LMS199577) and [21B](#LMS199580) (which relate to activities and expenditure or loss for the research and development tax credit):
+- (f) [section LY 10](#LMS199261) provides for a 5-yearly evaluation of the research and development tax credit regime.
+
+**Tax credit**
+
+(3) A person has a tax credit for the tax year equal to the total of—
+
+- (a) their credit calculated under [section LY 4](#LMS199239); and
+- (b) their credit carried forward and credited to the year, as provided by [section LY 8](#LMS199257).
+
+**Tax credit: joint venturers’ apportionment**
+
+(4) Despite subsection (3), a person who is a member of a joint venture in relation to research and development activities has a tax credit for the tax year equal to their proportion of their interest in the income of the joint venture.
+
+**Anti-avoidance**
+
+(5) [Section GB 56](#LMS199595) (Arrangements involving research and development tax credits) provides a specific anti-avoidance provision.
+
+**Expenditure or loss: GST**
+
+(6) For the purposes of calculating the amount of a person’s expenditure or loss, [section DB 2](#DLM1513574) (Goods and services tax) is applied to the amounts.
+
+amount, goods, income year, research and development activity, research and development tax credit, services, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LY 1: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199234"></a>
+
+#### LY 2 Key terms
+
+**Meaning of core research and development activity**
+
+(1) **Core research and development activity**—
+
+- (a) means an activity that—
+  - (i) is conducted using a systematic approach; and
+  - (ii) has a material purpose of creating new knowledge, or new or improved processes, services, or goods; and
+  - (iii) has a material purpose of resolving scientific or technological uncertainty; but
+- (b) does not include an activity, if knowledge required to resolve the uncertainty, described in paragraph (a)(iii), is—
+  - (i) publicly available:
+  - (ii) deducible by a competent professional in the relevant scientific or technological field; and
+- (c) does not include an activity to the extent to which it is performed outside New Zealand; and
+- (d) does not include an activity to the extent to which it is described in schedule 21, [part A](#LMS199575).
+
+**Meaning of research and development activity**
+
+(2) **Research and development activity**, for a person, means an activity that is—
+
+- (a) a core research and development activity:
+- (b) a supporting research and development activity.
+
+**Meaning of supporting research and development activity**
+
+(3) **Supporting research and development activity**—
+
+- (a) means an activity that has the only or main purpose of, is required for, and integral to, conducting a person’s core research and development activity; but
+- (b) does not include an activity to the extent to which it is described in schedule 21, [part B](#LMS199576).
+
+core research and development activity, goods, New Zealand, research and development activity, services, supporting research and development activity
+
+<details><summary>Amendment history</summary>
+
+- Section LY 2: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199236"></a>
+
+#### LY 3 When this subpart applies
+
+**When this subpart applies**
+
+(1) This subpart applies for a person for an income year, if—
+
+- (a) the person or a joint venture of which the person is a member performs a core research and development activity in New Zealand, or, if the person does not perform a core research and development activity in New Zealand, a research and development contractor performs a core research and development activity in New Zealand on behalf of the person as part of a business that the contractor carries on in New Zealand through a fixed establishment in New Zealand; and
+- (b) the person or a joint venture of which the person is a member carries on a business in New Zealand through a fixed establishment in New Zealand; and
+- (c) the person or a joint venture of which the person is a member may use the results of the relevant core research and development activity and any related supporting research and development activities for no consideration, or the results of the relevant core research and development activity and any related supporting research and development activity are—
+  - (i) owned by the person:
+  - (ii) if the person is a company, owned by another company that is resident in New Zealand or in a country with which New Zealand has a double tax treaty, and the other company is in the same group of companies as the person:
+  - (iii) owned by a joint venture of which the person is a member; and
+- (d) where the person is part of the in-year approval pilot under [section 68CB](../1994/166-tax-administration-act-1994.md#LMS200910) or [68CC](../1994/166-tax-administration-act-1994.md#LMS200911) of the Tax Administration Act 1994, the relevant research and development activity and the person, as applicable, are approved under those sections. If the Commissioner declines to approve the relevant research and development activity or the person under the in-year approval pilot, the person may choose to ignore this paragraph.
+
+**When this subpart does not apply**
+
+(2) Despite subsection (1), this subpart does not apply for a person, for an income year,—
+
+- (a) if they fail to file a return of income for the income year on or before the date that is 1 year after the latest date for them to file the return of income for the year under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994:
+- (b) if they receive a Callaghan Innovation Growth Grant, or they are directly or indirectly controlled by, or associated with, a recipient of a Callaghan Innovation Growth Grant:
+- (c) to the extent to which the person is a research and development contractor for another person (**person B**) in relation to a research and development activity, if person B carries on a business in New Zealand through a fixed establishment in New Zealand:
+- (d) if the person is, or is directly or indirectly controlled by, or is associated with,—
+  - (i) a Crown research institute:
+  - (ii) a district health board:
+  - (iii) a tertiary education organisation:
+- (e) if the person is a member of a joint venture or a partner in a partnership or has owner’s interests for a look-through company, and the person is not resident in New Zealand in the tax year.
+
+**Exception: carry forward**
+
+(3) Despite subsection (1), [sections LY 1(3)(b)](#LMS199229) and [LY 8](#LMS199257) may apply to carry forward a person’s research and development tax credit.
+
+**Special rule: non-business researcher**
+
+(4) For the purposes of subsection (1), a person that is a non-business researcher is treated as carrying on a business in New Zealand through a fixed establishment in New Zealand.
+
+associated, business, core research and development activity, fixed establishment, group of companies, look-through company, New Zealand, non-business researcher, owner’s interestspartner, partnership, research and development contractor, return of income
+
+<details><summary>Amendment history</summary>
+
+- Section LY 3: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199239"></a>
+
+#### LY 4 Calculation of tax credit
+
+**When this section applies: thresholds**
+
+(1) This section applies for a tax year and a person, ignoring, for purposes of this subsection only, [sections HB 1](#DLM3676672) and [HG 2](#DLM1185059) (which relate to entity transparency) and substituting as the relevant person the person’s partnership or look-through company, when—
+
+- (a) the person’s eligible research and development expenditure, together with eligible research and development expenditure for any joint venture of which the person is a member, is $50,000 or more for the year:
+- (b) the person has, for the year, eligible research and development expenditure for an approved research provider performing a research and development activity on behalf of the person.
+
+**Calculation of tax credit**
+
+(2) A person’s research and development tax credit for a tax year is calculated using the formula—
+
+0.15 × total eligible R & D expenditure.
+
+**Definition of item in formula**
+
+(3) In the formula, **total eligible R & D expenditure** means the lesser of—
+
+- (a) $120 million, or the person’s approved research and development cap if the person has an approved research and development cap:
+- (b) the total amount of the person’s eligible research and development expenditure for the corresponding income year.
+
+amount, approved research and development cap, approved research provider, eligible research and development expenditure, look-through company, loss, partnership, research and development activity, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LY 4: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199242"></a>
+
+#### LY 5 Eligible research and development expenditure
+
+**Eligible research and development expenditure**
+
+(1) For the purposes of this subpart, **eligible research and development expenditure**—
+
+- (a) means expenditure or loss, described in schedule 21B, [part A](#LMS199575), to the extent to which the expenditure or loss is incurred on a research and development activity for the income year; but
+- (b) does not include expenditure or loss, to the extent to which the expenditure or loss is described in schedule 21B, [part B](#LMS199576):
+- (c) does not include expenditure or loss that would have been incurred in the absence of the research and development activity, if—
+  - (i) the research and development activity is performed in the course of commercial production; and
+  - (ii) the expenditure or loss is not in relation to an employee’s contribution to a research and development activity.
+
+**Modification of eligible research and development expenditure**
+
+(2) Despite subsection (1), for an amount that is otherwise eligible research and development expenditure,—
+
+- (a) an amount that is for a research and development contractor to perform research and development activities for the person is only eligible research and development expenditure to the extent to which [section LY 6](#LMS199245) provides:
+- (b) an amount that is incurred on a research and development activity performed outside New Zealand, or is a payment of salary or wages to a non-resident, or is a payment for a service performed by a non-resident is only eligible research and development expenditure to the extent to which [section LY 7](#LMS199249) provides.
+
+**No double dip for contractors and others**
+
+(3) A person does not have eligible research and development expenditure to the extent to which the relevant expenditure or loss is eligible research and development expenditure of another person.
+
+amount, eligible research and development expenditure, income year, loss, New Zealand, non-resident, pay, research and development activity, research and development contractor, salary or wages
+
+<details><summary>Amendment history</summary>
+
+- Section LY 5: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199245"></a>
+
+#### LY 6 Contracted research and development expenditure
+
+**When this section applies**
+
+(1) This section applies for a person for the purposes of [section LY 5(2)(a)](#LMS199242) if the person has an amount of expenditure or loss (**contracted research and development expenditure**) for a research and development contractor to perform research and development activities for them.
+
+**Calculation of eligible research and development expenditure: contracted research and development expenditure**
+
+(2) For the purposes of [section LY 5(2)(a)](#LMS199242), eligible research and development expenditure includes an amount of contracted research and development expenditure, described in subsection (1), to the extent of the amount calculated using the formula—
+
+contract amount − ineligible expenditure.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **contract amount** means the amount of consideration paid or payable by the person to a contractor to perform research and development activities:
+- (b) **ineligible expenditure** means the contractor’s expenditure or loss in relation to performing the research and development activity, to the extent to which the expenditure or loss is not eligible research and development expenditure under [section LY 5(1)](#LMS199242), treating the contractor as the relevant person for the purposes of that section.
+
+**Relationship with subject matter**
+
+(4) If an amount of contracted research and development expenditure, described in subsection (1), is also foreign research and development expenditure, described in [section LY 7(1)](#LMS199249), then section LY 7 overrides this section in relation to that amount.
+
+amount, eligible research and development expenditure, loss, research and development activity, research and development contractor
+
+<details><summary>Amendment history</summary>
+
+- Section LY 6: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199249"></a>
+
+#### LY 7 Foreign research and development expenditure
+
+**When this section applies**
+
+(1) This section applies for a person for the purposes of [section LY 5(2)(b)](#LMS199242) if the person has an amount of expenditure or loss (**foreign research and development expenditure**) that—
+
+- (a) is incurred on a supporting research and development activity performed outside New Zealand:
+- (b) is a payment of salary or wages to a non-resident person, and the non-resident performs the relevant activity in New Zealand:
+- (c) is a payment for a service performed by a non-resident person, and the non-resident performs the relevant activity in New Zealand.
+
+**Calculation of eligible research and development expenditure: foreign research and development expenditure**
+
+(2) For the purposes of [section LY 5(2)(b)](#LMS199242), **eligible research and development expenditure** includes an amount of foreign research and development expenditure, described in subsection (1), to the extent the amount is less than or equal to the lesser of—
+
+- (a) the amount given by the formula in subsection (3):
+- (b) the amount given by the formula in subsection (5).
+
+**Actual overseas expenditure amount**
+
+(3) For the purposes of subsection (2)(a), the amount is calculated using the formula—
+
+contract amount − ineligible expenditure + foreign in-house amount.
+
+**Definition of items in formula**
+
+(4) In the formula in subsection (3),—
+
+- (a) **contract amount** means the amount of foreign research and development expenditure, described in subsection (1)(a) and (c), for another person (a **foreign contractor**) to perform research and development activities on behalf of the person:
+- (b) **ineligible expenditure** means the foreign contractor’s expenditure or loss in relation to performing the research and development activities, to the extent to which the expenditure or loss is not eligible research and development expenditure under [section LY 5(1)](#LMS199242), treating the foreign contractor as the relevant person for the purposes of that section:
+- (c) **foreign in-house amount** means the amount of foreign research and development expenditure, described in subsection (1), under [section LY 5(1)](#LMS199242) but ignoring amounts for a foreign contractor to perform research and development activities for the person.
+
+**Capped overseas expenditure amount**
+
+(5) For the purposes of subsection (2)(b), the amount is calculated using the formula—
+
+0.1 × total NZ R & D expenditure ÷ 0.9.
+
+**Definition of item in formula**
+
+(6) In the formula in subsection (5), **total NZ R & D expenditure** means the amount of eligible research and development expenditure under [section LY 5](#LMS199242), but excluding any amount in relation to foreign research and development expenditure, described in subsection (1).
+
+amount, core research and development activity, eligible research and development expenditure, loss, New Zealand, non-resident, research and development activity
+
+<details><summary>Amendment history</summary>
+
+- Section LY 7: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199257"></a>
+
+#### LY 8 Carry forward for remaining research and development tax credits
+
+**Carry forward**
+
+(1) For the purposes of [section LA 5(4B)](#DLM1517901) (Treatment of remaining credits), a person’s remaining research and development tax credit for a tax year is carried forward to the next tax year and credited under [section LY 1(3)(b)](#LMS199229) for that next tax year.
+
+**Carry forward: exception**
+
+(2) Despite subsection (1), if the person is a company, the remaining tax credit is extinguished and must not be carried forward and credited, unless the continuity rules in subsection (3) are met.
+
+**Continuity rules**
+
+(3) For a company, the remaining tax credit is carried forward and credited if a group of persons exists that has, for the continuity period,—
+
+- (a) minimum voting interests in the company that total 49% or more; and
+- (b) when a market value circumstance exists for the company in the continuity period, minimum market value interests in the company that total 49% or more.
+
+**Some definitions**
+
+(4) In this section,—
+
+**continuity period** means the period that starts on the first day of the income year that corresponds to the tax year in which the research and development tax credit first arises and ends on the last day of the income year that corresponds to the tax year to which the credit is being carried forward and credited to:
+
+**minimum market value interest** means the lowest market value interest that a person has in the company for the continuity period:
+
+**minimum voting interest** means the lowest voting interest that a person has in the company for the continuity period.
+
+**Credits for earlier income years**
+
+(5) Despite a breach of continuity under subsection (3), a person’s remaining research and development tax credit for an earlier tax year is carried forward to a tax year (**year A**) and credited under [section LY 1(3)(b)](#LMS199229) to the extent to which—
+
+- (a) the requirements for continuity of ownership would be met if the continuity period included only part of the income year of the company that corresponds to year A; and
+- (b) the company provides the Commissioner with adequate financial statements relating to the continuity period, calculating the amount of the person’s income tax liability for the relevant part of the corresponding income year.
+
+**Credits for year of breach**
+
+(6) Despite a breach of continuity under subsection (3), a person’s remaining research and development tax credit is carried forward to the tax year (**year B**) from year A and credited under [section LY 1(3)(b)](#LMS199229) to the extent to which—
+
+- (a) the requirements for continuity of ownership would be met if the continuity period included only part of the income year of the company that corresponds to year A; and
+- (b) the company provides the Commissioner with adequate financial statements relating to the continuity period, calculating the amount of the person’s research and development tax credit for the relevant part of the corresponding income year.
+
+company, continuity period, corresponding income year, group of persons, income year, market value circumstance, market value interest, minimum market value interest, minimum voting interest, research and development tax credit, tax credit, tax year, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section LY 8: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199259"></a>
+
+#### LY 9 Orders in Council
+
+**Purpose**
+
+(1) The purpose of subsection (2) is to provide a power to maintain the intent of the research and development tax credit regime in accordance with its stated purpose in [section LY 1(1)](#LMS199229).
+
+**Order in Council**
+
+(2) The Governor-General may, by Order in Council made on the joint recommendation of the Minister of Revenue and the Minister of Research, Science, and Innovation,—
+
+- (a) add the description of an activity or of an expenditure or loss, as applicable, to—
+  - (i) [schedule 21](#LMS199577):
+  - (ii) [schedule 21B](#LMS199580):
+- (b) remove the description of an activity or of an expenditure or loss, as applicable, from—
+  - (i) [schedule 21](#LMS199577):
+  - (ii) [schedule 21B](#LMS199580).
+
+**Recommendation**
+
+(3) Before making a recommendation referred to in subsection (2), the Ministers must be satisfied that—
+
+- (a) they have consulted with persons they consider to be appropriate in light of the relevant addition or removal; and
+- (b) they have had regard to—
+  - (i) the purpose in [section LY 1(1)](#LMS199229) and maintaining the intent of the definitions of research and development activity and eligible research and development expenditure; and
+  - (ii) the effect of the recommendation on the creation of new scientific or technological knowledge; and
+  - (iii) the fiscal impact of the recommendation.
+
+**Application for future tax years**
+
+(4) An addition or removal by Order in Council under this section must apply for the income year corresponding to the tax year after the tax year in which it is made, and subsequent income years.
+
+**Sunset**
+
+(5) An Order in Council under this section expires on the date that is 3 years after the last day of the tax year that the Order first applies for.
+
+eligible research and development expenditure, income year, loss, research and development activity, research and development tax credits, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LY 9: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199261"></a>
+
+#### LY 10 Evaluation
+
+The Minister of Research, Science and Innovation will lay a report before the House of Representatives as soon as practicable after the end of the 2023–24 tax year, and every 5 years subsequent, objectively and independently evaluating the research and development tax credit regime in terms of all of the following:
+
+- (a) the delivery of the policy intent of the regime:
+- (b) the stimulation of spending on research and development activities:
+- (c) the compliance costs of the regime:
+- (d) the administration of the regime:
+- (e) the compliance with the legal requirements of the regime by taxpayers:
+- (f) any other criteria specified by the Minister of Research, Science and Innovation.
+
+research and development activities, research and development tax credits
+
+<details><summary>Amendment history</summary>
+
+- Section LY 10: inserted, on 1 April 2019, by [section 10](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110287) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
 <a id="DLM1518360"></a>
 
 ### Subpart LZ Terminating provisions
@@ -80032,7 +80652,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $26,156:
+- (a) **prescribed amount** is $26,572:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -80056,7 +80676,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 April 2018, by [section 52(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406) (and see [section 52(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section ME 1(3)(a): amended, on 1 April 2019, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/239-income-tax-minimum-family-tax-credit-order-2018.md) (and see [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/239-income-tax-minimum-family-tax-credit-order-2018.md) for application) of the Income Tax (Minimum Family Tax Credit) Order 2018 (LI 2018/239).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -80299,15 +80919,26 @@ amount, apply, Commissioner, family scheme income, tax credit, tax year, WFF tax
 - (a) a value for family scheme income as directed by [section MF 3(2)(c)](#DLM1518582); and
 - (b) the amounts of family tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, minimum family tax credit, Best Start tax credit, and Best Start credit abatement set out in [sections MD 3](#DLM1518515), [MD 4](#DLM1518522), [MD 11](#DLM1518543), [MD 12](#DLM1518546), [MD 13](#DLM1518553), [ME 1](#DLM1518564), [MG 2](#LMS63785), and [MG 3](#LMS63788).
 
+**Adjustments to instalment amount: abating WFF tax credit and minimum family tax credit**
+
+(3B) Despite subsection (3), when the Commissioner expects that the total of the parts of the instalments paid and still to be paid to a person for a tax year that relate to the person’s estimated tax credit under [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) for the tax year will differ from the person’s entitlement to a tax credit under sections MD 1 and ME 1 for the tax year if the Commissioner were, for the remaining instalments for the tax year, to pay to the person the part of the amount of the instalment calculated under subsection (3) that relates to amounts of family tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, and minimum family tax credit set out in [sections MD 3](#DLM1518515), [MD 4](#DLM1518522), [MD 11](#DLM1518543), [MD 12](#DLM1518546), [MD 13](#DLM1518553), and [ME 1](#DLM1518564), the Commissioner may—
+
+- (a) decrease the amount of the person’s remaining instalments for the tax year to offset all or part of the expected excess; or
+- (b) increase the amount of the person’s remaining instalments for the tax year to offset all or part of the expected shortfall.
+
 **Instalment shown in complete dollars**
 
 (4) The instalment is to be shown in a notice of entitlement in complete dollars.
 
-amount, Best Start credit abatement, Best Start tax credit, child tax credit, Commissioner, family credit abatement, family scheme income, family tax credit, in-work tax credit, minimum family tax credit, notice of entitlement, parental tax credit, relationship period, tax credit
+amount, Best Start credit abatement, Best Start tax credit, child tax credit, Commissioner, family credit abatement, family scheme income, family tax credit, in-work tax credit, minimum family tax credit, notice of entitlement, parental tax credit, pay, relationship period, tax credit, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section MF 4: replaced, on 1 July 2018, by [section 20](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512345) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 4(3B) heading: inserted, on 1 April 2019, by [section 240(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145164) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 4(3B): inserted, on 1 April 2019, by [section 240(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145164) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 4 list of defined terms **pay**: inserted, on 1 April 2019, by [section 240(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145164) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section MF 4 list of defined terms **tax year**: inserted, on 1 April 2019, by [section 240(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145164) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -82473,6 +83104,7 @@ imputation credit, imputation debit, life insurer, policyholder base
 - (e) *\[Repealed\]*
 - (eb) *\[Repealed\]*
 - (f) income tax paid by a tax credit under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
+- (fb) income tax paid by crediting a research and development tax credit against income tax liability; or
 - (g) further income tax applied under [section OB 69](#DLM1518881) to pay income tax or provisional tax; or
 - (gb) *\[Repealed\]*
 - (h) *\[Repealed\]*
@@ -82489,7 +83121,7 @@ imputation credit, imputation debit, life insurer, policyholder base
 
 (5) No amount may give rise to more than 1 imputation credit.
 
-amount, category A income, Commissioner, company, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, notice, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee
+amount, category A income, Commissioner, company, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, notice, pay, provisional tax, research and development tax credit, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee
 
 2004 No 35 s [ME 4(1)(a), (1C), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -82499,6 +83131,7 @@ amount, category A income, Commissioner, company, further income tax, ICA compan
 - Section OB 4(3)(c): substituted, on 1 July 2010, by [section 381(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(e): repealed, on 1 April 2017, by [section 189(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 4(3)(eb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 189(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 4(3)(fb): inserted, on 1 April 2019, by [section 11(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110288) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section OB 4(3)(gb): repealed, on 1 April 2017, by [section 189(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 4(3)(h): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 92(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324111) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 4(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 112(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388851) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -82506,6 +83139,7 @@ amount, category A income, Commissioner, company, further income tax, ICA compan
 - Section OB 4 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 189(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 4 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section OB 4 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 381(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4 list of defined terms **research and development tax credit**: inserted, on 1 April 2019, by [section 11(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110288) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section OB 4 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -82691,6 +83325,30 @@ amount, attributed PIE income, ICA company, imputation credit, multi-rate PIE
 <details><summary>Amendment history</summary>
 
 - Section OB 9B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 384(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400937) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="LMS199393"></a>
+
+#### OB 9C ICA credit for research and development tax credit
+
+**Credit**
+
+(1) An ICA company has an imputation credit for the amount of research and development tax credit it is entitled to.
+
+**Table reference**
+
+(2) The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 7C (Research and development tax credits).
+
+**Credit date**
+
+(3) The credit date is the date the company files its return of income for the income year.
+
+amount, ICA company, imputation credit, research and development tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section OB 9C: inserted, on 1 April 2019, by [section 12](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110291) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
 
@@ -85450,6 +86108,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 | 6 | Amount of tax withheld for resident passive income | day on which amount is withheld | [section OB 8](#DLM1518714) |
 | 7 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OB 9](#DLM1518716) |
 | 7B | Attributed PIE income with imputation credit | day of attribution | [section OB 9B](#DLM2569615) |
+| 7C | Research and development tax credits | day on which return of income for income year is filed | [section OB 9C](#LMS199393) |
 | 8 | *\[Repealed\]* |  |  |
 | 9 | *\[Repealed\]* |  |  |
 | 10 | *\[Repealed\]* |  |  |
@@ -85478,6 +86137,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 - Table O1 row 5B: inserted, on 1 April 2008, by [section 497](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172837) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Table O1 row 5C: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 214(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 7B: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 399(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O1 row 7C: inserted, on 1 April 2019, by [section 13](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110293) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Table O1 row 8: repealed, on 1 April 2017, by [section 214(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 9: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 399(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O1 row 10: repealed, on 1 April 2017, by [section 214(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -87579,6 +88239,7 @@ amount, dividend, exempt income, imputation credit, income tax, Maori authority,
 - (a) income tax paid for a tax year before the 2004–05 tax year; or
 - (b) income tax paid for income derived when the Maori authority was not a Maori authority; or
 - (c) income tax paid by a credit under [section LE 1](#DLM1518026) (Tax credits for imputation credits); or
+- (cb) income tax paid by crediting a research and development tax credit against income tax liability; or
 - (cb) *\[Repealed\]*
 - (d) further income tax applied under [section OK 23](#DLM1519400) to pay income tax or provisional tax.
 
@@ -87586,13 +88247,15 @@ amount, dividend, exempt income, imputation credit, income tax, Maori authority,
 
 (4) The credit date is the day the tax is paid.
 
-further income tax, income, income tax, Maori authority, Maori authority credit, pay, provisional tax, tax year
+further income tax, income, income tax, Maori authority, Maori authority credit, pay, research and development tax credit, provisional tax, tax year
 
 2004 No 35 s [MK 4(1)(a), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OK 2(3)(cb): inserted, on 1 April 2019, by [section 14(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110294) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section OK 2(3)(cb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 220](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832602) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 2 **research and development tax credit**: inserted, on 1 April 2019, by [section 14(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110294) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
 
@@ -87709,6 +88372,30 @@ amount, attributed PIE income, imputation credit, multi-rate PIE
 <details><summary>Amendment history</summary>
 
 - Section OK 6B: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 117(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819719) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+<a id="LMS199428"></a>
+
+#### OK 6C MACA research and development tax credit
+
+**Credit**
+
+(1) A Maori authority has a Maori authority credit for the amount of research and development tax credit it is entitled to.
+
+**Table reference**
+
+(2) The Maori authority credit in subsection (1) is referred to in table O17: Maori authority credits, row 6C (Research and development tax credits).
+
+**Credit date**
+
+(3) The credit date is the date the Maori authority files its return of income for the income year.
+
+amount, ICA company, imputation credit, research and development tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section OK 6C: inserted, on 1 April 2019, by [section 15](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110297) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 
 </details>
 
@@ -88239,6 +88926,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 | 5 | Maori authority credit attached to distribution derived | day on which distribution is paid | [section OK 5](#DLM1519349) |
 | 6 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OK 6](#DLM1519351) |
 | 6B | Attributed PIE income with imputation credit | day of attribution | [section OK 6B](#DLM4050500) |
+| 6C | Research and development tax credits | day on which return of income for income year is filed | [section OK 6C](#LMS199428) |
 | 7 | *\[Repealed\]* |  |  |
 | 8 | RWT withheld | day on which amount withheld | [section OK 8](#DLM1519355) |
 | 9 | Reversal of debit for tax advantage arrangement | debit date for debit | [section OK 9](#DLM1519357) |
@@ -88248,6 +88936,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 - Table O17 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O17 row 4B: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 225(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O17 row 6B: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 118(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819722) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Table O17 row 6C: inserted, on 1 April 2019, by [section 16](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110299) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Table O17 row 7: repealed, on 1 April 2017, by [section 225(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -88432,7 +89121,7 @@ amount, company, imputation credit account, imputation group, resident imputatio
 
 - (a) [section OP 7](#DLM1519425), row 2 (payment of tax):
 - (b) [section OP 8](#DLM1519427), row 3 (deposit in tax pooling account):
-- (bb) *\[Repealed\]*
+- (bb) [section OP 11C](#LMS199454), row 6C (Research and development tax credits):
 - (c) [section OP 12](#DLM1519435), row 7 (dividend derived with imputation credit).
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
@@ -88465,7 +89154,7 @@ company, consolidated imputation group, imputation credit, imputation credit acc
 
 <details><summary>Amendment history</summary>
 
-- Section OP 5(2)(bb): repealed, on 29 March 2018 (with effect on 1 April 2009), by [section 173](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12334) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 5(2)(bb): replaced, on 1 April 2019, by [section 17](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110300) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section OP 5(2)(c): amended, on 1 April 2017, by [section 227(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(2)(d): repealed, on 1 April 2017, by [section 227(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(2)(e): repealed (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -88583,6 +89272,7 @@ apply, Commissioner, company, consolidated group, consolidated imputation group,
 - (f) *\[Repealed\]*
 - (fb) *\[Repealed\]*
 - (g) income tax paid by crediting an amount under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
+- (gb) income tax paid by crediting a research and development tax credit against income tax liability; or
 - (h) further income tax applied under [section OB 65](#DLM1518870) or [OB 66](#DLM1518872) (which relate to further income tax) to pay income tax or provisional tax; or
 - (i) income tax paid by crediting further income tax under [section OB 69(3)](#DLM1518881) (Further income tax paid satisfying liability for income tax).
 
@@ -88590,7 +89280,7 @@ apply, Commissioner, company, consolidated group, consolidated imputation group,
 
 (4) The credit date is the day the tax is paid.
 
-amount, category A income, Commissioner, company, consolidated imputation group, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax pooling account, tax year, trustee
+amount, category A income, Commissioner, company, consolidated imputation group, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, research and development tax credit, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax pooling account, tax year, trustee
 
 2004 No 35 s [ME 11(1)(a), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -88599,8 +89289,10 @@ amount, category A income, Commissioner, company, consolidated imputation group,
 - Section OP 7(3)(d): substituted, on 1 July 2010, by [section 447(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7(3)(f): repealed, on 1 April 2017, by [section 228(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 7(3)(fb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 228(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 7(3)(gb): inserted, on 1 April 2019, by [section 18(1)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110301) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section OP 7 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 228(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 7 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 447(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7 list of defined terms **research and development tax credit**: inserted, on 1 April 2019, by [section 18(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110301) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section OP 7 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 447(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 447(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -88710,6 +89402,30 @@ amount, consolidated imputation group, further income tax, imputation credit, pa
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS199454"></a>
+
+#### OP 11C Consolidated ICA credit for research and development tax credit
+
+**Credit**
+
+(1) A consolidated imputation group has an imputation credit for the amount of research and development tax credit that a group company is entitled to.
+
+**Table reference**
+
+(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 6C (Research and development tax credits).
+
+**Credit date**
+
+(3) The credit date is the date the group company files its return of income for the income year.
+
+amount, company, consolidated imputation group, imputation credit, research and development tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section OP 11C: inserted, on 1 April 2019, by [section 19](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110304) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
 
 <a id="DLM1519435"></a>
 
@@ -89756,6 +90472,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 | 5 | Allocation from excess company | day of notice of allocation | [section OP 10](#DLM1519431) |
 | 6 | Further income tax paid | day of payment | [section OP 11](#DLM1519433) |
 | 6B | *\[Repealed\]* |  |  |
+| 6C | Research and development tax credits | day on which return of income for income year is filed | [section OP 11C](#LMS199454) |
 | 7 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OP 12](#DLM1519435) |
 | 8 | *\[Repealed\]* |  |  |
 | 9 | *\[Repealed\]* |  |  |
@@ -89777,6 +90494,7 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 
 - Table O19 row 1: repealed, on 29 March 2018 (with effect on 1 April 2008), by [section 177](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175426) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Table O19 row 6B: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 239(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Table O19 row 6C: inserted, on 1 April 2019, by [section 20](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110306) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Table O19 row 8: repealed, on 1 April 2017, by [section 239(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 9: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 459(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O19 row 13: repealed, on 1 April 2017, by [section 239(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -91825,7 +92543,7 @@ amount, amount of tax, apply, Commissioner, dividend, dividend treated as intere
 
 - (a) the month in column H, if—
   - (i) the person’s return of income for the income year was linked to a tax agent as described in subsection (4); or
-  - (ii) the person has asked for an income statement under [section 80C](../1994/166-tax-administration-act-1994.md#DLM352140) of the Tax Administration Act 1994 or has been sent an income statement under [section 80D](../1994/166-tax-administration-act-1994.md#DLM352149) of that Act, and the Commissioner has been notified that a tax agent will respond to the income statement sent to the person; or
+  - (ii) *\[Repealed\]*
 - (b) the month in column G in any other case.
 
 **First occurrence of month**
@@ -91839,7 +92557,7 @@ amount, amount of tax, apply, Commissioner, dividend, dividend treated as intere
 
 (4) For the purposes of subsection (2)(a)(i), a return of income is linked to a tax agent if the Commissioner has been notified that the return is to be filed by the tax agent who has an extension of time under [section 37(4)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994.
 
-ask, Commissioner, corresponding income year, income statement, notify, pay, return of income, tax agent, tax year, terminal tax
+ask, Commissioner, corresponding income year, notify, pay, return of income, tax agent, tax year, terminal tax
 
 2004 No 35 s [MC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -91847,7 +92565,9 @@ ask, Commissioner, corresponding income year, income statement, notify, pay, ret
 
 - Section RA 13(1)(b): amended (with effect from 1 April 2008), on 29 May 2008, by [section 38(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328079) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RA 13(2)(a)(i): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 112(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546348) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section RA 13(2)(a)(ii): repealed, on 1 April 2019, by [section 245(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55573) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RA 13 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RA 13 list of defined terms **income statement**: repealed, on 1 April 2019, by [section 245(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55573) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -92255,13 +92975,14 @@ amount of income × tax rate.
 
 (4) If the taxpayer derives a dividend to which subsection (2) applies, they do not have a credit under [section LE 1](#DLM1518026) (Tax credits for imputation credits) for an imputation credit attached to the dividend.
 
-amount, dividend, filing taxpayer, imputation credit, non-filing taxpayer, non-resident passive income, NRWT, schedular income, schedular income tax liability, terminal tax
+amount, dividend, filing taxpayer, imputation credit, non-resident passive income, NRWT, schedular income, schedular income tax liability, terminal tax
 
 2004 No 35 ss [BC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RB 3(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 497(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178692) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RB 3 list of defined terms **non-filing taxpayer**: repealed, on 1 April 2019, by [section 246](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55574) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -92352,22 +93073,24 @@ provisional tax, provisional tax rules
 (2) Despite subsection (1), the following persons do not pay provisional tax:
 
 - (a) a company that does not have a fixed establishment in New Zealand and is not treated as resident in New Zealand:
-- (b) a person who meets the requirements of [section 33AA(1)](../1994/166-tax-administration-act-1994.md#DLM6803656) of the Tax Administration Act 1994:
-- (c) a non-resident contractor who has not been given an exemption certificate by the Commissioner for the tax year:
+- (b) *\[Repealed\]*
+- (c) a non-resident contractor who has not been given an exemption by the Commissioner for the tax year:
 - (d) a multi-rate PIE that does not choose to calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
 **No obligation**
 
 (3) A person has no obligation to pay provisional tax for a tax year if their residual income tax for the preceding tax year is $2,500 or less.
 
-Commissioner, company, exemption certificate, fixed establishment, multi-rate PIE, New Zealand, non-resident, non-resident contractor, pay, provisional tax, resident in New Zealand, residual income tax, tax year
+Commissioner, company, fixed establishment, multi-rate PIE, New Zealand, non-resident, non-resident contractor, pay, provisional tax, resident in New Zealand, residual income tax, tax year
 
 2004 No 35 [ss MB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “provisional taxpayer”
 
 <details><summary>Amendment history</summary>
 
-- Section RC 3(2)(b): amended, on 1 April 2016, by [section 137](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505164) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RC 3(2)(b): repealed, on 1 April 2019, by [section 247](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55575) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RC 3(2)(c): amended, on 1 April 2019, by [section 183(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175433) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RC 3(2)(d): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 498(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 3 list of defined terms **exemption certificate**: repealed, on 1 April 2019, by [section 183(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175433) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RC 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 498(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 3 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 498(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -92429,7 +93152,9 @@ corresponding income year, final instalment, instalment date, pay, provisional t
 
 (5B) A person must use the AIM method under [section RC 7B](#LMS42723) to determine their provisional tax liability for the tax year (the **current tax year**), other than a transitional year, if the person—
 
-- (a) has chosen to use the AIM method for the current tax year on or before the first instalment date for them under the AIM method, and the current tax year is not a transitional year; and
+- (a) has chosen to either—
+  - (i) use the AIM method for the current tax year on or before their first instalment date under the AIM method; or
+  - (ii) change part-year to use the AIM method for their remaining instalment dates under the AIM method for the current tax year, and they use either the standard method or GST ratio method at the beginning of the current tax year and, before changing to use the AIM method, they met all of their provisional tax obligations under the relevant method, from the beginning of the current tax year; and
 - (b) has an AIM-capable accounting system that is up-to-date for relevant tax law for the corresponding income year and for determinations under [section 91AAX](../1994/166-tax-administration-act-1994.md#LMS38235) of the Tax Administration Act 1994 for the corresponding income year; and
 - (c) has—
   - (i) annual gross income of $5,000,000 or less for the tax year before the current tax year:
@@ -92467,6 +93192,7 @@ AIM-capable accounting system, amount, annual gross income, business, Commission
 - Section RC 5(4): amended, on 1 October 2008, by [section 39](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328080) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RC 5(5B) heading: inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5B): inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5B)(a): replaced, on 1 April 2019, by [section 248(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55576) (and see [section 248(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55576) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 5(5C) heading: inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5(5C): inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 5 list of defined terms **AIM-capable accounting system**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
@@ -92739,6 +93465,10 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 - (b) if the person has a 2-month taxable period under [section 15](../1985/141-goods-and-services-tax-act-1985.md#DLM83096) of the Goods and Services Tax Act 1985, on the group of 6 instalment dates in the months set out in either schedule 3, [part A](#DLM1523250), columns A, B, C, D, E, and F or in schedule 3, part A, columns A1, B1, C1, D1, E1, and F1 that corresponds to the due dates for their GST returns. The amount of each instalment is provided by [section RC 10B](#LMS42733); or
 - (c) if the person has a 1-month taxable period under [section 15](../1985/141-goods-and-services-tax-act-1985.md#DLM83096) of the Goods and Services Tax Act 1985, on the 12 instalment dates in the months set out in schedule 3, [part A](#DLM1523250), columns A to F1 for their corresponding income year. The amount of each instalment is provided by [section RC 10B](#LMS42733).
 
+**Part-year change into AIM**
+
+(4C) A person who chooses to change to the AIM method under [section RC 5(5B)(a)(ii)](#DLM1519810) must use the relevant remaining instalment dates for them under the AIM method. The amount of each relevant instalment is calculated under [section RC 10B](#LMS42733).
+
 **Provisional tax when GST paid on 6-monthly basis**
 
 (5) A person liable to pay provisional tax who pays GST on a 6-monthly basis must pay provisional tax on the 2 interest instalment dates for the tax year in the months set out in schedule 3, [part A](#DLM1523250), columns C and F for their corresponding income year. This subsection applies to a person with an initial provisional tax liability other than 1 who pays GST on a 6-monthly basis and starts a taxable activity within 30 days before the date of instalment C.
@@ -92786,6 +93516,8 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 - Section RC 9(4)(bb): inserted, on 1 April 2018, by [section 37(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(4B) heading: inserted, on 1 April 2018, by [section 37(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(4B): inserted, on 1 April 2018, by [section 37(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 9(4C) heading: inserted, on 1 April 2019, by [section 249(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55577) (and see [section 249(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55577) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RC 9(4C): inserted, on 1 April 2019, by [section 249(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55577) (and see [section 249(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55577) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RC 9(6): amended, on 1 April 2018, by [section 37(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(7): amended, on 1 April 2008, by [section 529(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9): amended, on 1 April 2008, by [section 529(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -92879,13 +93611,28 @@ amount, balance date, initial provisional tax liability, pay, provisional tax, r
 
 #### RC 10B Calculating amount of instalment for periods using AIM method
 
-For a person who uses the AIM method, the amount of provisional tax payable on an instalment date for a tax year is the amount calculated using an AIM-capable accounting system for the 2-monthly or monthly period given by schedule 3, [part AB](#LMS42767) (Payment of provisional tax and terminal tax) for the applicable instalment date.
+**Calculating amount for full-year AIM method**
+
+(1) For a person who uses the AIM method, the amount of provisional tax payable on an instalment date for a tax year is the amount calculated using an AIM-capable accounting system for the 2-monthly or monthly period given by schedule 3, [part AB](#LMS42767) (Payment of provisional tax and terminal tax) for the applicable instalment date.
+
+**Calculating amount when part-year change into AIM method**
+
+(2) For a person who chooses to change to the AIM method under [section RC 5(5B)(a)(ii)](#DLM1519810), the amount of provisional tax payable on a remaining instalment date for a tax year is given by subsection (1), except for the first remaining instalment date. Subsection (3) provides the calculation for the first remaining instalment date.
+
+**Calculating when part-year change into AIM method: first remaining instalment**
+
+(3) For the purposes of subsection (2), the amount of provisional tax payable for the first remaining instalment date is the total amount, year to date including the firstRD remaining instalment date, that would have been payable if the person had used the AIM method from the beginning of the tax year, less the amount of provisional tax the person has paid, before the change, under the relevant non-AIM method for the tax year.
 
 AIM-capable accounting system, instalment date, person, provisional tax
 
 <details><summary>Amendment history</summary>
 
 - Section RC 10B: inserted, on 1 April 2018, by [section 39(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912498) (and see [section 39(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912498) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 10B(1) heading: inserted, on 1 April 2019, by [section 250(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55578) (and see [section 250(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55578) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RC 10B(2) heading: inserted, on 1 April 2019, by [section 250(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55578) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RC 10B(2): inserted, on 1 April 2019, by [section 250(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55578) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RC 10B(3) heading: inserted, on 1 April 2019, by [section 250(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55578) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RC 10B(3): inserted, on 1 April 2019, by [section 250(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55578) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -93987,7 +94734,7 @@ amount of tax, Commissioner, employee, employer, ESCT rules, FBT, FBT rules, fri
 - (b) [sections LA 6](#DLM1517903), [LB 1](#DLM1517915), and [LD 4](#DLM2781407) (which relate to tax credits); and
 - (c) [sections RD 3 to RD 24](#DLM1519941); and
 - (d) [sections RP 2 to RP 16](#DLM1520503) (which relate to PAYE intermediaries); and
-- (e) [sections 24](../1994/166-tax-administration-act-1994.md#DLM350722), [24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632), [48](../1994/166-tax-administration-act-1994.md#DLM351538), [124H to 124R](../1994/166-tax-administration-act-1994.md#DLM2459370), [133](../1994/166-tax-administration-act-1994.md#DLM355695), [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110), and [sections 167 to 169](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994.
+- (e) [subparts 3C](../1994/166-tax-administration-act-1994.md#LMS191829) and [3D](../1994/166-tax-administration-act-1994.md#LMS191855), [sections 22AA](../1994/166-tax-administration-act-1994.md#LMS191640), [124H to 124R](../1994/166-tax-administration-act-1994.md#DLM2459370), [133](../1994/166-tax-administration-act-1994.md#DLM355695), [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110), [sections 167 to 169](../1994/166-tax-administration-act-1994.md#DLM357456), and [schedules 4](../1994/166-tax-administration-act-1994.md#LMS195583) and [5](../1994/166-tax-administration-act-1994.md#LMS195590) of the Tax Administration Act 1994.
 
 **Application**
 
@@ -94004,7 +94751,7 @@ employer, PAYE income payment, PAYE rules
 <details><summary>Amendment history</summary>
 
 - Section RD 2(1)(b): substituted, on 6 January 2010, by [section 502](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401082) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 2(1)(e): replaced, on 18 March 2019, by [section 251(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55579) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 2(1)(e): replaced, on 1 April 2019, by [section 251(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55579) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -94136,31 +94883,56 @@ amount, close company, employee, income, income year, pay, pay period, PAYE inco
 
 #### RD 4 Payment of amounts of tax to Commissioner
 
-**Payments monthly or fortnightly**
+**Payments monthly or twice-monthly**
 
-(1) An employer or PAYE intermediary who withholds an amount of tax for a PAYE income payment must pay the amount to the Commissioner as follows
+(1) An employer or PAYE intermediary who withholds an amount of tax for a PAYE income payment must pay the amount to the Commissioner as follows:
 
-- (a) on a monthly basis, if they are an employer to whom [section RD 22(3) or (4)](#DLM1519988) applies:
+- (a) on a monthly basis, if they are an employer to whom subsection (2) applies:
 - (b) for 2 payment periods in a month, if paragraph (a) does not apply.
+
+**Monthly payments**
+
+(2) For the purposes of subsection (1)(a), an employer must pay the amount of tax withheld by the 20th day of the month following the month in which the PAYE income payment is made if they are—
+
+- (a) an employer who—
+  - (i) is not a new employer; and
+  - (ii) has, for the preceding tax year, gross amounts of tax of less than $500,000 withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes):
+- (b) a new employer who has, for the current tax year, gross amounts of tax withheld under [section RA 5(1)(a) and (c)](#DLM1519735) that total less than $500,000.
+
+**Twice-monthly payments**
+
+(3) An employer to whom subsection (1)(b) applies must pay the amount of tax withheld to the Commissioner by the dates referred to in [section RA 15(2)](#DLM1519761) (Payment dates for interim and other tax payments).
 
 **Liability when amount not withheld**
 
-(2) If some or all of the amount of tax for a PAYE income payment is not withheld under subsection (1), the employee in relation to whom the payment is made must—
+(4) If some or all of the amount of tax for a PAYE income payment is not withheld under subsection (1), the employee in relation to whom the payment is required to have been made must pay to the Commissioner under [section RD 21](#DLM1519986) an amount equal to the amount of tax by the 20th day of the month following the month in which the PAYE income payment was made.
 
-- (a) pay an amount equal to the amount of tax to the Commissioner by the 20th day of the month following that in which the PAYE income payment was made; and
-- (b) provide an employer monthly schedule to the Commissioner by the date described in paragraph (a).
+**Amounts aggregated for threshold purposes**
 
-**When taxable activity ends**
+(5) For the purposes of determining whether a threshold referred to in subsection (2)(a)(ii) and (b) is reached, if the employer ends their business and starts a new business, or operates 2 or more businesses at the same time, all amounts of tax withheld must be aggregated.
 
-(3) [Section RA 17](#DLM1519766) (Payment date when RWT exemption certificate expires) overrides subsection (1).
+**Persons treated as single employers**
 
-amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, pay, PAYE income payment, PAYE intermediary
+(6) For the purposes of this section, the following are treated as 1 employer:
 
-2004 No 35 ss [NC 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+- (a) 2 or more companies if they are part of a group of companies at a time in the relevant tax year:
+- (b) all partners in a partnership:
+- (c) all persons in whom property has become vested, or to whom the control of property has passed in the case of—
+  - (i) an estate of a deceased person; or
+  - (ii) a trustee of a trust; or
+  - (iii) a company in liquidation; or
+  - (iv) an assigned estate; or
+  - (v) another fiduciary relationship.
+
+**Threshold changes by Order in Council**
+
+(7) The Governor-General may, on the recommendation of the Minister of Revenue, make an Order in Council amending the threshold amount referred to in subsection (2). Before making the recommendation, the Minister must undertake consultation on the proposed amendment that is appropriate and reasonable for the purposes of this section.
+
+amount, amount of tax, business, Commissioner, company, employee, employer, gross, group of companies, partner, partnership, pay, PAYE income payment, PAYE intermediary, payment periodtax year, trustee
 
 <details><summary>Amendment history</summary>
 
-- Section RD 4(2): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 125(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123538) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 4: replaced, on 1 April 2019, by [section 189](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175436) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -94177,7 +94949,7 @@ amount, amount of tax, Commissioner, employee, employer, employer monthly schedu
 - (a) means a payment of salary, wages, or allowances made to a person in connection with their employment; and
 - (b) includes—
   - (i) a bonus, commission, gratuity, overtime pay, or other pay of any kind; and
-  - (ii) a payment described in subsections (2) to (8); and
+  - (ii) a payment described in subsections (2) to (10); and
   - (iii) an accident compensation earnings-related payment; and
   - (iiib) a payment of earnings compensation under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); and
   - (iv) *\[Repealed\]*
@@ -94231,6 +95003,7 @@ amount, amount of tax, Commissioner, employee, employer, employer monthly schedu
 - (be) weekly income compensation paid under Part 3, [subpart 4](../2014/56-veterans-support-act-2014.md#DLM5537962) of the Veterans’ Support Act 2014:
 - (bf) weekly compensation paid under Part 4, [subpart 5](../2014/56-veterans-support-act-2014.md#DLM5602254) of the Veterans’ Support Act 2014:
 - (bg) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412), [55](../2014/56-veterans-support-act-2014.md#DLM5602413), [58](../2014/56-veterans-support-act-2014.md#DLM5602416), or [59](../2014/56-veterans-support-act-2014.md#DLM5602417) of the Veterans’ Support Act 2014:
+- (bh) the amount of an honorarium that is paid by the Fire and Emergency New Zealand to a volunteer as defined in [section CW 62B(4)](#DLM2539630):
 - (c) a basic grant and independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections.
 
 **Parental leave and preterm baby payments**
@@ -94245,13 +95018,17 @@ amount, amount of tax, Commissioner, employee, employer, employer monthly schedu
 
 (9) An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under [section RD 68](#DLM1520170) is included in salary or wages.
 
-accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension
+**Unrepaid PAYE income overpayments**
+
+(10) An unrepaid PAYE income overpayment that is treated as salary or wages under [section RD 8B(2)(a)](#LMS192761) is included in salary or wages.
+
+accident compensation earnings-related payment, accommodation, amount, de facto partner, employee, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, New Zealand superannuation, pay, salary or wages, schedular payment, unrepaid PAYE income overpayment, veteran’s pension
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “salary or wages”
 
 <details><summary>Amendment history</summary>
 
-- Section RD 5(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 504(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)(b)(ii): amended, on 1 April 2019, by [section 252(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55581) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 5(1)(b)(iiib): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
 - Section RD 5(1)(b)(iv): repealed (with effect on 7 December 2014), on 31 March 2015, by [section 14(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(1)(c)(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 126(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123539) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -94274,6 +95051,7 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 - Section RD 5(6)(be): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(bf): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(bg): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section RD 5(6)(bh): inserted, on 1 April 2019, by [section 252(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55581) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 122(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819725) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 5(7) heading: replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(7): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -94282,10 +95060,13 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 - Section RD 5(8): amended, on 1 April 2015, by [section 138](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736144) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RD 5(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 504(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(9): added (with effect on 1 April 2008), on 6 October 2009, by [section 504(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(10) heading: inserted, on 1 April 2019, by [section 252(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55581) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 5(10): inserted, on 1 April 2019, by [section 252(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55581) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 5 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 504(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms **employee**: inserted (with effect on 1 April 2008), on 27 February 2014, by [section 123(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198346) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RD 5 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 504(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5 list of defined terms **living alone payment**: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section RD 5 list of defined terms **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 252(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55581) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -94304,7 +95085,8 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
   - (ii) a pension:
   - (iii) a retiring or other allowance:
   - (iv) an annuity; or
-- (d) a benefit under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment) in relation to which the employer has made an election under [section RD 7B](#DLM7269557).
+- (d) a benefit under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment) in relation to which the employer has made an election under [section RD 7B](#DLM7269557); or
+- (e) a payment made to them as a person on a shadow payroll.
 
 **Value or amount included in salary or wages**
 
@@ -94317,34 +95099,51 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 
 (3) If the employee receives the benefit otherwise than in cash, the value is treated as paid—
 
-- (a) for a benefit referred to in subsection (1)(d),—
-  - (i) for an employer described in section [CE 2(7)](#DLM1512781) (Benefits under employee share schemes), on the first day of the PAYE income payment form period in which the employee derives the benefit under [section CE 2(8)](#DLM1512781); or
-  - (ii) for employers not described in [section CE 2(7)](#DLM1512781), on the date the benefit vests in the employee:
+- (a) for a benefit referred to in subsection (1)(d), on the ESS deferral date on which the employee is treated as deriving the benefit under [section CE 2(8)](#DLM1512781) (Benefits under employee share schemes); or
 - (ab) *\[Repealed\]*
 - (b) for a benefit referred to in subsection (1)(a) to (c) that constitutes the only salary or wages of the employee, on the last day of the pay period:
 - (c) for a benefit that paragraphs (a) and (b) do not apply to, when the last amount of salary or wages for the pay period is paid.
 
-accommodation, amount, employee, employer, employment, pay, pay period, PAYE income payment form period, salary or wages, share purchase agreement
+**Employees on shadow payrolls**
+
+(4) For the purposes of the PAYE rules, a payment referred to in subsection (1)(e) is treated as paid to the employee—
+
+- (a) on the day that the amount is paid by the non-resident employer, that is the payday for the purposes of [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) and [23J(2)](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994:
+- (b) on the 20th day after the amount is paid by the non-resident employer, that is the 20th day referred to in [section 23J(3)](../1994/166-tax-administration-act-1994.md#LMS191844) of that Act.
+
+**Meaning of payment to person on shadow payroll**
+
+(5) For the purposes of this section, a payment made to a person on a shadow payroll is a PAYE income payment paid by a non-resident employer to a person who undertakes employment services in New Zealand but who remains on the employer’s payroll system in a country or territory outside New Zealand.
+
+accommodation, amount, employee, employer, employment, employment income information, ESS deferral date, New Zealand, non-resident, pay, pay period, PAYE income payment, salary or wages, share purchase agreement
 
 2004 No 35 s [NC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RD 6(1)(d): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(1)(d): amended, on 1 April 2019, by [section 191(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6(1)(d): amended, on 29 September 2018, by [section 190(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(1)(e): inserted, on 1 April 2019, by [section 191(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6(2): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RD 6(3)(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section RD 6(3)(a)(i): amended, on 29 September 2018, by [section 190(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 6(3)(a)(i): amended, on 29 September 2018, by [section 190(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 6(3)(a)(ii): amended, on 29 September 2018, by [section 190(2)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(3)(a): replaced, on 1 April 2019, by [section 191(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6(3)(ab): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 6(3)(ab): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 6(3)(b): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 6(3)(c): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(4) heading: inserted, on 1 April 2019, by [section 191(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(4): inserted, on 1 April 2019, by [section 191(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(5) heading: inserted, on 1 April 2019, by [section 191(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(5): inserted, on 1 April 2019, by [section 191(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 505(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401084) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 6 list of defined terms **amount**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 6 list of defined terms **employer**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RD 6 list of defined terms **PAYE income payment form period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 191(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6 list of defined terms **ESS deferral date**: inserted, on 1 April 2019, by [section 191(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6 list of defined terms **New Zealand**: inserted, on 1 April 2019, by [section 191(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6 list of defined terms **non-resident**: inserted, on 1 April 2019, by [section 191(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6 list of defined terms **PAYE income payment**: inserted, on 1 April 2019, by [section 191(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6 list of defined terms **PAYE income payment form period**: repealed, on 1 April 2019, by [section 191(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6 list of defined terms **share purchase agreement**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -94369,6 +95168,7 @@ accommodation, amount, employee, employer, employment, pay, pay period, PAYE inc
   - (iv) as a result of a retrospective increase in salary or wages, but only to the extent to which it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 - (bb) includes a benefit under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment) in relation to which the employer has made an election under [section RD 7B](#DLM7269557) to withhold an amount of tax; and
 - (c) includes an amount of income that a person derives under [section CE 9](#DLM1512805) (Restrictive covenants) or [CE 10](#DLM1512809) (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
+- (cb) includes an unrepaid PAYE income overpayment that is treated as all or part of an amount of extra pay under [section RD 8B(2)(b)](#LMS192761); and
 - (d) does not include a payment of exempt income.
 
 **Limit on retrospective increase in salary or wages**
@@ -94394,7 +95194,7 @@ accommodation, amount, employee, employer, employment, pay, pay period, PAYE inc
 - (a) it includes an individual employment contract continued in force by [section 242(1)](../2000/24-employment-relations-act-2000.md#DLM61490) of that Act; and
 - (b) it excludes a contract for services described in paragraph (b) of the definition.
 
-amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages
+amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages, unrepaid PAYE income overpayment
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “extra pay”
 
@@ -94403,6 +95203,7 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 - Section RD 7(1)(b)(iv): replaced, on 1 April 2018, by [section 193(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(1)(bb): inserted, on 1 April 2017, by [section 56(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) (and see [section 56(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 7(1)(bb): amended, on 29 September 2018, by [section 192](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175441) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(1)(cb): inserted, on 1 April 2019, by [section 253(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55582) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 7(2) heading: repealed, on 1 April 2018, pursuant to [section 193(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(2): repealed, on 1 April 2018, by [section 193(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -94412,6 +95213,7 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 - Section RD 7(5) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(5): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7 list of defined terms **amount of tax**: inserted, on 1 April 2017, by [section 56(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7 list of defined terms **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 253(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55582) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -94432,10 +95234,10 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 (3) The employer may choose, in relation to the employee share scheme, to withhold and pay an amount of tax for the benefit. The employer makes the election by—
 
 - (a) calculating the amount of tax that must be withheld and paying the amount to the Commissioner as described in [section RD 4(1)](#DLM1519944); and
-- (b) including the amount of the benefit in their employer monthly schedule under [section RD 22(1)](#DLM1519988); and
-- (c) making the disclosure referred to in paragraph (b) within the time required under [section RD 6(3)(a)](#DLM1519950).
+- (b) including the value of the benefit in their employment income information under [subpart 3C](../1994/166-tax-administration-act-1994.md#LMS191829) of the Tax Administration Act 1994.
+- (c) *\[Repealed\]*
 
-amount, amount of tax, associated person, Commissioner, employee, employee share scheme, employer, employer monthly schedule, employment income, extra pay, pay, share purchase scheme, tax
+amount, amount of tax, associated person, Commissioner, employee, employee share scheme, employer, employment income, employment income information, extra pay, pay, share purchase scheme, tax
 
 <details><summary>Amendment history</summary>
 
@@ -94446,8 +95248,11 @@ amount, amount of tax, associated person, Commissioner, employee, employee share
 - Section RD 7B(2) heading: repealed, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B(2): repealed, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B(3): amended, on 29 September 2018, by [section 195(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(3)(c): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 88(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912600) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 7B(3)(b): replaced, on 1 April 2019, by [section 196(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B(3)(c): repealed, on 1 April 2019, by [section 196(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 195(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 196(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 196(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 195(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -94463,11 +95268,12 @@ amount, amount of tax, associated person, Commissioner, employee, employee share
 - (a) means—
   - (i) a payment of a class set out in [schedule 4](#DLM1523257) (Standard rates of tax for schedular payments); and
   - (ii) in relation to a sale, the net amount paid after subtracting from the purchase price all commission, insurance, freight, classing charges and other expenses incurred by the seller in connection with the sale; and
+- (ab) includes an unrepaid PAYE income overpayment that is treated as all or part of a schedular payment under [section RD 8B(2)(c)](#LMS192761); and
 - (b) does not include—
   - (i) salary or wages; or
   - (ii) an extra pay; or
   - (iii) a payment for services provided by a public authority, a local authority, a Maori authority, or a company, other than a non-resident contractor, a non-resident entertainer, a company in relation to a payment described in [schedule 4](#DLM1523257), part J or part W, or an agricultural, horticultural, or viticultural company; or
-  - (iv) a payment covered by an exemption certificate provided under [section 24M](../1994/166-tax-administration-act-1994.md#DLM1252627) of the Tax Administration Act 1994; or
+  - (iv) an exempt payment referred to in [section 24H](../1994/166-tax-administration-act-1994.md#DLM1252607) and schedule 5, part C, [clause 6](../1994/166-tax-administration-act-1994.md#LMS195608) of the Tax Administration Act 1994 applies; or
   - (v) a payment for services provided by a non-resident contractor who has full relief from tax under a double tax agreement, and is present in New Zealand for 92 or fewer days in a 12-month period; or
   - (vi) a contract payment for a contract activity or service of a non-resident contractor when the total amount paid for those activities to the contractor or another person on their behalf is $15,000 or less in a 12-month period.
 
@@ -94479,15 +95285,81 @@ amount, amount of tax, associated person, Commissioner, employee, employee share
 
 (3) The Commissioner may determine from time to time the amount or proportion of expenditure that a person incurs in deriving a particular schedular payment or class of schedular payments.
 
-agricultural, horticultural, or viticultural company, amount, amount of tax, Commissioner, company, contract activity or service, contract payment, double tax agreement, exemption certificate, extra pay, local authority, Maori authority, New Zealand, non-resident contractor, non-resident entertainer, pay, public authority, salary or wages, schedular payment
+agricultural, horticultural, or viticultural company, amount, amount of tax, Commissioner, company, contract activity or service, contract payment, double tax agreement, extra pay, local authority, Maori authority, New Zealand, non-resident contractor, non-resident entertainer, pay, public authority, salary or wages, schedular payment, unrepaid PAYE income overpayment
 
 2004 No 35 s [NC 21(f)–(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), Income Tax (Withholding Payments) Regulations 1979, regulations 2, 4, 6–8
 
 <details><summary>Amendment history</summary>
 
 - Section RD 8(1)(a)(i): amended, on 1 April 2017, by [section 89(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912601) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 8(1)(ab): inserted, on 1 April 2019, by [section 254(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55583) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 8(1)(b)(iii): amended, on 1 April 2017, by [section 89(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912601) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 8(1)(b)(iv): replaced, on 1 April 2019, by [section 197(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175445) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 8(1)(b)(v): amended (with effect on 1 April 2008), on 6 October 2009, by [section 506](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401085) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 8 list of defined terms **exemption certificate**: repealed, on 1 April 2019, by [section 197(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175445) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 8 list of defined terms **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 254(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55583) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS192761"></a>
+
+#### RD 8B Treatment of PAYE-related overpayments
+
+**When this section applies**
+
+(1) This section applies when an employer pays an amount (a **PAYE-related overpayment**) to an employee and—
+
+- (a) the amount is paid—
+  - (i) in error, to the extent to which the employee is not beneficially entitled to the amount; or
+  - (ii) as an advance payment, to the extent to which the employee does not become beneficially entitled to the amount; and
+- (b) the amount is, at the time of payment, treated by the employer as all or part of—
+  - (i) a payment of salary or wages; or
+  - (ii) an extra pay; or
+  - (iii) a schedular payment.
+
+**Treatment of amount**
+
+(2) To the extent to which the amount is an unrepaid PAYE income overpayment, the amount is treated as follows:
+
+- (a) as salary or wages, if the amount is treated as described in subsection (1)(b)(i):
+- (b) as all or part of an amount of extra pay, as applicable, if the amount is treated as described in subsection (1)(b)(ii):
+- (c) as all or part of a schedular payment, as applicable, if the amount is treated as described in subsection (1)(b)(iii).
+
+**Meaning of unrepaid PAYE income overpayment**
+
+(3) An **unrepaid PAYE income overpayment**—
+
+- (a) means an amount that—
+  - (i) is a PAYE-related overpayment; and
+  - (ii) has not been repaid to the employer; and
+  - (iii) is not repayable to the employer by the employee under an agreement between them; and
+  - (iv) is not recoverable under [section 248](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103114) of the Accident Compensation Act 2001; and
+- (b) does not include an amount of exempt income.
+
+**Amounts repayable under breached repayment agreements**
+
+(4) For the purposes of subsection (3)(a)(iii), an amount that is repayable to the employer by the employee under an agreement (the **agreement**) between them is treated as an amount that is not repayable to the employer by the employee under an agreement between them if—
+
+- (a) the employee breaches the agreement and does not remedy the breach within 2 months:
+- (b) the employer considers that the employee will not comply with the agreement in the future.
+
+**Exclusions**
+
+(5) An amount referred to in subsection (1) does not include—
+
+- (a) an amount that is income of the employee under [section CB 32](#DLM1512498) (Property obtained by theft):
+- (b) an amount that is an overpayment of a benefit or grant referred to in [section RD 5(6)(a) to (c)](#DLM1519947):
+- (c) an employer’s superannuation contribution other than an overpayment of an amount of an employer’s superannuation cash contribution that an employee chooses to have treated as salary or wages under [section RD 68](#DLM1520170) (Choosing to have amount treated as salary or wages).
+
+**Employers who use PAYE intermediaries**
+
+(6) In this section, **employer** includes a PAYE intermediary.
+
+amount, employee, employer, exempt income, extra pay, pay, PAYE intermediary, PAYE-related overpayment, salary or wages, schedular payment, unrepaid PAYE income overpayment
+
+<details><summary>Amendment history</summary>
+
+- Section RD 8B: inserted, on 1 April 2019, by [section 255](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55588) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -94525,7 +95397,7 @@ amount of tax, pay, PAYE income payment
 
 **Rates for extra pays: non-resident seasonal workers**
 
-(2C) The amount of tax for an extra pay that is paid to a non-resident seasonal worker is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 1B (Basic tax rates for PAYE income payments). This rate applies for both a worker who has notified their employer under [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom section 24B(3C) of that Act applies. This subsection overrides subsection (2).
+(2C) The amount of tax for an extra pay that is paid to a non-resident seasonal worker is calculated at the rate set out in [schedule 2](#DLM1523232), part B, table 1, row 1B (Basic tax rates for PAYE income payments). This rate applies for both a worker who has notified their employer under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994 of their tax code under schedule 2, part A, clause 8, and a worker to whom schedule 5, part B, [clause 3](../1994/166-tax-administration-act-1994.md#LMS195601) of that Act applies. This subsection overrides subsection (2).
 
 **Rates for extra pays: non-notified tax codes**
 
@@ -94558,6 +95430,8 @@ amount, amount of tax, Commissioner, employee, employer, extra pay, gross, incom
 - Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2C) heading: inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2C): inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2C): amended, on 1 April 2019, by [section 198(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10(2C): amended, on 1 April 2019, by [section 198(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2D) heading: inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(2D): inserted, on 29 March 2018, by [section 198(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175446) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 10(3)(a): replaced, on 1 April 2017, by [section 90](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912602) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -94574,34 +95448,42 @@ amount, amount of tax, Commissioner, employee, employer, extra pay, gross, incom
 
 (1) This section applies to determine the amount of tax for a schedular payment for the purposes of [section RD 10(3)(a)](#DLM1519961).
 
-**Rate when no notification**
-
-(2) The person making the schedular payment must withhold, as tax,—
-
-- (a) 45% of the schedular payment, if the person has not been notified of the payee’s name and tax file number under [section 24L](../1994/166-tax-administration-act-1994.md#DLM1253929) of the Tax Administration Act 1994 and paragraph (b) does not apply:
-- (b) 20% of the schedular payment, if the person has not been notified of the payee’s name and tax file number under [section 24L](../1994/166-tax-administration-act-1994.md#DLM1253929) of the Tax Administration Act 1994 and the payee is a company that is a non-resident contractor.
-
 **Basic rates**
 
-(3) If the person making the schedular payment has been notified of the payee’s name and tax file number under [section 24L](../1994/166-tax-administration-act-1994.md#DLM1253929) of the Tax Administration Act 1994, the tax rate that applies to a schedular payment is—
+(2) When the person making the schedular payment has been notified under [section 24I](../1994/166-tax-administration-act-1994.md#DLM1252635) of the Tax Administration Act 1994 of the payee’s name and tax file number, the person must withhold an amount of tax for the payment at—
 
-- (a) the payee’s elected rate under [section 24LB](../1994/166-tax-administration-act-1994.md#DLM7227330) of the Tax Administration Act 1994, if the payee chooses an elected rate under that section and paragraph (c) of this subsection does not apply:
-- (b) the relevant rate set out in [schedule 4](#DLM1523257) (Standard rates of tax for schedular payments), if the payee does not choose an elected rate under [section 24LB](../1994/166-tax-administration-act-1994.md#DLM7227330) of the Tax Administration Act 1994 and paragraph (c) of this subsection does not apply:
-- (c) if the Commissioner has provided the payee with a special tax rate certificate under [section 24N](../1994/166-tax-administration-act-1994.md#DLM1252629) of the Tax Administration Act 1994, the tax rate set out in the certificate.
+- (a) the payee’s elected rate, for a payee, other than a payee referred to in paragraph (b), who chooses a tax rate under [section 24F(3)](../1994/166-tax-administration-act-1994.md#DLM1253917) of that Act:
+- (b) the special tax rate set by the Commissioner, for a payee who has been provided with a special tax rate under [section 24G](../1994/166-tax-administration-act-1994.md#DLM1253919) of that Act:
+- (c) in other cases, the applicable tax rate set out in [schedule 4](#DLM1523257) (Standard rates of tax for schedular payments).
 
-**Commissioner prescribed tax rate and deduction amount**
+**Rates set by Commissioner**
 
-(4) Despite subsection (3), if the person making the schedular payment has been notified of an applicable tax rate prescribed by the Commissioner under [section 24LC(1)](../1994/166-tax-administration-act-1994.md#DLM7227331) of the Tax Administration Act 1994, the person must use that prescribed and notified tax rate for the payment. The person must also deduct or extract from schedular payments payable to the payee, the amount prescribed under section 24LC(3) of that Act and pay it to the Commissioner.
+(3) Despite subsection (2), if the person making the schedular payment has been notified of a rate under [section 24F(4)](../1994/166-tax-administration-act-1994.md#DLM1253917) of that Act, the person must use that rate in relation to the payment, subtracting the amount notified or the amount equal to the percentage prescribed, as applicable, and paying the amount to the Commissioner.
+
+**Default rates**
+
+(4) When the person making the schedular payment has not been notified of the payee’s name and tax file number under [section 24I](../1994/166-tax-administration-act-1994.md#DLM1252635), the person must withhold an amount of tax for the payment that is—
+
+- (a) for a payee that is a company that is non-resident, 20% of the amount of the payment:
+- (b) in all other cases, 45% of the amount of the payment.
 
 **Non-resident entertainer rate**
 
 (5) Despite subsections (2), (3), and (4), the tax rate, if the payee is a non-resident entertainer, is 0.20.
 
-amount of tax, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment, tax, tax file number
+amount, amount of tax, Commissioner, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment, tax, tax file number
 
 <details><summary>Amendment history</summary>
 
 - Section RD 10B: inserted, on 1 April 2017, by [section 91](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912603) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 10B(2) heading: replaced, on 1 April 2019, by [section 199(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(2): replaced, on 1 April 2019, by [section 199(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(3) heading: replaced, on 1 April 2019, by [section 199(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(3): replaced, on 1 April 2019, by [section 199(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(4) heading: replaced, on 1 April 2019, by [section 199(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B(4): replaced, on 1 April 2019, by [section 199(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B list of defined terms **amount**: inserted, on 1 April 2019, by [section 199(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 10B list of defined terms **Commissioner**: inserted, on 1 April 2019, by [section 199(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175447) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -94661,27 +95543,21 @@ amount, amount of tax, chief executive of the administering department, Commissi
 
 **When this section applies**
 
-(1) This section applies when an employee receives more than 1 payment of salary or wages in a week or part of a week that ends on a Saturday. The employment may relate to 1 or more employment situations.
+(1) This section applies when an employee receives more than 1 payment of salary or wages from their employer in a week or part of a week. The employment may relate to 1 or more employment situations with that employer.
 
-**When this section does not apply**
+**What this section does not apply to**
 
-(2) This section does not apply—
-
-- (a) when an employee leaves regular full-time employment before engaging in another regular full-time employment; or
-- (b) to salary or wages from employment as a casual agricultural employee, election day worker, or non-resident seasonal worker.
+(2) This section does not apply to salary or wages from employment as a casual agricultural employee, election-day worker, or non-resident seasonal worker.
 
 **Treatment as 1 payment**
 
-(3) The total amount of tax for all payments of salary or wages is the amount that would be required to be withheld if all the payments were treated as 1 payment made by 1 employer for the week.
+(3) The total amount of tax for all payments of salary or wages is the amount that would be required to be withheld if all the payments were treated as 1 payment made by the employer for the week.
 
-amount of tax, casual agricultural employee, election-day worker, employee, employer, employment, non-resident seasonal worker, pay, salary or wages
-
-2004 No 35 s [NC 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount of tax, casual agricultural employee election-day workeremployee, employer, employment, non-resident seasonal worker, pay, salary or wages
 
 <details><summary>Amendment history</summary>
 
-- Section RD 12(2)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 508(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401086) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 12 list of defined terms **non-resident seasonal worker**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 508(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401086) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 12: replaced, on 1 April 2019, by [section 201](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175451) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -94745,13 +95621,16 @@ amount, amount of tax, employee, employer, employment, extra pay, pay, pay perio
 
 **Subtracting amount of tax credit**
 
-(2) The employer or PAYE intermediary must subtract the amount of the tax credit from the amount of tax for the employee's PAYE income payment for the pay period and record the information in the relevant employer monthly schedule.
+(2) The employer or PAYE intermediary must subtract the amount of the tax credit from the amount of tax for the employee's PAYE income payment for the pay period and include in their employment income information the items described in [schedule 4](../1994/166-tax-administration-act-1994.md#LMS195583), table 1, row 5(a) of the Tax Administration Act 1994.
 
-employee, employer, employer monthly schedule, pay period, PAYE income payment, PAYE intermediary, payroll donation, tax credit
+employee, employer, employment income information, pay period, PAYE income payment, PAYE intermediary, payroll donation, tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section RD 13B: inserted, on 6 January 2010, by [section 510](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401087) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 13B(2): amended, on 1 April 2019, by [section 203(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175457) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 13B list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 203(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175457) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 13B list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 203(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175457) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -94815,11 +95694,17 @@ amount of tax, employee, employer, employment, pay, pay period, PAYE income paym
 
 **No amount of tax withheld**
 
-(2) No amount of tax is required to be withheld for a PAYE income payment relating to the person’s employment as a private domestic worker when [sections RA 8](#DLM1519741) (Liability of persons receiving payments or benefits) and [RD 4(2)](#DLM1519944) apply.
+(2) No amount of tax is required to be withheld for a PAYE income payment relating to the person’s employment as a private domestic worker when [sections RA 8](#DLM1519741) (Liability of persons receiving payments or benefits) and [RD 4(4)](#DLM1519944) apply.
 
 amount of tax, business, employer, employment, PAYE income payment, private domestic worker
 
 2004 No 35 s [NC 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 16(2): amended, on 1 April 2019, by [section 205](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12346) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1519976"></a>
 
@@ -94840,10 +95725,10 @@ amount of tax, business, employer, employment, PAYE income payment, private dome
 
 (1C) This section does not apply to—
 
-- (a) a non-resident seasonal worker who—
-  - (i) has a tax code under [section 24B(3C)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994; or
-  - (ii) has notified their employer of their tax code under [section 24B(3)(gb)](../1994/166-tax-administration-act-1994.md#DLM1252632) of that Act:
-- (b) an employee who has a no notification tax code under [section 24B(3B)](../1994/166-tax-administration-act-1994.md#DLM1252632) of that Act.
+- (a) a non-resident seasonal worker—
+  - (i) who has notified their employer of their tax code, for which *see* [section RD 10(2C)](#DLM1519961):
+  - (ii) to whom schedule 5, part B, [clause 3](../1994/166-tax-administration-act-1994.md#LMS195601) of the Tax Administration Act 1994 applies:
+- (b) an employee who has a non-notified tax code referred to in [schedule 2](#DLM1523232), part A, clause 3.
 
 **Rates applying**
 
@@ -94856,7 +95741,7 @@ amount of tax, business, employer, employment, PAYE income payment, private dome
 
 **When secondary tax codes apply**
 
-(3) Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under [section 24B(3)(bb), (c), (d), or (e)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 applies, the rate under [schedule 2](#DLM1523232), part B, table 1 applying to the extra pay is determined using the formula—
+(3) Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), part A, clause 4, rows 3 to 6 of the Tax Administration Act 1994 applies, the rate under [schedule 2](#DLM1523232), part B, table 1 applying to the extra pay is determined using the formula—
 
 extra pay + annualised amount + low threshold amount.
 
@@ -94884,11 +95769,12 @@ amount, amount of tax, employee, extra pay, non-resident seasonal worker, notify
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 104(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): amended (with effect on 1 April 2008), on 18 March 2019, by [section 256(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55589) (and see [section 256(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55589) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 17(1C) heading: inserted, on 29 March 2018, by [section 206(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 17(1C): inserted, on 29 March 2018, by [section 206(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 17(1C): replaced, on 1 April 2019, by [section 206(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(3): amended, on 1 April 2019, by [section 206(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17 list of defined terms **non-resident seasonal worker**: inserted, on 29 March 2018, by [section 206(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175459) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -94962,7 +95848,7 @@ Income Tax (Withholding Payments) Regulations 1979, regulation 12
 
 (1) If, for any reason, some or all of the amount of tax for a PAYE income payment is not withheld at the time it is paid to an employee, the employee must—
 
-- (a) provide an employer monthly schedule with the relevant details; and
+- (a) provide the relevant employment income information under [section 23I](../1994/166-tax-administration-act-1994.md#LMS191843) of the Tax Administration Act 1994 to the Commissioner; and
 - (b) pay the amount of the deficiency.
 
 **When person exempt or not liable to pay**
@@ -94971,104 +95857,56 @@ Income Tax (Withholding Payments) Regulations 1979, regulation 12
 
 **When payment less than amount of tax**
 
-(3) If the amount of money included in a PAYE income payment is less than the amount of tax for the payment, the employee must pay the amount of the deficiency to their employer or PAYE intermediary. If the employee does not pay the amount of the deficiency to their employer or PAYE intermediary, they must pay the amount to the Commissioner under [section RD 4(2)](#DLM1519944).
+(3) If the amount of money included in a PAYE income payment is less than the amount of tax for the payment, the employee must pay the amount of the deficiency to their employer or PAYE intermediary. If the employee does not pay the amount of the deficiency to their employer or PAYE intermediary, they must pay the amount to the Commissioner under [section RD 4(4)](#DLM1519944).
 
-amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, pay, PAYE intermediary, PAYE income payment
+amount, amount of tax, Commissioner, employee, employer, employment income information, pay, PAYE intermediary, PAYE income payment
 
 2004 No 35 s [NC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RD 21(1)(a): replaced, on 1 April 2019, by [section 207(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175461) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 21(3): amended, on 1 April 2019, by [section 207(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175461) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 21(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 263(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832649) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RD 21 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 207(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175461) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 21 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 207(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175461) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM1519988"></a>
 
-#### RD 22 Returns for amounts of tax paid to Commissioner
+#### RD 22 Providing employment income information to Commissioner
 
-**Paying amount withheld with returns**
+**Employment income information**
 
-(1) An employer or a PAYE intermediary who withholds an amount of tax from a PAYE income payment must pay the amount to the Commissioner under [section RD 4](#DLM1519944) and provide an employer monthly schedule and a PAYE income payment form in relation to the amount.
+(1) An employer or PAYE intermediary who withholds an amount of tax for a PAYE income payment must provide the relevant employment income information to the Commissioner under [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) and [23J](../1994/166-tax-administration-act-1994.md#LMS191844) of the Tax Administration Act 1994 by the dates set out in those provisions.
 
-**General rule**
+**Tailored tax code or rates of tax**
 
-(2) The employer or PAYE intermediary must provide the PAYE income payment form referred to in subsection (1) by—
+(2) Subsection (1) also applies to require an employer or PAYE intermediary to deliver employment income information in relation to an employee who has—
 
-- (a) the 20th day of the month in which they withhold an amount of tax for a PAYE income payment in a first payment period described in [section RA 15(3)](#DLM1519761) (Payment dates for interim and other tax payments):
-- (b) the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment in a second payment period described in [section RA 15(3)](#DLM1519761), or if the month is December, by the 15th day of January.
+- (a) a tailored tax code of zero provided by the Commissioner under [section 24D](../1994/166-tax-administration-act-1994.md#DLM1253913) of the Tax Administration Act 1994:
+- (b) a special tax rate of zero provided by the Commissioner under [section 24G](../1994/166-tax-administration-act-1994.md#DLM1253919) of that Act.
 
-**Employer monthly schedule**
+**Benefits under employee share schemes**
 
-(2B) The employer or PAYE intermediary must provide the employer monthly schedule referred to in subsection (1) by the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment, or if the month is December, by the 15th day of January.
+(3) For a benefit that an employee or former employee of an employer receives under an employee share scheme, the employer or PAYE intermediary must provide the relevant employment income information to the Commissioner under [sections 23E to 23H](../1994/166-tax-administration-act-1994.md#LMS191839) of that Act as modified by [section 23K](../1994/166-tax-administration-act-1994.md#LMS191845) of that Act.
 
-**Returns when gross amounts of tax are less than $500,000**
+**Exception**
 
-(3) Despite subsections (2) and (2B), an employer who meets the requirements of subsection (3B) must provide the employer monthly schedule and the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld.
+(4) Subsection (3) does not apply—
 
-**Requirements**
+- (a) when the employee share scheme beneficiary is a former employee for whom the employer has not chosen under [section RD 7B](#DLM7269557) to withhold an amount of tax:
+- (b) to a benefit under an exempt ESS.
 
-(3B) For the purposes of subsection (3), the employer must—
-
-- (a) not be a new employer; and
-- (b) have gross amounts of tax of less than $500,000 withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for both—
-  - (i) PAYE income payments:
-  - (ii) employer's superannuation cash contributions.
-
-**New employers**
-
-(4) Despite subsections (2) and (2B), an employer who is a new employer must provide the employer monthly schedule and the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld until their gross amounts of tax for PAYE income payments and employer's superannuation cash contributions payable for the tax year are more than $500,000.
-
-**Thresholds**
-
-(5) For the purposes of determining whether the threshold referred to in subsections (3) and (4) is reached, if the employer ends their business and starts a new business, or operates 2 or more businesses at the same time, all amounts of tax withheld must be aggregated.
-
-**When business ended**
-
-(6) In addition to the requirements of subsections (2) to (4), if the employer stops carrying on a business in relation to which an amount of tax for a PAYE income payment has been withheld, they must notify the Commissioner of the cessation by the 15th day of the second month following the month in which the business is ended.
-
-**Single employer**
-
-(7) For the purposes of subsections (3) and (4), the following are treated as 1 employer:
-
-- (a) 2 or more companies if they were a group of companies at a time in the relevant tax year:
-- (b) all partners in a partnership:
-- (c) all persons in whom property has become vested, or to whom the control of property has passed in the case of—
-  - (i) an estate of a deceased person; or
-  - (ii) a trust; or
-  - (iii) a company in liquidation; or
-  - (iv) an assigned estate; or
-  - (v) another fiduciary relationship.
-
-amount of tax, business, Commissioner, company, employer, employer monthly schedule, employer's superannuation cash contribution, employer’s superannuation contribution, first payment period, gross, group of companies, liquidation, notify, pay, PAYE income payment, PAYE income payment form, PAYE intermediary, second payment period, tax withheld, tax year
-
-2004 No 35 s [NC 15(1), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount of tax, Commissioner, employee share scheme, employee share scheme beneficiary, employer, employment income information, exempt ESS, pay, PAYE income payment, PAYE intermediary
 
 <details><summary>Amendment history</summary>
 
-- Section RD 22 heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 514(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 514(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 514(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(2): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 127(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123540) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 22(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 514(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(2B) heading: inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 127(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123540) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 22(2B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 127(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123540) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 22(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 514(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(3) heading: amended (with effect on 1 April 2009), on 6 October 2009, by [section 514(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(3) heading: amended, on 1 April 2009, by [section 15(a)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825917) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 22(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 514(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(3): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 127(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123540) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 22(3): amended, on 1 April 2009, by [section 15(b)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825917) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 22(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 514(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 514(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(3B)(b): amended (with effect on 1 April 2009), on 6 October 2009, by [section 514(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(4): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 514(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(4): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 127(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123540) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 22(4): amended (with effect on 1 April 2009), on 6 October 2009, by [section 514(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(4): amended, on 1 April 2009, by [section 15(c)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825917) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 22(6): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 514(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22 list of defined terms **employer monthly schedule**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 514(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 514(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401092) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 22: replaced, on 1 April 2019, by [section 208](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175462) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 22(1): amended, on 1 April 2019, by [section 257(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55590) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 22(2) heading: amended, on 1 April 2019, by [section 257(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55590) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 22(2)(a): amended, on 1 April 2019, by [section 257(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55590) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -95089,8 +95927,8 @@ amount of tax, business, Commissioner, company, employer, employer monthly sched
 (3) If the Commissioner accepts the bond or security referred to in subsection (2),—
 
 - (a) the employer or PAYE intermediary must not withhold the amount of tax for a PAYE income payment to the employee; and
-- (b) information concerning the employee must not be included in an employer monthly schedule; and
-- (c) the **no notification** rate referred to in [section 24B(3B)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
+- (b) information concerning the employee must not be included in employment income information; and
+- (c) a non-notified tax code under [section 24E](../1994/166-tax-administration-act-1994.md#DLM1253915) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
 
 **When subsection (3) no longer applies**
 
@@ -95104,22 +95942,25 @@ amount of tax, business, Commissioner, company, employer, employer monthly sched
 
 (6) An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice. [Section 120U](../1994/166-tax-administration-act-1994.md#DLM355395) of the Tax Administration Act 1994 overrides this subsection.
 
-amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notice, notify, pay, PAYE income payment, PAYE intermediary
+amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, employee, employer, employment income information, exempt income, income tax, notice, notify, pay, PAYE income payment, PAYE intermediary
 
 2004 No 35 s [NC 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section RD 23(3)(c): amended, on 29 March 2018 (with effect on 2 June 2016), by [section 209(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 23(3)(b): amended, on 1 April 2019, by [section 209(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 23(3)(c): amended, on 1 April 2019, by [section 209(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RD 23 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 23 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 209(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 23 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 209(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175465) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 23 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
 <a id="DLM1519993"></a>
 
-#### RD 24 Exemption certificates for non-resident contractors
+#### RD 24 Exemptions for non-resident contractors
 
 **When this section applies**
 
@@ -95129,17 +95970,21 @@ amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, e
 - (b) the contractor provides a bond or other security for the payment of any income tax payable on an amount derived by them from a contract activity or service; or
 - (c) the contractor has in the period of 24 months before the date of the application referred to in subsection (2) paid all income tax payable by them and complied with their obligations under the Inland Revenue Acts, and the Commissioner is satisfied that the contractor will continue to do this.
 
-**Exemption certificate**
+**Exemptions**
 
-(2) The non-resident contractor may apply to the Commissioner to provide them with an exemption certificate under [section 24M](../1994/166-tax-administration-act-1994.md#DLM1252627) of the Tax Administration Act 1994 for a contract payment made to them or another person acting on their behalf in relation to a contract activity or service set out in the certificate for which no amount of tax is to be withheld.
+(2) The non-resident contractor may apply to the Commissioner to provide them with an exemption under [section 24H](../1994/166-tax-administration-act-1994.md#DLM1252607) of the Tax Administration Act 1994 for a contract payment made to them or another person acting on their behalf in relation to a contract activity or service set out in the certificate for which no amount of tax is to be withheld.
 
-amount, amount of tax, apply, Commissioner, contract activity or service, contract payment, double tax agreement, exemption certificate, income, income tax, Inland Revenue Acts, non-resident contractor, pay
+amount, amount of tax, apply, Commissioner, contract activity or service, contract payment, double tax agreement, income, income tax, Inland Revenue Acts, non-resident contractor, pay
 
 2004 No 35 s [NC 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), Income Tax (Withholding Payments) Regulations 1979, regulation 5(3)
 
 <details><summary>Amendment history</summary>
 
+- Section RD 24 heading: amended, on 1 April 2019, by [section 210(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 24(2) heading: replaced, on 1 April 2019, by [section 210(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 24(2): amended, on 1 April 2019, by [section 210(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 24 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 24 list of defined terms **exemption certificate**: repealed, on 1 April 2019, by [section 210(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175466) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -95502,7 +96347,7 @@ amount, employee, employer, employment-related loan, financial arrangement, inco
 
 **Notifying Commissioner of change to method**
 
-(4) An employer may not change the method of calculating the value of the benefit for an income year unless the employer notifies the Commissioner of the proposed change at least 1 year before the start of the income year in which the change is to occur.
+(4) An employer may not change the method of calculating the value of the benefit for an income year, other than from a method given by a paragraph of subsection (5) to the method given by the other paragraph of subsection (5), unless the employer notifies the Commissioner of the proposed change at least 1 year before the start of the income year in which the change is to occur.
 
 **Effectiveness of election in some cases**
 
@@ -95519,11 +96364,16 @@ amount, employee, employer, employment-related loan, financial arrangement, inco
 
 **Market interest**
 
-(5) In this section, **market interest** means the amount of interest calculated at the interest rate that would apply to a borrower belonging to a group of persons to whom a loan of the kind provided to the employee is offered when the group meets the following requirements:
+(5) In this section, **market interest** means the amount of interest calculated at the rate of interest that—
 
-- (a) the group has a comparable credit risk to the group to which the employee belongs; and
-- (b) membership of the group arises from a factor or factors that do not include a connection between a member and the employer; and
-- (c) the group is sufficient in number to ensure a transaction on an arm’s-length basis.
+- (a) would apply to a borrower belonging to a group of persons to whom a loan of the kind provided to the employee is offered when—
+  - (i) the group has a comparable credit risk to the group to which the employee belongs; and
+  - (ii) membership of the group arises from a factor or factors that do not include a connection between a member and the employer; and
+  - (iii) the group is sufficient in number to ensure a transaction on an arm’s length basis; or
+- (b) is the lowest rate of interest for a loan, of the kind provided to the employee, that is provided by the lender—
+  - (i) to customers for which the characteristics that are treated by the lender as relevant to the rate of interest for a loan are similar to those of the employee; and
+  - (ii) in the ordinary course of business; and
+  - (iii) during the quarter (the **loan quarter**) in which the loan is provided to the employee, or during the preceding quarter if calculating the rate for the loan quarter is impracticable.
 
 **Calculating amount of interest**
 
@@ -95536,10 +96386,12 @@ amount, business, Commissioner, employee, employer, employment-related loan, fin
 <details><summary>Amendment history</summary>
 
 - Section RD 35(1): replaced, on 24 February 2016, by [section 225(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391842) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(4): amended, on 1 April 2019, by [section 258(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55591) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 35(4B) heading: inserted, on 24 February 2016, by [section 225(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391842) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35(4B): inserted, on 24 February 2016, by [section 225(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391842) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35(4C) heading: inserted, on 24 February 2016, by [section 225(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391842) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35(4C): inserted, on 24 February 2016, by [section 225(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391842) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(5): replaced, on 1 April 2019, by [section 258(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55591) (and see [section 258(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55591) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RD 35 list of defined terms **group of companies**: inserted, on 24 February 2016, by [section 225(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391842) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RD 35 list of defined terms **year**: inserted, on 24 February 2016, by [section 225(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391842) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -96624,7 +97476,7 @@ employer, employer's superannuation cash contribution, ESCT rules
 
 **Payment of amount of tax**
 
-(3) An employer or person who makes an employer's superannuation cash contribution on behalf of an employee or past employee must pay to the Commissioner the amount of tax for the contribution. The amount is payable in 2 payment periods in a month as set out in [section RA 15](#DLM1519761) (Payment dates for interim and other tax payments) unless they are an employer to whom [section RD 22(3)](#DLM1519988) applies.
+(3) An employer or person who makes an employer's superannuation cash contribution on behalf of an employee or past employee must pay to the Commissioner the amount of tax for the contribution. The amount is payable in 2 payment periods in a month as set out in [section RA 15](#DLM1519761) (Payment dates for interim and other tax payments) unless they are an employer to whom [RD 4(2)](#DLM1519944) applies.
 
 **Contributions to KiwiSaver schemes and complying superannuation funds**
 
@@ -96676,6 +97528,7 @@ amount, amount of tax, Commissioner, employee, employer, employer's superannuati
 - Section RD 65(1): replaced (with effect on 1 April 2008), on 2 November 2012, by [section 140(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985908) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 519(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 519(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178703) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 65(3): amended, on 1 April 2019, by [section 216](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12351) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 65(3): amended (with effect on 1 April 2008), on 2 November 2012, by [section 140(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985908) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(3): amended (with effect on 1 April 2012), on 2 November 2012, by [section 140(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985908) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(4) heading: repealed, on 1 April 2012, pursuant to [section 9(1)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741015) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
@@ -96973,7 +97826,7 @@ amount, pay, resident passive income, RWT rules
 - (e) a dividend that is non-resident passive income:
 - (f) a dividend derived by a non-resident other than a dividend that has a source in New Zealand:
 - (fb) a dividend paid by a company and derived by another company, if the dividend is fully imputed and the paying company chooses to exclude the dividend from being resident passive income:
-- (g) a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
+- (g) a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment, other than a dividend referred to in [section CW 10(3)](#DLM1513148):
 - (gb) an amount treated as a dividend under [section CB 32C](#DLM3683701) (Dividend income for first year of look-through company):
 - (h) a dividend that is excluded income under [section CX 50B](#DLM1618725) (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)(a) and (b):
 - (i) a dividend other than a non-cash dividend that—
@@ -97009,7 +97862,7 @@ amount, beneficiary, beneficiary income, building society, Commissioner, company
 - Section RE 2(5)(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 146(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691368) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 2(5)(f): amended, on 21 December 2010, by [section 129(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123542) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RE 2(5)(fb): inserted, on 1 April 2017, by [section 265(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section RE 2(5)(g): amended, on 1 April 2008, by [section 542(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)(g): amended, on 1 April 2019, by [section 218(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) (and see [section 218(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175471) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RE 2(5)(gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 265(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2(5)(h): added, on 1 April 2008, by [section 542(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(i): added, on 1 April 2008, by [section 542(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -99982,34 +100835,13 @@ amount, amount of tax, assessment, Commissioner, pay, tax year
 
 #### RM 5 Overpayment on income statements
 
-**When this section applies**
-
-(1) This section applies when an income statement has been provided to a person and the result is that an amount of tax must be refunded to the person. For the purposes of this section, the amount of tax must be more than $600.
-
-**Refundable credits**
-
-(1B) An amount of tax under subsection (1) includes an amount of a refundable tax credit to which [section LA 5(5)](#DLM1517901) (Treatment of remaining credits) applies.
-
-**Refund on confirmation of correctness**
-
-(2) The Commissioner may refund the amount of tax only after the person has confirmed that the income statement is correct.
-
-**Threshold amount**
-
-(3) The Governor-General may make an Order in Council increasing the amount set out in subsection (1).
-
-amount of tax, Commissioner, income statement, refundable tax credit
-
-2004 No 35 s [MD 1(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section RM 5(1): amended (with effect on 1 April 2016 and applying for income statements issued on or after that date), on 2 June 2016, by [section 62(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516073) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RM 5(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 542(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401106) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RM 5(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 542(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401106) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RM 5 list of defined terms **refundable tax credit**: added (with effect on 1 April 2008), on 6 October 2009, by [section 542(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401106) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 5: repealed, on 1 April 2019, by [section 266](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55596) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1520424"></a>
 
@@ -100801,11 +101633,26 @@ amount, listed PAYE intermediary, PAYE intermediary, subsidy claim form
 
 **Requirements for payment of subsidy**
 
-(1) The Commissioner may pay a subsidy to a listed PAYE intermediary for a payroll service that they provide to an employer to whom [section RD 22(3) or (4)](#DLM1519988) (PAYE income payment forms for amounts of tax paid to Commissioner) applies if the listed PAYE intermediary—
+(1) The Commissioner may pay a subsidy to a listed PAYE intermediary for a payroll service that they provide to an employer to whom subsection (1B) applies if the listed PAYE intermediary—
 
 - (a) has a contract with the employer to provide the services; and
 - (b) has met their obligations under [sections RP 13 to RP 16](#DLM1520527); and
 - (c) files a correct subsidy claim form under [section 124R](../1994/166-tax-administration-act-1994.md#DLM1253864) of the Tax Administration Act 1994.
+
+**Requirements for employers**
+
+(1B) For the purposes of subsection (1), the employer must have, for the preceding tax year, a total gross amount of tax of less than $50,000 withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for—
+
+- (a) PAYE income payments:
+- (b) employer’s superannuation cash contributions.
+
+**New employers**
+
+(1C) For the purposes of the threshold amount in subsection (1B), an employer who is a new employer may estimate whether the total gross amount of tax for the tax year is likely to be less than the threshold amount.
+
+**Commissioner’s discretion**
+
+(1D) Despite subsection (1B), the Commissioner may regard the employer as continuing to meet the requirements of that subsection even though the total gross amount of tax exceeds the threshold amount if the excess relates to an amount that is not a recurring amount, for example, a redundancy payment or a payment on retirement.
 
 **Notification requirements**
 
@@ -100823,7 +101670,7 @@ amount, listed PAYE intermediary, PAYE intermediary, subsidy claim form
 
 (4) The Commissioner must pay the amount of the subsidy within 30 days of receiving the last of—
 
-- (a) the employer monthly schedule to which the subsidy claim form relates:
+- (a) the employment income information to which the subsidy claim form relates:
 - (b) the payment of the amounts of tax for a PAYE income payment to which the subsidy claim form relates:
 - (c) the subsidy claim form.
 
@@ -100835,14 +101682,27 @@ amount, listed PAYE intermediary, PAYE intermediary, subsidy claim form
 
 (6) The Governor-General may from time to time by Order in Council prescribe the amount of the subsidy to be paid for an employee of an employer who contracts the services of a listed PAYE intermediary under [section 124O](../1994/166-tax-administration-act-1994.md#DLM1247638) of the Tax Administration Act 1994.
 
-amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, listed PAYE intermediary, pay, PAYE income payment, subsidy claim form
+amount, amount of tax, Commissioner, employee, employer, employer’s superannuation cash contributionemployment income information, gross, listed PAYE intermediary, pay, PAYE income payment, subsidy claim form, tax year
 
 2004 No 35 ss [NBB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NBB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RP 4(1): amended, on 1 April 2019, by [section 237(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RP 4(1)(c): amended, on 18 March 2019, by [section 293](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55637) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 4(1B) heading: inserted, on 1 April 2019, by [section 237(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4(1B): inserted, on 1 April 2019, by [section 237(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4(1C) heading: inserted, on 1 April 2019, by [section 237(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4(1C): inserted, on 1 April 2019, by [section 237(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4(1D) heading: inserted, on 1 April 2019, by [section 237(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4(1D): inserted, on 1 April 2019, by [section 237(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4(4)(a): amended, on 1 April 2019, by [section 237(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RP 4(6): amended, on 18 March 2019, by [section 293](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55637) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 4 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 237(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4 list of defined terms **employer’s superannuation cash contribution**: inserted, on 1 April 2019, by [section 237(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 237(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4 list of defined terms **gross**: inserted, on 1 April 2019, by [section 237(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 4 list of defined terms **tax year**: inserted, on 1 April 2019, by [section 237(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -100957,25 +101817,15 @@ employee, employer, employer's superannuation cash contribution, ESCT rules, pay
 
 <a id="DLM1520516"></a>
 
-#### RP 8 Information required from employers
+#### RP 8 Information for PAYE intermediaries
 
-An employer must—
+An employer must provide the information sought by a PAYE intermediary within the time agreed by the employer and intermediary.
 
-- (a) keep a record of—
-  - (i) the gross salary or wages of an employee for a pay period; and
-  - (ii) the amounts of tax withheld by the employer for the pay period; and
-  - (iii) the amount of any payroll donations for the pay period; and
-  - (iv) the amount of any tax credit under [section LD 4](#DLM2781407) (Tax credits for payroll donations); and
-- (b) provide information a PAYE intermediary seeks in the time agreed by the employer and PAYE intermediary.
-
-amount of tax, employee, employer, gross, pay period, PAYE intermediary, salary or wages, tax withheld
-
-2004 No 35 s [NBA 4(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+employer, PAYE intermediary
 
 <details><summary>Amendment history</summary>
 
-- Section RD 8(a)(iii): added, on 6 January 2010, by [section 546](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401108) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 8(a)(iv): added, on 6 January 2010, by [section 546](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401108) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 8: replaced, on 1 April 2019, by [section 239](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175491) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -101081,18 +101931,25 @@ employee, employer, employer's superannuation cash contribution, ESCT, pay, pay 
 A PAYE intermediary must—
 
 - (a) calculate and withhold the amount of tax for a payment of salary or wages, and pay the amount to the Commissioner by electronic means and in the format required; and
-- (ab) transfer the amount of any payroll donation to the relevant recipient within the period described in [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994; and
-- (b) provide an employer monthly schedule to the Commissioner by electronic means and in the format required; and
-- (c) provide a PAYE income payment form to the Commissioner if required; and
-- (d) keep the records referred to in [section 24](../1994/166-tax-administration-act-1994.md#DLM350722) of the Tax Administration Act 1994.
+- (ab) transfer the amount of any payroll donation to the relevant recipient within the period described in [section 124ZG](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994; and
+- (b) provide the relevant employment income information to the Commissioner under [subpart 3C](../1994/166-tax-administration-act-1994.md#LMS191829) of that Act in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
+- (c) *\[Repealed\]*
+- (d) keep the records referred to in [section 22AA](../1994/166-tax-administration-act-1994.md#LMS191640) of that Act.
 
-amount of tax, Commissioner, employer monthly schedule, pay, PAYE income payment form, PAYE intermediary, salary or wages
+amount of tax, Commissioner, employment income information, pay, PAYE intermediary, salary or wages
 
 2004 No 35 s [NBA 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RP 14(ab): inserted, on 6 January 2010, by [section 549](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401109) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 14(ab): amended, on 1 April 2019, by [section 271](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55601) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 14(b): replaced, on 1 April 2019, by [section 240(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 14(c): repealed, on 1 April 2019, by [section 240(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 14(d): amended, on 1 April 2019, by [section 240(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 14 list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 240(5)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 14 list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 240(5)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RP 14 list of defined terms **PAYE income payment form**: repealed, on 1 April 2019, by [section 240(5)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -101183,7 +102040,8 @@ amount, ask, Commissioner, company, group of companies, intermediary, provisiona
 - (a) provisional tax other than under the AIM method:
 - (b) terminal tax:
 - (c) an increased amount of tax described in subsection (3):
-- (d) interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on an increased amount of tax described in subsection (3).
+- (d) interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on an increased amount of tax described in subsection (3):
+- (e) interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the provisional tax or terminal tax described in subsection (4).
 
 **When original liability increased**
 
@@ -101209,7 +102067,7 @@ amount, ask, Commissioner, company, group of companies, intermediary, provisiona
 
 **Transfers for provisional tax or terminal tax**
 
-(4) A person who chooses to use funds in a tax pooling account to satisfy an obligation for provisional tax other than under the AIM method or terminal tax for a tax year may ask the tax pooling intermediary to arrange the transfer of an amount to their tax account with the Commissioner as follows:
+(4) A person who chooses to use funds in a tax pooling account to satisfy an obligation for provisional tax (other than under the AIM method) for a tax year, terminal tax for a tax year, or interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the provisional tax or terminal tax may ask the tax pooling intermediary to arrange the transfer of an amount to their tax account with the Commissioner as follows:
 
 - (a) on or before the date that is 75 days after their terminal tax date for the tax year unless paragraph (b) or (c) applies:
 - (b) on or before the date that is 76 days after their terminal tax date for the tax year if—
@@ -101233,7 +102091,9 @@ amount, ask, Commissioner, company, group of companies, intermediary, provisiona
 
 (7) The maximum amount that a person may ask a tax pooling intermediary to transfer to meet an obligation to pay tax is—
 
-- (a) for a transfer under subsection (4)(a) or (b), the amount payable:
+- (a) for a transfer under subsection (4)(a) or (b), the total of—
+  - (i) the provisional tax or terminal tax payable:
+  - (ii) interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the provisional tax or terminal tax:
 - (b) for a transfer under subsection (4)(c), the amount of the funds deposited by the person under [section RP 18](#DLM1520539):
 - (c) for a transfer under subsection (5), the total of—
   - (i) the increased amount of tax payable:
@@ -101281,13 +102141,15 @@ amount, amount of tax, apply, ask, assessment, balance date, Commissioner, corre
 - Section RP 17B: inserted, on 6 October 2009, by [section 551](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401111) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 17B(2): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(2)(a): amended, on 1 April 2018, by [section 44(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) (and see [section 44(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RP 17B(2)(d): amended, on 1 April 2019, by [section 272(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) (and see [section 272(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 17B(2)(e): inserted, on 1 April 2019, by [section 272(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) (and see [section 272(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(3)(ab): inserted, on 29 August 2011, by [section 126(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)(ac): inserted, on 29 August 2011, by [section 126(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)(bb): inserted (with effect on 3 July 2014), on 24 February 2016, by [section 230(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(3)(c): amended, on 29 August 2011, by [section 126(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4) heading: substituted, on 29 August 2011, pursuant to [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4): substituted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(4): amended, on 1 April 2018, by [section 44(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) (and see [section 44(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RP 17B(4): amended, on 1 April 2019, by [section 272(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) (and see [section 272(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(4B) heading: inserted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B): inserted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(5) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -101299,6 +102161,7 @@ amount, amount of tax, apply, ask, assessment, balance date, Commissioner, corre
 - Section RP 17B(6): amended (with effect on 3 July 2014), on 24 February 2016, by [section 230(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(7) heading: added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(7): added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(7)(a): replaced, on 1 April 2019, by [section 272(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) (and see [section 272(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145169) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 17B(7)(c): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(7)(d): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(8) heading: added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -101388,10 +102251,10 @@ amount, Commissioner, intermediary, notify, pay, request, tax account with the C
 
 (1B) An amount transferred and credited to the tax account of a person for provisional tax or terminal tax is treated as follows:
 
-- (a) for an amount credited on or before the person's terminal tax date for a tax year, as income tax paid to meet a provisional tax obligation under the provisional tax rules:
-- (b) for an amount credited after the person's terminal tax date for a tax year,—
+- (a) for an amount credited on or before the date that is, or would have been, the person’s final instalment date for a tax year, as income tax paid to meet a provisional tax obligation under the provisional tax rules:
+- (b) for an amount credited after the date that is, or would have been, the person’s final instalment date for a tax year,—
   - (i) first, as applied under [section 120F](../1994/166-tax-administration-act-1994.md#DLM355151) of the Tax Administration Act 1994 to pay interest that the person is liable to pay; and
-  - (ii) secondly, as income tax paid to meet the person's provisional tax obligation.
+  - (ii) secondly, as income tax paid to meet the person’s provisional tax obligation.
 
 **Credited on date of deposit or later**
 
@@ -101430,6 +102293,8 @@ amount, apply, Commissioner, income tax, intermediary, pay, provisional tax, pro
 - Section RP 19(1B) heading: inserted, on 6 October 2009, by [section 553(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): inserted, on 6 October 2009, by [section 553(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): amended (with effect on 3 July 2014), on 24 February 2016, by [section 231](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391848) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 19(1B)(a): replaced, on 1 April 2019, by [section 273(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145170) (and see [section 273(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145170) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RP 19(1B)(b): replaced, on 1 April 2019, by [section 273(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145170) (and see [section 273(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145170) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 19(2): amended, on 2 June 2016, by [section 66(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516077) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19(2): amended, on 6 October 2009, by [section 553(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(3): substituted, on 29 August 2011, by [section 127](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388863) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -101471,7 +102336,7 @@ amount, apply, Commissioner, income tax, intermediary, pay, provisional tax, pro
 (5) If an overpayment arises as a result of a transfer under this section, the amount of the overpayment is treated as follows:
 
 - (a) first, the amount is transferred to meet a liability of the person for—
-  - (i) provisional tax and terminal tax referred to in [section RP 17B(4)(a) or (b)](#DLM2630341):
+  - (i) provisional tax (other than under the AIM method), terminal tax, and interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994, referred to in [section RP 17B(4)(a) or (b)](#DLM2630341):
   - (ii) an amount referred to in [section RP 17B(5)](#DLM2630341) consisting of an increased amount of tax and interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the increased amount of tax:
   - (iii) an amount referred to in [section RP 17B(6)](#DLM2630341) consisting of deferrable tax, or agreed delay tax, and interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the deferrable tax or agreed delay tax:
 - (b) secondly, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later application:
@@ -101489,6 +102354,7 @@ amount, apply, Commissioner, instalment date, provisional tax, provisional tax r
 - Section RP 19B(1)(a): amended, on 1 April 2018, by [section 45(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) (and see [section 45(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 19B(3)(b): amended, on 1 April 2018, by [section 45(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) (and see [section 45(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 19B(5): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 232](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391849) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 19B(5)(a)(i): replaced, on 1 April 2019, by [section 274(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145171) (and see [section 274(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145171) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RP 19B(5)(b): amended, on 2 June 2016, by [section 67(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19B list of defined terms **apply**: inserted, on 2 June 2016, by [section 67(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19B list of defined terms **request**: inserted, on 2 June 2016, by [section 67(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -102313,6 +103179,10 @@ In this Act, unless the context requires otherwise,—
 
 **approved issuer** means a person for whom an approval under [section 32M](../1994/166-tax-administration-act-1994.md#DLM1264423) of the Tax Administration Act 1994 is in force
 
+**approved research and development cap** is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**approved research provider** is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
 **arm's length amount**, for an arrangement that is a cross-border arrangement under [section GC 6](#DLM1517090) (Purpose and application of rules and nature of arrangements) means an arm's length amount of consideration under [section GC 13](#DLM1517112) (Calculation of arm's length amounts)
 
 **arrangement** means an agreement, contract, plan, or understanding, whether enforceable or unenforceable, including all steps and transactions by which it is carried into effect
@@ -102841,7 +103711,8 @@ In this Act, unless the context requires otherwise,—
 **continuity period**—
 
 - (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of that section:
-- (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section
+- (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section:
+- (c) is defined in [section LY 8(4)](#LMS199257) (Carry forward for remaining research and development tax credits) for the purposes of that section
 
 **continuity provisions** means—
 
@@ -102852,6 +103723,7 @@ In this Act, unless the context requires otherwise,—
 - (d) [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward); and
 - (e) [section IC 1](#DLM1517717) (Company A making tax loss available to company B); and
 - (f) [section LP 3(4)](#DLM1518289) (Use of remaining credits); and
+- (fba) [section LY 8](#LMS199257) (Carry forward for remaining research and development tax credits); and
 - (fb) [section MX 7](#DLM6767150) (Reinstatement of R&D tax losses and R&D repayment tax); and
 - (g) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
 - (h) *\[Repealed\]*
@@ -102950,6 +103822,8 @@ In this Act, unless the context requires otherwise,—
 **copyright in a sound recording** means the copyright in the version of the recording of which copies have been sold or offered for sale to the public
 
 **core acquisition price** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
+
+**core research and development activity** is defined in [section LY 2](#LMS199234) (Key terms)
 
 **core technology** means technology which is used as a basis for research or development
 
@@ -103054,6 +103928,8 @@ In this Act, unless the context requires otherwise,—
 **CTRA**
 
 **current accounting year**
+
+**current market value** is defined in [section HR 12](#DLM6200551) (Non-exempt charities: treatment of tax-exempt accumulations) for the purposes of that section
 
 **current value** is defined in [section HR 3(4)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
 
@@ -103371,6 +104247,8 @@ In this Act, unless the context requires otherwise,—
 
 **eligible hedge** is defined in [section EM 8](#DLM5502567) (Some definitions) for the purposes of [subpart EM](#DLM5502523) (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
+**eligible research and development expenditure** is defined in [section LY 5](#LMS199242) (Eligible research and development expenditure)
+
 **emergency call** is defined in [section CX 34](#DLM1513405) (Meaning of emergency call)
 
 **emergency event**
@@ -103427,24 +104305,7 @@ In this Act, unless the context requires otherwise,—
 
 **employer contribution** has the same meaning as in the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
 
-**employer monthly schedule** means a form that an employer must provide to the Commissioner in manual format or in electronic format, or that a PAYE intermediary must provide to the Commissioner in electronic format, showing—
-
-- (a) the name and tax file number of the employer; and
-- (b) the name of every person who was an employee of the employer at any time during the period to which the employer monthly schedule relates; and
-- (c) if supplied to the employer, the tax file number of each employee to whom paragraph (b) refers; and
-- (d) the tax code of each employee to whom a PAYE income payment that is not an extra pay is made; and
-- (e) for each employee in the month to which the schedule relates,—
-  - (i) the amount of gross earnings:
-  - (ii) the total amount of tax withheld:
-  - (iii) the total amount of tax credits under [section LD 4](#DLM2781407) (Tax credits for payroll donations):
-  - (iv) the amount of earnings not liable to the earner premium; and
-- (f) if applicable, particulars of child support deductions made, and salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903); and
-- (g) for each employee in the month to which the schedule relates, if applicable, the amount of total KiwiSaver contribution deductions made under [Part 3, subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030) of the KiwiSaver Act 2006; and
-- (h) for each employee in the month to which the schedule relates, if applicable, the amount of employer's superannuation cash contributions, less any ESCT payable under the ESCT rules; and
-- (i) in the month in which an employee starts, the date on which they started to be an employee of the employer; and
-- (j) in the month in which an employee ceases, the date on which they ceased to be an employee of the employer; and
-- (k) the identity of each employee who received an extra pay at a rate less than the rate set out in schedule 2, [part B](#DLM1523246), table 1, row 3 (Basic tax rates for PAYE income payments); and
-- (l) other particulars required by the Commissioner for a class of employer
+**employer monthly schedule**
 
 **employer-sourced superannuation savings** means—
 
@@ -103475,6 +104336,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) salary or wages to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
 - (b) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies
+
+**employment income information** is defined in [section 23C](../1994/166-tax-administration-act-1994.md#LMS191837) of the Tax Administration Act 1994
 
 **employment limitation** is defined in [section DA 2(4)](#DLM1513558) (General limitations)
 
@@ -103521,6 +104384,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) the gross amount of employer’s superannuation contributions before ESCT is withheld that the employer estimates that they will pay on behalf of the employee in the tax year in which the contribution is paid
 
 **ESCT rules** means the provisions listed in [section RD 64](#DLM1520139) (ESCT rules and their application)
+
+**ESS deferral date** is defined in [section CE 2(9)](#DLM1512781) (Benefits under employee share schemes) for the purposes of that section and [sections RD 6](#DLM1519950) and [RD 7B](#DLM7269557) (which relate to amounts of tax for benefits under employee share schemes)
 
 **established activity**
 
@@ -103623,7 +104488,7 @@ In this Act, unless the context requires otherwise,—
 - (f) payable on an overpaid levy under [section 173](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102413) of the Accident Compensation Act 2001; or
 - (g) payable by the Commissioner under [section 84](../2006/40-kiwisaver-act-2006.md#DLM379063) of the KiwiSaver Act 2006
 
-**exemption certificate** means a certificate provided by the Commissioner under [section 24M](../1994/166-tax-administration-act-1994.md#DLM1252627) of the Tax Administration Act 1994
+**exemption certificate**
 
 **existing business** is defined in [section EY 28](#DLM1515863) (Shareholder base other profit: profit participation policies that are existing business) for the purposes of that section and [section EY 29](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business)
 
@@ -104098,7 +104963,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) an agreement that is a conditional or an unconditional agreement to acquire or dispose of foreign exchange or a financial arrangement:
 - (b) in the old financial arrangements rules, is defined in [section EZ 48](#DLM1516137) (Definitions)
 
-**friendly society** means a society or credit union or association of credit unions registered or treated as registered under the Friendly Societies and Credit Unions Act 1982
+**friendly society** means a society or credit union or association of credit unions registered, treated as registered, or incorporated under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
 
 **fringe benefit** is defined in [section CX 2](#DLM1513332) (Meaning of fringe benefit)
 
@@ -104176,7 +105041,7 @@ In this Act, unless the context requires otherwise,—
 
 **gifting settlor** is defined in [section EX 46(12)](#DLM1515559) (Limits on choice of calculation methods)
 
-**goods**, in [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), in sections [CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), [EA 3](#DLM1514272) (Prepayments), [GB 54](#LMS66439) (Arrangements involving establishments), and [YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+**goods**, in [subparts LY](#LMS199262) (Research and development tax credits) and [MX](#DLM6767131) (Tax credits for R&D tax losses), in sections [CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), [EA 3](#DLM1514272) (Prepayments), [GB 56](#LMS199595) (Arrangements involving research and development tax credits), [GB 54](#LMS66439) (Arrangements involving establishments), and [YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
 **government screen production payment**
 
@@ -104442,7 +105307,7 @@ In this Act, unless the context requires otherwise,—
 - (a) for a foreign company, is defined in [sections EX 8 to EX 13](#DLM1515428) (which relate to the calculation of a person’s income interest):
 - (b) in [subparts FE](#DLM1516396) (Interest apportionment on thin capitalisation) and [OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), and in the imputation rules, means an income interest of 10% or greater under the rules in [sections EX 14 to EX 17](#DLM1515448) (which relate to the 10% threshold and variations in the income interest level)
 
-**income statement** means a statement issued by the Commissioner to a natural person that contains the information required by [section 80E](../1994/166-tax-administration-act-1994.md#DLM352158) of the Tax Administration Act 1994
+**income statement**
 
 **income tax** means income tax imposed under [section BB 1](#DLM1512320) (Imposition of income tax) except to the extent to which it has a different meaning under [section YA 2](#DLM1522977) (Meaning of income tax varied)
 
@@ -104488,6 +105353,19 @@ In this Act, unless the context requires otherwise,—
 - (c) the relevant period for the special exception, in [section 75(1)(c) to (e)](../1994/143-copyright-act-1994.md#DLM346217) of the Copyright Act 1994, has not started
 
 **industry research co-operative**
+
+**ineligible internal software development**—
+
+- (a) means software development for the purpose of the internal administration of a person’s business or an associate’s business; but
+- (b) does not include software development if and to the extent to which—
+  - (i) the software development is for the main purpose of disposing of the software or a right to use the software to recipients who are not associated with the person:
+  - (ii) the software is an integral part of goods that the person disposes of in the ordinary course of business:
+  - (iii) the software is developed for the purpose of providing services, and the main reason why the recipients of the services use the services is not the use of the person’s computer technology or software itself, but rather the services themselves
+
+**ineligible technology expenditure**—
+
+- (a) means, for a person, expenditure or loss that is incurred to acquire the right to use technology upon which a core research and development activity is based:
+- (b) includes expenditure or loss that is incurred to acquire the right to use technology, if the relevant research and development activities to which the technology relates are an extension, continuation, development, or completion of the activities that produced that technology
 
 **inflation-indexed instrument** means an instrument under which a person lends money and an amount payable for the money lent is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand
 
@@ -104581,6 +105459,13 @@ In this Act, unless the context requires otherwise,—
 **internal software development**
 
 **internal software development controller**
+
+**internal software development expenditure**—
+
+- (a) means, for a person, expenditure or loss that is incurred on developing software for the purpose of providing services, and the main reason why the recipients of the services use the services is not the use of the person’s computer technology or software itself, but rather the services themselves; but
+- (b) does not include expenditure or loss that is incurred for the purpose of developing software, if—
+  - (i) the person’s main purpose is disposing of the software or a right to use the software to recipients who are not associated with the person:
+  - (ii) the software is an integral part of goods that the person disposes of in the ordinary course of business
 
 **internal software development group**
 
@@ -105196,14 +106081,16 @@ In this Act, unless the context requires otherwise,—
 **minimum market value interest**—
 
 - (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
-- (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section
+- (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section:
+- (c) is defined in [section LY 8(4)](#LMS199257) (Carry forward for remaining research and development tax credits) for the purposes of that section
 
 **minimum QC interest** is defined in [section HA 6(5)](#DLM1517141) (Corporate requirements) for the purposes of that section
 
 **minimum voting interest**—
 
 - (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
-- (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section
+- (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section:
+- (c) is defined in [section LY 8(4)](#LMS199257) (Carry forward for remaining research and development tax credits) for the purposes of that section
 
 **mining company**
 
@@ -105430,6 +106317,11 @@ In this Act, unless the context requires otherwise,—
 
 **non-attributing Australian CFC** is defined in [section EX 22](#DLM1515480) (Non-attributing Australian CFCs)
 
+**non-business researcher** means—
+
+- (a) a tax charity:
+- (b) an industry organisation to which a levy is payable under New Zealand statute
+
 **non-cash dividend** means a dividend to the extent to which it does not consist of—
 
 - (a) an unconditional payment in money; or
@@ -105450,14 +106342,11 @@ In this Act, unless the context requires otherwise,—
 
 **non-executive director** is defined in [section CD 20(4)](#DLM1512590) (Benefits of shareholder-employees or directors)
 
-**non-filing taxpayer** means—
+**non-filing taxpayer**, for a person and a tax year, means—
 
-- (a) a person who meets the requirements of [section 33AA(1)](../1994/166-tax-administration-act-1994.md#DLM6803656) or [33D](../1994/166-tax-administration-act-1994.md#DLM6803681) of the Tax Administration Act 1994 and to whom 1 of the following applies:
-  - (i) they do not receive an income statement for a tax year; or
-  - (ii) the Commissioner is not required to send them an income statement for a tax year; or
-  - (iii) the Commissioner is prohibited from sending them an income statement for a tax year; or
-- (b) a person whose only income having a source in New Zealand is schedular payments derived in the person's capacity as a non-resident entertainer and who chooses not to file a return for the relevant tax year; or
-- (c) a person who, in the relevant tax year, derives only non-resident passive income referred to in [section RF 2(3)](#DLM1520312) (Non-resident passive income)
+- (a) a person whose only income having a source in New Zealand for the tax year is a schedular payment derived in their capacity as a non-resident entertainer and who chooses not to file a return of income for the tax year; or
+- (b) a person who, for the tax year, derives only non-resident passive income referred to in [section RF 2(3)](#DLM1520312) (Non-resident passive income); or
+- (c) a person whose only income having a source in New Zealand for the tax year is a payment derived in their capacity as a non-resident seasonal worker
 
 **non-IFRS designated FX hedge** means a forward contract for the sale or purchase of foreign currency—
 
@@ -105777,30 +106666,21 @@ In this Act, unless the context requires otherwise,—
   - (ii) to credit them for the amount:
   - (iii) to deal with the amount in their interest or on their behalf, in some other way:
 - (b) for a dividend that is a bonus issue, means to issue shares or to give credit for the shares comprising the bonus issue:
-- (bb) is defined in [section LD 4(7)](#DLM2781407) (Tax credits for payroll donations) for the purposes of that section and [section LD 8(1)](#DLM2781418) (Meaning and ranking of payroll donation) and for [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994:
+- (bb) is defined in [section LD 4(7)](#DLM2781407) (Tax credits for payroll donations) for the purposes of that section and [section LD 8(1)](#DLM2781418) (Meaning and ranking of payroll donation) and for [section 124ZG](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994:
 - (c) is defined in [section RD 51(6)](#DLM1520091) (Calculation of all-inclusive pay) for the purposes of that section:
 - (d) has the meaning set out in [section RF 12E](#DLM7227943) (When non-resident financial arrangement income treated as paid) for the purposes of the NRWT rules
 
 **pay period**, for an employee receiving regular payments of salary or wages, means the period for which any such payment is payable
 
+**payday** has the meaning given in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
 **PAYE** means pay-as-you-earn and refers to an amount payable as income tax under the PAYE rules
 
 **PAYE income payment** is defined in [section RD 3](#DLM1519941) (PAYE income payments)
 
-**PAYE income payment form**, for an employer, means a form authorised by the Commissioner that shows—
+**PAYE income payment form**
 
-- (a) the period to which the form relates; and
-- (b) the name of the employer; and
-- (c) the tax file number of the employer; and
-- (d) the total amounts of tax withheld and paid; and
-- (e) the total amount of child support payments; and
-- (f) the total amount of salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903); and
-- (g) the total KiwiSaver contribution deductions made under the KiwiSaver Act 2006, Part 3, [subpart 1](../2006/40-kiwisaver-act-2006.md#DLM379030); and
-- (h) the amount of an employer's superannuation cash contribution and the amount of ESCT withheld and paid; and
-- (i) the amount of an employer's superannuation cash contribution and the amount of tax withheld and paid, other than that described in paragraph (h); and
-- (j) other similar information that the Commissioner may require
-
-**PAYE income payment form period** means the payment period for which an employer must provide a PAYE income payment form under [section RD 22(2)](#DLM1519988) (Returns for amounts of tax paid to Commissioner)
+**PAYE income payment form period**
 
 **PAYE intermediary**, for an employer, means—
 
@@ -105811,6 +106691,8 @@ In this Act, unless the context requires otherwise,—
 - (b) a person who—
   - (i) no longer meets the requirements of paragraph (a); and
   - (ii) has responsibilities under [section RP 2(3)](#DLM1520503) (PAYE intermediaries)
+
+**PAYE-related overpayment** means an amount described in [section RD 8B(1)](#LMS192761) (Treatment of PAYE-related overpayments)
 
 **PAYE rules** means the provisions listed in [section RD 2(1)](#DLM1519938) (PAYE rules and their application)
 
@@ -106561,7 +107443,16 @@ In this Act, unless the context requires otherwise,—
 
 **research and development activities**
 
+**research and development activity** is defined in [section LY 2](#LMS199234) (Key terms)
+
+**research and development contractor**—
+
+- (a) means, for a research and development activity and a person (**person A**), another person (the **contractor**) that performs the research and development activity on behalf of person A:
+- (b) does not include a non-business researcher described in the definition of **non-business researcher**, paragraph (b)
+
 **research and development project**
+
+**research and development tax credit** means a tax credit under [section LY 1](#LMS199229) (Research and development tax credits)
 
 **resident foreign trustee** is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -106627,6 +107518,7 @@ In this Act, unless the context requires otherwise,—
   - (vii) [section LK 1](#DLM1518135) (Tax credits relating to attributed CFC income):
   - (viii) [section LK 6](#DLM1518151) (Use of tax credits by group companies):
   - (ix) [section LO 1](#DLM1518261) (Tax credits for Maori authority credits):
+  - (x) [section LY 1](#LMS199229) (Research and development tax credits):
 - (c) the amount of any credit allowed against the income tax liability arising under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends), other than through [section LP 3(3)](#DLM1518289) (Use of remaining credits)
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
@@ -106807,8 +107699,8 @@ In this Act, unless the context requires otherwise,—
 
 **services**,—
 
-- (a) in [sections CD 5](#DLM1512550) (What is a transfer of value?) and [EA 3](#DLM1514272) (Prepayments), and [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), means anything that is not goods, money, or a chose in action:
-- (b) in [sections CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [GB 54](#LMS66439) (Arrangements involving establishments), in [subpart MX](#DLM6767131), in [section YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure** and **R&D material**, means anything that is not goods or money, as each of those terms is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
+- (a) in [sections CD 5](#DLM1512550) (What is a transfer of value?) and [EA 3](#DLM1514272) (Prepayments) means anything that is not goods, money, or a chose in action:
+- (b) in [sections CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [GB 54](#LMS66439) (Arrangements involving establishments), [GB 56](#LMS199595) (Arrangements involving research and development tax credits), [subparts LY](#LMS199262) and [MX](#DLM6767131), and [section YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure** and **R&D material**, means anything that is not goods or money, as each of those terms is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
 **settlement**—
 
@@ -107200,6 +108092,8 @@ In this Act, unless the context requires otherwise,—
 
 **supporting asset base** is defined in [section EY 17](#DLM1515820) (Policyholder base income: profit participation policies)
 
+**supporting research and development activity** is defined in [section LY 2](#LMS199234) (Key terms)
+
 **surplus assessable income** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **surrender**, for an emissions unit, means surrender as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
@@ -107237,7 +108131,7 @@ In this Act, unless the context requires otherwise,—
 
 **tax-base property** is defined in [section FC 1(2)](#DLM1516374) (Disposals to which this subpart applies) for the purposes of [subpart FC](#DLM1516372) (Distribution, transmission, and gifts of property)
 
-**tax charity** is defined in [section CW 41(5)](#DLM1513269) for the purposes of that section and [sections CW 42](#DLM1513271) and [CW 43](#DLM1513273)
+**tax charity** is defined in [section CW 41(5)](#DLM1513269)
 
 **tax code**, for an employee, means the employee’s tax code under [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994
 
@@ -107561,6 +108455,8 @@ In this Act, unless the context requires otherwise,—
 
 **unpriced aircraft engine**, for a person and an aircraft, means an aircraft engine that the person acquires with the aircraft and that does not have, for the person, a price identified separately from the rest of the aircraft
 
+**unrepaid PAYE income overpayment** is defined in [section RD 8B(3)](#LMS192761) (Treatment of PAYE-related overpayments)
+
 **unused specified activity net loss** is the amount of specified activity net loss, under [section IZ 1](#DLM1517853) as that section was immediately before its repeal by [section 148](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175399) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, that—
 
 - (a) existed at the close of the 2017–18 income year; and
@@ -107721,6 +108617,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **annual PCA return**: repealed, on 30 March 2017, by [section 288(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **apply**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **approved AIM provider**: inserted, on 1 April 2018, by [section 46(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **approved research and development cap**: inserted, on 1 April 2019, by [section 21(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section YA 1 **approved research provider**: inserted, on 1 April 2019, by [section 21(3)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **arm’s length amount**: amended, on 1 July 2018, by [section 49(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **ask**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -107831,7 +108729,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated BETA group**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(12)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated FDP group**: repealed, on 1 April 2017, by [section 288(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **continuity period** paragraph (c): inserted, on 1 April 2019, by [section 21(4)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **continuity provisions** paragraph (bb): inserted, on 29 March 2018 (with effect on 1 April 2017 and applying for the 2017–18 and later income years), by [section 243(9)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **continuity provisions** paragraph (fba): inserted, on 1 April 2019, by [section 21(5)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **continuity provisions** paragraph (fb): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **continuity provisions** paragraph (h): repealed, on 1 April 2017, by [section 288(16)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **continuity provisions** paragraph (i): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(13)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -107844,6 +108744,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convertible credit**: repealed, on 1 April 2017, by [section 288(17)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **conveyancer**: inserted, on 1 July 2016, by [section 50(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 **core research and development activity**: inserted, on 1 April 2019, by [section 21(6)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **core technology**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **corpus**: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **cost** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -107871,6 +108772,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **CTRA**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **current accounting year**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(38)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **current market value**: inserted, on 1 April 2019, by [section 278(7)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **date of acquisition**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(3)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **date of acquisition**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(11)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **date of acquisition**: amended, on 1 July 2016, by [section 50(6)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -107946,6 +108848,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **elective attributing CFC**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **elective attributing FIF**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **eligible hedge**: inserted, on 17 July 2013, by [section 98(16)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **eligible research and development expenditure**: inserted, on 1 April 2019, by [section 21(7)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **emergency event**: repealed, on 24 February 2016, by [section 235(14)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(48)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **emissions unit shortfall year**: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 132(13)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -107975,10 +108878,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **employer contribution**: inserted, on 1 April 2008, by [section 135(5)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section YA 1 **employer monthly schedule** paragraph (e): substituted, on 6 January 2010, by [section 557(53)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **employer monthly schedule** paragraph (f): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section YA 1 **employer monthly schedule** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(54)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **employer monthly schedule** paragraph (k): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **employer monthly schedule**: repealed, on 1 April 2019, by [section 243(20)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(i)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer-sourced superannuation savings** paragraph (c): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(55)(b)(ii)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -107990,6 +108890,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employment**: amended, on 23 November 2010, by [section 25](../2010/122-governor-general-act-2010.md#DLM2999148) of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 **employment** paragraph (b): amended, on 1 April 2008, by [section 550(13)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **employment income**: replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 243(23)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **employment income information**: inserted, on 1 April 2019, by [section 243(24)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **end date**: replaced, on 29 March 2018 (with effect on 14 April 2014), by [section 243(25)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **engaged in full-time work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(4)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **entering owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(16)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -107999,6 +108900,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **equity instrument**: inserted, on 1 April 2008, by [section 550(14)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ESCT**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(58)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **ESCT rate threshold amount**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(59)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **ESS deferral date**: inserted, on 1 April 2019, by [section 243(26)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **established activity**: repealed, on 1 April 2018, by [section 243(27)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **estate**: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(6)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **estate** paragraph (b)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -108013,6 +108915,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exempt ESS**: inserted, on 29 March 2018, by [section 243(28)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **exempt interest** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **exemption certificate**: repealed, on 1 April 2019, by [section 243(30)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **existing farmer**: repealed, on 1 April 2018, by [section 243(31)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **existing privilege**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -108111,6 +109014,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **former Financial Reporting Standard 35**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **former financial reporting standards without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **friendly society**: amended, on 1 April 2019, by [section 58(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36781) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section YA 1 **full-time earner**: amended, on 1 July 2018, by [section 23(15)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(21)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -108126,6 +109030,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **generally accepted accounting practice with IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **goods**: amended, on 1 April 2019, by [section 21(8)(a)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section YA 1 **goods**: amended, on 1 April 2019, by [section 21(8)(b)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **goods**: amended, on 1 July 2018, by [section 49(12)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **goods**: amended, on 29 March 2018 (with effect on 1 April 2015), by [section 243(35)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **goods**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(22)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -108169,7 +109075,6 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(22)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **IFRSE**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(94)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **income interest** paragraph (b): amended, on 1 April 2017, by [section 288(52)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **imputation additional tax**: amended (with effect on 1 October 2016), on 30 March 2017, by [section 288(51)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **income derived from New Zealand**: repealed, on 21 December 2010, by [section 132(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -108178,7 +109083,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **income from employment** paragraph (d): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(95)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income from mining**: repealed, on 1 April 2014, by [section 127(14)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **income from personal exertion**: repealed, on 1 April 2018, by [section 243(39)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **income interest** paragraph (b): amended, on 1 April 2017, by [section 288(52)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **income statement**: repealed, on 1 April 2019, by [section 278(15)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **income tax liability** paragraph (a)(ii): substituted, on 1 April 2010, by [section 557(97)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income-tested benefit**: replaced, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **increase in savings**: repealed, on 2 June 2016, by [section 71(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -108186,6 +109093,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **indirect attributing interest**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 235(23)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **industrial artistic copyright**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(24)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **ineligible internal software development**: inserted, on 1 April 2019, by [section 21(9)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section YA 1 **ineligible technology expenditure**: inserted, on 1 April 2019, by [section 21(10)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 144(23)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **inform**: inserted, on 2 June 2016, by [section 71(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **initial provisional tax liability** paragraph (a): replaced, on 1 April 2017, by [section 98(6)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -108203,6 +109112,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **interest expenditure**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(20)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **internal software development**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(55)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **internal software development controller**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(56)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **internal software development expenditure**: inserted, on 1 April 2019, by [section 21(11)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **internal software development group**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(57)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **international tax rules** paragraph (a)(i): repealed, on 24 February 2016, by [section 235(27)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **international tax rules** paragraph (a)(ii): repealed, on 24 February 2016, by [section 235(27)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -108331,7 +109241,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **mineral mining asset**: inserted, on 1 April 2014, by [section 127(20)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **minimum family tax credit**: amended, on 1 July 2018, by [section 23(17)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **minimum market value interest** paragraph (c): inserted, on 1 April 2019, by [section 21(12)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **minimum QC interest**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(67)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **minimum voting interest** paragraph (c): inserted, on 1 April 2019, by [section 21(13)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **mining company**: repealed, on 1 April 2014, by [section 127(21)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mining development expenditure**: amended, on 1 April 2014, by [section 127(22)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mining exploration expenditure**: amended, on 1 April 2014, by [section 127(23)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -108395,12 +109307,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **nominal share**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 288(69)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **non-attributing active CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(128)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(128)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **non-business researcher**: inserted, on 1 April 2019, by [section 21(14)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **non-creditable dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(129)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **non-filing taxpayer** paragraph (a): amended, on 1 April 2016 (applying for income years beginning on or after that date), by [section 235(38)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section YA 1 **non-filing taxpayer** paragraph (a): amended, on 1 April 2016, by [section 154(25)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 **non-filing taxpayer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(130)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **non-filing taxpayer** paragraph (b): amended, on 21 December 2010, by [section 132(29)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section YA 1 **non-filing taxpayer** paragraph (c): replaced, on 30 March 2017, by [section 288(70)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **non-filing taxpayer**: replaced, on 1 April 2019, by [section 278(21)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **non-IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(30)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **non-IFRS designated FX hedge** paragraph (c): amended, on 24 February 2016, by [section 235(39)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **non-integral fee**: inserted, on 1 April 2008, by [section 550(33)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -108486,16 +109395,16 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **partnership share**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partnership share**: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 127(41)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **pay** paragraph (bb): inserted, on 6 January 2010, by [section 557(145)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **pay** paragraph (bb): amended, on 1 April 2019, by [section 278(24)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **pay** paragraph (d): inserted, on 30 March 2017, by [section 288(79)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **payday**: inserted, on 1 April 2019, by [section 243(53)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **PAYE income payment**: amended (with effect on 4 September 2010), on 24 May 2011, by [section 11(2)](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691726) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
-- Section YA 1 **PAYE income payment form** paragraph (f): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section YA 1 **PAYE income payment form** paragraph (g): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section YA 1 **PAYE income payment form** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **PAYE income payment form** paragraph (i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **PAYE income payment form period**: inserted, on 1 April 2017, by [section 98(9)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **PAYE income payment form**: repealed, on 1 April 2019, by [section 243(54)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **PAYE income payment form period**: repealed, on 1 April 2019, by [section 243(54)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **PAYE intermediary** paragraph (a)(i): amended, on 18 March 2019, by [section 278(25)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **PAYE intermediary** paragraph (a)(ii): amended, on 18 March 2019, by [section 278(25)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **PAYE intermediary** paragraph (a)(iii): amended, on 18 March 2019, by [section 278(25)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **PAYE-related overpayment**: inserted, on 1 April 2019, by [section 278(26)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **payroll donation**: inserted, on 6 January 2010, by [section 557(147)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PCA**: repealed, on 30 March 2017, by [section 288(80)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **PCA company**: repealed, on 30 March 2017, by [section 288(81)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -108692,7 +109601,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **research**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(50)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **research**: amended, on 1 April 2008, by [section 550(54)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **research and development activities**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(97)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **research and development activity**: inserted, on 1 April 2019, by [section 21(15)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+- Section YA 1 **research and development contractor**: inserted, on 1 April 2019, by [section 21(16)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **research and development project**: repealed, on 1 October 2009, by [section 20(6)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 **research and development tax credit**: inserted, on 1 April 2019, by [section 21(17)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **resident group member**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(183)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **resident group member**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident in Australia**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -108706,6 +109618,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **residual income tax** paragraph (b)(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by [section 132(39)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **residual income tax** paragraph (b)(v): repealed, on 1 April 2017, by [section 288(98)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **residual income tax** paragraph (b)(vb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(99)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **residual income tax** paragraph (b)(x): inserted, on 1 April 2019, by [section 21(18)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **residual income tax** paragraph (d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(31)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **residual income tax** paragraph (e): repealed, on 30 March 2017, by [section 288(100)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **retained earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(185)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -108749,7 +109662,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **self-remission** paragraph (b): repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(70)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **separated person**: amended, on 1 July 2018, by [section 23(23)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **services** paragraph (a): amended, on 1 April 2019, by [section 21(19)(a)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **services** paragraph (a): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **services** paragraph (b): amended, on 1 April 2019, by [section 21(19)(b)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **services** paragraph (b): amended, on 1 July 2018, by [section 49(25)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **services** paragraph (b): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **settlement**: amended (with effect on 4 September 2010), on 27 February 2014, by [section 127(50)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -108813,6 +109728,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **superannuation scheme** paragraph (a)(v): amended, on 1 April 2014, by [section 127(53)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **supplementary dividend holding company**: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 118(30)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **supporting asset base**: inserted, on 1 July 2010, by [section 557(205)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **supporting research and development activity**: inserted, on 1 April 2019, by [section 21(20)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **surplus assessable income**: inserted, on 1 July 2018, by [section 49(27)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **surrender**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(206)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender value**: inserted, on 1 July 2010, by [section 557(207)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -108822,7 +109738,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **tax advantage** paragraph (c): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax advantage** paragraph (f): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax agent**: replaced, on 18 March 2019, by [section 278(38)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section YA 1 **tax charity**: inserted, on 1 July 2008, by [section 48(5)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section YA 1 **tax charity**: replaced, on 1 April 2019, by [section 278(39)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **tax loss**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(31)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **tax pooling account**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 557(209)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **tax position**: replaced, on 24 February 2016, by [section 235(61)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -108874,6 +109790,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unpriced aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(117)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **unrepaid PAYE income overpayment**: inserted, on 1 April 2019, by [section 278(40)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section YA 1 **unused specified activity net loss**: inserted, on 1 April 2018, by [section 243(87)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **unwind**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(217)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unwind**: amended, on 18 March 2019, by [section 278(41)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -112134,7 +113051,13 @@ The shoulder references for this schedule are the following sections:
 
 ## Schedule 2 Basic tax rates for PAYE income payments
 
-[ss RD 9–RD 11](#DLM1519959), [RD 13](#DLM1519968), [RD 14](#DLM1519970), [RD 17](#DLM1519976), [YA 1](#DLM1520575)
+[ss RD 9–RD 11](#DLM1519959), [RD 13](#DLM1519968), [RD 17](#DLM1519976), [YA 1](#DLM1520575)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 1 April 2019, by [section 252(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1523233"></a>
 
@@ -112160,7 +113083,7 @@ The basic tax rate amount for a payment of salary or wages is set by applying th
 
 #### 2 “M” and “ME” tax codes: payments for pay periods longer than a week
 
-If an employee has notified their employer that the employee’s tax code is “M” or “ME” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
+If an employee has notified their employer that the employee’s tax code is “M” or “ME” referred to in [schedule 5](../1994/166-tax-administration-act-1994.md#LMS195590), part A, clause 4, row 1 of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
 
 (total payment ÷ weekly portion of payment) × weekly PAYE table amount.
 
@@ -112171,6 +113094,7 @@ If an employee has notified their employer that the employee’s tax code is “
 <details><summary>Amendment history</summary>
 
 - Schedule 2 part A clause 2 heading: amended, on 1 April 2013, by [section 8(2)(a)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482532) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Schedule 2 Part A clause 2: amended, on 1 April 2019, by [section 252(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 2: amended, on 1 April 2013, by [section 8(2)(b)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482532) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Schedule 2 part A clause 2 formula: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 123(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -112178,13 +113102,13 @@ If an employee has notified their employer that the employee’s tax code is “
 
 <a id="DLM1523241"></a>
 
-#### 3 “No notification” tax code
+#### 3 Non-notified tax code
 
-If an employee’s tax code under [section 24B(3B)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994 is “no notification”, the basic tax rate amount for a payment of salary or wages is set by applying the rate of 0.45 for each dollar of the payment.
+If an employee’s tax code is a non-notified tax code under [section 24E](../1994/166-tax-administration-act-1994.md#DLM1253915) of the Tax Administration Act 1994, the basic tax rate amount for a payment of salary or wages is set by applying the rate of 0.45 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part A clause 3: amended, on 29 March 2018 (with effect on 2 June 2016), by [section 252(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 Part A clause 3: replaced, on 1 April 2019, by [section 252(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -112192,10 +113116,11 @@ If an employee’s tax code under [section 24B(3B)](../1994/166-tax-administrati
 
 #### 4 “S” tax code
 
-If an employee has notified their employer that the employee’s tax code is “S” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.175 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is “S” under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.175 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part A clause 4: amended, on 1 April 2019, by [section 252(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 4: amended, on 1 October 2010, by [section 36(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981072) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
@@ -112204,10 +113129,11 @@ If an employee has notified their employer that the employee’s tax code is “
 
 #### 5 “SH” tax code
 
-If an employee has notified their employer that the employee’s tax code is “SH” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.300 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is “SH” under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.300 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part A clause 5: amended, on 1 April 2019, by [section 252(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 5: amended, on 1 October 2010, by [section 36(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981072) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
@@ -112216,10 +113142,11 @@ If an employee has notified their employer that the employee’s tax code is “
 
 #### 6 “ST” tax code
 
-If an employee has notified their employer that the employee’s tax code is “ST” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.330 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is “ST” under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.330 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part A clause 6: amended, on 1 April 2019, by [section 252(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 6: amended, on 1 October 2010, by [section 36(c)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981072) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
@@ -112228,10 +113155,11 @@ If an employee has notified their employer that the employee’s tax code is “
 
 #### 7 “CAE” or “EDW” tax code
 
-If an employee has notified their employer that the employee’s tax code is “CAE” or “EDW” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural employee or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is “CAE” or “EDW” under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural employee or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part A clause 7: amended, on 1 April 2019, by [section 252(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 7: amended, on 29 March 2018 (with effect on 1 April 2008), by [section 252(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 7: amended, on 1 October 2010, by [section 36(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981072) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -112241,10 +113169,11 @@ If an employee has notified their employer that the employee’s tax code is “
 
 #### 8 “NSW” tax code
 
-If an employee has notified their employer that the employee's tax code is “NSW” under [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a non-resident seasonal worker is set by applying the rate of 0.105 for each dollar of the payment.
+If an employee has notified their employer that the employee's tax code is “NSW” under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a non-resident seasonal worker is set by applying the rate of 0.105 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part A clause 8: amended, on 1 April 2019, by [section 252(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 8: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 137(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425821) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 2 part A clause 8: added, on 6 October 2009, by [section 578](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401550) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -112254,10 +113183,11 @@ If an employee has notified their employer that the employee's tax code is “NS
 
 #### 9 “SB” tax code
 
-If an employee has notified their employer that the employee's tax code is “SB” under [section 24B(3)(bb)](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.105 for each dollar of the payment.
+If an employee has notified their employer that the employee's tax code is “SB” under [section 24C](../1994/166-tax-administration-act-1994.md#DLM1253911) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.105 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part A clause 9: amended, on 1 April 2019, by [section 252(7)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175602) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 2 part A clause 9: amended, on 1 October 2010, by [section 36(e)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981072) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Schedule 2 part A clause 9: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 123(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226633) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -113766,6 +114696,75 @@ expenditure related to the acquisition of land
 
 </details>
 
+<a id="LMS199577"></a>
+
+## Schedule 21 Excluded activities for research and development activities tax credits
+
+[s LY 2](#LMS199234)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21: inserted, on 1 April 2019, by [section 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110328) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199575"></a>
+
+## Part A Activities that are excluded from the definition of *core research and development activity*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 Part A: inserted, on 1 April 2019, by [section 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110328) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+- 1 Preproduction activities, including demonstration of commercial viability and tooling up.
+- 2 Routine de-bugging of existing computer software.
+- 3 Supporting or making minor improvements to existing computer software using known methods.
+- 4 Routine software and computer maintenance.
+- 5 Prospecting for, exploring for, or drilling for, minerals, petroleum, natural gas, or geothermal energy.
+- 6 Market research, market testing, market development, or sales promotion, including consumer surveys.
+- 7 Commercial, legal, or administrative aspects of patenting, licensing, or other similar activities.
+- 8 Activities involved in complying with statutory requirements or standards.
+- 9 Management studies.
+- 10 Activities relating to organisational design.
+- 11 Ineligible internal software development.
+- 12 Research in social sciences, arts, or humanities.
+- 13 Quality control or routine testing of processes, services, or goods.
+- 14 Routine collection of information.
+- 15 Minor adaption of, or improvement to, existing processes, services, or goods.
+- 16 Bug testing, beta testing, system requirement testing, user acceptance testing, and data integrity testing.
+- 17 Data mapping and data migration testing.
+- 18 Testing or comparing the efficiency of algorithms that are already known to work.
+- 19 Testing security protocols or arrangements.
+- 20 Converting existing systems to, or integrating existing systems with, new software platforms.
+- 21 Making cosmetic or stylistic changes to processes, services, or goods.
+- 22 Reproduction of a commercial product or process by a physical examination of an existing product or system, or from plans, blueprints, detailed specifications, or publicly available information.
+- 23 Carrying out routine operations on data, including presentation of data.
+- 24 If [section 68CB](../1994/166-tax-administration-act-1994.md#LMS200910) of the Tax Administration Act 1994 applies for the person, activities that are not approved under that section.
+
+<a id="LMS199576"></a>
+
+## Part B Activities that are excluded from the definition of *supporting research and development activity*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 Part B: inserted, on 1 April 2019, by [section 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110328) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+- 1 Preproduction activities, including demonstration of commercial viability and tooling up.
+- 2 Routine de-bugging of existing computer software.
+- 3 Supporting or making minor improvements to existing computer software using known methods.
+- 4 Routine software and computer maintenance.
+- 5 Prospecting for, exploring for, or drilling for, minerals, petroleum, natural gas, or geothermal energy.
+- 6 Market research, market testing, market development, or sales promotion, including consumer surveys.
+- 7 Commercial, legal, or administrative aspects of patenting, licensing, or other similar activities.
+- 8 Activities involved in complying with statutory requirements or standards for pre-existing processes, services, or goods.
+- 9 Management studies.
+- 10 Activities relating to organisational design.
+- 11 Ineligible internal software development.
+
 <a id="DLM1695100"></a>
 
 ## Schedule 21 Expenditure and activities related to research and development
@@ -113777,6 +114776,69 @@ expenditure related to the acquisition of land
 - Schedule 21: repealed, on 1 October 2009, by [section 22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764958) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+<a id="LMS199580"></a>
+
+## Schedule 21B Expenditure or loss for research and development tax credits
+
+[s LY 5](#LMS199242)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21B: inserted, on 1 April 2019, by [section 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110328) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+<a id="LMS199578"></a>
+
+## Part A Eligible expenditure or loss for research and development tax credits
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21B Part A: inserted, on 1 April 2019, by [section 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110328) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+- 1 Depreciation loss for an item of depreciable property to the extent to which the depreciable property is used in performing a research and development activity.
+- 2 Expenditure or loss, including amounts deductible under [sections DB 49](#DLM1513726) and [DB 50](#DLM1513728), that is not for employees and is incurred in acquiring goods and services that are not depreciable property, to the extent to which—
+  - (a) the goods and services relate to performing a research and development activity; and
+  - (b) the expenditure or loss is not an unexpired amount under [section CH 1](#DLM1512846) or [CH 2](#DLM1512848) (which relate to end of year adjustments).
+- 3 Amounts for employees, to the extent to which the employee’s employment relates to performing a research and development activity.
+
+<a id="LMS199579"></a>
+
+## Part B Ineligible expenditure or loss for research and development tax credits
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21B Part B: inserted, on 1 April 2019, by [section 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110328) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
+
+</details>
+
+- 1 Amounts that, but for this clause, are eligible research and development expenditure under [section LY 5](#LMS199242), to the extent to which the amounts, together with associated persons’ eligible research and development expenditure returned by them in their research and development supplementary return, are greater than $120 million or their approved research and development cap, as the case may be.
+- 2 Expenditure or loss incurred in acquiring depreciable property.
+- 3 Expenditure or loss to the extent to which it contributes to the cost of depreciable tangible property, if the depreciable tangible property is not used solely in performing a research and development activity.
+- 4 Depreciation loss for an item of depreciable property to the extent to which the item’s cost is eligible research and development expenditure under [section LY 5](#LMS199242).
+- 5 Depreciation loss for an item of depreciable property, if the item is in a pool of depreciable property and an item in the pool is not used solely in performing a research and development activity.
+- 6 Depreciation loss for an item of depreciable property under [sections EE 11(2) to (6)](#DLM1514523), and [EE 39](#DLM1514635).
+- 7 Depreciation loss for an item of depreciable property acquired from an associated person, if the associate has used the item for a research and development activity, to the extent to which the depreciation loss relates to consideration paid or payable to the associated person for the acquisition of the item in excess of the associate’s adjusted tax value for the property at the time of acquisition.
+- 8 Amounts for goods or services, other than a right to use property, acquired directly or indirectly from an associated person to the extent to which the consideration paid or payable to the associated person for the goods or services is more than the lowest cost of the goods and services to an associate.
+- 9 Amount for a right to use property acquired from an associate, to the extent to which the consideration paid or payable to the associate for the goods or services that relate to the right is more than the market value of the right.
+- 10 Expenditure to purchase land.
+- 11 Expenditure under a financial arrangement.
+- 12 A deduction under [sections DB 5 to DB 15](#DLM1513582) (which relate to financing and financial arrangement adjustments).
+- 13 Professional fees incurred in determining a person’s entitlement or lack of entitlement to a research and development tax credit.
+- 14 Expenditure or loss to purchase, lease, or otherwise acquire an interest in intangible property other than software.
+- 15 Expenditure or loss to purchase, lease, or otherwise acquire software that is bespoke or customised, or is not widely commercially available.
+- 16 Amounts that, but for this clause, are both eligible research and development expenditure under [section LY 5](#LMS199242) and internal software development expenditure, to the extent to which the amounts, together with associated persons’ amounts that are both eligible research and development expenditure and internal software development expenditure, returned by them in their research and development supplementary return, are greater than $25 million. For the purposes of this clause only, [sections HB 1](#DLM3676672) and [HG 2](#DLM1185059) (which relate to entity transparency) are ignored and the person’s partnership or look-through company is substituted as the relevant person.
+- 17 Expenditure or loss in relation to goods and services, to the extent to which the consideration paid or payable for the goods and services is greater than market value consideration.
+- 18 Gifts.
+- 19 Expenditure or loss that is ineligible technology expenditure.
+- 20 Expenditure or loss for plant, machinery, or materials to commercialise research and development activities’ results, including preproduction expenditure or loss.
+- 21 Expenditure or loss that is a precondition to, subject to the terms of, required by, or otherwise related to a grant made by the Crown or a local authority.
+- 22 Expenditure or loss incurred in acquiring or producing goods, including expenditure or loss for energy (**inputs**), to the extent to which the expenditure or loss does not exceed the market value of goods that result from the total inputs being used in, or subject to, a process or transformation.
+- 23 Expenditure or loss to the extent to which a country or territory outside New Zealand allows a credit of tax (a **foreign credit**) of a similar nature to the research and development tax credit for the expenditure or loss, and the person receives the foreign credit for the expenditure or loss.
+- 24 Expenditure or loss that is not for an approved research provider performing a research and development activity on behalf of the person, if [section LY 4(1)(b)](#LMS199239) applies, and [section LY 4(1)(a)](#LMS199239) does not apply.
 
 <a id="DLM6773204"></a>
 
@@ -131374,13 +132436,19 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 4 to 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110242)
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [Part 3](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55638)
 
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 65](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136093)
 
+[Income Tax (Minimum Family Tax Credit) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/239-income-tax-minimum-family-tax-credit-order-2018.md) (LI 2018/239): clause 3
+
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
+Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 58](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36781)
 
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): [Part 1](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505811)
 
