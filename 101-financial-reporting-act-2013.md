@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 April 2019
 
 **Assent:** 3 December 2013
 
@@ -43,7 +43,7 @@ This Act is the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (other than section 59) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+- Section 2(1): this Act (other than section 59) brought into force, on 1 April 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927505) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
 
 </details>
 
@@ -131,7 +131,7 @@ The purpose of this Act is to—
 - (c) a trust, a partnership, or an association of persons, whether incorporated or not:
 - (d) a scheme or fund:
 - (e) a retirement village (within the meaning of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)):
-- (f) a society, a branch of a society, or a credit union registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
+- (f) a society or a branch of a society registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
 - (g) the Crown, a department, or an office of Parliament (within the meaning of those terms in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) or an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of that Act:
 - (h) a Crown entity (within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004):
 - (i) a local authority (within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002)
@@ -191,6 +191,7 @@ The purpose of this Act is to—
 
 - Section 5(1) **accredited body**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) **approved association**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) **entity** paragraph (f): amended, on 1 April 2019, by [section 57(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223529) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5(1) **Institute**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5(1) **Registrar**: inserted, on 1 July 2015, by [section 4](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188165) of the Financial Reporting Amendment Act 2014 (2014 No 64).
@@ -590,7 +591,7 @@ The Board must take reasonable steps to implement the strategy.
 - (a) have regard to—
   - (i) the purpose referred to in [section 29](#DLM4632934); and
   - (ii) the advantages and disadvantages of placing different classes of reporting entities within different tiers of financial reporting; and
-  - (iii) which FMC reporting entities are considered to have a higher level of public accountability under section 461K of the Financial Markets Conduct Act 2013; and
+  - (iii) which FMC reporting entities are considered to have a higher level of public accountability under [section 461K](69-financial-markets-conduct-act-2013.md#DLM6027086) of the Financial Markets Conduct Act 2013; and
 - (b) ensure that the strategy, after the variation or replacement takes effect,—
   - (i) specifies the qualifying criteria for each tier of financial reporting; and
   - (ii) describes the financial reporting requirements that will apply for each tier of financial reporting; and
@@ -791,7 +792,7 @@ A person is a **qualified auditor** in respect of a specified entity if the pers
 
 #### 36D Registrar of Companies may approve overseas countries and legal structures
 
-(1) The Registrar may, by notice in the *Gazette*, approve, for the purposes of [section 36(1)(g)](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188180),—
+(1) The Registrar may, by notice in the *Gazette*, approve, for the purposes of [section 36(1)(g)](#DLM4632946),—
 
 - (a) a country, State, or territory; and
 - (b) a specified legal structure of that country, State, or territory (for example, a company incorporated under the law of a particular overseas country).
@@ -943,7 +944,7 @@ If a body corporate (**A**) that is recognised for the purposes of [section 36(1
 
 (1) This section applies if—
 
-- (a) a person's recognition is cancelled or suspended under [section 36J](#DLM4632946); and
+- (a) a person's recognition is cancelled or suspended under [section 36J](#DLM6521295); and
 - (b) the person is acting, or has been appointed to act, as the auditor in respect of an audit at the time that the recognition is cancelled or suspended.
 
 (2) The Registrar may authorise the person to act, or to continue to act, as the auditor in respect of the audit on the terms and conditions that the Registrar thinks fit.
@@ -1131,7 +1132,7 @@ If a body corporate (**A**) that is recognised for the purposes of [section 36(1
 (4) In this section, **relevant body** means,—
 
 - (a) in relation to [section 36(1)(a)(i)](#DLM4632946), the Institute; or
-- (b) in relation to [section 36(1)(ab)(i)](#DLM6521219), another accredited body.
+- (b) in relation to [section 36(1)(ab)(i)](#DLM4632946), another accredited body.
 
 <details><summary>Amendment history</summary>
 
@@ -1753,7 +1754,7 @@ However, if XYZ Credit Union makes a regulated offer under the FMC Act on (say) 
 - (b) the entity is an issuer or a trustee of a scheme referred to in [section 9A(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
 - (c) the scheme is not a registered scheme within the meaning of [section 6(1)](69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
-(2) Section 461A of the Financial Markets Conduct Act 2013 (which requires financial statements for schemes and funds) applies in relation to the scheme and the relevant period as if it were a registered scheme.
+(2) [Section 461A](69-financial-markets-conduct-act-2013.md#DLM6027067) of the Financial Markets Conduct Act 2013 (which requires financial statements for schemes and funds) applies in relation to the scheme and the relevant period as if it were a registered scheme.
 
 (3) Subsection (2) ceases to apply on the effective date (as defined in [clause 16](69-financial-markets-conduct-act-2013.md#DLM4702373) of Schedule 4 of the Financial Markets Conduct Act 2013) of a security in the scheme.
 
@@ -1866,6 +1867,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 57](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223529)
 
 District Court Act (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
