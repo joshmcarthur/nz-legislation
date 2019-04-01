@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 20 December 1989
 
@@ -49,17 +49,25 @@ Title
 
 #### 1A Purpose
 
-(1) The purpose of this Act is to provide for the Reserve Bank of New Zealand, as the central bank, to be responsible for—
+(1) The purpose of this Act is to promote the prosperity and well-being of New Zealanders, and contribute to a sustainable and productive economy, by providing for the Reserve Bank of New Zealand, as the central bank, to be responsible for—
 
-- (a) formulating and implementing monetary policy designed to promote stability in the general level of prices, while recognising the Crown’s right to determine economic policy; and
+- (a) formulating and implementing monetary policy directed to the economic objectives set out in subsection (1A), while recognising the Crown’s right to determine economic policy; and
 - (b) promoting the maintenance of a sound and efficient financial system; and
-- (c) carrying out other functions, and exercising powers, specified in this Act.
+- (c) issuing bank notes and coins in New Zealand to meet the needs of the public; and
+- (d) carrying out other functions, and exercising powers, specified in this Act.
+
+(1A) The economic objectives are—
+
+- (a) achieving and maintaining stability in the general level of prices over the medium term; and
+- (b) supporting maximum sustainable employment.
 
 (2) This section does not limit the functions or powers given to the Bank by any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 10 September 2008, by [section 5](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106238) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 1A(1): replaced, on 1 April 2019, by [section 4](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65432) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 1A(1A): inserted, on 1 April 2019, by [section 4](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65432) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -73,15 +81,13 @@ Title
 
 **banking group** has the meaning given to it in the Orders in Council made under [section 81](#DLM200387)
 
-**charter** means a charter issued under this Act (*see* section 63F and [clauses 5 to 7](#LMS150845) of Schedule 1)
+**charter** means a charter issued under this Act (*see* [section 63F](#LMS182075) and [clauses 5 to 7](#LMS150845) of Schedule 1)
 
-**code of conduct** means a code of conduct for members of the MPC that is approved under this Act (*see* section 63J and [clause 8](#LMS150848) of Schedule 1)
+**code of conduct** means a code of conduct for members of the MPC that is approved under this Act (*see* [section 63J](#LMS182121) and [clause 8](#LMS150848) of Schedule 1)
 
 **debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
-**Deputy Chief Executive** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors of the Bank, the Deputy Governor designated by the Board as the Deputy Chief Executive
-
-**Deputy Governor** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors, each of those persons
+**Deputy Governor** means the Deputy Governor of the Bank appointed under [section 43](#DLM200034) or [48B](#LMS180969)
 
 **designated settlement system** has the meaning set out in [section 156M](#DLM202023)
 
@@ -99,6 +105,8 @@ Title
 - (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 - (d) any book, map, plan, graph, or drawing:
 - (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+**economic objective** means an economic objective set out in [section 8(1)](#DLM199892) (or in an Order in Council made under [section 12](#DLM199896))
 
 **financial institution** means any person including a body of persons whether incorporated or not, who carries on the business of borrowing and lending money, or providing financial services, or both, and without limiting the generality of the foregoing includes—
 
@@ -121,7 +129,9 @@ Title
 - (d) an obligation to make payment in the currency of a country other than New Zealand:
 - (e) a debt security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
 
-**Governor** means the Governor of the Bank appointed under this Act
+**formulating**, in relation to monetary policy, has the meaning set out in [section 8(3)](#DLM199892)
+
+**Governor** means the Governor of the Bank appointed under [section 40](#DLM200031) or [48](#DLM200044)
 
 **holding company** means a holding company within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
@@ -138,7 +148,7 @@ Title
 
 **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
-**MPC** or **monetary policy committee** means the committee of the Bank that is established under section 63A
+**MPC** or **monetary policy committee** means the committee of the Bank that is established under [section 63A](#LMS181947)
 
 **net income**, in relation to a financial year, means the total revenue of the Bank reported in its statement of financial performance for that year calculated after deducting all expenses incurred by the Bank in that year
 
@@ -191,9 +201,9 @@ Title
 
 **registered bank** means a person whose name is entered in the register maintained under [section 69](#DLM200340) or who continues to be a registered bank by virtue of the provisions of [section 76](#DLM200365)
 
-**remit** means a remit issued under this Act (*see* [sections 10](#DLM199894) and [13](#DLM199897), [clauses 2 to 4](#LMS150842) of Schedule 1, and clause 6 of Schedule 2)
+**remit** means a remit issued under this Act (*see* [sections 10](#DLM199894) and [13](#DLM199897), [clauses 2 to 4](#LMS150842) of Schedule 1, and [clause 6](#LMS182209) of Schedule 2)
 
-**remit advice** means the advice given by the Bank under clause 2 of Schedule 2
+**remit advice** means the advice given by the Bank under [clause 2](#LMS182205) of Schedule 2
 
 **Reserve Bank** or **the Bank** means the Reserve Bank of New Zealand constituted under this Act
 
@@ -260,16 +270,21 @@ Title
 - Section 2(1) **clearing house**: repealed, on 24 November 2009, by [section 4(1)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **code of conduct**: inserted, on 21 December 2018, by [section 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **debt security**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **Deputy Chief Executive**: repealed, on 1 April 2019, by [section 5(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 2(1) **Deputy Governor**: replaced, on 1 April 2019, by [section 5(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **designated payment system**: repealed, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **designated settlement system**: inserted, on 24 November 2009, by [section 4(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474018) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) **director**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **disclosure statement**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) **economic objective**: inserted, on 1 April 2019, by [section 5(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **financial institution** paragraph (a): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **financial institution** paragraph (d): amended, on 1 November 2006, by [section 4](../2006/51-reserve-bank-of-new-zealand-amendment-act-2006.md#DLM384892) of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **financial year**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **foreign exchange** paragraph (e): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **formulating**: inserted, on 1 April 2019, by [section 5(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No59).
+- Section 2(1) **Governor**: replaced, on 1 April 2019, by [section 5(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 2(1) **holding company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **home country supervisor**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) **home jurisdiction**: inserted, on 21 August 2003, by [section 3(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201759) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -349,7 +364,7 @@ This Act shall bind the Crown.
 
 (1) There shall continue to be a bank called the Reserve Bank of New Zealand.
 
-(2) The Bank shall be a body corporate with perpetual succession and a common seal and shall be capable of acquiring, holding and disposing of real and personal property and of suing and being sued.
+(2) The Bank shall be a body corporate with perpetual succession and shall be capable of acquiring, holding and disposing of real and personal property and of suing and being sued.
 
 (3) Without limiting any other provision of this Act, the Bank shall have the rights, powers, and privileges of a natural person.
 
@@ -357,13 +372,23 @@ This Act shall bind the Crown.
 
 1964 No 134 s 3(1), (2)
 
+<details><summary>Amendment history</summary>
+
+- Section 5(2): amended, on 1 April 2019, by [section 7](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65458) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
 <a id="DLM199887"></a>
 
 #### 6 Branches and agencies
 
-The Bank may establish branches and agencies and appoint agents in New Zealand or elsewhere.
+<details><summary>Amendment history</summary>
 
-1964 No 134 s 3(3)
+- Section 6: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM199888"></a>
 
@@ -383,111 +408,217 @@ The Bank shall act as the central bank for New Zealand.
 
 <a id="DLM199892"></a>
 
-#### 8 Primary function of Bank
+#### 8 Function to formulate monetary policy through MPC
 
-The primary function of the Bank is to formulate and implement monetary policy directed to the economic objective of achieving and maintaining stability in the general level of prices.
+(1) The Bank, acting through the MPC, has the function of formulating a monetary policy directed to the economic objectives of—
 
-<a id="DLM199893"></a>
+- (a) achieving and maintaining stability in the general level of prices over the medium term; and
+- (b) supporting maximum sustainable employment.
 
-#### 9 Policy targets
+(2) The MPC must, in acting under this section, have regard to—
 
-(1) The Minister shall, before appointing, or reappointing, any person as Governor, fix, in agreement with that person, policy targets for the carrying out by the Bank of its primary function during that person's term of office, or next term of office, as Governor.
+- (a) the efficiency and soundness of the financial system; and
+- (b) any matter provided for in a remit under [section 10(3)(d)](#DLM199894).
 
-(2) In the case of a person who is deemed to have been appointed as Governor under [section 191(1)](#DLM202452), policy targets for that person's term of office shall be fixed by the Minister, in agreement with the Governor, within 30 days after the commencement of this Act.
-
-(3) Policy targets may be fixed for the term of office of the Governor, or for specified periods during the term of office of the Governor, or for both.
-
-(4) The Minister and the Governor may, from time to time,—
-
-- (a) review or alter any policy targets fixed under this section; or
-- (b) substitute new policy targets for targets fixed under this section.
-
-(5) Where policy targets are fixed under this section,—
-
-- (a) the Minister shall ensure that they are recorded in writing; and
-- (b) the Governor shall ensure that they are tabled at the first Board meeting held after the date on which they are fixed; and
-- (c) the Minister shall, as soon as practicable after they are fixed, publish them in the *Gazette* and lay a copy of them before the House of Representatives.
-
-<a id="DLM199894"></a>
-
-#### 10 Formulation and implementation of monetary policy
-
-In formulating and implementing monetary policy the Bank shall—
-
-- (a) have regard to the efficiency and soundness of the financial system:
-- (b) consult with, and give advice to, the Government and such persons or organisations as the Bank considers can assist it to achieve and maintain the economic objective of monetary policy.
-
-<a id="DLM199895"></a>
-
-#### 11 Governor to ensure policy targets followed
-
-It is the duty of the Governor to ensure that the actions of the Bank in implementing monetary policy are consistent with the policy targets fixed under [section 9](#DLM199893).
-
-<a id="DLM199896"></a>
-
-#### 12 Bank may be directed to formulate and implement monetary policy for different economic objective
-
-(1) The Governor-General may, from time to time, by Order in Council, on the advice of the Minister, direct the Bank to formulate and implement monetary policy for any economic objective, other than the economic objective specified in [section 8](#DLM199892), for such period not exceeding 12 months as shall be specified in the order.
-
-(2) Notwithstanding anything in [section 8](#DLM199892), the Bank shall formulate and implement monetary policy in accordance with any economic objective specified in an Order in Council in force under subsection (1).
-
-(3) The Governor-General may, by Order in Council, on the advice of the Minister, before the period specified in an Order in Council made under subsection (1) expires, extend the period specified in that order for a period, which shall be specified in the order, not exceeding 12 months, and may in the same manner extend that period on successive occasions.
-
-(4) Every Order in Council made under subsection (1) shall expire with the close of the last day of the period specified in the order or any extension of that period.
-
-(5) An Order in Council made under subsection (1) may be revoked.
-
-(6) The Minister shall, as soon as practicable after the making of an Order in Council under this section, publish a copy of the order in the *Gazette* and lay a copy of the order before the House of Representatives.
-
-(7) While an Order in Council made under subsection (1) remains in force,—
-
-- (a) the policy targets fixed under [section 9](#DLM199893) shall cease to have effect; and
-- (b) the Minister and the Governor shall,—
-  - (i) within 30 days of the making of the order, or the making of an Order in Council under subsection (3), as the case may be, fix new policy targets for the period that the order remains in force; and
-  - (ii) within 30 days of the expiry or revocation of the order, fix new policy targets for the carrying out by the Bank of its primary function.
-
-(8) Subsections (4) and (5) of [section 9](#DLM199893) shall apply in relation to any policy targets fixed under subsection (7)(b) of this section.
-
-<a id="DLM199897"></a>
-
-#### 13 Bank's primary function not affected
-
-Except as provided in [sections 9 to 12](#DLM199893), nothing in this Act or in any other Act whether passed before or after the commencement of this Act limits or affects the obligation of the Bank to carry out its primary function.
-
-<a id="DLM199898"></a>
-
-#### 14 Advice concerning effects of monetary policy
-
-Where the Bank gives advice to the Minister under any provision of this Act and the Governor considers that giving effect to that advice would, or would be likely to, affect the monetary policy of the Bank, the Governor shall advise the Minister of—
-
-- (a) the effect, or likely effects, on monetary policy; and
-- (b) any action that may be taken by the Bank in implementing the Bank's monetary policy if effect is given to that advice.
-
-<a id="DLM199899"></a>
-
-#### 15 Policy statements
-
-(1) The Bank shall deliver to the Minister and publish, in accordance with subsection (1A), policy statements for the period of 6 months from and after the date of publication.
-
-(1A) The Bank shall deliver and publish a policy statement on or before 1 October 1990 and thereafter at intervals not exceeding 6 months from the date of publication of each preceding statement.
-
-(1B) The Bank shall, if directed to do so by the Minister, in addition to its obligation under subsection (1), deliver to the Minister and publish policy statements at such intervals and for such periods as may be specified in the direction.
-
-(2) The policy statement shall be signed by the Governor and shall—
-
-- (a) specify the policies and means by which the Bank intends to achieve the policy targets fixed under [section 9](#DLM199893):
-- (b) state the reasons for adopting those policies and means:
-- (c) contain a statement of how the Bank proposes monetary policy might be formulated and implemented during the next 5 years:
-- (d) contain a review and assessment of the implementation by the Bank of monetary policy during the period to which the preceding policy statement relates.
-
-(3) Every policy statement stands referred, by virtue of this section, to the House of Representatives.
+(3) The function of **formulating** monetary policy includes deciding the approach by which the operational objectives set out in a remit are intended to be achieved.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): replaced, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(1A): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(1B): inserted, on 8 August 1990, by section 2 of the Reserve Bank of New Zealand Amendment Act 1990 (1990 No 96).
-- Section 15(3): replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 8: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM199893"></a>
+
+#### 9 Function to implement monetary policy
+
+The Bank has the function of implementing monetary policy in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM199894"></a>
+
+#### 10 Remit for MPC
+
+(1) The Minister must, after having regard to remit advice, issue a remit for the MPC (the **remit**).
+
+(2) The remit must set out operational objectives for carrying out the function of formulating monetary policy.
+
+(3) The remit may specify or provide for the operational objectives in any way that the Minister thinks fit, including by specifying or providing for 1 or more of the following matters:
+
+- (a) a target or targets for an economic objective:
+- (b) a framework for weighting the economic objectives:
+- (c) defining any matters in connection with an economic objective:
+- (d) a requirement for the MPC to have regard to 1 or more matters in connection with seeking to achieve an economic objective.
+
+(4) A matter under subsection (3) must not be inconsistent with an economic objective.
+
+(5) The Minister must take all reasonable steps to ensure that a remit is in force at all times (whether the remit is issued by the Minister under this section or [clause 3](#LMS150843) of Schedule 1 or is in force under an Order in Council made under [section 12](#DLM199896), [clause 4](#LMS150844) of Schedule 1, or [clause 6](#LMS182209) of Schedule 2).
+
+<details><summary>Amendment history</summary>
+
+- Section 10: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM199895"></a>
+
+#### 11 Other matters relating to remit
+
+[Part 1](#LMS182211) of Schedule 2 provides for other matters relating to the remit.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM199896"></a>
+
+#### 12 Order providing for different economic objective or objectives
+
+(1) The Governor-General may, by Order in Council, on the advice of the Minister, direct the MPC to formulate, and the Bank to implement, monetary policy for 1 or more economic objectives for a period not exceeding 12 months that is specified in the order.
+
+(2) The economic objective or objectives may be—
+
+- (a) only 1 of the objectives specified in [section 8](#DLM199892) (instead of both); or
+- (b) 1 or more new objectives in addition to or instead of either or both of the economic objectives specified in [section 8](#DLM199892).
+
+(3) While the Order in Council is in force,—
+
+- (a) the MPC must formulate, and the Bank must implement, monetary policy in accordance with the economic objective or objectives specified in the Order in Council; and
+- (b) the MPC and the Bank must disregard either or both of the economic objectives specified in [section 8](#DLM199892) if so required by the Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM199897"></a>
+
+#### 13 Order must include replacement remit
+
+(1) The order under [section 12](#DLM199896) must include a remit that will remain in force while the order is in force (in place of the remit that is suspended under [section 14](#DLM199898)).
+
+(2) [Section 10(2) to (4)](#DLM199894) applies with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM199898"></a>
+
+#### 14 Effect of order on current remit
+
+(1) The application of the current remit is suspended while the order under [section 12](#DLM199896) remains in force.
+
+(2) The following applies when the order is revoked:
+
+- (a) if the term of the current remit has not expired, that remit again comes into force (but may be replaced under [clause 6](#LMS182209) of Schedule 2):
+- (b) if the term of the current remit has expired, a new remit must be issued to come into effect immediately after the revocation of the order (whether under [section 10](#DLM199894) or [clause 6](#LMS182209) of Schedule 2).
+
+(3) In this section, **current remit** means the remit that is in force immediately before an order under [section 12](#DLM199896) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM199899"></a>
+
+#### 15 Period may be extended
+
+(1) The Governor-General may, by Order in Council, on the advice of the Minister, extend the period specified in an order under [section 12](#DLM199896) for a period not exceeding 12 months, and may in the same manner extend that period on successive occasions.
+
+(2) An extension may only be made before the end of the period to be extended.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: replaced, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS180665"></a>
+
+#### 15A Revocation of order
+
+(1) An order under [section 12](#DLM199896) may be revoked at any time.
+
+(2) If the order is not revoked under subsection (1), the order is revoked on the close of the last day of the period specified in the order or of any extension of that period under [section 15](#DLM199899).
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS180669"></a>
+
+#### 15B Functions under sections 8 and 9 not affected
+
+(1) Nothing in this Act or in any other Act limits or affects the obligation of the MPC or the Bank to carry out the functions under [sections 8](#DLM199892) and [9](#DLM199893) (or under an order under [section 12](#DLM199896)).
+
+(2) This section applies except as provided in [sections 12 to 15A](#DLM199896).
+
+<details><summary>Amendment history</summary>
+
+- Section 15B: inserted, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS180671"></a>
+
+#### 15C Regular reports on monetary policy
+
+(1) The Bank must, at least 4 times a year (or more frequently if required by the charter),—
+
+- (a) deliver reports on monetary policy to the Minister; and
+- (b) publish a copy of each report on an Internet site maintained by, or on behalf of, the Bank.
+
+(2) The Governor must ensure that the report is approved by the MPC before it is delivered to the Minister.
+
+(3) Every report under this section must—
+
+- (a) specify the approach by which the MPC intends to achieve the operational objectives:
+- (b) state the MPC’s reasons for adopting that approach:
+- (c) contain all other information required by the charter (if any).
+
+(4) Every report under this section stands referred, by virtue of this section, to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 15C: inserted, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS180674"></a>
+
+#### 15D Longer-term report on formulation and implementation of monetary policy
+
+(1) The Bank must review and assess the formulation and implementation of monetary policy at least every 5 years (or more frequently if required by the charter).
+
+(2) The Bank must—
+
+- (a) deliver a report on the review and assessment to the Minister as soon as practicable after the review and assessment is completed; and
+- (b) publish a copy of the report on an Internet site maintained by, or on behalf of, the Bank.
+
+(3) The Governor must consult the MPC on a draft of the report under this section and the Governor must consider the comments (if any) of the MPC on the draft.
+
+(4) The report under this section must contain the information required by the charter (if any).
+
+(5) Every report under this section stands referred, by virtue of this section, to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 15D: inserted, on 1 April 2019, by [section 8](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65474) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -540,22 +671,47 @@ For the purposes of performing its functions and fulfilling its obligations unde
 
 <a id="DLM200006"></a>
 
-#### 19 Effect of directions on policy targets
+#### 19 Effect of directions on operational objectives
 
-(1) If the Governor considers that the giving effect to by the Bank of a direction under either [section 17](#DLM200004) or [section 18](#DLM200005) would, while not being inconsistent with the economic objective of monetary policy, be inconsistent with achieving the policy targets fixed under [section 9](#DLM199893), the Governor may, by notice in writing to the Minister, advise the Minister that the Bank will, in giving effect to the direction, be unable to achieve those policy targets and request new policy targets to be fixed.
+(1) This section applies if the Governor considers that giving effect to a direction under [section 17](#DLM200004) or [18](#DLM200005) (while not being inconsistent with the economic objectives of monetary policy) would be inconsistent with 1 or more operational objectives set out in a remit.
 
-(2) Where a notice is given under this section—
+(2) The Governor may, by notice in writing,—
 
-- (a) the Bank is not required to achieve the existing policy targets:
-- (b) the Minister and the Governor shall, within 1 month after the notice is given, substitute new policy targets in accordance with [section 9(4)(b)](#DLM199893) and, in that event, the provisions of section 9(5) shall apply to those policy targets.
+- (a) advise the Minister that the Bank will, in giving effect to the direction, be unable to give effect to those operational objectives; and
+- (b) request that the operational objectives be amended or replaced.
+
+(3) The Governor may only give a notice with the approval of the MPC.
+
+(4) If a notice is given,—
+
+- (a) the MPC and the Bank are not required to give effect to the existing operational objectives:
+- (b) the Minister must, within 1 month after the notice is given,—
+  - (i) make a recommendation under [clause 6](#LMS182209) of Schedule 2 for the purpose of replacing a remit to amend or replace the operational objectives; or
+  - (ii) give advice under [section 12](#DLM199896) for the purpose of amending or replacing the operational objectives in a remit that is included in an order in force under that section.
+
+(5) Subsection (4) does not apply if the Minister withdraws the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 1 April 2019, by [section 9](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65476) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200007"></a>
 
 #### 20 Effect of directions on monetary policy
 
-(1) If the Governor considers that the giving effect to by the Bank of a direction under either [section 17](#DLM200004) or [section 18](#DLM200005) would be inconsistent with the economic objective of monetary policy the Governor may, by notice in writing, advise the Minister that the Bank does not propose to give effect to the direction.
+(1) If the Governor considers that giving effect to a direction under [section 17](#DLM200004) or [18](#DLM200005) would be inconsistent with the economic objectives of monetary policy, the Governor may, by notice in writing, advise the Minister that the MPC and the Bank do not propose to give effect to the direction.
 
-(2) Where a notice is given under this section the Bank shall not, unless an Order in Council is made under [section 12](#DLM199896) that requires the Bank to formulate and implement monetary policy in accordance with an economic objective that is consistent with the direction, be required to comply with that direction.
+(2) The Governor may only give a notice with the approval of the MPC.
+
+(3) If a notice is given, the MPC and the Bank are not required to comply with the direction unless an Order in Council is made under [section 12](#DLM199896) that requires the MPC to formulate, and the Bank to implement, monetary policy in accordance with 1 or more economic objectives that are consistent with the direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 1 April 2019, by [section 10](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65478) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200008"></a>
 
@@ -741,7 +897,13 @@ The Bank shall, if the Bank considers it necessary for the purpose of maintainin
 
 #### 32 Bank may provide settlement account services
 
-The Bank may provide settlement account services for financial institutions on such terms and conditions as may be determined by agreement.
+<details><summary>Amendment history</summary>
+
+- Section 32: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM200022"></a>
 
@@ -749,13 +911,14 @@ The Bank may provide settlement account services for financial institutions on s
 
 (1) On request by the Minister, the Bank must provide advice to the Minister on any matter specified in the request that is connected with the functions of the Bank.
 
-(2) A request may not be made under subsection (1) that may limit the Bank in exercising its primary function in [section 8](#DLM199892).
+(2) *\[Repealed\]*
 
 (3) The Bank may also provide advice to the Minister, at any time, on any matters or subjects within the responsibility of the Bank.
 
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 10 September 2008, by [section 9](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106243) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 33(2): repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -763,34 +926,25 @@ The Bank may provide settlement account services for financial institutions on s
 
 #### 34 Government banking business
 
-(1) Subject to the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808), the Bank may, in accordance with an agreement with the Minister, undertake all or part of the banking business of the Government.
+<details><summary>Amendment history</summary>
 
-(2) Any such agreement may provide for the Bank to charge for the provision of banking services.
+- Section 34: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-1964 No 134 s 12
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM200024"></a>
 
 #### 35 Financial products registry services
 
-(1) The Bank may provide financial products registry services for any person including services in connection with—
-
-- (a) the issue, registration, exchange, transfer, or replacement of financial products:
-- (b) the calling and acceptance of tenders for financial products:
-- (c) the making or receiving of payment in respect of any financial product.
-
-(2) Financial products registry services may be provided for such remuneration, and on such terms and conditions, as may be agreed by the Bank and the person for whom they are provided.
-
 <details><summary>Amendment history</summary>
 
-- Section 35 heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 35(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 35(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 35(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 35(1)(c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 35(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 35: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM200025"></a>
 
@@ -883,97 +1037,175 @@ Without limiting [section 5](#DLM199886) or any other provision of this Act, the
 - (c) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100); and
 - (d) the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
 
-(2) The Governor has the authority, in the performance of those functions, to act in relation to all matters that are not required, by any Act referred to in subsection (1), to be dealt with by the Board.
+(1A) The office of Governor includes performing and exercising functions, powers, and duties as the chairperson and a member of the MPC (*see* [clause 28](#LMS182237) of Schedule 2 for the Governor’s duties as chairperson).
+
+(2) The Governor has the authority, in the performance of those functions, to act in relation to all matters that are not required, by any Act referred to in subsection (1), to be dealt with by the Board or the MPC.
 
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 41(1)(c): replaced, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 41(1)(d): inserted, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 41(1A): inserted, on 1 April 2019, by [section 11(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65479) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 41(2): replaced, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 41(2): amended, on 1 April 2019, by [section 11(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65479) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
 <a id="DLM200033"></a>
 
-#### 42 Conditions of employment of Governor
+#### 42 Conditions of appointment of Governor
 
-(1) The Governor shall be appointed for a term of 5 years and may be reappointed for a further term or terms, each of up to 5 years.
+(1) The Governor must be appointed under [section 40](#DLM200031) for a term of 5 years and may be reappointed under that section for 1 further term of up to 5 years.
 
-(2) The conditions of employment of the Governor, including remuneration, shall be—
+(1A) *See* [section 48(1)](#DLM200044) (which provides for a single term of up to 6 months for a Governor appointed under that section).
+
+(1B) If a person (**A**) who serves as the Governor under [section 48](#DLM200044) is subsequently appointed under [section 40](#DLM200031), the term of the appointment under section 48 does not reduce the length of A’s term under subsection (1).
+
+(2) The conditions of appointment of the Governor, including remuneration, shall be—
 
 - (a) determined by agreement between the Minister and the Governor after consultation with the Board; and
 - (b) tabled at the first Board meeting after they are agreed.
 
-(3) No condition of the agreement shall have effect if it is inconsistent with the Bank's functions or limits or prevents the Governor from ensuring that those functions are carried out.
+(3) No condition of appointment shall have effect if it is inconsistent with the Bank's functions or limits or prevents the Governor from ensuring that those functions are carried out.
+
+<details><summary>Amendment history</summary>
+
+- Section 42 heading: amended, on 1 April 2019, by [section 12(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65481) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 42(1): replaced, on 1 April 2019, by [section 12(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65481) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 42(1A): inserted, on 1 April 2019, by [section 12(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65481) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 42(1B): inserted, on 1 April 2019, by [section 12(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65481) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 42(2): amended, on 1 April 2019, by [section 12(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65481) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 42(3): amended, on 1 April 2019, by [section 12(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65481) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200034"></a>
 
 #### 43 Deputy Governor
 
-(1) There shall be either 1 Deputy Governor or 2 Deputy Governors of the Bank who shall be appointed by the Board on the recommendation of the Governor.
+(1) There is a Deputy Governor of the Bank who must be appointed by the Minister on the recommendation of the Board.
 
-(2) If 2 Deputy Governors are appointed, the Board shall, on the recommendation of the Governor, designate 1 of them as the Deputy Chief Executive of the Bank.
+(2) The Board must consult the Governor before making its recommendation.
 
-(3) Subject to this Act, the Deputy Governor or Deputy Governors, as the case may be, shall perform such duties and functions as are determined by the Governor.
+(3) The Deputy Governor must perform the duties and functions that are determined by the Governor (to the extent that those duties and functions are consistent with the conditions of appointment determined by the Board).
+
+<details><summary>Amendment history</summary>
+
+- Section 43: replaced, on 1 April 2019, by [section 13](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65486) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200035"></a>
 
-#### 44 Conditions of employment of Deputy Governor
+#### 44 Term of appointment and conditions of appointment of Deputy Governor
 
-(1) The Deputy Governor or Deputy Governors, as the case may be, shall be appointed for a term of 5 years and may be reappointed for a further term or terms, each of up to 5 years.
+(1) The Deputy Governor must be appointed under [section 43](#DLM200034) for a term of 5 years and may be reappointed under that section for 1 further term of up to 5 years.
 
-(2) The conditions of employment, including remuneration, of the Deputy Governor or Deputy Governors, shall be determined by the Board and shall specify the grounds on which the Governor may recommend that the Deputy Governor may be removed from office by the Board.
+(2) *See* [section 48B(1)](#LMS180969) (which provides for a single term of up to 6 months for a Deputy Governor appointed under that section).
+
+(3) The conditions of appointment of the Deputy Governor must be determined by the Board after consulting the Minister.
+
+(4) The conditions must specify the grounds on which the Board may recommend that the Deputy Governor be removed from office under [section 50(2)(b)](#DLM200046).
+
+<details><summary>Amendment history</summary>
+
+- Section 44: replaced, on 1 April 2019, by [section 13](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65486) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200036"></a>
 
-#### 45 Removal of Deputy Governor from office
+#### 45 Extension of term of Governor or Deputy Governor
 
-(1) The Board may, on the recommendation of the Governor, remove any Deputy Governor from office.
+(1) The Minister may extend—
 
-(2) A recommendation under subsection (1) may be made only on the grounds specified for that purpose in the conditions of employment of the Deputy Governor to whom the recommendation relates.
+- (a) the Governor’s term of appointment by up to 6 months by written notice to the Governor (with a copy to the Board):
+- (b) the Deputy Governor’s term of appointment by up to 6 months by written notice to the Deputy Governor (with a copy to the Governor and the Board).
+
+(2) If the Governor’s or Deputy Governor’s term is extended and that person is reappointed for a further term in the same office, the length of the further term must be reduced by the length of the extension.
+
+(3) Subsection (2) does not prevent the further term from being extended under subsection (1).
+
+(4) The Minister must ensure that the following are notified in the *Gazette* as soon as practicable after an extension is made:
+
+- (a) the fact that the Governor’s or Deputy Governor’s term of appointment has been extended; and
+- (b) the period of the extension.
+
+(5) This section applies only to a Governor appointed under section 40 or a Deputy Governor appointed under [section 43](#DLM200034).
+
+<details><summary>Amendment history</summary>
+
+- Section 45: replaced, on 1 April 2019, by [section 13](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65486) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS180822"></a>
+
+#### 45A Validity of appointments
+
+The appointment of a person as the Governor under [section 40](#DLM200031) or [48](#DLM200044) or as the Deputy Governor under [section 43](#DLM200034) or [48B](#LMS180969) is not invalid only because a defect existed in the appointment of the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 1 April 2019, by [section 13](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65486) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200037"></a>
 
 #### 46 Disqualification of Governor and Deputy Governor
 
-(1) No person shall be appointed or reappointed, or continue to hold office, as Governor, Deputy Governor, or a Deputy Governor, if that person—
+(1) No person shall be appointed or reappointed, or continue to hold office, as Governor or Deputy Governor if that person—
 
 - (a) is a member of Parliament; or
-- (b) is an employee of a registered bank or of a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or of a licensed insurer; or
-- (c) is 70 years of age or over; or
+- (b) is a director or an employee of a registered bank or of a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or of a licensed insurer; or
+- (c) *\[Repealed\]*
 - (d) is a chief executive of a Government department or an employee of a Government department, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
-- (e) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
+- (e) is an undischarged bankrupt; or
 - (f) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 - (g) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
 - (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
-- (j) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
+- (j) is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508); or
+- (k) is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 - (k) *\[Repealed\]*
 
-(2) The Governor, the Deputy Governor, or a Deputy Governor, as the case may be, shall be deemed to have resigned office if that person is prohibited from continuing to hold office under this section.
+(1A) No person may be appointed or reappointed, or continue to hold office, as Deputy Governor, if that person is a member of the Board (except where the Deputy Governor is acting as the Governor).
+
+(2) The Governor or Deputy Governor shall be deemed to have resigned office if that person is prohibited from continuing to hold office under this section.
+
+(3) If the Governor or Deputy Governor becomes aware that he or she is likely to become disqualified, he or she must disclose that fact to the Board and the Minister as soon as practicable.
 
 <details><summary>Amendment history</summary>
 
+- Section 46(1): amended, on 1 April 2019, by [section 14(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(1)(b): amended, on 1 April 2019, by [section 14(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)(b): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 46(1)(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 46(1)(c): repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)(d): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 46(1)(e): replaced, on 1 April 2019, by [section 14(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)(h): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 46(1)(i): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 46(1)(j): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 46(1)(j): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 46(1)(j): amended, on 10 September 2008, by [section 15(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 46(1)(k): inserted, on 1 April 2019, by [section 14(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)(k): repealed, on 10 September 2008, by [section 15(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404056) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 46(1A): inserted, on 1 April 2019, by [section 14(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(2): amended, on 1 April 2019, by [section 14(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(3): inserted, on 1 April 2019, by [section 14(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
 <a id="DLM200042"></a>
 
-#### 47 Incapacity of Governor and Deputy Chief Executive
+#### 47 Incapacity of Governor and Deputy Governor
 
-(1) In the case of the absence or incapacity of the Governor, the Deputy Chief Executive shall have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+(1) In the case of the absence or incapacity of the Governor, the Deputy Governor shall have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act, the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
 
-(2) In the case of the absence or incapacity of the Governor and the Deputy Chief Executive, the Minister shall, on the recommendation of the Board, appoint—
+(2) In the case of the absence or incapacity of the Governor and the Deputy Governor, the Minister shall, on the recommendation of the Board, appoint—
 
 - (a) a director of the Bank; or
 - (b) an officer of the Bank—
@@ -987,20 +1219,26 @@ to act as Governor.
 
 to act as Governor for a period not exceeding 28 days.
 
-(4) The person appointed to act as Governor shall, so long as the appointment continues, have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
+(4) The person appointed to act as Governor shall, so long as the appointment continues, have all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act, the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), or the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
 
 (5) While any of the following persons is acting as Governor in accordance with this section, he or she must be taken to be a director of the Bank:
 
-- (a) the Deputy Chief Executive:
+- (a) the Deputy Governor:
 - (b) a person appointed to act as Governor, but who is not a director of the Bank.
 
 1964 No 134 s 18(2), (6), (7)
 
 <details><summary>Amendment history</summary>
 
+- Section 47 heading: amended, on 1 April 2019, by [section 15(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 47(1): amended, on 1 April 2019, by [section 15(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 47(1): amended, on 1 April 2019, by [section 15(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 47(1): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 47(2): amended, on 1 April 2019, by [section 15(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 47(4): amended, on 1 April 2019, by [section 15(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 47(4): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 47(5): replaced, on 21 August 2003, by [section 4](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202110) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 47(5)(a): amended, on 1 April 2019, by [section 15(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65488) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1008,19 +1246,58 @@ to act as Governor for a period not exceeding 28 days.
 
 #### 48 Vacancy in office of Governor
 
-(1) If the office of Governor becomes vacant, the Minister shall, on the recommendation of the Board, appoint—
+(1) If the office of Governor becomes vacant, the Minister must, on the recommendation of the Board, appoint any of the following as Governor for a period not exceeding 6 months:
 
-- (a) a director of the Bank; or
-- (b) an officer of the Bank; or
-- (c) any other person—
+- (a) a director of the Bank:
+- (b) an officer of the Bank:
+- (c) any other person.
 
-to act as Governor for a period not exceeding 6 months or for the remainder of the Governor's term, whichever is less.
+(2) The circumstances in which the office becomes vacant include where 1 or more persons have been acting as Governor under [section 47](#DLM200042) for a total consecutive period of 3 months (unless the Minister gives a notice to the Bank that this subsection does not apply in the particular circumstances).
 
-(2) Pending the appointment of a person to act as Governor under subsection (1), the Deputy Chief Executive shall act as Governor for a period of 28 days or until a person is appointed under that subsection, whichever is less.
+(3) A Governor who has vacated office (for example, at the end of the Governor’s term) may not be appointed under subsection (1).
 
-(3) The person appointed to act as Governor or the Deputy Chief Executive, as the case may be, shall, so long as that person acts as Governor, have all the duties, responsibilities and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act.
+(4) If a Deputy Governor (**D**) is appointed under subsection (1), D’s term as Deputy Governor—
 
-(4) A person who is appointed to act as Governor under this section, but who is not a director of the Bank, shall, while acting as Governor, be deemed to be a director of the Bank.
+- (a) is suspended during the period in which D is the Governor; and
+- (b) is resumed at the end of that period (unless D is appointed as Governor under [section 40](#DLM200031)); and
+- (c) ends when that term would otherwise have ended under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: replaced, on 1 April 2019, by [section 16](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65493) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS180965"></a>
+
+#### 48A Deputy Governor may act pending appointment
+
+(1) Pending the appointment of a person as Governor under [section 48](#DLM200044), the Deputy Governor must act as Governor for a period of 28 days or until a person is appointed under that section, whichever is less.
+
+(2) The Deputy Governor, so long as that person acts as Governor under this section,—
+
+- (a) has all the duties, responsibilities, and functions of the Governor under this Act and may exercise all the powers of the Governor under this Act; and
+- (b) must be treated as being a director of the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 48A: inserted, on 1 April 2019, by [section 16](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65493) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS180969"></a>
+
+#### 48B Vacancy in office of Deputy Governor
+
+(1) If the office of Deputy Governor becomes vacant, the Minister must, on the recommendation of the Board, appoint any person (other than a director of the Bank) as Deputy Governor for a period not exceeding 6 months.
+
+(2) The Deputy Governor who has vacated office (for example, at the end of the Deputy Governor’s term) may not be appointed under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 48B: inserted, on 1 April 2019, by [section 16](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65493) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200045"></a>
 
@@ -1030,26 +1307,38 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 (2) The Minister may tender advice under subsection (1) if the Minister is satisfied—
 
-- (a) that the Bank is not adequately carrying out its functions; or
+- (a) that the Bank is not adequately carrying out its functions (other than functions performed by the MPC); or
 - (b) that the Governor has not adequately discharged the responsibilities of office; or
-- (c) that the Governor has obstructed, hindered, or prevented the Board from discharging its responsibilities under this Act; or
-- (d) that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896) has been inadequate; or
-- (e) that, in a case where [section 9(2)](#DLM199893) or subparagraph (i) or subparagraph (ii) of [section 12(7)(b)](#DLM199896) applies, the Minister and the Governor have not been able, within the time prescribed, to agree on new policy targets; or
-- (f) that a policy statement made pursuant to [section 15](#DLM199899) is inconsistent in a material respect with the Bank's primary function or any policy target fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896); or
+- (ba) that any of the matters set out in [clause 19(2)(a) to (e)](#LMS182226) of Schedule 2 apply to the Governor as a member of the MPC; or
+- (c) that the Governor has obstructed, hindered, or prevented the Board or the MPC from discharging responsibilities under this Act (for example, by failing to give the Board or the MPC information that is necessary to discharge those responsibilities); or
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
 - (g) that the resources of the Bank have not been properly or effectively managed; or
-- (h) that the Governor, except as provided in his or her conditions of employment, has, while holding office as Governor,—
+- (h) that the Governor has, while holding office as Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
-  - (iv) had an interest in a bank carrying on business outside New Zealand; or
-- (i) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty or misconduct.
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iv) had an ownership interest in a bank carrying on business outside New Zealand; or
+- (i) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct.
 
-(3) The Minister may tender advice under this section whether or not the Board has made a recommendation under [section 53(3)](#DLM200051) that the Governor be removed from office.
+(3) The Minister may tender advice under this section whether or not the Board has made a recommendation under [section 53(3) or (5)](#DLM200051) that the Governor be removed from office.
 
 <details><summary>Amendment history</summary>
 
+- Section 49(2)(a): amended, on 1 April 2019, by [section 17(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(ba): inserted, on 1 April 2019, by [section 17(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(c): replaced, on 1 April 2019, by [section 17(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(d): repealed, on 1 April 2019, by [section 17(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(e): repealed, on 1 April 2019, by [section 17(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(f): repealed, on 1 April 2019, by [section 17(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(h): amended, on 1 April 2019, by [section 17(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(h)(iii): amended, on 1 April 2019, by [section 17(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 49(2)(h)(iii): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 49(2)(h)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 49(2)(h)(iv): amended, on 1 April 2019, by [section 17(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(2)(i): replaced, on 1 April 2019, by [section 17(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 49(3): amended, on 1 April 2019, by [section 17(8)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65494) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1057,26 +1346,40 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 #### 50 Removal of Deputy Governor from office by Order in Council
 
-(1) The Governor-General may, by Order in Council, on the advice of the Minister, remove the Deputy Governor or a Deputy Governor from office.
+(1) The Governor-General may, by Order in Council, on the advice of the Minister, remove the Deputy Governor from office.
 
-(2) The Minister may tender advice under subsection (1) if the Minister is satisfied that the Deputy Governor—
+(2) The Minister may tender advice under subsection (1) if the Minister is satisfied that—
 
 - (a) *\[Repealed\]*
-- (b) has been guilty of misconduct; or
-- (c) has obstructed, hindered, or prevented the Governor from discharging the responsibilities of the Governor under this Act; or
-- (d) except as provided in his or her conditions of employment, has, while holding office as Deputy Governor,—
+- (a) the Deputy Governor has not adequately discharged the responsibilities of office; or
+- (b) the Board has recommended the removal on 1 or more of the grounds specified in the Deputy Governor’s conditions of appointment under [section 44(4)](#DLM200035); or
+- (c) the Deputy Governor has obstructed, hindered, or prevented the Governor, the MPC, or the Board from discharging responsibilities under this Act; or
+- (ca) any of the matters set out in [clause 19(2)(a) to (e)](#LMS182226) of Schedule 2 apply to the Deputy Governor as a member of the MPC; or
+- (d) the Deputy Governor has, while holding office as Deputy Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
-  - (iv) had an interest in a bank carrying on business outside New Zealand.
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iv) had an ownership interest in a bank carrying on business outside New Zealand.
+- (e) the Deputy Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct.
 
-(3) If a person who holds office as the Deputy Governor or as a Deputy Governor is removed from office under this section, that person shall, unless that person's conditions of employment provide for that person to cease to be employed as an officer of the Bank in the event of removal from office of Deputy Governor under this section, continue to be employed by the Bank.
+(3) The Minister may tender advice under this section whether or not the Board has made a recommendation under [section 53(4) or (5)](#DLM200051) that the Deputy Governor be removed from office (except that a recommendation is required under subsection (2)(b)).
 
 <details><summary>Amendment history</summary>
 
+- Section 50(1): amended, on 1 April 2019, by [section 18(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2): amended, on 1 April 2019, by [section 18(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 50(2)(a): repealed, on 21 August 2003, by [section 5](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202111) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 50(2)(a): inserted, on 1 April 2019, by [section 18(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2)(b): replaced, on 1 April 2019, by [section 18(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2)(c): replaced, on 1 April 2019, by [section 18(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2)(ca): inserted, on 1 April 2019, by [section 18(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2)(d): amended, on 1 April 2019, by [section 18(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2)(d)(iii): amended, on 1 April 2019, by [section 18(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 50(2)(d)(iii): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 50(2)(d)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 50(2)(d)(iv): amended, on 1 April 2019, by [section 18(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(2)(e): inserted, on 1 April 2019, by [section 18(8)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 50(3): replaced, on 1 April 2019, by [section 18(9)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65495) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1084,16 +1387,13 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 #### 51 Delegation
 
-(1) The Governor may, at any time, delegate to the Deputy Chief Executive any of the Governor's functions and powers including the power of delegation under subsection (2).
+(1) The Governor may, at any time, delegate to the Deputy Governor any of the Governor's functions and powers including the power of delegation under subsection (2).
 
-(2) The Governor may, at any time, delegate any of the Governor's functions and powers—
+(2) The Governor may, at any time, delegate any of the Governor’s functions and powers to any other officer of the Bank.
 
-- (a) if there is more than 1 Deputy Governor of the Bank, to the Deputy Governor who is not the Deputy Chief Executive:
-- (b) to any officer of the Bank.
+(3) The fact that the Deputy Governor exercises any powers or functions of the Governor shall be conclusive proof of the authority to do so, and no person shall be concerned to inquire whether the occasion for doing so has arisen or has ceased.
 
-(3) The fact that the Deputy Chief Executive exercises any powers or functions of the Governor shall be conclusive proof of the authority to do so, and no person shall be concerned to inquire whether the occasion for doing so has arisen or has ceased.
-
-(4) A Deputy Governor who is not the Deputy Chief Executive and any officer of the Bank who purports to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(4) Any other officer of the Bank who purports to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 (5) Subject to any general or special directions given or conditions attached by the Governor, any person to whom any powers or functions are delegated under this section may exercise them in the same manner and with the same effect as if they had been conferred directly by this Act or under any of the following Acts, and not by delegation:
 
@@ -1117,6 +1417,10 @@ to act as Governor for a period not exceeding 6 months or for the remainder of t
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1): amended, on 1 April 2019, by [section 19(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65496) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 51(2): replaced, on 1 April 2019, by [section 19(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65496) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 51(3): amended, on 1 April 2019, by [section 19(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65496) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 51(4): amended, on 1 April 2019, by [section 19(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65496) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 51(5): replaced, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 51(5): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 51(5)(c): inserted, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
@@ -1140,37 +1444,68 @@ There shall be a board of directors of the Bank.
 (1) Subject to this Act, the Board of the Bank shall—
 
 - (a) keep under constant review the performance of the Bank in carrying out—
-  - (i) its primary function; and
+  - (i) its functions under [sections 8](#DLM199892) and [9](#DLM199893) (or under an Order in Council under [section 12](#DLM199896)); and
   - (ii) its functions relating to promoting the maintenance of a sound and efficient financial system; and
   - (iii) its other functions under this Act or any other enactment:
 - (b) keep under constant review the performance of the Governor in discharging the responsibilities of that office:
-- (c) keep under constant review the performance of the Governor in ensuring that the Bank achieves the policy targets agreed to with the Minister under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896):
-- (d) determine whether policy statements made pursuant to [section 15](#DLM199899) are consistent with the Bank's primary function and the policy targets agreed to with the Minister under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896):
+- (c) keep under constant review the performance of the Deputy Governor in discharging the responsibilities of that office:
+- (d) keep under constant review the performance of the MPC, and each member of the MPC, in discharging responsibilities under this Act:
 - (e) keep under constant review the use of the Bank's resources.
 
 (2) The Board may give advice to the Governor on any matter relating to the performance of the Bank's functions and the exercise of its powers.
 
 (3) If the Board is satisfied—
 
-- (a) that the Bank is not adequately carrying out its functions; or
+- (a) that the Bank is not adequately carrying out its functions (other than functions performed by the MPC); or
 - (b) that the Governor has not adequately discharged the responsibilities of that office; or
-- (c) that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896) has been inadequate; or
-- (d) that a policy statement made pursuant to [section 15](#DLM199899) is inconsistent in a material respect with the Bank's primary function or any policy target fixed under [section 9](#DLM199893) or [section 12(7)(b)](#DLM199896); or
+- (c) that the Governor has obstructed, hindered, or prevented the Board or the MPC from discharging responsibilities under this Act (for example, by failing to give the Board or the MPC information that is necessary to discharge those responsibilities); or
+- (d) *\[Repealed\]*
 - (e) that the resources of the Bank have not been properly or effectively managed; or
-- (f) that the Governor, except as provided in his or her conditions of employment has, while holding office as Governor,—
+- (f) that the Governor has, while holding office as Governor,—
   - (i) held any other office of profit; or
   - (ii) engaged in any other occupation for reward; or
-  - (iii) had an interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
-  - (iv) had an interest in a bank carrying on business outside New Zealand; or
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iv) had an ownership interest in a bank carrying on business outside New Zealand; or
 - (g) that the Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct,—
 
 the Board shall advise the Minister in writing and may recommend to the Minister that the Governor be removed from office.
 
+(4) The Board must advise the Minister in writing and may recommend to the Minister that the Deputy Governor be removed from office if the Board is satisfied—
+
+- (a) that the Deputy Governor has not adequately discharged the responsibilities of that office; or
+- (b) that 1 or more of the grounds specified in the Deputy Governor’s conditions of appointment under [section 44(4)](#DLM200035) apply; or
+- (c) that the Deputy Governor has obstructed, hindered, or prevented the Governor, the MPC, or the Board from discharging responsibilities under this Act; or
+- (d) that the Deputy Governor has, while holding office as Deputy Governor,—
+  - (i) held any other office of profit; or
+  - (ii) engaged in any other occupation for reward; or
+  - (iii) had an ownership interest in a registered bank or a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or a licensed insurer; or
+  - (iv) had an ownership interest in a bank carrying on business outside New Zealand; or
+- (e) that the Deputy Governor is unable to carry out the responsibilities of office, or has been guilty of serious neglect of duty, or has been guilty of misconduct.
+
+(5) The Board must advise the Minister in writing, and may recommend that the Governor, Deputy Governor, or any other member of the MPC be removed from office, if the Board is satisfied of any matter referred to in [clause 19(2)(a) to (e)](#LMS182226) of Schedule 2.
+
+(6) The Board may act under subsections (3) to (5) with as little formality and technicality, and as much expedition, as is permitted by—
+
+- (a) the principles of natural justice; and
+- (b) a proper consideration of the matter.
+
 <details><summary>Amendment history</summary>
 
 - Section 53(1)(a): replaced, on 10 September 2008, by [section 14(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106245) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(1)(a)(i): replaced, on 1 April 2019, by [section 20(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(1)(c): replaced, on 1 April 2019, by [section 20(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(1)(d): replaced, on 1 April 2019, by [section 20(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(3)(a): amended, on 1 April 2019, by [section 20(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(3)(c): replaced, on 1 April 2019, by [section 20(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(3)(d): repealed, on 1 April 2019, by [section 20(4)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(3)(f): amended, on 1 April 2019, by [section 20(5)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(3)(f)(iii): amended, on 1 April 2019, by [section 20(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53(3)(f)(iii): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 53(3)(f)(iii): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 53(3)(f)(iv): amended, on 1 April 2019, by [section 20(6)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(4): inserted, on 1 April 2019, by [section 20(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(5): inserted, on 1 April 2019, by [section 20(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53(6): inserted, on 1 April 2019, by [section 20(7)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65497) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1179,6 +1514,13 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 #### 53A Board must prepare annual report
 
 (1) The Board must prepare, for each financial year, a report setting out the Board's assessment of the matters referred to in [section 53(1)](#DLM200051).
+
+(1A) The report must—
+
+- (a) include a statement as to whether, in the Board’s opinion, the MPC, the Governor, the Deputy Governor, and the other members of the MPC have adequately discharged their respective responsibilities during the financial year; and
+- (b) describe how the Board has assessed the matter under paragraph (a).
+
+(1B) The statement must address (without limitation) whether, in the Board’s opinion, the MPC has formulated monetary policy consistent with the operational objectives set out in a remit over the financial year.
 
 (2) The report must—
 
@@ -1190,7 +1532,37 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 <details><summary>Amendment history</summary>
 
 - Section 53A: inserted, on 21 August 2003, by [section 6](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202112) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 53A(1A): inserted, on 1 April 2019, by [section 21](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65498) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 53A(1B): inserted, on 1 April 2019, by [section 21](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65498) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 53A(3): replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+<a id="LMS181755"></a>
+
+#### 53B Board must supply reports or other information to Minister
+
+(1) The Board must supply to the Minister any reports or other information relating to the performance of its duties that the Minister requests.
+
+(2) The reports or information must be supplied at the time and in the manner reasonably required by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 53B: inserted, on 1 April 2019, by [section 22](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65501) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS181759"></a>
+
+#### 53C Bank must supply reports or information to Board
+
+(1) The Bank must supply to the Board any reports or other information requested by the Board that is reasonably necessary to facilitate the performance of the Board’s duties.
+
+(2) The reports or information must be supplied at the time and in the manner reasonably required by the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 53C: inserted, on 1 April 2019, by [section 22](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65501) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1213,11 +1585,12 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 - (b) any defect in the appointment of a director; or
 - (c) the fact that any non-executive director is disqualified from appointment under [section 58](#DLM200060).
 
-(5) Subsection (3) is subject to [sections 47](#DLM200042) and [48](#DLM200044).
+(5) Subsection (3) is subject to [sections 47](#DLM200042) and [48A](#LMS180965).
 
 <details><summary>Amendment history</summary>
 
 - Section 54: replaced, on 21 August 2003, by [section 7](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202114) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 54(5): amended, on 1 April 2019, by [section 23](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65502) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1227,11 +1600,17 @@ the Board shall advise the Minister in writing and may recommend to the Minister
 
 (1) Except as provided in subsection (2) and in [sections 57 to 59](#DLM200059), every non-executive director shall hold office for a term of 5 years.
 
-(2) The first non-executive directors of the Bank appointed under this Act shall be appointed for terms, not exceeding 5 years, which ensure that not more than 2 of those directors retire in the same year.
+(2) *\[Repealed\]*
 
 (3) A non-executive director may from time to time be reappointed.
 
 (4) A non-executive director may at any time resign office by notice in writing to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2): repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200058"></a>
 
@@ -1261,11 +1640,13 @@ In considering the appointment or reappointment of a person to the office of non
 
 #### 58 Disqualification of non-executive directors
 
-No person shall be appointed, or reappointed, to the office of non-executive director of the Bank, or hold that office, if that person—
+No person may be appointed or reappointed, or continue to hold, the office of non-executive director of the Bank if that person—
 
 - (a) is a member of Parliament; or
-- (b) is an employee of a registered bank or a licensed insurer or a licensed NBDT (as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902)); or
-- (c) is a bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled; or
+- (b) is a director or an employee of a registered bank or a licensed insurer or a licensed NBDT (as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902)); or
+- (c) is a member of the MPC; or
+- (ca) is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+- (cb) is an undischarged bankrupt; or
 - (d) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 - (e) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
 - (f) *\[Repealed\]*
@@ -1277,8 +1658,13 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 <details><summary>Amendment history</summary>
 
+- Section 58: amended, on 1 April 2019, by [section 24(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65503) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 58(b): amended, on 1 April 2019, by [section 24(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65503) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 58(b): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 58(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 58(c): replaced, on 1 April 2019, by [section 24(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65503) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 58(ca): inserted, on 1 April 2019, by [section 24(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65503) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 58(cb): inserted, on 1 April 2019, by [section 24(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65503) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 58(f): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 58(g): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 58(h): replaced, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
@@ -1297,30 +1683,41 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 - (a) is unable, or has failed, to perform the duties of a director of the Bank under this Act; or
 - (b) has been guilty of misconduct; or
-- (c) has obstructed, hindered, or prevented the Governor from discharging the responsibilities of the Governor under this Act.
-
-<a id="DLM200065"></a>
-
-#### 59A Chairperson of Board
-
-(1) The non-executive directors of the Bank must appoint 1 of their number, by majority vote, to be chairperson of the Board.
-
-(2) A chairperson holds that office for a term of 12 months unless he or she—
-
-- (a) resigns from that office; or
-- (b) is removed from that office, at any time, by a majority vote of the non-executive directors; or
-- (c) ceases to be a non-executive director.
-
-(3) A chairperson whose term of office has expired—
-
-- (a) is eligible for reappointment so long as he or she continues to be a non-executive director; and
-- (b) continues to hold that office until a successor is appointed.
-
-(4) A vacancy in the office of chairperson must be filled as soon as practicable in the manner set out in subsection (1).
+- (c) has obstructed, hindered, or prevented—
+  - (i) the Governor from discharging the responsibilities of the Governor under this Act; or
+  - (ii) the MPC from discharging the responsibilities of the MPC under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 59A: inserted, on 21 August 2003, by [section 8](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202116) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 59(2)(c): replaced, on 1 April 2019, by [section 25](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65504) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="DLM200065"></a>
+
+#### 59A Chairperson and deputy chairperson of Board
+
+(1) The Minister must appoint—
+
+- (a) a non-executive director of the Bank to be chairperson of the Board; and
+- (b) another non-executive director of the Bank to be deputy chairperson of the Board.
+
+(2) A chairperson or deputy chairperson holds that office for a term determined by the Minister unless that person—
+
+- (a) resigns from that office; or
+- (b) is removed from that office, at any time, by the Minister; or
+- (c) ceases to be a non-executive director.
+
+(3) A chairperson or deputy chairperson whose term of office has expired—
+
+- (a) is eligible for reappointment so long as that person continues to be a non-executive director; and
+- (b) continues to hold that office until a successor is appointed.
+
+(4) A vacancy in the office of chairperson or deputy chairperson must be filled as soon as practicable in the manner set out in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: replaced, on 1 April 2019, by [section 26](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65506) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1336,13 +1733,17 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 
 (4) All questions arising at any meeting of the Board that cannot be resolved by consensus must be decided by a majority of the votes cast by the directors present.
 
-(5) If a vote is tied, the chairperson or, if the chairperson is not present, the director presiding at the meeting has a casting vote.
+(5) If a vote is tied, the following has a casting vote:
+
+- (a) the chairperson:
+- (b) the deputy chairperson or other director presiding at the meeting in accordance with [section 60C](#DLM200073).
 
 (6) Subject to this Act, the Board may regulate its own procedure.
 
 <details><summary>Amendment history</summary>
 
 - Section 60: replaced, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 60(5): replaced, on 1 April 2019, by [section 27](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65507) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1395,17 +1796,26 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 
 (1) At all meetings of the Board, the chairperson presides if he or she is present and willing to do so.
 
-(2) The non-executive directors present must appoint 1 of their number to be the chairperson for the meeting if—
+(2) The deputy chairperson must be the chairperson for the meeting if—
 
 - (a) the chairperson is not present; or
 - (b) there is no chairperson; or
 - (c) the chairperson is present, but is unwilling or unable to preside.
 
-(3) The person appointed under subsection (2) has and may exercise all the powers, duties, and functions of the chairperson for the purposes of that meeting.
+(3) Despite subsection (2), another non-executive director appointed by the other non-executive directors must be the chairperson for the meeting instead of the deputy chairperson if—
+
+- (a) the deputy chairperson is not present; or
+- (b) there is no deputy chairperson; or
+- (c) the deputy chairperson is present, but is unwilling or unable to preside.
+
+(4) The deputy chairperson or that non-executive director has and may exercise and perform all the powers, duties, and functions of the chairperson for the purposes of that meeting.
 
 <details><summary>Amendment history</summary>
 
 - Section 60C: inserted, on 21 August 2003, by [section 9](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202118) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 60C(2): replaced, on 1 April 2019, by [section 28](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65508) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 60C(3): replaced, on 1 April 2019, by [section 28](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65508) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 60C(4): inserted, on 1 April 2019, by [section 28](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65508) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -1460,6 +1870,288 @@ A resolution is as valid and effectual as if it had been passed at a meeting of 
 (2) The Bank shall pay the non-executive directors travelling and other expenses incurred in carrying out their duties.
 
 1964 No 134 s 15; 1980 No 138 s 2(1)
+
+### Monetary policy committee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS181947"></a>
+
+#### 63A Establishment of monetary policy committee
+
+(1) The monetary policy committee (**MPC**) is established.
+
+(2) The MPC is a committee of the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 63A: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS181953"></a>
+
+#### 63B Functions of MPC
+
+The MPC must—
+
+- (a) perform the function of formulating monetary policy in accordance with this Act; and
+- (b) perform or exercise any other function, power, or duty conferred on it under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 63B: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS181958"></a>
+
+#### 63C Membership of MPC
+
+(1) The MPC must have not fewer than 5 members and not more than 7 members.
+
+(2) The members must comprise—
+
+- (a) the Governor:
+- (b) the Deputy Governor:
+- (c) 1 or 2 persons who are employees or officers of the Bank (the **internal members**):
+- (d) 2 or 3 persons who are not employees or officers of the Bank (the **external members**).
+
+(3) The internal members, together with the Governor and the Deputy Governor, must be a majority of the membership of the MPC (subject to any vacancies in the membership).
+
+<details><summary>Amendment history</summary>
+
+- Section 63C: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS181960"></a>
+
+#### 63D Charter
+
+(1) A charter must be in force under this Act (*see* [clauses 5 to 7](#LMS150845) of Schedule 1 and [section 63F](#LMS182075)).
+
+(2) The purpose of the charter is to provide for the following to the extent that those matters are not otherwise provided for in this Act:
+
+- (a) requirements to promote transparency and accountability in connection with the performance of the MPC’s functions; and
+- (b) decision-making procedures.
+
+<details><summary>Amendment history</summary>
+
+- Section 63D: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS181962"></a>
+
+#### 63E Content of charter
+
+(1) The charter must include the following:
+
+- (a) requirements for summary records of the MPC’s meetings under [clause 46](#LMS182259) of Schedule 2 (including the content of the records, when and how those records must be published, and matters relating to the record of votes); and
+- (b) guidelines or requirements relating to the publication or disclosure by a member of the MPC of any matter relating to the MPC or its functions, powers, or duties.
+
+(2) The charter may also include—
+
+- (a) requirements relating to other information that must or may be published by or on behalf of the MPC, including when and how that information must or may be published; and
+- (b) decision-making procedures; and
+- (c) any other matters that—
+  - (i) this Act provides are to be or may be dealt with by the charter; or
+  - (ii) are otherwise for the purpose set out in [section 63D](#LMS181960).
+
+(3) The charter must not be inconsistent with anything in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 63E: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182075"></a>
+
+#### 63F Replacement charter
+
+(1) The Minister and the MPC may agree to issue a replacement charter at any time.
+
+(2) The Minister and the MPC must consider whether it is necessary or desirable to issue a replacement charter when a new remit is to be issued by the Minister.
+
+(3) If a report is provided under [section 63G](#LMS182115), the Minister and the MPC must have regard to the report.
+
+(4) A replacement charter takes effect on and from—
+
+- (a) the date on which it is issued; or
+- (b) a later date specified in the charter.
+
+(5) Until a replacement charter is issued, the existing charter continues in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 63F: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182115"></a>
+
+#### 63G Consultation about replacement charter
+
+(1) This section applies if the Bank is required to act under [clauses 2](#LMS182205) and [3](#LMS182206) of Schedule 2 (which relate to the Bank giving remit advice).
+
+(2) The Bank must, before remit advice is given under [clause 2](#LMS182205) of Schedule 2, seek the views of members of the public on the matters that the Bank considers would assist the Minister and the MPC when considering—
+
+- (a) whether it is necessary or desirable to issue a replacement charter; and
+- (b) the content of a replacement charter (if any).
+
+(3) The Governor must, when the remit advice is given under [clause 2](#LMS182205) of Schedule 2, give the Minister and the MPC a report that summarises the comments that are provided by those members of the public within the time and in the manner specified by the Bank.
+
+(4) The Bank must, as soon as practicable after the remit is issued, publish a copy of the report on an Internet site maintained by, or on behalf of, the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 63G: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182116"></a>
+
+#### 63H Publication of charter
+
+The charter must be published on an Internet site maintained by, or on behalf of, the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 63H: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182119"></a>
+
+#### 63I Status of charter
+
+(1) A charter issued under [section 63F](#LMS182075) (or [clause 6](#LMS150846) of Schedule 1) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(2) However, an Order in Council under [clause 7](#LMS150847) of Schedule 1 is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 63I: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182121"></a>
+
+#### 63J Code of conduct
+
+(1) A code of conduct for the members of the MPC must be approved by the Board.
+
+(2) The Board must ensure that a code is in force at all times.
+
+(3) The code may be amended or replaced at any time with the approval of the Board, but the Board may give its approval only if it is satisfied that the code (as amended or replaced) adequately addresses the matters in [section 63K](#LMS182123).
+
+(4) The code (or the code as amended or replaced) comes into force on—
+
+- (a) the date on which the Board gives its approval; or
+- (b) a later date specified by the Board in the resolution that gives its approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 63J: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182123"></a>
+
+#### 63K Content of code
+
+(1) The code must provide for minimum standards of conduct that must be demonstrated when acting as a member of the MPC, including—
+
+- (a) rules for managing and avoiding conflicts of interest; and
+- (b) rules for maintaining the confidentiality of information; and
+- (c) rules to promote active participation and preparation; and
+- (d) any other minimum standards of ethical behaviour.
+
+(2) The rules about conflicts of interest may provide for the disclosure of interests, including—
+
+- (a) defining the nature of interests to be disclosed; and
+- (b) providing for what must be disclosed, to whom disclosure is made, and how disclosures of interests must be made; and
+- (c) providing for the consequences of non-disclosure; and
+- (d) regulating or prohibiting participation of an interested member in decision making; and
+- (e) providing for the establishment and maintenance of an interests register.
+
+(3) The code must not be inconsistent with anything in this Act or the charter.
+
+<details><summary>Amendment history</summary>
+
+- Section 63K: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182125"></a>
+
+#### 63L Publication and status of code
+
+(1) The code of conduct must be published on an Internet site maintained by, or on behalf of, the Bank.
+
+(2) The code is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 63L: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182144"></a>
+
+#### 63M Other matters
+
+The provisions set out in [Part 2](#LMS182265) of Schedule 2 regulate other matters relating to the MPC and its members.
+
+<details><summary>Amendment history</summary>
+
+- Section 63M: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Appointment procedure
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182149"></a>
+
+#### 63N Appointment procedure
+
+(1) This section applies to the appointment of any of the following:
+
+- (a) the Governor:
+- (b) the Deputy Governor:
+- (c) an internal or external member of the MPC.
+
+(2) The appointment of the person must be made by written notice to the appointee (with a copy to the Board and, except in the case of subsection (1)(a), to the Governor).
+
+(3) The notice must state—
+
+- (a) the date on which the appointment takes effect, which must not be earlier than the date on which the notice is received; and
+- (b) the term of the appointment; and
+- (c) the conditions of appointment.
+
+(4) The Minister must ensure that the following are notified in the *Gazette* as soon as practicable after an appointment is made:
+
+- (a) the name of the appointee; and
+- (b) the date on which the appointment takes effect; and
+- (c) the term of the appointment.
+
+<details><summary>Amendment history</summary>
+
+- Section 63N: inserted, on 1 April 2019, by [section 29](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65527) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM200079"></a>
 
@@ -2528,12 +3220,13 @@ the Bank shall confine its consideration to the following matters:
 
 (2) Failure to comply with subsection (1) does not affect the validity of any Order in Council under [section 81(1)](#DLM200387).
 
-(3) Any action taken by the Bank before the coming into force of the Reserve Bank of New Zealand Amendment Act 1995 that would, if this section had then been in force, have constituted action taken under this section, shall be treated as having been taken under this section.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 24 March 1995, by section 7 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 81A(1)(a)(i): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 81A(3): repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -7004,7 +7697,7 @@ The Bank's financial year ends on the day on which the Government's financial ye
 
 (1) The Minister and the Governor may enter into a funding agreement that specifies the amount of the Bank's income that may be paid or applied in meeting the operating expenses incurred by the Bank in each financial year in carrying out its functions and exercising its powers under—
 
-- (a) [Part 2](#DLM199888) (except [sections 16](#DLM200003), [32](#DLM200021), [34](#DLM200023), and [35](#DLM200024)):
+- (a) [Part 2](#DLM199888) (except [section 16](#DLM200003)):
 - (b) [Parts 3 to 5](#DLM200029):
 - (c) [Part 5B](#DLM201575):
 - (d) [Part 5C](#DLM201599):
@@ -7024,6 +7717,7 @@ The Bank's financial year ends on the day on which the Government's financial ye
 <details><summary>Amendment history</summary>
 
 - Section 159(1): replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 159(1)(a): amended, on 1 April 2019, by [section 30](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65528) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 159(1)(da): repealed, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 159(1)(ea): inserted, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
@@ -7177,7 +7871,7 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 - (a) key background information about the Bank and its operating environment:
 - (b) the nature and scope of the Bank's functions and its principal areas of operation:
 - (c) the specific impacts, outcomes, or objectives that the Bank seeks to achieve or contribute to:
-- (d) how the Bank intends to perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives:
+- (d) how the Bank (whether acting itself or through the MPC) intends to perform its functions and conduct its operations to achieve those impacts, outcomes, or objectives:
 - (da) if a direction has been given under [section 68B](#DLM1607304), how the Bank has had regard to the direction:
 - (e) the proposed strategies for managing the organisational health and capability of the Bank:
 - (f) a statement of the projected income and expenditure for the first financial year in the period to which the statement of intent relates:
@@ -7186,18 +7880,20 @@ The Bank must, in each financial year, provide to the Minister a statement of in
 - (i) the matters on which the Bank will consult or notify the Minister before making a decision, the matters on which it will report to its Minister, and the frequency of reporting:
 - (j) any other matters that are reasonably necessary to achieve an understanding of the Bank’s intentions and direction.
 
-(2) Each statement of intent must be dated and signed by the Governor and the Deputy Chief Executive.
+(2) Each statement of intent must be dated and signed by the Governor and the Deputy Governor.
 
 <details><summary>Amendment history</summary>
 
 - Section 162B: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 162B(1)(c): replaced, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)(d): replaced, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(1)(d): amended, on 1 April 2019, by [section 31(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65529) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 162B(1)(da): inserted, on 10 September 2008, by [section 24(1)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)(g): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)(h): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)(i): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 162B(1)(j): inserted, on 10 September 2008, by [section 24(2)](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106348) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162B(2): amended, on 1 April 2019, by [section 31(2)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65529) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -7274,7 +7970,7 @@ A final statement of intent and any amendments to it that have been provided to 
   - (ii) employees of the Bank (any of whose identity must not be disclosed in the report); and
 - (b) any other matters that the Bank is required, has undertaken, or wishes to report on in its annual report; and
 - (c) if the Board agrees, the Board's report prepared in accordance with [section 53A](#DLM200052); and
-- (d) any other information that is necessary, in conjunction with any policy statements published under [section 15](#DLM199899), to enable an informed assessment to be made of the Bank's performance in carrying out its functions during the financial year.
+- (d) any other information that is necessary, in conjunction with any reports published under [section 15C](#LMS180671) or [15D](#LMS180674), to enable an informed assessment to be made of the Bank's performance in carrying out its functions during the financial year.
 
 (3) The documents delivered to the Minister under subsection (1) stand referred, by virtue of this section, to the House of Representatives.
 
@@ -7282,6 +7978,7 @@ A final statement of intent and any amendments to it that have been provided to 
 
 - Section 163: replaced, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 163(2)(aaa): inserted, on 10 September 2008, by [section 27](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106351) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 163(2)(d): amended, on 1 April 2019, by [section 32](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65530) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
 
@@ -7321,13 +8018,19 @@ The Bank is not a Crown entity for the purposes of the [Crown Entities Act 2004]
 
 #### 165 Management statements
 
-(1) The financial statements of the Bank shall be accompanied by a management statement signed by the Governor and the Deputy Chief Executive.
+(1) The financial statements of the Bank shall be accompanied by a management statement signed by the Governor and the Deputy Governor.
 
 (2) The management statement shall comprise:
 
 - (a) a statement of the management's responsibility for the preparation of the annual financial statements and the judgments used in them:
 - (b) a statement of the management's responsibility for establishing and maintaining a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting:
 - (c) a statement that, in the opinion of the management, the annual financial statements for the financial year fairly reflect the financial position and operations of the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 165(1): amended, on 1 April 2019, by [section 33](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65531) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 ### Financial stability reports
 
@@ -7585,7 +8288,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 178 Evidence
 
-(1) A copy of a resolution of the Bank certified by the Governor to be correct shall, in the absence of proof to the contrary, be sufficient evidence of the resolution in any proceedings.
+(1) A copy of a decision of the Bank or the MPC certified by the Governor to be correct is, in the absence of proof to the contrary, sufficient evidence of the decision in any proceeding.
 
 (2) A certificate signed by the Governor to the effect that—
 
@@ -7597,6 +8300,12 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 (3) Any certificate purporting to have been signed by the Governor shall, in the absence of proof to the contrary, be deemed for all purposes to have been duly signed by the Governor.
 
 1964 No 134 s 52B; 1977 No 68 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 178(1): replaced, on 1 April 2019, by [section 34](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65532) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM202421"></a>
 
@@ -7664,48 +8373,25 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 #### 181 Amendments to Securities Act 1978
 
-(1) *\[Repealed\]*
-
-(2) *\[Expired\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-(6) *\[Expired\]*
-
-(7) *\[Repealed\]*
-
-(8) *\[Repealed\]*
-
-(9) *\[Repealed\]*
-
-(10) *\[Repealed\]*
-
-(11) [Section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Amendment Act 1988 is hereby consequentially repealed.
-
 <details><summary>Amendment history</summary>
 
-- Section 181(1): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(2): expired, on 31 March 1990, by [section 181(3)](#DLM202430).
-- Section 181(3): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(4): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(5): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(6): expired, on 30 June 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207314) of the Reserve Bank of New Zealand Act Commencement Order 1995 (SR 1995/249).
-- Section 181(7): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(8): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(9): repealed, on 1 October 1997, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(10): repealed, on 1 October 1997, by [section 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM202440"></a>
 
 #### 182 Amendments to Superannuation Schemes Act 1989
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).*
+<details><summary>Amendment history</summary>
+
+- Section 182: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM202441"></a>
 
@@ -7723,31 +8409,37 @@ shall, in the absence of proof to the contrary, be sufficient evidence of the ma
 
 #### 184 Amendment to Securities Amendment Act 1988
 
-*Amendment(s) incorporated in the Act(s).*
+<details><summary>Amendment history</summary>
+
+- Section 184: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM202445"></a>
 
 #### 185 Consequential amendments
 
-The enactments listed in [Schedule 1](#DLM202454) are hereby amended in the manner indicated in that schedule.
+<details><summary>Amendment history</summary>
+
+- Section 185: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM202446"></a>
 
 #### 186 Repeals and savings
 
-(1) The enactments listed in [Schedule 2](#DLM202463) are hereby repealed.
-
-(2) The regulations and the proclamation specified in [Schedule 2](#DLM202463) are hereby revoked.
-
-(3) Without limiting the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), the repeal of those enactments does not affect any document made or any thing done under any of the provisions of those enactments, and every document or thing subsisting or in force at the commencement of this Act shall continue to have effect as if it had been made or done under this Act.
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 186(4): repealed, on 1 July 1994, by section 63 of the Companies Amendment Act 1993 (1993 No 108).
+- Section 186: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM202448"></a>
 
@@ -7761,61 +8453,61 @@ Every reference in any other Act to the expression “trading bank” shall be r
 
 #### 188 Savings
 
-(1) Notwithstanding the repeal, by [section 186](#DLM202446), of the Reserve Bank of New Zealand Act 1964,—
+<details><summary>Amendment history</summary>
 
-- (a) the provisions of that Act, and in particular Part 5C of that Act, shall continue in force and apply to any person that was, immediately before the commencement of this Act, subject to statutory management under that Act, in all respects as if they had not been repealed; and
-- (b) any person empowered under that Act to exercise any power or function in respect of any such person shall continue to have, in respect of that person, the same powers and functions that he or she had before the repeal of that Act.
+- Section 188: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-(2) This section shall apply unless an Order in Council has been made in respect of that person pursuant to [section 189](#DLM202450).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM202450"></a>
 
 #### 189 Procedure for applying this Act to persons subject to statutory management under Reserve Bank of New Zealand Act 1964
 
-(1) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank,—
+<details><summary>Amendment history</summary>
 
-- (a) declare that any person that is subject to statutory management under the Reserve Bank of New Zealand Act 1964 shall become subject to statutory management under this Act:
-- (b) provide in that order or in any subsequent Order in Council, such transitional provisions as are necessary for giving effect to any such declaration.
+- Section 189: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-(2) Where any such order is made, the following provisions shall apply on and after the commencement of the order:
+</details>
 
-- (a) the Reserve Bank of New Zealand Act 1964 shall cease to apply to that person; and
-- (b) any person who holds office as a statutory manager of that person under the Reserve Bank of New Zealand Act 1964 shall be deemed to have been appointed as statutory manager of that person under this Act; and
-- (c) any such statutory manager shall have in respect of that person all the powers, rights, authorities, and privileges conferred by this Act on a statutory manager; and
-- (d) any advisory committee appointed under section 38S of the Reserve Bank of New Zealand Act 1964 shall be deemed to have been appointed under this Act.
+*\[Repealed\]*
 
 <a id="DLM202451"></a>
 
 #### 190 Transitional provisions in relation to Part 5A and Part 5C of Reserve Bank of New Zealand Act 1964
 
-(1) Subject to subsection (2), Part 5C of the Reserve Bank of New Zealand Act 1964 (as substituted by section 10 of the Reserve Bank of New Zealand Amendment Act 1986) shall, notwithstanding the repeal of that Act, continue in force and apply for a period of 12 months from and after the commencement of this Act to every person that was, immediately before the commencement of this Act, a specified institution within the meaning of section 38K of that Act.
+<details><summary>Amendment history</summary>
 
-(2) Any application for registration as a registered bank, made under section 38C of the Reserve Bank of New Zealand Act 1964 (as inserted by section 10 of the Reserve Bank of New Zealand Amendment Act 1986) and not determined before the commencement of this Act shall be determined under this Act.
+- Section 190: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-(3) Nothing in subsection (1) applies to:
+</details>
 
-- (a) a registered bank:
-- (b) a person that is exempted from the application of that subsection by the Bank by notice in the *Gazette*.
+*\[Repealed\]*
 
 <a id="DLM202452"></a>
 
 #### 191 Transitional provisions in relation to office holders
 
-(1) The person holding office at the commencement of this Act as Governor of the Bank shall be deemed to have been appointed under [section 40](#DLM200031) for the balance of the term for which that person was appointed.
+<details><summary>Amendment history</summary>
 
-(2) The person holding office at the commencement of this Act as Deputy Governor of the Bank shall be deemed to have been appointed under [section 43](#DLM200034) for the balance of the term for which that person was appointed.
+- Section 191: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-(3) Any other person holding office as a director of the Bank immediately before the commencement of this Act shall vacate office on the commencement of this Act.
+</details>
 
-(4) No director of the Bank who vacates office under subsection (3) is entitled to compensation for loss of office as a director.
-
-(5) Nothing in subsection (3) prevents a person who vacates office under that subsection from being appointed under [section 54](#DLM200055) as a director of the Bank.
+*\[Repealed\]*
 
 <a id="DLM202453"></a>
 
 #### 192 Transitional provision in relation to accounts of Bank
 
-The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Zealand Act 1964 shall, notwithstanding the repeal of that Act by [section 186(1)](#DLM202446), continue in force in relation to the financial year of the Bank ending on 31 March 1990.
+<details><summary>Amendment history</summary>
+
+- Section 192: repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM202454"></a>
 
@@ -7858,9 +8550,9 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 (2) The following apply with all necessary modifications to the first remit (whether issued under [clause 3](#LMS150843) or [4](#LMS150844)):
 
 - (a) [section 10(2) to (4)](#DLM199894):
-- (b) clauses 4, 6, and 7 of Schedule 2.
+- (b) [clauses 4](#LMS182207), [6](#LMS182209), and [7](#LMS182210) of Schedule 2.
 
-(3) Clause 5 of Schedule 2 applies with all necessary modifications to a first remit issued under [clause 3](#LMS150843).
+(3) [Clause 5](#LMS182208) of Schedule 2 applies with all necessary modifications to a first remit issued under [clause 3](#LMS150843).
 
 (4) The first remit comes into force on the main commencement.
 
@@ -7888,7 +8580,7 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 (1) The first charter is to be issued in accordance with [clause 6](#LMS150846) or [7](#LMS150847).
 
-(2) Sections 63D(2), 63E, 63F, 63H, and 63I apply with all necessary modifications to the first charter (whether issued under [clause 6](#LMS150846) or [7](#LMS150847)).
+(2) [Sections 63D(2)](#LMS181960), [63E](#LMS181962), [63F](#LMS182075), [63H](#LMS182116), and [63I](#LMS182119) apply with all necessary modifications to the first charter (whether issued under [clause 6](#LMS150846) or [7](#LMS150847)).
 
 (3) The first charter comes into force on the main commencement.
 
@@ -7919,11 +8611,11 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 - (a) prepare the first code of conduct for the members of the MPC; and
 - (b) submit that code to the Board for approval before the expiry of the 1-month period that starts on the date of the Royal assent.
 
-(2) The Board may give its approval only if it is satisfied that the first code adequately addresses the matters in section 63K.
+(2) The Board may give its approval only if it is satisfied that the first code adequately addresses the matters in [section 63K](#LMS182123).
 
 (3) The Bank and the Board must take all reasonable steps to ensure that the first code of conduct is prepared, approved, and in force before the expiry of the 2-month period that starts on the date of the Royal assent.
 
-(4) Sections 63J(4), 63K, and 63L apply with all necessary modifications to the first code of conduct.
+(4) [Sections 63J(4)](#LMS182121), [63K](#LMS182123), and [63L](#LMS182125) apply with all necessary modifications to the first code of conduct.
 
 <a id="LMS150849"></a>
 
@@ -7931,7 +8623,7 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 (1) The first internal and external members of the MPC may be appointed by the Minister before the main commencement (with the appointment in each case to take effect on that commencement).
 
-(2) Section 63C and clauses 1, 8 to 13, and 15 of Schedule 2 apply for that purpose with all necessary modifications.
+(2) [Section 63C](#LMS181958) and [clauses 1](#LMS182201), [8 to 13](#LMS182213), and [15](#LMS182220) of Schedule 2 apply for that purpose with all necessary modifications.
 
 <a id="LMS150850"></a>
 
@@ -7939,7 +8631,7 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 (1) The first Treasury observer may be nominated by the Secretary to the Treasury before the main commencement (with the nomination to take effect on that commencement).
 
-(2) Clause 23 of Schedule 2 applies for that purpose with all necessary modifications.
+(2) [Clause 23](#LMS182231) of Schedule 2 applies for that purpose with all necessary modifications.
 
 <a id="LMS150851"></a>
 
@@ -7963,121 +8655,936 @@ A requirement in this Act to have at least 4 meetings of the MPC each year does 
 
 <a id="DLM202463"></a>
 
-## Schedule 2 Enactments repealed
+## Schedule 2 Remit and monetary policy committee
 
-[s 186(1)](#DLM202446)
+[ss 11](#DLM199895), [63M](#LMS182144)
 
-<a id="DLM1982104"></a>
+<details><summary>Amendment history</summary>
 
-#### Decimal Currency Act 1964 (1964 No 27) (RS Vol 2, p 77)
+- Schedule 2: replaced, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-*Amendment(s) incorporated in the [Act(s)](../1964/27-decimal-currency-act-1964.md#DLM351232).*
+</details>
 
-<a id="DLM1857190"></a>
+<a id="LMS182201"></a>
 
-#### Decimal Currency Amendment Act 1965 (1965 No 124) (RS Vol 2, p 294)
+#### 1 Interpretation
 
-*Amendment(s) incorporated in the Act(s).*
+In this schedule,—
 
-<a id="DLM1857191"></a>
+**collective duty** means a duty under [clause 31](#LMS182242) or [32](#LMS182243)
 
-#### Decimal Currency Amendment Act 1967 (1967 No 3) (RS Vol 2, p 301)
+**external member** means a member of the MPC who is not an employee or officer of the Bank
 
-*Amendment(s) incorporated in the Act(s).*
+**individual duty** means a duty under [clauses 33 to 39](#LMS182245)
 
-<a id="DLM1857192"></a>
+**internal member** means a member of the MPC who is an employee or officer of the Bank (other than the Governor or Deputy Governor)
 
-#### Decimal Currency Amendment Act 1973 (1973 No 56) (RS Vol 2, p 302)
+**member** means a member of the MPC.
 
-<a id="DLM1857194"></a>
+<details><summary>Amendment history</summary>
 
-#### International Finance Agreements Amendment Act 1976 (1976 No 25) (RS Vol 16, p 374)
+- Schedule 2 clause 1: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-*Amendment(s) incorporated in the [Act(s)](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438781).*
+</details>
 
-<a id="DLM1857195"></a>
+<a id="LMS182211"></a>
 
-#### Reserve Bank of New Zealand Act 1964 (1964 No 134) (RS Vol 16, p 455)
+## Part 1 Remit
 
-<a id="DLM1857196"></a>
+<details><summary>Amendment history</summary>
 
-#### Reserve Bank of New Zealand Amendment Act 1968 (1968 No 135) (RS Vol 16, p 509)
+- Schedule 2 Part 1: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-<a id="DLM1857197"></a>
+</details>
 
-#### Reserve Bank of New Zealand Amendment Act 1970 (1970 No 2) (RS Vol 16, p 510)
+<a id="LMS182205"></a>
 
-<a id="DLM1857198"></a>
+#### 2 Bank’s advice on remit to be issued under section 10
 
-#### Reserve Bank of New Zealand Amendment Act 1971 (1971 No 125) (RS Vol 16, p 510)
+(1) The Bank must, no later than 3 months before the specified date, give the Minister advice (**remit advice**) about a remit that the Minister is to issue under [section 10](#DLM199894).
 
-<a id="DLM1857199"></a>
+(2) If the Bank fails to give remit advice within the time frame set out in this clause, the Minister may issue the remit without receiving the advice.
 
-#### Reserve Bank of New Zealand Amendment Act 1973 (1973 No 16) (RS Vol 16, p 511)
+(3) The Bank must, as soon as practicable after the remit is issued, publish a copy of the remit advice on an Internet site maintained by, or on behalf of, the Bank.
 
-<a id="DLM1858800"></a>
+(4) In this clause, **specified date** means, in relation to a remit that will be issued to replace another remit (the **existing remit**), the date on which the term of the existing remit will expire.
 
-#### Reserve Bank of New Zealand Amendment Act 1974 (1974 No 118) (RS Vol 16, p 513)
+<details><summary>Amendment history</summary>
 
-<a id="DLM1858801"></a>
+- Schedule 2 clause 2: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-#### Reserve Bank of New Zealand Amendment Act 1975 (1975 No 19) (RS Vol 16, p 514)
+</details>
 
-<a id="DLM1858802"></a>
+<a id="LMS182206"></a>
 
-#### Reserve Bank of New Zealand Amendment Act 1977 (1977 No 68) (RS Vol 16, p 514)
+#### 3 Process for developing advice
 
-<a id="DLM1858803"></a>
+(1) The Governor must, before the remit advice is given, consult the MPC.
 
-#### Reserve Bank of New Zealand Amendment Act 1980 (1980 No 138) (RS Vol 16, p 517)
+(2) The Bank must, before the remit advice is given,—
 
-<a id="DLM1858804"></a>
+- (a) seek the views of members of the public on the matters that the Bank considers would assist it to prepare the advice; and
+- (b) have regard to the comments that are provided by those members of the public within the time and in the manner specified by the Bank; and
+- (c) consult the Minister on the scope of the remit advice.
 
-#### Reserve Bank of New Zealand Amendment Act 1982 (1982 No 168) (RS Vol 16, p 517)
+(3) *See* [section 63G](#LMS182115), which provides for the Bank to seek the views of members of the public on a replacement charter.
 
-<a id="DLM1858805"></a>
+<details><summary>Amendment history</summary>
 
-#### Reserve Bank of New Zealand Amendment Act 1986 (1986 No 131)
+- Schedule 2 clause 3: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-<a id="DLM1858806"></a>
+</details>
 
-### Regulations revoked
+<a id="LMS182207"></a>
 
-<a id="DLM1858807"></a>
+#### 4 Period during which remit is in force
 
-#### Exchange Control Regulations 1985 (SR 1985/4)
+(1) A remit issued under [section 10](#DLM199894) (or [Schedule 1](#DLM202454) or [clause 6](#LMS182209) of this schedule) is in force for 5 years on and from—
 
-<a id="DLM1858808"></a>
+- (a) the date on which it is issued; or
+- (b) a later date specified in the remit.
 
-#### Exchange Control Regulations 1985, Amendment No 7 (SR 1986/294)
+(2) However,—
 
-<a id="DLM1858809"></a>
+- (a) the Minister may, by notice to the Bank, extend the period for which a remit under [section 10](#DLM199894) (or [clause 3](#LMS150843) of Schedule 1) is in force for a period of up to 6 months if the Minister considers that an extension is necessary or desirable:
+- (b) a remit issued under [clause 6](#LMS182209) of this schedule is in force for less than 5 years if the order under that clause—
+  - (i) specifies that the order is in force for a shorter term; or
+  - (ii) is revoked before the expiry of the 5-year period.
 
-#### Exchange Control Regulations 1985, Amendment No 9 (SR 1987/60)
+(3) The Minister’s notice under subclause (2)(a) must be—
 
-<a id="DLM1858810"></a>
+- (a) published in the *Gazette*; and
+- (b) published on an Internet site maintained by, or on behalf of, the Bank.
 
-#### Exchange Control Regulations 1985, Amendment No 15 (SR 1988/84)
+(4) The Bank must, as soon as practicable, update remit advice that it has previously given if—
 
-<a id="DLM1858811"></a>
+- (a) the advice was given before the term of the current remit is extended under subclause (2)(a); and
+- (b) the Minister requests the Bank to update the advice.
 
-#### Reserve Bank of New Zealand Act (Fees) Regulations 1987 (SR 1987/108)
+(5) *See* [sections 12 to 15A](#DLM199896) (which provide for when a remit is in force when an Order in Council is made under section 12).
 
-<a id="DLM1858812"></a>
+<details><summary>Amendment history</summary>
 
-#### Reserve Bank of New Zealand Amendment Act Commencement Order 1988 (SR 1988/77)
+- Schedule 2 clause 4: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 
-<a id="DLM1858813"></a>
+</details>
 
-#### Reserve Bank of New Zealand Order 1988 (SR 1988/192)
+<a id="LMS182208"></a>
 
-<a id="DLM1858814"></a>
+#### 5 Publication and presentation of remit
 
-### Proclamation revoked
+(1) The Minister must, as soon as practicable after a remit is issued under [section 10](#DLM199894) (or [clause 3](#LMS150843) of Schedule 1),—
 
-<a id="DLM1858815"></a>
+- (a) notify the issue of the remit in the *Gazette*; and
+- (b) present a copy of the remit to the House of Representatives.
 
-#### Decimal Currency (End of Transitional Period) Proclamation 1986 (SR 1968/86)
+(2) If a remit is issued under [section 10](#DLM199894)(or [clause 3](#LMS150843) of Schedule 1), the Bank must publish a copy of the remit on an Internet site maintained by, or on behalf of, the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182209"></a>
+
+#### 6 Remit may be replaced or issued
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) replace a remit issued under [section 10](#DLM199894) (or [Schedule 1](#DLM202454) or this clause) before the term of that remit expires; or
+- (b) issue a new remit as referred to in [section 14(2)(b)](#DLM199898).
+
+(2) The Minister must, before making a recommendation,—
+
+- (a) consult the Bank on the proposed remit; and
+- (b) consider the Bank’s comments (if any) on the proposal.
+
+(3) The MPC may ask the Minister to make a recommendation.
+
+(4) A remit may be replaced before the expiry of its term only in accordance with this clause or [section 13](#DLM199897).
+
+(5) [Section 10(2) to (4)](#DLM199894) applies with all necessary modifications.
+
+(6) Despite [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999, a remit may not be amended.
+
+(7) Subclause (6) does not prevent the operational objectives in a remit from being amended or replaced as referred to in [section 19(4)(b)](#DLM200006).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182210"></a>
+
+#### 7 Status of remit
+
+(1) A remit issued under [section 10](#DLM199894) (or [clause 3](#DLM199883) of Schedule 1) is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(2) However, an Order in Council under [section 12](#DLM199896), [clause 4](#LMS150844) of Schedule 1, or [clause 6](#LMS182209) of this schedule is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182265"></a>
+
+## Part 2 MPC and its members
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Appointment of members
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182213"></a>
+
+#### 8 Appointment of internal and external members
+
+The Minister must appoint the internal and external members on the recommendation of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182214"></a>
+
+#### 9 Board must consult Governor
+
+The Board must consult the Governor before making a recommendation under [clause 8](#LMS182213) in respect of an internal member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182215"></a>
+
+#### 10 Validity of appointments and acts done by MPC
+
+(1) The appointment of a person under [clause 8](#LMS182213) is not invalid only because a defect existed in the appointment of the person.
+
+(2) Nothing done by the MPC is invalid because of—
+
+- (a) a vacancy in the membership of the MPC at the time the thing was done; or
+- (b) the subsequent discovery of a defect in the appointment of a person acting as a member; or
+- (c) the subsequent discovery that the person was disqualified from continuing to hold office as a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182216"></a>
+
+#### 11 Qualifications of internal and external members
+
+(1) A natural person who is not disqualified by this clause may be appointed or reappointed, and may continue to hold office, as an internal or external member.
+
+(2) A person is disqualified if the person is—
+
+- (a) a member of Parliament; or
+- (b) a director or an employee of—
+  - (i) a registered bank; or
+  - (ii) a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902); or
+  - (iii) a licensed insurer; or
+- (c) a chief executive of a Government department or an employee of a Government department, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (d) a member of the Board; or
+- (e) subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+- (f) an undischarged bankrupt; or
+- (g) a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
+- (h) a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
+- (i) prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508).
+
+(3) A member must be treated as having resigned office if that person is prohibited from continuing to hold office under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182217"></a>
+
+#### 12 Requirements before appointment
+
+(1) Before a person is appointed under [clause 8](#LMS182213), the person must—
+
+- (a) consent in writing to being a member; and
+- (b) certify that the person is not disqualified from being a member; and
+- (c) disclose to the Minister the nature and extent (including monetary value, if quantifiable) of all interests that the person has at that time, or is likely to have, in matters relating to the MPC.
+
+(2) The Board must notify the Minister of a failure to comply with subclause (1)(c) as soon as practicable after becoming aware of the failure.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182218"></a>
+
+#### 13 Term of appointment
+
+(1) An internal member must be appointed for a term of up to 5 years and may be reappointed for 1 further term as an internal member of up to 5 years.
+
+(2) An external member must be appointed for a term of up to 4 years and may be reappointed for 1 further term as an external member of up to 4 years.
+
+(3) This clause does not prevent a person who has served as a member in a particular capacity from being appointed, or holding office, as a member in a different capacity.
+
+**Example**
+
+**Examples**
+
+A, as an employee of the Bank, has been an internal member of the MPC for 2 terms.
+
+If A becomes the Deputy Governor, A may hold office as a member in that capacity.
+
+If A ceases to be an employee of the Bank, A may be appointed as an external member for 1 or 2 further terms.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182219"></a>
+
+#### 14 Extension of term
+
+(1) The Minister may, by written notice to an internal or external member (with a copy to the Governor and the Board), extend the member’s term of appointment by up to 6 months.
+
+(2) If a member’s term is extended and the member is reappointed for a further term in the same capacity (for example, as an employee of the Bank), the length of the further term must be reduced by the length of the extension.
+
+(3) Subclause (2) does not prevent the further term from being extended under subclause (1).
+
+(4) The Minister must ensure that the following are notified in the *Gazette* as soon as practicable after an extension is made:
+
+- (a) the name of the member; and
+- (b) the period of the extension.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182220"></a>
+
+#### 15 Criteria for appointment of internal or external members
+
+(1) The Minister may only appoint as an internal or external member a person who, in the Minister’s opinion, has the appropriate knowledge, skills, and experience to assist the MPC to perform its functions (for example, in economics, banking, or public policy).
+
+(2) A person must not be appointed on the basis that the person represents a particular industry sector.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 15: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### When members cease to hold office
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182222"></a>
+
+#### 16 Internal or external member ceases to hold office
+
+An internal or external member ceases to hold office if the member—
+
+- (a) dies; or
+- (b) resigns under [clause 18](#LMS182224) (*see also* [clause 11(3)](#LMS182216)); or
+- (c) is removed from office under [clause 19](#LMS182226); or
+- (d) otherwise ceases to hold office under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182223"></a>
+
+#### 17 Internal or external member may continue in office at end of term
+
+(1) An internal or external member continues in office despite the expiry of the member’s term of office until—
+
+- (a) the member is reappointed; or
+- (b) the member’s successor is appointed; or
+- (c) the Minister informs the member by written notice (with a copy to the Governor and the Board) that the member is not to be reappointed and no successor is to be appointed at that time.
+
+(2) The Minister must, before acting under subclause (1)(c), be satisfied that there is a good reason for not appointing a successor at that time.
+
+(3) This clause is subject to [clause 16](#LMS182222).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 17: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182224"></a>
+
+#### 18 Resignation of internal or external member
+
+(1) An internal or external member may resign from office by written notice to the Minister (with a copy to the Governor and the Board) signed by the member.
+
+(2) The resignation is effective on receipt by the Minister of the notice or at any later time specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182226"></a>
+
+#### 19 Removal of internal or external member
+
+(1) The Governor-General may, by Order in Council, on the advice of the Minister, remove an internal or external member from office.
+
+(2) The Minister may only give the advice in relation to a member (**M**) if the Minister is satisfied that—
+
+- (a) the MPC has breached a collective duty (but *see* subclause (3)); or
+- (b) M has breached an individual duty; or
+- (c) M has been absent from 3 or more meetings within a term of appointment without the consent of the chairperson; or
+- (d) M has been guilty of misconduct (including a breach of the code of conduct); or
+- (e) M has obstructed, hindered, or prevented the MPC or the Board from discharging responsibilities under this Act.
+
+(3) Subclause (2)(a) applies to M only if the Minister is satisfied that M has agreed or consented to 1 or more decisions or acts of the MPC that have materially contributed to the breach of the collective duty.
+
+(4) The Minister may tender advice under this clause whether or not the Board has made a recommendation under [section 53(5)](#DLM200051) that the member be removed from office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 19: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182227"></a>
+
+#### 20 Other provisions relating to removal
+
+(1) The Minister may advise the removal of an internal or external member with as little formality and technicality, and as much expedition, as is permitted by—
+
+- (a) the principles of natural justice; and
+- (b) a proper consideration of the matter.
+
+(2) The Minister may have regard to the process undertaken by the Board under [section 53(5)](#DLM200051) in considering what is required for the purposes of subclause (1)(a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 20: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182228"></a>
+
+#### 21 No compensation for loss of office
+
+An internal or external member is not entitled to any compensation or other payment or benefit relating to the member ceasing, for any reason, to hold office as a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 21: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182229"></a>
+
+#### 22 Effect of removal on other positions
+
+An employee or an officer of the Bank who is removed as a member under [clause 19](#LMS182226) is not, because of that removal, removed from their position as an employee or officer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 22: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Treasury observer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182231"></a>
+
+#### 23 Treasury observer
+
+(1) The Secretary to the Treasury must ensure that the Secretary, a Deputy Secretary to the Treasury, or any other Treasury officer or employee is nominated to be a Treasury observer.
+
+(2) The Treasury observer has the same rights to attend and speak at a meeting of the MPC as a member but has no right to vote on any question before the MPC and is not subject to the duties that apply to members.
+
+(3) The nomination must be made by written notice to the Governor (with a copy to the officer or employee if it is a person other than the Secretary to the Treasury).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 23: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182232"></a>
+
+#### 24 Conditions of performing role as Treasury observer
+
+(1) The Treasury observer must perform that role subject to any conditions that are agreed by the Secretary to the Treasury and the Governor.
+
+(2) Those conditions must include matters relating to confidentiality and avoiding conflicts of interest.
+
+(3) Those conditions remain in effect until the Secretary to the Treasury and the Governor agree to amend the conditions (regardless of changes to the person who holds any office or role).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 24: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182233"></a>
+
+#### 25 Replacing Treasury observer
+
+The Secretary to the Treasury may, at any time and entirely at the Secretary’s discretion, replace the Treasury observer by giving written notice to the Governor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 25: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182234"></a>
+
+#### 26 Function of Treasury observer
+
+The function of the Treasury observer is to—
+
+- (a) support decision making by the MPC (for example, by sharing information on fiscal policy); and
+- (b) facilitate the co-ordination of monetary and fiscal policy; and
+- (c) carry out any other function agreed between the Governor and the Secretary to the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 26: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Chairperson and deputy chairperson of MPC
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182236"></a>
+
+#### 27 Chairperson
+
+The Governor is the chairperson of the MPC.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 27: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182237"></a>
+
+#### 28 Duties of chairperson
+
+The chairperson must—
+
+- (a) preside at meetings of the MPC; and
+- (b) perform all other duties imposed on the chairperson by this Act or the charter.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 28: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182238"></a>
+
+#### 29 Deputy Governor may act as chairperson
+
+In the case of the absence or incapacity of the Governor, [section 47](#DLM200042) applies in respect of the duties, responsibilities, functions, and powers of the chairperson of the MPC.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 29: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Accountability for duties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182240"></a>
+
+#### 30 Accountability of members to Minister
+
+(1) Members of the MPC must comply with—
+
+- (a) the MPC’s collective duties; and
+- (b) their individual duties as members.
+
+(2) Members are accountable to the Minister for performing their duties as members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 30: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Collective duties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182242"></a>
+
+#### 31 Formulating monetary policy
+
+(1) The MPC must formulate monetary policy in a manner consistent with—
+
+- (a) the economic objectives set out in [section 8](#DLM199892) (or in an Order in Council in force under [section 12](#DLM199896)); and
+- (b) the remit.
+
+(2) The MPC must perform or exercise its functions, powers, or duties in a manner that is consistent with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 31: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182243"></a>
+
+#### 32 Compliance with charter
+
+The MPC must ensure that it complies with the charter.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 32: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Individual duties of members
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182245"></a>
+
+#### 33 Member must act consistently with remit, charter, code, and Act
+
+A member must act in a manner that is consistent with—
+
+- (a) the remit; and
+- (b) the charter; and
+- (c) the code of conduct; and
+- (d) this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 33: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182246"></a>
+
+#### 34 Member must act with honesty and integrity
+
+A member must, when acting as a member, act with honesty and integrity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 34: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182247"></a>
+
+#### 35 Member must act in good faith
+
+A member, when acting as a member, must act in good faith and without regard to the member’s own interests.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 35: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182248"></a>
+
+#### 36 Member must act with reasonable care, diligence, and skill
+
+A member must, when acting as a member, exercise the care, diligence, and skill that a reasonable member would exercise in the same circumstances, taking into account (without limitation)—
+
+- (a) the nature of the functions of the MPC; and
+- (b) the nature of the action; and
+- (c) the position of the member and the nature of the responsibilities undertaken by the member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 36: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182249"></a>
+
+#### 37 Member must disclose if member is likely to become disqualified
+
+If an internal or external member becomes aware that the member is likely to become disqualified under [clause 11](#LMS182216), the member must disclose that fact to the Board and the Minister as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 37: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182250"></a>
+
+#### 38 Use of information by external member
+
+An external member who has information in the member’s capacity as a member, being information that would not otherwise be available to the member, must not disclose that information to any person, or make use of or act on the information, except—
+
+- (a) for the purposes of the performance or exercise of the functions, powers, or duties of the MPC; or
+- (b) as permitted or required by the charter; or
+- (c) to comply with the provisions of the code of conduct that relate to the disclosure of interests; or
+- (d) as otherwise required by law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 38: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182251"></a>
+
+#### 39 Other individual duties of chairperson
+
+The duties imposed under this schedule on the chairperson are individual duties of the Governor (and of the Deputy Governor if the Deputy is acting under [clause 29](#LMS182238)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 39: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Meeting procedures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182253"></a>
+
+#### 40 Regular meetings
+
+The MPC must hold a meeting at least 4 times a year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 40: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182254"></a>
+
+#### 41 Methods of holding meetings
+
+(1) A meeting of the MPC may be held—
+
+- (a) by a quorum of the members, being assembled together at the time and place appointed for the meeting; or
+- (b) by means of audio, audio and visual, or electronic communication provided that—
+  - (i) all of the members who wish to participate in the meeting have access to the technology needed to participate in the meeting; and
+  - (ii) a quorum of members can simultaneously communicate with each other throughout the meeting.
+
+(2) This clause is subject to [clause 43](#LMS182256).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 41: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182255"></a>
+
+#### 42 Quorum
+
+(1) A quorum for a meeting of the MPC is the number that is a majority of the members.
+
+(2) However, the quorum must include—
+
+- (a) the Governor or the Deputy Governor; and
+- (b) 1 internal member (unless both the Governor and the Deputy Governor are present); and
+- (c) at least 1 external member.
+
+(3) No business may be transacted at a meeting of the MPC if a quorum is not present.
+
+(4) This clause is subject to [clause 43](#LMS182256).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 42: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182256"></a>
+
+#### 43 Emergency procedures
+
+(1) Despite the lack of a quorum, the Governor and other members of the MPC that are available (if any) may make any decision on behalf of the MPC or perform or exercise any other function, power, or duty of the MPC if the Governor is satisfied that—
+
+- (a) exceptional circumstances exist; and
+- (b) an urgent action is necessary to prevent, correct, or mitigate harm to the economy; and
+- (c) despite the use of all reasonable means available, other members of the MPC have not been able to be contacted on the matter or are unable to fully participate in dealing with the matter; and
+- (d) action on the matter is required before a quorum will be able to be obtained.
+
+(2) If a decision is made or other thing is done under this clause,—
+
+- (a) the Governor must make a record of—
+  - (i) the Governor’s reasons for being satisfied of the matters referred to in subclause (1); and
+  - (ii) the decision or thing; and
+- (b) the Governor must, as soon as practicable, provide a copy of that record to—
+  - (i) the Minister; and
+  - (ii) the Board; and
+  - (iii) the members of the MPC that were not available when the decision was made or the other thing was done.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 43: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182257"></a>
+
+#### 44 Voting at meetings
+
+(1) Each member has 1 vote.
+
+(2) In addition to the chairperson’s general vote, the chairperson at a meeting has, in the case of an equality of votes, a casting vote.
+
+(3) A resolution of the MPC is passed if it is agreed to by all members present without dissent or if a majority of the votes cast on it are in favour of it.
+
+(4) A member present at a meeting of the MPC is presumed to have agreed to, and to have voted in favour of, a resolution of the MPC unless the member expressly dissents from or votes against the resolution at the meeting.
+
+(5) Subclause (4) is subject to the charter (which may vary or disapply the matter referred to in that subclause or provide for an alternative matter).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 44: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182258"></a>
+
+#### 45 Unanimous written resolutions
+
+(1) A resolution signed or assented to in writing (whether sent by delivery or electronic communication) by all members who are entitled to vote on the matter is as valid and effectual as if it had been passed at a meeting of the MPC duly called and constituted.
+
+(2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 45: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182259"></a>
+
+#### 46 Meeting record
+
+(1) The Bank must publish a summary record of each meeting of the MPC on an Internet site maintained by, or on behalf of, the Bank.
+
+(2) The summary record must include the information required by the charter.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 46: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Procedure generally
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182261"></a>
+
+#### 47 Procedure generally
+
+The MPC may regulate its own procedure except as provided in this Act and in the charter and code of conduct.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 47: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+### Remuneration of external members
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
+
+<a id="LMS182264"></a>
+
+#### 48 Remuneration of external members
+
+(1) An external member is entitled to be—
+
+- (a) paid remuneration by the Bank for services as an external member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+- (b) reimbursed by the Bank for actual and reasonable travelling and other expenses incurred in carrying out the member’s duties as a member in accordance with the fees framework.
+
+(2) In subclause (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 48: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+
+</details>
 
 <a id="DLM1608204"></a>
 
@@ -8243,7 +9750,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59): [sections 5(1)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65455), [6](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65457), [36](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65535)
+[Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65410) (2018 No 59)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
@@ -8315,10 +9822,6 @@ Treasurer (Statutory References) Act 1997 (1997 No 20): [section 2](https://gith
 
 Financial Reporting Amendment Act 1997 (1997 No 17): [section 6](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
 
-Securities Amendment Act 1996 (1996 No 100): [sections 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md), [16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md)
-
-[Reserve Bank of New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207309) (SR 1995/249)
-
 Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34)
 
 Banking Act Repeal Act 1995 (1995 No 32): [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md)
@@ -8330,8 +9833,6 @@ Income Tax Act 1994 (1994 No 164): section YB 3(1)
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
 [Reserve Bank of New Zealand Amendment Act 1993](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327468) (1993 No 118)
-
-Companies Amendment Act 1993 (1993 No 108): section 63
 
 Reserve Bank of New Zealand Amendment Act 1992 (1992 No 32)
 
