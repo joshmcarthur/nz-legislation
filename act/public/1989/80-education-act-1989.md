@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 29 September 1989
 
@@ -19998,7 +19998,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **CPI** means the consumers price index-all groups published by Statistics New Zealand
 
-**standard tax** means the amount of tax reckoned on a weekly basis that would be withholdable in accordance with tax code “M” stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994.
+**standard tax** means the amount of tax reckoned on a weekly basis that would be withholdable in accordance with tax code “M” stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
 
 (4) The power to make regulations under subsection (1) includes (and is deemed always to have included) power to make regulations—
 
@@ -20031,6 +20031,7 @@ Subsection (3BA) is repealed on 30 April 2016, and this subsection is repealed i
 - Section 303(3D): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3E): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3F): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3F) **standard tax**: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 303(4): inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 303(4)(b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -29288,6 +29289,8 @@ Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-
 Education (Extension of Application Period) Order 2018 (LI 2018/128): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/128-education-extension-of-application-period-order-2018.md)
 
 [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) (2018 No 6)
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
