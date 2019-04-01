@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2018
+**Version as at:** 1 April 2019
 
 Patsy Reddy, Governor-General
 
@@ -255,7 +255,7 @@ A young person meets the criteria for the payment of a budgeting incentive payme
 - (c) the young person has completed a budgeting programme approved by MSD for the purposes of [section 162(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783420) of the Act; and
 - (d) the service provider has confirmed to MSD, or, as the case requires, MSD is satisfied, that the young person has complied with paragraph (b).
 
-SR 2012/207 [r 5](#LMS96239)
+SR 2012/207 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
 
 <a id="LMS96253"></a>
 
@@ -340,7 +340,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 - (f) for a single non-beneficiary with 1 or more dependent children,—
   - (i) the appropriate maximum weekly rate of jobseeker support; plus
   - (ii) the annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 years under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
-- (g) for any other single non-beneficiary, the weekly rate of jobseeker support at the rate in clause 1(d) of Part 1 of Schedule 4 of the Act before any abatement or deduction:
+- (g) for any other single non-beneficiary, the weekly rate of jobseeker support at the rate in [clause 1(d) of Part 1 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of the Act before any abatement or deduction:
 
 **Non-beneficiaries who are in relationship**
 
@@ -364,8 +364,8 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 (3) The income level mentioned in subclause (2) is the amount of income that would prevent payment of jobseeker support,—
 
-- (a) for a single applicant without dependent children, at the maximum rate in clause 1(d) of Part 1 of Schedule 4 of the Act; or
-- (b) for a sole parent, at the appropriate maximum rate in clause 1(e) or (f) of Part 1 of Schedule 4 of the Act as if Income Test 3 applied to that rate instead of Income Test 1; or
+- (a) for a single applicant without dependent children, at the maximum rate in [clause 1(d) of Part 1 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of the Act; or
+- (b) for a sole parent, at the appropriate maximum rate in [clause 1(e) or (f) of Part 1 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of the Act as if Income Test 3 applied to that rate instead of Income Test 1; or
 - (c) for any other applicant, at the appropriate maximum rate in [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act.
 
 1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -945,9 +945,15 @@ A payment made under [section 90](../../../act/public/2018/32-social-security-ac
 
 #### 55 Funeral grants: amounts
 
-A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,058.52, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
+A funeral grant under [section 90](../../../act/public/2018/32-social-security-act-2018.md#DLM6783287) of the Act is of an amount, not exceeding $2,093.31, that MSD determines is appropriate to meet the deceased person’s reasonable funeral expenses.
 
 1964 No 136 [ss 61DB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61DD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55: amended, on 1 April 2019, by [regulation 4](../2019/28-social-security-amendment-regulations-2019.md#LMS157380) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+
+</details>
 
 <a id="LMS96442"></a>
 
@@ -1437,26 +1443,26 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (3) The kinds of expenses and limits referred to in subclause (2) are as follows:
 
-- (a) the person’s accommodation costs (as defined in subclause (5)) less $26.05:
+- (a) the person’s accommodation costs (as defined in subclause (5)) less $26.49:
 - (b) agreed period payments (as defined in subclause (6)), not exceeding the maximum weekly amount in column 3 of the following table, and made in connection with the acquisition of any of the items in column 1 of that table (within the maximum number of those items in column 2 of that table):
 
   **Payments for essential household items**
 
   | **Column 1**<br>**Essential household item** | **Column 2**<br>**Maximum number of items** | **Column 3**<br>**Maximum weekly amount ($)** |
   | --- | --- | --- |
-  | Beds (including mattresses) |  | 30.67 |
-  | Combined refrigerator-freezer | 1 | 24.27 |
+  | Beds (including mattresses) |  | 31.19 |
+  | Combined refrigerator-freezer | 1 | 24.68 |
   | *or* | *or* | *or* |
-  | Separate refrigerator and separate freezer | 1 of each if separate items | 24.27 in total if separate items |
-  | Dining suite | 1 | 30.67 |
-  | Lounge suite | 1 | 30.67 |
-  | Portable heaters |  | 16.60 |
-  | Washing machine | 1 | 24.27 |
-  | Stove | 1 | 24.27 |
-  | Television set | 1 | 22.99 |
+  | Separate refrigerator and separate freezer | 1 of each if separate items | 24.68 in total if separate items |
+  | Dining suite | 1 | 31.19 |
+  | Lounge suite | 1 | 31.19 |
+  | Portable heaters |  | 16.88 |
+  | Washing machine | 1 | 24.68 |
+  | Stove | 1 | 24.68 |
+  | Television set | 1 | 23.38 |
 
 - (c) revolving credit payments (as defined in subclause (7)) for any of the items in column 1 of the table in paragraph (b) (being items acquired in accordance with subclause (4) and within the maximum numbers in column 2 of that table) and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and the maximum weekly payment in column 3 of that table:
-- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $24.27 per week:
+- (d) costs for laundry or laundrette services, being costs incurred instead of regular payments for a washing machine or within a period during which the applicant could reasonably arrange to have repaired a washing machine available to the applicant, and not exceeding $24.68 per week:
 - (e) disability costs (as defined in [regulation 57](#LMS96392)),—
   - (i) including any disability costs that are payments to which subclause (9) or (10) applies; but
   - (ii) excluding in all cases any costs of residential care services in respect of which temporary additional support must not be granted under [section 96(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783290) of the Act:
@@ -1464,14 +1470,14 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
   - (i) claimed by the person; and
   - (ii) treated by MSD as an additional expense under [section 69C(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
 - (g) running costs, at a per kilometre rate set by MSD, for a motor vehicle where no suitable public transport is available for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment and where the vehicle is essential for that purpose:
-- (h) agreed period payments (as defined in subclause (6)) not exceeding $65.60 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
+- (h) agreed period payments (as defined in subclause (6)) not exceeding $66.71 a week made in connection with the acquisition of a motor vehicle or other vehicle (for example, a bicycle)—
   - (i) for the applicant and the applicant’s spouse or partner (if any) (whether or not either or both of them are beneficiaries), where no suitable public transport is available for the relevant purpose and the vehicle is essential—
     - (A) for the purpose of transporting the applicant and the applicant’s spouse or partner to and from their places of employment; or
     - (B) for the purpose of transporting the applicant or a member of the applicant’s family who is chronically ill or has a disability; or
   - (ii) for an applicant who is a beneficiary where—
     - (A) there is no public transport reasonably available to the applicant; and
     - (B) the contract or arrangement to acquire the vehicle was entered into before the applicant became a beneficiary:
-- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $65.60 per week:
+- (i) revolving credit payments (as defined in subclause (7)) for a motor vehicle or other vehicle (for example, a bicycle) acquired in accordance with subclause (4) and where paragraph (h)(i) or (ii)(A) applies to the applicant and vehicle, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $66.71 per week:
 - (j) the costs of public transport of the applicant and the applicant’s spouse or partner to and from their places of employment:
 - (k) the net costs of essential childcare (that is, the gross costs of essential childcare, as defined in subclause (12), minus any childcare assistance payable under [section 77](../../../act/public/2018/32-social-security-act-2018.md#DLM6783265) of the Act or by way of special assistance under [section 101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of the Act):
 - (l) essential expenses in respect of a child in the care of the applicant or the applicant’s spouse or partner for whom an orphan’s benefit or an unsupported child’s benefit is paid that are not able to be met from the total of that benefit and any disability allowance payable in respect of the child:
@@ -1514,9 +1520,9 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 
 (8) The **maximum monthly payment**, in relation to an item to which subclause (3)(c) or (i) or (10) applies, means 5% of the cash price of the item.
 
-(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $24.27 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
+(9) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are agreed period payments (as defined in subclause (6)) not exceeding $24.68 per week made in connection with the acquisition of 1 clothes dryer for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability.
 
-(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $24.27 per week.
+(10) The payments (referred to in subclause (3)(e)(i)) to which this subclause applies are revolving credit payments (as defined in subclause (7)) for 1 clothes dryer, acquired in accordance with subclause (4), for a person for whom the costs of acquiring a clothes dryer are additional costs arising from the person’s disability, and not exceeding (in terms of the rate of the payments, and either on a monthly or a weekly basis) the lesser of the maximum monthly payment (as defined in subclause (8)) and $24.68 per week.
 
 (11) In subclause (3)(f) and (m), **telephone rental costs**—
 
@@ -1529,6 +1535,18 @@ SR 2005/334 Schedule 1, [cls 5AA](https://github.com/joshmcarthur/nz-legislation
 - (b) that is required because the applicant is, or the applicant’s spouse or partner is, or both of them are, seriously disabled or seriously ill.
 
 SR 2005/334 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(3)(a): amended, on 1 April 2019, by [regulation 5(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(3)(b) table: replaced, on 1 April 2019, by [regulation 5(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(3)(d): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(3)(h): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(3)(i): amended, on 1 April 2019, by [regulation 5(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(9): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Regulation 71(10): amended, on 1 April 2019, by [regulation 5(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157382) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+
+</details>
 
 <a id="LMS96507"></a>
 
@@ -4810,7 +4828,7 @@ SR 2007/86 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) is subject to [section 254](../../../act/public/2018/32-social-security-act-2018.md#DLM6783663) of the Act (how notice of sanction may be given); and
 - (b) operates under [sections 392(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783932), [400(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783955), and [412(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783976) of the Act.
 
-1964 No 136 [s 86J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 2011 No 62 [s 211](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180429); 2015 No 35 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md)
+1964 No 136 [s 86J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 2011 No 62 [s 211](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180429); 2015 No 35 [s 4](../../../act/public/2015/35-summary-proceedings-amendment-act-2015.md#DLM6404902)
 
 <a id="LMS96854"></a>
 
@@ -5918,23 +5936,40 @@ SR 2004/268 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 | --- | --- | --- | --- |
 | **Item** | **Caregiver** |  | **Rate** |
 | 1 | For a principal caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $800 a week | $5.13 per hour |
-|  | (b) | $800 or more but less than $1,200 a week | $4.09 per hour |
-|  | (c) | $1,200 or more but less than $1,300 a week | $2.86 per hour |
-|  | (d) | $1,300 or more but less than $1,400 a week | $1.59 per hour |
+|  | (a) | less than $800 a week | $5.22 per hour |
+|  | (b) | $800 or more but less than $1,200 a week | $4.16 per hour |
+|  | (c) | $1,200 or more but less than $1,300 a week | $2.91 per hour |
+|  | (d) | $1,300 or more but less than $1,400 a week | $1.62 per hour |
 |  | (e) | $1,400 or more a week | Nil |
 | 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $920 a week | $5.13 per hour |
-|  | (b) | $920 or more but less than $1,380 a week | $4.09 per hour |
-|  | (c) | $1,380 or more but less than $1,490 a week | $2.86 per hour |
-|  | (d) | $1,490 or more but less than $1,600 a week | $1.59 per hour |
+|  | (a) | less than $920 a week | $5.22 per hour |
+|  | (b) | $920 or more but less than $1,380 a week | $4.16 per hour |
+|  | (c) | $1,380 or more but less than $1,490 a week | $2.91 per hour |
+|  | (d) | $1,490 or more but less than $1,600 a week | $1.62 per hour |
 |  | (e) | $1,600 or more a week | Nil |
 | 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,030 a week | $5.13 per hour |
-|  | (b) | $1,030 or more but less than $1,540 a week | $4.09 per hour |
-|  | (c) | $1,540 or more but less than $1,670 a week | $2.86 per hour |
-|  | (d) | $1,670 or more but less than $1,800 a week | $1.59 per hour |
+|  | (a) | less than $1,030 a week | $5.22 per hour |
+|  | (b) | $1,030 or more but less than $1,540 a week | $4.16 per hour |
+|  | (c) | $1,540 or more but less than $1,670 a week | $2.91 per hour |
+|  | (d) | $1,670 or more but less than $1,800 a week | $1.62 per hour |
 |  | (e) | $1,800 or more a week | Nil |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 1(a): amended, on 1 April 2019, by [regulation 6(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 1(b): amended, on 1 April 2019, by [regulation 6(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 1(c): amended, on 1 April 2019, by [regulation 6(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 1(d): amended, on 1 April 2019, by [regulation 6(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 2(a): amended, on 1 April 2019, by [regulation 6(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 2(b): amended, on 1 April 2019, by [regulation 6(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 2(c): amended, on 1 April 2019, by [regulation 6(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 2(d): amended, on 1 April 2019, by [regulation 6(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 3(a): amended, on 1 April 2019, by [regulation 6(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 3(b): amended, on 1 April 2019, by [regulation 6(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 3(c): amended, on 1 April 2019, by [regulation 6(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 2 item 3(d): amended, on 1 April 2019, by [regulation 6(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157383) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+
+</details>
 
 <a id="LMS96982"></a>
 
@@ -6057,7 +6092,8 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 
 | **Item** | **What is exempted** | **Exemption** | **Limit (if any)** |
 | --- | --- | --- | --- |
-| 1 | An accommodation supplement arrears lump sum payment to which clause 6 applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 1 | An accommodation supplement arrears lump sum payment to which [clause 6](#LMS97018) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 1A | An accommodation supplement arrears lump sum payment to which [clause 6A](#LMS181553) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 2 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | Canterbury earthquake payment to which [clause 8(1), (3), or (5)](#LMS97030) applies | Not cash assets for the person to whom the payment was made | Only until specified time (as defined in [clause 9](#LMS97032)) |
 | 4 | Employment and Work Readiness Assistance Programme lump sum payment to which clause 10 applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -6077,6 +6113,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 1 item 1A: inserted, on 1 April 2019, by [regulation 7(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 1 item 17: inserted, on 30 November 2018, by [regulation 4(1)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 
 </details>
@@ -6094,6 +6131,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | **Item** | **What is exempted** | **Exemption** | **Limit (if any)** |
 | --- | --- | --- | --- |
 | 1 | An accommodation supplement arrears lump sum payment to which [clause 6](#LMS97018) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 1A | An accommodation supplement arrears lump sum payment to which [clause 6A](#LMS181553) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 2 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | Viet Nam veterans *ex gratia* payments to which [clause 31(a)](#LMS97133) applies | Not cash assets for the person to whom the payment was made |  |
 | 4 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which [clause 23(a)](#LMS97081) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -6114,6 +6152,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 2 item 1A: inserted, on 1 April 2019, by [regulation 7(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 2 item 18: inserted, on 30 November 2018, by [regulation 4(2)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 
 </details>
@@ -6130,7 +6169,8 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 
 | **Item** | **What is exempted** | **Exemption** | **Limit (if any)** |
 | --- | --- | --- | --- |
-| 1 | An accommodation supplement arrears lump sum payment to which clause 6 applies made to a person, and any income derived by the person from that payment | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 1 | An accommodation supplement arrears lump sum payment to which [clause 6](#LMS97018) applies made to a person, and any income derived by the person from that payment | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 1A | An accommodation supplement arrears lump sum payment to which [clause 6A](#LMS181553) applies, and any income derived by the person from that payment | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 2 | Canterbury earthquake payment to which [clause 8(1)](#LMS97030) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 4 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -6138,6 +6178,7 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 3 item 1A: inserted, on 1 April 2019, by [regulation 7(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 3 item 5: inserted, on 30 November 2018, by [regulation 4(3)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 
 </details>
@@ -6154,7 +6195,8 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 
 | **Item** | **What is exempted** | **Exemption** | **Limit (if any)** |
 | --- | --- | --- | --- |
-| 1 | An accommodation supplement arrears lump sum payment to which clause 6 applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 1 | An accommodation supplement arrears lump sum payment to which [clause 6](#LMS97018) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 1A | An accommodation supplement arrears lump sum payment to which [clause 6A](#LMS181553) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 2 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | Canterbury earthquake payment or amount to which [clause 8(1), (2), (3), (4), or (6)](#LMS97030) applies | Not income for the person to whom the payment was made or by whom the amount was acquired |  |
 | 4 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 12](#LMS97038) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -6180,6 +6222,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 clause 4 item 1A: inserted, on 1 April 2019, by [regulation 7(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 4 item 23: inserted, on 30 November 2018, by [regulation 4(4)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 
 </details>
@@ -6219,7 +6262,7 @@ SR 2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="LMS97018"></a>
 
-#### 6 Payments
+#### 6 Payments for specified processing error
 
 (1) This clause applies to a lump sum payment of arrears of accommodation supplement made to a person, on or after 1 November 2016, as a result of the department (as defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) correcting a specified processing error.
 
@@ -6228,6 +6271,30 @@ SR 2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) into a computer system operated by or on behalf of the department (as so defined); and
 - (b) as a result of a system error; and
 - (c) at any time in the years 1993 to 2014 (inclusive).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 6 heading: replaced, on 1 April 2019, by [regulation 7(5)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+
+</details>
+
+<a id="LMS181553"></a>
+
+#### 6A Payments for specified area boundary error
+
+(1) This clause applies to a lump sum payment of arrears of accommodation supplement made to a person, on or after 1 April 2019, as a result of the responsible department (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act) correcting a specified area boundary error.
+
+(2) For the purposes of this clause, **specified area boundary error**, in relation to a person, means incorrect data relating to the person’s accommodation costs (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) being entered—
+
+- (a) into a computer system operated by or on behalf of the responsible department; and
+- (b) as a result of a failure to update the applicable parts of New Zealand in accordance with the definitions of Area 1, Area 2, Area 3, or Area 4 contained in [Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
+- (c) at any time in the period of 1 April 2005 to the close of 31 March 2018 (inclusive).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 6A: inserted, on 1 April 2019, by [regulation 7(6)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+
+</details>
 
 <a id="LMS97033"></a>
 
@@ -6460,7 +6527,14 @@ In this Part, unless the context otherwise requires,—
   - (vi) payments received on or after 1 April 2015 but before the close of 31 March 2017, $3.42 per hour:
   - (vii) payments received on or after 1 April 2017 but before the close of 31 March 2018, $3.46 per hour:
   - (viii) payments received on or after 1 April 2018 but before the close of 31 March 2019, $3.51 per hour; and
+  - (ix) payments received on or after 1 April 2019 but before the close of 31 March 2020, $3.57 per hour; and
 - (b) the educator’s actual expenses per hour of providing a home-based education and care service to that child in accordance with the [Education (Early Childhood Services) Regulations 2008](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500), verified by receipts and supporting documents that are needed to calculate those expenses and that are provided by the educator in a form acceptable to MSD.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 18(2)(a)(ix): inserted, on 1 April 2019, by [regulation 7(7)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+
+</details>
 
 <a id="LMS97068"></a>
 
@@ -6936,5 +7010,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security Amendment Regulations 2019](../2019/28-social-security-amendment-regulations-2019.md#LMS157373) (LI 2019/28)
 
 [Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130082) (LI 2018/236)
