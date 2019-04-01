@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 10 August 1993
 
@@ -919,7 +919,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
 
 (1) The only provisions of this Part that apply to an act or omission of a person or body described in subsection (2) are—
 
-- (a) [sections 21 to 35](#DLM304475) (which relate to discrimination in employment matters), [61 to 64](#DLM304643) (which relate to racial disharmony, and social and racial harassment) and [66](#DLM304658) (which relates to victimisation); and
+- (a) [sections 21 to 35](#DLM304475) (which relate to discrimination in employment matters), [61 to 64](#DLM304643) (which relate to racial disharmony, sexual harassment, adverse treatment in employment of people affected by domestic violence, and racial harassment) and [66](#DLM304658) (which relates to victimisation); and
 - (b) [sections 65](#DLM304657) and [67 to 74](#DLM304660), but only to the extent that those sections relate to conduct that is unlawful under any of the provisions referred to in paragraph (a).
 
 (2) The persons and bodies referred to in subsection (1) are the ones referred to in [section 3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the New Zealand Bill of Rights Act 1990, namely—
@@ -930,6 +930,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
 <details><summary>Amendment history</summary>
 
 - Section 21A: inserted, on 1 January 2002, by [section 7](../2001/96-human-rights-amendment-act-2001.md#DLM121889) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 21A(1)(a): amended, on 1 April 2019, by [section 38](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50998) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -1765,6 +1766,43 @@ being matter or words likely to excite hostility against or bring into contempt 
 <details><summary>Amendment history</summary>
 
 - Section 62(3)(k): inserted, on 3 July 2015, by [section 37](../2015/63-harmful-digital-communications-act-2015.md#DLM5711881) of the Harmful Digital Communications Act 2015 (2015 No 63).
+
+</details>
+
+<a id="LMS185811"></a>
+
+#### 62A Adverse treatment in employment of people affected by domestic violence
+
+(1) It is unlawful for a person (in the course of that person’s involvement in any of the areas to which this subsection is applied by subsection (2)) to treat adversely any other person, or to make an implied or overt threat to treat adversely any other person, on the ground that the other person is, or is suspected or assumed or believed to be, a person affected by domestic violence.
+
+(2) The areas to which subsection (1) applies are—
+
+- (a) the making of an application for employment:
+- (b) employment, which term includes unpaid work.
+
+(3) In this section, an employer **treats adversely** an employee if the employer—
+
+- (a) dismisses that employee, in circumstances in which other employees employed by that employer on work of that description are not or would not be dismissed or subjected to such detriment; or
+- (b) refuses or omits to offer or afford to that employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available for other employees of the same or substantially the same qualifications, experience, or skills employed in the same or substantially similar circumstances; or
+- (c) subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be subjected to such detriment; or
+- (d) retires that employee, or requires or causes that employee to retire or resign.
+
+(4) For the purposes of this section,—
+
+**child** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**domestic violence** has the meaning given to it in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**person affected by domestic violence** means a person who is 1 or both of the following:
+
+- (a) a person against whom any other person is inflicting, or has inflicted, domestic violence:
+- (b) a person with whom there ordinarily or periodically resides a child against whom any other person is inflicting, or has inflicted, domestic violence.
+
+(5) Subsection (1) applies regardless of how long ago the domestic violence occurred or is suspected or assumed or believed to have occurred, and even if the domestic violence occurred or is suspected or assumed or believed to have occurred before the person became an employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 1 April 2019, by [section 39](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS51008) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -4867,6 +4905,48 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 
 (5) A reference in any instrument, document, or notice to the Equal Employment Opportunities Commissioner or the Race Relations Commissioner must be read as a reference, respectively, to the person leading the work of the Commission in the priority area of equal employment opportunities (including pay equity) or the person leading the work of the Commission in the priority area of race relations, as the case may be.
 
+<a id="LMS185831"></a>
+
+## Part 1A Provisions relating to Part 3 of Domestic Violence—Victims' Protection Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1A: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS185828"></a>
+
+#### 1A Interpretation
+
+In this Part, **2018 Part** means [Part 3](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054379) of the Domestic Violence—Victims' Protection Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1A: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+### Provisions relating to adverse treatment in employment of people affected by domestic violence
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS185830"></a>
+
+#### 1B Application to pre-commencement domestic violence
+
+[Section 62A](#LMS185811) applies even if all or any of the domestic violence occurred before the commencement of the 2018 Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1B: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
 <a id="LMS136583"></a>
 
 ## Part 2 Provision relating to Tribunals Powers and Procedures Legislation Act 2018
@@ -5392,6 +5472,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 7](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374284)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
+Domestic Violence—Victims' Protection Act 2018 (2018 No 21): [Part 3](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054379)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
