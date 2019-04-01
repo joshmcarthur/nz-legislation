@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 April 2019
 
 **Assent:** 7 September 2010
 
@@ -47,8 +47,8 @@ This Act is the Insurance (Prudential Supervision) Act 2010.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(3): section 244 brought into force, on 30 September 2010, by the [Insurance (Prudential Supervision) Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/324-insurance-prudential-supervision-act-commencement-order-2010.md#DLM3227000) (SR 2010/324).
-- Section 2(3): sections 17–35, 37–54, 59, 73(2), (3), 74, 119, Part 3, Part 4, 201–217, 221–229, 241(2), 243, 245–248, Schedule 2, and Parts 2 and 3 of Schedule 3 brought into force, on 1 February 2011, by the [Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010](../../../secondary-legislation/pco-drafted/2010/446-insurance-prudential-supervision-act-commencement-order-no-2-2010.md#DLM3380900) (SR 2010/446).
+- Section 2(3): section 244 brought into force, on 30 September 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/324-insurance-prudential-supervision-act-commencement-order-2010.md#DLM3227005) of the Insurance (Prudential Supervision) Act Commencement Order 2010 (SR 2010/324).
+- Section 2(3): sections 17–35, 37–54, 59, 73(2), (3), 74, 119, Part 3, Part 4, 201–217, 221–229, 241(2), 243, 245–248, Schedule 2, and Parts 2 and 3 of Schedule 3 brought into force, on 1 February 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2010/446-insurance-prudential-supervision-act-commencement-order-no-2-2010.md#DLM3380905) of the Insurance (Prudential Supervision) Act Commencement Order (No 2) 2010 (SR 2010/446).
 
 </details>
 
@@ -493,9 +493,15 @@ In achieving the purposes of this Act, the Bank must take into account the follo
 
 <a id="DLM2478269"></a>
 
-#### 11 Application of Act to friendly societies and credit unions
+#### 11 Application of Act to friendly societies
 
-This Act applies to a friendly society or a credit union (as those terms are defined in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982) as if the friendly society or credit union were a body corporate.
+This Act applies to a friendly society (as that term is defined in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982) as if the friendly society were a body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 April 2019, by [section 56(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223527) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 ### Bank's functions
 
@@ -5501,6 +5507,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 56](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223527)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
