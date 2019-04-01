@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 April 2019
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -12358,10 +12358,11 @@ Neither an employer of any person referred to in [section LC 3](../2007/97-incom
 
 #### 9
 
-Despite [clause 1](#DLM105480), [sections LA 3](../2007/97-income-tax-act-2007.md#DLM1517897), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 11](../2007/97-income-tax-act-2007.md#DLM1519963), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994, and [section 33A](../1994/166-tax-administration-act-1994.md#DLM351039) of the Tax Administration Act 1994 do not apply to any such amount required to be deducted.
+Despite [clause 1](#DLM105480), [sections LA 3](../2007/97-income-tax-act-2007.md#DLM1517897), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 11](../2007/97-income-tax-act-2007.md#DLM1519963), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and subpart 3D and schedule 5 of the Tax Administration Act 1994, and [section 33A](../1994/166-tax-administration-act-1994.md#DLM351039) of the Tax Administration Act 1994 do not apply to any such amount required to be deducted.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 9: amended, on 1 April 2019, by [section 411](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175877) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 4 clause 9: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -12430,15 +12431,20 @@ Nothing in [clause 14](#DLM106115) limits the application of the remission, reli
 
 #### 16
 
-Except as provided in [clause 19](#DLM106125), every person who has earnings as an employee in a tax year and is subject to the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) as it relates to income statements or the requirements to furnish a return of income must—
+Except as provided in [clause 19](#DLM106125), every person who has earnings as an employee in a tax year and is subject to the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) as it relates to information provided or required to be provided on the person’s assessable income under Part 3, subpart 3B of that Act or the requirements to furnish a return of income must—
 
-- (a) deliver to the Commissioner a statement of the person's earnings as an employee for the tax year, within the applicable time within which the return, income statement, or other relevant information is required under the Tax Administration Act 1994 to be furnished to the Commissioner; and
+- (a) confirm that their pre-populated account for the tax year is correct and complete; and
+- (ab) to the extent to which the amount not included in their pre-populated account for the tax year, provide information to the Commissioner on the amount of their earnings as an employee within the time required under section 22H of that Act; and
+- (ac) for a person to whom paragraph (a) or (ab) does not apply, provide a return of income within the applicable time under that Act; and
 - (b) pay to the Commissioner, on or before the due date, an earner levy, at the rate prescribed, on any earnings that do not exceed the specified maximum.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 16: amended, on 1 April 2019, by [section 365(1)(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) (and see [section 365(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 4 clause 16: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Schedule 4 clause 16(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Schedule 4 clause 16(a): replaced, on 1 April 2019, by [section 365(1)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) (and see [section 365(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 4 clause 16(ab): inserted, on 1 April 2019, by [section 365(1)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) (and see [section 365(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 4 clause 16(ac): inserted, on 1 April 2019, by [section 365(1)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) (and see [section 365(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 4 clause 16(b): substituted, on 3 March 2010, by [section 47(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
@@ -12473,13 +12479,14 @@ If the sum of the levy deductions from a person's earnings as an employee on acc
 
 #### 19
 
-If a person with earnings as an employee is not required to furnish a return of income or an income statement under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), and does not in fact do so,—
+If a person with earnings as an employee is a qualifying individual to whom Part 3, subpart 3B of the Tax Administration Act 1994 applies for the corresponding income year,—
 
 - (a) the amount of the earner levy payable under [clause 16](#DLM106117) is to be treated as equal to the total of the deductions required to be made (if any) from those earnings by the person's employer or by a PAYE intermediary under [section 221](#DLM102837); and
 - (b) the person need not deliver a statement of earnings as an employee under clause 16.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 19: amended, on 1 April 2019, by [section 365(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) (and see [section 365(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 4 clause 19(a): amended, on 3 March 2010, by [section 47(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417566) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 4 clause 19(a): amended, on 26 March 2003 (applying to obligations under the principal Act that arise on and after 1 April 2004), by [section 169(10)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187135) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
@@ -13664,13 +13671,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 365](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703)
+
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374137)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
-Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 408–410](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396)
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 408–411](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
