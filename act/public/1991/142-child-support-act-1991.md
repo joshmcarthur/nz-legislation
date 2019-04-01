@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 1 April 2019
 
 **Assent:** 18 December 1991
 
@@ -1281,10 +1281,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 (5) *\[Repealed\]*
 
-(6) If a person's taxable income for a tax year has not been assessed, the Commissioner must determine the person's taxable income,—
-
-- (a) if an income statement has been issued, on that basis; and
-- (b) in any other case, on the basis of the income and any other particulars known to the Commissioner.
+(6) If a person’s taxable income for a tax year has not been assessed, the Commissioner must determine the person’s taxable income on the basis of the income and any other particulars known to the Commissioner.
 
 (7) This section is subject to—
 
@@ -1299,6 +1296,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 - Section 35(3): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 35(4): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 35(5): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35(6): replaced, on 1 April 2019, by [section 323](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55671) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 35(7): replaced, on 25 February 2016, by [section 14(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -2594,7 +2592,7 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
 (1) The Commissioner may, for the purposes of assessing the amount of child support payable under a formula assessment, by written notice given to a person who is a parent of a qualifying child, require that person—
 
 - (a) to notify the Commissioner, in writing, of information relating to that person's living circumstances; and
-- (b) where that person is a taxpayer who meets the requirements of [section 33AA(1)](../1994/166-tax-administration-act-1994.md#DLM6803656) of the Tax Administration Act 1994 in respect of the last relevant tax year, to either—
+- (b) where that person is a taxpayer who derives no income other than reportable income described in section 22D(3) of the Tax Administration Act 1994 in respect of the last relevant tax year, to either—
   - (i) supply a return of income for the last relevant tax year; or
   - (ii) supply an estimate of the income derived in the last relevant tax year; or
   - (iii) supply an estimate of the income expected to be derived in the child support year.
@@ -2607,6 +2605,7 @@ Child Support (Assessment) Act 1989 s 71 (Aust)
 
 - Section 81 heading: amended, on 1 April 2015, by [section 211](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736333) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 81(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 81(1)(b): amended, on 1 April 2019, by [section 324](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55672) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 81(1)(b): amended, on 1 April 2016, by [section 239](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505242) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 81(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 81(1)(b): amended (with effect on 1 April 1995, applying with respect to tax on income derived in 1995–96 and subsequent income years), on 10 May 1996, by section 55(1) of the Income Tax Act 1994 Amendment Act 1996 (1996 No 17).
@@ -7365,12 +7364,19 @@ Any person making a deduction or payment pursuant to a deduction notice shall be
 
 #### 163 Payment of deductions to Commissioner
 
-(1) A payer who has, in any month, made any deduction under this Part from any money payable to a liable person shall, not later than the 20th day of the following month,—
+(1) A payer who has made a deduction under this Part from money payable to a liable person must—
 
-- (a) pay to the Commissioner every sum so deducted to the credit of the liable person; and
-- (b) supply to the Commissioner, in the approved form, the particulars required by the form.
+- (a) pay to the Commissioner the sum deducted to the credit of the liable person by the date required by [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007; and
+- (b) provide the Commissioner with the employment income information referred to in [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of that Act and sections 23E to 23H and 23J of the Tax Administration Act 1994 by the date set out in that section.
 
 (2) The Commissioner may, by notice in writing to the payer, vary, in such instances and to such extent as the Commissioner thinks fit, the requirements of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 163(1): replaced, on 1 April 2019, by [section 406](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12394) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 163(1)(b): amended, on 1 April 2019, by [section 325](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55673) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM256576"></a>
 
@@ -10675,13 +10681,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55674)
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 323–326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55671)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 5](../2018/27-statutes-amendment-act-2018.md#DLM7227065)
 
-Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874), [405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875)
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404–406](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
