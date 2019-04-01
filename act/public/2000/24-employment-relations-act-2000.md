@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2018-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 19 August 2000
 
@@ -2489,7 +2489,7 @@ An employee is entitled to refuse to perform work in addition to any guaranteed 
 
 The object of this Part is to—
 
-- (a) provide employees with a statutory right to request a variation of their working arrangements; and
+- (a) provide employees with a statutory right to make, or to have made on their behalf, a request for a variation of their working arrangements (other than a variation covered by [Part 6AB](#LMS186667) (flexible working short-term for people affected by domestic violence)); and
 - (b) require an employer to deal with a request as soon as possible but not later than 1 month after receiving it; and
 - (c) provide that an employer may refuse a request only if it cannot be accommodated on certain grounds; and
 - (d) if an employer does not deal with a request in accordance with the process specified in this Part, provide for reference of the matter to a Labour Inspector, then to mediation, and then to the Authority.
@@ -2497,7 +2497,7 @@ The object of this Part is to—
 <details><summary>Amendment history</summary>
 
 - Section 69AA: inserted, on 1 July 2008, by [section 5](../2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md#DLM1034663) of the Employment Relations (Flexible Working Arrangements) Amendment Act 2007 (2007 No 105).
-- Section 69AA(a): replaced, on 6 March 2015, by [section 22(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160239) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69AA(a): replaced, on 1 April 2019, by [section 4](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50902) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 69AA(b): amended, on 6 March 2015, by [section 22(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160239) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
 </details>
@@ -2508,23 +2508,49 @@ The object of this Part is to—
 
 In this Part, unless the context otherwise requires,—
 
+**additional terms that need variation**, in relation to an employee, means 1 or more of the following:
+
+- (a) the location of the employee’s workplace:
+- (b) the employee’s duties at work:
+- (c) the extent of the contact details that the employee must provide to the employer:
+- (d) any other term of the employee’s employment—
+  - (i) that is not a term covered by paragraphs (a) to (c) of this definition or by paragraphs (a) to (c) of the definition in this section of working arrangements; and
+  - (ii) that, in the employee's view, needs variation to enable the employee to deal with the effects of being a person affected by domestic violence
+
+**child** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**domestic violence** has the meaning given to it in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
 **mediation** means mediation provided under [section 144](#DLM60909)
 
-**request** means a written request made—
+**person affected by domestic violence** means a person who is 1 or both of the following:
 
-- (a) under this Part; and
-- (b) by an employee to his or her employer to vary the employee's terms and conditions of employment relating to the employee's working arrangements
+- (a) a person against whom any other person inflicts, or has inflicted, domestic violence:
+- (b) a person with whom there ordinarily or periodically resides a child against whom any other person inflicts, or has inflicted, domestic violence
+
+**request** means a request made under this Part that—
+
+- (a) is written; and
+- (b) requests an employer to vary an employee's terms and conditions of employment relating to the employee's working arrangements (other than by making a variation that the employee can request under [Part 6AB](#LMS186667) (flexible working short-term for people affected by domestic violence)); and
+- (c) is made by the employee or on the employee's behalf
 
 **working arrangements**, in relation to an employee, means 1 or more of the following:
 
 - (a) hours of work:
 - (b) days of work:
-- (c) place of work (for example, at home or at the employee's place of work).
+- (c) place of work (for example, at home or at the employee's place of work):
+- (d) if the employee is a person affected by domestic violence, additional terms that need variation.
 
 <details><summary>Amendment history</summary>
 
 - Section 69AAA: inserted, on 1 July 2008, by [section 5](../2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md#DLM1034663) of the Employment Relations (Flexible Working Arrangements) Amendment Act 2007 (2007 No 105).
+- Section 69AAA **additional terms that need variation**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **child**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **domestic violence**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 69AAA **non-compliance with section 69AAE**: repealed, on 6 March 2015, by [section 23](../2014/61-employment-relations-amendment-act-2014.md#DLM6288403) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69AAA **person affected by domestic violence**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **request**: replaced, on 1 April 2019, by [section 5(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **working arrangements** paragraph (d): inserted, on 1 April 2019, by [section 5(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -2755,6 +2781,318 @@ An employee may not challenge his or her employer's refusal of a request, or fai
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS186667"></a>
+
+## Part 6AB Flexible working short-term for people affected by domestic violence
+
+<details><summary>Amendment history</summary>
+
+- Part 6AB: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186635"></a>
+
+#### 69AB Object of this Part
+
+The object of this Part is to—
+
+- (a) provide employees who are people affected by domestic violence with a statutory right to make, or to have made on their behalf, a request for a short-term (2-month or shorter) variation of their working arrangements (including any additional terms that need variation), for the purpose of assisting the employees to deal with the effects on the employees of being people affected by domestic violence; and
+- (b) require an employer to deal with a request as soon as possible but not later than 10 working days after receiving it; and
+- (c) provide that an employer may refuse a request only if proof of domestic violence is required and not produced, or the request cannot be accommodated reasonably on certain non-accommodation grounds; and
+- (d) if an employer does not deal with a request in accordance with this Part, provide for reference of the matter to a Labour Inspector, mediation, or the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 69AB: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186652"></a>
+
+#### 69ABA Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**additional terms that need variation**, in relation to an employee, means 1 or more of the following:
+
+- (a) the location of the employee’s workplace:
+- (b) the employee’s duties at work:
+- (c) the extent of the contact details that the employee must provide to the employer:
+- (d) any other term of the employee’s employment—
+  - (i) that is not a term covered by paragraphs (a) to (c) of this definition or by paragraphs (a) to (c) of the definition in this section of working arrangements; and
+  - (ii) that, in the employee's view, needs variation to enable the employee to deal with the effects of being a person affected by domestic violence
+
+**child** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**domestic violence** has the meaning given to it in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
+**mediation** means mediation provided under [section 144](#DLM60909)
+
+**non-compliance with section 69ABE** includes, without limitation, making a wrong determination under 1 or both of [section 69ABF(1)(a) and (b)](#LMS186659)
+
+**person affected by domestic violence** means a person who is 1 or both of the following:
+
+- (a) a person against whom any other person inflicts, or has inflicted, domestic violence:
+- (b) a person with whom there ordinarily or periodically resides a child against whom any other person inflicts, or has inflicted, domestic violence
+
+**request** means a request made under this Part that—
+
+- (a) is written; and
+- (b) requests an employer to vary an employee's terms and conditions of employment relating to the employee's working arrangements; and
+- (c) is made by the employee or on the employee's behalf
+
+**working arrangements**, in relation to an employee, means 1 or more of the following:
+
+- (a) hours of work:
+- (b) days of work:
+- (c) place of work (for example, at home or at the employee’s place of work):
+- (d) additional terms that need variation.
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABA: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+### Employee’s statutory right to make request
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186654"></a>
+
+#### 69ABB When and why employee may make request
+
+(1) An employee who is a person affected by domestic violence may make a request—
+
+- (a) at any time; and
+- (b) for the purpose of assisting the employee to deal with the effects on the employee of being a person affected by domestic violence.
+
+(2) Subsection (1) applies regardless of how long ago the domestic violence occurred, and even if the domestic violence occurred before the person became an employee.
+
+(3) A request made under this Part for a short-term (2-month or shorter) variation of the employee’s working arrangements (as defined in [section 69ABA](#LMS186652)) does not prevent a request also being made under [Part 6AA](#DLM1398200) by or on behalf of the employee for a permanent, or fixed-period longer than 2 months, variation under that Part of the employee’s working arrangements (as defined in [section 69AAA](#DLM1398202)).
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABB: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186655"></a>
+
+#### 69ABC Requirements relating to request
+
+A request must be in writing and—
+
+- (a) state—
+  - (i) the employee’s name; and
+  - (ii) the date on which the request is made; and
+  - (iii) that the request is made under this Part; and
+- (b) specify the variation of the working arrangements requested and the period of time (which must be no longer than 2 months) for which the variation is requested; and
+- (c) specify the date on which the employee proposes that the variation take effect and the date on which it is proposed that the variation end; and
+- (d) specify how, in the employee's view, the variation will assist the employee to deal with the effects of being a person affected by domestic violence; and
+- (e) explain, in the employee’s view, what changes, if any, the employer may need to make to the employer's arrangements if the employee's request is approved.
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABC: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+### Duties of employer
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186657"></a>
+
+#### 69ABE Employer must notify decision as soon as possible
+
+(1) An employer must deal with a request as soon as possible, but not later than 10 working days after receiving it, and must notify the employee in writing of whether his or her request has been approved or refused.
+
+(2) In or before giving the notification under subsection (1), the employer must provide the employee with information about appropriate specialist domestic violence support services.
+
+(3) If the employer refuses an employee’s request, the notification given under subsection (1) must—
+
+- (a) state that the request is refused because of 1 or both grounds specified in [section 69ABF(1)(a) and (b)](#LMS186659); and
+- (b) state the ground or grounds for refusal; and
+- (c) explain the reasons for that ground or those grounds.
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABE: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186658"></a>
+
+#### 69ABEA Proof of domestic violence
+
+(1) An employer may require proof that an employee is a person affected by domestic violence to be produced—
+
+- (a) to the employer; and
+- (b) by or on behalf of an employee; and
+- (c) for the purposes of a request made by or on behalf of the employee; and
+- (d) as soon as practicable after that proof is required by the employer under this section; and
+- (e) within 10 working days after the employer receives the request.
+
+(2) However, the employer may require proof of that kind only if—
+
+- (a) the employer informs the employee as early as possible that the proof is required; and
+- (b) the employer requires the proof within 3 working days after the employer receives the request.
+
+2003 No 129 [s 68](../2003/129-holidays-act-2003.md#DLM237165)
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABEA: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186659"></a>
+
+#### 69ABF Grounds for refusal of request by employer
+
+(1) An employer may refuse a request only if the employer determines 1 or both of the following:
+
+- (a) that proof required to be produced under [section 69ABEA](#LMS186658) was not produced within 10 working days after the employer receives the request:
+- (b) that the request cannot be accommodated reasonably on 1 or more of the non-accommodation grounds specified in subsection (2).
+
+(2) The non-accommodation grounds are—
+
+- (a) inability to reorganise work among existing staff:
+- (b) inability to recruit additional staff:
+- (c) detrimental impact on quality:
+- (d) detrimental impact on performance:
+- (e) insufficiency of work during the periods the employee proposes to work:
+- (f) planned structural changes:
+- (g) burden of additional costs:
+- (h) detrimental effect on ability to meet customer demand.
+
+(3) An employer must not refuse a request just because—
+
+- (a) the request is from an employee who is bound by a collective agreement; and
+- (b) the request relates to working arrangements to which the collective agreement applies; and
+- (c) the employee’s working arrangements would be inconsistent with the collective agreement if the employer were to approve the request.
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABF: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+### Resolving disputes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186662"></a>
+
+#### 69ABG Employee has choice of procedure at initial stage
+
+(1) This section applies if an employee believes that the employee’s employer has not complied with [section 69ABE](#LMS186657).
+
+(2) The employee may do 1 of the following:
+
+- (a) refer the matter to a Labour Inspector who must, to the extent practicable in the circumstances, assist the employee and employer to resolve the matter; or
+- (b) refer the matter to mediation, at which the matter is treated as an employment relationship problem; or
+- (c) apply to the Authority for a determination as to whether the employer has complied with [section 69ABE](#LMS186657).
+
+(3) A reference or application under subsection (2)(a), (b), or (c) must be made within 6 months after the relevant date.
+
+(4) In subsection (3), **relevant date** means,—
+
+- (a) if the employer notifies a refusal within 10 working days after receiving a request, the date on which the employer notifies the employee of the employer’s refusal; or
+- (b) in any other case, the date that is 10 working days after the employer receives the employee’s request.
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABG: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186663"></a>
+
+#### 69ABH Mediation after initial reference to Labour Inspector
+
+(1) This section applies if the employee is dissatisfied with the result of the reference under [section 69ABG(2)(a)](#LMS186662) to a Labour Inspector.
+
+(2) The employee may refer the matter to mediation, at which the matter is treated as an employment relationship problem.
+
+(3) A reference under subsection (2) must be made within 6 months after the earlier of—
+
+- (a) the date when the result of the reference first became known to the employee; or
+- (b) the date when the result of the reference should reasonably have become known to the employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABH: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186664"></a>
+
+#### 69ABI Application to Authority after initial or later reference to mediation
+
+(1) This section applies if the employee is dissatisfied with the result of the reference under [section 69ABG(2)(b)](#LMS186662) or [69ABH(2)](#LMS186663) to mediation.
+
+(2) The employee may apply to the Authority for a determination as to whether the employer has complied with [section 69ABE](#LMS186657).
+
+(3) An application under subsection (2) must be made within 6 months after the earlier of—
+
+- (a) the date when the result of the reference first became known to the employee; or
+- (b) the date when the result of the reference should reasonably have become known to the employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABI: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186665"></a>
+
+#### 69ABJ Penalty
+
+(1) An employer who does not comply with [section 69ABE](#LMS186657) is liable to a penalty under this Act imposed by the Authority.
+
+(2) The penalty is payable to the employee concerned.
+
+(3) For the purposes of the 6-month time limit in [section 135(5)](#DLM60382), the date on which the cause of action for the recovery of the penalty first became known to the employee, or should reasonably have become known to the employee, must be taken to be a date after, as the case requires,—
+
+- (a) the relevant date under [section 69ABG(3)](#LMS186662); or
+- (b) the applicable date under [section 69ABI(3)(a) or (b)](#LMS186664).
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABJ: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186666"></a>
+
+#### 69ABK Limitation on challenging employer
+
+An employee may challenge his or her employer’s refusal of a request, or failure to respond to a request, only—
+
+- (a) if the employee believes his or her employer has not complied with [section 69ABE](#LMS186657); and
+- (b) to the extent provided by [sections 69ABG to 69ABJ](#LMS186662).
+
+<details><summary>Amendment history</summary>
+
+- Section 69ABK: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
 
 <a id="DLM59172"></a>
 
@@ -3496,7 +3834,7 @@ The cleaner may elect to transfer and become an employee of the second independe
 (2) To avoid doubt, and without limiting subsection (1),—
 
 - (a) in relation to an employee's entitlements under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386),—
-  - (i) the period of employment of an employee with the employer that ends with the transfer must be treated as a period of employment with the new employer for the purpose of determining the employee's entitlement to annual holidays, sick leave, and bereavement leave; and
+  - (i) the period of employment of an employee with the employer that ends with the transfer must be treated as a period of employment with the new employer for the purpose of determining the employee's entitlement to annual holidays, sick leave, bereavement leave, and domestic violence leave; and
   - (ii) the employer must not pay the employee for annual holidays not taken before the date of transfer; and
   - (iii) the new employer must recognise the employee's entitlement to—
     - (A) any sick leave, including any sick leave carried over under [section 66](../2003/129-holidays-act-2003.md#DLM237163) of that Act, not taken before the date of transfer; and
@@ -3509,6 +3847,7 @@ The cleaner may elect to transfer and become an employee of the second independe
 <details><summary>Amendment history</summary>
 
 - Section 69J: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
+- Section 69J(2)(a)(i): amended, on 1 April 2019, by [section 7](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS49107) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -5676,6 +6015,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (b) that the employee's employment, or 1 or more conditions of the employee's employment (including any condition that survives termination of the employment), is or are or was (during employment that has since been terminated) affected to the employee's disadvantage by some unjustifiable action by the employer; or
 - (c) that the employee has been discriminated against in the employee's employment; or
 - (d) that the employee has been sexually harassed in the employee's employment; or
+- (da) that the employee has been treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence; or
 - (e) that the employee has been racially harassed in the employee's employment; or
 - (f) that the employee has been subject to duress in the employee's employment in relation to membership or non-membership of a union or employees organisation; or
 - (g) that the employee's employer has failed to comply with a requirement of [Part 6A](#DLM59172); or
@@ -5698,6 +6038,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1)(da): inserted, on 1 April 2019, by [section 8](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50948) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 103(1)(f): amended, on 14 September 2006, by [section 7(1)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 103(1)(g): added, on 14 September 2006, by [section 7(2)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 103(1)(g): amended, on 10 September 2008, by [section 7(1)](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574602) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
@@ -5870,6 +6211,25 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 1991 No 22 s 29
 
+<a id="LMS186703"></a>
+
+#### 108A Adverse treatment in employment of people affected by domestic violence
+
+(1) For the purposes of [sections 103(1)(da)](#DLM60322) and [123(1)(d)](#DLM60364), an employee is **treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence** if, on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence (as that term is defined in [section 69ABA](#LMS186652)), that employee’s employer or a representative of that employer—
+
+- (a) dismisses that employee, in circumstances in which other employees employed by that employer on work of that description are not or would not be dismissed; or
+- (b) refuses or omits to offer or afford to that employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available for other employees of the same or substantially the same qualifications, experience, or skills employed in the same or substantially similar circumstances; or
+- (c) subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be subjected to such detriment; or
+- (d) retires that employee, or requires or causes that employee to retire or resign.
+
+(2) Subsection (1) applies regardless of how long ago the domestic violence occurred or is suspected or assumed or believed to have occurred, and even if the domestic violence occurred or is suspected or assumed or believed to have occurred before the person became an employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted, on 1 April 2019, by [section 9](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS49110) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
 <a id="DLM60341"></a>
 
 #### 109 Racial harassment
@@ -5941,12 +6301,14 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 #### 111 Definitions relating to personal grievances
 
-Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **racial harassment**, **duress**, and **adverse conduct for prohibited health and safety reason** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [109](#DLM60341), [110](#DLM60342), and [110A](#DLM1602758) unless the employment agreement gives an extended meaning to the term.
+Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **adverse treatment in employment of people affected by domestic violence**, **racial harassment**, **duress**, and **adverse conduct for prohibited health and safety reason** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [108A](#LMS186703), [109](#DLM60341), [110](#DLM60342), and [110A](#DLM1602758) unless the employment agreement gives an extended meaning to the term.
 
 1991 No 22 s 31
 
 <details><summary>Amendment history</summary>
 
+- Section 111: amended, on 1 April 2019, by [section 10(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50951) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 111: amended, on 1 April 2019, by [section 10(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50951) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 111: amended, on 4 April 2016, by [section 9](../2015/73-employment-relations-amendment-act-2015.md#DLM6565316) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
 </details>
@@ -6112,9 +6474,9 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
   - (i) humiliation, loss of dignity, and injury to the feelings of the employee; and
   - (ii) loss of any benefit, whether or not of a monetary kind, which the employee might reasonably have been expected to obtain if the personal grievance had not arisen:
 - (ca) if the Authority or the court finds that any workplace conduct or practices are a significant factor in the personal grievance, recommendations to the employer concerning the action the employer should take to prevent similar employment relationship problems occurring:
-- (d) if the Authority or the court finds an employee to have been sexually or racially harassed in his or her employment, recommendations to the employer—
-  - (i) concerning the action the employer should take in respect of the person who made the request or was guilty of the harassing behaviour, which action may include the transfer of that person, the taking of disciplinary action against that person, or the taking of rehabilitative action in respect of that person:
-  - (ii) about any other action that it is necessary for the employer to take to prevent further harassment of the employee concerned or any other employee.
+- (d) if the Authority or the court finds an employee to have been sexually or racially harassed in the employee’s employment, or treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence, recommendations to the employer—
+  - (i) concerning the action the employer should take in respect of the person who made the request referred to in [section 108(1)(a)](#DLM60340) or was guilty of the harassing behaviour or of the adverse treatment on that ground, which action may include the transfer of that person, the taking of disciplinary action against that person, or the taking of rehabilitative action in respect of that person:
+  - (ii) about any other action that it is necessary for the employer to take to prevent further harassment, or adverse treatment on that ground, of the employee concerned or any other employee.
 
 (2) When making an order under subsection (1)(b) or (c), the Authority or the court may order payment to the employee by instalments, but only if the financial position of the employer requires it.
 
@@ -6123,6 +6485,7 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 <details><summary>Amendment history</summary>
 
 - Section 123(1)(ca): inserted, on 1 December 2004, by [section 42(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316439) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 123(1)(d): replaced, on 1 April 2019, by [section 11](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50952) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 123(2): added, on 1 December 2004, by [section 42(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316439) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -6400,7 +6763,7 @@ In determining an appropriate penalty for a breach referred to in [section 133](
 
 (4B) In determining whether to give judgment for a penalty, and the amount of that penalty, the Authority or the court must consider whether the person against whom the penalty is sought has previously failed to comply with an improvement notice issued under [section 223D](#DLM3641367).
 
-(5) An action for the recovery of a penalty under this Act must be commenced within 12 months after the earlier of—
+(5) An action for the recovery of a penalty under this Act must be commenced within 12 months or, for a penalty for non-compliance with [section 69ABE](#LMS186657), within 6 months after the earlier of—
 
 - (a) the date when the cause of action first became known to the person bringing the action; or
 - (b) the date when the cause of action should reasonably have become known to the person bringing the action.
@@ -6416,6 +6779,7 @@ In determining an appropriate penalty for a breach referred to in [section 133](
 - Section 135(4A): inserted, on 1 December 2004, by [section 44(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316441) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 135(4B): inserted, on 1 April 2011, by [section 18(3)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172536) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 135(5): substituted, on 1 December 2004, by [section 44(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316441) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 135(5): amended, on 1 April 2019, by [section 12](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS57862) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 135(6): inserted, on 1 April 2016, by [section 13](../2016/9-employment-relations-amendment-act-2016.md#DLM6774144) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
@@ -6459,7 +6823,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 
 - (a) any provision of—
   - (i) any employment agreement; or
-  - (ii) [Parts 1](#DLM58322), [3 to 6](#DLM58624), [6A](#DLM59172) (except [subpart 2](#DLM59657)), [6B](#DLM59913), [6C](#DLM1940657), [6D](#DLM1940668), [7](#DLM59935), and [9](#DLM60316); or
+  - (ii) [Parts 1](#DLM58322), [3 to 6](#DLM58624), [6AB](#LMS186667), [6A](#DLM59172) (except [subpart 2](#DLM59657)), [6B](#DLM59913), [6C](#DLM1940657), [6D](#DLM1940668), [7](#DLM59935), and [9](#DLM60316); or
   - (iii) any terms of settlement or decision that [section 151](#DLM60926) provides may be enforced by compliance order; or
   - (iiia) an enforceable undertaking that [section 223C(1)](#DLM3641391) provides may be enforced by compliance order; or
   - (iiib) an improvement notice that [section 223D(6)](#DLM3641367) provides may be enforced by compliance order; or
@@ -6487,6 +6851,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 <details><summary>Amendment history</summary>
 
 - Section 137(1)(a)(ii): substituted, on 13 December 2006, by [section 8](../2006/41-employment-relations-amendment-act-2006.md#DLM380661) of the Employment Relations Amendment Act 2006 (2006 No 41).
+- Section 137(1)(a)(ii): amended, on 1 April 2019, by [section 13](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50954) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 137(1)(a)(ii): amended, on 1 April 2009, by [section 9](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229737) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 137(1)(a)(iiia): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 137(1)(a)(iiib): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
@@ -7885,8 +8250,10 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (ca) facilitating bargaining under [sections 50A to 50I](#DLM58689):
 - (cb) fixing the provisions of a collective agreement under [section 50J](#DLM59109):
 - (cba) *\[Repealed\]*
-- (cc) determining whether an employer has complied with [section 69AAE](#DLM1398216):
+- (cc) *\[Repealed\]*
 - (d) matters alleged to arise under [section 68](#DLM59166) because a party to an individual employment agreement has bargained unfairly:
+- (daa) determining whether an employer has complied with [section 69AAE](#DLM1398216):
+- (dab) determining whether an employer has complied with [section 69ABE](#LMS186657) (including, without limitation, whether the employer has avoided non-compliance with section 69ABE, as that term is defined in [section 69ABA](#LMS186652)):
 - (da) investigating bargaining under [section 69O](#DLM59654) and, if necessary, determining redundancy entitlements under that section:
 - (e) personal grievances:
 - (f) matters about whether the good faith obligations imposed by this Act (including those that apply where a union and an employer bargain for a collective agreement) have been complied with in a particular case:
@@ -7930,7 +8297,9 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(ca): inserted, on 1 December 2004, by [section 55(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(cb): inserted, on 1 December 2004, by [section 55(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(cba): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
-- Section 161(1)(cc): inserted, on 1 July 2008, by [section 6](../2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md#DLM1034691) of the Employment Relations (Flexible Working Arrangements) Amendment Act 2007 (2007 No 105).
+- Section 161(1)(cc): repealed, on 1 April 2019, by [section 14(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50955) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 161(1)(daa): inserted, on 1 April 2019, by [section 14(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50955) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 161(1)(dab): inserted, on 1 April 2019, by [section 14(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50955) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 161(1)(da): inserted, on 1 December 2004, by [section 55(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 161(1)(da): amended, on 14 September 2006, by [section 10](../2006/41-employment-relations-amendment-act-2006.md#DLM380664) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
@@ -8547,19 +8916,24 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 <a id="DLM1398268"></a>
 
-#### 179B Limitations on consideration by Employment Court of matters arising under Part 6AA
+#### 179B Limitations on consideration by Employment Court of matters arising under Part 6AA or 6AB
 
-(1) This section applies to an investigation by, or determination of, the Authority under [Part 6AA](#DLM1398200).
+(1) This section applies to an investigation by, or determination of, the Authority under [Part 6AA](#DLM1398200) or [6AB](#LMS186667).
 
-(2) The Authority may not refer a question of law to the court under [section 177](#DLM60963) if the question of law arises during an investigation of the Authority under [Part 6AA](#DLM1398200).
+(2) The Authority may not refer a question of law to the court under [section 177](#DLM60963) if the question of law arises during an investigation of the Authority under [Part 6AA](#DLM1398200) or [6AB](#LMS186667).
 
-(3) No matter, or part of a matter, may be removed to the court under [section 178](#DLM60965) if the matter, or the part of the matter, arises under [Part 6AA](#DLM1398200).
+(3) No matter, or part of a matter, may be removed to the court under [section 178](#DLM60965) if the matter, or the part of the matter, arises under [Part 6AA](#DLM1398200) or [6AB](#LMS186667).
 
-(4) No party who is dissatisfied with a determination, or any part of a determination, of the Authority under [Part 6AA](#DLM1398200) may elect, under [section 179](#DLM60967), to have the matter heard by the court.
+(4) No party who is dissatisfied with a determination, or any part of a determination, of the Authority under [Part 6AA](#DLM1398200) or [6AB](#LMS186667) may elect, under [section 179](#DLM60967), to have the matter heard by the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 179B: inserted, on 1 July 2008, by [section 7](../2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md#DLM1034692) of the Employment Relations (Flexible Working Arrangements) Amendment Act 2007 (2007 No 105).
+- Section 179B heading: amended, on 1 April 2019, by [section 15(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50956) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 179B(1): amended, on 1 April 2019, by [section 15(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50956) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 179B(2): amended, on 1 April 2019, by [section 15(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50956) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 179B(3): amended, on 1 April 2019, by [section 15(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50956) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 179B(4): amended, on 1 April 2019, by [section 15(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50956) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -10748,7 +11122,7 @@ In this Part,—
 
 **Amendments to Part 8 (Strikes and lockouts)**
 
-(7) [Sections 80](#DLM59964), [86](#DLM59977), [90](#DLM59985), [91](#DLM59986), [93](#DLM59989), and [94](#DLM59991) of this Act (as amended by [sections 53](../2014/61-employment-relations-amendment-act-2014.md#DLM5160301), [54](../2014/61-employment-relations-amendment-act-2014.md#DLM5160302), and [56 to 59](../2014/61-employment-relations-amendment-act-2014.md#DLM5160307) of the 2014 Act) and sections [86A](#DLM6406628) and [86B](#DLM6406632) of this Act (as inserted by [section 55](../2014/61-employment-relations-amendment-act-2014.md#DLM5160303) of the 2014 Act) apply in relation to strikes and lockouts that commenced before, and continue on or after, the commencement of the 2014 Act as follows:
+(7) [Sections 80](#DLM59964), [86](#DLM59977), [90](#DLM59985), [91](#DLM59986), [93](#DLM59989), and [94](#DLM59991) of this Act (as amended by [sections 53](../2014/61-employment-relations-amendment-act-2014.md#DLM5160301), [54](../2014/61-employment-relations-amendment-act-2014.md#DLM5160302), and [56 to 59](../2014/61-employment-relations-amendment-act-2014.md#DLM5160307) of the 2014 Act) and [sections 86A](#DLM6406628) and [86B](#DLM6406632) of this Act (as inserted by [section 55](../2014/61-employment-relations-amendment-act-2014.md#DLM5160303) of the 2014 Act) apply in relation to strikes and lockouts that commenced before, and continue on or after, the commencement of the 2014 Act as follows:
 
 - (a) the union or the employer (as the case may be) must give notice in accordance with this Act (as amended by the 2014 Act) on the commencement of the 2014 Act:
 - (b) however, if a notice given by the union or the employer before the commencement of the 2014 Act—
@@ -10812,6 +11186,68 @@ A person holding office as a temporary Judge under [section 207](#DLM61413) imme
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4: inserted, on 1 March 2017, by [section 16(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944163) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="LMS186711"></a>
+
+## Part 1A Provisions relating to Part 1 of Domestic Violence—Victims' Protection Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1A: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186706"></a>
+
+#### 4A Interpretation
+
+In this Part, **2018 Part** means [Part 1](#LMS148640) of the Domestic Violence—Victims' Protection Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4A: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+### Provisions relating to flexible working short-term for people affected by domestic violence
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186708"></a>
+
+#### 4B Application to pre-commencement domestic violence
+
+[Part 6AB](#LMS186667) applies even if all or any of the domestic violence occurred before the commencement of the 2018 Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4B: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+### Provisions relating to adverse treatment in employment of people affected by domestic violence
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA heading: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+
+</details>
+
+<a id="LMS186710"></a>
+
+#### 4C Application to pre-commencement domestic violence
+
+[Sections 103(1)(da)](#DLM60322), [108A](#LMS186703), [111](#DLM60344), and [123(1)(d)](#DLM60364) apply even if all or any of the domestic violence occurred before the commencement of the 2018 Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4C: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -13118,6 +13554,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Employment Relations Amendment Act 2018](../2018/53-employment-relations-amendment-act-2018.md#LMS8110) (2018 No 53)
+
+Domestic Violence—Victims' Protection Act 2018 (2018 No 21): [Part 1](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054326)
 
 Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24): [section 20](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172)
 
