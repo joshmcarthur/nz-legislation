@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2018
+**Version as at:** 1 April 2019
 
 Patsy Reddy, Governor-General
 
@@ -141,9 +141,15 @@ SR 2005/183 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A clothing allowance is payable on, or as soon as is practicable after, 1 April of each year to both classes of persons specified in [section 71(a) and (b)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41676) of the Act.
 
-(2) The clothing allowance is $279.25.
+(2) The clothing allowance is $283.97.
 
 SR 2005/183 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): amended, on 1 April 2019, by [regulation 4](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157317) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+
+</details>
 
 <a id="LMS95893"></a>
 
@@ -364,9 +370,31 @@ SR 2005/183 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 19 Personal allowance
 
-The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $44.53 per week.
+The personal allowance defined in [section 24(2)](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579) of the Act is $45.28 per week.
 
 SR 2005/183 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: amended, on 1 April 2019, by [regulation 5](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157318) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+
+</details>
+
+<a id="LMS181754"></a>
+
+#### 20 Revocation
+
+The [Social Security (Long-term Residential Care) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) (SR 2005/183) are revoked.
+
+2019-04-01
+
+[Social Security (Long-term Residential Care) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: inserted, on 1 April 2019, by [regulation 6](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157320) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+
+</details>
 
 <a id="LMS95911"></a>
 
@@ -460,10 +488,11 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 10 | Viet Nam Veterans and Their Families Trust payments and income to which [clause 13](#LMS95976) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 11 | *Ex gratia* and compensation payments made by the Crown and to which [clause 15](#LMS95987) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 12 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 17](#LMS95991) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 13 | Canterbury earthquake payment to which clause 19(1), (3), or (5) applies | Exempt assets of the person or the person’s spouse or partner | Until the specified time (as defined in clause 20) |
+| 13 | Canterbury earthquake payment to which [clause 19(1), (3), or (5)](#LMS96001) applies | Exempt assets of the person or the person’s spouse or partner | Until the specified time (as defined in clause 20) |
 | 14 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md), and income, to which [clause 22](#LMS96012) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 15 | Victims of crime payments and income to which [clause 24](#LMS96021) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 16 | An accommodation supplement arrears lump sum payment to which [clause 26](#LMS96028) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 16A | An accommodation supplement arrears lump sum payment and income to which [clause 26A](#LMS181911) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 17 | A lump sum payment of arrears of temporary additional support (as defined in [clause 27](#LMS96040)) to which [clause 28](#LMS96041) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 18 | Direct disability support payments to which [clause 30](#LMS96046) applies | Exempt assets of A (*see* [clause 29](#LMS96045)) |  |
 | 19 | Housing New Zealand Corporation lump sum payment to which [clause 31](#LMS147001) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
@@ -472,7 +501,8 @@ SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 1: amended, on 30 November 2018, by [regulation 4(1)](238-residential-care-and-disability-support-services-exempt-assets-amendment.md#LMS129491) of the Residential Care and Disability Support Services (Exempt Assets) Amendment Regulations 2018 (LI 2018/238).
+- Schedule 3 clause 1 table: amended, on 1 April 2019, by [regulation 7(1)](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157325) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+- Schedule 3 clause 1 table: amended, on 30 November 2018, by [regulation 4(1)](238-residential-care-and-disability-support-services-exempt-assets-amendment.md#LMS129491) of the Residential Care and Disability Support Services (Exempt Assets) Amendment Regulations 2018 (LI 2018/238).
 
 </details>
 
@@ -934,6 +964,12 @@ In this Part, unless the context otherwise requires,—
 
 **accommodation supplement** means accommodation supplement under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+**specified area boundary error**, for a person, means incorrect data relating to the person’s accommodation costs (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) entered—
+
+- (a) into a computer system operated by or on behalf of MSD; and
+- (b) as a result of a failure to update the applicable parts of New Zealand in accordance with the definitions of Area 1, Area 2, Area 3, or Area 4 contained in [Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; and
+- (c) at any time in the period of 1 April 2005 and the close of 31 March 2018 (inclusive).
+
 **specified processing error**, for a person, means incorrect data relating to either or both of the type of the person’s premises and the person’s accommodation costs (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964) entered—
 
 - (a) into a computer system operated by or on behalf of MSD; and
@@ -942,9 +978,15 @@ In this Part, unless the context otherwise requires,—
 
 SR 2005/183 [r 10(1F)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 25 **specified area boundary error**: inserted, on 1 April 2019, by [regulation 7(2)](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157325) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+
+</details>
+
 <a id="LMS96028"></a>
 
-#### 26 Payments and income
+#### 26 Payments and income for specified processing error
 
 This clause applies to—
 
@@ -952,6 +994,27 @@ This clause applies to—
 - (b) any amount of income derived by the person from a payment of a kind referred to in paragraph (a).
 
 SR 2005/183 [r 10(1)(p), (q), (1F)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 26 heading: replaced, on 1 April 2019, by [regulation 7(3)](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157325) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+
+</details>
+
+<a id="LMS181911"></a>
+
+#### 26A Payments and income for specified area boundary error
+
+This clause applies to—
+
+- (a) any lump sum payment of arrears of accommodation supplement made to the person, on or after 1 April 2019, as a result of MSD correcting a specified area boundary error; and
+- (b) any amount of income derived by the person from a payment of a kind referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 26A: inserted, on 1 April 2019, by [regulation 7(4)](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157325) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
+
+</details>
 
 <a id="LMS96042"></a>
 
@@ -1047,5 +1110,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Care and Disability Support Services Amendment Regulations 2019](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157310) (LI 2019/29)
 
 [Residential Care and Disability Support Services (Exempt Assets) Amendment Regulations 2018](238-residential-care-and-disability-support-services-exempt-assets-amendment.md#LMS129483) (LI 2018/238)
