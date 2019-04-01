@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 6 September 2006
 
@@ -89,8 +89,6 @@ This Act is the KiwiSaver Act 2006.
 
 **contribution rate**, in relation to an employer and a particular employee, has the meaning given by [section 64](#DLM379037)
 
-**contributions holiday**, in respect of an employee, means a period in respect of which the deduction of contributions is not required to be made from his or her salary or wages in accordance with [subpart 4](#DLM379102) of Part 3
-
 **court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
 
 **Crown**, for the avoidance of doubt, includes a Minister of the Crown, a government department, and the Commissioner
@@ -132,8 +130,8 @@ This Act is the KiwiSaver Act 2006.
 **employer** means,—
 
 - (a) in relation to a person (**person A**) who is not a private domestic worker, the person (**person B**) who pays, or is liable to pay, salary or wages to person A:
-- (b) for the purposes of [subparts 1](#DLM379030) and [3](#DLM379084) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under [section RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), or [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007, the private domestic worker, not person B:
-- (c) for the purposes of [subpart 3A](#DLM1233468) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under [section RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), or [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying [subpart 3A](#DLM1233468) of Part 3
+- (b) for the purposes of [subparts 1](#DLM379030) and [3](#DLM379084) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under [section RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), or [RD 4(4)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007, the private domestic worker, not person B:
+- (c) for the purposes of [subpart 3A](#DLM1233468) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under [section RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), or [RD 4(4)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying [subpart 3A](#DLM1233468) of Part 3
 
 **employer contribution**—
 
@@ -148,13 +146,13 @@ This Act is the KiwiSaver Act 2006.
 - (a) contributes in respect of some or all of the employees of the employer who are members of the scheme; or
 - (b) pays any of the administration costs or costs in relation to benefits to be provided under the scheme in respect of the employees of the employer who are members of the scheme
 
-**employer monthly schedule** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
 **employer’s chosen KiwiSaver scheme** means a KiwiSaver scheme chosen by an employer under [section 47](#DLM378894) to be the scheme of which the employer’s employees will become members if the employees do not choose their own KiwiSaver schemes
 
 **employer’s superannuation contribution** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **employment** means employment (including the activities referred to in paragraph (a) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) for which salary or wages is payable
+
+**employment income information** has the meaning set out in section 23C of the Tax Administration Act 1994
 
 **ESCT rules** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -187,11 +185,19 @@ This Act is the KiwiSaver Act 2006.
 
 **investment manager** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
-**KiwiSaver deduction notice** means a notice given by an employee to his or her employer under [section 22](#DLM378854) or [34](#DLM378873) that requires deductions of contributions to be made from his or her salary or wages
-
 **KiwiSaver scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under [section 116](#DLM379126) and [Schedule 1](#DLM379487)
+
+**KiwiSaver status** means the information that an employee must give their employer in a form authorised by the Commissioner, as follows:
+
+- (a) whether or not they are a member of an existing KiwiSaver scheme or are choosing to opt in to a scheme:
+- (b) if they are an existing member,—
+  - (i) their deduction rate:
+  - (ii) whether they are on a contribution holiday:
+  - (iii) whether they wish to cease deductions under [section 112B(1)](#DLM4869313) of the KiwiSaver Act 2006:
+  - (iv) whether they have chosen to opt out of a scheme:
+- (c) if they are a new member, the information as required by the Commissioner, including the nomination of a contribution rate
 
 **managed investment scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
@@ -261,8 +267,6 @@ This Act is the KiwiSaver Act 2006.
 
 **register of managed investment schemes** means the register of managed investment schemes kept under [Schedule 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Financial Markets Conduct Act 2013
 
-**remittance certificate** means a PAYE payment form as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
 **restricted scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **retirement scheme** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
@@ -270,7 +274,8 @@ This Act is the KiwiSaver Act 2006.
 **salary or wages**, in relation to any person, means salary or wages as defined in [section RD 5(1)(a) to (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
 - (a) it excludes—
-  - (i) salary or wages described in [section RD 5(4), (6)(b) to (bc), (6)(c), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of the Income Tax Act 2007; and
+  - (i) salary or wages described in [section RD 5(4), (6)(b) to (bc), (6)(bh), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of the Income Tax Act 2007; and
+  - (iaa) salary or wages described in [section RD 5(10)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 if they are an overpayment of an amount of an employer’s superannuation cash contribution that an employee chooses to have treated as salary or wages under [section RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of that Act; and
   - (ia) a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
   - (ib) *\[Repealed\]*
   - (ii) payments that are income under [section CF1 (1)(b) to (e), (g), or (h)](../2007/97-income-tax-act-2007.md#DLM1512819) of that Act; and
@@ -283,6 +288,8 @@ This Act is the KiwiSaver Act 2006.
 - (b) it includes extra pay (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), unless—
   - (i) otherwise excluded under paragraph (a) of this definition; or
   - (ii) the amount is a **redundancy payment** for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
+
+**savings suspension**, in respect of an employee, means a period in respect of which the deduction of contributions is not required to be made from his or her salary or wages in accordance with [subpart 4](#DLM379102) of Part 3
 
 **scheme** means any type or form of managed investment scheme
 
@@ -308,6 +315,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **Australian complying superannuation scheme**: inserted, on 1 July 2013, by [section 176(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) **benefit**: inserted, on 1 May 2011, by [section 4(7)](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638121) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) **complying superannuation fund**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **contributions holiday**: repealed, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) **Crown contribution**: substituted, on 1 July 2007, by [section 58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -324,12 +332,15 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **defined contribution scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **department**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **employer**: substituted (with effect on 1 July 2007), on 19 December 2007, by [section 27(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **employer** paragraph (b): amended, on 1 April 2019, by [section 374(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **employer** paragraph (b): amended, on 1 April 2008, by [section 27(5)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) **employer** paragraph (c): amended, on 1 April 2019, by [section 374(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **employer** paragraph (c): amended, on 1 April 2008, by [section 27(5)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employer contribution**: inserted, on 1 April 2008, by [section 27(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **employer monthly schedule**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **employer monthly schedule**: repealed, on 1 April 2019, by [section 374(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **employer’s superannuation contribution**: inserted, on 1 April 2008, by [section 27(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **employment**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **employment income information**: inserted, on 1 April 2019, by [section 374(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **ESCT rules**: inserted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **exempt employer**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **fee** paragraph (d): amended, on 1 December 2014, by [section 75(8)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -341,9 +352,11 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **independent trustee**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **investment manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **investment statement**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **KiwiSaver deduction notice**: repealed, on 1 April 2019, by [section 374(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **KiwiSaver scheme**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **KiwiSaver scheme rules**: amended, on 1 December 2014, by [section 75(9)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **KiwiSaver schemes register**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) **KiwiSaver status**: inserted, on 1 April 2019, by [section 374(1)(d)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **managed investment scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **member's accumulation**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -362,14 +375,14 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **register of managed investment schemes**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **registered superannuation scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **related company**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) **remittance certificate**: substituted, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **remittance certificate**: repealed, on 1 April 2019, by [section 374(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 4(1) **restricted KiwiSaver scheme** or **restricted scheme**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **restricted scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **retirement scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **salary or wages**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **salary or wages** paragraph (a): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 7 December 2014), on 31 March 2015, by [section 4(a)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section 4(1) **salary or wages** paragraph (a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by [section 210(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) **salary or wages** paragraph (a)(i): amended, on 1 April 2019, by [section 308(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55654) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 4(1) **salary or wages** paragraph (a)(iaa): inserted, on 1 April 2019, by [section 308(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55654) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) **salary or wages** paragraph (a)(ia): inserted, on 17 July 2013, by [section 147(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) **salary or wages** paragraph (a)(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by [section 210(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 4(1) **salary or wages** paragraph (a)(v)(A): amended, on 31 March 2015, by [section 4(c)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
@@ -378,6 +391,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **salary or wages** paragraph (a)(vi): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 209(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516265) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 147(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) **savings suspension**: inserted, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 4(1) **scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **SSCWT rules**: repealed, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **superannuation scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -677,13 +691,13 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
   - (i) accepted by the Commissioner, in the case of a notice given to the Commissioner; or
   - (ii) received by the employer, in the case of a notice given to the employer.
 
-(5) An employer who receives an opt-out notice must give notice of that opt-out to the Commissioner no later than the time that the next employer monthly schedule is required to be delivered to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 24J](../1994/166-tax-administration-act-1994.md#DLM1253925) and [24P](../1994/166-tax-administration-act-1994.md#DLM1253935) of the Tax Administration Act 1994.
+(5) An employer who receives an opt-out notice must give notice of that opt-out to the Commissioner no later than the time the employer is next required to provide their employment income information for payday reporting to the Commissioner under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and sections 23E to 23I of the Tax Administration Act 1994.
 
 (6) For the purposes of [sections 17 to 20](#DLM378848), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and [RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511)of that Act is treated as an employer.
 
 <details><summary>Amendment history</summary>
 
-- Section 17(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 17(5): replaced, on 1 April 2019, by [section 375](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175831) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 17(6): substituted, on 1 April 2008, by [section 34(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107220) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -704,7 +718,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 
 (2) The Commissioner may accept the opt-out notice, if it is received by the Commissioner or the employer in the period that ends 3 months after the date on which the Commissioner receives the first contribution in respect of the employee.
 
-(3) If an opt-out notice is received by the Commissioner outside the time limit in [section 16](#DLM378847), and the Commissioner does not exercise his or her discretion to accept it under this section, the Commissioner must treat the notice as if it were an application for a contributions holiday under [section 102](#DLM379104), if the person could have applied under that provision.
+(3) If an opt-out notice is received by the Commissioner outside the time limit in [section 16](#DLM378847), and the Commissioner does not exercise his or her discretion to accept it under this section, the Commissioner must treat the notice as if it were an application for a savings suspension under [section 102](#DLM379104), if the person could have applied under that provision.
 
 <details><summary>Amendment history</summary>
 
@@ -714,6 +728,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 - Section 18(1)(b)(v): added (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)(b)(v): amended, on 2 June 2016, by [section 211](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516269) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(3): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -762,20 +777,24 @@ An opt-out notice given in respect of one employment terminates the application 
 - (a) his or her name and address; and
 - (b) his or her tax file number; and
 - (c) whether or not he or she is already a member of a KiwiSaver scheme and, if that person is a member, must either—
-  - (i) give to his or her employer a KiwiSaver deduction notice; or
-  - (ii) give or show to his or her employer a copy of a notice given by the Commissioner under [section 105](#DLM379107) that grants a contributions holiday that has not yet ended; or
+  - (i) notify his or her employer of their KiwiSaver status; or
+  - (ii) give or show to his or her employer a copy of a notice given by the Commissioner under [section 105](#DLM379107) that grants a savings suspension that has not yet ended; or
   - (iii) give his or her employer a non-deduction notice.
 
-(2) That information must be given as soon as practicable after the person starts the new employment.
+(2) That information must be given, in a form authorised by the Commissioner, as soon as practicable after the person starts the new employment.
 
-(3) A person who is in temporary employment and who is a member of a KiwiSaver scheme may give their temporary employer a KiwiSaver deduction notice.
+(3) A person who is in temporary employment and who is a member of a KiwiSaver scheme may notify their temporary employer of their KiwiSaver status.
 
 <details><summary>Amendment history</summary>
 
 - Section 22 heading: amended, on 7 September 2010, by [section 177(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(1)(c)(i): replaced, on 1 April 2019, by [section 376(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175832) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 22(1)(c)(ii): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 22(1)(c)(ii): amended (with effect on 1 July 2012), on 2 November 2012, by [section 229](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505235) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(1)(c)(iii): inserted (with effect on 1 July 2012), on 2 November 2012, by [section 229](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505235) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(2): amended, on 1 April 2019, by [section 376(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175832) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 22(3): added, on 7 September 2010, by [section 177(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955223) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 22(3): amended, on 1 April 2019, by [section 376(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175832) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -785,10 +804,12 @@ An opt-out notice given in respect of one employment terminates the application 
 
 (1) Every employer of a person who starts new employment must give notice to the Commissioner of the information referred to in [section 22(1)(a) and (b)](#DLM378854) that the employee gives the employer, if the employer is satisfied that the employee is subject to the automatic enrolment rules.
 
-(2) That information must be given no later than the time that the employer is next required to deliver an employer monthly schedule to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 24J](../1994/166-tax-administration-act-1994.md#DLM1253925) and [24P](../1994/166-tax-administration-act-1994.md#DLM1253935) of the Tax Administration Act 1994 after the information is given to the employer.
+(2) That information must be given no later than the time that the employer is next required to deliver their employment income information for payday reporting to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and sections 23E to 23I of the Tax Administration Act 1994 after the information is given to the employer.
 
 <details><summary>Amendment history</summary>
 
+- Section 23(2): amended, on 1 April 2019, by [section 377(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175833) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 23(2): amended, on 1 April 2019, by [section 377(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175833) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 23(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -940,16 +961,16 @@ A person may opt in at any time provided—
 (1) A person who is 18 years or more and who wishes to opt in may do either or both of the following:
 
 - (a) contract directly with a provider of a KiwiSaver scheme to become a member of a KiwiSaver scheme:
-- (b) if the person is an employee, give his or her employer a KiwiSaver deduction notice.
+- (b) if the person is an employee, notify his or her employer of a change in their KiwiSaver status.
 
-(2) A person who opts in by giving his or her employer a KiwiSaver deduction notice must give the employer—
+(2) A person who opts in by notifying his or her employer of a change in their KiwiSaver status must give the employer—
 
 - (a) his or her name and address; and
 - (b) his or her tax file number.
 
 (3) The employer must give notice to the Commissioner of the information that the employee gives the employer under subsection (2), if the employer is satisfied that the employee is eligible to opt in under [section 33](#DLM378872).
 
-(4) That information must be given no later than the time that the employer is next required to deliver an employer monthly schedule to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 24J](../1994/166-tax-administration-act-1994.md#DLM1253925) and [24P](../1994/166-tax-administration-act-1994.md#DLM1253935) of the Tax Administration Act 1994.
+(4) That information must be given no later than the time that the employer is next required to deliver their employment income information for payday reporting to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and sections 23E to 23I of the Tax Administration Act 1994.
 
 (5) For the purposes of [sections 34 to 37](#DLM378873), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and[RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511) of that Act is treated as an employer.
 
@@ -957,6 +978,10 @@ A person may opt in at any time provided—
 
 - Section 34 heading: substituted, on 7 September 2010, by [section 181(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546436) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 34(1): amended, on 7 September 2010, by [section 181(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546436) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 34(1)(b): amended, on 1 April 2019, by [section 378(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 34(2): amended, on 1 April 2019, by [section 378(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 34(4): amended, on 1 April 2019, by [section 378(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 34(4): amended, on 1 April 2019, by [section 378(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175834) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 34(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 34(5): substituted, on 1 April 2008, by [section 38(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107226) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -1123,13 +1148,19 @@ Every information pack supplied by the Commissioner under this subpart must cont
 (1) Every employer must supply an information pack to—
 
 - (a) each employee who starts new employment with the employer and to whom the automatic enrolment rules apply, within 7 days of the employee starting the new employment; and
-- (b) each employee who opts in under [section 34(1)(b)](#DLM378873), within 7 days of the employee giving the employer the KiwiSaver deduction notice; and
+- (b) each employee who opts in under [section 34(1)(b)](#DLM378873), within 7 days of the employee notifying his or her employer of a change in their KiwiSaver status; and
 - (c) each employee who requests an information pack in contemplation of opting in.
 
 (2) An employer is not liable for a penalty for a failure to supply an information pack under this section if the employer proves that—
 
 - (a) the failure of the employer to supply the information pack was caused by the fact that the Commissioner had not given the employer enough information packs to enable the employer to meet its obligations under this Act; and
 - (b) the employer notified the Commissioner that the employer needed more information packs, as soon as practicable after realising that the employer did not have enough.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1)(b): amended, on 1 April 2019, by [section 379](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175835) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM378885"></a>
 
@@ -1447,7 +1478,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 - (c) give notice to the provider of the new scheme—
   - (i) of the date on which the member first became a member of a KiwiSaver scheme, if the old scheme is a KiwiSaver scheme; and
   - (ii) as to whether the member has made a withdrawal for the purpose of the purchase of a first home under [clause 8](#DLM379497) of the KiwiSaver scheme rules; and
-  - (iii) of any contribution holidays in force; and
+  - (iii) of any savings suspensions in force; and
   - (iv) as to whether the Crown contribution under [section 226](#DLM379476) is included in the member’s accumulation transferred to the new scheme; and
   - (v) *\[Repealed\]*
   - (vi) of any information held by a provider of the old scheme that would be relevant to a provider of the new scheme making a claim under [section 68C](../1994/166-tax-administration-act-1994.md#DLM351856) of the Tax Administration Act 1994, including information as to the periods for which claims have already been made.
@@ -1464,6 +1495,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 <details><summary>Amendment history</summary>
 
 - Section 56(3)(c)(i): amended, on 1 July 2007, by [section 225](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401672) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 56(3)(c)(iii): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 56(3)(c)(iii): amended, on 1 July 2007, by [section 63](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408522) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 56(3)(c)(iv): substituted, on 19 December 2007, by [section 45](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107233) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)(c)(v): repealed, on 19 December 2007, by [section 45](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107233) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -1576,7 +1608,7 @@ This subpart applies when, because of a mistake,—
 (2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, the age requirement for the application of the opt-in rule in [section 34](#DLM378873), or the requirement of [section 33(a)](#DLM378872), for a period—
 
 - (a) starting on the earliest day on which this Act applies, the automatic enrolment rules, or the rule allowing opt-in were applied to the person because of the mistake described in [section 59A](#DLM1144698); and
-- (b) for a person referred to in [section 59A(a), (b)(i), (c), and (d)](#DLM379028), ending on the earlier of—
+- (b) for a person referred to in [section 59A(a), (b)(i), (c), and (d)](#DLM1144698), ending on the earlier of—
   - (i) 3 months after the mistake is discovered by the person’s KiwiSaver scheme provider:
   - (ii) 3 months after the mistake is notified to the provider by the Commissioner or another person:
   - (iii) the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner; and
@@ -1739,13 +1771,19 @@ This subpart applies when, because of a mistake,—
 (1) This subpart applies to an employer in respect of any employee to whom 1 or more of the following applies:
 
 - (a) the employee has started new employment with the employer and the automatic enrolment rules apply:
-- (b) the employee has given the employer a KiwiSaver deduction notice:
+- (b) the employee has notified his or her employer of their KiwiSaver status and of any changes in that status:
 - (c) the Commissioner has given the employer a notice requiring the deduction of contributions from the employee’s salary or wages.
 
 (2) This subpart applies to all payments of salary or wages—
 
 - (a) after the employee starts that new employment (in a case to which subsection (1)(a) applies); or
 - (b) that are calculated by the employer after the employer receives that notice (in a case to which subsection (1)(b) or (c) applies).
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1)(b): amended, on 1 April 2019, by [section 380](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175836) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM379033"></a>
 
@@ -1760,12 +1798,13 @@ The Commissioner may give a notice to an employer requiring the deduction of con
 This subpart does not apply to an employer in respect of an employee, or to a payment of salary or wages,—
 
 - (a) if [section 20(2)](#DLM378851) has required the employer to stop making deductions after an opt-out; or
-- (b) if the employee has given or shown the employer a notice of a contributions holiday, or the Commissioner has notified the employer of a contributions holiday, that has been granted under [subpart 4](#DLM379102), for so long as the employer is satisfied that the employee is on that contributions holiday; or
+- (b) if the employee has given or shown the employer a notice of a savings suspension, or the Commissioner has notified the employer of a savings suspension, that has been granted under [subpart 4](#DLM379102), for so long as the employer is satisfied that the employee is on that savings suspension; or
 - (bb) for the period that the employee has a valid non-deduction notice that they have given to their employer under [section 112B](#DLM4869313); or
 - (c) if, in accordance with the PAYE rules, no tax deduction is required to be made from the payment of salary or wages at the time the payment is made and the payment is not salary and wages for a private domestic worker.
 
 <details><summary>Amendment history</summary>
 
+- Section 62(b): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 62(bb): inserted (with effect on 1 July 2012), on 2 November 2012, by [section 230](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505236) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 62(c): amended (with effect on 1 July 2007), on 19 December 2007, by [section 48](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107243) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -1810,7 +1849,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 - (ab) 4% of the employee's gross salary or wages, if [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee before 1 April 2009 and the employee has not given his or her employer a notice under paragraph (b); or
 - (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
 
-(2) Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, or 8% of their gross salary or wages by giving notice to their employer of the rate they choose.
+(2) Despite subsection (1), the employee may choose a contribution rate of 3%, 4%, 6%, 8%, or 10% of their gross salary or wages by giving notice to their employer of the rate they choose.
 
 (3) The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
 
@@ -1825,7 +1864,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 - Section 64(1)(a)(iii): inserted, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 721](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178975) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 64(2): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 64(2): amended, on 1 April 2019, by [section 314](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55658) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 64(3B): inserted, on 1 April 2018, by [section 381](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175837) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
@@ -1914,7 +1953,7 @@ The employer must make deductions of contributions from each payment of the empl
 
 (3) However, the following do not apply to any amount required to be deducted under this subpart:
 
-- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 10B](../2007/97-income-tax-act-2007.md#DLM7273014), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994; and
+- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 10B](../2007/97-income-tax-act-2007.md#DLM7273014), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and subpart 3D and schedule 5 of the Tax Administration Act 1994; and
 - (b) [sections 139C](../1994/166-tax-administration-act-1994.md#DLM356158), [140 to 140DB](../1994/166-tax-administration-act-1994.md#DLM356176), [141FD](../1994/166-tax-administration-act-1994.md#DLM356602), [141JA](../1994/166-tax-administration-act-1994.md#DLM356619), [142E](../1994/166-tax-administration-act-1994.md#DLM356676), [144](../1994/166-tax-administration-act-1994.md#DLM356913), and [150B](../1994/166-tax-administration-act-1994.md#DLM356945) of the Tax Administration Act 1994.
 
 (4) Any deduction made under this subpart is not part of or included in any amount of tax withheld under the PAYE rules on account of income tax.
@@ -1926,6 +1965,7 @@ The employer must make deductions of contributions from each payment of the empl
 <details><summary>Amendment history</summary>
 
 - Section 67(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(3)(a): amended, on 1 April 2019, by [section 382(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175838) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 67(3)(a): amended, on 1 April 2018, by [section 382(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175838) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 67(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -2011,9 +2051,9 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 (1) This section applies to any amount—
 
 - (a) that the Commissioner is satisfied has been deducted from salary or wages under this Act; and
-- (b) that is shown on an employer monthly schedule delivered under [section RD 4](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 as a deduction made from an employee’s salary or wages under [subpart 1](#DLM379030).
+- (b) that is included in employment income information provided under [section RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 as a deduction made from an employee’s salary or wages under [subpart 1](#DLM379030).
 
-(2) As soon as practicable after receiving that monthly schedule, the Commissioner must enter that amount in the holding account in respect of the person from whose salary or wages the deduction was made.
+(2) As soon as practicable after receiving that employment income information, the Commissioner must enter that amount in the holding account in respect of the person from whose salary or wages the deduction was made.
 
 (3) Subject to [sections 75 to 77](#DLM379053), as soon as practicable after entering an amount in the holding account under this section, the Commissioner must pay the amount to the provider of the relevant KiwiSaver scheme, without further authority than this section.
 
@@ -2021,12 +2061,14 @@ Any amount that is held by the Commissioner under [section 70(2)](#DLM379044) is
 
 (5) This section is subject to [sections 70](#DLM379044) and [71](#DLM379046).
 
-(6) The Commissioner is entitled, for the purpose of subsection (1)(a), to assume, in the absence of information to the contrary, that amounts entered on an employer monthly schedule have been deducted from salary or wages.
+(6) The Commissioner is entitled, for the purpose of subsection (1)(a), to assume, in the absence of information to the contrary, that amounts included in employment income information have been deducted from salary or wages.
 
 <details><summary>Amendment history</summary>
 
-- Section 73(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 73(1)(b): amended, on 1 April 2019, by [section 383(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 73(2): amended, on 1 April 2019, by [section 383(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 73(3): amended (with effect on 1 July 2007), on 19 December 2007, by [section 51](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107249) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 73(6): amended, on 1 April 2019, by [section 383(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -2341,19 +2383,22 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (1) An employer must pay all amounts of employer contributions to the Commissioner.
 
-(2) The payment of an amount of employer contribution must be accompanied by a PAYE payment form.
+(2) The payment of an amount of employer contribution must be accompanied by the relevant employment income information.
 
 (3) If the employer is not a private domestic worker, the contribution must be paid to the Commissioner within the time prescribed in [section RA 15](../2007/97-income-tax-act-2007.md#DLM1519761) of the Income Tax Act 2007 for the payment of amounts of tax withheld relating to the payment of salary or wages to which the contribution relates, as if the contribution were an amount of tax.
 
-(4) If the employer is a private domestic worker, the contribution must be paid to the Commissioner within the time prescribed in [sections RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), and [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of that Act for the payment of tax relating to the payment of salary or wages to which the contribution relates, as if the contribution were tax.
+(4) If the employer is a private domestic worker, the contribution must be paid to the Commissioner within the time prescribed in [sections RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), and [RD 4(4)](../2007/97-income-tax-act-2007.md#DLM1519944) of that Act for the payment of tax relating to the payment of salary or wages to which the contribution relates, as if the contribution were tax.
 
-(5) The employer must include details of employer contributions paid in respect of each employee on the employer monthly schedule for the payments of salary or wages to which the contribution relates.
+(5) The employer must include details of employer contributions paid in respect of each employee in their employment income information for the payments of salary or wages to which the contribution relates.
 
 (6) For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), to the extent to which an employer fails to comply with subsection (5) in respect of an amount of employer contribution that the employer must pay to the Commissioner, that amount is treated as a short payment for the PAYE period for which the failure occurs.
 
 <details><summary>Amendment history</summary>
 
 - Section 93: substituted, on 1 April 2008, by [section 60](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107259) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 93(2): amended, on 1 April 2019, by [section 384(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175840) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 93(4): amended, on 1 April 2019, by [section 384(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175840) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 93(5): amended, on 1 April 2019, by [section 384(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175840) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -2400,12 +2445,18 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 #### 97 Commissioner must give notice if employer contributions not remitted
 
-(1) This section applies if—
+(1) This section applies for a PAYE period when—
 
-- (a) an employer, for a PAYE period, shows a payment of employer contribution under this subpart on either or both of a remittance certificate or an employer monthly schedule; and
-- (b) the payment is not received in full by the Commissioner by the time the Commissioner receives either or both of the remittance certificate or the employer monthly schedule for that PAYE period.
+- (a) an employer is required to provide a return in relation to an amount of employer contribution under this subpart, and includes a reference to the payment in their employment income information under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
+- (b) the Commissioner does not receive the payment in full by the due date for the payment.
 
-(2) The Commissioner must give notice to the employer that the payment has not been received.
+(2) The Commissioner must notify the employer that the payment has not been received.
+
+<details><summary>Amendment history</summary>
+
+- Section 97: replaced, on 1 April 2019, by [section 385](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175841) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM379095"></a>
 
@@ -2413,10 +2464,10 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 (1) This section applies if—
 
-- (a) an employer, for a PAYE period, shows payments of employer contribution under this subpart on either or both of a remittance certificate or an employer monthly schedule; and
-- (b) the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer’s employees is less than the amounts shown on either or both of the remittance certificate or employer monthly schedule in respect of those matters.
+- (a) an employer, for a PAYE period, shows payments of employer contribution under this subpart in their employment income information; and
+- (b) the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer’s employees is less than the amounts shown in the employment income information in respect of those matters.
 
-(2) The amount of employer contribution (gross of any ESCT payable under the ESCT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown on the remittance certificate and employer monthly schedule in respect of total deductions.
+(2) The amount of employer contribution (gross of any ESCT payable under the ESCT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown in their employment income information in respect of total deductions.
 
 (3) In this section, **total deductions** means the total of the following:
 
@@ -2428,6 +2479,9 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 <details><summary>Amendment history</summary>
 
+- Section 98(1)(a): amended, on 1 April 2019, by [section 386(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175843) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 98(1)(b): amended, on 1 April 2019, by [section 386(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175843) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 98(2): amended, on 1 April 2019, by [section 386(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175843) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 98(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3)(c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -2443,11 +2497,12 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), an employer is treated as having an amount of short payment for a PAYE period equal to the difference between—
 
 - (a) the amount of employer contribution that is treated as received by the Commissioner under [section 98(2)](#DLM379095) of this Act for the PAYE period; and
-- (b) the amount, for the PAYE period, of employer contribution shown on either or both of a PAYE payment form and an employer monthly schedule in accordance with this subpart.
+- (b) the amount, for the PAYE period, of employer contribution included in their employment income information in accordance with this subpart.
 
 <details><summary>Amendment history</summary>
 
 - Section 98A: inserted, on 1 April 2008, by [section 62](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107262) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98A(b): amended, on 1 April 2019, by [section 387](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175844) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -2457,8 +2512,8 @@ For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#
 
 (1) This section applies if—
 
-- (a) an employer, for a PAYE period, shows payments of employer contribution under this subpart on a remittance certificate or employer monthly schedule in respect of more than 1 of the employer’s employees; and
-- (b) the total amount received by the Commissioner for that PAYE period in respect of employer contribution under this subpart is less than the amounts shown on the remittance certificate and employer monthly schedule in respect of all of those employees.
+- (a) an employer, for a PAYE period, shows payments of employer contribution under this subpart in their employment income information in respect of more than 1 of the employer’s employees; and
+- (b) the total amount received by the Commissioner for that PAYE period in respect of employer contribution under this subpart is less than the amounts shown in the employment income information in respect of all of those employees.
 
 (2) For the purposes of this subpart, the amount of employer contribution (gross of any ESCT) that the Commissioner is treated as receiving for any one employee is given by the following formula:
 
@@ -2466,9 +2521,9 @@ a × b ÷ c
 
 where—
 
-- (a) is the total employer contributions received by the Commissioner under this subpart for all of the employer’s employees for the month to which the employer monthly schedule relates
-- (b) is the employer contribution shown on the employer monthly schedule for the relevant employee for the month to which the employer monthly schedule relates
-- (c) is the total employer contributions shown on either or both of the remittance certificate or employer monthly schedule for all of the employer’s employees for the month to which the employer monthly schedule relates.
+- (a) is the total employer contributions received by the Commissioner under this subpart for all of the employer’s employees for the month:
+- (b) is the employer contribution included in their employment income information for the relevant employee for the month referred to in item a:
+- (c) is the total employer contributions included in their employment income information for all the employer’s employees for the month referred to in item a.
 
 (3) Subsection (2) does not prevent the provider of a KiwiSaver scheme from crediting amounts on the basis provided for in the trust deed or other document governing employer contributions, rather than in accordance with the calculation under subsection (2).
 
@@ -2476,6 +2531,11 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Section 99(1)(a): amended, on 1 April 2019, by [section 388(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 99(1)(b): amended, on 1 April 2019, by [section 388(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 99(2) formula item a: replaced, on 1 April 2019, by [section 388(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 99(2) formula item b: replaced, on 1 April 2019, by [section 388(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 99(2) formula item c: replaced, on 1 April 2019, by [section 388(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175845) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 99(2): amended, on 1 April 2008, by [section 63(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 99(4): added, on 1 April 2008, by [section 63(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -2813,15 +2873,27 @@ For a payment of gross salary or wages to an employee, an employer does not have
 
 <a id="DLM379102"></a>
 
-### Subpart 4 Contributions holiday
+### Subpart 4 Savings suspension
 
-### Applications for contributions holiday
+<details><summary>Amendment history</summary>
+
+- Part 3 subpart 4 heading: replaced, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Applications for savings suspension
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379104"></a>
 
-#### 102 Who may apply for contributions holiday
+#### 102 Who may apply for savings suspension
 
-A person to whom [subpart 1](#DLM379030) (deductions of contributions from salary or wages) applies may apply to the Commissioner for a contributions holiday—
+A person to whom [subpart 1](#DLM379030) (deductions of contributions from salary or wages) applies may apply to the Commissioner for a savings suspension—
 
 - (a) at any time after the Commissioner receives the first contribution in respect of that person, if the person is suffering, or likely to suffer, financial hardship; or
 - (b) at any time after 12 months have expired since the earlier of—
@@ -2831,6 +2903,8 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
 
 <details><summary>Amendment history</summary>
 
+- Section 102 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 102: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 102(b)(ii): amended, on 19 December 2007, by [section 67](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107295) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 102(b)(iii): added, on 19 December 2007, by [section 67](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107295) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -2838,118 +2912,217 @@ A person to whom [subpart 1](#DLM379030) (deductions of contributions from salar
 
 <a id="DLM379105"></a>
 
-#### 103 How to apply for contributions holiday
+#### 103 How to apply for savings suspension
 
-(1) An application for a contributions holiday may be made by any means that the Commissioner accepts.
+(1) An application for a savings suspension may be made by any means that the Commissioner accepts.
 
 (2) The application must tell the Commissioner—
 
 - (a) the person’s name and address; and
 - (b) the person’s tax file number; and
-- (c) the name and address of each of the person’s employers to whom the person intends that the holiday will apply; and
-- (d) the period of time for which the holiday is required; and
+- (c) the name and address of each of the person’s employers to whom the person intends that the suspension will apply; and
+- (d) the period of time for which the suspension is required; and
 - (e) in the case of an application made under [section 102(a)](#DLM379104), details of the financial hardship; and
 - (f) any other information that the Commissioner requires.
 
+<details><summary>Amendment history</summary>
+
+- Section 103 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 103(1): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 103(2)(c): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 103(2)(d): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="DLM379106"></a>
 
-#### 104 Granting of contributions holiday
+#### 104 Granting of savings suspension
 
-(1) The Commissioner must accept an application for a contributions holiday, and grant a contributions holiday, if the Commissioner is satisfied that the person meets the requirements of [section 102](#DLM379104), and the application is made in accordance with [section 103](#DLM379105).
+(1) The Commissioner must accept an application for a savings suspension, and grant a savings suspension, if the Commissioner is satisfied that the person meets the requirements of [section 102](#DLM379104), and the application is made in accordance with [section 103](#DLM379105).
 
-(2) A contributions holiday granted in respect of an application made under [section 102(a)](#DLM379104) must be granted for a period of 3 months, unless the Commissioner agrees to a longer period.
+(2) A savings suspension granted in respect of an application made under [section 102(a)](#DLM379104) must be granted for a period of 3 months, unless the Commissioner agrees to a longer period.
 
-(3) A contributions holiday granted in respect of an application made under [section 102(b)](#DLM379104) must be granted for—
+(3) A savings suspension granted in respect of an application made under [section 102(b)](#DLM379104) must be granted for—
 
 - (a) a minimum period of 3 months; and
 - (b) a maximum period of whichever is the shorter of—
-  - (i) 5 years; or
+  - (i) 1 year; or
   - (ii) the period specified in the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 104 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 104(1): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 104(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 104(3): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 104(3)(b)(i): replaced, on 1 April 2019, by [section 317](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55659) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379107"></a>
 
-#### 105 Commissioner must give notice of grant of contributions holiday
+#### 105 Commissioner must give notice of grant of savings suspension
 
-(1) The Commissioner must, as soon as practicable after granting a contributions holiday, give notice—
+(1) The Commissioner must, as soon as practicable after granting a savings suspension, give notice—
 
-- (a) to the person who applied for the holiday—
-  - (i) that the holiday has been granted; and
-  - (ii) of the date on which the holiday will end; and
+- (a) to the person who applied for the suspension—
+  - (i) that the suspension has been granted; and
+  - (ii) of the date on which the suspension will end; and
 - (b) to each relevant employer—
-  - (i) that a contributions holiday has been granted in respect of the person; and
+  - (i) that a savings suspension has been granted in respect of the person; and
   - (ii) that the employer must stop making deductions of contributions from the salary or wages of the person; and
 - (c) to the provider of the person’s KiwiSaver scheme—
-  - (i) that a contributions holiday has been granted in respect of the person; and
+  - (i) that a savings suspension has been granted in respect of the person; and
   - (ii) of the names of the relevant employers; and
-  - (iii) that deductions of contributions may not be made from the salary or wages paid to the person by the relevant employers during the period of the holiday.
+  - (iii) that deductions of contributions may not be made from the salary or wages paid to the person by the relevant employers during the period of the suspension.
 
-(2) In this section, **relevant employer** means each employer to whom the person stated, in the application for the contributions holiday, that the contributions holiday was intended to apply.
+(2) In this section, **relevant employer** means each employer to whom the person stated, in the application for the savings suspension, that the savings suspension was intended to apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 105 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(1): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(1)(a): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(1)(a)(i): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(1)(a)(ii): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(1)(b)(i): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(1)(c)(i): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(1)(c)(iii): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 105(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379109"></a>
 
-#### 106 When deductions stop at start of contributions holiday
+#### 106 When deductions stop at start of savings suspension
 
 If an employer is notified under [section 105](#DLM379107), [subpart 1](#DLM379030) ceases to apply—
 
-- (a) to the employer in respect of the person who applied for the contributions holiday; and
+- (a) to the employer in respect of the person who applied for the savings suspension; and
 - (b) with effect on the next payment of salary or wages that the employer calculates after the date on which the employer receives the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 106 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 106(a): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379110"></a>
 
-#### 107 Employers to whom contributions holiday applies
+#### 107 Employers to whom savings suspension applies
 
-A contributions holiday granted under this subpart, while it is in force,—
+A savings suspension granted under this subpart, while it is in force,—
 
-- (a) has effect, subject to [section 108](#DLM379111), in respect of each employer to whom the person stated, in the application for the contributions holiday, that the contributions holiday was intended to apply; and
+- (a) has effect, subject to [section 108](#DLM379111), in respect of each employer to whom the person stated, in the application for the savings suspension, that the savings suspension was intended to apply; and
 - (b) may be used, if the person chooses, in respect of any other employer.
+
+<details><summary>Amendment history</summary>
+
+- Section 107 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 107: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 107(a): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379111"></a>
 
-#### 108 Contributions holidays have 3-month minimum life
+#### 108 Savings suspensions have 3-month minimum life
 
 (1) The purpose of this section is to prevent employees requesting employers to stop and start deductions of contributions too often.
 
-(2) No contributions holiday may be used in respect of an employer for less than 3 months unless the employer agrees.
+(2) No savings suspension may be used in respect of an employer for less than 3 months unless the employer agrees.
 
-### End of contributions holiday
+<details><summary>Amendment history</summary>
+
+- Section 108 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 108(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### End of savings suspension
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379113"></a>
 
-#### 109 Commissioner must give notice before contributions holiday ends
+#### 109 Commissioner must give notice before savings suspensions ends
 
-The Commissioner must give notice to a person who is on a contributions holiday before the holiday ends.
+The Commissioner must give notice to a person who is on a savings suspension before the suspension ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 109 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 109: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379114"></a>
 
-#### 110 Commissioner must give notice to employer of end of contributions holiday
+#### 110 Commissioner must give notice to employer of end of savings suspension
 
-The Commissioner must give notice to each affected employer known to the Commissioner, as soon as practicable after the end of a contributions holiday,—
+The Commissioner must give notice to each affected employer known to the Commissioner, as soon as practicable after the end of a savings suspension,—
 
-- (a) of the date on which the contributions holiday ended; and
+- (a) of the date on which the savings suspension ended; and
 - (b) that the employer must start making deductions of contributions from the salary or wages of the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 110 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 110: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 110(a): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379115"></a>
 
-#### 111 When deductions start at end of contributions holiday
+#### 111 When deductions start at end of savings suspension
 
-(1) If an employer is notified under [section 110](#DLM379114) about the end of a person’s contributions holiday, or under [section 112](#DLM379117) about the revocation of a person’s contributions holiday, [subpart 1](#DLM379030) applies—
+(1) If an employer is notified under [section 110](#DLM379114) about the end of a person’s savings suspension, or under [section 112](#DLM379117) about the revocation of a person’s savings suspension, [subpart 1](#DLM379030) applies—
 
 - (a) to the employer in respect of that person; and
 - (b) with effect on the next payment of salary or wages that the employer calculates after the date on which the employer receives the notice.
 
-(2) This section is subject to any new contributions holiday that is granted under this subpart.
+(2) This section is subject to any new savings suspension that is granted under this subpart.
 
-### Revocation and reinstatement of contributions holiday
+<details><summary>Amendment history</summary>
+
+- Section 111 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 111(1): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 111(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+### Revocation and reinstatement of savings suspension
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379117"></a>
 
-#### 112 Revocation and reinstatement of contributions holiday
+#### 112 Revocation and reinstatement of savings suspension
 
-(1) Subject to [section 108](#DLM379111), a person may at any time revoke his or her contributions holiday in respect of an employer by giving notice to the employer requiring the employer to start making deductions from salary or wages under [subpart 1](#DLM379030).
+(1) Subject to [section 108](#DLM379111), a person may at any time revoke his or her savings suspension in respect of an employer by giving notice to the employer requiring the employer to start making deductions from salary or wages under [subpart 1](#DLM379030).
 
-(2) A person may at any time reinstate his or her contributions holiday in respect of an employer by giving notice to the employer requiring the employer to stop making deductions from salary or wages under [subpart 1](#DLM379030).
+(2) A person may at any time reinstate his or her savings suspension in respect of an employer by giving notice to the employer requiring the employer to stop making deductions from salary or wages under [subpart 1](#DLM379030).
 
-(3) [Sections 106](#DLM379109) and [108](#DLM379111) apply, with necessary modifications, as if the reinstatement of a contributions holiday were the granting of a contributions holiday.
+(3) [Sections 106](#DLM379109) and [108](#DLM379111) apply, with necessary modifications, as if the reinstatement of a savings suspension were the granting of a savings suspension.
+
+<details><summary>Amendment history</summary>
+
+- Section 112 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 112(1): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 112(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 112(3): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM4869313"></a>
 
@@ -3005,16 +3178,23 @@ The Commissioner must give notice to each affected employer known to the Commiss
 
 <a id="DLM379121"></a>
 
-#### 114 Refunds if employee loses, etc, contributions holiday notice
+#### 114 Refunds if employee loses, etc, savings suspension notice
 
 (1) This section applies if—
 
-- (a) an employee has a contributions holiday that has not yet ended; and
+- (a) an employee has a savings suspension that has not yet ended; and
 - (b) the employee starts new employment, but cannot comply with [section 22(1)(c)(ii)](#DLM378854).
 
 (2) The employer may, at any time after the employee complies with [section 22(1)(c)(ii)](#DLM378854), refund to the employee any contributions that were deducted from the employee’s salary or wages before the employee complied.
 
 (3) The Commissioner may refund that money to the employee if the money is held by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 114 heading: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 114(1)(a): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379122"></a>
 
@@ -5907,6 +6087,22 @@ Non-compliance with either **financial markets legislation**, as defined in [sec
 
 </details>
 
+<a id="LMS182404"></a>
+
+#### 241 Protection from non-compliance: Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019
+
+Non-compliance with an enactment related to securities is ignored if the non-compliance—
+
+- (a) results from the enactment of [sections 242](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145165), [289](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55633), [309 to 318](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145206), [320](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667), and [321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019; and
+- (b) relates to a product disclosure statement, or to information lodged on the relevant disclosure register, under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); and
+- (c) the period of the non-compliance ends before 1 September 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 241: inserted, on 1 April 2019, by [section 319](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145212) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
 <a id="DLM379487"></a>
 
 ## Schedule 1 KiwiSaver scheme rules
@@ -6060,7 +6256,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 (1) For each pay period, an employee member must contribute to the KiwiSaver scheme at least the minimum contribution rate of that employee’s salary or wages in accordance with [sections 64 to 68](#DLM379037).
 
-(2) Subclause (1) does not apply if the employee is taking a contributions holiday or for the period that the employee has a valid non-deduction notice under [section 112B](#DLM4869313) that they have given to their employer.
+(2) Subclause (1) does not apply if the employee is taking a savings suspension or for the period that the employee has a valid non-deduction notice under [section 112B](#DLM4869313) that they have given to their employer.
 
 (3) For the purposes of this clause, a member does not contribute to the KiwiSaver scheme, if the contributions are made for a purpose other than—
 
@@ -6069,6 +6265,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 3(2): amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 1 clause 3(2): amended (with effect on 1 July 2012), on 2 November 2012, by [section 238(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505239) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -6493,9 +6690,16 @@ If a member dies, the manager must,—
 
 <a id="DLM379711"></a>
 
-#### 15 Contributions holiday
+#### 15 Savings suspension
 
-An employee member may, at any time, take a contributions holiday in accordance with [subpart 4](#DLM379102) of Part 3.
+An employee member may, at any time, take a savings suspension in accordance with [subpart 4](#DLM379102) of Part 3.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15 heading: replaced, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 1 clause 15: amended, on 1 April 2019, by [section 321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55668) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM379712"></a>
 
@@ -6771,6 +6975,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 308–321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55654)
+
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 374–389](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
@@ -6799,9 +7005,9 @@ Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 201
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232)
 
-Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
-
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [sections 210](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819777), [211](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389054)
+
+Student Loan Scheme Act 2011 (2011 No 62): [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446)
 
 [KiwiSaver Amendment Act 2011](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638116) (2011 No 8)
 
