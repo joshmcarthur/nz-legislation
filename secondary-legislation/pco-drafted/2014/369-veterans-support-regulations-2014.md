@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 April 2019
 
 Jerry Mateparae, Governor-General
 
@@ -954,23 +954,23 @@ For the purposes of [section 153(5)](../../../act/public/2014/56-veterans-suppor
 
 (1) This regulation specifies the rates of veteran’s pension payable under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Act (subject to any abatement under [section 171](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537722) of the Act).
 
-(2) The single living alone rate is $463.04 per week.
+(2) The single living alone rate is $475.42 per week.
 
-(3) The single sharing accommodation rate is $425.55 per week.
+(3) The single sharing accommodation rate is $437.14 per week.
 
-(4) The relationship rate is $350.76 per week.
+(4) The relationship rate is $360.42 per week.
 
-(5) The relationship (partner not receiving superannuation or pension) rate is $664.68 per week.
+(5) The relationship (partner not receiving superannuation or pension) rate is $682.86 per week.
 
-(6) The relationship (partner not receiving superannuation or pension) legacy rate is $701.52 per week.
+(6) The relationship (partner not receiving superannuation or pension) legacy rate is $720.84 per week.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 42(2): amended, on 1 April 2018 (immediately after being amended by [regulation 4(1)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(6)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
-- Regulation 42(3): amended, on 1 April 2018 (immediately after being amended by [regulation 4(2)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(7)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
-- Regulation 42(4): amended, on 1 April 2018 (immediately after being amended by [regulation 4(3)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(8)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
-- Regulation 42(5): amended, on 1 April 2018 (immediately after being amended by [regulation 4(4)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(9)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
-- Regulation 42(6): amended, on 1 April 2018 (immediately after being amended by [regulation 4(5)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644)), by [regulation 4(10)](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11644) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
+- Regulation 42(2): amended, on 1 April 2019 (immediately after being amended by [regulation 4(1)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(6)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
+- Regulation 42(3): amended, on 1 April 2019 (immediately after being amended by [regulation 4(2)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(7)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
+- Regulation 42(4): amended, on 1 April 2019 (immediately after being amended by [regulation 4(3)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(8)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
+- Regulation 42(5): amended, on 1 April 2019 (immediately after being amended by [regulation 4(4)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(9)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
+- Regulation 42(6): amended, on 1 April 2019 (immediately after being amended by [regulation 4(5)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070)), by [regulation 4(10)](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156070) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
 
 </details>
 
@@ -1534,12 +1534,12 @@ VANZ may require a veteran to return a treatment card if—
 
 #### 74 Allowance payable under Part 1 of Schedule 1 of Act
 
-The amount of the allowance payable under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [regulation 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956, and under [Part 1](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618940) of Schedule 1 of the Act, is $32.07 a week.
+The amount of the allowance payable under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 and [regulation 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) of the War Pensions Regulations 1956, and under [Part 1](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618940) of Schedule 1 of the Act, is $32.61 a week.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 74: replaced, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans' Support Amendment Regulations 2017 (LI 2017/37).
-- Regulation 74: amended, on 1 April 2018, by [regulation 5](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11645) of the Veterans’ Support Amendment Regulations 2018 (LI 2018/28).
+- Regulation 74: amended, on 1 April 2019, by [regulation 5](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156071) of the Veterans’ Support Amendment Regulations 2019 (LI 2019/44).
 
 </details>
 
@@ -2380,13 +2380,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Veterans' Support Amendment Regulations 2019](../2019/44-veterans-support-amendment-regulations-2019.md#LMS156063) (LI 2019/44)
+
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
 [Veterans’ Support Amendment Regulations (No 3) 2018](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79323) (LI 2018/167)
 
 [Veterans' Support Amendment Regulations (No 2) 2018](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45675) (LI 2018/95)
-
-[Veterans' Support Amendment Regulations 2018](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11637) (LI 2018/28)
 
 [Veterans' Support Amendment Regulations (No 4) 2017](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510000) (LI 2017/310)
 
