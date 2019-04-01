@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 28 September 1993
 
@@ -15828,7 +15828,7 @@ A liquidator of a company has power to—
 (2) After paying the claims referred to in subclause (1), the liquidator must next pay, to the extent that they remain unpaid, the following claims:
 
 - (a) subject to [clause 3(1)](#DLM323554), all wages or salary of any employee, whether or not earned wholly or in part by way of commission, and whether payable for time or for piece work, in respect of services provided to the company during the 4 months before the commencement of the liquidation:
-- (aa) subject to [clause 3(1)](#DLM323554), all untransferred amounts of an employee's payroll donations by an employer or PAYE intermediary under [section 24Q](../1994/166-tax-administration-act-1994.md#DLM2687906) of the Tax Administration Act 1994 during the 4 months before the commencement of the liquidation:
+- (aa) subject to [clause 3(1)](#DLM323554), all untransferred amounts of an employee's payroll donations by an employer or PAYE intermediary under section 169B of the Tax Administration Act 1994 during the 4 months before the commencement of the liquidation:
 - (b) subject to [clause 3(1)](#DLM323554), any holiday pay payable to an employee on the termination of his or her employment before, or because of, the commencement of the liquidation:
 - (c) subject to [clause 3(1)](#DLM323554), any compensation for redundancy owed to an employee that accrues before, or because of, the commencement of the liquidation:
 - (d) subject to [clause 3(1)](#DLM323554), amounts deducted by the company from the wages or salary of an employee in order to satisfy obligations of the employee (including amounts payable to the Commissioner of Inland Revenue in accordance with [section 163(1)](../1991/142-child-support-act-1991.md#DLM256575) of the Child Support Act 1991 and [section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456) of the Tax Administration Act 1994 as applied by [section 70](../2011/62-student-loan-scheme-act-2011.md#DLM3180159) of the Student Loan Scheme Act 2011):
@@ -15855,6 +15855,7 @@ A liquidator of a company has power to—
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 1(2)(aa): inserted, on 6 January 2010, by [section 862](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179067) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 7 clause 1(2)(aa): amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 7 clause 1(2)(d): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule 7 clause 1(3) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule 7 clause 1(3)(b) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -16090,7 +16091,7 @@ For the purposes of [section 236A](#DLM6183122), an **interest class** may be de
 - (c) [clauses 3](#DLM7144923) and [4](#DLM7144924) apply instead of [sections 287](#DLM321967) and [288(1)](#DLM321969) and (2):
 - (d) [clause 5](#DLM7144925) applies instead of [section 268](#DLM321932):
 - (e) references in that Part to [section 241(4)](#DLM321678), [268](#DLM321932), [287](#DLM321967), or [288(1)](#DLM321969) or (2) (or to a provision of any of those sections) must be taken as references to the relevant replacement clause or clauses under paragraphs (b) to (d) (or to the relevant replacement provision):
-- (f) section [257(1)(a)(ii)(C)](#DLM321914) and (1)(a)(iii) does not apply:
+- (f) [section 257(1)(a)(ii)(C) and (1)(a)(iii)](#DLM321914) does not apply:
 - (g) all other necessary modifications must be made.
 
 (2) A document may be served on an association for the purposes of this schedule and [Part 16](#DLM321666) as follows:
@@ -16432,6 +16433,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2018 (2018 No 27): [Part 6](../2018/27-statutes-amendment-act-2018.md#DLM7227073)
 
 Companies (Maximum Priority Amount) Order 2018 (LI 2018/146): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md)
+
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) (as amended by [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55109) (2019 No 5))
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
