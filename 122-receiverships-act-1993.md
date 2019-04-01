@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 April 2019
 
 **Assent:** 28 September 1993
 
@@ -67,7 +67,7 @@ but does not include a receiver
 
 **grantor** means the person in respect of whose property a receiver is, or may be, appointed
 
-**inventory** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+**inventory** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
 **liquidator** means a liquidator appointed under [Part 16](105-companies-act-1993.md#DLM321666) of the Companies Act 1993; and **liquidation** has a corresponding meaning
 
@@ -77,7 +77,7 @@ but does not include a receiver
 
 **mortgagee** includes a person from time to time deriving title under the original mortgagee; but does not include a receiver
 
-**new value** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+**new value** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
 **Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the Insolvency Act 2006 and having charge of that estate
 
@@ -85,7 +85,7 @@ but does not include a receiver
 
 **preferential claims** means the claims referred to in [Schedule 7](105-companies-act-1993.md#DLM323545) of the Companies Act 1993 (except [clause 1(1)](105-companies-act-1993.md#DLM323546) of that schedule)
 
-**proceeds** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+**proceeds** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
 **property** includes—
 
@@ -97,7 +97,7 @@ but does not include a receiver
 
 **property in receivership** means property in respect of which a receiver is appointed
 
-**purchase money security interest** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+**purchase money security interest** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
 **receiver** means a receiver, or a manager, or a receiver and manager in respect of any property appointed—
 
@@ -116,10 +116,10 @@ whether or not the person appointed is empowered to sell any of the property in 
 - (a) a company, has the same meaning as in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993:
 - (b) a society registered under the [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405), means the Registrar of Industrial and Provident Societies:
 - (c) a society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md), means the Registrar of Incorporated Societies:
-- (d) a friendly society or a credit union registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), means the Registrar of Friendly Societies and Credit Unions:
+- (d) a friendly society or a credit union registered or incorporated under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), means the Registrar of Friendly Societies and Credit Unions:
 - (e) any other body corporate registered under any enactment, means any person discharging the powers, functions, and duties of a registrar under that enactment
 
-**security agreement** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
+**security agreement** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
 **security interest** has the same meaning as in[section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999.
 
@@ -140,6 +140,7 @@ whether or not the person appointed is empowered to sell any of the property in 
 - Section 2(1) **purchase money security interest**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **receiver** paragraph (c): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) **Registrar** paragraph (a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **Registrar** paragraph (d): amended, on 1 April 2019, by [section 61(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36789) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2(1) **security agreement**: added, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **security interest**: added, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 
@@ -1418,6 +1419,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 61](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36789)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
