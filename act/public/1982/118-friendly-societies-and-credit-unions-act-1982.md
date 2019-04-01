@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 1 December 1982
 
@@ -58,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**association** means an association of credit unions registered as such under [Part 3](#DLM60280)
+**association** means an association of credit unions incorporated under [Part 3](#DLM60280) in accordance with [section 146](#DLM60892)
 
 **bank** means a person carrying on in New Zealand the business of banking; and includes the Reserve Bank of New Zealand, the Post Office Bank Limited, any private savings bank company's successor under the [Private Savings Banks (Transfer of Undertakings) Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md), and any trustee bank's successor company constituted under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
@@ -68,11 +68,16 @@ In this Act, unless the context otherwise requires,—
 
 **central body** means a body of persons which has the control of the fund or funds to which a branch of a society is bound to contribute, and which also has responsibilities under this Act in relation to that branch
 
-**committee** and **committee of management** mean the directing body of a society or branch, by whatever name that body is known
+**committee** and **committee of management** mean the directing body of a society or branch or a credit union, by whatever name that body is known
 
-**credit union** means any society or body of persons registered or deemed to be registered as a credit union under [Part 3](#DLM60280); and, unless otherwise provided by this Act and with any necessary modifications, includes an association of credit unions
+**credit union**—
+
+- (a) means a credit union incorporated under [Part 3](#DLM60280) in accordance with [section 100B](#LMS184807); and
+- (b) subject to [section 146(8)](#DLM60892) and with any necessary modifications, includes an association of credit unions incorporated under [Part 3](#DLM60280) in accordance with section 146
 
 **document** includes all instruments by way of security and title, membership and other registers, and all documents and records; but does not include accounting records
+
+**financial product** has the meaning given in [section 7(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
 
 **financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
 
@@ -92,7 +97,12 @@ In this Act, unless the context otherwise requires,—
 
 **non-GAAP standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**officer**, in relation to a registered society or branch or credit union, includes any trustee, treasurer, secretary, or member of the committee of management of the society, branch, or credit union, and any person appointed by the society or branch or credit union to sue and be sued on its behalf
+**officer**,—
+
+- (a) in relation to a registered society or branch, includes any trustee, treasurer, secretary, or member of the committee of management of the society or branch, and any person appointed by the society or branch to sue and be sued on its behalf; and
+- (b) in relation to a credit union, means a person who—
+  - (i) is a member of the credit union’s committee of management; or
+  - (ii) holds any other office provided for in the credit union’s rules
 
 **persons claiming through a member** includes the nominee of the member where nomination is allowed
 
@@ -100,13 +110,11 @@ In this Act, unless the context otherwise requires,—
 
 **qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013
 
-**registered** means received by the Registrar and sealed with his seal of office
+**registered** means registered in a register maintained by the Registrar for the purposes of this Act
 
 **registered society or branch** means a society or branch registered or deemed to be registered under [Part 2](#DLM59827)
 
 **Registrar** means the Registrar of Friendly Societies and Credit Unions, and, where a Deputy Registrar of Friendly Societies and Credit Unions is lawfully acting, includes that Deputy Registrar
-
-**Revising Barrister** means the Solicitor-General; and includes any Crown Counsel in the Crown Law Office
 
 **share**, in relation to a credit union, means a share in the capital of that credit union
 
@@ -124,20 +132,39 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **association**: amended, on 1 April 2019, by [section 4(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2 **bank**: amended, on 1 July 1997, pursuant to [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md) of the Companies Act Repeal Act 1993 (1993 No 126).
 - Section 2 **bank**: amended, on 30 June 1995, pursuant to [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md) of the Banking Act Repeal Act 1995 (1995 No 32).
 - Section 2 **bank**: amended, on 10 September 1993, pursuant to [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 **bank**: amended, on 8 April 1992, pursuant to [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 **bank**: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2 **committee** and **committee of management**: amended, on 1 April 2019, by [section 4(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 2 **credit union**: replaced, on 1 April 2019, by [section 4(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2 **exempt society** or **exempt branch** or **exempt credit union**: repealed, on 1 April 2014, by [section 64(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **financial product**: inserted, on 1 April 2019, by [section 4(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2 **financial statements**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 **licensed auditor**: repealed, on 1 April 2014, by [section 64(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2 **non-GAAP standard**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **officer**: replaced, on 1 April 2019, by [section 4(5)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2 **qualified auditor**: inserted, on 1 April 2014, by [section 64(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **registered**: replaced, on 1 April 2019, by [section 4(6)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 2 **registered audit firm**: repealed, on 1 April 2014, by [section 64(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740399) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **Revising Barrister**: repealed, on 1 April 2019, by [section 4(7)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184566"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS187730) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 April 2019, by [section 5](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223329) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -195,16 +222,38 @@ In this Act, unless the context otherwise requires,—
 
 (2) All documents or information required by or pursuant to this Act to be sent to the Registrar shall be deposited with the rules of the society, branch, or credit union to which the documents respectively relate and, together with such observations thereon as he thinks fit, shall be registered or recorded by the Registrar.
 
+(2A) Any register may—
+
+- (a) be an electronic register; or
+- (b) be kept in any other manner that the Registrar thinks fit.
+
+(2B) The Registrar may amend any register if—
+
+- (a) a society, branch, or credit union informs the Registrar of information that is different from the information entered on the register; or
+- (b) the Registrar is satisfied at any time that the register contains a typographical error or a mistake, or omits information supplied to the Registrar.
+
 (3) The following documents or information contained in any register shall be open to inspection by the public during ordinary office hours on payment of the prescribed fee (if any):
 
 - (a) in respect of any registered society or branch, the rules and any amendments, notices of change of registered office and of the appointment of new trustees, annual returns, actuarial reports (except those requested by the Registrar pursuant to [section 74(4)](#DLM60235)), notices of change of name and of special resolutions, and any order or award of the Registrar relating to the dissolution or suspension of any business, or the cancellation or suspension of registration of the society or branch:
-- (b) in respect of any credit union, the rules and any amendments, notices of change of registered office and of the appointment of new trustees, annual returns, notices of change of name and of special resolutions, and any order or award of the Registrar relating to the dissolution or suspension of any business, or the cancellation or suspension of registration of the credit union.
+- (b) in respect of any credit union,—
+  - (i) the rules and any amendments, notices of change of registered office and of the appointment of officers, annual returns, and notices of change of name and of special resolutions:
+  - (ii) details of any action taken by the Registrar under [section 139](#DLM60879) in relation to the credit union:
+  - (iii) if the credit union is removed from the register under [section 140](#DLM60880), the notice of the removal issued by the Registrar:
+  - (iv) if the credit union is restored to the register under [section 140H](#LMS187098), the notice of the restoration issued by the Registrar.
 
 (4) On payment of the prescribed fee (if any), there shall be sent to any person requesting it in writing a copy of any specified document, except the rules or any amendments, which that person would otherwise be able to inspect pursuant to subsection (3).
 
 (5) The Governor-General may from time to time, by Order in Council, extend or restrict the range of accounting records and documents that are open to inspection by the public.
 
 1909 No 12 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2A): inserted, on 1 April 2019, by [section 6(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223331) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(2B): inserted, on 1 April 2019, by [section 6(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223331) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 5(3)(b): replaced, on 1 April 2019, by [section 6(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223331) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM59818"></a>
 
@@ -425,19 +474,13 @@ A society which is neither a benevolent society nor a working men's club shall n
 
 #### 16 Revising Barrister may examine rules
 
-(1) On receiving the copy of the rules under [section 12](#DLM59830) or [section 19](#DLM59837), the Registrar may, if he thinks fit, refer a copy to the Revising Barrister.
-
-(2) If the Revising Barrister is of the opinion that the objects of the society and the rules comply with the requirements of this Act, he shall advise the Registrar accordingly.
-
-(3) If the Revising Barrister is of opinion that the objects of the society, or any of them, or any of the rules do not comply with the requirements of this Act, he shall notify his opinion in writing to the Registrar, specifying in what particulars the rules or other matters do not so comply; and the Registrar shall then return the rules to the secretary of the society, with a copy of the opinion of the Revising Barrister, and the society may submit amended rules to the Registrar, signed as required under [section 12](#DLM59830).
-
-1909 No 12 s 15
-
 <details><summary>Amendment history</summary>
 
-- Section 16(1): amended, on 20 September 2007, by [section 6](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968301) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 16: repealed, on 1 April 2019, by [section 7](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25278) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM59835"></a>
 
@@ -531,11 +574,16 @@ Friendly Societies Act 1974 s 17 (UK)
 
 #### 23 Amendment of rules
 
-(1) Subject to subsection (2), any amendment of the rules of a society or branch as for the time being registered under this Act shall not be valid until the amendment has been so registered, and for this purpose a copy of the amendment, signed by 3 members and the secretary of the society or of the branch, as the case may be, shall be sent to the Registrar.
+(1) An amendment of the rules of a registered society or branch has no effect until the amendment is registered.
+
+(1A) For the purposes of subsection (1), the following, signed by 3 members and the secretary of the registered society or branch, must be sent to the Registrar:
+
+- (a) a copy of the amendment:
+- (b) a copy of the rules as amended.
 
 (2) Subsection (1) shall not apply to a change in the situation of the registered office of a society or branch; but—
 
-- (a) notice of any change in the situation of the registered office of a society or branch shall be sent to the Registrar and, in the case of a change in the situation of the registered office of a branch, shall be sent to the Registrar through the secretary of the society of which the branch forms part; and
+- (a) notice of any change in the situation of the registered office of a society or branch, and a copy of the rules as amended, shall be sent to the Registrar and, in the case of a change in the situation of the registered office of a branch, shall be sent to the Registrar through the secretary of the society of which the branch forms part; and
 - (b) where notice of such a change is sent to the Registrar under paragraph (a), he shall register it as an amendment of the rules of the society or branch concerned.
 
 (3) No amendment of the rules of a society or branch shall be registered unless the rules as amended contain all the provisions that would be required, in accordance with [Schedule 2](#DLM61326) or [Schedule 3](#DLM61341) or any model rules produced by the Registrar, as the case may be, on an application for the registration of the society or branch.
@@ -546,27 +594,40 @@ Friendly Societies Act 1974 s 17 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 23(1): amended, on 20 September 2007, by [section 8](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968303) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 23(1): replaced, on 1 April 2019, by [section 8(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25279) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 23(1A): inserted, on 1 April 2019, by [section 8(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25279) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 23(2)(a): amended, on 1 April 2019, by [section 8(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25279) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
 <a id="DLM59843"></a>
 
-#### 24 Revising Barrister or actuary may examine amendments
+#### 24 Actuary may examine amendments
 
-(1) All amendments of rules sent to the Registrar may be submitted by him for the perusal of the Revising Barrister in the manner provided by [section 16](#DLM59834) as to rules sent to the Registrar upon an application for the registration of a society, and the Revising Barrister shall consider the amendments in the same manner and give his opinion accordingly.
+(1) *\[Repealed\]*
 
 (2) If in the opinion of the Registrar any amendment of a rule may adversely affect the financial soundness of the society or branch or alters the rates of contribution certified pursuant to [section 15(1)](#DLM59833), the amendment shall not be registered until an actuary has certified in writing that the amendment does not adversely affect the financial soundness of the society or branch or that the altered rates of contributions are appropriate for the business to which they relate.
 
 1909 No 12 ss 28(3), 30(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 24 heading: amended, on 1 April 2019, by [section 9(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25287) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 24(1): repealed, on 1 April 2019, by [section 9(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25287) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 <a id="DLM59844"></a>
 
-#### 25 Acknowledgment of registration of amendment of rules
+#### 25 Registration of amendment of rules
 
-On being satisfied that any amendment of the rules of a registered society or branch complies with and is not contrary to the provisions of this Part, the Registrar shall issue to the society or branch, in respect of that amendment, an acknowledgment of registration which shall be conclusive evidence that the amendment is duly registered.
+On being satisfied that any amendment of the rules of a registered society or branch complies with and is not contrary to the provisions of this Part, the Registrar must register the amendment.
 
-1909 No 12 s 29(1)
+<details><summary>Amendment history</summary>
+
+- Section 25: replaced, on 1 April 2019, by [section 10](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS28154) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM59845"></a>
 
@@ -1040,6 +1101,14 @@ but shall not be obliged to make any investment that he considers to be of an un
 
 (2) Any bank carrying on business in New Zealand may grant, and any registered society or branch may receive, accommodation by way of overdraft in aid of any account established with that bank by that society or branch, and that account may be overdrawn accordingly for a term not exceeding 6 months at any one time unless a longer term or an extension of an existing term is authorised in writing by the Registrar.
 
+(3) This section does not limit what may be done under [section 58A](#LMS184608).
+
+<details><summary>Amendment history</summary>
+
+- Section 51(3): inserted, on 1 April 2019, by [section 11](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33766) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 <a id="DLM59888"></a>
 
 #### 52 Investment powers
@@ -1149,6 +1218,113 @@ Friendly Societies Act 1974 s 55 (UK)
 - Section 58(1)(a): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 58(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 58(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+
+</details>
+
+### Friendly society securities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 12](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33457) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184608"></a>
+
+#### 58A Registered friendly society that is licensed insurer may offer friendly society securities
+
+(1) If authorised by, and in accordance with its rules, a registered friendly society that is a licensed insurer may offer friendly society securities to members for subscription.
+
+(2) Friendly society securities—
+
+- (a) are transferable only between members; and
+- (b) confer no voting rights upon holders.
+
+(3) In the event of a registered friendly society being wound up, claims for friendly society securities must not be paid until all creditors’ claims have been paid.
+
+(4) In the event of a registered friendly society incurring losses that exceed its retained earnings and reserves, the value of friendly society securities issued by it must be written down accordingly.
+
+(5) The following provisions of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) apply for the purposes of that Act in relation to a registered friendly society and any friendly society securities that it issues as they apply in relation to a credit union and any financial products that it issues:
+
+- (a) paragraph (a) of the definition of special resolution in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590):
+- (b) [section 120(1)(c)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091100).
+
+(6) A registered friendly society may, in relation to friendly society securities issued or to be issued by it, appoint a supervisor and sign or amend a trust deed for the purposes of [subpart 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4091079) of Part 4 of the Financial Markets Conduct Act 2013.
+
+(7) Subsection (6) applies regardless of anything to the contrary in the rules of the registered friendly society.
+
+<details><summary>Amendment history</summary>
+
+- Section 58A: inserted, on 1 April 2019, by [section 12](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33457) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184614"></a>
+
+#### 58B Meaning of distribution
+
+(1) In [sections 58C to 58E](#LMS184616), unless the context otherwise requires, **distribution**, in relation to a distribution by a registered friendly society to a member, means—
+
+- (a) the direct or indirect transfer of money or property to or for the benefit of the member; or
+- (b) the incurring of a debt to or for the benefit of the member.
+
+(2) For the purposes of subsection (1),—
+
+- (a) the distribution must relate to friendly society securities held by the member to whom the distribution is being made; and
+- (b) a transfer may be made, or a debt incurred, by means of a purchase of property, the redemption or other acquisition of friendly society securities, a distribution of indebtedness, or by some other means.
+
+<details><summary>Amendment history</summary>
+
+- Section 58B: inserted, on 1 April 2019, by [section 12](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33457) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184616"></a>
+
+#### 58C Distribution must be authorised
+
+A distribution must be authorised in writing by the committee, or committee of management, as the case may be, of the registered friendly society.
+
+<details><summary>Amendment history</summary>
+
+- Section 58C: inserted, on 1 April 2019, by [section 12](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33457) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184777"></a>
+
+#### 58D Distribution must not be authorised unless registered friendly society solvent
+
+The committee, or committee of management, as the case may be, of the registered friendly society must not authorise a distribution unless the committee is satisfied on reasonable grounds that, immediately after the distribution is made, the registered friendly society will be solvent.
+
+<details><summary>Amendment history</summary>
+
+- Section 58D: inserted, on 1 April 2019, by [section 12](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33457) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184779"></a>
+
+#### 58E Solvency test
+
+(1) A registered friendly society is solvent for the purposes of the payment of a distribution if—
+
+- (a) the registered friendly society is able to pay its debts as they become due in the normal course of business; and
+- (b) the value of the registered friendly society’s assets is greater than its liabilities, including its contingent liabilities.
+
+(2) In determining whether the value of the registered friendly society’s assets is greater than its liabilities, the committee, or committee of management, as the case may be, of the registered friendly society—
+
+- (a) must have regard to all circumstances that the committee knows or ought to know affect, or may affect, the value of the registered friendly society’s assets and the value of its liabilities, including its contingent liabilities; and
+- (b) may rely on valuations of assets or estimates of liabilities that are reasonable in the circumstances.
+
+(3) In determining, for the purposes of this section, the value of a contingent liability, account may be taken of—
+
+- (a) the likelihood of the contingency occurring; and
+- (b) any claim that the registered friendly society is entitled to make, and can reasonably expect to be met, to reduce or extinguish a contingent liability.
+
+<details><summary>Amendment history</summary>
+
+- Section 58E: inserted, on 1 April 2019, by [section 12](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33457) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -2112,19 +2288,29 @@ Industrial and Provident Societies Act 1965 s 59 (UK)
 
 ## Part 3 Credit unions
 
-### Registration
+### Incorporation
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2019, by [section 13](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223336) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM60282"></a>
 
-#### 98 Credit unions to be registered
+#### 98 Credit unions to be incorporated under this Part
 
-(1) No person, society, or body of persons (whether corporate or unincorporate) shall trade or carry on business as a credit union unless registered as such under this Part.
+(1) No person, other than a credit union incorporated under this Part in accordance with [section 100B](#LMS184807), may trade or carry on business as a credit union.
 
 (2) For the purposes of subsection (1), to trade or carry on business as a credit union means—
 
-- (a) administering a fund into which members of a group contribute money which is to be applied either wholly or principally in loans to those members:
-- (b) representing the person, society, or body of persons as being a credit union:
-- (c) using, in reference to the person, society, or body of persons, any name, title, or descriptive expression containing the words “credit union”, “money club”, “savings society”, or “loan society”, or any cognate term or any derivative of those words, when trading, carrying on business, or advertising for share capital, deposits, or loan funds.
+- (a) administering a fund into which members of a group contribute money that is to be applied wholly or principally—
+  - (i) in loans to those members; or
+  - (ii) in both of the following:
+    - (A) loans to those members:
+    - (B) loans of the kind referred to in [section 110(1)(b)](#DLM60811):
+- (b) representing the person as being a credit union:
+- (c) using, in reference to the person, any name, title, or descriptive expression containing the words “credit union”, “money club”, “savings society”, or “loan society”, or any cognate term or any derivative of those words, when trading, carrying on business, or advertising for share capital, deposits, or loan funds.
 
 (3) Nothing in subsection (2)(c) shall apply to—
 
@@ -2133,52 +2319,126 @@ Industrial and Provident Societies Act 1965 s 59 (UK)
 
 Credit Union Act 1969 s 28 (NSW)
 
+<details><summary>Amendment history</summary>
+
+- Section 98 heading: amended, on 1 April 2019, by [section 14(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223338) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 98(1): replaced, on 1 April 2019, by [section 14(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223338) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 98(2)(a): replaced, on 1 April 2019, by [section 14(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223338) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 98(2)(b): amended, on 1 April 2019, by [section 14(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223338) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 98(2)(c): amended, on 1 April 2019, by [section 14(5)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223338) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 <a id="DLM60283"></a>
 
-#### 99 Exemptions from registration
+#### 99 Exemptions from incorporation under this Part
 
 (1) [Section 98](#DLM60282) shall not apply to—
 
-- (a) any person, society, or body of persons (whether corporate or unincorporate) specified in [Schedule 5](#DLM61377); or
-- (b) any person, society, or body of persons (whether corporate or unincorporate) lawfully carrying on the business of banking; or
+- (a) any person specified in [Schedule 5](#DLM61377); or
+- (b) any person lawfully carrying on the business of banking; or
 - (c) any building society registered under the [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767); or
 - (d) *\[Repealed\]*
 - (e) the members of any fund in existence as at the commencement of this Act, being a fund which may otherwise be trading or carrying on business as a credit union but which is an integral part of an associated commercial or trading activity involving those members.
 
-(2) [Schedule 5](#DLM61377) may, from time to time by the Governor-General by Order in Council, be amended by adding, omitting, or amending the name of any person, society, or body of persons (whether corporate or unincorporate).
+(2) [Schedule 5](#DLM61377) may, from time to time by the Governor-General by Order in Council, be amended by adding, omitting, or amending the name of any person.
 
-(3) No person, society, or body of persons to which, by virtue of subsection (1), [section 98](#DLM60282) does not apply shall use, in reference to itself, any name, title, or descriptive expression containing the words “credit union”, “money club”, “savings society”, or “loan society”, or any cognate term or any derivative of those words:
+(3) No person to which, by virtue of subsection (1), [section 98](#DLM60282) does not apply shall use, in reference to itself, any name, title, or descriptive expression containing the words “credit union”, “money club”, “savings society”, or “loan society”, or any cognate term or any derivative of those words:
 
-provided that the prohibition effected by this subsection shall not apply to any person, society, or body of persons using the words “savings society” or “loan society” or any cognate term or derivative of those words in reference to itself as at the commencement of this Act.
+provided that the prohibition effected by this subsection shall not apply to any person using the words “savings society” or “loan society” or any cognate term or derivative of those words in reference to itself as at the commencement of this Act.
 
 Credit Union Act 1969 s 28(3) (NSW)
 
 <details><summary>Amendment history</summary>
 
+- Section 99 heading: amended, on 1 April 2019, by [section 15(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 99(1)(a): amended, on 1 April 2019, by [section 15(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 99(1)(b): amended, on 1 April 2019, by [section 15(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 99(1)(d): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 99(2): amended, on 1 April 2019, by [section 15(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 99(3): amended, on 1 April 2019, by [section 15(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 99(3) proviso: amended, on 1 April 2019, by [section 15(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
 <a id="DLM60284"></a>
 
-#### 100 Society may register as credit union
+#### 100 Persons eligible to incorporate credit union
 
-Subject to this Act, a society may apply for registration as a credit union under this Part if—
+(1) Any 21 or more persons falling within subsection (2) may apply to the Registrar in accordance with [section 100A](#LMS184805) for the incorporation of a credit union under this Part.
 
-- (a) the society has no fewer than 21 members who are—
-  - (i) adults; or
-  - (ii) charitable entities as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367); or
-  - (iii) incorporated societies registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and
-- (b) the rules of the society comply with [section 104](#DLM60294); and
-- (c) the Registrar is satisfied that the only objects of the society are those of a credit union specified in [section 101](#DLM60287); and
-- (d) the rules of the society specify a common bond (as defined in [section 102](#DLM60288)).
+(2) The persons referred to in subsection (1) are as follows:
 
-Credit Unions Act 1979 s 1(1), (2) (UK)
+- (a) an adult:
+- (b) a charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
+- (c) an incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
 
 <details><summary>Amendment history</summary>
 
-- Section 100(a): substituted, on 22 November 2006, by [section 4(1)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392480) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 100(d): substituted, on 22 November 2006, by [section 4(2)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392480) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 100: replaced, on 1 April 2019, by [section 16](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223342) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184805"></a>
+
+#### 100A Application for incorporation of credit union
+
+(1) An application under [section 100](#DLM60284) for the incorporation of a credit union must—
+
+- (a) be signed by each of the applicants; and
+- (b) include a copy of the credit union’s proposed rules; and
+- (c) include a list of the names, addresses, and designations of the officers proposed for the credit union; and
+- (d) include such information or evidence as the Registrar may reasonably require in relation to any of the matters referred to in [section 100B(1)(a) to (f)](#LMS184807).
+
+(2) The credit union’s proposed rules must either—
+
+- (a) contain provisions in respect of the matters mentioned in [Schedule 4](#DLM61357); or
+- (b) accord with any model rules applicable to credit unions produced by the Registrar under [section 9](#DLM59824).
+
+<details><summary>Amendment history</summary>
+
+- Section 100A: inserted, on 1 April 2019, by [section 16](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223342) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184807"></a>
+
+#### 100B Incorporation of credit union
+
+(1) Subsection (2) applies if an application is made under [section 100](#DLM60284) for the incorporation of a credit union and the Registrar is satisfied—
+
+- (a) that the credit union will have at least 21 members who fall within [section 100(2)](#DLM60284); and
+- (b) that the credit union’s proposed rules comply with [section 100A(2)](#LMS184805); and
+- (c) that the only objects of the credit union will be those of a credit union specified in [section 101](#DLM60287); and
+- (d) that the credit union will have a common bond as defined in [section 102](#DLM60288); and
+- (e) that the credit union’s name will comply with [section 103](#DLM60293); and
+- (f) that there is no reason to expect that the credit union will not be operated in accordance with its rules and this Part.
+
+(2) The Registrar must—
+
+- (a) register the credit union’s name; and
+- (b) issue a certificate of incorporation; and
+- (c) register the credit union’s rules (together with any other documents or information relating to the credit union that the Registrar thinks appropriate).
+
+(3) The credit union is, on and after the date of incorporation set out in the certificate of incorporation, a body corporate that has—
+
+- (a) perpetual succession; and
+- (b) the capacity, rights, powers, and privileges provided for in [section 107B](#LMS184986).
+
+(4) The credit union continues in existence until it is removed from the register under [section 140](#DLM60880).
+
+(5) The certificate of incorporation is conclusive evidence that—
+
+- (a) all the requirements of this Part as to incorporation have been complied with; and
+- (b) on and after the date of incorporation set out in the certificate, the credit union is registered and incorporated under this Part.
+
+(6) If the Registrar refuses to act under subsection (2) in relation to an application, the applicants may, within 3 months after the date on which they are notified of the refusal, appeal against the refusal to the High Court.
+
+(7) If the refusal is overruled on appeal, then, subject to such terms and conditions as the court may impose or otherwise in pursuance of the court order, the Registrar must act under subsection (2) as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 100B: inserted, on 1 April 2019, by [section 16](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223342) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -2186,16 +2446,30 @@ Credit Unions Act 1979 s 1(1), (2) (UK)
 
 #### 101 Objects of credit union
 
+(1AA) A credit union is to operate, on the basis of this Act, for the mutual benefit and assistance of its members.
+
 (1) The objects of a credit union shall be—
 
 - (a) the promotion of thrift among its members by the accumulation of their savings; and
-- (b) the use and control of the members' savings for their mutual benefit; and
+- (b) the use and control of the members’ savings for their mutual benefit, including—
+  - (i) for making loans to members; and
+  - (ii) if authorised by the credit union’s rules, for making loans under [section 110(1)(b)](#DLM60811); and
+- (ba) if authorised by, and in accordance with, the credit union’s rules, the provision of products or services under [section 110(2)](#DLM60811); and
 - (c) the training and education of the members in the wise use of money and in the management of their financial affairs; and
 - (d) at the discretion of the credit union and as a minor adjunct to the other objects set out in this subsection, the welfare of its members and the making of donations for charitable, cultural, benevolent, or philanthropic purposes.
 
-(2) A credit union shall have no power to take any action or do anything unless that action or thing is directly in pursuance of its objects or incidental to them and is authorised by its rules or this Act.
+(2) *\[Repealed\]*
 
 Credit Unions Act 1979 s 1(3) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(1AA): inserted, on 1 April 2019, by [section 17(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223346) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 101(1)(b): replaced, on 1 April 2019, by [section 17(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223346) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 101(1)(ba): inserted, on 1 April 2019, by [section 17(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223346) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 101(2): repealed, on 1 April 2019, by [section 17(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223346) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM60288"></a>
 
@@ -2207,7 +2481,7 @@ Credit Unions Act 1979 s 1(3) (UK)
 - (b) residing in a particular locality or particular localities:
 - (c) being employed in a particular locality or particular localities:
 - (d) being employed by a particular employer or particular employers:
-- (e) being a member of a bona fide organisation or bona fide organisations or being otherwise associated with members of the organisation or organisations for a purpose other than that of forming a society to be registered as a credit union:
+- (e) being a member of a bona fide organisation or bona fide organisations or being otherwise associated with members of the organisation or organisations for a purpose other than that of incorporating a credit union:
 - (f) any other qualification that can be objectively determined:
 - (g) a mixture of any qualifications in paragraphs (a) to (f).
 
@@ -2230,6 +2504,7 @@ Credit Unions Act 1979, ss 1(4), (5), (6), 31 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 102(1): substituted, on 22 November 2006, by [section 5](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392481) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(1)(e): amended, on 1 April 2019, by [section 18](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223347) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 102(2): substituted, on 22 November 2006, by [section 5](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392481) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 102(4): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -2237,42 +2512,57 @@ Credit Unions Act 1979, ss 1(4), (5), (6), 31 (UK)
 
 <a id="DLM60293"></a>
 
-#### 103 Name to contain words “credit union”
+#### 103 Name of credit union
 
-Except where otherwise authorised in writing by the Registrar in the circumstances of any case, the name of every society registered as a credit union shall contain the words “credit union”.
+(1) Except where otherwise authorised in writing by the Registrar in the circumstances of any case, the name of every credit union shall contain the words “credit union”.
+
+(2) A credit union’s name must not—
+
+- (a) be identical, or almost identical, to that of—
+  - (i) any other credit union; or
+  - (ii) any other body corporate established or registered in New Zealand or carrying on activities in New Zealand; or
+- (b) be, in the Registrar’s opinion, likely to mislead the credit union’s members or the public as to the credit union’s nature or identity; or
+- (c) be, in the Registrar’s opinion, offensive; or
+- (d) be a name the use of which by the credit union contravenes any other enactment.
+
+(3) If, at any time, a credit union’s name contravenes (through inadvertence or otherwise) this section,—
+
+- (a) the Registrar may by notice to the credit union require the credit union to change its name so that the name does not contravene this section; and
+- (b) if the Registrar does so, the credit union must change its name accordingly within the period of 4 weeks from the date on which it receives the Registrar’s notice or within such longer period as the Registrar may allow.
 
 Credit Unions Act 1979 s 3 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 103 heading: amended, on 1 April 2019, by [section 19(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223348) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 103(1): amended, on 1 April 2019, by [section 19(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223348) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 103(2): inserted, on 1 April 2019, by [section 19(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223348) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 103(3): inserted, on 1 April 2019, by [section 19(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223348) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM60294"></a>
 
 #### 104 Registration and rules of credit union
 
-(1) The provisions of [sections 12](#DLM59830), [16](#DLM59834), [17](#DLM59835), [18](#DLM59836), [22](#DLM59841), [23](#DLM59842), [24(1)](#DLM59843), [25](#DLM59844), [26](#DLM59845), [27](#DLM59846), and [28](#DLM59848) shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if—
-
-- (a) the references to societies and [Schedule 2](#DLM61326) or [Schedule 3](#DLM61341) were references to credit unions and [Schedule 4](#DLM61357) respectively; and
-- (b) the reference in [section 12(1)](#DLM59830) to 7 adult members were a reference to 21 members and each of the 21 members is—
-  - (i) an adult; or
-  - (ii) a charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367); or
-  - (iii) an incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md); and
-- (c) the designation referred to in [section 17(1)(a)](#DLM59835) were that of a credit union.
-
-(2) On any application for registration of a credit union or its rules or an amendment to its rules, the Registrar may require from the applicant such information or evidence as may be reasonable to show that the applicant will be or is bona fide carrying on the business of a credit union in accordance with this Part.
-
-(3) Except where there is a change in the situation of the registered office of a credit union or a change to the rules effected by the Registrar pursuant to [section 26](#DLM59845) or a change of name, the rules of a credit union shall be amended only by special resolution.
-
-Credit Unions Act 1979 s 4 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 104(1)(b): substituted, on 22 November 2006, by [section 6](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392483) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 104: repealed, on 1 April 2019, by [section 20](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223349) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60296"></a>
 
 #### 105 Effect of rules on members of credit union
 
-(1) The rules of a credit union shall bind the credit union and its members and all persons claiming through them respectively to the same extent as if each member had subscribed his name, and there were in such rules a covenant on the part of himself, his executors, and administrators to conform to such rules subject to the provisions of this Act.
+(1) The rules of a credit union are binding, in accordance with their terms, as between—
+
+- (a) the credit union and each member; and
+- (b) each member.
+
+(1A) Subsection (1) is subject to the rest of this Act.
 
 (2) Subject to subsection (3), all money payable by a member to a credit union shall be deemed to be a debt due from the member to the credit union, and shall be recoverable as such.
 
@@ -2287,6 +2577,8 @@ Credit Unions Act 1979 s 4 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 105(1): replaced, on 1 April 2019, by [section 21](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223350) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 105(1A): inserted, on 1 April 2019, by [section 21](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223350) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 105(4): substituted, on 22 November 2006, by [section 7](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392484) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 
 </details>
@@ -2297,7 +2589,8 @@ Credit Unions Act 1979 s 4 (UK)
 
 (1) An individual, a charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367), or an incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) can be a member of a credit union, except that—
 
-- (a) [section 39](#DLM59862) (which relates to the membership of minors) applies to any credit union as if it were a society registered under [Part 2](#DLM59827); and
+- (a) [section 39(1) and (2)](#DLM59862) (which relates to the membership of minors) applies to any credit union as if it were a society registered under [Part 2](#DLM59827); and
+- (aa) no person under the age of 18 years can be an officer of a credit union; and
 - (b) no charitable entity as defined by the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) or incorporated society registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) can be an officer of a credit union.
 
 (2) Members need have no more than $10 in fully paid-up shares, although a credit union's rules may allow for a deposit of more or less than $10 in fully paid-up shares.
@@ -2312,22 +2605,94 @@ provided that, where the rules of the credit union so provide, a member shall no
 
 (6) Non-qualifying members of a credit union shall be left out of account in determining for any purpose whether a common bond exists between the members of the credit union.
 
-(7) A non-qualifying member of a credit union shall be entitled, except so far as the rules of the credit union may otherwise provide, to purchase shares and to receive loans.
+(7) *\[Repealed\]*
 
 (8) Subject to any provision in the rules of a credit union as to voting by a chairman who has a casting vote or to voting by delegates at any conference or meeting relating to credit unions, on every matter which is determined by a vote of members of a credit union every member shall be entitled to vote and shall have 1 vote only.
+
+(9) [Section 82](#DLM60251) (special resolutions) applies in relation to a credit union with any necessary modifications.
 
 Credit Unions Act 1979 s 5 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 106(1): substituted, on 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 106(1)(a): amended, on 1 April 2019, by [section 22(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223351) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 106(1)(aa): inserted, on 1 April 2019, by [section 22(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223351) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 106(2): substituted, on 22 November 2006, by [section 8](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392485) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 106(3): repealed, on 31 August 2012, by [section 4(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444313) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 106(7): amended, on 31 August 2012, by [section 4(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444313) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 106(7): repealed, on 1 April 2019, by [section 22(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223351) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 106(9): inserted, on 1 April 2019, by [section 22(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223351) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
-### Operation of credit union
+<a id="LMS184917"></a>
+
+#### 106A Members not liable for obligations of credit union
+
+(1) A member of a credit union is not liable for an obligation of the credit union by reason only of being a member.
+
+(2) Subsection (1) does not affect—
+
+- (a) [section 141](#DLM60883); or
+- (b) any liability that a member of a credit union has to the credit union—
+  - (i) under its rules or a contract; or
+  - (ii) for any tort, breach of a fiduciary duty, or other actionable wrong committed by the member.
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: inserted, on 1 April 2019, by [section 23](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223352) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184919"></a>
+
+#### 106B Amendment of credit union’s rules
+
+(1) A credit union’s rules may be amended by a resolution of a majority of its members entitled to vote and voting on the matter.
+
+(2) [Section 26](#DLM59845) (which permits the Registrar to amend rules) applies (with any necessary modifications) to a credit union’s rules as it applies to a registered society’s rules.
+
+(3) An amendment of a credit union’s rules has no effect until the amendment is registered.
+
+(4) For the purposes of subsection (3), the following, signed by 3 members, must be sent to the Registrar for registration (unless the amendment is made by the Registrar under [section 26](#DLM59845)):
+
+- (a) a copy of the amendment:
+- (b) a copy of the rules as amended.
+
+(5) Subsections (3) and (4) do not apply to a change in the situation of a credit union’s registered office, but notice of the change, and a copy of the rules as amended, must be sent promptly to the Registrar for registration.
+
+(6) An amendment of a credit union’s rules may be registered only if the rules as amended either—
+
+- (a) contain provisions in respect of the matters mentioned in [Schedule 4](#DLM61357); or
+- (b) accord with any model rules applicable to credit unions produced by the Registrar under [section 9](#DLM59824).
+
+(7) Before registering an amendment of a credit union’s rules, the Registrar may require from the credit union such information or evidence as may be reasonable to show that, after the amendment takes effect, the credit union will be operated in accordance with its rules and this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 106B: inserted, on 1 April 2019, by [section 23](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223352) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184921"></a>
+
+#### 106C Credit union to supply copy of rules
+
+A credit union must deliver to any person on request, on payment of any reasonable charge imposed by the credit union, a copy of the rules of the credit union.
+
+<details><summary>Amendment history</summary>
+
+- Section 106C: inserted, on 1 April 2019, by [section 23](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223352) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+### Shares and securities
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2019, by [section 24](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223356) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM60804"></a>
 
@@ -2358,7 +2723,7 @@ Credit Unions Act 1979 s 7 (UK)
 
 #### 107A Credit union may offer credit union securities
 
-(1) A credit union may, if authorised by and in accordance with its rules and trust deed, offer credit union securities to members for subscription.
+(1) A credit union may, if authorised by and in accordance with its rules, offer credit union securities to members for subscription.
 
 (2) Credit union securities—
 
@@ -2374,7 +2739,129 @@ Credit Unions Act 1979 s 7 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 107A: inserted, on 31 August 2012, by [section 5](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444314) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 107A(1): amended, on 1 April 2019, by [section 25](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223358) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 107A(5): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+### Capacity, powers, and validity of actions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2019, by [section 26](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223359) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184986"></a>
+
+#### 107B Capacity and powers of credit union
+
+(1) A credit union has, both within and outside New Zealand,—
+
+- (a) full capacity to carry on or undertake any business or activity, to do any act, or to enter into any transaction, if the carrying on or undertaking of the business or activity, the doing of the act, or the entering into the transaction—
+  - (i) is directly in pursuance of the credit union’s objects or is incidental to the credit union’s objects; and
+  - (ii) is authorised by this Act or the credit union’s rules; and
+- (b) for the purposes of paragraph (a), full rights, powers, and privileges.
+
+(2) Subsection (1) is subject to this Act, any other enactment, and the general law.
+
+(3) The credit union’s rules may contain the following provisions:
+
+- (a) provisions giving authority for the purposes of subsection (1)(a)(ii):
+- (b) provisions restricting the capacity, rights, powers, or privileges that the credit union would otherwise have.
+
+<details><summary>Amendment history</summary>
+
+- Section 107B: inserted, on 1 April 2019, by [section 26](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223359) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184988"></a>
+
+#### 107C Validity of actions
+
+(1) An act of a credit union or the transfer of property to or by a credit union is not invalid merely because the credit union did not have the capacity, right, or power to do the act or to transfer or take a transfer of the property.
+
+(2) Subsection (1) does not limit—
+
+- (a) [section 107F](#LMS185039) or [118](#DLM60826); or
+- (b) any proceedings that may otherwise be taken—
+  - (i) by a member of a credit union against the credit union or an officer of the credit union to prevent an act of, or a transfer of property to or by, the credit union that would be invalid apart from subsection (1); or
+  - (ii) by a credit union or a member or former member of a credit union against an officer or a former officer of the credit union in relation to an act of, or a transfer of property to or by, the credit union that would have been invalid apart from subsection (1).
+
+(3) The fact that an act is not, or would not be, in the best interests of a credit union does not affect the capacity of the credit union to do the act.
+
+<details><summary>Amendment history</summary>
+
+- Section 107C: inserted, on 1 April 2019, by [section 26](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223359) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184990"></a>
+
+#### 107D Dealings between credit union and other persons
+
+(1) A credit union may not assert against a person dealing with the credit union that—
+
+- (a) this Act has not, or the credit union’s rules have not, been complied with; or
+- (b) a person named as an officer of the credit union in any register—
+  - (i) is not an officer of the credit union; or
+  - (ii) has not been duly appointed; or
+  - (iii) does not have authority to exercise a power that, given the nature of the credit union, an officer customarily has authority to exercise; or
+- (c) a person held out by the credit union as an officer, employee, or agent of the credit union—
+  - (i) has not been duly appointed; or
+  - (ii) does not have authority to exercise a power that, given the nature of the credit union, a person appointed to that capacity customarily has authority to exercise; or
+- (d) a person held out by the credit union as an officer, employee, or agent of the credit union does not have the authority to exercise a power that the credit union holds the person out as having; or
+- (e) a document issued on behalf of the credit union by an officer, employee, or agent of the credit union with actual or usual authority to issue the document is not valid or not genuine.
+
+(2) However, a credit union may assert any of the matters referred to in subsection (1)(a) to (e) against a person dealing with the credit union if that person had, or ought to have had, by virtue of the person’s position with or relationship to the credit union, knowledge of those matters.
+
+(3) Subsection (1) applies even though a person of a kind referred to in subsection (1)(b) to (e) acts fraudulently or forges a document that appears to have been signed on behalf of the credit union, unless the person dealing with the credit union has actual knowledge of the fraud or forgery.
+
+(4) In this section, **person dealing**—
+
+- (a) means, in the case of a transaction with a credit union, the other party to the transaction; and
+- (b) includes a person who has acquired property, rights, or interests from a credit union.
+
+<details><summary>Amendment history</summary>
+
+- Section 107D: inserted, on 1 April 2019, by [section 26](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223359) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS184992"></a>
+
+#### 107E No constructive notice
+
+A person is not affected by, or deemed to have notice or knowledge of the contents of, the rules of, or any other document relating to, a credit union merely because—
+
+- (a) the rules are, or the document is,—
+  - (i) registered; or
+  - (ii) available to the public under [section 5(3) or (4)](#DLM59817); or
+  - (iii) available for inspection at an office of the credit union; or
+- (b) in the case of the rules, a copy of them can be requested under [section 106C](#LMS184921).
+
+<details><summary>Amendment history</summary>
+
+- Section 107E: inserted, on 1 April 2019, by [section 26](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223359) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS185039"></a>
+
+#### 107F High Court may restrain credit union from acting contrary to Act or credit union’s rules
+
+(1) The High Court may, on an application by a person listed in subsection (2), make an order restraining a credit union from acting contrary to this Act or the credit union’s rules.
+
+(2) The application may be made by—
+
+- (a) a member of the credit union; or
+- (b) the Registrar; or
+- (c) the Reserve Bank of New Zealand, but only if the credit union is an NBDT as defined in [section 5](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 107F: inserted, on 1 April 2019, by [section 26](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223359) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -2394,37 +2881,73 @@ Credit Unions Act 1979 s 7 (UK)
 
 #### 109 Power of credit union to borrow money
 
-A credit union may borrow money if the borrowing is authorised by, and in accordance with, its rules and trust deed.
-
 <details><summary>Amendment history</summary>
 
-- Section 109: replaced, on 31 August 2012, by [section 7](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444317) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 109: repealed, on 1 April 2019, by [section 27](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223366) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60809"></a>
 
 #### 109A Power of credit union to appoint supervisor for debt securities
 
-(1) A credit union may appoint a supervisor and sign or amend a trust deed for the purposes of [subpart 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4091079) of Part 4 of the Financial Markets Conduct Act 2013.
-
-(2) This section applies regardless of anything to the contrary in the rules of a credit union.
-
 <details><summary>Amendment history</summary>
 
-- Section 109A: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109A: repealed, on 1 April 2019, by [section 27](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223366) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM60811"></a>
 
-#### 110 Credit union may make loans to members
+#### 110 Credit union may make loans to members and enterprises related to members, etc
 
-A credit union may make loans to members for such purposes and upon such security (or without security) and conditions as the rules of the credit union may provide either generally or specifically.
+(1) A credit union may make loans (with or without security) as follows:
+
+- (a) to members:
+- (b) to enterprises in cases where—
+  - (i) the enterprise (when the loan is made)—
+    - (A) is related to a member; and
+    - (B) has no more than 19 full-time equivalent employees; and
+  - (ii) the loan is to be used for the purposes of a business being, or to be, carried on by the enterprise.
+
+(2) A credit union may provide products or services as follows:
+
+- (a) to members:
+- (b) to enterprises which have loans with the credit union under subsection (1)(b):
+- (c) to enterprises in cases where—
+  - (i) the enterprise (when the product or service is provided)—
+    - (A) is related to a member; and
+    - (B) has no more than 19 full-time equivalent employees; and
+  - (ii) the product or service is for the purposes of a business being, or to be, carried on by the enterprise.
+
+(3) In this section, **enterprise** means any of the following:
+
+- (a) a body corporate:
+- (b) a firm under the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md):
+- (c) the trustee or trustees of a trust.
+
+(4) For the purposes of this section, an enterprise is **related** to a member (**M**) if—
+
+- (a) the enterprise is a body corporate and M has the power, directly or indirectly, to exercise, or to control the exercise of, the rights to vote attaching to 25% or more of the voting products (as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) of the body corporate; or
+- (b) the enterprise is a firm under the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) in which M is a partner and—
+  - (i) M’s share of the firm’s profits in accordance with the terms of the partnership is 25% or more; or
+  - (ii) if M’s share of the firm’s profits cannot be determined in accordance with the terms of the partnership, M’s share of the most recent distribution of the firm’s profits was 25% or more; or
+- (c) the enterprise is the trustee or trustees of a trust and M has, or the members of M’s family (taken together) have, a beneficial entitlement to 25% or more of the trust’s assets.
+
+(5) For the purposes of subsection (4)(c), the members of M’s family are—
+
+- (a) M; and
+- (b) any current or former spouse, civil union partner, or de facto partner of M; and
+- (c) any brother, sister, lineal ancestor, or lineal descendant of M; and
+- (d) any current or former spouse, civil union partner, or de facto partner of a person covered by paragraph (c).
 
 <details><summary>Amendment history</summary>
 
-- Section 110: replaced, on 31 August 2012, by [section 8](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444319) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 110: replaced, on 1 April 2019, by [section 28](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25290) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -2444,153 +2967,73 @@ A credit union may make loans to members for such purposes and upon such securit
 
 #### 112 Credit union property to vest in trustees
 
-(1) All property belonging to a credit union shall vest in the trustees for the time being of the credit union for the use and benefit of its members, and of all persons claiming through the members according to the rules of the credit union.
-
-(1A) However, regardless of the rules of a credit union, if a supervisor has been appointed in respect of a debt security for the purposes of [subpart 1](../2013/69-financial-markets-conduct-act-2013.md#DLM4091079) of Part 4 of the Financial Markets Conduct Act 2013, then that supervisor may exercise any rights it has under that Act in respect of the property of the credit union.
-
-(2) Upon the death, resignation, or removal of a trustee of a credit union the property vested in that trustee shall, without conveyance, transfer, or assignment, vest (subject to the same trusts) in the succeeding trustees of that credit union, either solely or together with any surviving or continuing trustees, and until the appointment of succeeding trustees pursuant to [section 28(2)](#DLM59848) (as applied by [section 104](#DLM60294)), in the surviving or continuing trustees only, or in the executors or administrators of the last surviving or continuing trustee.
-
-(3) For the purposes of this Part, the following provisions of this Act shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if they were societies registered under [Part 2](#DLM59827):
-
-- (a) [section 29(4)](#DLM59849) (which relates to the denoting of trustees by their official titles); and
-- (b) [section 30](#DLM59850) (which relates to trustees under a disability); and
-- (c) [section 31](#DLM59852) (which relates to the delegation of duties by a trustee); and
-- (d) [section 32](#DLM59853) (which requires the Registrar-General of Land to be advised of the names of trustees); and
-- (e) [section 33](#DLM59854) (which relates to dealing with land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)).
-
 <details><summary>Amendment history</summary>
 
-- Section 112(1A): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 112(3)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 112(3)(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 110: repealed, on 1 April 2019, by [section 29](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223367) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60817"></a>
 
 #### 113 Credit union may hold land
 
-(1) A credit union may, in the name of its trustees, if authorised by and in accordance with its rules and trust deed, purchase, hold, take on lease, or otherwise provide—
-
-- (a) any land, and may sell, exchange, mortgage, or lease any such land, and erect, equip, furnish, alter, and maintain, or pull down buildings on it:
-- (b) any building or part of a building, and equip, furnish, alter, and maintain, or pull down any such building.
-
-(2) A credit union shall have power to hold any interest in land so far as is necessary for the purpose of making loans to its members on the security of an interest in land and of enforcing any such security.
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
-(6) *\[Repealed\]*
-
-(7) No purchaser, assignee, mortgagee, or tenant shall be bound to inquire as to the authority for any sale, exchange, mortgage, or lease by the trustees, and the receipt of the trustees shall be a discharge for all money arising from or in connection with the sale, exchange, mortgage, or lease.
-
-(8) Subject, in the case of an instrument affecting land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to the provisions of [section 33](#DLM59854) (as applied by [section 112(3)(e)](#DLM60815)), every document to be executed by a credit union in the exercise of any powers conferred on it by this section may (if its rules so provide) be executed by a majority of the trustees in whom the property of the credit union is vested.
-
-Credit Unions Act 1979 s 12 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 113 heading: amended, on 31 August 2012, by [section 10(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 113(1): amended, on 31 August 2012, by [section 10(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 113(3): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 113(4): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 113(5): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 113(6): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 113(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113: repealed, on 1 April 2019, by [section 29](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223367) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60818"></a>
 
 #### 114 Officers of credit union to give security
 
-(1) Before taking upon himself the execution of his office, every officer of a credit union having the receipt or charge of money shall, notwithstanding any rule of the credit union to the contrary, give security in accordance with subsection (2) for his rendering a just and true account of all sums of money received and paid by him on account of the credit union at such times as its rules appoint, or as the credit union or its trustees or committee require him to do, and for the payment by him of all sums due from him to the credit union.
-
-(2) If an officer of a credit union is required to give security in accordance with subsection (1), the officer must do so by—
-
-- (a) becoming bound by 1 or more sureties in such sum as the credit union directs; or
-- (b) giving the security of a guarantee society in such sum as the credit union directs; or
-- (c) including a sum, agreed to by the credit union, within the risks insured by the insurance policy required under [section 133](#DLM60863).
-
-(3) In this section the term **guarantee society** means—
-
-- (a) any incorporated company carrying on the business of insurance in New Zealand; or
-- (b) any society registered under [Part 2](#DLM59827) as a specially authorised society and duly authorised to guarantee the fidelity of officers of societies or branches registered under the said Part 2 or credit unions; or
-- (c) an association of credit unions authorised under [section 143(4)(e)](#DLM60887) to offer fidelity insurance.
-
-(4) Where any registered friendly society makes provision by its rules in accordance with clause 8 of [Schedule 1](#DLM61311) for guaranteeing the performance of their duties by officers of the society or its branches and membership of that friendly society is the common bond for the membership of a credit union, then the society may resolve to extend the effect of the guarantee to cover officers of the credit union to the same extent as if they were officers of the society, and it shall be a sufficient compliance with this section if any officer of the society or of any branch thereof gives the security of the society in accordance with those rules as extended.
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 114(2): replaced, on 31 August 2012, by [section 11(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444323) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 114(5): repealed, on 31 August 2012, by [section 11(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444323) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 114: repealed, on 1 April 2019, by [section 29](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223367) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60820"></a>
 
 #### 115 Duty of officers of credit union to account
 
-(1) Every officer of a credit union having the receipt or charge of money shall—
+<details><summary>Amendment history</summary>
 
-- (a) at such times as he is required to do so by the rules of the credit union; or
-- (b) on demand; or
-- (c) on notice in writing requiring him to do so given or left at his last or usual place of residence,—
+- Section 115: repealed, on 1 April 2019, by [section 29](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223367) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
-render such account as may be required by the credit union, or by the trustees or committee of management of the credit union; and shall, on demand or on notice as in paragraph (c), pay over all money and deliver all property in his hands or custody to such person as the credit union, or the trustees or the committee, may appoint.
+</details>
 
-(2) In case of any neglect or refusal to deliver the account or to pay over the money or to deliver the property in accordance with subsection (1), the trustees or authorised officers of the credit union—
-
-- (a) may sue upon any bond or security given under [section 114](#DLM60818); or
-- (b) may apply to the District Court for an order requiring the officer to remedy that neglect or to comply with the provisions of subsection (1).
+*\[Repealed\]*
 
 <a id="DLM60821"></a>
 
 #### 116 Priority on death, bankruptcy, etc, of officer
 
-The provisions of [section 36](#DLM59858) (which relates to the priority of claims on the death or bankruptcy of an officer of a society or branch registered under [Part 2](#DLM59827)) shall, as far as they are applicable and with any necessary modification, apply in respect of officers of a credit union as if they were officers of a society registered under the said Part 2.
+<details><summary>Amendment history</summary>
+
+- Section 116: repealed, on 1 April 2019, by [section 29](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223367) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM60822"></a>
 
 #### 117 Investment of surplus funds
 
-(1) In this section **surplus funds**, in relation to a credit union, means funds not immediately required for its purposes.
-
-(2) The trustees of a credit union may invest its surplus funds if the investment is authorised by, and in accordance with, its rules and trust deed.
-
-(3) The trustees of a credit union may also invest its surplus funds by depositing them with any association of credit unions of which it is a component member pursuant to [section 143](#DLM60887).
-
-(4) Any surplus funds of a credit union which are not either—
-
-- (a) invested in accordance with subsection (2) or subsection (3); or
-- (b) kept in cash in the custody of officers of the credit union,—
-
-shall be kept by the credit union on current account with, or otherwise on loan to, any bank carrying on business in New Zealand.
-
-(5) Nothing in this section shall prevent a credit union from making a temporary loan to another credit union pursuant to [section 109](#DLM60808):
-
-provided that no association of credit unions shall lend money to another association unless authorised by the rules of the credit union.
-
-(6) The provisions of [section 49](#DLM59884) (which relate to the duties of trustees in relation to investments) shall, as far as they are applicable and with any necessary modification, apply in respect of the trustees of a credit union as if they were the trustees of a society registered under [Part 2](#DLM59827).
-
-(7) Where the common bond of a credit union is membership of a society registered under [Part 2](#DLM59827) and the trustees and other officers of the credit union are the same persons as the trustees and other officers of the society, it shall be sufficient compliance with this section if the surplus funds of the credit union were treated together with and as part of the surplus funds of the society and were invested accordingly, but accounted for separately to the credit union.
-
-(8) Any credit union which contravenes or fails to comply with the provisions of this section commits an offence against this Act.
-
-Credit Unions Act 1979 s 13 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 117(2): substituted, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
-- Section 117(2): amended, on 31 August 2012, by [section 12(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444324) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 117(5) proviso: amended, on 31 August 2012, by [section 12(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444324) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 117: repealed, on 1 April 2019, by [section 29](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223367) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 ### Distribution to members
 
@@ -2807,7 +3250,7 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 
 #### 127 Annual return
 
-(1) Every credit union shall once in every year, within 3 months after the close of the financial year of the credit union or such extended period as the Registrar in any particular case may allow, send to the Registrar an annual return.
+(1) Every credit union shall once in every year, within 4 months after the close of the financial year of the credit union or such extended period as the Registrar in any particular case may allow, send to the Registrar an annual return.
 
 (2) Every annual return shall relate to the affairs of the credit union for the financial year preceding that in which the return is required to be sent, and, subject to subsection (3), shall be made in such form and contain such particulars as the Registrar may from time to time require.
 
@@ -2816,15 +3259,17 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 - (a) shall be made up for the financial year to which the return relates; and
 - (b) must contain a copy of the financial statements that are prepared in relation to the credit union for the financial year; and
 - (c) *\[Repealed\]*
-- (d) shall have attached a list containing the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the credit union; and
+- (d) must have attached a list containing the names, addresses, and designations of the officers of the credit union; and
 - (e) shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to [section 130](#DLM60858).
 
 (4) The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)(b).
 
 <details><summary>Amendment history</summary>
 
+- Section 127(1): amended, on 1 April 2019, by [section 30(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223368) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 127(3)(b): replaced, on 1 April 2014, by [section 79(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740452) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 127(3)(c): repealed, on 1 April 2014, by [section 79(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740452) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 127(3)(d): replaced, on 1 April 2019, by [section 30(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223368) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 127(4): replaced, on 1 April 2014, by [section 79(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740452) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -2833,9 +3278,15 @@ Where it appears to the Registrar to be necessary or desirable that the financia
 
 #### 128 Annual return by credit union under dissolution
 
-(1) Any credit union which is being terminated by an instrument of dissolution under [section 94](#DLM60276) or the award of the Registrar under [section 95](#DLM60277) (each section being as applied by [section 140](#DLM60880)) shall make up its annual return to the date of that instrument of dissolution or that award.
+(1) *\[Repealed\]*
 
 (2) In the case of a credit union amalgamating or transferring its engagements pursuant to [section 135](#DLM60867), the Registrar may require an annual return made up to the date of such amalgamation or transfer of engagements, or to such other date as he may specify.
+
+<details><summary>Amendment history</summary>
+
+- Section 128(1): repealed, on 1 April 2019, by [section 31](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS28157) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM60854"></a>
 
@@ -2900,7 +3351,7 @@ Every credit union must keep available for inspection (without charge), by a mem
 
 #### 133 Credit union to be insured against fraud or other dishonesty
 
-(1) No society shall be registered as a credit union unless the Registrar is satisfied that, on registration, there will be in force in relation to that society a policy of insurance complying with the requirements of this section.
+(1) A credit union must have a policy of insurance that complies with the requirements of this section.
 
 (2) In order to comply with this section, a policy of insurance—
 
@@ -2911,7 +3362,7 @@ Every credit union must keep available for inspection (without charge), by a mem
 
 (3) In this section, **prescribed** means prescribed from time to time by the Governor-General by Order in Council; and different exceptions, amounts, limits, and conditions may be prescribed in respect of different credit unions or classes of credit union.
 
-(4) Notwithstanding any amount prescribed for the purpose of subsection (2)(b), a policy of insurance will still comply with this section if that prescribed amount is reduced by the amount the credit union has obtained as security in respect of the fidelity of its officers pursuant to [section 114(2)](#DLM60818) or section 114(4).
+(4) *\[Repealed\]*
 
 (5) Every credit union which, at any time, fails to maintain in force a policy of insurance complying with the requirements of this section, and every member of the committee of management of such a credit union, commits an offence and shall be liable on conviction to a fine not exceeding $1,000.
 
@@ -2919,7 +3370,56 @@ Credit Unions Act 1979 s 15 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 133(1): replaced, on 1 April 2019, by [section 32(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223369) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 133(4): repealed, on 1 April 2019, by [section 32(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223369) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 133(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS185524"></a>
+
+#### 133A Method of contracting
+
+(1) A contract or other enforceable obligation may be entered into by a credit union as follows:
+
+- (a) an obligation that, if entered into by a natural person, would, by law, be required to be by deed may be entered into on behalf of the credit union in writing signed under the name of the credit union by—
+  - (i) 2 or more officers of the credit union; or
+  - (ii) if the credit union’s rules so provide, an officer, or other person or class of persons, whose signature or signatures must be witnessed; or
+  - (iii) 1 or more attorneys appointed by the credit union in accordance with [section 133B](#LMS185526):
+- (b) an obligation that, if entered into by a natural person, is, by law, required to be in writing may be entered into on behalf of the credit union in writing by a person acting under the credit union’s express or implied authority:
+- (c) an obligation that, if entered into by a natural person, is not, by law, required to be in writing may be entered into on behalf of the credit union in writing or orally by a person acting under the credit union’s express or implied authority.
+
+(2) A credit union may, in addition to complying with subsection (1), affix its common seal, if it has one, to the contract or document containing the enforceable obligation.
+
+(3) Subsection (1) applies to a contract or other obligation—
+
+- (a) whether or not that contract or obligation was entered into in New Zealand; and
+- (b) whether or not the law governing the contract or obligation is the law of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A: inserted, on 1 April 2019, by [section 33](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223370) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS185526"></a>
+
+#### 133B Attorneys
+
+(1) A credit union may, by an instrument in writing executed in accordance with [section 133A(1)(a)](#LMS185524), appoint a person as its attorney either generally or in relation to a specified matter.
+
+(2) Subsection (1) is subject to the credit union’s rules.
+
+(3) An act of the attorney in accordance with the instrument binds the credit union.
+
+(4) [Sections 19 to 21](../2007/91-property-law-act-2007.md#DLM969126) of the Property Law Act 2007 apply, with all necessary modifications, in relation to a power of attorney executed by a credit union—
+
+- (a) to the same extent as if the credit union were a natural person; and
+- (b) as if the commencement of the liquidation of the credit union or, if there is no liquidation, the removal of the credit union from the register under [section 140](#DLM60880) were an event revoking the power of attorney within the meaning of those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 133B: inserted, on 1 April 2019, by [section 33](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223370) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -2927,60 +3427,208 @@ Credit Unions Act 1979 s 15 (UK)
 
 #### 134 Guarantee funds
 
-(1) Subject to this section, a credit union, or any 2 or more credit unions, or any association of credit unions on behalf of its constituent members may enter into arrangements with a person carrying on the business of insurance, for the purpose of making funds available—
+<details><summary>Amendment history</summary>
 
-- (a) to assist any credit union that is a party to the arrangements and which is in financial difficulties:
-- (b) to meet losses incurred by members of a credit union which is a party to the arrangements.
+- Section 134: repealed, on 1 April 2019, by [section 34](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223373) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
-(2) Any 2 or more credit unions together or any association of credit unions on behalf of its constituent members may enter into any other kind of arrangements for the purposes specified in subsection (1).
+</details>
 
-(3) Subject to this section and notwithstanding anything to the contrary in this Act or a credit union's or association's rules, a credit union or association shall have power to make contributions, whether by instalments or not, under arrangements made in accordance with this section.
+*\[Repealed\]*
 
-(4) Arrangements under this section may provide for the vesting of a fund in trustees appointed under the arrangements.
-
-(5) Arrangements under this section may provide for the incorporation of a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569); and a credit union or association shall have power to subscribe for or purchase shares in, or deposit money with, any company so incorporated whether by instalments or not.
-
-(6) *\[Repealed\]*
-
-Credit Unions Act 1979 s 16 (UK)
+### Amalgamations and transfers of engagements
 
 <details><summary>Amendment history</summary>
 
-- Section 134(1)(a): amended, on 31 August 2012, by [section 15(1)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 134(3): amended, on 31 August 2012, by [section 15(2)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 134(5): amended, on 31 August 2012, by [section 15(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 134(5): amended, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 134(6): repealed, on 31 August 2012, by [section 15(4)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444326) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Heading: inserted, on 1 April 2019, by [section 35](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223374) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
 <a id="DLM60867"></a>
 
-#### 135 Amalgamation of credit unions and transfer of engagements
+#### 135 Amalgamation of credit unions and transfer of engagements of 1 credit union to another credit union
 
-(1) Any 2 or more credit unions may, by special resolution of each of them, become amalgamated together as 1 credit union, with or without any dissolution or division of the funds of those credit unions or any of them.
+(1) Two or more credit unions may, by special resolution of each of them, amalgamate as 1 credit union.
 
-(2) A credit union may by special resolution transfer its engagements to any other credit union which may (by special resolution or in such other manner as may be authorised by its rules) undertake to fulfil the engagements of that credit union.
+(2) The amalgamated credit union may continue as—
 
-(3) A credit union shall not amalgamate with or transfer its engagements to or accept a transfer of engagements from—
+- (a) one of the amalgamating credit unions; or
+- (b) a new credit union.
 
-- (a) any society which is not a credit union:
-- (b) any association of credit unions,—
+(3) A credit union may, by special resolution, transfer its engagements to any other credit union that, by special resolution or in any other manner that may be authorised by its rules, has undertaken to fulfil the engagements of that credit union.
 
-and an association shall only amalgamate with or transfer its engagements to another association of credit unions.
+(4) A credit union, other than an association, must not—
 
-(4) For the purposes of this section, [section 83](#DLM60254), as far as it is applicable and with any necessary modification, applies in respect of a credit union as if it were a society registered under [Part 2](#DLM59827).
+- (a) amalgamate with—
+  - (i) an association; or
+  - (ii) a body that is not a credit union; or
+- (b) transfer its engagements to, or accept a transfer of engagements from,—
+  - (i) an association; or
+  - (ii) a body that is not a credit union.
 
-(4A) The Registrar must not register a special resolution under [section 82](#DLM60251) if the proposed amalgamation or transfer of engagements would result in a breach of any provision of this Act.
+(5) An association must not—
 
-(5) In this Part the term **non-qualifying member**, in relation to an amalgamated credit union or a credit union which has accepted a transfer of engagements, includes a person who does not fulfil the qualifications for admission to membership of that credit union but became a member of it by virtue of the amalgamation or transfer of engagements, having been immediately before the amalgamation or transfer a non-qualifying member of one of the amalgamating credit unions or, as the case may be, the credit union from which the transfer of engagements was made.
-
-Credit Unions Act 1979 s 21 (UK)
+- (a) amalgamate with a body that is not an association; or
+- (b) transfer its engagements to, or accept a transfer of engagements from, a body that is not an association.
 
 <details><summary>Amendment history</summary>
 
-- Section 135(4): substituted, on 22 November 2006, by [section 9](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392486) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 135(4A): inserted, on 22 November 2006, by [section 9](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392486) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 135: replaced, on 1 April 2019, by [section 35](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223374) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS185590"></a>
+
+#### 135A Members of credit union to be given information about proposed amalgamation or transfer of engagements
+
+(1) Before a credit union amalgamates, or transfers its engagements, information relating to the terms of the proposed amalgamation or transfer must be given to the credit union’s members by sending to each member, not less than 14 days before the date of the general meeting at which the resolution for the amalgamation or transfer is to be proposed, a notice the contents of which have been approved for the purpose by the Registrar.
+
+(2) For the purposes of subsection (1), the information to be given must relate, at the least, to the following:
+
+- (a) the financial position of the credit union and that of the other credit union concerned:
+- (b) the interest of the officers of the credit union, and of the officers of the other credit union concerned, in the amalgamation or transfer:
+- (c) the compensation or other consideration (if any) proposed to be paid to any officers referred to in paragraph (b):
+- (d) the payments (if any) to be made to the members of the credit union, and to the members of the other credit union concerned, in consideration of the amalgamation or transfer.
+
+<details><summary>Amendment history</summary>
+
+- Section 135A: inserted, on 1 April 2019, by [section 35](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223374) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS185592"></a>
+
+#### 135B Secured creditors and public notice
+
+Before a credit union amalgamates, transfers its engagements, or accepts a transfer of engagements from another credit union, the credit union must, at or before the prescribed time,—
+
+- (a) send to every secured creditor of the credit union the prescribed information relating to the proposed amalgamation or transfer; and
+- (b) give public notice of the proposed amalgamation or transfer in the prescribed manner and containing the prescribed information relating to the proposed amalgamation or transfer.
+
+<details><summary>Amendment history</summary>
+
+- Section 135B: inserted, on 1 April 2019, by [section 35](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223374) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS185594"></a>
+
+#### 135C Registration of special resolutions for amalgamation or transfer of engagements
+
+(1) [Section 85](#DLM60260) applies, with any necessary modifications, if a special resolution is passed for the amalgamation, or transfer of engagements, of a credit union.
+
+(2) Further, the Registrar must not register the special resolution unless satisfied that the requirements of [section 100B(1)(a) to (f)](#LMS184807) or [146(1)(a) to (d)](#DLM60892) are met in relation to, as the case requires,—
+
+- (a) the amalgamated credit union; or
+- (b) the credit union to which the transfer of engagements is being made.
+
+(3) Once each special resolution relating to an amalgamation, or to a transfer of engagements, has been registered, the Registrar must,—
+
+- (a) in the case of an amalgamation,—
+  - (i) issue a certificate of amalgamation; and
+  - (ii) if the amalgamated credit union is one of the amalgamating credit unions, make any necessary changes to that credit union’s registration (for example, registering its new rules); and
+  - (iii) if the amalgamated credit union is a new credit union, act under [section 100B(2)](#LMS184807) or [146(2)](#DLM60892) in relation to that credit union (and [section 100B(3) to (5)](#LMS184807) or [146(3) to (5)](#DLM60892) applies accordingly); and
+  - (iv) remove from the register under [section 140](#DLM60880) any amalgamating credit union that is not the amalgamated credit union; or
+- (b) in the case of a transfer of engagements,—
+  - (i) issue a certificate of transfer of engagements; and
+  - (ii) make any necessary changes to the registration of the credit union to which the transfer is being made (for example, registering its new rules); and
+  - (iii) remove the other credit union from the register under [section 140](#DLM60880).
+
+(4) On and after the date set out in the certificate of amalgamation or transfer of engagements,—
+
+- (a) in the case of an amalgamation,—
+  - (i) the amalgamation is effective in accordance with its terms; and
+  - (ii) the amalgamated credit union succeeds to all the property, rights, powers, and privileges of each of the amalgamating credit unions; and
+  - (iii) the amalgamated credit union succeeds to all the liabilities and obligations of each of the amalgamating credit unions; and
+  - (iv) proceedings pending by, or against, an amalgamating credit union may be continued by, or against, the amalgamated credit union; and
+  - (v) a conviction, ruling, order, or judgment in favour of, or against, an amalgamating credit union may be enforced by, or against, the amalgamated credit union; or
+- (b) in the case of a transfer of engagements,—
+  - (i) the transfer is effective in accordance with its terms; and
+  - (ii) the credit union to which the transfer is made succeeds to all the property, rights, powers, and privileges of the other credit union; and
+  - (iii) the credit union to which the transfer is made succeeds to all the liabilities and obligations of the other credit union; and
+  - (iv) proceedings pending by, or against, the other credit union may be continued by, or against, the credit union to which the transfer is made; and
+  - (v) a conviction, ruling, order, or judgment in favour of, or against, the other credit union may be enforced by, or against, the credit union to which the transfer is made.
+
+(5) The date set out in the certificate of amalgamation or transfer of engagements must be—
+
+- (a) the date immediately after the date on which it is issued; or
+- (b) if later, the date on which the amalgamation or transfer of engagements is to become effective in accordance with its terms.
+
+(6) In this Part, **non-qualifying member**,—
+
+- (a) in relation to an amalgamated credit union, includes a person who does not fulfil the qualifications for admission to membership of the credit union but became a member of it by virtue of the amalgamation, having been, immediately before the amalgamation became effective, a non-qualifying member of one of the amalgamating credit unions; and
+- (b) in relation to a credit union to which there is a transfer of engagements, includes a person who does not fulfil the qualifications for admission to membership of the credit union but became a member of it by virtue of the transfer, having been, immediately before the transfer became effective, a non-qualifying member of the credit union whose engagements are transferred.
+
+<details><summary>Amendment history</summary>
+
+- Section 135C: inserted, on 1 April 2019, by [section 35](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223374) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS185746"></a>
+
+#### 135D Other registers
+
+(1) The Registrar-General of Land, the Registrar of Deeds, or any other person charged with keeping any books or registers is not obliged to change the name of a transferor credit union to that of a transferee credit union in those books or registers or in any documents solely because an amalgamation or a transfer of engagements has been effected.
+
+(2) The presentation to a Registrar or any other person of a specified instrument is, in the absence of evidence to the contrary, sufficient evidence that the property to which the instrument relates has become the property of the transferee credit union.
+
+(3) In subsection (2), a **specified instrument** is an instrument that—
+
+- (a) is executed or purports to be executed by the transferee credit union; and
+- (b) relates to any property held immediately before the amalgamation or transfer of engagements by a transferor credit union; and
+- (c) states that the property has become the property of the transferee credit union by virtue of [section 135C(4)](#LMS185594).
+
+(4) Subsection (5) applies if—
+
+- (a) any financial products issued by a person (**A**) or any rights or interests in property of a person (**A**) become, by virtue of [section 135C(4)](#LMS185594), the property of a transferee credit union; and
+- (b) a certificate signed on behalf of the committee of management of the transferee credit union is presented to A, stating that those products, rights, or interests have by virtue of [section 135C(4)](#LMS185594) become the property of the transferee credit union.
+
+(5) Despite subsections (1) and (2) and any other enactment or rule of law, A, on presentation of the certificate, must register the transferee credit union as the holder of the financial products or as the person entitled to the rights or interests.
+
+(6) Except as provided in this section, nothing in [sections 135 to 135C](#DLM60867) derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+
+(7) In this section,—
+
+**transferee credit union**,—
+
+- (a) in relation to an amalgamation, means the amalgamated credit union:
+- (b) in relation to a transfer of engagements, means the credit union to which the transfer is made
+
+**transferor credit union**,—
+
+- (a) in relation to an amalgamation, means an amalgamating credit union:
+- (b) in relation to a transfer of engagements, means the credit union from which the transfer is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 135D: inserted, on 1 April 2019, by [section 35](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223374) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS185773"></a>
+
+#### 135E Powers of court in relation to proposed amalgamation or transfer of engagements
+
+(1) This section applies if a creditor of a relevant credit union, or any other person to whom a relevant credit union is under an obligation, believes that the creditor or other person would be unfairly prejudiced by a proposed amalgamation or transfer of engagements.
+
+(2) The creditor or other person may apply to the District Court for an order under subsection (3).
+
+(3) The court may, if it is satisfied that the creditor or other person would be unfairly prejudiced by the proposed amalgamation or transfer of engagements, make any order the court thinks fit in relation to the proposal, including—
+
+- (a) directing that effect must not be given to the proposal:
+- (b) modifying the proposal in any manner specified in the order:
+- (c) directing the relevant credit union or its committee of management to reconsider the proposal or any part of it.
+
+(4) An order may be made under subsection (3) on the conditions that the court thinks fit.
+
+(5) In this section, **relevant credit union** means,—
+
+- (a) in relation to a proposed amalgamation, an amalgamating credit union:
+- (b) in relation to a proposed transfer of engagements, the credit union making the transfer or the credit union to which the transfer would be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 135E: inserted, on 1 April 2019, by [section 35](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223374) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -2988,17 +3636,24 @@ Credit Unions Act 1979 s 21 (UK)
 
 #### 136 Registrar may approve amalgamations or transfers of engagements of credit unions
 
-(1) If, after notice has been given of a general meeting at which it is proposed to put a special resolution amalgamating or transferring the engagements of the credit union pursuant to [section 135](#DLM60867) the meeting lapses for want of the quorum specified in the rules of the credit union, the committee or trustees of the credit union may apply to the Registrar to confirm the amalgamation or transfer as if the special resolution had been properly passed.
+(1) If, after notice has been given of a general meeting at which it is proposed to put a special resolution amalgamating or transferring the engagements of the credit union pursuant to [section 135](#DLM60867) the meeting lapses for want of the quorum specified in the rules of the credit union, the committee of the credit union may apply to the Registrar to confirm the amalgamation or transfer as if the special resolution had been properly passed.
 
 (2) Notice of every such application shall be published by the credit union in the *Gazette*, and in such newspaper or newspapers as the Registrar may require.
 
 (3) Objections in writing may be made to the Registrar, and for this purpose the objection provisions of [section 85](#DLM60260) with any necessary modifications shall apply to the application as if it were a special resolution passed in respect of a friendly society and the date of publication of the application were the date the special resolution was received by the Registrar under subsection (3) of that section.
 
-### Inspection, liquidation, and suspension of business
+<details><summary>Amendment history</summary>
+
+- Section 136(1): amended, on 1 April 2019, by [section 36](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33435) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+### Inspection, liquidation, suspension of business, removal from register, and restoration to register
 
 <details><summary>Amendment history</summary>
 
 - Heading: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Heading: amended, on 1 April 2019, by [section 37](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223387) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -3010,20 +3665,62 @@ Credit Unions Act 1979 s 21 (UK)
 
 Credit Unions Act 1979 s 18 (UK)
 
+<a id="LMS185778"></a>
+
+#### 137A Members may resolve to put credit union into liquidation
+
+(1) A credit union may be put into liquidation by the appointment of a liquidator by the credit union’s members.
+
+(2) The liquidator must be appointed by a special resolution.
+
+(3) [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 applies to the liquidation of a credit union under subsection (1), with all necessary modifications, as if the credit union were a company that has been put into liquidation under [section 241(2)(a)](../1993/105-companies-act-1993.md#DLM321678) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 137A: inserted, on 1 April 2019, by [section 38](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223388) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 <a id="DLM60874"></a>
 
-#### 138 Registrar may apply to put credit union into liquidation
+#### 138 High Court may put credit union into liquidation
 
-On the application of the Registrar, the High Court may appoint a liquidator of a credit union for the liquidation of the credit union in accordance with the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) if—
+(1) On an application under this section, the High Court may appoint a liquidator of a credit union for the liquidation of the credit union if—
 
-- (a) the credit union is unable to pay sums due and payable to its members, or is able to pay such sums only by obtaining further subscriptions for shares or by defaulting in its obligations to creditors; or
+- (a) the credit union is unable to pay its debts; or
+- (aa) the credit union has not commenced operations within 1 year of incorporation or has suspended its operations for more than 6 months; or
+- (ab) incorporation has been obtained for the credit union by fraud or mistake; or
+- (ac) the credit union exists for an illegal purpose; or
+- (ad) the requirement about membership in [section 100B(1)(a)](#LMS184807) is not met in relation to the credit union; or
 - (b) there has been, in relation to that credit union, failure to comply with any provision of, or any direction given under, this Act; or
 - (c) there is no longer a common bond between the members of the credit union; or
 - (d) the liquidation of the credit union is in the public interest or is just and equitable having regard to the interests of all members of the credit union.
 
+(2) An application under this section may be made by any of the following:
+
+- (a) the credit union:
+- (b) a member of the credit union:
+- (c) a creditor of the credit union:
+- (d) the Registrar.
+
+(3) [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 applies, with any necessary modifications,—
+
+- (a) to an application under this section as if the application were an application under [section 241(2)(c)](../1993/105-companies-act-1993.md#DLM321678) of that Act; and
+- (b) to the liquidation as if the liquidator had been appointed under [section 241(2)(c)](../1993/105-companies-act-1993.md#DLM321678) of that Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 138: substituted, on 22 November 2006, by [section 10](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392487) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 138 heading: amended, on 1 April 2019, by [section 39(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(1): amended, on 1 April 2019, by [section 39(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(1): amended, on 1 April 2019, by [section 39(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(1)(a): replaced, on 1 April 2019, by [section 39(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(1)(aa): inserted, on 1 April 2019, by [section 39(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(1)(ab): inserted, on 1 April 2019, by [section 39(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(1)(ac): inserted, on 1 April 2019, by [section 39(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(1)(ad): inserted, on 1 April 2019, by [section 39(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(2): inserted, on 1 April 2019, by [section 39(5)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 138(3): inserted, on 1 April 2019, by [section 39(5)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223390) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -3059,7 +3756,7 @@ On the application of the Registrar, the High Court may appoint a liquidator of 
 
 (5) Notice of the giving of a direction under subsection (1) shall be published by the Registrar in the *Gazette* and in some newspaper in general circulation in the neighbourhood of the registered office of the credit union.
 
-(6) Nothing in any direction given under this section shall make it unlawful for a credit union to borrow from a bank under [section 109(2)](#DLM60808) if the credit union has first obtained the consent in writing of the Registrar.
+(6) Nothing in any direction given under this section shall make it unlawful for a credit union to borrow from a bank if the credit union has first obtained the consent in writing of the Registrar.
 
 (7) For the purposes of this section and of any direction given under it, if any indebtedness of a member to a credit union is set off to any extent against the share capital credited to him, then, to that extent, the setting off shall be treated as a repayment of that share capital.
 
@@ -3073,35 +3770,259 @@ On the application of the Registrar, the High Court may appoint a liquidator of 
 
 Credit Unions Act 1979 s 19 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 139(6): amended, on 1 April 2019, by [section 40](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25253) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 <a id="DLM60880"></a>
 
-#### 140 Cancellation or suspension of registration, and dissolution of credit union
+#### 140 Removal from register
 
-(1) The Registrar may suspend a credit union's registration for any term not exceeding 3 months, and may from time to time renew the suspension for any term not exceeding 3 months, or may cancel a credit union's registration if there is no longer a common bond between the credit union's members or the Registrar is satisfied that—
+(1) A credit union is removed from the register when the Registrar, acting under subsection (2), registers a notice issued by the Registrar stating that the credit union is removed from the register.
 
-- (a) registration has been obtained for the credit union by fraud or mistake; or
-- (b) the credit union exists for an illegal purpose; or
-- (c) the credit union has wilfully, and after notice from the Registrar, breached any of the provisions of this Act; or
-- (d) the credit union has not commenced business within 1 year of registration or has voluntarily suspended business for more than 6 months; or
-- (e) the credit union has fewer than 21 members; or
-- (f) the credit union has ceased to exist; or
-- (g) at the request of the credit union, there is good reason for the cancellation or suspension; or
-- (h) there has been a failure by the credit union to comply with any direction of the Registrar given under this Act.
+(2) The Registrar may remove a credit union from the register—
 
-(1A) Subsection (1) is subject to the following provisions (as far as they are applicable and with any modifications necessary so that they apply to a credit union as if it were a society registered under [Part 2](#DLM59827)):
+- (a) in accordance with [section 135C(3)(a)(iv) or (b)(iii)](#LMS185594) on the date set out in the certificate of amalgamation or transfer of engagements; or
+- (b) if a request that the credit union be removed from the register on a ground specified in subsection (3) is given to the Registrar in accordance with the credit union’s rules; or
+- (c) if the credit union has been put into liquidation, and—
+  - (i) no liquidator is acting; or
+  - (ii) the documents referred to in [section 257(1)(a)](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993 (as applied by [section 137A](#LMS185778) or [138](#DLM60874) of this Act) have not been sent or delivered to the Registrar within 6 months after the liquidation is completed; or
+- (d) if a liquidator sends or delivers to the Registrar—
+  - (i) the documents referred to in [section 257(1)(a)](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993 (as applied by [section 137A](#LMS185778) or [138](#DLM60874) of this Act); and
+  - (ii) a copy of the notice referred to in [section 140A(1)(a)](#LMS187032).
 
-- (a) [section 92(2) to (9)](#DLM60272):
-- (b) [section 93(1)](#DLM60273):
-- (c) [section 94(1) to (4) and (6)](#DLM60276):
-- (d) [section 95](#DLM60277):
-- (e) [section 96](#DLM60278).
+(3) A request may be made on the grounds—
 
-(2) Where the registration of a credit union is cancelled pursuant to this section, whether as a result of an award or by agreement or otherwise, every officer of the credit union holding office immediately before such cancellation commits an offence if, at the expiry of a period of 3 months after the date of such cancellation or such extended period as the Registrar may allow, there has not been lodged with the Registrar a certificate signed by the liquidator, secretary, or other officer of the credit union approved by the Registrar that all property vested in the credit union has been duly conveyed or transferred by the credit union to the persons entitled.
+- (a) that the credit union has ceased to operate, has discharged in full its liabilities to all its known creditors, and has distributed its remaining assets to those persons entitled to them or otherwise in accordance with its rules; or
+- (b) that the credit union has no assets remaining after paying its debts in full or in part, and no creditor has applied to the High Court under [section 138](#DLM60874) for an order putting the credit union into liquidation.
+
+(4) A request must be made in the prescribed manner (if any).
 
 <details><summary>Amendment history</summary>
 
-- Section 140(1): substituted, on 22 November 2006, by [section 11](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392489) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 140(1A): inserted, on 22 November 2006, by [section 11](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392489) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 140: replaced, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187032"></a>
+
+#### 140A Notice of intention to remove from register
+
+(1) The Registrar may remove a credit union from the register under [section 140(2)(b) to (d)](#DLM60880) only if—
+
+- (a) the Registrar is satisfied that notice of the intention to remove the credit union from the register has been given in the prescribed manner to the public and all other prescribed persons (if any); and
+- (b) the Registrar—
+  - (i) is satisfied that no person has objected to the removal under [section 140B](#LMS187040); or
+  - (ii) if an objection to the removal has been received, has complied with [sections 140C](#LMS187050) and [140D](#LMS187055).
+
+(2) The notice under subsection (1)(a) must specify the date by which an objection to the removal under [section 140B](#LMS187040) must be delivered to the Registrar, which must be no less than the prescribed number of working days after the date of the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 140A: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187040"></a>
+
+#### 140B Objection to removal from register
+
+(1) If a notice is given under [section 140A(1)(a)](#LMS187032), any person may deliver to the Registrar, not later than the date specified in the notice, an objection to the removal on any of the following grounds:
+
+- (a) that the credit union is still operating or there is other reason for it to continue in existence:
+- (b) that the credit union is a party to a legal proceeding:
+- (c) that the credit union is in receivership or liquidation, or both:
+- (d) that the person is a creditor, or another person, who has an undischarged claim against the credit union:
+- (e) that, for any other reason, it would not be just and equitable to remove the credit union from the register.
+
+(2) [Section 321(2)](../1993/105-companies-act-1993.md#DLM322846) of the Companies Act 1993 applies for the purposes of subsection (1)(d), with all necessary modifications, as if the credit union were a company.
+
+<details><summary>Amendment history</summary>
+
+- Section 140B: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187050"></a>
+
+#### 140C Objections under section 140B(1)(a), (b), or (c)
+
+If an objection is made under [section 140B(1)(a), (b), or (c)](#LMS187040), the Registrar must not proceed with the removal unless the Registrar is satisfied that—
+
+- (a) the objection has been withdrawn; or
+- (b) any facts on which the objection is based are not, or are no longer, correct; or
+- (c) the objection is frivolous or vexatious.
+
+<details><summary>Amendment history</summary>
+
+- Section 140C: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187055"></a>
+
+#### 140D Objections under section 140B(1)(d) or (e)
+
+(1) If an objection is made under [section 140B(1)(d) or (e)](#LMS187040), the Registrar may give notice to the person objecting that, unless notice of a specified application is given to the Registrar not later than 20 working days after the date of the notice, the Registrar intends to proceed with the removal.
+
+(2) In this section, **specified application** means an application under [section 138](#DLM60874) or [140F](#LMS187067).
+
+(3) The Registrar may proceed with the removal if—
+
+- (a) notice of a specified application is not served on the Registrar; or
+- (b) the specified application is withdrawn; or
+- (c) on the hearing of the specified application, the court refuses to grant either an order putting the credit union into liquidation or an order that the credit union not be removed from the register.
+
+(4) Every person who makes a specified application must give the Registrar notice in writing of the decision of the court within 5 working days after the decision is given.
+
+<details><summary>Amendment history</summary>
+
+- Section 140D: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187057"></a>
+
+#### 140E Registrar must send information to person who requests removal
+
+The Registrar must send the following to a person who delivered a request under [section 140(2)(b)](#DLM60880) or a liquidator referred to in section 140(2)(d):
+
+- (a) a copy of an objection under [section 140B](#LMS187040):
+- (b) a copy of a notice given by or to the Registrar under [section 140D](#LMS187055):
+- (c) if the credit union is removed from the register, notice of the removal.
+
+<details><summary>Amendment history</summary>
+
+- Section 140E: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187067"></a>
+
+#### 140F High Court may order that credit union not be removed
+
+(1) A person who gives a notice objecting to the removal of a credit union from the register on a ground specified in [section 140B(1)(d) or (e)](#LMS187040) may apply to the High Court for an order that the credit union is not to be removed from the register.
+
+(2) The court may, if it is satisfied that the credit union should not be removed from the register on any of the grounds in [section 140B(1)](#LMS187040), make an order that the credit union is not to be removed from the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 140F: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187096"></a>
+
+#### 140G Liability of officers, members, and others to continue
+
+The removal of a credit union from the register does not affect the liability of any former officer or member of the credit union or any other person in respect of any act or omission that took place before the credit union was removed from the register, and that liability continues and may be enforced as if the credit union had not been removed from the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 140G: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187098"></a>
+
+#### 140H Restoration of credit union to register
+
+(1) A credit union is restored to the register when the Registrar, acting under [section 140I](#LMS187100) or an order made under [section 140K](#LMS187118), registers a notice issued by the Registrar stating that the credit union is restored to the register.
+
+(2) A credit union that is restored to the register must be treated as having continued in existence as if it had not been removed from the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 140H: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187100"></a>
+
+#### 140I Registrar may restore credit union to register
+
+(1) The Registrar must, on an application made in the prescribed manner, and may, on the Registrar’s own motion, restore a credit union to the register if the Registrar is satisfied that, at the time the credit union was removed from the register,—
+
+- (a) the credit union was still operating or another reason existed for the credit union to continue in existence; or
+- (b) the credit union was a party to a legal proceeding; or
+- (c) the credit union was in receivership or liquidation, or both.
+
+(2) This section does not limit [section 140K](#LMS187118).
+
+<details><summary>Amendment history</summary>
+
+- Section 140I: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187107"></a>
+
+#### 140J Notice of proposed restoration
+
+(1) Before the Registrar restores a credit union to the register under [section 140I](#LMS187100), the Registrar must be satisfied that notice of the intention to restore the credit union to the register has been given in the prescribed manner to the public and all other prescribed persons (if any).
+
+(2) The notice under subsection (1) must specify the date by which an objection to the restoration may be delivered to the Registrar, which must be no less than the prescribed number of working days after the date of the notice.
+
+(3) The Registrar must not restore a credit union to the register under [section 140I](#LMS187100) if the Registrar receives an objection to the restoration within the period stated in the notice under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 140J: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187118"></a>
+
+#### 140K High Court may order restoration of credit union
+
+(1) The High Court may, on the application of a person referred to in subsection (2), order that a credit union be restored to the register if it is satisfied that,—
+
+- (a) at the time the credit union was removed from the register,—
+  - (i) the credit union was still operating or another reason existed for the credit union to continue in existence; or
+  - (ii) the credit union was a party to a legal proceeding; or
+  - (iii) the credit union was in receivership or liquidation, or both; or
+  - (iv) the applicant was a creditor, or another person, who had an undischarged claim against the credit union; or
+- (b) for any other reason it is just and equitable to restore the credit union to the register.
+
+(2) The following persons may make an application:
+
+- (a) any person who is prescribed for the purposes of this subsection:
+- (b) the Registrar:
+- (c) with the leave of the court, any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 140K: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187123"></a>
+
+#### 140L Registrar or High Court may require provisions of this Act to be complied with
+
+The Registrar or the High Court may, before restoring a credit union to the register under [section 140I](#LMS187100) or ordering its restoration to the register under [section 140K](#LMS187118), require any of the provisions of this Act to be complied with (being provisions with which the credit union had failed to comply before it was removed from the register).
+
+<details><summary>Amendment history</summary>
+
+- Section 140L: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187131"></a>
+
+#### 140M Other High Court orders
+
+(1) This section applies if a credit union is restored to the register under [section 140I](#LMS187100) or its restoration to the register is ordered under [section 140K](#LMS187118).
+
+(2) The High Court may, on the application of the Registrar or the applicant for restoration or on its own motion, give any directions or make any orders that may be necessary or desirable for the purpose of placing the credit union and any other persons as nearly as possible in the same position as if the credit union had not been removed from the register.
+
+(3) However, a direction or an order may not require the return to the credit union of any assets that have been properly transferred in accordance with any provision of the credit union’s rules that falls within item 17 of [Schedule 4](#DLM61357).
+
+<details><summary>Amendment history</summary>
+
+- Section 140M: inserted, on 1 April 2019, by [section 41](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223392) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -3109,7 +4030,7 @@ Credit Unions Act 1979 s 19 (UK)
 
 #### 141 Liability of members on winding up
 
-Where a credit union is wound up pursuant to [section 138](#DLM60874), the liability of a present or past member of the credit union to contribute for payment of the debts and liabilities of the credit union, the expenses of winding up, and the adjustment of the rights of contributories amongst themselves, shall be qualified as follows:
+Where a credit union is wound up pursuant to [section 137A](#LMS185778) or [138](#DLM60874), the liability of a present or past member of the credit union to contribute for payment of the debts and liabilities of the credit union, the expenses of winding up, and the adjustment of the rights of contributories amongst themselves, shall be as follows:
 
 - (a) no person who ceased to be a member not less than 1 year before the beginning of the winding up shall be liable to contribute:
 - (b) no person shall be liable to contribute in respect of any debt or liability contracted after he ceased to be a member:
@@ -3119,6 +4040,8 @@ Where a credit union is wound up pursuant to [section 138](#DLM60874), the liabi
 
 <details><summary>Amendment history</summary>
 
+- Section 141: amended, on 1 April 2019, by [section 42(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223508) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 141: amended, on 1 April 2019, by [section 42(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223508) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 141(d): amended, on 31 August 2012, by [section 16](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444327) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 
 </details>
@@ -3144,35 +4067,28 @@ Industrial and Provident Societies Act 1965 s 24 (UK)
 
 <a id="DLM60887"></a>
 
-#### 143 Associations of credit unions to be registered
+#### 143 Associations of credit unions may be incorporated under this Part
 
-(1) No credit union shall be a member of a formal body, whose objects include any of the objects of an association under this section, unless that body is registered as an association under this Part.
+(1) *\[Repealed\]*
 
-(2) An association of credit unions may be formed by 7 or more credit unions, in accordance with the provisions of this Part.
+(2) Any 2 or more credit unions may apply to the Registrar in accordance with [section 145](#DLM60891) for the incorporation of an association of credit unions under this Part.
 
-(3) The objects of an association shall be such of the following, as may be authorised by the rules of the association—
+(3) The objects of the association must be, or fall within, the objects set out in subsection (4).
 
-- (a) to promote the interests of and strengthen co-operation among credit unions:
-- (b) to render services to, and to act on behalf of, its component members in such ways as may be specified in or authorised by the rules of the association:
-- (c) to encourage the formulation, adoption, and observance by credit unions of standards and conditions governing the carrying on of their business:
-- (d) to supervise and examine the affairs of its component members, as may be provided for in the rules of the association:
-- (e) to provide any other services specified in subsection (4).
+(4) The objects referred to in subsection (3) are as follows:
 
-(4) Specified services for the purposes of subsection (3)(e) are—
-
-- (a) receiving deposits or subscriptions (other than subscriptions solely of an annual or periodic nature to be used for the association's purposes) from its component members for purposes specified in its rules:
-- (b) making loans to its component members:
-- (c) establishing and maintaining a central funding scheme for the benefit of its component members:
-- (d) levying its component members the amount or amounts for purposes and in the manner specified in its rules:
-- (e) providing, or administering any scheme providing, fidelity insurance, savings insurance, or loan protection insurance:
-- (f) undertaking training or education programmes for its component members or members of credit unions or the public:
-- (g) providing advisory services for its component members:
-- (h) arranging, providing, or co-ordinating data processing or computer services for its component members.
+- (a) to promote the interests of the association’s members:
+- (b) as authorised by the association’s rules,—
+  - (i) to provide its members or other persons with products or services:
+  - (ii) otherwise to carry out activities for the benefit or assistance of its members or other persons.
 
 <details><summary>Amendment history</summary>
 
-- Section 143(3)(e): substituted, on 22 November 2006, by [section 12(1)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392490) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 143(4): substituted, on 22 November 2006, by [section 12(2)](../2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md#DLM392490) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143 heading: amended, on 1 April 2019, by [section 43(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223509) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 143(1): repealed, on 1 April 2019, by [section 43(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223509) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 143(2): replaced, on 1 April 2019, by [section 43(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223509) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 143(3): replaced, on 1 April 2019, by [section 43(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223509) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 143(4): replaced, on 1 April 2019, by [section 43(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223509) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -3186,48 +4102,70 @@ Industrial and Provident Societies Act 1965 s 24 (UK)
 
 <a id="DLM60891"></a>
 
-#### 145 Application for registration of association
+#### 145 Application for incorporation of association
 
-(1) An application to register an association under this Part shall be signed on behalf of at least 7 of the credit unions agreeing to form the association by at least 1 representative of each of those credit unions, and shall be sent to the Registrar.
+(1) An application under [section 143(2)](#DLM60887) for the incorporation of an association of credit unions must be signed by each of the applicants.
 
-(2) Together with an application under subsection (1), there shall be sent a copy of the rules of the association signed by those persons who signed that application and a list of the names, addresses, and designations of the committee of management, the secretary, treasurer, and other principal officers, the trustees, and those persons who are authorised to sue and be sued on behalf of the association.
+(2) The application must include—
+
+- (a) a copy of the association’s proposed rules; and
+- (b) a list of the names, addresses, and designations of the officers proposed for the association.
 
 (3) Except where otherwise authorised in writing by the Registrar in the circumstances of any case, the name of every association of credit unions shall contain the words “association of credit unions”.
 
-(4) An association shall not be registered under a name identical with that under which any other existing association, credit union, or society is registered, or so nearly resembling that name as to be likely, or in any name likely, in the opinion of the Registrar, to deceive its component members or the public as to its nature or its identity or in any name which in his opinion is otherwise undesirable.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 145(2): amended, on 20 September 2007, by [section 10](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968305) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 145 heading: amended, on 1 April 2019, by [section 44(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223512) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 145(1): replaced, on 1 April 2019, by [section 44(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223512) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 145(2): replaced, on 1 April 2019, by [section 44(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223512) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 145(4): repealed, on 1 April 2019, by [section 44(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223512) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
 <a id="DLM60892"></a>
 
-#### 146 Registration of association
+#### 146 Incorporation of association
 
-(1) If, after receipt of an application for the registration of an association, the Registrar is satisfied—
+(1) Subsection (2) applies if an application is made under [section 143(2)](#DLM60887) for the incorporation of an association of credit unions and the Registrar is satisfied—
 
-- (a) that the rules as submitted are not contrary to the provisions of this Act and are such as may be reasonably approved by him; and
-- (b) that there are reasonable grounds for believing that the association, if registered, will be able to carry out its objects successfully; and
-- (c) that there is no reasonable cause why the association and its rules should not be registered,—
+- (a) that the association will have at least 2 members; and
+- (b) that the rules as submitted are not contrary to the provisions of this Act and may be reasonably approved by the Registrar; and
+- (c) that there are reasonable grounds for believing that the association will be able to carry out its objects successfully; and
+- (d) that there is no reasonable cause why the association should not be incorporated.
 
-the Registrar shall issue to that association an acknowledgment of registration and publish, by notice in the *Gazette*, details of the registration.
+(2) The Registrar must—
 
-(2) Upon the issue of an acknowledgment of registration under subsection (1) in respect of any association, the association shall have the powers, rights, duties, and functions conferred, imposed, or prescribed by or under this Act and the rules of the association.
+- (a) register the association’s name; and
+- (b) issue a certificate of incorporation; and
+- (c) register the association’s rules (together with any other documents or information relating to the association that the Registrar thinks appropriate).
 
-(3) The following provisions of this Part shall not apply in respect of associations:
+(3) The association is, on and after the date of incorporation set out in the certificate of incorporation, a body corporate that has—
 
-- (a) [sections 98 to 100](#DLM60282), [section 101(1)](#DLM60287), and [sections 102](#DLM60288) and [103](#DLM60293):
-- (b) so much of [section 104(1)](#DLM60294) as relates to [section 12](#DLM59830) (except subsection (6)), [section 17](#DLM59835), and [section 23(3) and (4)](#DLM59842):
-- (c) [section 104(1)(a), (b), and (c), and (2)](#DLM60294):
-- (d) [section 106](#DLM60298) (except subsection (8)), and [sections 107](#DLM60804) and [108](#DLM60806):
-- (e) [section 142](#DLM60885).
+- (a) perpetual succession; and
+- (b) the capacity, rights, powers, and privileges provided for in [section 107B](#LMS184986).
+
+(4) The association continues in existence until it is removed from the register under [section 140](#DLM60880).
+
+(5) The certificate of incorporation is conclusive evidence that—
+
+- (a) all the requirements of this Part as to incorporation have been complied with; and
+- (b) on and after the date of incorporation set out in the certificate, the association is registered and incorporated under this Part.
+
+(6) If the Registrar refuses to act under subsection (2) in relation to an application, the applicants may, within 3 months after the date on which they are notified of the refusal, appeal against the refusal to the High Court.
+
+(7) If the refusal is overruled on appeal, then, subject to such terms and conditions as the court may impose or otherwise in pursuance of the court order, the Registrar must act under subsection (2) as soon as practicable.
+
+(8) [Sections 98 to 102](#DLM60282), [103(1)](#DLM60293), [106(1) to (6)](#DLM60298), [106B(6)](#LMS184919), [107](#DLM60804), [107A](#DLM4714643), [138(1)(c)](#DLM60874), and [142](#DLM60885) do not apply in respect of associations.
+
+(9) [Section 103(3)](#DLM60293) applies in respect of an association as if [section 145(3)](#DLM60891) were in section 103.
+
+(10) If an association has only 2 members, [section 106B(4)](#LMS184919) applies in respect of the association as if the reference to 3 members were to 2 members.
 
 <details><summary>Amendment history</summary>
 
-- Section 146(3)(e): replaced, on 31 August 2012, by [section 17](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444328) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
-- Section 146(3)(e): amended, on 1 April 2014, by [section 83](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740458) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 146: replaced, on 1 April 2019, by [section 45](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223513) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 
 </details>
 
@@ -3333,7 +4271,7 @@ the person for whom the appeal is provided or the person aggrieved shall have a 
 
 (2) Except where otherwise provided by this Act, every such appeal shall be brought within 1 month after the date on which the appellant was notified of the decision appealed against, or within such further period as the court may allow.
 
-(3) Where a decision of the Registrar is to cancel or suspend any registration or suspend any business, then, except where this Act otherwise provides, that decision shall be of no effect until,—
+(3) Where a decision of the Registrar under [Part 2](#DLM59827) is to cancel or suspend any registration or suspend any business, then, except where this Act otherwise provides, that decision shall be of no effect until,—
 
 - (a) where notice of an appeal against that decision has been given within the period specified in subsection (2), the appeal is determined; or
 - (b) where no notice of an appeal against that decision has been given within that period, that period expires.
@@ -3353,6 +4291,12 @@ the person for whom the appeal is provided or the person aggrieved shall have a 
 
 1909 No 12 s 102
 
+<details><summary>Amendment history</summary>
+
+- Section 151(3): amended, on 1 April 2019, by [section 46](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223518) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 <a id="DLM60899"></a>
 
 #### 152 Regulations
@@ -3362,7 +4306,14 @@ The Governor-General may, from time to time by Order in Council, make regulation
 - (a) prescribing fees payable in relation to any matter under this Act:
 - (b) prescribing the proper allowances to be made by a credit union for contingent liability for loss in respect of any loan made by that credit union:
 - (c) prescribing, in respect of any fund or funds held, arranged, or established by any registered society or branch undertaking insurance or by an association of credit unions, the amount or proportion of any such fund to be invested in New Zealand Government securities or local authority securities:
+- (ca) prescribing matters as referred to in [section 135B](#LMS185592), [140(4)](#DLM60880), [140A(1)(a) or (2)](#LMS187032), [140I(1)](#LMS187100), [140J(1) or (2)](#LMS187107), or [140K(2)(a)](#LMS187118):
 - (d) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(ca): inserted, on 1 April 2019, by [section 47](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223519) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM61300"></a>
 
@@ -3393,14 +4344,17 @@ The Governor-General may, from time to time by Order in Council, make regulation
 
 <a id="DLM61301"></a>
 
-#### 154 Recovery of fines, etc, imposed on society, branch, or credit union
+#### 154 Recovery of fines, etc, imposed on society or branch
 
-When a fine has been imposed upon a registered society or branch, or credit union in any proceedings under this Act for an offence punishable on conviction, or where in any such proceedings any such society, branch, or credit union has been ordered to pay any costs, the payment of such fine or costs may be enforced and recovered in the same manner as if the society, branch, or credit union were a body corporate and as if all property vested in the trustees of the society, branch, or credit union were vested in the society, branch, or credit union itself for the estate or interest of the trustees therein.
+When a fine has been imposed upon a registered society or branch in any proceedings under this Act for an offence punishable on conviction, or where in any such proceedings any such society or branch has been ordered to pay any costs, the payment of such fine or costs may be enforced and recovered in the same manner as if the society or branch were a body corporate and as if all property vested in the trustees of the society or branch were vested in the society or branch itself for the estate or interest of the trustees therein.
 
 1909 No 12 s 88
 
 <details><summary>Amendment history</summary>
 
+- Section 154 heading: amended, on 1 April 2019, by [section 48(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223520) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 154: amended, on 1 April 2019, by [section 48(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223520) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 154: amended, on 1 April 2019, by [section 48(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223520) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 154: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3409,7 +4363,7 @@ When a fine has been imposed upon a registered society or branch, or credit unio
 
 #### 155 Status of trustees and officers for purposes of Crimes Act 1961
 
-(1) The trustees of a registered society or branch or credit union shall be deemed to be trustees within the meaning of [section 229](../1961/43-crimes-act-1961.md#DLM330233) of the Crimes Act 1961.
+(1) The trustees of a registered society or branch shall be deemed to be trustees within the meaning of [section 229](../1961/43-crimes-act-1961.md#DLM330233) of the Crimes Act 1961.
 
 (2) *\[Repealed\]*
 
@@ -3417,6 +4371,7 @@ When a fine has been imposed upon a registered society or branch, or credit unio
 
 <details><summary>Amendment history</summary>
 
+- Section 155(1): amended, on 1 April 2019, by [section 49](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223521) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 155(1): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 155(2): repealed, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
 
@@ -3426,27 +4381,45 @@ When a fine has been imposed upon a registered society or branch, or credit unio
 
 #### 156 Liability of officers and of members of committee on commission of offence
 
-Where a registered society or branch or credit union is guilty of an offence against this Act, every officer of the society or branch or credit union bound to fulfil any duty whereof the offence is a breach or, if there is no such officer, then every member of the committee (unless that member is proved to have been ignorant of or to have attempted to prevent the commission of the offence) shall be liable to the same penalty as if he had committed the offence.
+Where a registered society or branch is guilty of an offence against this Act, every officer of the society or branch bound to fulfil any duty whereof the offence is a breach or, if there is no such officer, then every member of the committee (unless that member is proved to have been ignorant of or to have attempted to prevent the commission of the offence) shall be liable to the same penalty as if he had committed the offence.
 
 1909 No 12 s 82
 
+<details><summary>Amendment history</summary>
+
+- Section 156: amended, on 1 April 2019, by [section 50](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223522) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 <a id="DLM61306"></a>
 
-#### 157 Institution of legal proceedings by or against society or branch or credit union
+#### 157 Institution of legal proceedings by or against society or branch
 
-(1) The trustees of a registered society or branch or credit union, or any other authorised officer, may bring or defend, or cause to be brought or defended, any action or other legal proceeding in any court touching or concerning any property, right, or claim of the society or branch or credit union, and may sue and be sued in their proper names, without other description than the title of their office.
+(1) The trustees of a registered society or branch, or any other authorised officer, may bring or defend, or cause to be brought or defended, any action or other legal proceeding in any court touching or concerning any property, right, or claim of the society or branch, and may sue and be sued in their proper names, without other description than the title of their office.
 
-(2) In legal proceedings brought under this Act by a member, or person claiming through a member, a registered society or branch or credit union may also be sued in the name, as defendant, of any officer or person who receives contributions or issues policies on behalf of the society or branch or credit union, with the addition of the words “on behalf of the (society) or (branch) or (credit union)”.
+(2) In legal proceedings brought under this Act by a member, or person claiming through a member, a registered society or branch may also be sued in the name, as defendant, of any officer or person who receives contributions or issues policies on behalf of the society or branch, with the addition of the words “on behalf of the (society) or (branch)”.
 
 (3) No legal proceeding shall abate or be discontinued by the death, resignation, or removal from office of any officer, or by any act of any such officer, after the commencement of the proceedings.
 
-(4) Any summons, writ, process, or other proceeding to be issued to or against the officer or other person sued on behalf of a registered society or branch or credit union shall be sufficiently served by personally serving that officer or other person, or by leaving a true copy at the registered office of the society or branch or credit union, or at any place of business of the society or branch or credit union.
+(4) Any summons, writ, process, or other proceeding to be issued to or against the officer or other person sued on behalf of a registered society or branch shall be sufficiently served by personally serving that officer or other person, or by leaving a true copy at the registered office of the society or branch, or at any place of business of the society or branch.
 
-(5) Where the said summons, writ, process, or other proceeding is not served by means of such personal service, or by leaving a true copy at the registered office of the society or branch or credit union, a copy shall be sent in a registered letter addressed to the committee at the registered office of the society or branch or credit union, and posted at least 6 days before any further step is taken on the proceeding.
+(5) Where the said summons, writ, process, or other proceeding is not served by means of such personal service, or by leaving a true copy at the registered office of the society or branch, a copy shall be sent in a registered letter addressed to the committee at the registered office of the society or branch, and posted at least 6 days before any further step is taken on the proceeding.
 
-(6) Where the person against whom the proceedings are to be taken is himself a trustee of a society or branch or credit union, the proceedings may be brought by the other trustees or trustee of the society or branch or credit union.
+(6) Where the person against whom the proceedings are to be taken is himself a trustee of a society or branch, the proceedings may be brought by the other trustees or trustee of the society or branch.
 
 1909 No 12 s 92
+
+<details><summary>Amendment history</summary>
+
+- Section 157 heading: amended, on 1 April 2019, by [section 51(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223523) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 157(1): amended, on 1 April 2019, by [section 51(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223523) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 157(2): amended, on 1 April 2019, by [section 51(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223523) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 157(2): amended, on 1 April 2019, by [section 51(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223523) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 157(4): amended, on 1 April 2019, by [section 51(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223523) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 157(5): amended, on 1 April 2019, by [section 51(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223523) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 157(6): amended, on 1 April 2019, by [section 51(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223523) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM61307"></a>
 
@@ -3514,6 +4487,321 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 
 - (a) regulations under the Friendly Societies Act 1909 made on 14 March 1910 and published in the *Gazette* on 21 March 1910 at page 873; and
 - (b) regulations amending those regulations made on 2 June 1919 and published in the *Gazette* on 5 June 1919 at page 1750.
+
+<a id="LMS187730"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS184566)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187729"></a>
+
+## Part 1 Provisions relating to Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018
+
+<a id="LMS187713"></a>
+
+#### 1 Interpretation
+
+(1) In this Part,—
+
+**application period** means the period of 6 months beginning with the main commencement date
+
+**existing credit union** means a credit union, or an association of credit unions, that is registered under [Part 3](#DLM60280) immediately before the main commencement date
+
+**incorporation provision** means the amendments to enactments made by the [Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223306), except the amendments made by the following:
+
+- (a) [sections 4(4), (6), and (7)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223318), [5](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223329), [6(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223331), [7](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25278), [8](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25279), [9](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS25287), [10](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS28154), [11](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33766), [12](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS33457), and [52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of that Act:
+- (b) the [Schedule](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223531) of that Act
+
+**instrument** includes (without limitation),—
+
+- (a) whether in writing or not, contracts, agreements, guarantees, conveyances, deeds, leases, grants, licences, exemptions, approvals, securities, financial products, undertakings, consents, waivers, and notices:
+- (b) instruments that are made under, or for the purposes of, enactments
+
+**liabilities** means liabilities, debts, charges, duties, and obligations, whether present or future, whether actual or contingent, and whether payable in, or to be observed or performed in, New Zealand or elsewhere
+
+**main commencement date** means the date on which the [Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223306) comes into force
+
+**property** means real or personal property in New Zealand or elsewhere, and includes—
+
+- (a) choses in action and money; and
+- (b) goodwill; and
+- (c) rights, interests, and claims in or to property, whether arising from or accruing under, or created or evidenced by, or the subject of, an instrument or otherwise, and whether liquidated or unliquidated, actual, contingent, or prospective
+
+**relevant post-commencement date**, in relation to an existing credit union, means the date of incorporation set out in the existing credit union’s certificate of incorporation in accordance with [clause 3(7)](#LMS187715)
+
+**rights** means rights, powers, privileges, and immunities, whether actual, contingent, or prospective, and whether arising or conferred in New Zealand or elsewhere
+
+**specified date** means the date specified under subclause (2).
+
+(2) The Governor-General may, by Order in Council, specify a date as the specified date for the purposes of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Schedule 1AA clause 1(2): 1 January 2020 is the **specified date**, on 1 April 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2018/169-friendly-societies-and-credit-unions-specified-date-order-2018.md#LMS76620) of the Friendly Societies and Credit Unions (Specified Date) Order 2018 (LI 2018/169).
+
+</details>
+
+<a id="LMS187714"></a>
+
+#### 2 Application of incorporation provision to existing credit unions
+
+Except as provided for in [clause 3](#LMS187715), the incorporation provision applies to an existing credit union—
+
+- (a) only if a certificate of incorporation is issued for the existing credit union on an application for its incorporation sent to the Registrar in accordance with [clause 3](#LMS187715); and
+- (b) only on and after the relevant post-commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187715"></a>
+
+#### 3 Existing credit unions to apply for incorporation
+
+(1) An existing credit union must, during the application period, send to the Registrar an application for its incorporation.
+
+(2) The application must be made on behalf of the existing credit union by its committee of management.
+
+(3) The application must—
+
+- (a) be signed on behalf of the committee of management; and
+- (b) comply with, as the case may be,—
+  - (i) [section 100A(1)(b) to (d) and (2)](#LMS184805) as inserted by the incorporation provision; or
+  - (ii) [section 145(2)](#DLM60891) as replaced by the incorporation provision.
+
+(4) The application (including the contents required by [section 100A(1)(b) to (d)](#LMS184805) or [145(2)](#DLM60891), as the case may be)—
+
+- (a) must be approved by a resolution of a majority of the existing credit union’s members entitled to vote and voting on the matter; and
+- (b) once it is so approved, may be sent to the Registrar despite—
+  - (i) [section 104(3)](#DLM60294) (as it continues to apply to the existing credit union after the main commencement date); or
+  - (ii) any provision of the existing credit union’s rules.
+
+(5) Once the application is sent to the Registrar, it is to be—
+
+- (a) treated as an application under, as the case may be, [section 100](#DLM60284) or [143(2)](#DLM60887) as replaced by the incorporation provision; and
+- (b) then dealt with in accordance with this Act as amended by the incorporation provision.
+
+(6) For the purposes of [section 100B(1)(e)](#LMS184807) (if applicable), it is to be assumed that the existing credit union’s name immediately before the main commencement date complies with [section 103](#DLM60293).
+
+(7) If a certificate of incorporation is issued on the application, the date of incorporation set out in the certificate must be—
+
+- (a) the specified date; or
+- (b) if later, the date immediately after the date on which the certificate is issued.
+
+(8) At the beginning of the relevant post-commencement date, the rules registered by the Registrar under [section 100B(2)(c)](#LMS184807) or [146(2)(c)](#DLM60892) become the existing credit union’s rules and its trust is terminated.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187716"></a>
+
+#### 4 Failure of existing credit union to apply for incorporation, etc
+
+(1) Subclause (2) applies if an existing credit union fails to send to the Registrar an application for its incorporation in accordance with [clause 3](#LMS187715).
+
+(2) The existing credit union’s registration is cancelled at the end of the application period.
+
+(3) Subclause (4) or (5) (as the case requires) applies if—
+
+- (a) an existing credit union sends an application to the Registrar for its incorporation in accordance with [clause 3](#LMS187715); and
+- (b) the Registrar refuses to act under [section 100B(2)](#LMS184807) or [146(2)](#DLM60892).
+
+(4) If the Registrar’s refusal is not appealed against under [section 100B(6)](#LMS184807) or [146(6)](#DLM60892), the existing credit union’s registration is cancelled at—
+
+- (a) the end of the application period; or
+- (b) if later, the end of the period of 3 months referred to in [section 100B(6)](#LMS184807) or [146(6)](#DLM60892).
+
+(5) If the Registrar’s refusal is appealed against under [section 100B(6)](#LMS184807) or [146(6)](#DLM60892) but the appeal is discontinued or the refusal is not overruled, the existing credit union’s registration is cancelled at—
+
+- (a) the end of the application period; or
+- (b) if later, the end of the day on which the appeal is discontinued or finally determined.
+
+(6) The cancellation of an existing credit union’s registration by this clause is to be treated as a cancellation by the Registrar under [section 140](#DLM60880) (as in force before its replacement by the incorporation provision) and this Act and all other relevant enactments apply accordingly (disregarding the incorporation provision), except that [sections 92(2) to (6)](#DLM60272) and [151](#DLM60898) of this Act do not apply to the cancellation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187717"></a>
+
+#### 5 Vesting of existing credit union’s property, rights, and liabilities in body corporate, etc
+
+(1) This clause and [clauses 6 to 12](#LMS187719) apply to an existing credit union for which a certificate of incorporation is issued on an application for its incorporation that is sent to the Registrar in accordance with [clause 3](#LMS187715).
+
+(2) At the beginning of the relevant post-commencement date, the property, rights, and liabilities of the existing credit union, and of its trustees, belong to, and vest in, the body corporate established by [section 100B(3)](#LMS184807) or [146(3)](#DLM60892).
+
+(3) [Clauses 6 to 11](#LMS187719) do not limit the generality of subclause (2) of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187719"></a>
+
+#### 6 Status of instruments
+
+(1) This clause applies to an instrument that—
+
+- (a) is entered into by the existing credit union or its trustees (whether alone or with another person) before the relevant post-commencement date; and
+- (b) is subsisting immediately before the relevant post-commencement date.
+
+(2) On and after the relevant post-commencement date, the instrument is binding on, enforceable by, against, or in favour of, or otherwise applicable to the existing credit union as the body corporate as if the body corporate had been the person who entered into the instrument before the relevant post-commencement date.
+
+(3) On and after the relevant post-commencement date, a reference (express or implied) to the existing credit union or its trustees in the instrument is a reference to the existing credit union as the body corporate.
+
+(4) In this clause, references to an instrument being **entered into** by a person include the instrument—
+
+- (a) being made by or with the person; or
+- (b) being issued, or given, to or by the person; or
+- (c) being addressed to the person; or
+- (d) being otherwise applicable to the person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187721"></a>
+
+#### 7 Continuation of legal and other proceedings
+
+(1) This clause applies to a proceeding—
+
+- (a) that was pending or that existed by, against, in favour of, or otherwise in relation to, the existing credit union before the relevant post-commencement date; or
+- (b) to which the existing credit union was a party before the relevant post-commencement date.
+
+(2) The proceeding must be continued and enforced by, against, in favour of, or otherwise in relation to, the existing credit union as the body corporate or with the body corporate as the party.
+
+(3) It is not necessary to amend an application, notice, or other document to do so.
+
+(4) In subclause (1), references to the existing credit union include the following:
+
+- (a) its trustees:
+- (b) any authorised officer acting under [section 157(1)](#DLM61306):
+- (c) any other person sued, or suing, on behalf of the existing credit union.
+
+(5) In this clause, **proceeding** includes action, arbitration, cause of action, conviction, judgment, liquidation, order, and ruling.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187722"></a>
+
+#### 8 Employees
+
+(1) At the beginning of the relevant post-commencement date, each employee of the existing credit union or its trustees becomes an employee of the existing credit union as the body corporate.
+
+(2) For the purposes of an enactment, rule of law, contract, or agreement relating to the employee, the contract of employment of the employee must be treated as unbroken and a period of service with the existing credit union or its trustees before the relevant post-commencement date must be treated as a period of service with the existing credit union as the body corporate.
+
+(3) The terms and conditions of employment of the employee must remain the same as the terms and conditions of his or her employment with the existing credit union or its trustees immediately before the relevant post-commencement date, but they may be varied in the same manner.
+
+(4) The employee is not entitled to receive a payment or benefit by reason only of the change in the employee’s employment status under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187724"></a>
+
+#### 9 Taxes and duties
+
+For the purposes of the Inland Revenue Acts (as that term is defined in [section 3](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994),—
+
+- (a) the existing credit union as the body corporate is the same person as the existing credit union and its trustees before the relevant post-commencement date; and
+- (b) a transaction entered into by, or an act of, the existing credit union or its trustees at a time (the **relevant time**) before the relevant post-commencement date must be treated—
+  - (i) as having been entered into by, or as an act of, the existing credit union as the body corporate; and
+  - (ii) as having been entered into, or as performed by, the existing credit union as the body corporate at the relevant time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187726"></a>
+
+#### 10 Other registers
+
+(1) The Registrar-General of Land, the Registrar of Deeds, or any other person charged with keeping any books or registers is not obliged to make any changes to those books or registers or in any other documents solely because any property of the existing credit union or its trustees belongs to, and vests in, the body corporate at the beginning of the relevant post-commencement date.
+
+(2) The presentation to a Registrar or any other person of a specified instrument is, in the absence of evidence to the contrary, sufficient evidence that the property to which the instrument relates belongs to, and is vested in, the existing credit union as the body corporate.
+
+(3) In subclause (2), a **specified instrument** is an instrument that—
+
+- (a) is executed or purports to be executed by the existing credit union as the body corporate; and
+- (b) relates to any property of the existing credit union or its trustees before the relevant post-commencement date; and
+- (c) states that the property belongs to, and is vested in, the existing credit union as the body corporate by virtue of this Part.
+
+(4) Subclause (5) applies if—
+
+- (a) any financial products issued by a person (**A**) or any rights or interests in property of a person (**A**) belong to, and vest in, the body corporate at the beginning of the relevant post-commencement date; and
+- (b) a certificate signed on behalf of the committee of management of the existing credit union as the body corporate is presented to A, stating that those products, rights, or interests have become the property of the existing credit union as the body corporate.
+
+(5) Despite subclauses (1) and (2) and any other enactment or rule of law, A, on presentation of the certificate, must register the body corporate as the holder of the financial products or as the person entitled to the rights or interests.
+
+(6) Except as provided in this clause, nothing in this Part derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187727"></a>
+
+#### 11 Effect of incorporation, etc
+
+Neither the incorporation of the existing credit union nor anything in or effected by, or done under, [clauses 5 to 10](#LMS187717)—
+
+- (a) places any person in breach of, or otherwise in default under, an enactment, an instrument, a confidence, a trust, or any other rule of law or equity, or makes any person liable for a civil wrong; or
+- (b) entitles any person—
+  - (i) to require the payment or performance of a liability not otherwise arising for payment or performance; or
+  - (ii) to exercise a right not otherwise becoming exercisable; or
+- (c) invalidates or discharges an instrument or any provision of an instrument; or
+- (d) releases a surety from a liability.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+<a id="LMS187728"></a>
+
+#### 12 Termination of security provided under section 114
+
+(1) Despite [clauses 5(2)](#LMS187717) and [6 to 11](#LMS187719), any security provided under [section 114](#DLM60818) before the relevant post-commencement date terminates at the beginning of that date.
+
+(2) Subclause (1) does not prevent the body corporate from enforcing the security in relation to any failure or other event that occurs before the relevant post-commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 1 April 2019, by [section 52](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223524) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM61311"></a>
 
@@ -3635,10 +4923,25 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 - (3) The objects of the credit union.
 - (4) The qualifications for, and the terms of, admission to membership of the credit union, including any special provision for the insurance of members in relation to their shares.
 - (5) The manner of holding meetings (and of giving notice, when required, of the business to be transacted at any meeting), provision for the calling of an annual general meeting, and the manner of making, altering, or rescinding rules.
-- (6) The appointment and removal of a committee of management (by whatever name), of a treasurer and other officers, and of trustees.
+- (6) The appointment and removal of a committee of management (by whatever name known) and of other officers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 6: replaced, on 1 April 2019, by [section 53(1)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 - (7) The denomination of share capital and a determination of the minimum and maximum amount of the interest in the shares of the credit union which may be held by any member.
 - (8) Provision for the manner of withdrawal of shares and for payment of the balance due thereon on withdrawal from the credit union.
 - (9) The mode and circumstances, expressed either generally or specifically, in which loans to members are to be made and repaid, including any special provision for the insurance of members in relation to loans made to them.
+- (9A) Whether or not the credit union is to make loans of the kind referred to in [section 110(1)(b)](#DLM60811) and, if it is, the mode and circumstances, expressed either generally or specifically, in which the loans are to be made and repaid, including any special provision for the insurance of any person to whom a loan is made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 9A: inserted, on 1 April 2019, by [section 53(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 - (10) The investment of funds, the keeping of the accounts, and the audit of the accounts at least once a year.
 - (11) Annual returns to the Registrar relating to the affairs and numbers of members of the credit union.
 - (12) The inspection of the books and accounts of the credit union by every person having an interest in the funds of the credit union.
@@ -3653,16 +4956,37 @@ All fines imposed on a member by a registered society or branch pursuant to its 
 - (14) Provision for the withdrawal of members from the credit union and for the claims of the representatives of deceased members or the trustees of the property of bankrupt members, and for the payment of nominees.
 - (15) Provision for terminating the membership of members in order to comply with the limit provided for on the number of non-qualifying members of a credit union and for the repayment of the shares held by, and of any loans made to, a member whose membership is terminated for such a purpose.
 - (16) The right of members of the credit union to apply to the Registrar for an investigation of the affairs of the credit union.
-- (17) Provision for the dissolution of the credit union, including provision requiring any assets remaining after the payment of debts, repayment of share capital, and discharge of other liabilities—
-  - (a) to be transferred to another credit union, or association of credit unions; or
+- (16A) Provision about when, and by whom, a request may be made under [section 140(2)(b)](#DLM60880).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 16A: inserted, on 1 April 2019, by [section 53(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
+- (17) Provision requiring, on the credit union’s winding-up under [section 137A](#LMS185778) or [138](#DLM60874) or on or before its removal from the register under [section 140](#DLM60880), any assets remaining after the payment of debts, repayment of share capital, and discharge of other liabilities—
+  - (a) to be transferred to another credit union, or an association of credit unions; or
   - (b) if not so transferred, to be applied for charitable purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 17: replaced, on 1 April 2019, by [section 53(4)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223525) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
+
 - (18) Such other matters as may be specified by the Registrar.
 
 <a id="DLM61377"></a>
 
-## Schedule 5 Persons, societies, or bodies of persons exempt from registration as a credit union
+## Schedule 5 Persons exempt from incorporation as a credit union
 
 [s 99(1)(a), (2)](#DLM60283)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 heading: amended, on 1 April 2019, by [section 54](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS38341) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 The Public Service Investment Society Limited
 
@@ -3901,6 +5225,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Friendly Societies and Credit Unions (Specified Date) Order 2018](../../../secondary-legislation/pco-drafted/2018/169-friendly-societies-and-credit-unions-specified-date-order-2018.md#LMS76615) (LI 2018/169)
+
+[Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223306) (2018 No 17)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 8](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962218)
 
