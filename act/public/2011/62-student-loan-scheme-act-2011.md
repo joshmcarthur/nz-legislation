@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 April 2019
 
 **Assent:** 29 August 2011
 
@@ -1075,24 +1075,28 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 (1) For the purpose of the application of the PAYE rules under [section 70](#DLM3180159), the repayment code of all New Zealand-based borrowers who derive salary or wages is either—
 
 - (a) “SL”; or
-- (b) “STC”.
+- (b) “TTC”.
 
 (2) The repayment code “STC” applies to a borrower if—
 
-- (a) the employer is issued with a special tax code certificate under [section 24F](../1994/166-tax-administration-act-1994.md#DLM1253917) of the Tax Administration Act 1994; or
+- (a) the employer is issued with a tailored tax code certificate under [section 24D(a)](../1994/166-tax-administration-act-1994.md#DLM1253913) and schedule 5, part B, clause 1 of the Tax Administration Act 1994; or
 - (b) the Commissioner requires or permits its use in any other case.
 
 (3) If another Act requires an employer to withhold an amount of tax for a PAYE income payment to a borrower and pay the amount to the Commissioner,—
 
 - (a) the repayment code “SL” may be combined with another code under that Act; and
-- (b) the repayment code “STC” may be combined into another code under that Act.
+- (b) the repayment code “TTC” may be combined into another code under that Act.
 
 1992 No 141 [s 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md); 1994 No 166 [s 24B(4)](../1994/166-tax-administration-act-1994.md#DLM1252632)
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1)(b): amended, on 1 April 2019, by [section 328(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55677) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 34(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 9](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337302) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 34(2)(a): amended, on 1 April 2019, by [section 328(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55677) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 34(2)(a): amended, on 1 April 2019, by [section 391](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175850) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 34(3): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 9](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337302) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 34(3)(b): amended, on 1 April 2019, by [section 328(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55677) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -1107,7 +1111,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 - (a) after the later of—
   - (i) the time at which the borrower becomes an employee of the employer; and
   - (ii) the time at which the borrower becomes a borrower; and
-- (b) if an “STC” repayment code ceases to apply to the borrower.
+- (b) if an “TTC” repayment code ceases to apply to the borrower.
 - (c) *\[Repealed\]*
 
 1992 No 141 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
@@ -1115,6 +1119,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 <details><summary>Amendment history</summary>
 
 - Section 35(2)(b): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 10](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337303) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 35(2)(b): amended, on 1 April 2019, by [section 329](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55678) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 35(2)(c): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 10](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337303) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -1129,7 +1134,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 - (a) a borrower has notified his or her employer under [section 35](#DLM3180102); or
 - (b) the Commissioner has notified a borrower's employer or PAYE intermediary that the repayment code that should be applied to the borrower's salary or wages is “SL”; or
-- (c) a borrower's employer has been notified in writing that an “STC” repayment code applies to the borrower.
+- (c) a borrower's employer has been notified in writing that an “TTC” repayment code applies to the borrower.
 
 (2) Each time the employer or PAYE intermediary pays an amount to the borrower that is salary or wages for a pay period, the employer or PAYE intermediary must make a deduction from that amount in accordance with [section 37(1)](#DLM3180105) or (2).
 
@@ -1137,6 +1142,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1)(c): amended, on 1 April 2019, by [section 330](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55679) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 36(1)(c): amended (with effect on 1 April 2012), on 12 April 2012, by [section 11](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337304) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -1589,7 +1595,7 @@ Upon receiving a declaration that complies with [section 55](#DLM3180140) from a
 
 (1) If a borrower's employer is notified in writing that an exemption from standard deductions has been granted to the borrower, then—
 
-- (a) the repayment codes “SL” or “STC”, as applicable, cease to apply to the borrower; and
+- (a) the repayment codes “SL” or “TTC”, as applicable, cease to apply to the borrower; and
 - (b) nothing in [sections 34 to 37](#DLM3180101) or [40](#DLM3180108) applies in relation to the borrower.
 
 (2) Subsection (1)(a) and (b) apply from the later of—
@@ -1598,6 +1604,12 @@ Upon receiving a declaration that complies with [section 55](#DLM3180140) from a
 - (b) the date on which the borrower's employer is notified in writing that the exemption has been granted to the borrower.
 
 (3) The grant of an exemption from standard deductions does not limit [section 38](#DLM3834507) or [39](#DLM3834508).
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(a): amended, on 1 April 2019, by [section 331](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55680) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM3180143"></a>
 
@@ -1637,8 +1649,14 @@ A borrower may withdraw a declaration under [section 55](#DLM3180140) by—
 
 (2) From the date on which [section 57](#DLM3180142) ceases to apply in relation to a borrower,—
 
-- (a) the repayment code “SL” or “STC”, as applicable, applies to the borrower; and
+- (a) the repayment code “SL” or “TTC”, as applicable, applies to the borrower; and
 - (b) [sections 34 to 37](#DLM3180101) and [40](#DLM3180108) apply in relation to the borrower.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2)(a): amended, on 1 April 2019, by [section 332](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55681) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 ### Information and determinations
 
@@ -4653,7 +4671,7 @@ The Commissioner must, as soon as practicable,—
 
 #### 202 Provisions of Tax Administration Act 1994 and Income Tax Act 2007 to apply to this Act
 
-[Sections 15B](../1994/166-tax-administration-act-1994.md#DLM350173), [21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), and [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
+[Sections 15B](../1994/166-tax-administration-act-1994.md#DLM350173), [21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [section 24D(a)](../1994/166-tax-administration-act-1994.md#DLM1253913), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), [114](../1994/166-tax-administration-act-1994.md#DLM354955), and schedule 5, part A, clause 4 and part B, clause 1 of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), and [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
 
 - (a) every reference to a taxpayer or a person were a reference to a borrower; and
 - (b) every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
@@ -4664,6 +4682,8 @@ The Commissioner must, as soon as practicable,—
 
 <details><summary>Amendment history</summary>
 
+- Section 202: amended, on 1 April 2019, by [section 394(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175852) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 202: amended, on 1 April 2019, by [section 394(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175852) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 202: amended, on 14 May 2016, by [section 26(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656188) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 202: amended (with effect on 1 April 2013), on 17 July 2013, by [section 148](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166154) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 202(d): replaced, on 14 May 2016, by [section 26(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656188) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -5391,24 +5411,26 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
   - (a) every reference to income tax or tax were a reference to a salary or wage deduction; and
   - (b) every reference to an amount of tax for a PAYE income payment that is withheld and paid to the Commissioner were a reference to a salary or wage deduction; and
   - (c) every reference to a taxpayer or a person were a reference to a borrower; and
-  - (d) every reference to a tax code were a reference to, as applicable, the repayment codes “SL”, “STC”, “SLCIR”, or “SLBOR”; and
+  - (d) every reference to a tax code were a reference to, as applicable, the repayment codes “SL”, “TTC”, “SLCIR”, or “SLBOR”; and
   - (e) every reference to basic tax rates were a reference to the repayment percentage.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 1 paragraph (d): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 54](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337330) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Schedule 2 clause 1 paragraph (d): amended, on 1 April 2019, by [section 333(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55682) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
 - 2 However,—
   - (a) the following do not apply to salary or wage deductions:
-    - (i) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RC 2(1)](../2007/97-income-tax-act-2007.md#DLM1519802), [RC 6](../2007/97-income-tax-act-2007.md#DLM1519812), [RC 7](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 16](../2007/97-income-tax-act-2007.md#DLM1519846), [RC 17](../2007/97-income-tax-act-2007.md#DLM1519848), [RD 8 to RD 10](../2007/97-income-tax-act-2007.md#DLM1519955), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804), [RD 17(2) and (3)](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18 to RD 20](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007:
-    - (ii) [sections 24K to 24M](../1994/166-tax-administration-act-1994.md#DLM1253927) and [24O](../1994/166-tax-administration-act-1994.md#DLM1253933) of the Tax Administration Act 1994; and
+    - (i) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), [RC 2(1)](../2007/97-income-tax-act-2007.md#DLM1519802), [RC 6](../2007/97-income-tax-act-2007.md#DLM1519812), [RC 7](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 16](../2007/97-income-tax-act-2007.md#DLM1519846), [RC 17](../2007/97-income-tax-act-2007.md#DLM1519848), [RD 8 to RD 10B](../2007/97-income-tax-act-2007.md#DLM1519955), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804), [RD 17(2) and (3)](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18 to RD 20](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007:
+    - (ii) [sections 24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24G](../1994/166-tax-administration-act-1994.md#DLM1253919), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), and [24I](../1994/166-tax-administration-act-1994.md#DLM1252635), and schedule 5, part C of the Tax Administration Act 1994.
   - (b) a salary or wage deduction must not be treated as part of, or included in, an amount of tax for a PAYE income payment that is withheld and paid to the Commissioner under the PAYE rules.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2(a)(i): amended, on 1 April 2018, by section 395(1) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 clause 2(a): replaced, on 1 April 2019, by [section 395(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175853) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 2 clause 2(a)(i): amended, on 1 April 2019, by [section 333(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55682) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -6652,6 +6674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019: (2019 No 5): [sections 328–333](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55677)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
