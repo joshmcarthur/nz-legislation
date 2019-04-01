@@ -10,9 +10,9 @@ gazetted: "2018-03-01"
 
 # Social Security (Rates of Benefits and Allowances) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/19/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/19/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2018
+**Version as at:** 1 April 2019
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Rates of Benefits and Allowances) Order 2018: revoked, on 1 April 2019, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md) of the Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27).
+
+</details>
 
 This order is made under [sections 61H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [61HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [sections 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) and [16](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114216) of the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) on the advice and with the consent of the Executive Council.
 
@@ -319,5 +325,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
 
 Subordinate Legislation Confirmation Act (No 2) 2018 (2018 No 56): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/56-subordinate-legislation-confirmation-act-no-2-2018.md)
