@@ -9,9 +9,9 @@ assent: "2016-04-15"
 
 # New Zealand Business Number Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2019-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2019
+**Version as at:** 1 April 2019
 
 **Assent:** 15 April 2016
 
@@ -101,7 +101,7 @@ In this Act, unless the context otherwise requires,—
 - (f) in the case of a trust,—
   - (i) if the trust has only 1 trustee, the trustee acting in his, her, or its capacity as trustee; and
   - (ii) if the trust has more than 1 trustee, the trustees acting jointly in their capacity as trustees:
-- (g) a society, a branch of a society, or a credit union registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
+- (g) a society or a branch of a society registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731):
 - (h) a thing that regulations declare to be an entity for the purposes of this Act, either generally or in specified circumstances
 
 **government agency** means—
@@ -141,6 +141,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **entity** paragraph (g): amended, on 1 April 2019, by [section 59(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36778) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
 - Section 5 **government agency** paragraph (e): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
@@ -693,11 +694,17 @@ Limited partnerships registered under the [Limited Partnerships Act 2008](../200
 
 Overseas limited partnerships registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)
 
-Friendly societies, branches of friendly societies, and credit unions registered or deemed to be registered under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
+Friendly societies, branches of friendly societies, and credit unions registered, deemed to be registered, or incorporated under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731)
 
 Incorporated societies registered under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) and branches of registered incorporated societies registered under the [Incorporated Societies Amendment Act 1920](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/50-incorporated-societies-amendment-act-1920.md)
 
 Industrial and provident societies registered in accordance with [section 4](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144446) of the Industrial and Provident Societies Act 1908 and [section 33](../1939/39-statutes-amendment-act-1939.md#DLM228617) of the Statutes Amendment Act 1939
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 April 2019, by [section 59(3)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36778) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+
+</details>
 
 <a id="DLM6431606"></a>
 
@@ -942,5 +949,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [New Zealand Business Number (Primary Business Data) Order 2018](../../../secondary-legislation/pco-drafted/2018/273-new-zealand-business-number-primary-business-data-order-2018.md#LMS131442) (LI 2018/273)
+
+Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 59](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36778)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
