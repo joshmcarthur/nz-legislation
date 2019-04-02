@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2019-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 2 April 2019
 
 **Assent:** 3 December 2013
 
@@ -1675,47 +1675,19 @@ Can be brought into force earlier by OIC (see s 2). Brought into force on 1 Apri
 
 #### 55 Financial Reporting Act 1993 continues to apply to issuers
 
-(1) This section—
-
-- (a) applies to—
-  - (i) every person who, immediately before the commencement of this section, was an issuer within the meaning of [sections 4 to 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; and
-  - (ii) every person who, after the commencement of this section, makes an offer of securities under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (whether under [Part 1](69-financial-markets-conduct-act-2013.md#DLM4702350) of Schedule 4 of the Financial Markets Conduct Act 2013 or otherwise) and who, if the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) had not been repealed, would have been an issuer under [section 4(1)(a) to (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act; and
-  - (iii) every person who, after the commencement of this section, becomes a person referred to in [section 4(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 as a result of an offer referred to in subparagraph (ii); and
-  - (iv) every person who, after the commencement of this section, becomes a person referred to in [section 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993; but
-- (b) does not apply to either of the following:
-  - (i) an operator referred to in [section 4(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (unless the operator would otherwise be an issuer under that section):
-  - (ii) any other person of a prescribed class.
-
-(2) The directors of a person to whom this section applies (**A**) must, in respect of A, continue to comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) as if that Act had not been repealed by this Act (and as if A continued to be an issuer) in relation to every accounting period of A.
-
-**Example**
-
-**Example**
-
-ABC Limited is an issuer under section 4(1)(a) of the Financial Reporting Act 1993 by virtue of an offer of securities to the public.
-
-The directors of ABC Limited must continue to prepare and register financial statements and group financial statements for ABC Limited and to have those statements audited in accordance with the Financial Reporting Act 1993. The duty ceases in respect of accounting periods that commence on or after a prescribed date. After the prescribed date, the company may have financial reporting duties under the Financial Markets Conduct Act 2013 or the Companies Act 1993. In addition, the duty under this section will not apply if ABC Limited is required to prepare financial statements under Part 7 of the Financial Markets Conduct Act 2013.
-
-(3) Subsection (2) ceases to apply to accounting periods that commence on or after a date to be prescribed by, or determined in accordance with, regulations made for the purposes of this subsection.
-
-(4) The [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (including [sections 36 to 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), which relate to offences) and the [Financial Reporting (Fees and Forms) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) continue to apply for the purposes of subsection (2) as if they had not been repealed or revoked by this Act.
-
-(5) Despite subsections (1) to (4), nothing in the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) applies to an FMC reporting entity in relation to an accounting period if financial statements or group financial statements of the FMC reporting entity are required to be prepared for that period under [Part 7](69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013.
-
-(6) Despite subsections (1) to (4), if, after this section comes into force, a person to whom this section applies ceases to be an issuer within the meaning of [sections 4 to 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993 (applied as if that Act were still in force),—
-
-- (a) [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act applies; and
-- (b) subsection (2) does not apply to a subsequent accounting period after the accounting period referred to in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of that Act (unless the person becomes an issuer again as referred to in subsection (1)(a)(ii) to (iv)).
-
-(7) *See* [clause 20](69-financial-markets-conduct-act-2013.md#DLM4702400) of Schedule 4 of the Financial Markets Conduct Act 2013 (which provides for [Part 7](69-financial-markets-conduct-act-2013.md#DLM4702238) of that Act to apply on and after an effective date for a security).
-
-(8) This section is repealed on the close of the date that is 5 years after the date on which this section comes into force.
-
 2019-04-02
 
 [Financial Reporting Act 2013](#DLM4632802)
 
 This section is repealed on the close of the date that is 5 years after the date on which this section comes into force (1 April 2014 by LI 2014/52).
+
+<details><summary>Amendment history</summary>
+
+- Section 55: repealed, on the close of 1 April 2019, by section 55(8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5703112"></a>
 
@@ -1875,3 +1847,5 @@ District Court Act (2016 No 49): [section 261](../2016/49-district-court-act-201
 [Financial Reporting Amendment Act 2014](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188102) (LI 2014 No 64)
 
 [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52)
+
+Financial Reporting Act 2013 (2013 No 101): [section 55(8)](#DLM4632981)
