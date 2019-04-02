@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 2 April 2019
 
 Patsy Reddy, Governor-General
 
@@ -6096,7 +6096,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 1A | An accommodation supplement arrears lump sum payment to which [clause 6A](#LMS181553) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 2 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | Canterbury earthquake payment to which [clause 8(1), (3), or (5)](#LMS97030) applies | Not cash assets for the person to whom the payment was made | Only until specified time (as defined in [clause 9](#LMS97032)) |
-| 4 | Employment and Work Readiness Assistance Programme lump sum payment to which clause 10 applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 4 | Employment and Work Readiness Assistance Programme lump sum payment to which [clause 10](#LMS97034) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 5 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 12](#LMS97038) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 6 | *Ex gratia* and compensation payments made by the Crown and to which [clause 14(a)](#LMS97049) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 7 | Health services and disability support services funded or provided by the Crown item or payment to which [clause 16(1) or (2)](#LMS97056) applies | Not cash assets for A or, as the case requires, B (referred to in [clause 16(1) or (2)](#LMS97056)) |  |
@@ -6109,12 +6109,14 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 14 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) to which [clause 35](#LMS97149) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 15 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 16 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not cash assets of A (*see* [clause 40](#LMS97164)) |  |
-| 17 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 17 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 18 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 1 item 1A: inserted, on 1 April 2019, by [regulation 7(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 1 item 17: inserted, on 30 November 2018, by [regulation 4(1)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+- Schedule 8 clause 1 item 18: inserted, on 2 April 2019, by [regulation 4(1)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 
 </details>
 
@@ -6148,12 +6150,14 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 15 | Victims of crime payments and income to which [clause 29](#LMS97128) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 16 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 17 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not cash assets of A (*see* [clause 40](#LMS97164)) |  |
-| 18 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 18 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 19 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 2 item 1A: inserted, on 1 April 2019, by [regulation 7(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 2 item 18: inserted, on 30 November 2018, by [regulation 4(2)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+- Schedule 8 clause 2 item 19: inserted, on 2 April 2019, by [regulation 4(2)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 
 </details>
 
@@ -6174,12 +6178,14 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 2 | Canterbury earthquake payment to which [clause 8(1)](#LMS97030) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 4 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 5 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 5 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 6 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 3 item 1A: inserted, on 1 April 2019, by [regulation 7(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 3 item 5: inserted, on 30 November 2018, by [regulation 4(3)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+- Schedule 8 clause 3 item 6: inserted, on 2 April 2019, by [regulation 4(3)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 
 </details>
 
@@ -6215,15 +6221,17 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 17 | An energy trust dividend to which [clause 39](#LMS97160) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 18 | Direct disability support payments to which [clause 41](#LMS97165) applies | Not income of A (*see* [clause 40](#LMS97164)) |  |
 | 19 | Sick or like benefit received by A or A’s spouse or partner to which [clause 43](#LMS97176) applies | Not income of A to the extent specified in [clause 43](#LMS97176) |  |
-| 20 | Income derived from personal effort by a severely disabled person (A) to which clause 44 applies | Not income of A to the extent disregarded by MSD under [clause 44](#LMS97178) |  |
+| 20 | Income derived from personal effort by a severely disabled person (A) to which [clause 44](#LMS97178) applies | Not income of A to the extent disregarded by MSD under [clause 44](#LMS97178) |  |
 | 21 | Redundancy and retirement payments received by a person (A) to which [clause 45](#LMS97182) applies | Not income of A |  |
 | 22 | Income derived by a person (A) from letting or sale of home to which [clause 47](#LMS97185) applies | Not income of A to the extent set off by MSD under [clause 47](#LMS97185) |  |
-| 23 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS96330) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 23 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 24 | Christchurch mosques attack support payment and income to which [clause 50](#LMS182401) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 4 item 1A: inserted, on 1 April 2019, by [regulation 7(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 4 item 23: inserted, on 30 November 2018, by [regulation 4(4)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
+- Schedule 8 clause 4 item 24: inserted, on 2 April 2019, by [regulation 4(4)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 
 </details>
 
@@ -6989,6 +6997,54 @@ This clause applies to—
 - (a) any lump sum payment made to a person on or after 30 November 2018 by Housing New Zealand Corporation to reimburse the costs arising from the termination of a person’s tenancy with the Corporation due to alleged methamphetamine contamination of the property to which the tenancy relates; and
 - (b) any interest derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
 
+<a id="LMS182402"></a>
+
+## Part 29 Christchurch mosques attack support payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 29: inserted, on 2 April 2019, by [regulation 4(5)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
+
+</details>
+
+<a id="LMS182400"></a>
+
+#### 49 Interpretation
+
+In this Part, unless the context otherwise requires, **Christchurch mosques attack support payment**—
+
+- (a) means a payment made to a person because they are a person affected by an attack on 15 March 2019 on a Christchurch mosque; and
+- (b) includes, without limitation, a payment specified in paragraph (a) made from donations collected or made by all or any of the following:
+  - (i) an organisation that has collected donations, for example, by means that are or include any of the following crowdfunding websites:
+    - (A) www.everydayhero.co.nz:
+    - (B) www.givealittle.co.nz:
+    - (C) www.launchgood.com:
+  - (ii) businesses:
+  - (iii) employers:
+  - (iv) individuals:
+  - (v) overseas governments.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 49: inserted, on 2 April 2019, by [regulation 4(5)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
+
+</details>
+
+<a id="LMS182401"></a>
+
+#### 50 Payments and income
+
+This clause applies to—
+
+- (a) a Christchurch mosques attack support payment made to a person on or after 15 March 2019 (or, for the purposes only of the temporary additional support chargeable income exemption (*see* item 6 of [clause 3](#LMS96998)), made to a person on or after 2 April 2019); and
+- (b) any income derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 50: inserted, on 2 April 2019, by [regulation 4(5)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -7010,6 +7066,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179792) (LI 2019/68)
 
 [Social Security Amendment Regulations 2019](../2019/28-social-security-amendment-regulations-2019.md#LMS157373) (LI 2019/28)
 
