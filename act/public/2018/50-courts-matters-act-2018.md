@@ -9,11 +9,19 @@ assent: "2018-11-13"
 
 # Courts Matters Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/50-courts-matters-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/50-courts-matters-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/50-courts-matters-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/50/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/50-courts-matters-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/50-courts-matters-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/50-courts-matters-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/50/en/2019-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 April 2019
 
 **Assent:** 13 November 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -32,6 +40,12 @@ This Act is the Courts Matters Act 2018.
 (2) [Sections 7](#DLM7371552), [10](#LMS12849), [12 to 24](#DLM7371559), [28](#LMS104262), [31](#DLM7371586), [32](#DLM7371587), [35](#LMS25751), [36](#DLM7371590), [39](#LMS25842), [48](#LMS43015), [64](#DLM7371758), [68](#DLM7371763), [72](#DLM7371767), [73](#DLM7371769), [74](#DLM7371770), [75(1)](#DLM7371771), [76 to 78](#DLM7371772), and [80 to 83](#DLM7371776) and [Schedule 3](#LMS43018) come into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
 
 (3) Any provision that has not earlier been brought into force under subsection (2) comes into force on 1 July 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 7, 10, and 12 to 24 brought into force, on 8 April 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/60-courts-matters-act-2018-amendments-to-courts-security-act-1999-commencement.md#LMS169942) of the Courts Matters Act 2018 (Amendments to Courts Security Act 1999) Commencement Order 2019 (LI 2019/60).
+
+</details>
 
 <a id="DLM7371538"></a>
 
@@ -465,11 +479,11 @@ This Part amends the [Criminal Procedure Act 2011](../2011/81-criminal-procedure
 
 see s 2(1)
 
-2020-07-01
+OIC LI 2019/225 2019-10-29
 
 [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)
 
-If all or any of s 2(2) are brought into force by OIC then the above date needs to be changed and if needed an additional amends-note created. See s 2(3)
+See s 2(2) (Remaining provisions — ss 28, 31, 32, 35, 36, 39, and 48 (which relates to Sch 3 of this Act).)
 
 <a id="LMS104262"></a>
 
@@ -787,11 +801,11 @@ This Part amends the [Summary Proceedings Act 1957](../1957/87-summary-proceedin
 
 see s 2(1)
 
-2020-07-01
+OIC LI 2019/225 2019-10-29
 
 [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-If all or any of s 2(2) are brought into force by OIC then the above date needs to be changed and if needed an additional amends-note created. See s 2(3)
+See s 2(2) (Remaining provisions — ss 64, 68, 72, 73, 74, 75(1), 76 to 78, and 80 to 83.)
 
 <a id="DLM7371706"></a>
 
@@ -2572,22 +2586,20 @@ In [regulation 15K(2)](../../../secondary-legislation/pco-drafted/1958/38-summar
 >
 > (2) However, if on the commencement of sections 158 and 159 of the 2018 Act, a personal order or a property order has been in force for 3 or more years but less than 5 years, the review required by section 86 or 87 must take place in accordance with the directions of the Judge who set the review period.
 
-**Legislative history**
+**Reprints notes**
 
-2017-08-01 Introduction (Bill 285–1)
+### 1 General
 
-2017-08-15 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Courts Matters Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-11-08 Reinstated before Justice Committee
+### 2 Legal status
 
-2018-05-25 Reported from Justice Committee (Bill 285–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-07-24 Second reading
+### 3 Editorial and format changes
 
-2018-10-30 Committee of the whole House (Bill 285–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-11-07 Third reading
+### 4 Amendments incorporated in this reprint
 
-2018-11-13 Royal assent
-
-This Act is administered by the Ministry of Justice.
+[Courts Matters Act 2018 (Amendments to Courts Security Act 1999) Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/60-courts-matters-act-2018-amendments-to-courts-security-act-1999-commencement.md#LMS169938) (LI 2019/60)
