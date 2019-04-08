@@ -9,7 +9,7 @@ assent: "2019-04-08"
 
 # Local Electoral Matters Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/7-local-electoral-matters-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/7-local-electoral-matters-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/7-local-electoral-matters-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/7/en/2019-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/7-local-electoral-matters-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/7-local-electoral-matters-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/7-local-electoral-matters-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/7/en/2019-04-08B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 8 April 2019
 
@@ -114,7 +114,7 @@ After [section 73A](../2001/35-local-electoral-act-2001.md#DLM5315315), insert:
 
 (3) In [section 89(4)](../2001/35-local-electoral-act-2001.md#DLM94722), after “subsection (2)”, insert “or section 102C”.
 
-(4) In [section 89(4)(a)(b)](../2001/35-local-electoral-act-2001.md#DLM94722), after “in accordance with”, insert “section 102G(2)(b) or”.
+(4) In [section 89(4)(b)](../2001/35-local-electoral-act-2001.md#DLM94722), after “in accordance with”, insert “section 102G(2)(b) or”.
 
 (5) In [section 89(5)](../2001/35-local-electoral-act-2001.md#DLM94722), after “In this section”, insert “and in section 102C”.
 
