@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2019-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 8 April 2019
 
 **Assent:** 14 October 1999
 
@@ -306,6 +306,38 @@ The chief executive may agree to an extension of the term of a court security co
 
 (2) This section applies despite any provision in any other enactment about the persons who may be present in a courtroom where proceedings are being heard.
 
+### Right of public to enter and remain in court
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 April 2019, by [section 7](../2018/50-courts-matters-act-2018.md#DLM7371552) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS188809"></a>
+
+#### 11A Right of public to enter and remain in areas of court open to public
+
+(1) A person may enter and remain in an area of the court that is open to the public if the person complies with—
+
+- (a) all directions given and requirements imposed, by the presiding judicial officer in a courtroom where proceedings are being heard, that apply to the person; and
+- (b) all directions given or requirements imposed elsewhere in the court by or on behalf of the chief executive, or by a court security officer, that affect that person.
+
+(2) Directions given or requirements imposed may, without limitation, include directions or requirements allowing (with or without conditions), limiting, or prohibiting the use of cell phones, cameras, or recording equipment in a courtroom or elsewhere in the court.
+
+(3) Subsection (1) is subject to—
+
+- (a) [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4) and (5)](#DLM43424), [16(3)](#DLM43425), [17(4)](#DLM43426), [18(1)(b)](#DLM43427), [18A](#LMS188812), [19](#DLM43428), [19A](#LMS188817), and [20(2)](#DLM43429) (which provide for the denial of entry to a person or their removal from a court, unless the person is allowed to enter or re-enter under [section 22(1)](#DLM43431) or 22(1A), and the detention of a person who a court security officer has reasonable grounds to believe may have committed or attempted to commit a specified offence or in the circumstances set out in section 19A):
+- (b) any direction given by a presiding judicial officer that a person must not enter or remain in a courtroom or any other specified part of the court:
+- (c) any inherent or implied jurisdiction of a Judge or presiding judicial officer to regulate the procedure of a court or tribunal over which that person presides:
+- (d) any enactment regulating who may be present at proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 8 April 2019, by [section 7](../2018/50-courts-matters-act-2018.md#DLM7371552) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 ### Powers and duties of court security officers
 
 <a id="DLM43421"></a>
@@ -398,15 +430,31 @@ The chief executive may agree to an extension of the term of a court security co
 
 #### 16 Power to seize detected items
 
-(1) This section applies if—
+(1) This section applies—
 
-- (a) a person complies with a request under [section 15(1)](#DLM43424); and
-- (b) the item handed over is of such a nature as to give the court security officer reasonable grounds to believe that the person may recently have committed a specified offence in the court or in an area immediately adjacent to it or may be about to commit such an offence; and
-- (c) the person does not give the officer a reasonable excuse for the item being on the person's person or property.
+- (a) if—
+  - (i) a person complies with a request under [section 15(1)](#DLM43424); and
+  - (ii) the item handed over is of such a nature as to give the court security officer reasonable grounds to believe that the person may recently have committed a specified offence in the court or in any area immediately adjacent to it or may be about to commit such an offence; and
+  - (iii) the person does not give the officer a reasonable excuse for the item being on the person’s person or property; or
+- (b) if—
+  - (i) a person complies with a request under [section 15(1)](#DLM43424); and
+  - (ii) the item handed over is of such a nature as to give the court security officer reasonable grounds to believe that it is capable of being used to commit an offence involving violence within the courtroom or would otherwise be dangerous to allow the person to keep with him or her in the court.
 
-(2) The court security officer may exercise the powers in [section 20](#DLM43429).
+(2) The court security officer may, if subsection (1)(a) applies, exercise the powers in [section 20](#DLM43429).
 
-(3) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
+(3) The court security officer may, if subsection (1)(b) applies,—
+
+- (a) ask the person whether he or she consents to the surrender of the item while the person is in court:
+- (b) if the person does not consent to surrendering the item, deny the person entry to, or remove the person from, the court:
+- (c) if the person does consent, detain the item in accordance with [section 20(6)](#DLM43429).
+
+(4) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: replaced, on 8 April 2019, by [section 10](../2018/50-courts-matters-act-2018.md#LMS12849) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM43426"></a>
 
@@ -448,23 +496,79 @@ The chief executive may agree to an extension of the term of a court security co
 
 (2) [Sections 26](#DLM43437) and [28](#DLM43440) set out limits on the duty in this section.
 
+<a id="LMS188812"></a>
+
+#### 18A General power to deny entry to, or remove person from, court
+
+(1) A court security officer may deny a person entry to, or remove a person from, a court if the court security officer believes on reasonable grounds that the person—
+
+- (a) is harassing or intimidating, or will harass or intimidate, another person; or
+- (b) is causing, or will cause, violence within, or damage to, the court; or
+- (c) is significantly disrupting, or will significantly disrupt, proceedings, the administration of a court, or the conduct of lawful activities in a court.
+
+(2) [Sections 24 to 29](#DLM43434) set out limits on the powers in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 8 April 2019, by [section 12](../2018/50-courts-matters-act-2018.md#DLM7371559) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM43428"></a>
 
 #### 19 Power to detain if court security officer has reasonable grounds to believe person may have committed specified offence
 
-(1) This section applies if a court security officer has reasonable grounds to believe that a person who wants to enter, or is in, a court may recently have committed a specified offence in the court or in an area immediately adjacent to it or may be about to commit such an offence.
+(1) This section applies if a court security officer has reasonable grounds to believe that a person who wants to enter, or is in, a court may recently have committed or attempted to commit a specified offence in the court or may be about to commit such an offence.
+
+(2) The court security officer may exercise the powers in [section 20](#DLM43429).
+
+(2A) However, if the court security officer believes it appropriate to do so in the circumstances, the officer may, instead of exercising the powers in [section 20](#DLM43429), ask the person to give the court security officer his or her full name, address, and date of birth.
+
+(2B) If the person fails or refuses to produce those details, and after being warned of the consequences of failing to do so, the court security officer may exercise the powers in [section 20](#DLM43429).
+
+(3) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 8 April 2019, by [section 13(1)](../2018/50-courts-matters-act-2018.md#LMS42892) of the Courts Matters Act 2018 (2018 No 50).
+- Section 19(2A): inserted, on 8 April 2019, by [section 13(2)](../2018/50-courts-matters-act-2018.md#LMS42892) of the Courts Matters Act 2018 (2018 No 50).
+- Section 19(2B): inserted, on 8 April 2019, by [section 13(2)](../2018/50-courts-matters-act-2018.md#LMS42892) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS188817"></a>
+
+#### 19A Power to detain in other circumstances
+
+(1) This section applies if a court security officer has reasonable grounds to believe that a person—
+
+- (a) has—
+  - (i) refused to leave court premises after having been required to do so, or has attempted to re-enter a court after being removed or denied entry; and
+  - (ii) been warned that the person may be detained if he or she persists with those actions; but
+  - (iii) persisted with those actions; or
+- (b) has refused to obey a direction from a court security officer—
+  - (i) to do anything that is reasonably necessary to protect the safety or security of persons being escorted into or out of a court for services related to the court; or
+  - (ii) to stop or avoid doing anything that adversely affects the safety or security of persons referred to in subparagraph (i); or
+  - (iii) to do anything that is reasonably necessary to protect the safety or security of any person involved in any activity outside a court and that is part of the proceedings (for example, a jury visiting a crime scene); or
+  - (iv) to stop or avoid doing anything that adversely affects the safety or security of persons referred to in subparagraph (iii).
 
 (2) The court security officer may exercise the powers in [section 20](#DLM43429).
 
 (3) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 8 April 2019, by [section 14](../2018/50-courts-matters-act-2018.md#DLM7371561) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM43429"></a>
 
 #### 20 Powers to seize items and detain persons
 
-(1) If [section 15(5)](#DLM43424) or [section 16](#DLM43425) applies, the court security officer may seize the item. If the officer does so, he or she must immediately detain the person and, as soon as reasonably practicable, call the Police.
+(1) If [section 15(5)](#DLM43424) or [section 16](#DLM43425) applies, the court security officer may seize the item. If the officer does so, he or she must immediately detain the person and may continue to detain the person for a period not exceeding 4 hours or any lesser period considered by the court security officer to be reasonable in the circumstances and, as soon as reasonably practicable, call the Police.
 
-(2) If [section 19](#DLM43428) applies, the court security officer may detain the person. If the officer does so, he or she must, as soon as reasonably practicable, call the Police.
+(2) If [section 19](#DLM43428) or [19A](#LMS188817) applies, the court security officer may detain the person for a period not exceeding 4 hours or any lesser period that the court security officer considers to be reasonable in the circumstances. If the officer does so, he or she must, as soon as reasonably practicable, call the Police.
 
 (3) A court security officer may handcuff a detained person in the following circumstances:
 
@@ -478,23 +582,60 @@ The chief executive may agree to an extension of the term of a court security co
 
 (5) With respect to a detained person, the court security officer must,—
 
-- (a) if a Police officer wants to arrest the person, deliver him or her to the arresting Police officer; or
-- (b) if no Police officer wants to arrest the person, free him or her.
+- (a) if practicable, detain the person separately from other prisoners in a cell or other safe place until the arresting officer arrives or the court security officer is satisfied that the person is not going to be arrested; and
+- (b) if—
+  - (i) a Police officer wants to arrest the person, deliver the person to the arresting Police officer; or
+  - (ii) if no Police officer wants to arrest the person, free the person.
+
+(5A) With respect to a detained person, the court security officer may direct the person to do or not to do a thing if the court security officer believes on reasonable grounds that the direction is necessary in the circumstances for the purpose of ensuring the safety of the person or the security officer or any other person.
 
 (6) With respect to a seized item, the court security officer must,—
 
-- (a) if the person is arrested, hand it over to the arresting Police officer; or
-- (b) if the person is not arrested, return it to the person.
+- (a) if the person is arrested, hand the item over to the arresting Police officer:
+- (b) if possession of the item is unlawful, hand it over to the Police officer:
+- (c) if possession of the item is not unlawful but may constitute a threat to the security of the court, and the person is released from custody, require the person to comply with [section 17](#DLM43426):
+- (d) in any other case, return the item to the person.
 
 (7) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 8 April 2019, by [section 15(1)](../2018/50-courts-matters-act-2018.md#DLM7371563) of the Courts Matters Act 2018 (2018 No 50).
+- Section 20(2): amended, on 8 April 2019, by [section 15(2)](../2018/50-courts-matters-act-2018.md#DLM7371563) of the Courts Matters Act 2018 (2018 No 50).
+- Section 20(5): replaced, on 8 April 2019, by [section 15(3)](../2018/50-courts-matters-act-2018.md#DLM7371563) of the Courts Matters Act 2018 (2018 No 50).
+- Section 20(5A): inserted, on 8 April 2019, by [section 15(4)](../2018/50-courts-matters-act-2018.md#DLM7371563) of the Courts Matters Act 2018 (2018 No 50).
+- Section 20(6): replaced, on 8 April 2019, by [section 15(5)](../2018/50-courts-matters-act-2018.md#DLM7371563) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS188861"></a>
+
+#### 20A Power to pursue person
+
+If a person who is to be detained under this Act or who is otherwise in lawful custody in a court flees or otherwise escapes from the court,—
+
+- (a) a court security officer may, or, if the court orders, must, pursue that person while he or she is within a short distance of the court security officer; and
+- (b) the court security officer may detain the pursued person, who must subsequently be dealt with under [section 20(2) to (7)](#DLM43429), except that, in the case of a person who escaped from lawful custody (the **escaper**), the court security officer must return, or arrange for the return, of the escaper to the person or body who is entitled to custody of the escaper.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 8 April 2019, by [section 16](../2018/50-courts-matters-act-2018.md#DLM7371564) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM43430"></a>
 
 #### 21 Power to use reasonable force
 
-(1) A court security officer may use the amount of force that is reasonable in the circumstances when exercising any of the powers or duties in [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), [18(1)(b)](#DLM43427), or [20](#DLM43429).
+(1) A court security officer may use the amount of force that is reasonable in the circumstances when exercising any of the powers or duties in [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [15A(1)(b)](#LMS134364), [17(4)](#DLM43426), [18(1)(b)](#DLM43427), [18A](#LMS188812), [20](#DLM43429), and [20A(b)](#LMS188861).
 
 (2) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 8 April 2019, by [section 17](../2018/50-courts-matters-act-2018.md#DLM7371567) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM43431"></a>
 
@@ -503,19 +644,35 @@ The chief executive may agree to an extension of the term of a court security co
 (1) A person denied entry to, or removed from, a court under any of [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), or [18(1)(b)](#DLM43427) is entitled to enter the court if—
 
 - (a) he or she later complies with the relevant request; and
-- (b) he or she complies with any further requests under any of [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), or [17(2)](#DLM43426).
+- (b) he or she complies with any further requests under any of [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), and [17(2)](#DLM43426).
 
-(2) The fact that a person was denied entry to, or was removed from, a court under any of [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), or [18(1)(b)](#DLM43427) does not, by itself, give the person a reasonable excuse for not doing anything that the person—
+(1A) A person denied entry to or removed from a court under [section 18A](#LMS188812) is entitled to enter (or re-enter) the court if a court security officer (being an officer who is aware of the reasons why the person was denied entry to, or removed from, the court) is satisfied that the person will not behave in the way described in section 18A(1)(a) to (c) if allowed to enter (or re-enter) the court.
+
+(2) The fact that a person was denied entry to, or was removed from, a court under any of [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), [18(1)(b)](#DLM43427), and [18A](#LMS188812) does not, by itself, give the person a reasonable excuse for not doing anything that the person—
 
 - (a) was required to enter the court to do; or
 - (b) wanted to enter the court to do; or
 - (c) was at the court to do.
 
+<details><summary>Amendment history</summary>
+
+- Section 22(1)(b): amended, on 8 April 2019, by [section 18(1)](../2018/50-courts-matters-act-2018.md#DLM7371568) of the Courts Matters Act 2018 (2018 No 50).
+- Section 22(1A): inserted, on 8 April 2019, by [section 18(2)](../2018/50-courts-matters-act-2018.md#DLM7371568) of the Courts Matters Act 2018 (2018 No 50).
+- Section 22(2): amended, on 8 April 2019, by [section 18(3)](../2018/50-courts-matters-act-2018.md#DLM7371568) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM43432"></a>
 
 #### 23 Duty of court security officer to inform of consequences when person denied entry or removed
 
-A court security officer who denies a person entry to, or removes a person from, a court under any of [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), or [18(1)(b)](#DLM43427) must at the same time tell the person the gist of [section 22](#DLM43431).
+A court security officer who denies a person entry to, or removes a person from, a court under any of [sections 12(2)](#DLM43421), [13(2)](#DLM43422), [14(1)(b)](#DLM43423), [15(4)](#DLM43424), [17(4)](#DLM43426), [18(1)(b)](#DLM43427), and [18A](#LMS188812) must at the same time tell the person the gist of [section 22](#DLM43431).
+
+<details><summary>Amendment history</summary>
+
+- Section 23: amended, on 8 April 2019, by [section 19](../2018/50-courts-matters-act-2018.md#DLM7371569) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 ### Limits on powers of court security officers
 
@@ -532,7 +689,8 @@ A court security officer who denies a person entry to, or removes a person from,
 - (e) coroners:
 - (f) persons holding office as referees under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
 - (g) persons holding office as tenancy adjudicators under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277):
-- (h) individual persons, or classes of persons, exempted from the application of [sections 12 to 23](#DLM43421) by regulations made under [section 36](#DLM43452).
+- (ga) persons holding office as a member of a court, a tribunal, or any other body referred to in [section 3(5)(l)](#DLM43407):
+- (h) individual persons, or classes of persons, while exempted from the application of [sections 12 to 23](#DLM43421) by the chief executive.
 
 (2) A court security officer may not exercise any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person who the court security officer is satisfied is in at least 1 of the categories in subsection (1).
 
@@ -541,6 +699,8 @@ A court security officer who denies a person entry to, or removes a person from,
 <details><summary>Amendment history</summary>
 
 - Section 24(1)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(1)(ga): inserted, on 8 April 2019, by [section 20(1)](../2018/50-courts-matters-act-2018.md#DLM7371570) of the Courts Matters Act 2018 (2018 No 50).
+- Section 24(1)(h): amended, on 8 April 2019, by [section 20(2)](../2018/50-courts-matters-act-2018.md#DLM7371570) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -562,7 +722,10 @@ A court security officer who denies a person entry to, or removes a person from,
 
   In this paragraph, **member of staff** and **social worker** have the meanings given to those terms by [regulation 2](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226101) of the Children, Young Persons, and Their Families (Residential Care) Regulations 1996.
 
-(2) A court security officer may not exercise any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person who a court security officer is satisfied is in one of the categories in subsection (1).
+(2) A court security officer may not exercise or carry out any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person who a court security officer is satisfied is in one of the categories in subsection (1), unless—
+
+- (a) the person is about to appear before the court or is in the courtroom; and
+- (b) the security officer is authorised to exercise the power or carry out the duty under the terms of a general or specific instruction issued by a Judge or other presiding judicial officer under [section 26(2)(a) or (b)](#DLM43437) or is exercising a power under [section 29(2)](#DLM43441).
 
 (3) This section is subject to [section 26](#DLM43437).
 
@@ -571,6 +734,7 @@ A court security officer who denies a person entry to, or removes a person from,
 - Section 25(1)(b): amended, on 4 June 2013, by [section 47](../2013/5-corrections-amendment-act-2013.md#DLM4036044) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 25(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 25(1)(c)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 25(2): replaced, on 8 April 2019, by [section 21](../2018/50-courts-matters-act-2018.md#LMS26390) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -578,13 +742,18 @@ A court security officer who denies a person entry to, or removes a person from,
 
 #### 26 When powers applicable to persons in custody of certain agencies
 
-(1) In this section, **person about to appear** means a person who the court security officer is satisfied is in one of the categories in [section 25(1)](#DLM43435) and who is about to appear before a presiding judicial officer.
+(1) In this section, **person about to appear** means a person who the court security officer is satisfied is in one of the categories in [section 25(1)(a) or (c)](#DLM43435) and has been brought to the court to appear before a presiding judicial officer but has not yet appeared.
 
-(2) A court security officer may exercise any of the powers in [sections 13(1)](#DLM43422), [15(1)](#DLM43424), 15(5), [16](#DLM43425), [17(2)](#DLM43426), [19](#DLM43428), [20(1)](#DLM43429), 20(2), 20(3), or [21](#DLM43430) in relation to a person about to appear if the presiding judicial officer directs the court security officer, in specific language, to exercise any such power in relation to the person.
+(2) A court security officer may, at his or her own discretion if authorised by the relevant provision or a direction referred to in paragraph (b), or must, if so required by a direction of a Judge or other presiding judicial officer, exercise any of the powers in [sections 13(1)](#DLM43422), [15(1) and (5)](#DLM43424), [15A](#LMS134364), [16](#DLM43425), [17(2)](#DLM43426), [19](#DLM43428), [20(1), (2), and (3)](#DLM43429), and [21](#DLM43430) in relation to a person about to appear if—
+
+- (a) the presiding judicial officer directs the court security officer, in specific language, to exercise any such power in relation to the person; or
+- (b) the court security officer is authorised or required to exercise the power in relation to the person by a direction about the use of the power (whether in general or specific terms) given by a Judge or other presiding judicial officer.
+
+(2A) To avoid doubt, if there is any inconsistency between a direction given under subsection (2)(b) and a subsequent direction given under subsection (2)(a), the direction under subsection (2)(a) prevails.
 
 (3) Subsection (4) applies if—
 
-- (a) the court security officer exercises a power under any of [sections 13(1)](#DLM43422), [15(1)](#DLM43424), or [17(2)](#DLM43426) under subsection (2); and
+- (a) the court security officer exercises a power under any of [sections 13(1)](#DLM43422), [15(1)](#DLM43424), [15A,](#LMS134364) or [17(2)](#DLM43426) under subsection (2); and
 - (b) either—
   - (i) the person about to appear does not comply with a request under [section 13(1)](#DLM43422) or [section 17(2)](#DLM43426); or
   - (ii) the person about to appear does not comply with a request under [section 15(1)](#DLM43424) and is a person who the court security officer has no reasonable grounds to believe may recently have committed a specified offence in the court or in an area immediately adjacent to it or may be about to commit such an offence (that is, section 15(4) applies); and
@@ -594,9 +763,31 @@ A court security officer who denies a person entry to, or removes a person from,
 
 - (a) carry out any search described in [section 13(1)](#DLM43422); or
 - (b) seize any item that the person was asked to hand over to a court security officer under [section 15(1)](#DLM43424); or
+- (ba) seize and dispose of any alcohol referred to in [section 15A(1)(b)](#LMS134364); or
 - (c) seize any item that the person was asked to leave with a court security officer under [section 17(2)](#DLM43426).
 
-(5) The fact that a presiding judicial officer directs the exercise of a power in any of [sections 13(1)(e)](#DLM43422), 13(1)(f), [15(5)](#DLM43424), [16](#DLM43425), [17(2)](#DLM43426), [19](#DLM43428), [20(1)](#DLM43429), 20(2), or 20(3) constitutes reasonable grounds for the direction and for the exercise of the power.
+(4A) For the purposes of subsection (2)(b),—
+
+- (a) a head of bench may issue general instructions about the searching or screening of persons brought before the court in custody (including persons described in [section 25(1)](#DLM43435)):
+- (b) a Judge who sits at a particular place or particular places where the court sits may issue general instructions about the searching or screening of persons brought before the court in custody (including persons described in [section 25(1)](#DLM43435)) in that place or those places, and those instructions apply irrespective of whether that Judge or another judicial officer is the presiding judicial officer on any occasion when the court is hearing proceedings at that place or those places.
+
+(4B) In the event of any inconsistency between an instruction under subsection (4A)(a) and an instruction under (4A)(b), the instruction under subsection (4A)(b) prevails.
+
+(5) The fact that a presiding judicial officer directs the exercise of a power in any of [sections 13(1)(e)](#DLM43422), 13(1)(f), [15(5)](#DLM43424), [15A](#LMS134364), [16](#DLM43425), [17(2)](#DLM43426), [19](#DLM43428), and [20(1), (2), and (3)](#DLM43429) constitutes reasonable grounds for the direction and for the exercise of the power.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 8 April 2019, by [section 22(1)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(2): replaced, on 8 April 2019, by [section 22(2)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(2A): inserted, on 8 April 2019, by [section 22(2)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(3)(a): amended, on 8 April 2019, by [section 22(3)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(4)(ba): inserted, on 8 April 2019, by [section 22(4)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(4A): inserted, on 8 April 2019, by [section 22(5)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(4B): inserted, on 8 April 2019, by [section 22(5)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(5): amended, on 8 April 2019, by [section 22(6)(a)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+- Section 26(5): amended, on 8 April 2019, by [section 22(6)(b)](../2018/50-courts-matters-act-2018.md#DLM7371571) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM43439"></a>
 
@@ -608,7 +799,7 @@ A court security officer may not exercise any of the powers or duties in [sectio
 
 #### 28 When powers applicable in courtroom where proceedings being heard
 
-(1) A court security officer may exercise any of the powers in [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), 15(5), [16](#DLM43425), [17(2)](#DLM43426), [19](#DLM43428), [20(1)](#DLM43429), 20(2), 20(3), or [21](#DLM43430) in a courtroom where proceedings are being heard in either of the sets of circumstances described in subsection (2).
+(1) If either of the sets of circumstances in subsection (2) apply, a court security officer may exercise any of the powers in [section 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), [15(5)](#DLM43424), [15A](#LMS134364), [16](#DLM43425), [17(2)](#DLM43426), [18A](#LMS188812), [19](#DLM43428), [19A](#LMS188817), [20(1), (2), or (3)](#DLM43429), [20A](#LMS188861), or [21](#DLM43430) in a courtroom where proceedings are being heard.
 
 (2) The circumstances are—
 
@@ -617,11 +808,13 @@ A court security officer may not exercise any of the powers or duties in [sectio
   - (i) that a person may recently have committed a specified offence in the court or in an area immediately adjacent to it or may be about to commit such an offence; and
   - (ii) that it is not practicable to wait for a direction under paragraph (a).
 
+(2A) A court security officer may exercise any of the powers conferred by an enactment on a presiding judicial officer to detain a person for contempt for a period specified by the judicial officer, or to remove a disruptive person from the courtroom for contempt, if the presiding judicial officer directs the court security officer to exercise those powers.
+
 (3) Subsection (4) applies if—
 
-- (a) the court security officer exercises a power under any of [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), or [17(2)](#DLM43426) under subsection (2)(a); and
+- (a) the court security officer exercises a power under any of [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), [15A](#LMS134364), or [17(2)](#DLM43426) under subsection (2)(a); and
 - (b) either—
-  - (i) the person does not comply with a request under [sections 12(1)](#DLM43421), [13(1)](#DLM43422), or [17(2)](#DLM43426); or
+  - (i) the person does not comply with a request under [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15A](#LMS134364), or [17(2)](#DLM43426); or
   - (ii) the person does not comply with a request under [section 15(1)](#DLM43424) and is a person who the court security officer has no reasonable grounds to believe may recently have committed a specified offence in the court or in an area immediately adjacent to it or may be about to commit such an offence (that is, section 15(4) applies); and
 - (c) the presiding judicial officer directs the court security officer, in specific language, to act under subsection (4).
 
@@ -630,24 +823,47 @@ A court security officer may not exercise any of the powers or duties in [sectio
 - (a) search the person and seize from him or her any evidence described in [section 12(1)(b)](#DLM43421); or
 - (b) carry out any search described in [section 13(1)](#DLM43422); or
 - (c) seize any item that the person was asked to hand over to a court security officer under [section 15(1)](#DLM43424); or
+- (ca) seize and dispose of any alcohol referred to in [section 15A(1)(b)](#LMS134364); or
 - (d) seize any item that the person was asked to leave with a court security officer under [section 17(2)](#DLM43426).
 
-(5) The fact that a presiding judicial officer directs the exercise of a power in any of [sections 12(1)(c)](#DLM43421), [13(1)(e)](#DLM43422), 13(1)(f), [15(5)](#DLM43424), [16](#DLM43425), [17(2)](#DLM43426), [19](#DLM43428), [20(1)](#DLM43429), 20(2), or 20(3) constitutes reasonable grounds for the direction and for the exercise of the power.
+(5) The fact that a presiding judicial officer directs the exercise of a power in any of [sections 12(1)(c)](#DLM43421), [13(1)(e)](#DLM43422), 13(1)(f), [15(5)](#DLM43424), [15A](#LMS134364), [16](#DLM43425), [17(2)](#DLM43426), [18A](#LMS188812), [19](#DLM43428), [19A](#LMS188817), [20(1), (2), and (3)](#DLM43429), and [20A](#LMS188861) constitutes reasonable grounds for the direction and for the exercise of the power.
 
 (6) Subsection (7) applies if—
 
-- (a) the court security officer exercises a power under any of [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), or [17(2)](#DLM43426) under subsection (2)(b); and
-- (b) the person does not comply with a request under [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), or [17(2)](#DLM43426).
+- (a) the court security officer exercises a power under any of [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), [15A](#LMS134364), and [17(2)](#DLM43426) under subsection (2)(b); and
+- (b) the person does not comply with a request under any of [sections 12(1)](#DLM43421), [13(1)](#DLM43422), [15(1)](#DLM43424), [15A](#LMS134364), and [17(2)](#DLM43426).
 
 (7) The court security officer must, as soon as reasonably practicable, tell the presiding judicial officer what has occurred and seek his or her direction.
 
+<details><summary>Amendment history</summary>
+
+- Section 28(1): replaced, on 8 April 2019, by [section 23(1)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(2A): inserted, on 8 April 2019, by [section 23(3)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(3)(a): amended, on 8 April 2019, by [section 23(2)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(3)(b)(i): amended, on 8 April 2019, by [section 23(4)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(4)(ca): inserted, on 8 April 2019, by [section 23(5)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(5): amended, on 8 April 2019, by [section 23(6)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(6)(a): amended, on 8 April 2019, by [section 23(7)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(6)(b): amended, on 8 April 2019, by [section 23(8)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+- Section 28(6)(b): amended, on 8 April 2019, by [section 23(9)](../2018/50-courts-matters-act-2018.md#DLM7371572) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM43441"></a>
 
-#### 29 Powers not generally applicable if Police involved
+#### 29 Powers not generally applicable if Police or other agencies involved
 
-(1) A court security officer may not exercise any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person while a Police officer is dealing with the person. This subsection is subject to subsection (2).
+(1) A court security officer may not exercise any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person while a Police officer or any other person referred to in [section 25(1)(b) or (c)](#DLM43435) is dealing with the person. This subsection is subject to subsection (2).
 
-(2) A court security officer may exercise any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person being dealt with by a Police officer, if the Police officer requests the officer, in specific or general language, to do so.
+(2) A court security officer may exercise any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person being dealt with by a Police officer or any other person referred to in [section 25(1)(b) or (c)](#DLM43435), if the Police officer or other person requests the officer, in specific or general language, to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 29 heading: amended, on 8 April 2019, by [section 24(1)](../2018/50-courts-matters-act-2018.md#DLM7371573) of the Courts Matters Act 2018 (2018 No 50).
+- Section 29(1): amended, on 8 April 2019, by [section 24(2)](../2018/50-courts-matters-act-2018.md#DLM7371573) of the Courts Matters Act 2018 (2018 No 50).
+- Section 29(2): amended, on 8 April 2019, by [section 24(3)](../2018/50-courts-matters-act-2018.md#DLM7371573) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 ### Offence to obstruct court security officer
 
