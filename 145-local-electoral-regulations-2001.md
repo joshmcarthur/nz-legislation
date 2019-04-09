@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2019-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 9 April 2019
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [sections 139](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95311) and [144](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95321) of the Local Electoral Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 139](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95311) and [144](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95321) of the [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93300), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -250,6 +250,8 @@ The voting methods that may be used at an election or poll are—
   - (ii) the address in respect of which the elector is registered as a parliamentary elector; and
   - (iii) identification of the elections in which the elector is qualified to exercise a vote.
 
+(2A) Despite subclause (2)(a)(iii), the electoral roll must not include any elector’s date of birth.
+
 (3) The names of residential electors and ratepayer electors must be arranged in alphabetical order of surname on the electoral roll.
 
 (4) If the names of 2 or more electors are the same, the electoral officer may distinguish those electors by any appropriate abbreviations or marks that the electoral officer thinks fit.
@@ -257,6 +259,7 @@ The voting methods that may be used at an election or poll are—
 <details><summary>Amendment history</summary>
 
 - Regulation 11(2)(a)(iii): amended, on 1 July 2012, by [section 63(2)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367710) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Regulation 11(2A): inserted, on 9 April 2019, by [section 14(2)](../../../act/public/2019/7-local-electoral-matters-act-2019.md#LMS31186) of the Local Electoral Matters Act 2019 (2019 No 7).
 
 </details>
 
@@ -407,7 +410,7 @@ the electoral officer must, before the end of April in that year, send an enrolm
 
 #### 20 Application and nomination form for ratepayer electors
 
-Every application or nomination for enrolment as a ratepayer elector must be in the [enrolment form](#DLM57545) set out in Schedule 1.
+Every application or nomination for enrolment as a ratepayer elector must be in the enrolment form set out in [Schedule 1](#DLM57545).
 
 <details><summary>Amendment history</summary>
 
@@ -1532,7 +1535,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 #### 90B Multiple elections with common candidates
 
-(1) This regulation applies to elections if the circumstances set out in [section 84(3)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94700) or [(5B)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94700) of the Act (which relate to candidacies for positions that cannot be held concurrently) could occur.
+(1) This regulation applies to elections if the circumstances set out in [section 84(3) or (5B)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94700) of the Act (which relate to candidacies for positions that cannot be held concurrently) could occur.
 
 (2) If this regulation applies, the electoral officer must count the votes in the following order:
 
@@ -3396,6 +3399,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Electoral Matters Act 2019 (2019 No 7): [section 14](../../../act/public/2019/7-local-electoral-matters-act-2019.md#LMS31186)
 
 Electoral Amendment Act 2017 (2017 No 9): [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
