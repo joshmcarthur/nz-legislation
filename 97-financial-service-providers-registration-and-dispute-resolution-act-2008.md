@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2019-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 9 April 2019
 
 **Assent:** 29 September 2008
 
@@ -1285,9 +1285,16 @@ Unless the High Court orders otherwise, a decision or direction appealed against
 (1) The Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
 - (aa) declaring a class of contract to be a contract of insurance for the purposes of this Act:
-- (a) prescribing a financial service for the purposes of [section 5(1)(n)](#DLM1109499):
+- (a) prescribing a financial service for the purposes of [section 5(1)(ma) or (n)](#DLM1109499):
+- (aaa) prescribing circumstances for the purposes of section 7A(1)(d):
+- (aab) prescribing a threshold or thresholds for the purposes of section 7A(2)(c) and the circumstances in which that paragraph does not apply:
 - (ab) exempting any service or person or class of service or persons from the application of this Act, and prescribing the terms and conditions (if any) of the exemption:
-- (b) specifying information or documents to be included in, or provided with, applications, and requiring documents to be signed by specified persons:
+- (ac) providing for the circumstances in which section 12A applies and prescribing terms and conditions for the purposes of that section:
+- (b) specifying information or documents to be included in, or provided with, applications or other documents required under this Act, and requiring documents to be signed by specified persons:
+- (ba) prescribing information to be provided under [section 16(1A)](#DLM1109514), the time or times at which that information must be provided, and other matters relating to the manner in which the information is provided:
+- (bb) specifying warnings or other information about, or in connection with, the registration of a financial service provider that must be included in advertising for the service, in information or documents provided to persons who receive or may receive the service, or otherwise in information or documents of the classes specified in the regulations (for example, a warning that registration does not mean that the provider is subject to active regulation or oversight):
+- (bc) prescribing the circumstances in which the duty referred to in paragraph (bb) applies and the manner in which the duty must be carried out:
+- (bd) providing for matters referred to in section 22D(4):
 - (c) prescribing procedures, requirements, and other matters, not inconsistent with this Part or with the purposes described in [section 26](#DLM1109529), relating to the register, including matters that relate to—
   - (i) the operation of the register:
   - (ii) the information or documents to be contained in the register:
@@ -1300,12 +1307,30 @@ Unless the High Court orders otherwise, a decision or direction appealed against
 - (e) prescribing fees payable to the Registrar in respect of any matter under this Act or the manner in which fees may be calculated:
 - (f) providing for any other matters contemplated by [Part 1](#DLM1109432) or by this Part, necessary for its administration, or necessary for giving it full effect.
 
+(1AA) The Minister must, before making a recommendation under subsection (1)(aaa), be satisfied that the regulations are necessary or desirable—
+
+- (a) to promote 1 or more of the purposes of this Act as specified in [section 2A](#DLM6197300), [9](#DLM1109504), or [47](#DLM1109554); and
+- (b) to protect, or prevent damage to, the integrity or reputation of—
+  - (i) New Zealand’s financial markets; or
+  - (ii) New Zealand’s law or regulatory arrangements for regulating those markets.
+
 (1A) The Minister must, in relation to a recommendation under subsection (1)(ab),—
 
 - (a) before making a recommendation, have regard to New Zealand's obligations under the FATF Recommendations; and
 - (b) not make the recommendation unless the Minister is satisfied that the costs of compliance with this Act would be unreasonable or not justified by the benefit of compliance.
 
-(2) Without limiting subsection (1)(b), information or documents may be prescribed under that subsection for the purpose of assisting any person with the person’s powers, functions, or duties as a licensing authority under the relevant enactment identified in [Schedule 2](#DLM1585437) (regardless of whether or not that information or documentation is collected for the purposes of this Part).
+(2) Information or documents may be prescribed under subsection (1)(b) or (c)(ii) for either or both of the following purposes (whether or not that information or documentation is collected or contained in the register for the purposes of this Part):
+
+- (a) the purpose of assisting any person in the exercise of the person’s powers or the performance of the person’s functions or duties under this Act or any other relevant legislation:
+- (b) the purpose of assisting a Minister, a department of State, or the Reserve Bank of New Zealand in administering this Act or any other relevant legislation.
+
+(2A) In subsection (2), **other relevant legislation** means any of the following:
+
+- (a) any licensing enactment:
+- (b) any financial markets legislation:
+- (c) the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511).
+
+(2B) Subsection (2) does not limit subsection (1)(b) or (c).
 
 (3) The Registrar may refuse to perform a function or exercise a power until a prescribed fee or levy is paid.
 
@@ -1320,9 +1345,21 @@ Unless the High Court orders otherwise, a decision or direction appealed against
 
 - Section 44(1): amended, on 1 July 2010, by [section 24(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(1)(aa): inserted, on 1 July 2010, by [section 24(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 44(1)(a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 44(1)(a): amended, on 9 April 2019, by [section 88(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)(aaa): inserted, on 9 April 2019, by [section 88(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)(aab): inserted, on 9 April 2019, by [section 88(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(1)(ab): inserted, on 1 July 2010, by [section 24(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(1)(ac): inserted, on 9 April 2019, by [section 88(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)(b): amended, on 9 April 2019, by [section 88(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)(ba): inserted, on 9 April 2019, by [section 88(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)(bb): inserted, on 9 April 2019, by [section 88(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)(bc): inserted, on 9 April 2019, by [section 88(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1)(bd): inserted, on 9 April 2019, by [section 88(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(1AA): inserted, on 9 April 2019, by [section 88(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(1A): inserted, on 1 July 2010, by [section 24(4)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(2): replaced, on 9 April 2019, by [section 88(7)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(2A): inserted, on 9 April 2019, by [section 88(7)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 44(2B): inserted, on 9 April 2019, by [section 88(7)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 44(3): amended, on 1 July 2010, by [section 24(5)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053662) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
@@ -2139,6 +2176,7 @@ The person responsible for an approved dispute resolution scheme must make copie
 - (ca) prescribing matters for the purposes of [section 63(1)(g)(ii) and (s)](#DLM1109578):
 - (cb) prescribing provisions to be implied into rules about approved dispute resolution schemes:
 - (d) prescribing rules for a class of approved dispute resolution scheme or for all approved dispute resolution schemes in the event that approval of those schemes is withdrawn:
+- (da) prescribing matters for the purposes of [section 67(1)(f)](#DLM1585429), including the circumstances in which information must be provided under that paragraph, the information that must be provided, and to whom and the manner in which it must be provided:
 - (e) prescribing the information that must be included in every annual report supplied in accordance with [section 68](#DLM1109583), which must include—
   - (i) information about any independent review that occurred within the previous 12 months; and
   - (ii) information about a scheme’s operation (including complaints received):
@@ -2180,6 +2218,7 @@ The person responsible for an approved dispute resolution scheme must make copie
 - Section 79(1)(aa): inserted, on 7 June 2014, by [section 43(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)(ca): inserted, on 7 June 2014, by [section 43(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1)(cb): inserted, on 7 June 2014, by [section 43(3)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)(da): inserted, on 9 April 2019, by [section 94](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS50860) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 79(1A): inserted, on 1 July 2010, by [section 35(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053689) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1B): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1C): inserted, on 7 June 2014, by [section 43(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109868) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
@@ -2353,6 +2392,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [sections 88](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605) and [94](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS50860)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 368](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55711)
 
