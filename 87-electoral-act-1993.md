@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2019-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 9 April 2019
 
 **Assent:** 17 August 1993
 
@@ -52,7 +52,7 @@ This Act may be cited as the Electoral Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101) and [5](#DLM308817), [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834) brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
+- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101) and 5, [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834) brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
 
 </details>
 
@@ -4721,7 +4721,10 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
   - (ii) a list of electors of Maori descent; or
 - (b) for the purposes of research being conducted by that person on a topic that relates to human health,—
   - (i) a list of electors whose birthdays fall within a period of 12 months; or
-  - (ii) a list of electors of Maori descent.
+  - (ii) a list of electors of Maori descent; or
+- (c) without limiting paragraph (a), for the purposes of research by that person that relates to elector participation in an election, a by-election, or a poll conducted under this Act or the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300),—
+  - (i) a list of electors in a particular age group as defined in [section 114(9)](#DLM309195); or
+  - (ii) a list of electors of Māori descent.
 
 (2) Every list supplied pursuant to a request under subsection (1) shall specify, in relation to each elector on that list, his or her name, postal address, residential address, occupation (if any), preferred honorific (if any), and meshblock.
 
@@ -4732,7 +4735,8 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 - (c) 1 or more named regions or constituencies of a region; or
 - (d) 1 or more named territorial authority districts; or
 - (e) 1 or more named wards; or
-- (f) 1 or more named community board areas;—
+- (f) 1 or more named community board areas; or
+- (g) 1 or more named local board areas;—
 
 but shall not include any request for a random sample of electors.
 
@@ -4753,7 +4757,11 @@ but shall not include any request for a random sample of electors.
 
 - Section 112(1): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 112(1)(a)(i): amended, on 17 August 2011, by [section 13](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367628) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 112(1)(b)(ii): amended, on 9 April 2019, by [section 16(1)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
+- Section 112(1)(c): inserted, on 9 April 2019, by [section 16(2)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 112(2): amended, on 6 December 1995, by [section 32](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370839) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 112(3)(f): amended, on 9 April 2019, by [section 16(3)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
+- Section 112(3)(g): inserted, on 9 April 2019, by [section 16(4)](../2019/7-local-electoral-matters-act-2019.md#LMS31189) of the Local Electoral Matters Act 2019 (2019 No 7).
 - Section 112(4): substituted, on 18 March 2002, by [section 36(1)](../2002/1-electoral-amendment-act-2002.md#DLM130273) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 112(5): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 112(5)(d): amended, on 1 July 2012, by [section 52(18)(c)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
@@ -4815,9 +4823,15 @@ but shall not include any request for a random sample of electors.
   - (ii) territorial authority district; or
   - (iii) ward; or
   - (iv) community board area; or
+  - (iva) local board area; or
   - (v) other local authority and, where appropriate, local authority subdivision,—
 
 in respect of which the elector appears to be entitled to vote.
+
+(11) However, if a local authority has resolved to adopt, for an election, a by-election, or a poll, a voting method to which [section 141(3)](../2001/35-local-electoral-act-2001.md#DLM95317) of the Local Electoral Act 2001 applies,—
+
+- (a) the electoral official of the local authority is also entitled to obtain the elector’s date of birth under subsection (1); and
+- (b) for that purpose, subsections (1) to (5) apply as if the date of birth of an elector described in subsection (10) were also specified information.
 
 1956 No 107 s 64A; 1989 No 31 s 4(1); 1990 No 1 s 27
 
@@ -4852,6 +4866,8 @@ in respect of which the elector appears to be entitled to vote.
 - Section 113(9D): inserted, on 6 December 1995, by [section 33(1)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 113(10): substituted, on 6 December 1995, by [section 33(2)](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370840) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
 - Section 113(10): amended, on 1 July 2001, by [section 151](../2001/35-local-electoral-act-2001.md#DLM95330) of the Local Electoral Act 2001 (2001 No 35).
+- Section 113(10)(f)(iva): inserted, on 9 April 2019, by [section 17(1)](../2019/7-local-electoral-matters-act-2019.md#LMS31190) of the Local Electoral Matters Act 2019 (2019 No 7).
+- Section 113(11): inserted, on 9 April 2019, by [section 17(2)](../2019/7-local-electoral-matters-act-2019.md#LMS31190) of the Local Electoral Matters Act 2019 (2019 No 7).
 
 </details>
 
@@ -14611,6 +14627,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Electoral Matters Act 2019 (2019 No 7): [Part 2](../2019/7-local-electoral-matters-act-2019.md#LMS31191)
 
 [Electoral (Integrity) Amendment Act 2018](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7514001) (2018 No 39)
 
