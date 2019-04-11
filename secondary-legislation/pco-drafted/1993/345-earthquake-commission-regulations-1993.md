@@ -10,9 +10,9 @@ gazetted: "1993-10-22"
 
 # Earthquake Commission Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2017-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2019-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 September 2017
+**Version as at:** 11 April 2019
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Treasury.
 
-Pursuant to [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -126,13 +126,13 @@ where—
 
 #### 6 Longer time for reporting of claims
 
-Three months is prescribed as a longer time within which a notice of claim may be given under [clause 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of Schedule 3 of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6: added, on 4 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/348-earthquake-commission-amendment-regulations-2010.md) of the Earthquake Commission Amendment Regulations 2010 (SR 2010/348).
+- Regulation 6: revoked, on 11 April 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7439506"></a>
 
@@ -185,8 +185,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Earthquake Commission Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) (LI 2019/50)
+
 [Earthquake Commission Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) (LI 2017/170)
 
 [Earthquake Commission Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) (SR 2011/379)
-
-[Earthquake Commission Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/348-earthquake-commission-amendment-regulations-2010.md) (SR 2010/348)
