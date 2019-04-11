@@ -9,7 +9,7 @@ assent: "2019-04-11"
 
 # Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/12/en/2019-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/12/en/2019-04-11B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 11 April 2019
 
@@ -725,7 +725,7 @@ After [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 > #### 51A Presenting prohibited firearm at other person
 >
-> (1) Every person commits an offence and is liable on conviction to imprisonment for a term of not exceeding 7 years who, unless for some lawful purpose, presents at any other person—
+> (1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, unless for some lawful purpose, presents at any other person—
 >
 > - (a) a prohibited firearm; or
 > - (b) anything that, in the circumstances, is likely to lead that person to believe it to be a prohibited firearm.
@@ -959,7 +959,7 @@ Repeal [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### 72 Schedule replaced
 
-Replace the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) with the Schedule 1 set out in the [Schedule](#LMS181322) of this Act.
+Replace the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) with the Schedule 1 set out in [Schedule 1](#LMS181322) of this Act.
 
 <a id="LMS181309"></a>
 
@@ -1170,9 +1170,9 @@ In [section 212](../2002/84-local-government-act-2002.md#DLM173859), definition 
 
 In [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542), definition of **arms**, replace “restricted weapon, imitation firearm, or explosive (as those terms are defined in section 2 of the Arms Act 1983),” with “prohibited magazine, restricted weapon, imitation firearm, or explosive (as those terms are defined in the Arms Act 1983),”.
 
-Replace [section 45(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM3330212) with:
+Replace [section 45(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM3330212) with:
 
-> - (a) against section 44, 44A, 45, 50, 50A, 50B, 50D, 51, 53A, 54, 54A, or 55 of the Arms Act 1983; or
+> - (b) against section 44, 44A, 45, 50, 50A, 50B, 50D, 51, 53A, 54, 54A, or 55 of the Arms Act 1983; or
 
 <a id="LMS181334"></a>
 
