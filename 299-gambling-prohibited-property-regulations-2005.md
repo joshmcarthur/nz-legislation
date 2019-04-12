@@ -10,9 +10,9 @@ gazetted: "2005-11-24"
 
 # Gambling (Prohibited Property) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/299/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/299/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 12 April 2019
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 21st day of November 2005
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [section 17](../../../act/public/2003/51-gambling-act-2003.md#DLM208241) of the Gambling Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Internal Affairs after consultation with persons or organisations that appear to the Minister to be representative of the interests of persons likely to be substantially affected by these regulations, makes the following regulations.
+Pursuant to [section 17](../../../act/public/2003/51-gambling-act-2003.md#DLM208241) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the advice of the Minister of Internal Affairs after consultation with persons or organisations that appear to the Minister to be representative of the interests of persons likely to be substantially affected by these regulations, makes the following regulations.
 
 **Regulations**
 
@@ -58,7 +58,7 @@ These regulations come into force on 1 January 2006.
 
 The following property must not be offered as a reward for, or used to reward a winner of, gambling:
 
-- (a) a firearm, explosive (including ammunition), restricted weapon, or airgun as defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
+- (a) a firearm, explosive (including ammunition), prohibited magazine, prohibited part, restricted weapon, or airgun as defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md):
 - (b) alcohol (within the meaning of [section 5](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012):
 - (c) a tobacco product as defined in the [Smoke-free Environments Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md#DLM223190):
 - (d) a taonga tūturu (within the meaning of the [Protected Objects Act 1975](../../../act/public/1975/41-antiquities-act-1975.md#DLM432115)):
@@ -68,6 +68,7 @@ The following property must not be offered as a reward for, or used to reward a 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(a): amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Regulation 4(b): replaced, on 18 December 2013, by [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Regulation 4(d): substituted, on 1 November 2006, by [section 33](../../../act/public/2006/37-protected-objects-amendment-act-2006.md#DLM376603) of the Protected Objects Amendment Act 2006 (2006 No 37).
 
@@ -96,13 +97,15 @@ This is a reprint of the Gambling (Prohibited Property) Regulations 2005 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
