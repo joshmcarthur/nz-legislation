@@ -9,9 +9,9 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 April 2019
 
 **Assent:** 21 December 2005
 
@@ -92,7 +92,7 @@ In this Act, unless the context otherwise requires,—
 
 **medical assessment** means a medical assessment conducted under [section 55](#DLM364607)
 
-**medical practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **member** means a member of the Council
 
@@ -142,6 +142,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **health practitioner**: inserted, on 12 December 2012, by [section 4](../2012/116-veterinarians-amendment-act-2012.md#DLM4989103) of the Veterinarians Amendment Act 2012 (2012 No 116).
+- Section 4 **medical practitioner**: replaced, on 12 April 2019, by [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 
 </details>
 
@@ -2464,6 +2465,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
