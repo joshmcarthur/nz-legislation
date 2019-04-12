@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Asbestos) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 12 April 2019
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
+These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety after complying with [sections 217](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977219) and [219](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977221) of that Act.
@@ -462,7 +462,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 435(1), (2)
   - (ii) records of the worker’s personal exposure to asbestos; and
 - (b) a physical examination of the worker.
 
-(2) In subclause (1), **medical practitioner** has the same meaning as in [section 5(1)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003.
+(2) In subclause (1), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 (3) A PCBU who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -470,6 +470,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 435(1), (2)
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 436
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2): replaced, on 12 April 2019, by [section 50](../../../act/public/2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM6729261"></a>
 
@@ -1029,12 +1035,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 471
 (1) Subject to subclauses (2), (3), and (4), an asbestos removalist must ensure that asbestos waste—
 
 - (a) is placed in a sealed container and marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the presence of asbestos before the waste is removed from an asbestos removal area; and
-- (b) is disposed of as soon as is reasonably practicable by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
+- (b) is disposed of as soon as is reasonably practicable by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
 
 (2) An asbestos removalist must ensure that any equipment (including personal protective equipment) used in asbestos removal work and contaminated with asbestos—
 
 - (a) is placed in a sealed container and marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the presence of asbestos before the waste is removed from an asbestos removal area; and
-- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos removal work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
+- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos removal work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
 
 (3) If it is not reasonably practicable to dispose of equipment that is clothing, the asbestos removalist must ensure that the clothing—
 
@@ -1389,12 +1395,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 483
 (1) Subject to subclauses (2), (3), and (4), a PCBU for which asbestos-related work is carried out must ensure that asbestos waste—
 
 - (a) is placed in a sealed container that is marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the possible presence of asbestos before the waste is removed from an asbestos-related work area; and
-- (b) is disposed of safely and regularly by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
+- (b) is disposed of safely and regularly by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
 
 (2) The PCBU must ensure that equipment (including personal protective equipment) used in asbestos-related work and contaminated with asbestos—
 
 - (a) is placed in a sealed container that is marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the possible presence of asbestos before the waste is removed from an asbestos-related work area; and
-- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos-related work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
+- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos-related work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
 
 (3) If it is not reasonably practicable to dispose of equipment that is clothing, the PCBU must ensure that the clothing—
 
@@ -2454,5 +2460,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../../../act/public/2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
 
 [Health and Safety at Work (Asbestos) Amendment Regulations 2017](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193600) (LI 2017/63)
