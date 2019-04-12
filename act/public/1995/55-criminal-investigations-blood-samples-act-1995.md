@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 12 April 2019
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -1374,7 +1374,7 @@ If a constable proposes to require a person to give a bodily sample under [secti
 - (b) inform the person in a manner and in language that the person is likely to understand—
   - (i) what the triggering offence is; and
   - (ii) of the effect of [sections 24P](#DLM3219807) and [24R](#DLM3219809); and
-  - (iii) of the effect of sections [48A](#DLM3219898), [49](#DLM369554), [49A](#DLM369556), [50A](#DLM3220311), and [54A](#DLM3220352); and
+  - (iii) of the effect of [sections 48A](#DLM3219898), [49](#DLM369554), [49A](#DLM369556), [50A](#DLM3220311), and [54A](#DLM3220352); and
   - (iv) that the sample will be analysed; and
   - (v) that a DNA profile derived from the sample cannot be used as evidence in criminal proceedings; and
   - (vi) of the effect of [section 26(ab) and (ac)](#DLM369247); and
@@ -1396,7 +1396,7 @@ A notice given under [section 24M](#DLM3219804)—
 - (b) must contain the following particulars:
   - (i) a reference to the triggering offence:
   - (ii) a statement of the effect of [sections 24P](#DLM3219807) and [24R](#DLM3219809):
-  - (iii) a summary of the provisions of sections [48A](#DLM3219898), [49](#DLM369554), [49A](#DLM369556), [50A](#DLM3220311), and [54A](#DLM3220352) relating to the procedure for taking the sample:
+  - (iii) a summary of the provisions of [sections 48A](#DLM3219898), [49](#DLM369554), [49A](#DLM369556), [50A](#DLM3220311), and [54A](#DLM3220352) relating to the procedure for taking the sample:
   - (iv) a summary of the provisions of [sections 55](#DLM369580), [56](#DLM369582), and [56A](#DLM369584) relating to the procedures for the analysis of the sample and the disclosure of the results of the analysis:
   - (v) a statement of the effect of [section 26(ab) and (ac)](#DLM369247):
   - (vi) a reference to the provisions of [section 60A](#DLM3220357) relating to the destruction of the sample and of any information derived from any analysis of the sample:
@@ -4151,11 +4151,16 @@ The amendments made to this Act by the [Criminal Investigations (Bodily Samples)
 | Wilful ill-treatment of animals | [section 28](../1999/142-animal-welfare-act-1999.md#DLM50429) |
 | Reckless ill-treatment of animals | [section 28A](../1999/142-animal-welfare-act-1999.md#DLM3094404) |
 |  | *Arms Act 1983* |
-| Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose | [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Carrying or possessing firearms, etc, except for lawful, proper, and sufficient purpose | [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
 | Unlawful possession of pistol or restricted weapon | [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, explosive, or restricted weapon | [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Possession of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive at time of committing offence | [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
-| Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent | [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Unlawful possession of prohibited firearm | [section 50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Unlawful possession of prohibited magazine | [section 50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Unlawfully carrying or possessing prohibited firearm in public place | [section 50D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, or explosive | [section 51(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Use or attempted use of prohibited firearm to resist or prevent arrest or commit offence | [section 53A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Use or attempted use of firearm, etc, to resist or prevent arrest or commit offence | [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Carrying prohibited firearm with criminal intent | [section 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Carrying firearm, etc, with criminal intent | [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
 |  | *Crimes Act 1961* |
 | Indecent act in public place | [section 125](../1961/43-crimes-act-1961.md#DLM329045) |
 | Indecent act with intent to insult or offend | [section 126](../1961/43-crimes-act-1961.md#DLM329047) |
@@ -4177,6 +4182,7 @@ The amendments made to this Act by the [Criminal Investigations (Bodily Samples)
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 3: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Schedule Part 3: amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -4234,6 +4240,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 5](../2018/50-courts-matters-act-2018.md#DLM7371821)
 
