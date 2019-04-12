@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 12 April 2019
 
 **Assent:** 28 September 2018
 
@@ -8205,6 +8205,16 @@ Amend the enactments listed in [Schedule 10](#DLM6784972) as indicated in that s
 
 [ss 2](#LMS41452), [11](#DLM6783131), [132](#DLM6783367), [165](#DLM6783435), [168](#DLM6783443), [198](#DLM6783521), [389](#DLM6783924), [397](#DLM6783942), [452–457](#DLM6784026), [Schedules 2](#DLM6784375), [4](#DLM6784849), [6](#DLM6784897)
 
+<a id="LMS191826"></a>
+
+## Part 1 Provisions relating to Act as enacted
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: inserted, on 12 April 2019, by [section 6](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165800) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+</details>
+
 ### Interpretation
 
 <a id="DLM6784293"></a>
@@ -9103,6 +9113,51 @@ In [section 169](#DLM6783446), replace “167” with “168”.
 > - (a) may provide to MSD any information to which subclause (1) applies and that the chief executive of the Ministry of Education considers—
 >   - (i) may facilitate the provision by MSD of services of a kind described in section 365(1)(a); or
 >   - (ii) is required for the assessment of the young people’s risk of long-term welfare dependency; and
+
+<a id="LMS191832"></a>
+
+## Part 2 Provisions relating to Social Security (Winter Energy Payment) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 12 April 2019, by [section 7](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165804) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+</details>
+
+<a id="LMS191830"></a>
+
+#### 77 Purported winter energy payment for winter period for 2018 calendar year: payments contrary to section 61FG(2)(c) and (d) of Social Security Act 1964
+
+A purported winter energy payment made for the winter period for the 2018 calendar year is as authorised as if [section 61FG(2)(c) and (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as in force after 30 June 2018 and until 26 November 2018) were replaced with a section 61FG(2)(c), (ca), and (d) (in force for that period and) that read as follows:
+
+- (“(c) the person is aged 65 years or over, is an eligible person as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and is under [section 139(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) liable to pay an amount towards the cost of long-term residential care provided to them in a hospital or rest home that is less than the maximum contribution (as defined in section 136); or
+- (“(ca) the person is aged 50 to 64 years, is single, and has no dependent children, is an eligible person, and is under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) required to pay only a contribution based on income towards the cost of the long-term residential care provided to them in a hospital or rest home that is less than the maximum contribution (as defined in [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)); or
+- (“(d) neither paragraph (c) nor paragraph (ca) applies to the person, and the person is—
+  - (“(i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
+  - (“(ii) contributing to the cost of those services by a payment redirected under [section 82(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (but only to the extent that it refers to a payment to or on account of some other person authorised by the beneficiary), section 82(3)(b)(i), or [sections 179(4)(a), (5), and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), of this Act; or”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 77: inserted, on 12 April 2019, by [section 7](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165804) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+</details>
+
+<a id="LMS191831"></a>
+
+#### 78 Purported winter energy payment for winter period for 2018 calendar year: payments contrary to section 61FJ(2) of Social Security Act 1964
+
+A purported winter energy payment made for the winter period for the 2018 calendar year is as authorised as if [section 61FJ(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (as in force after 30 June 2018 and until 26 November 2018) read as follows:
+
+(“(2) The winter energy payment is payable to a beneficiary for up to a maximum of 28 days of any 1 or more absences (however long each absence lasts in total) of the beneficiary from New Zealand during the winter period if—
+
+- (a) the payment would be payable to the beneficiary were it not for those days of those absences; and
+- (b) the chief executive is satisfied that those days of those absences do not affect the beneficiary’s eligibility for the payment under [section 61FG](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).”
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 78: inserted, on 12 April 2019, by [section 7](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165804) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+</details>
 
 <a id="DLM6784375"></a>
 
@@ -14317,6 +14372,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Winter Energy Payment) Amendment Act 2019](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165786) (2019 No 13)
 
 Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md), [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
 
