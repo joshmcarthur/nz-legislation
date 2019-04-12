@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 12 April 2019
 
 **Assent:** 3 June 2004
 
@@ -2512,7 +2512,7 @@ SR 2000/81 r 50
 
 (2) This section does not limit the powers of a constable under any other enactment.
 
-(3) The chief executive may, in writing, authorise an officer or staff member to possess, carry, or use a firearm within a prison, but only in a specified area of the prison for 1 or more of the following purposes:
+(3) The chief executive may, in writing, authorise an officer or staff member to possess, carry, or use a firearm (other than a prohibited firearm) within a prison, but only in a specified area of the prison for 1 or more of the following purposes:
 
 - (a) for the purpose of any specified prison industry:
 - (b) for the purpose of humanely killing sick or injured animals:
@@ -2532,6 +2532,7 @@ SR 2000/81 r 50
 - Section 86(1): replaced, on 3 April 2009, by [section 7(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 86(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 86(3): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(3): amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Section 86(4): inserted, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098324) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -7123,6 +7124,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
