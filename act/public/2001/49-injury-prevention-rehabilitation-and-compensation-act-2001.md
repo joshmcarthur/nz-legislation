@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 12 April 2019
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -407,7 +407,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **pharmaceutical** means—
 
-- (a) a prescription medicine, a restricted medicine, or a pharmacy-only medicine, as listed in [Parts 1](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96877), [2](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96879), and [3](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96881) of Schedule 1 of the Medicines Regulations 1984; or
+- (a) a prescription medicine, a restricted medicine, or a pharmacy-only medicine, as listed in [Parts 1](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96136), [2](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96140), and [3](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96146) of Schedule 1 of the Medicines Regulations 1984; or
 - (b) a controlled drug as defined in the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100)
 
 **pharmacist** means a health practitioner who—
@@ -904,7 +904,15 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 
 (3) A person has a permanent place of residence in New Zealand if he or she, although absent from New Zealand, has been personally present in New Zealand for a period or periods exceeding in the aggregate 183 days in the 12-month period immediately before last becoming absent from New Zealand. (A person personally present in New Zealand for part of a day is treated as being personally present in New Zealand for the whole of that day.)
 
-(4) A person does not cease to have a permanent place of residence in New Zealand because he or she is absent from New Zealand primarily in connection with the duties of his or her employment, the remuneration for which is treated as income derived in New Zealand for New Zealand income tax purposes, or for 6 months following the completion of the period of employment outside New Zealand, so long as he or she intends to resume a place of residence in New Zealand.
+(4) A person must be treated as having New Zealand as the person’s permanent place of residence if—
+
+- (a) the person—
+  - (i) intends to resume a place of residence in New Zealand; and
+  - (ii) is absent from New Zealand primarily in connection with the person’s employment duties (the remuneration for which is treated as income derived in New Zealand for New Zealand income tax purposes) or for up to 6 months following the completion of the person’s period of employment outside New Zealand; or
+- (b) the person—
+  - (i) intends to resume (or assume) a place of residence in New Zealand; and
+  - (ii) is the spouse or partner, child, or other dependant of a person described in paragraph (a) and generally accompanies that person; and
+  - (iii) is outside New Zealand during the period of employment of the person described in paragraph (a) or for up to 6 months following the completion of it.
 
 (5) A person is not ordinarily resident in New Zealand if he or she is in New Zealand unlawfully within the meaning of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300). Any period during which a person is in New Zealand unlawfully is not counted as time spent in New Zealand for the purposes of subsection (3).
 
@@ -913,6 +921,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 <details><summary>Amendment history</summary>
 
 - Section 17(1)(b): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 17(4): replaced, on 12 April 2019, by [section 4](../2019/10-accident-compensation-amendment-act-2019.md#LMS31097) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 - Section 17(5): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
@@ -8201,20 +8210,20 @@ A person who commits an offence against this Act or any regulations made under i
 
 <a id="DLM1663041"></a>
 
-#### 324A Annual review of amounts prescribed by regulations made under section 324
+#### 324A Biennial review of certain amounts
 
-(1) The Corporation must conduct an annual review of the amounts, prescribed by regulations made under [section 324](#DLM103487), that the Corporation is liable to pay for the entitlement of rehabilitation.
+(1) The Corporation must conduct a review in 2020, and in every second year after that, of the amounts prescribed by regulations made under [section 324](#DLM103487) that the Corporation is liable to pay for the entitlement of rehabilitation.
 
 (2) The purpose of the review is to assess whether adjustment to any of the amounts is required to take into account changes in costs of rehabilitation.
 
-(3) The Corporation must, by 1 December each year,—
+(3) The Corporation must, by 1 December of each year in which a review is conducted,—
 
 - (a) provide a report on the results of the review to the Minister; and
 - (b) include in that report any recommendations for change that it may have.
 
 <details><summary>Amendment history</summary>
 
-- Section 324A: inserted, on 1 August 2008, by [section 29](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107530) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+- Section 324A: replaced, on 12 April 2019, by [section 5](../2019/10-accident-compensation-amendment-act-2019.md#LMS31099) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
 
@@ -8370,7 +8379,7 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 
 (1) For the purposes of [Part 6](#DLM101861), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
-- (a) specifying, in relation to levies, the maximum amounts and deemed minimum amounts of earnings for levy purposes:
+- (a) specifying, in relation to levies, the maximum amounts or deemed minimum amounts of earnings for levy purposes or methods for calculating any of those amounts:
 - (b) prescribing earnings deemed,—
   - (i) for the purposes of [section 169(1)](#DLM101885), to have been paid by an employer to the employer's employees or earned by a self-employed person; or
   - (ii) for the purposes of [section 169(1)](#DLM101885), to have been earned as a private domestic worker:
@@ -8412,6 +8421,7 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 
 <details><summary>Amendment history</summary>
 
+- Section 329(1)(a): replaced, on 12 April 2019, by [section 6](../2019/10-accident-compensation-amendment-act-2019.md#LMS31100) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 - Section 329(1)(b): substituted, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(b)(ii): amended, on 3 March 2010, by [section 45(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(ca): inserted, on 3 March 2010, by [section 45(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -8605,7 +8615,7 @@ The Governor-General may, on the recommendation of the Minister, by Order in Cou
 
 OIC LI 2015/221 2015-09-26
 
-[this Act](#DLM99493)
+[Accident Compensation Act 2001](#DLM99493)
 
 Cl 3 of the notice: The effective date for the purposes of sections \*\*\* 336A(1)(b) \*\*\* , 336B(1)(b), and 336C(1)(b) of the Accident Compensation Act 2001 is 26 September 2015.
 
@@ -8635,7 +8645,7 @@ Cl 3 of the notice: The effective date for the purposes of sections \*\*\* 336A(
 
 OIC LI 2015/221 2015-09-26
 
-[this Act](#DLM99493)
+[Accident Compensation Act 2001](#DLM99493)
 
 Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), \*\*\* 336B(1)(b) \*\*\* , and 336C(1)(b) of the Accident Compensation Act 2001 is 26 September 2015.
 
@@ -8665,7 +8675,7 @@ Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), 
 
 OIC LI 2015/221 2015-09-26
 
-[this Act](#DLM99493)
+[Accident Compensation Act 2001](#DLM99493)
 
 Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), 336B(1)(b), and \*\*\* 336C(1)(b) \*\*\* of the Accident Compensation Act 2001 is 26 September 2015.
 
@@ -9581,6 +9591,11 @@ Section 447 of the Accident Insurance Act 1998 continues to apply in respect of 
 - (a) under the Accident Compensation Act 1972 or the Accident Compensation Act 1982; or
 - (b) under either of those Acts, as applied by section 453 of the Accident Insurance Act 1998 or as applied by this Act.
 
+(1A) Subsection (1) is subject to the following qualifications:
+
+- (a) any appeal to which subsection (1) applies that is commenced on or after the date on which this subsection comes into force must be made to the District Court and not to the Accident Compensation Appeal Authority; and
+- (b) to the extent practicable, the procedure for such an appeal is to be the same as the procedure for appeals under [Part 5](#DLM101816).
+
 (2) Part 6 of the Accident Rehabilitation and Compensation Insurance Act 1992 continues in force in order to apply to an application for a review or an appeal about a decision made by the Corporation, if—
 
 - (a) the application was made or the appeal was filed before 1 July 1999; and
@@ -9599,6 +9614,7 @@ Section 447 of the Accident Insurance Act 1998 continues to apply in respect of 
 
 <details><summary>Amendment history</summary>
 
+- Section 391(1A): inserted, on 12 April 2019, by [section 7](../2019/10-accident-compensation-amendment-act-2019.md#LMS31101) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 - Section 391(3A): inserted, on 24 November 2003, by [section 4(3)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198333) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 
 </details>
@@ -9724,15 +9740,48 @@ From the commencement of this Act,—
 
 (2) Unless the context otherwise requires, all references in any enactment or document to levies paid or payable under this Act must be read as including a reference to premiums or levies paid or payable under any former Act.
 
+### Disestablishment of Accident Compensation Appeal Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 April 2019, by [section 8](../2019/10-accident-compensation-amendment-act-2019.md#LMS31104) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS191464"></a>
+
+#### 402 Disestablishment of Accident Compensation Appeal Authority
+
+(1) The Accident Compensation Appeal Authority that was established by section 155 of the Accident Compensation Act 1972 and continued by section 103 of the Accident Compensation Act 1982 is disestablished.
+
+(2) No member or employee of the Authority before its disestablishment is entitled to any payment or compensation for any loss arising out of the disestablishment.
+
+<details><summary>Amendment history</summary>
+
+- Section 402: inserted, on 12 April 2019, by [section 8](../2019/10-accident-compensation-amendment-act-2019.md#LMS31104) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
 <a id="DLM7211427"></a>
 
-## Schedule 1AA Transitional and savings provisions relating to amendments to this Act made by Accident Compensation Amendment Act 2015
+## Schedule 1AA Transitional, savings, and related provisions
 
 [s 5A](#DLM7211420)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA : inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Schedule 1AA: inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Schedule 1AA heading: replaced, on 12 April 2019, by [section 9(1)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS191437"></a>
+
+## Part 1 Provisions relating to Accident Compensation Amendment Act 2015
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 heading: inserted, on 12 April 2019, by [section 9(2)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
 
@@ -9788,6 +9837,107 @@ Schedule 1AA clauses 1 and 2 are repealed on 30 June 2019.
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="LMS191451"></a>
+
+## Part 2 Provisions relating to Accident Compensation Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 12 April 2019, by [section 9(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS191443"></a>
+
+#### 3 Interpretation
+
+In this Part, **2019 Act** means the [Accident Compensation Amendment Act 2019](../2019/10-accident-compensation-amendment-act-2019.md#LMS31080).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 12 April 2019, by [section 9(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS191444"></a>
+
+#### 4 Retrospective application of amended section 17(4)
+
+[Section 17(4)](#DLM100661) (as amended by the 2019 Act) applies between 1 July 1999 and the commencement of this clause as if it were in force during that time.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 12 April 2019, by [section 9(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS191446"></a>
+
+#### 5 Certain claimants may elect rules of former scheme
+
+(1) This clause applies on and after the commencement of [section 10](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the 2019 Act.
+
+(2) In this clause, **former provisions** means [clauses 52(6) to (9)](#DLM105404) and [53](#DLM105408) of Schedule 1 as they read immediately before the commencement of [section 10](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the 2019 Act.
+
+(3) This clause applies to a claimant who first became entitled to weekly compensation—
+
+- (a) under the former provisions; and
+- (b) while the claimant was 64 years of age or older but not yet 65 years of age.
+
+(4) The claimant may make an election under [clause 52(8)](#DLM105404) of the former provisions in accordance with [clause 53](#DLM105408) of the former provisions, and, if the claimant does so, the former provisions continue to apply to the claimant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 12 April 2019, by [section 9(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS191448"></a>
+
+#### 6 Certain other dependants may elect rules of former scheme
+
+(1) This clause applies on and after the commencement of [section 10](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the 2019 Act.
+
+(2) In this clause, **former provisions** means [clauses 72(6) to (9)](#DLM105448) and [73](#DLM105449) of Schedule 1 as they read immediately before the commencement of [section 10](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the 2019 Act.
+
+(3) This clause applies to any other dependant who first became entitled to weekly compensation—
+
+- (a) under the former provisions; and
+- (b) while the other dependant was 64 years of age or older but not yet 65 years of age.
+
+(4) The other dependant may make an election under [clause 72(8)](#DLM105448) of the former provisions in accordance with [clause 73](#DLM105449) of the former provisions, and, if the other dependant does so, the former provisions continue to apply to the other dependant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 12 April 2019, by [section 9(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS191450"></a>
+
+#### 7 Completion of matters-in-process by Accident Compensation Appeal Authority
+
+(1) In this clause, **matter-in-process** means a matter before the Accident Compensation Appeal Authority immediately before the commencement of this clause and includes—
+
+- (a) an appeal that had been lodged with the Authority but not finally determined by it; and
+- (b) an application to the Authority for leave to appeal to the High Court, including any made under—
+  - (i) section 168 of the Accident Compensation Act 1972; or
+  - (ii) section 111 of the Accident Compensation Act 1982.
+
+(2) The Authority must complete any matter-in-process.
+
+(3) For the limited purpose of completing all matters-in-process, the Authority is deemed to continue, and the Authority’s powers and capacities continue in effect for that purpose.
+
+(4) A member of the Authority is entitled to be paid reasonable remuneration, fees, or salary for the member’s work in completing a matter-in-process, and any related allowances and expenses.
+
+(5) The Ministry of Justice must continue to provide support services to the Authority to the extent that those services are required to complete the matters-in-process.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 12 April 2019, by [section 9(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31106) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
 
@@ -13670,6 +13820,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Accident Compensation Amendment Act 2019](../2019/10-accident-compensation-amendment-act-2019.md#LMS31080) (2019 No 10)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 365](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55703)
 
