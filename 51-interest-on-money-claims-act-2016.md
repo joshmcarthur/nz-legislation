@@ -9,11 +9,19 @@ assent: "2016-10-17"
 
 # Interest on Money Claims Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/51-interest-on-money-claims-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/51-interest-on-money-claims-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/51-interest-on-money-claims-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/51/en/2016-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/51-interest-on-money-claims-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/51-interest-on-money-claims-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/51-interest-on-money-claims-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/51/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 April 2019
 
 **Assent:** 17 October 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -388,6 +396,12 @@ Unless the contract expressly provides otherwise, a provision in the contract as
   - (ii) award a lump sum that is not greater than could be awarded under subparagraph (i) as compensation for a delay in the payment of all or part of that amount; or
   - (iii) determine not to award interest or a lump sum.
 
+<details><summary>Amendment history</summary>
+
+- Section 24(2)(b)(i): 5% per annum prescribed as maximum rate of interest, on 12 April 2019, by [regulation 4](../../../secondary-legislation/pco-drafted/2019/51-interest-on-money-claims-regulations-2019.md#LMS157630) of the Interest on Money Claims Regulations 2019 (LI 2019/51).
+
+</details>
+
 <a id="DLM6943363"></a>
 
 ## Part 3 Supplementary and miscellaneous provisions
@@ -438,7 +452,7 @@ If the plaintiff wanted to claim that special circumstances make it inequitable 
 - (c) prescribing rules or requirements governing the establishment or operation of the Internet site calculator:
 - (d) prescribing the rate of interest for the purposes of [section 24(2)(b)(i)](#DLM6943362):
 - (e) prescribing when a judgment debt or an instalment of a judgment debt is paid or deemed to be paid for the purposes of any provision of this Act:
-- (f) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect:
+- (f) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 (2) Regulations for the purposes of subsection (1)(e) may make different provision for different methods of payment, and for different circumstances relating to a payment or method of payment (including, without limitation, circumstances concerning the location of persons involved in a payment and any regulatory requirement, limitation, or other matter that may affect when, how, by whom, or the time within which a payment may be made).
 
@@ -462,7 +476,7 @@ The enactments specified in [Schedule 3](#DLM6943405) are amended in the manner 
 
 2018-01-01
 
-[Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) [District Court Act 2016](49-district-court-act-2016.md#DLM6942200) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) [Prisoners’ and Victims’ Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) [Cadastral Survey (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md#DLM191823) [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md#DLM3285300) [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md#DLM1452900) [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) [Land Information New Zealand (Fees and Charges) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md#DLM191855) [Land Transfer Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md#DLM409889) [Sharemilking Agreements Order 2011](../../../secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md#DLM3950705)
+[Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) [District Court Act 2016](49-district-court-act-2016.md#DLM6942200) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) [Cadastral Survey (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md#DLM191823) [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md#DLM3285300) [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md#DLM1452900) [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) [Land Information New Zealand (Fees and Charges) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md#DLM191855) [Land Transfer Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md#DLM409889) [Sharemilking Agreements Order 2011](../../../secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md#DLM3950705)
 
 <a id="DLM6943371"></a>
 
@@ -515,7 +529,7 @@ Despite the repeal of [sections 62B](https://github.com/joshmcarthur/nz-legislat
   - (v) [section 47](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351479) of the Prisoners' and Victims' Claims Act 2005:
   - (vi) [section 94](../1981/35-public-works-act-1981.md#DLM46942) of the Public Works Act 1981:
   - (vii) [section 70](../2003/112-retirement-villages-act-2003.md#DLM220930) of the Retirement Villages Act 2003:
-  - (viii) [clause 157](../1937/37-share-milking-agreements-act-1937.md#DLM223077) of the Schedule of the Sharemilking Agreements Act 1937:
+  - (viii) [clause 157](../1937/37-share-milking-agreements-act-1937.md#DLM5080886) of the Schedule of the Sharemilking Agreements Act 1937:
   - (ix) [section 24B](../1993/4-te-ture-whenua-maori-act-1993.md#DLM4037800) of Te Ture Whenua Maori Act 1993:
   - (x) [clause 16](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404450) of Schedule 3 of the Weathertight Homes Resolution Services Act 2006; and
 - (c) any liability to pay interest that, under [clause 25](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM419069) of Schedule 1 of the Maori Reserved Land Amendment Act 1997, arises in respect of the market value of a lease notified in accordance with [clause 24](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM419068) of that schedule before the commencement of this clause; and
@@ -919,7 +933,7 @@ Replace [section 70(1)(c)](../2003/112-retirement-villages-act-2003.md#DLM220930
 
 #### Sharemilking Agreements Act 1937 (1937 No 37)
 
-In the Schedule, [clause 157](../1937/37-share-milking-agreements-act-1937.md#DLM223077), replace “rate prescribed under section 87(3) of the Judicature Act 1908” with “rate that would apply on an award of interest on a money judgment under Part 1 of the Interest on Money Claims Act 2016”.
+In the Schedule, [clause 157](../1937/37-share-milking-agreements-act-1937.md#DLM5080886), replace “rate prescribed under section 87(3) of the Judicature Act 1908” with “rate that would apply on an award of interest on a money judgment under Part 1 of the Interest on Money Claims Act 2016”.
 
 <a id="DLM6943438"></a>
 
@@ -1067,12 +1081,20 @@ In [regulation 44](../../../secondary-legislation/pco-drafted/2006/298-retiremen
 
 In the Schedule, [clause 157](../../../secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md#DLM3950953), replace “set interest rates in excess of the rate prescribed under section 87(3) of the Judicature Act 1908” with “award interest that exceeds interest calculated in accordance with Schedule 2 of the Interest on Money Claims Act 2016”.
 
-**Legislative history**
+**Reprints notes**
 
-2016-09-14 Divided from Judicature Modernisation Bill (Bill 178–2) as Bill 178–3D
+### 1 General
 
-2016-10-11 Third reading
+This is a reprint of the Interest on Money Claims Act 2016 that incorporates all the amendments to that Act at the date of the last amendment to it.
 
-2016-10-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Interest on Money Claims Regulations 2019](../../../secondary-legislation/pco-drafted/2019/51-interest-on-money-claims-regulations-2019.md#LMS157623) (LI 2019/51)
