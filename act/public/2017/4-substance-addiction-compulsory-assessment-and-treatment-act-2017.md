@@ -9,9 +9,9 @@ assent: "2017-02-21"
 
 # Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 12 April 2019
 
 **Assent:** 21 February 2017
 
@@ -123,7 +123,7 @@ In this Act, unless the context otherwise requires,—
 
 **manager**, in relation to a treatment centre, means the person who is in charge of the treatment centre, by whatever name called
 
-**medical practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of Health
 
@@ -168,6 +168,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **chief executive**: amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4 **medical practitioner**: replaced, on 12 April 2019, by [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 
 </details>
 
@@ -2008,13 +2009,13 @@ Every application made under the [Alcoholism and Drug Addiction Act 1966](https:
 
 <a id="DLM6609293"></a>
 
-#### [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) (1966 No 97)
+#### Alcoholism and Drug Addiction Act 1966 (1966 No 97)
 
 Repeal.
 
 <a id="DLM6609294"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 In [section 89B](../1991/142-child-support-act-1991.md#DLM254718), definition of **hospital patient**, replace paragraph (b) with:
 
@@ -2022,7 +2023,7 @@ In [section 89B](../1991/142-child-support-act-1991.md#DLM254718), definition of
 
 <a id="DLM6609295"></a>
 
-#### [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) (2006 No 38)
+#### Coroners Act 2006 (2006 No 38)
 
 In [section 9](../2006/38-coroners-act-2006.md#DLM377069), definition of **death in official custody or care**, replace paragraph (a) with:
 
@@ -2030,7 +2031,7 @@ In [section 9](../2006/38-coroners-act-2006.md#DLM377069), definition of **death
 
 <a id="DLM6609296"></a>
 
-#### [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817) (1989 No 106)
+#### Crimes of Torture Act 1989 (1989 No 106)
 
 In [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871), definition of **place of detention**, after paragraph (d), insert:
 
@@ -2038,7 +2039,7 @@ In [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871), definition
 
 <a id="DLM6609297"></a>
 
-#### [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) (1994 No 88)
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 In [section 2(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333589), definition of **health care institution**, replace paragraph (c) with:
 
@@ -2050,7 +2051,7 @@ In [section 3](../1994/88-health-and-disability-commissioner-act-1994.md#DLM3338
 
 <a id="DLM6609298"></a>
 
-#### [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) (2011 No 4)
+#### Legal Services Act 2011 (2011 No 4)
 
 In [Schedule 2](../2011/4-legal-services-act-2011.md#DLM3143035), repeal the item relating to the [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md).
 
@@ -2060,7 +2061,7 @@ In [Schedule 2](../2011/4-legal-services-act-2011.md#DLM3143035), insert in its 
 
 <a id="DLM6609299"></a>
 
-#### [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (1981 No 118)
+#### Medicines Act 1981 (1981 No 118)
 
 Replace [section 49A(3)(e)](../1981/118-medicines-act-1981.md#DLM55484) with:
 
@@ -2068,7 +2069,7 @@ Replace [section 49A(3)(e)](../1981/118-medicines-act-1981.md#DLM55484) with:
 
 <a id="DLM6609300"></a>
 
-#### [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) (1992 No 46)
+#### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090), definition of **institution**, replace paragraph (b) with:
 
@@ -2080,7 +2081,7 @@ In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-
 
 <a id="DLM6609301"></a>
 
-#### [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) (1975 No 116)
+#### Misuse of Drugs Act 1975 (1975 No 116)
 
 Replace [section 20(3)(d)](../1975/116-misuse-of-drugs-act-1975.md#DLM436441) with:
 
@@ -2092,7 +2093,7 @@ Replace [section 24(2)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436475) wi
 
 <a id="DLM6609302"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 Replace [section 75A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) with:
 
@@ -2102,7 +2103,7 @@ Replace [section 75A](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <a id="DLM6609304"></a>
 
-#### [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) (1981 No 113)
+#### Summary Offences Act 1981 (1981 No 113)
 
 Repeal [section 49(2)](../1981/113-summary-offences-act-1981.md#DLM53753).
 
@@ -2112,55 +2113,55 @@ Repeal [section 49(2)](../1981/113-summary-offences-act-1981.md#DLM53753).
 
 <a id="DLM6609306"></a>
 
-#### [Alcoholism and Drug Addiction Act Commencement Order 1968](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/210-alcoholism-and-drug-addiction-act-commencement-order-1968.md) (SR 1968/210)
+#### Alcoholism and Drug Addiction Act Commencement Order 1968 (SR 1968/210)
 
 <a id="DLM6609307"></a>
 
-#### [Alcoholism and Drug Addiction (Forms) Regulations 1968](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/211-alcoholism-and-drug-addiction-forms-regulations-1968.md) (SR 1968/211)
+#### Alcoholism and Drug Addiction (Forms) Regulations 1968 (SR 1968/211)
 
 <a id="DLM6609308"></a>
 
-#### [Alcoholism and Drug Addiction Institution Order 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/33-alcoholism-and-drug-addiction-institution-order-1975.md) (SR 1975/33)
+#### Alcoholism and Drug Addiction Institution Order 1975 (SR 1975/33)
 
 <a id="DLM6609309"></a>
 
-#### [Alcoholism and Drug Addiction Institution (The Bridge, Auckland) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/19-alcoholism-and-drug-addiction-institution-the-bridge-auckland-order-2010.md) (SR 2010/19)
+#### Alcoholism and Drug Addiction Institution (The Bridge, Auckland) Order 2010 (SR 2010/19)
 
 <a id="DLM6609310"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1969/1-alcoholism-and-drug-addiction-institutions-order-1969.md) (SR 1969/1)
+#### Alcoholism and Drug Addiction Institutions Order 1969 (SR 1969/1)
 
 <a id="DLM6609311"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1972/107-alcoholism-and-drug-addiction-institutions-order-1972.md) (SR 1972/107)
+#### Alcoholism and Drug Addiction Institutions Order 1972 (SR 1972/107)
 
 <a id="DLM6609312"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/106-alcoholism-and-drug-addiction-institutions-order-1978.md) (SR 1978/106)
+#### Alcoholism and Drug Addiction Institutions Order 1978 (SR 1978/106)
 
 <a id="DLM6609313"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order (No 2) 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/242-alcoholism-and-drug-addiction-institutions-order-no-2-1982.md) (SR 1982/242)
+#### Alcoholism and Drug Addiction Institutions Order (No 2) 1982 (SR 1982/242)
 
 <a id="DLM6609314"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/122-alcoholism-and-drug-addiction-institutions-order-1986.md) (SR 1986/122)
+#### Alcoholism and Drug Addiction Institutions Order 1986 (SR 1986/122)
 
 <a id="DLM6609315"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/301-alcoholism-and-drug-addiction-institutions-order-1988.md) (SR 1988/301)
+#### Alcoholism and Drug Addiction Institutions Order 1988 (SR 1988/301)
 
 <a id="DLM6609316"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/345-alcoholism-and-drug-addiction-institutions-order-1992.md) (SR 1992/345)
+#### Alcoholism and Drug Addiction Institutions Order 1992 (SR 1992/345)
 
 <a id="DLM6609317"></a>
 
-#### [Alcoholism and Drug Addiction Institutions Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/291-alcoholism-and-drug-addiction-institutions-order-1996.md) (SR 1996/291)
+#### Alcoholism and Drug Addiction Institutions Order 1996 (SR 1996/291)
 
 <a id="DLM6609318"></a>
 
-#### [Alcoholism and Drug Addiction (Medical Fees) Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/303-alcoholism-and-drug-addiction-medical-fees-regulations-1992.md) (SR 1992/303)
+#### Alcoholism and Drug Addiction (Medical Fees) Regulations 1992 (SR 1992/303)
 
 <a id="DLM6609319"></a>
 
@@ -2168,7 +2169,7 @@ Repeal [section 49(2)](../1981/113-summary-offences-act-1981.md#DLM53753).
 
 <a id="DLM6609320"></a>
 
-#### [Health (Retention of Health Information) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225615) (SR 1996/343)
+#### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
 
 In [regulation 4](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225641), definition of **provider**, replace paragraph (g) with:
 
@@ -2176,7 +2177,7 @@ In [regulation 4](../../../secondary-legislation/pco-drafted/1996/343-health-ret
 
 <a id="DLM6609321"></a>
 
-#### [Social Security (Monetary Benefits) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md) (SR 2007/229)
+#### Social Security (Monetary Benefits) Regulations 2007 (SR 2007/229)
 
 In [regulation 5(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md), replace “institutions certified under the Alcoholism and Drug Addiction Act 1966” with “treatment centres under the Substance Addiction (Compulsory Assessment and Treatment) Act 2017”.
 
@@ -2195,5 +2196,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
