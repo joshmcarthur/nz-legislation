@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2017
+**Version as at:** 12 April 2019
 
 **Assent:** 18 September 2003
 
@@ -150,8 +150,6 @@ This Act is the Health Practitioners Competence Assurance Act 2003.
 
 **medical officer of health** has the same meaning as in [section 2(1)](../1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](#DLM204329) as a practitioner of the profession of medicine
-
 **mental or physical condition** means any mental or physical condition or impairment; and includes, without limitation, a condition or impairment caused by alcohol or drug abuse
 
 **Minister** means the Minister of Health
@@ -189,6 +187,24 @@ This Act is the Health Practitioners Competence Assurance Act 2003.
 (2) A reference in this Act to an authority responsible for a profession is a reference to the authority that is appointed in respect of the profession concerned.
 
 (3) In [Parts 4](#DLM203865) and [5](#DLM204318), **health practitioner** includes a former health practitioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **medical practitioner**: repealed, on 12 April 2019, by [section 4](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57880) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS191095"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS193584) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 12 April 2019, by [section 5](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11964) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203378"></a>
 
@@ -336,6 +352,17 @@ This Act binds the Crown.
 
 (4) An authority must monitor every New Zealand educational institution that it accredits for the purpose of subsection (2)(a), and may monitor any overseas educational institution that it accredits for that purpose.
 
+(5) An authority may, at any time, give notice to an educational institution accredited under subsection (2)(a) that the institution’s accreditation is revoked.
+
+(6) The revocation of an educational institution’s accreditation does not affect the registration of a health practitioner who qualified to practise within a scope of practice on the basis of having a degree or diploma from that institution.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(5): inserted, on 12 April 2019, by [section 6](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57882) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 12(6): inserted, on 12 April 2019, by [section 6](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57882) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM203388"></a>
 
 #### 13 Principles guiding the prescribing of qualifications
@@ -351,6 +378,8 @@ In prescribing qualifications under [section 12](#DLM203387), each authority mus
 #### 14 Provisions relating to notices under sections 11 and 12
 
 (1) An authority may at any time, by notice in the *Gazette*, amend, revoke, or replace a notice under [section 11](#DLM203386) or [section 12](#DLM203387).
+
+(1A) The amendment, revocation, or replacement of a notice published under [section 12](#DLM203387) does not affect the registration of a health practitioner who qualified to practise within a scope of practice on the basis of having had a prescribed qualification for that scope of practice under the notice before the notice was amended, revoked, or replaced.
 
 (2) Before an authority publishes a notice under [section 11](#DLM203386) or [section 12](#DLM203387) or under this section, the authority must have consulted about its proposal for the contents of the notice—
 
@@ -372,6 +401,7 @@ In prescribing qualifications under [section 12](#DLM203387), each authority mus
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1A): inserted, on 12 April 2019, by [section 7](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS69315) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 - Section 14(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -440,12 +470,32 @@ No applicant for registration may be registered as a health practitioner of a he
 
 (4) If any fine imposed on a health practitioner under [section 101](#DLM204312), or any costs payable under an order made under that section, or any costs or expenses payable under an order made under [section 92(4)](#DLM204301), remains unpaid, the Registrar may decline to do any act, or to permit any act to be done, in relation to the registration of that health practitioner until the fine or costs or expenses are paid.
 
-(5) If, in accordance with subsection (4), the Registrar declines to do any act, or to permit any act to be done, in relation to the registration of a health practitioner, that health practitioner may, by application in writing made to the authority, request the authority to review the Registrar's decision, and, on any such application,—
+(4A) If any fine, costs, or expenses imposed on a former health practitioner by or under a former registration Act remain unpaid, the Registrar may decline to do any act, or to permit any act to be done, in relation to the registration of that health practitioner until the fine, costs, or expenses are paid.
+
+(5) If, in accordance with subsection (4) or (4A), the Registrar declines to do any act, or to permit any act to be done, in relation to the registration of a health practitioner, that health practitioner may, by application in writing made to the authority, request the authority to review the Registrar's decision, and, on any such application,—
 
 - (a) the authority must, as soon as practicable, review the Registrar's decision, and must either confirm or revoke that decision; and
 - (b) the Registrar's decision has effect, or ceases to have effect, accordingly.
 
-(6) Subsection (4) overrides subsection (3).
+(6) Subsections (4) and (4A) override subsection (3).
+
+(7) In subsection (4A),—
+
+**former health practitioner** means an applicant who, at any time, has been—
+
+- (a) registered under a former registration Act; or
+- (b) deemed to be registered under a former registration Act
+
+**former registration Act** has the meaning given to it by [section 178(1)](#DLM205017).
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4A): inserted, on 12 April 2019, by [section 8(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11969) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 17(5): amended, on 12 April 2019, by [section 8(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11969) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 17(6): replaced, on 12 April 2019, by [section 8(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11969) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 17(7): inserted, on 12 April 2019, by [section 8(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11969) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203394"></a>
 
@@ -644,7 +694,7 @@ If an authorisation of a scope of practice requires the inclusion in the scope o
 
 (4) As soon as practicable after the authority makes a decision under subsection (3), the Registrar must—
 
-- (a) issue the certificate to the applicant; and
+- (a) issue the certificate to the applicant electronically or in hard copy form; and
 - (b) notify the applicant in writing of the reasons for any conditions included in the health practitioner's scope of practice; and
 - (c) make any necessary amendments to the registration of the health practitioner's scope of practice.
 
@@ -658,6 +708,12 @@ If an authorisation of a scope of practice requires the inclusion in the scope o
 (7) If the authority declines an application for an annual practising certificate under subsection (5)(a), it may, nevertheless, authorise the issue of an interim practising certificate to the applicant under [section 31](#DLM203808), pending fulfilment of the conditions imposed.
 
 1995 No 95 s 54
+
+<details><summary>Amendment history</summary>
+
+- Section 29(4)(a): replaced, on 12 April 2019, by [section 9](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57885) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203807"></a>
 
@@ -675,7 +731,7 @@ If an authorisation of a scope of practice requires the inclusion in the scope o
 
 #### 31 Interim practising certificate
 
-(1) If, under [section 29(7)](#DLM203806), an authority authorises the issue of an interim practising certificate, the Registrar must, on payment by the applicant of the fee (if any) set by the authority, issue the interim practising certificate, which—
+(1) If, under [section 29(7)](#DLM203806), an authority authorises the issue of an interim practising certificate, the Registrar must, on payment by the applicant of the fee (if any) set by the authority, issue the interim practising certificate (electronically or in hard copy form), which—
 
 - (a) is in force for a period stated in the certificate that may not be longer than 12 months after the date of its issue or any extension; and
 - (b) is subject to any conditions that the authority specifies.
@@ -691,6 +747,12 @@ If an authorisation of a scope of practice requires the inclusion in the scope o
 
 1995 No 95 s 57
 
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 12 April 2019, by [section 10](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57886) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM203809"></a>
 
 #### 32 Scope of practice must be endorsed on practising certificates
@@ -703,21 +765,21 @@ The Registrar must endorse on every annual practising certificate or interim pra
 
 #### 33 Surrender of practising certificate
 
-(1) This subsection applies to a person who is a health practitioner or a former health practitioner and—
+(1) This section applies to a health practitioner who receives notice that his or her—
 
-- (a) whose name is removed from the register; or
-- (b) whose registration or practising certificate is suspended; or
-- (c) whose practising certificate is required for endorsement by the Registrar under [section 32](#DLM203809).
+- (a) name is removed from the register; or
+- (b) registration or practising certificate is suspended; or
+- (c) practising certificate is required to be endorsed by the Registrar under [section 32](#DLM203809).
 
-(2) A person to whom subsection (1) applies must, within 14 days after the date on which notice of the removal, suspension, or requirement for endorsement is given to him or her, deliver to the Registrar any current annual practising certificate or interim practising certificate that he or she holds.
+(2) If the practitioner’s practising certificate was issued electronically, the practitioner must, within 14 days after receiving the notice, send to the Registrar an acknowledgement of receipt of the notice.
 
-(3) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being required to comply with subsection (2), fails to comply with that subsection.
+(3) If the practitioner’s practising certificate was issued in hard copy form, the practitioner must, within 14 days after receiving the notice, send to the Registrar his or her practising certificate.
 
-1995 No 95 s 59
+(4) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who, being required to comply with subsection (2) or (3), fails to comply with that subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 33(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 33: replaced, on 12 April 2019, by [section 11](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57887) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 
 </details>
 
@@ -767,6 +829,8 @@ The Registrar must endorse on every annual practising certificate or interim pra
 
 (3) Subsection (1) does not apply if the authority has reason to believe that a notice given under [section 34](#DLM203812) by a health practitioner is frivolous or vexatious.
 
+(3A) An authority that receives a notice under [section 34(1) or (2)](#DLM203812) must inform the person from whom the notice was received as to whether it has decided to conduct a review of the competence of the health practitioner who is the subject of the notice.
+
 (4) The responsible authority may at any time review the competence of a practitioner who holds a current practising certificate, whether or not—
 
 - (a) there is reason to believe that the practitioner's competence may be deficient; or
@@ -775,6 +839,12 @@ The Registrar must endorse on every annual practising certificate or interim pra
 (5) In conducting a review under this section, the authority must consider whether, in the authority's opinion, the health practitioner's practice of the profession meets the required standard of competence.
 
 1995 No 95 s 60
+
+<details><summary>Amendment history</summary>
+
+- Section 36(3A): inserted, on 12 April 2019, by [section 12](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11970) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203817"></a>
 
@@ -803,17 +873,18 @@ The Registrar must endorse on every annual practising certificate or interim pra
 
 (2) If the authority is unable to conduct or complete a review of a health practitioner under [section 36](#DLM203816) because of the health practitioner's failure to respond adequately to a notice under [section 37](#DLM203817), the authority has, for the purposes of subsection (1), reason to believe that the health practitioner fails to meet the required standard of competence.
 
-(3) The Registrar of the authority must ensure that, after the making of an order under subsection (1),—
+(3) If an order is made under this section following receipt of a notice given under [section 34(1) or (2)](#DLM203812), the Registrar of the authority must, as soon as practicable after the making of the order, inform the person from whom the notice was received that an order under subsection (1)(a), (b), (c), or (d), as the case may be, has been made.
 
-- (a) a copy of the order is given within 5 working days after the making of the order to—
-  - (i) the health practitioner concerned; and
-  - (ii) any employer of the practitioner; and
-  - (iii) any person who works in partnership or association with the practitioner; and
-- (b) all administrative steps are taken to give effect to the order.
-
-(4) An order made under subsection (1) takes effect on a date stated in the order, which, if the order is sent to the health practitioner by post, may not be earlier than 4 days after it is posted.
+(4) *\[Repealed\]*
 
 1995 No 95 s 61
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3): replaced, on 12 April 2019, by [section 13](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11971) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 38(4): repealed, on 12 April 2019, by [section 13](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11971) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203819"></a>
 
@@ -836,12 +907,18 @@ The Registrar must endorse on every annual practising certificate or interim pra
 - (a) informed the health practitioner concerned why it is considering making the order; and
 - (b) given the health practitioner a reasonable opportunity to make written submissions and be heard on the question, either personally or by his or her representative.
 
-(4) An order made under subsection (2) takes effect from the day on which the health practitioner receives a copy of the order or from any later date stated in the order.
+(4) If an order is made under this section following a review conducted on receipt of a notice given under [section 34(1) or (2)](#DLM203812), the Registrar of the responsible authority must, as soon as practicable after the making of the order, inform the person from whom the notice was received that an order under subsection (2)(a), (b)(i) or (ii), as the case may be, has been made.
 
 (5) An order under subsection (2) ceases to have effect on the later of—
 
 - (a) the completion of the review; or
 - (b) the attainment of a pass in any examination or assessment specified in the order under [section 38(1)(c)](#DLM203818).
+
+<details><summary>Amendment history</summary>
+
+- Section 39(4): replaced, on 12 April 2019, by [section 14](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11972) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203820"></a>
 
@@ -1006,7 +1083,7 @@ On receiving a notice given under [section 45](#DLM203826), the Registrar must t
 
 #### 48 Interim suspension of practising certificate or inclusion of conditions in scope of practice in cases of suspected inability to perform required functions due to mental or physical condition
 
-(1) This section applies to a health practitioner if the authority considers that the health practitioner may be unable to perform the functions required for the practice of his or her profession because of some mental or physical condition.
+(1) This section applies to a health practitioner if the authority considers (whether or not as a result of a notice given under [section 45](#DLM203826) or of a recommendation made under [section 79](#DLM203885)) that the health practitioner may be unable to perform the functions required for the practice of his or her profession because of some mental or physical condition.
 
 (2) If subsection (1) applies to a health practitioner, the responsible authority may order that for a period of not more than 20 working days from the date that a copy of the order is given to the health practitioner under subsection (6)—
 
@@ -1015,45 +1092,65 @@ On receiving a notice given under [section 45](#DLM203826), the Registrar must t
   - (i) by changing any health services that the practitioner is permitted to perform; or
   - (ii) by including any condition or conditions that the authority considers appropriate.
 
-(3) The authority may order that the period of an order made under subsection (1) be extended by a further period of not more than 20 working days if that extension is necessary for any examination or testing required under [section 49](#DLM203830).
+(3) The authority may order that the period of an order made under subsection (2) be extended by a further period of not more than 20 working days if that extension is necessary for any examination or testing required under [section 49](#DLM203830).
 
 (4) The authority is not obliged to give the health practitioner notice that the authority intends to make an order under this section.
 
-(5) Every order made under this section must—
+(5) If an order is made under this section following receipt of a notice given under [section 45](#DLM203826), the Registrar of the authority must, as soon as practicable after the making of the order, inform the person from whom the notice was received that an order under subsection (2)(a), (b)(i) or (ii), as the case may be, has been made.
 
-- (a) be in writing; and
-- (b) contain a statement of the reasons on which it is based; and
-- (c) be signed by the Registrar.
-
-(6) The Registrar must ensure that a copy of an order made under this section is promptly given to the health practitioner concerned.
+(6) *\[Repealed\]*
 
 1995 No 95 s 79
 
+<details><summary>Amendment history</summary>
+
+- Section 48(1): amended, on 12 April 2019, by [section 15(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11973) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 48(3): amended, on 12 April 2019, by [section 15(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11973) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 48(5): replaced, on 12 April 2019, by [section 15(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11973) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 48(6): repealed, on 12 April 2019, by [section 15(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11973) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM203830"></a>
 
-#### 49 Power to order medical examination
+#### 49 Power to order examination or testing
 
-(1) If the responsible authority considers (whether or not as a result of a notice given under [section 45](#DLM203826) or of a recommendation made under [section 79](#DLM203885)) that a health practitioner may be unable to perform the functions required for the practice of his or her profession because of some mental or physical condition, the authority may, by notice given to the health practitioner, require him or her to submit himself or herself for examination or testing by a medical practitioner at the expense of the authority.
+(1) If the responsible authority considers (whether or not as a result of a notice given under [section 45](#DLM203826) or of a recommendation made under [section 79](#DLM203885)) that a health practitioner may be unable to perform the functions required for the practice of his or her profession because of some mental or physical condition, the authority may, by notice given to the health practitioner, require him or her to submit himself or herself for examination or testing by an assessor at the expense of the authority.
 
 (2) Every notice given under this section must—
 
 - (a) specify—
   - (i) the mental or physical condition that may make the health practitioner unable to perform the functions required for the practice of his or her profession; and
-  - (ii) the name and address of the medical practitioner who is to conduct the examination or test; and
+  - (ii) the name and address of the assessor who is to conduct the examination or test; and
   - (iii) a date by which the examination or test is to be conducted, being a date that is not less than 5 working days after the date on which the notice is given to the health practitioner, to submit himself or herself for examination or testing; and
 - (b) be signed by the Registrar.
 
-(3) Before giving a notice under this section, the authority must endeavour to consult with the health practitioner about the medical practitioner who is to conduct the examination or test.
+(3) Before giving a notice under this section, the authority must endeavour to consult with the health practitioner about the assessor who is to conduct the examination or test.
 
-(4) A health practitioner who is required by a notice given under this section to submit himself or herself for examination or testing by a medical practitioner may have another person chosen by him or her attend the examination or testing as an observer.
+(4) A health practitioner who is required by a notice given under this section to submit himself or herself for examination or testing by an assessor may have another person chosen by him or her attend the examination or testing as an observer.
 
-(5) A medical practitioner who conducts an examination or test under this section may consult any other health practitioner who the medical practitioner considers is able to assist in the completion of the examination or test.
+(5) An assessor who conducts an examination or a test under this section may consult any other practitioner who the assessor considers is able to assist in the completion of the examination or test.
 
-(6) When a medical practitioner has examined or tested a health practitioner under this section, he or she must, as soon as reasonably practicable after the examination or test, make a written report to the Registrar of the responsible authority on whether or not the practitioner has the mental or physical condition stated under subsection (2) and, if that is the case, the extent, if any, to which that condition affects the practitioner's ability to perform the functions required for the practice of his or her profession.
+(6) When an assessor has examined or tested a health practitioner under this section, he or she must, as soon as reasonably practicable after the examination or test, make a written report to the Registrar of the responsible authority on whether or not the practitioner has the mental or physical condition stated under subsection (2) and, if that is the case, the extent, if any, to which that condition affects the practitioner's ability to perform the functions required for the practice of his or her profession.
 
 (7) The Registrar must, promptly after receiving a report under subsection (6), send a copy to the health practitioner to whom the report relates.
 
+(8) In this section and [section 50](#DLM203831), **assessor** means a medical practitioner or any other health practitioner.
+
 1995 No 95 s 80
+
+<details><summary>Amendment history</summary>
+
+- Section 49 heading: replaced, on 12 April 2019, by [section 16(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 49(1): amended, on 12 April 2019, by [section 16(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 49(2)(a)(ii): amended, on 12 April 2019, by [section 16(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 49(3): amended, on 12 April 2019, by [section 16(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 49(4): amended, on 12 April 2019, by [section 16(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 49(5): replaced, on 12 April 2019, by [section 16(4)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 49(6): amended, on 12 April 2019, by [section 16(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 49(8): inserted, on 12 April 2019, by [section 16(5)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11975) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203831"></a>
 
@@ -1062,8 +1159,8 @@ On receiving a notice given under [section 45](#DLM203826), the Registrar must t
 (1) Subsection (2) applies if a health practitioner has been given a notice under [section 49](#DLM203830); and
 
 - (a) either—
-  - (i) the health practitioner has not, by the time specified in the notice, submitted himself or herself for examination or testing by the medical practitioner named in the notice; or
-  - (ii) the Registrar of the responsible authority has received a written report in respect of the health practitioner from the medical practitioner named in the notice; and
+  - (i) the health practitioner has not, by the time specified in the notice, submitted himself or herself for examination or testing by the assessor named in the notice; or
+  - (ii) the Registrar of the responsible authority has received a written report in respect of the health practitioner from the assessor named in the notice; and
 - (b) the authority has given the health practitioner a reasonable opportunity to make written submissions and be heard on the matter, either personally or by his or her representative.
 
 (2) The authority must consider the report (if any) and all the relevant circumstances of the case.
@@ -1075,30 +1172,33 @@ On receiving a notice given under [section 45](#DLM203826), the Registrar must t
 
 (4) The authority may order that conditions be included in the practitioner's scope of practice if the authority has considered the case of the practitioner and the authority is satisfied that the practitioner is able to perform the functions required for the practice of his or her profession, but only if those conditions are observed.
 
-(5) Every order made under subsection (3) or subsection (4) must—
+(5) If an order is made under subsection (3) or (4) following receipt of a notice given under [section 45](#DLM203826), the Registrar of the authority must, as soon as practicable after the making of the order, inform the person from whom the notice was received that an order under subsection (3) or (4), as the case may be, has been made.
 
-- (a) be in writing; and
-- (b) contain a statement of the reasons on which it is based; and
-- (c) be signed by the chairperson of the authority or by a person authorised by the chairperson.
+(6) *\[Repealed\]*
 
-(6) The Registrar of the authority must ensure that, after an order under subsection (3) or subsection (4) is made,—
-
-- (a) a copy of the order is given to the health practitioner concerned within 5 working days after the making of the order; and
-- (b) all administrative steps are taken to give effect to the order.
-
-(7) An order made under subsection (3) or subsection (4) takes effect from the day on which a copy of the order is given under subsection (6) to the health practitioner concerned, or a later date specified in the order.
+(7) *\[Repealed\]*
 
 1995 No 95 s 81
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1)(a)(i): amended, on 12 April 2019, by [section 17(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11976) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 50(1)(a)(ii): amended, on 12 April 2019, by [section 17(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11976) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 50(5): replaced, on 12 April 2019, by [section 17(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11976) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 50(6): repealed, on 12 April 2019, by [section 17(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11976) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 50(7): repealed, on 12 April 2019, by [section 17(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11976) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203832"></a>
 
 #### 51 Revocation of suspension or conditions
 
-(1) An authority may at any time make an order revoking any suspension that it has imposed under [section 39](#DLM203819) or [section 50](#DLM203831) if it is satisfied that the health practitioner concerned is again able to practise the health practitioner's profession satisfactorily.
+(1) An authority may at any time make an order revoking any suspension that it has imposed under [section 39](#DLM203819), [48](#DLM203829), [50](#DLM203831), or [67A](#LMS191543) if it is satisfied that the health practitioner concerned is again able to practise the health practitioner's profession satisfactorily.
 
-(2) The authority may at any time make an order revoking any conditions or changes imposed under [section 39](#DLM203819) or [section 50](#DLM203831) if it is satisfied that those conditions or changes are no longer necessary.
+(2) The authority may at any time make an order revoking any conditions or changes imposed under [section 39](#DLM203819), [48](#DLM203829), [50](#DLM203831), [67A](#LMS191543), or [69A](#LMS191936) if it is satisfied that those conditions or changes are no longer necessary.
 
-(3) The authority may make an order varying a condition imposed under [section 39](#DLM203819) or [section 50](#DLM203831) if it is satisfied that the variation should have been part of the original order or is required by a change in circumstances.
+(3) The authority may make an order varying a condition imposed under [section 39](#DLM203819), [48](#DLM203829), [50](#DLM203831), [67A](#LMS191543), or [69A](#LMS191936) if it is satisfied that the variation should have been part of the original order or is required by a change in circumstances.
 
 (4) The authority may not make an order under subsection (3) otherwise than in accordance with an application from the health practitioner concerned unless it has first—
 
@@ -1107,14 +1207,25 @@ On receiving a notice given under [section 45](#DLM203826), the Registrar must t
 
 (5) An order under this section may be made on the application of the health practitioner or on the authority's own initiative.
 
-(6) The Registrar of the responsible authority must ensure that, after an order under this section is made,—
+(6) If an order is made under this section, the Registrar of the responsible authority must, as soon as practicable after the making of the order,—
 
-- (a) a copy of the order is given to the health practitioner concerned within 5 working days after the making of the order; and
-- (b) all administrative steps are taken to give effect to the order.
+- (a) ensure that a copy of the order is given to any person who,—
+  - (i) under [section 39(4)](#DLM203819), has received a copy of an order made under [section 39](#DLM203819) to which the revocation relates; or
+  - (ii) under [section 48(5)](#DLM203829) or [50(5)](#DLM203831), has received a copy of an order made under section 48 or 50 to which the revocation relates; and
+- (b) take all administrative steps necessary to give effect to the order.
 
 (7) An order under this section takes effect immediately.
 
 1995 No 95 s 82
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 12 April 2019, by [section 18(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11977) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 51(2): amended, on 12 April 2019, by [section 18(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11977) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 51(3): amended, on 12 April 2019, by [section 18(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11977) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 51(6): replaced, on 12 April 2019, by [section 18(4)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11977) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 ### Quality assurance activities
 
@@ -1209,6 +1320,18 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 (4A) Subsection (4) does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
 
 (5) The Director-General of Health may from time to time, by notice in the *Gazette*, state requirements relating to the form, content, and quality standards of an application under subsection (1); and such requirements may, without limitation, require statements in the application to be verified by statutory declaration.
+
+2024-11-22
+
+[Health Practitioners (Protected Quality Assurance Activity—New Zealand Orthopaedic Association Practice Visit Programme) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/279-health-practitioners-protected-quality-assurance-activitynew-zealand.md) [Health Practitioners (Protected Quality Assurance Activity—Capital and Coast DHB) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/280-health-practitioners-protected-quality-assurance-activitycapital-and-coast-dhb.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2024-08-09
+
+[Health Practitioners (Protected Quality Assurance Activity—Australian and New Zealand Tripartite Anaesthetic Data Committee: Incident Recording and Reporting Project) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/182-health-practitioners-protected-quality-assurance-activityaustralian-and-new.md) [Health Practitioners (Protected Quality Assurance Activity—New Zealand Orthopaedic Association—ACL Registry Trust) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/183-health-practitioners-protected-quality-assurance-activitynew-zealand.md) [Health Practitioners (Protected Quality Assurance Activity—Auckland District Health Board) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/184-health-practitioners-protected-quality-assurance-activityauckland-district.md) [Health Practitioners (Protected Quality Assurance Activity—New Zealand Association of General Surgeons Practice Visit Programme) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/185-health-practitioners-protected-quality-assurance-activitynew-zealand.md) [Health Practitioners (Protected Quality Assurance Activity—Australian and New Zealand College of Anaesthetists Trainee Portfolio System—Cases and Procedures) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/186-health-practitioners-protected-quality-assurance-activityaustralian-and-new.md) [Health Practitioners (Protected Quality Assurance Activity—ANZCA Continuing Professional Development Program) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/187-health-practitioners-protected-quality-assurance-activityanzca-continuing.md) [Health Practitioners (Protected Quality Assurance Activity—Royal Australian and New Zealand College of Psychiatrists Peer Review Groups) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/188-health-practitioners-protected-quality-assurance-activityroyal-australian-and.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2022-09-22
 
@@ -1336,7 +1459,37 @@ Every notice issued under subsection (3), unless sooner revoked, remains in forc
 
 2020-02-19
 
-[Health Practitioners (Quality Assurance Activity—Pinnacle Incorporated Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/27-health-practitioners-quality-assurance-activitypinnacle-incorporated-notice-2015.md)
+[Health Practitioners (Quality Assurance Activity—Pinnacle Incorporated) Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/27-health-practitioners-quality-assurance-activitypinnacle-incorporated-notice-2015.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2024-10-04
+
+[Health Practitioners (Protected Quality Assurance Activity—New Zealand Orthopaedic Association Joint Registry) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/245-health-practitioners-protected-quality-assurance-activitynew-zealand.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2024-10-04
+
+[Health Practitioners (Protected Quality Assurance Activity—BreastSurgANZ Quality Audit) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/246-health-practitioners-protected-quality-assurance-activitybreastsurganz-quality.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2024-12-06
+
+[Health Practitioners (Protected Quality Assurance Activity—Royal Australasian College of Physicians Professional Qualities Reflection) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/298-health-practitioners-protected-quality-assurance-activityroyal-australasian.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2024-12-06
+
+[Health Practitioners (Protected Quality Assurance Activity—Royal Australasian College of Physicians MyCPD) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/299-health-practitioners-protected-quality-assurance-activityroyal-australasian.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+2024-12-06
+
+[Health Practitioners (Protected Quality Assurance Activity—Tū Ora Compass Health) Notice 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/300-health-practitioners-protected-quality-assurance-activitytu-ora-compass-health.md)
 
 Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
@@ -1400,7 +1553,7 @@ A quality assurance activity ceases to be a protected quality assurance activity
 
 #### 58 Reporting requirements
 
-(1) Within 2 months after the expiry of each period of 6 months (the **reporting period**) that follows the date of a notice under [section 54](#DLM203852) declaring a quality assurance activity to be protected, the person for the time being appointed to be responsible for the activity must give each provider of health services (the **provider**) who has, or whose employees or agents have, been assessed in the reporting period through the activity a report relating to the reporting period that sets out information on the following matters:
+(1) Within 2 months after the expiry of each period of 1 year (the **reporting period**) that follows the date of a notice under [section 54](#DLM203852) declaring a quality assurance activity to be protected, the person for the time being appointed to be responsible for the activity must give each provider of health services (the **provider**) who has, or whose employees or agents have, been assessed in the reporting period through the activity a report relating to the reporting period that sets out information on the following matters:
 
 - (a) any problems or issues concerning the operations of the provider that have been identified in the course of the activity:
 - (b) any action that has been taken, as a result of the activity, to resolve or address the problems or issues stated under paragraph (a):
@@ -1415,6 +1568,12 @@ A quality assurance activity ceases to be a protected quality assurance activity
 (4) Subsection (2) is subject to subsection (3).
 
 (5) As soon as practicable after the person for the time being appointed to be responsible for a protected quality assurance activity gives a provider or the Minister a report under this section, the person must give the sponsor of the activity a copy of the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 12 April 2019, by [section 19](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11978) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203860"></a>
 
@@ -1543,6 +1702,14 @@ A notice issued under [section 54](#DLM203852), and an amendment or revocation o
 
 (2) Without limiting the generality of subsection (1), the authority may decide to refer the complaint to a professional conduct committee.
 
+(3) If the authority decides to refer a complaint to a professional conduct committee, it must do so as soon as is reasonably practicable after it makes that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3): inserted, on 12 April 2019, by [section 20](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57889) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM203870"></a>
 
 #### 66 Health and Disability Commissioner must notify authority of pending complaint
@@ -1581,21 +1748,69 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 </details>
 
+<a id="LMS191543"></a>
+
+#### 67A Action to be taken by authority on receipt of notice of conviction
+
+(1) This section applies if a responsible authority receives a notice of conviction—
+
+- (a) given under [section 67(a)](#DLM203871); or
+- (b) given under [section 67(b)](#DLM203871) and the conviction to which the notice relates—
+  - (i) is for an offence punishable by imprisonment or a fine of or exceeding $1,000; or
+  - (ii) is otherwise an offence that the authority considers raises concerns about the appropriateness of the conduct or about the safety of the practice of the health practitioner.
+
+(2) If this section applies, the responsible authority must, as soon as is reasonably practicable,—
+
+- (a) refer the notice of conviction to a professional conduct committee; or
+- (b) order the health practitioner to—
+  - (i) undergo any specified medical examination and treatment; or
+  - (ii) undergo any specified psychological or psychiatric examination, counselling, or therapy; or
+  - (iii) attend any specified course of treatment or therapy for alcohol or drug abuse.
+
+(3) The responsible authority may not make an order under subsection (2)(b) unless the health practitioner consents—
+
+- (a) to the examination, treatment, counselling, or therapy concerned; and
+- (b) to the provision to the responsible authority of a report on the outcome of the examination, treatment, counselling, or therapy.
+
+(4) An order made under subsection (2)(b) must specify—
+
+- (a) the date by which the examination, treatment, counselling, or therapy is to be conducted, being a date that is not earlier than the date on which the order is, under [section 156](#DLM204388), to be treated as having been received by the health practitioner concerned; and
+- (b) the date by which the person who has examined, treated, counselled, or provided therapy to the health practitioner must report to the responsible authority the outcome of that examination, treatment, counselling, or therapy.
+
+(5) After receiving a report referred to in subsection (4)(b), the responsible authority must promptly—
+
+- (a) arrange for a copy of the report to be sent to the health practitioner to whom the report relates; and
+- (b) consider the report.
+
+(6) After considering a report, the responsible authority may—
+
+- (a) take no further action in respect of the notice of conviction; or
+- (b) order that conditions be included in the health practitioner’s scope of practice if the authority is satisfied that the practitioner is able to perform the functions required for the practice of his or her profession, but only if those conditions are observed; or
+- (c) refer the notice of conviction to a professional conduct committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 12 April 2019, by [section 21](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57890) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM203873"></a>
 
-#### 68 Referral of complaints and notices of conviction to professional conduct committee
+#### 68 Referral of information to professional conduct committee
 
-(1) If the responsible authority decides, under [section 65(2)](#DLM203869), to refer a complaint to a professional conduct committee, it must do so as soon as practicable after it makes that decision.
+(1) If the responsible authority considers that information in its possession raises 1 or more questions about the appropriateness of the conduct or the safety of the practice of a health practitioner, it may refer the information and any or all of those questions to a professional conduct committee.
 
-(2) When a notice of conviction is given under [section 67](#DLM203871) to the authority, the authority must, as soon as reasonably practicable after receiving the notice, refer the notice to a professional conduct committee.
+(2) If at any time while a matter concerning a health practitioner is under consideration by a professional conduct committee the responsible authority thinks that a further matter concerning that practitioner should form part of the committee’s consideration, the authority may refer the further matter to the committee.
 
-(3) If the responsible authority considers that information in its possession raises 1 or more questions about the appropriateness of the conduct or the safety of the practice of a health practitioner, it may refer any or all of those questions to a professional conduct committee.
+<details><summary>Amendment history</summary>
 
-(4) If at any time, while a matter concerning a health practitioner is under consideration by a professional conduct committee, the responsible authority thinks that a further matter concerning that practitioner should form part of the committee's consideration, the authority may refer the further matter to the committee.
+- Section 68: replaced, on 12 April 2019, by [section 22](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57893) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203874"></a>
 
-#### 69 Interim suspension of practising certificate pending prosecution or investigation
+#### 69 Inclusion of conditions in health practitioner’s scope of practice or interim suspension of practising certificate pending prosecution or investigation if appropriateness of practitioner’s conduct in doubt
 
 (1) This section applies if a practitioner is alleged to have engaged in conduct that—
 
@@ -1614,14 +1829,57 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 - (a) informed the health practitioner concerned why it may make an order under that subsection in respect of the health practitioner; and
 - (b) given the health practitioner a reasonable opportunity to make written submissions and be heard on the question, either personally or by his or her representative.
 
-(4) The authority must revoke an order under subsection (2) as soon as practicable after—
+(4) The authority must order the revocation of an order under subsection (2) as soon as practicable after—
 
 - (a) the authority is satisfied that the appropriateness of the practitioner's conduct in his or her professional capacity is no longer in doubt; or
 - (b) the criminal proceeding on which the practitioner's suspension is based is disposed of otherwise than by his or her conviction; or
 - (c) if the criminal proceeding on which the practitioner's suspension is based results in his or her conviction, the authority is satisfied that no disciplinary action is to be taken or continued in respect of that conviction under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) or under this Act; or
 - (d) if the investigation on which the practitioner's suspension is based has been completed, the authority is satisfied that the practitioner will not be charged as a result of the investigation.
 
-(5) An order under subsection (2) or subsection (4) takes effect immediately, and the authority must ensure that the practitioner is notified as soon as practicable.
+(5) An order made under subsection (4) takes effect immediately.
+
+<details><summary>Amendment history</summary>
+
+- Section 69 heading: replaced, on 12 April 2019, by [section 23(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS76763) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 69(4): amended, on 12 April 2019, by [section 23(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS76763) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 69(5): replaced, on 12 April 2019, by [section 23(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS76763) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS191936"></a>
+
+#### 69A Interim suspension of practising certificate pending prosecution or investigation if risk of harm to public
+
+(1) This section applies if a practitioner is alleged to have engaged in conduct that—
+
+- (a) is relevant to—
+  - (i) a criminal proceeding that is pending against the practitioner; or
+  - (ii) an investigation about the practitioner that is pending under this Act or the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583); and
+- (b) in the opinion of the responsible authority held on reasonable grounds, poses a risk of serious harm to the public.
+
+(2) If this section applies, the responsible authority may order that the health practitioner’s practising certificate be suspended.
+
+(3) The responsible authority is not obliged to give the health practitioner notice that the authority intends to make an order under this section.
+
+(4) The responsible authority must ensure that the health practitioner concerned is given the opportunity to—
+
+- (a) make written submissions on the matter; and
+- (b) be heard on the matter, either personally or by his or her representative, within 20 working days of the making of the order.
+
+(5) The responsible authority must revoke an order made under subsection (2) as soon as practicable after—
+
+- (a) the authority is satisfied that the conduct of the health practitioner does not pose a risk of serious harm to the public; or
+- (b) the criminal proceeding on which the practitioner’s suspension is based is disposed of otherwise than by his or her conviction; or
+- (c) if the criminal proceeding on which the practitioner’s suspension is based results in the health practitioner being convicted, the authority is satisfied that no disciplinary action in respect of that conviction is to be taken or continued under this Act or the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583); or
+- (d) if the investigation on which the practitioner’s suspension is based has been completed, the authority is satisfied that the practitioner will not be charged as a result of the investigation.
+
+(6) When revoking an order under subsection (5), the responsible authority may order that 1 or more conditions be included in the health practitioner’s scope of practice.
+
+<details><summary>Amendment history</summary>
+
+- Section 69A: inserted, on 12 April 2019, by [section 24](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS78335) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM203875"></a>
 
@@ -2012,14 +2270,41 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 
 1995 No 95 s 103
 
+<a id="LMS191938"></a>
+
+#### 92A Chairperson may prohibit publication of names pending hearing of charge
+
+(1) At any time after a notice has been given to a health practitioner under [section 92(1)](#DLM204301), the parties to the proceedings may jointly apply to the chairperson of the Tribunal for an order prohibiting the publication of the name, or any particulars of the affairs, of—
+
+- (a) the health practitioner; or
+- (b) any other person; or
+- (c) the health practitioner and any other person.
+
+(2) If, after having regard to the interests of any person (including, without limitation, the privacy of any complainant) and to the public interest, the chairperson of the Tribunal is satisfied that it is desirable to do so, the chairperson may make the order sought.
+
+(3) An order continues in force until whichever of the following occurs first:
+
+- (a) the expiry of any period specified in the order:
+- (b) the order is revoked by the chairperson of the Tribunal:
+- (c) the charge against the health practitioner is heard by the Tribunal.
+
+(4) A person who contravenes an order without reasonable excuse commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 12 April 2019, by [section 25](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11982) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM204302"></a>
 
 #### 93 Interim suspension of registration or imposition of restrictions on practice
 
-(1) At any time after a notice has been given to a health practitioner under [section 92(1)](#DLM204301), the Tribunal may, if it is satisfied that it is necessary or desirable to do so, having regard to the need to protect the health or safety of members of the public, order that, until the charge to which that notice related has been disposed of,—
+(1) Subsections (1A) and (1B) apply at any time after a notice has been given to a health practitioner under [section 92(1)](#DLM204301).
 
-- (a) the registration of that health practitioner be suspended; or
-- (b) the health practitioner may practise as a health practitioner only in accordance with conditions stated in the order.
+(1A) If, in the opinion of the Tribunal held on reasonable grounds, the conduct in which the health practitioner is alleged to have engaged poses a risk of serious harm to the public, the Tribunal may order that, until the charge to which the notice relates has been disposed of, the registration of the practitioner be suspended.
+
+(1B) If the Tribunal is satisfied that it is necessary or desirable to do so, having regard to the need to protect the health or safety of members of the public, the Tribunal may order that, until the charge to which the notice relates has been disposed of, the health practitioner may practise as a health practitioner only in accordance with conditions stated in the order.
 
 (2) The Tribunal may make an order under this section on the recommendation of the Director of Proceedings or a professional conduct committee, or on its own initiative.
 
@@ -2032,15 +2317,32 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (c) state clearly the health practitioner's right to apply to the Tribunal to have it revoked; and
 - (d) be signed by the chairperson or a deputy chairperson of the Tribunal.
 
-(5) The appropriate executive officer of the Tribunal must also ensure that the health practitioner, any employer of the health practitioner, and the responsible authority are promptly given a copy of the order.
+(5) The appropriate executive officer of the Tribunal must ensure that a copy of the order is promptly given to—
 
-(6) The order takes effect from the day on which the copy is given to the health practitioner.
+- (a) the health practitioner concerned; and
+- (b) the responsible authority; and
+- (c) any employer of the practitioner.
+
+(6) If so directed, the responsible authority must ensure that a copy of the order is promptly given to any other persons specified by the Tribunal.
+
+(7) On receiving a copy of an order under subsection (5)(b), the Registrar of the responsible authority must take all administrative steps necessary to give effect to the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(1): replaced, on 12 April 2019, by [section 26(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11983) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 93(1A): inserted, on 12 April 2019, by [section 26(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11983) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 93(1B): inserted, on 12 April 2019, by [section 26(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11983) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 93(5): replaced, on 12 April 2019, by [section 26(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11983) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 93(6): replaced, on 12 April 2019, by [section 26(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11983) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 93(7): inserted, on 12 April 2019, by [section 26(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11983) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204303"></a>
 
 #### 94 Health practitioner may apply for revocation of order
 
-(1) A health practitioner may at any time apply to the Tribunal for the variation or revocation of an order under [section 93(1)](#DLM204302).
+(1) A health practitioner may at any time apply to the Tribunal for the variation or revocation of an order under [section 93(1A) or (1B)](#DLM204302).
 
 (2) The application must be in writing and delivered to the appropriate executive officer of the Tribunal.
 
@@ -2049,15 +2351,23 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (a) must hear the application within 10 working days after it is received by the appropriate executive officer of the Tribunal; and
 - (b) may, as it thinks fit,—
   - (i) grant or refuse the application; or
-  - (ii) in the case of conditions imposed under [section 93(1)(b)](#DLM204302), amend or replace the conditions.
+  - (ii) in the case of conditions imposed under [section 93(1B)](#DLM204302), amend or replace the conditions.
 
-(4) The Tribunal may also revoke or vary an order under [section 93(1)](#DLM204302) on its own initiative.
+(4) The Tribunal may also revoke or vary an order under [section 93(1A) or (1B)](#DLM204302) on its own initiative.
 
 (5) The appropriate executive officer of the Tribunal must ensure that the health practitioner, any employer of the health practitioner, and the responsible authority are promptly given notice of the Tribunal's decision.
 
 (6) The Tribunal's decision takes effect immediately.
 
 1995 No 95 s 105
+
+<details><summary>Amendment history</summary>
+
+- Section 94(1): amended, on 12 April 2019, by [section 27(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11984) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 94(3)(b)(ii): amended, on 12 April 2019, by [section 27(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11984) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 94(4): amended, on 12 April 2019, by [section 27(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11984) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204304"></a>
 
@@ -2083,12 +2393,13 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (a) until a time specified in it; or
 - (b) if no time is specified, until it is revoked under [section 99](#DLM204309).
 
-(7) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who contravenes an order made under subsection (2).
+(7) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who, without reasonable excuse, contravenes an order made under subsection (2).
 
 1995 No 95 ss 106(1)–(5), 142(1)(d)
 
 <details><summary>Amendment history</summary>
 
+- Section 95(7): amended, on 12 April 2019, by [section 28](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11985) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 - Section 95(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2215,7 +2526,7 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
   - (iv) the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056); or
   - (v) the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839); or
   - (vi) the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974); or
-  - (vii) the [Human Tissue Act 2008](#DLM204310); or
+  - (vii) the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935); or
   - (viii) the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (ix) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
   - (x) the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
@@ -2269,9 +2580,12 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 
 #### 102 Orders limiting restoration of registration
 
-(1) When making an order that the registration of a health practitioner be cancelled, the Tribunal may impose 1 or more conditions that he or she must satisfy before he or she may apply for registration again.
+(1) When making an order that the registration of a health practitioner be cancelled, the Tribunal may do either or both of the following:
 
-(2) The conditions may include any or all of the following:
+- (a) fix a date before which the person may not apply for registration again:
+- (b) impose 1 or more conditions that the person must satisfy before the person may apply for registration again.
+
+(2) The conditions imposed under subsection (1)(b) may include any or all of the following:
 
 - (a) a condition that the person undertake a specified course of education or training:
 - (b) a condition that the person undergo—
@@ -2280,11 +2594,22 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (c) a condition that the person attend any specified course of treatment or therapy for alcohol or drug abuse:
 - (d) any other condition designed to address the matter that gave rise to the cancellation of the person's registration.
 
-(3) The Tribunal must not impose a condition under subsection (2)(b) or (c) unless the person consents to the examination, treatment, counselling, or therapy concerned.
+(3) The Tribunal must not impose a condition of the kind specified in subsection (2)(b) or (c) unless the person consents to the examination, treatment, counselling, or therapy concerned.
+
+(3A) If the Tribunal fixes a date before which the person may not apply for registration again, no application for registration may be made by the person before that date.
 
 (4) Subsection (2) does not limit subsection (1).
 
 1995 No 95 s 111
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): replaced, on 12 April 2019, by [section 29(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11986) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 102(2): amended, on 12 April 2019, by [section 29(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11986) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 102(3): amended, on 12 April 2019, by [section 29(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11986) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 102(3A): inserted, on 12 April 2019, by [section 29(4)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11986) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204314"></a>
 
@@ -2296,6 +2621,8 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (b) contain a statement of the reasons for the order; and
 - (c) be signed by the chairperson or a deputy chairperson of the Tribunal.
 
+(1A) The appropriate executive officer of the Tribunal must ensure that a copy of an order made under [section 92(4)](#DLM204301) is given to the health practitioner concerned.
+
 (2) The appropriate executive officer of the Tribunal must ensure that a copy of an order under [section 95](#DLM204304) or [section 98](#DLM204307) or [section 101](#DLM204312) is given to—
 
 - (a) the Director of Proceedings or the professional conduct committee that laid the charge; and
@@ -2303,23 +2630,65 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (c) any complainant; and
 - (d) the responsible authority.
 
-(3) An order made by the Tribunal takes effect on a date stated in the order, which, if the order is sent to the health practitioner by post, may not be earlier than 4 days after it is posted.
+(2A) If the Tribunal makes any 1 or more of the orders authorised by [section 101(1)(a) to (d)](#DLM204312) against a health practitioner who is an employee, the appropriate executive officer must, if so directed by the Tribunal, ensure that a copy of each order is given to the health practitioner's employer.
 
-(4) The appropriate executive officer of the Tribunal must ensure that a copy of an order made under [section 92(4)](#DLM204301) is given to the health practitioner concerned.
+(3) *\[Repealed\]*
+
+(4) *\[Repealed\]*
 
 1995 No 95 s 112
 
+<details><summary>Amendment history</summary>
+
+- Section 103(1A): inserted, on 12 April 2019, by [section 30(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11987) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 103(2A): inserted, on 12 April 2019, by [section 30(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11987) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 103(3): repealed, on 12 April 2019, by [section 30(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11987) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 103(4): repealed, on 12 April 2019, by [section 30(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11987) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 ### Funding of Tribunal and recovery of costs and fines
+
+<a id="LMS192766"></a>
+
+#### 103A Resourcing Tribunal’s administration costs
+
+(1) The responsible authorities must pay the Tribunal’s general administration costs.
+
+(2) Each responsible authority must pay to the Tribunal at the beginning of each financial year a proportion of the Tribunal’s estimated general administration costs for that financial year, with the proportion being determined—
+
+- (a) by the Tribunal; and
+- (b) by reference to the number of health practitioners registered with the authority who at the beginning of the financial year hold a current practising certificate.
+
+(3) If the Tribunal’s estimated general administration costs for any financial year exceed the Tribunal’s actual general administration costs for that year, the Tribunal must—
+
+- (a) refund to the authorities, on a proportional basis, the amount of the excess; and
+- (b) determine the proportion payable to each authority by reference to the amount paid by the authority toward the estimated costs.
+
+(4) If the Tribunal’s estimated general administration costs for any financial year are less than the Tribunal’s actual general administration costs for that year, the Tribunal may at any time (whether or not the year has ended)—
+
+- (a) require the authorities to pay, on a proportional basis, the shortfall in costs; and
+- (b) determine the proportion payable by each authority by reference to the amount paid by the authority toward the estimated costs.
+
+(5) The Tribunal must provide to each responsible authority at the end of each financial year a statement showing a full breakdown of its general administration costs for that financial year.
+
+(6) In this section, **general administration costs** means all expenses payable by or on behalf of the Tribunal in connection with the administration of the Tribunal that are not payable in respect of any proceeding under [section 104(1)(a) or (b)](#DLM204316) (including, without limitation, insurance costs and member training costs).
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 12 April 2019, by [section 31](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11990) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204316"></a>
 
-#### 104 Resourcing of Tribunal and nomination of executive officers
+#### 104 Resourcing costs of proceedings and nomination of executive officers
 
 (1) For each proceeding against a health practitioner, the responsible authority must—
 
 - (a) pay the fees payable in respect of the proceeding to the members of the Tribunal; and
 - (b) pay any actual and reasonable expenses incurred by or on behalf of the Tribunal in respect of the proceeding; and
-- (c) make available to the Tribunal, at the authority's expense, suitable premises, the person nominated under subsection (2), and secretarial support.
+- (c) make available to the Tribunal for the purpose of the proceeding, at the authority's expense, suitable premises, the person nominated under subsection (2), and secretarial support.
 
 (2) Each authority appointed in respect of a profession must nominate 1 person who is to be the Tribunal's executive officer for the purpose of proceedings brought against health practitioners of that profession.
 
@@ -2329,15 +2698,43 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 
 (5) An authority is not entitled to direct a person whom it has nominated under subsection (2) as to the discharge of the person's duties as executive officer.
 
+<details><summary>Amendment history</summary>
+
+- Section 104 heading: replaced, on 12 April 2019, by [section 32(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11991) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 104(1)(c): amended, on 12 April 2019, by [section 32(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11991) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS192770"></a>
+
+#### 104A Recovery of costs, fees, and expenses
+
+The following are recoverable in any court of competent jurisdiction by the Tribunal from an authority as a debt due to the Tribunal:
+
+- (a) all costs payable by an authority under [section 103A](#LMS192766); and
+- (b) all fees and expenses payable by an authority under [section 104(1)(a) and (b)](#DLM204316).
+
+<details><summary>Amendment history</summary>
+
+- Section 104A: inserted, on 12 April 2019, by [section 33](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11993) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM204317"></a>
 
-#### 105 Recovery of fines and costs
+#### 105 Recovery of costs and expenses of Health and Disability Commissioner or Director of Proceedings
 
 (1) All costs and expenses of the Health and Disability Commissioner or Director of Proceedings ordered to be paid, under [section 101(1)(f)(i) or (iii)](#DLM204312), by a health practitioner are recoverable in any court of competent jurisdiction from the health practitioner by the Health and Disability Commissioner as a debt due to the Health and Disability Commissioner.
 
 (2) All other fines, costs, and expenses ordered to be paid, under [section 101(1)](#DLM204312), are recoverable in any court of competent jurisdiction by the responsible authority as a debt due to the authority.
 
 1995 No 95 s 114
+
+<details><summary>Amendment history</summary>
+
+- Section 105 heading: replaced, on 12 April 2019, by [section 34](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11994) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204318"></a>
 
@@ -2549,6 +2946,122 @@ Before making a recommendation under [section 115(1)](#DLM204330), the Minister 
   - (ii) the standards that any class or classes of providers of those health services are expected to meet; and
   - (iii) the competencies for scopes of practice for those health services.
 
+### Amalgamation of authorities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 April 2019, by [section 35](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12003) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS192897"></a>
+
+#### 116A Authorities may be amalgamated
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
+
+- (a) amalgamate an existing authority with 1 or more other existing authorities; and
+- (b) either—
+  - (i) continue the existing authorities as one of the existing authorities; or
+  - (ii) continue the existing authorities as a new authority; and
+- (c) provide for any arrangement to complete the amalgamation and provide for the subsequent management and operation of the amalgamated authority; and
+- (d) amend any enactment (for example, this Act) to reflect and give effect to the amalgamation effected by the order.
+
+(2) The Minister may recommend that an Order in Council be made only if—
+
+- (a) the Minister has consulted—
+  - (i) the authorities concerned; and
+  - (ii) any other organisations that the Minister considers will be affected by the amalgamation; and
+- (b) the Minister is satisfied that it is in the public interest that the order be made.
+
+(3) An Order in Council is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 12 April 2019, by [section 35](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12003) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS192899"></a>
+
+#### 116B Effect of amalgamation
+
+On the date on which existing authorities amalgamate,—
+
+- (a) the amalgamated authority succeeds to all the property, rights, powers, and privileges of each of the amalgamating authorities; and
+- (b) the amalgamated authority succeeds to all the liabilities and obligations of each of the amalgamating authorities; and
+- (c) proceedings pending by, or against, an amalgamating authority may be continued by, or against, the amalgamated authority; and
+- (d) a conviction, ruling, order, or judgment in favour of, or against, an amalgamating authority may be enforced by, or against, the amalgamated authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 116B: inserted, on 12 April 2019, by [section 35](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12003) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS192902"></a>
+
+#### 116C Final report of authority
+
+(1) As soon as practicable after an authority (**A**) has been amalgamated under [section 116A](#LMS192897), the amalgamated authority must prepare and forward to the Minister a final report on A’s operations.
+
+(2) The final report must be for the period (the **report period**)—
+
+- (a) commencing at the start of the financial year in which A was amalgamated; and
+- (b) ending with the close of the day immediately preceding the date on which A was amalgamated.
+
+(3) The final report must include audited financial statements for the report period.
+
+(4) The Minister must present a copy of the final report to the House of Representatives within 16 sitting days after receiving it.
+
+(5) In this section, **financial year** has the same meaning as in [section 134](#DLM204358).
+
+<details><summary>Amendment history</summary>
+
+- Section 116C: inserted, on 12 April 2019, by [section 35](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12003) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS192917"></a>
+
+#### 116D Members not entitled to compensation for loss of office
+
+No member of an authority is entitled to any compensation for loss of office resulting from an Order in Council made under [section 116A](#LMS192897).
+
+<details><summary>Amendment history</summary>
+
+- Section 116D: inserted, on 12 April 2019, by [section 35](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12003) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+### List of authorities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 April 2019, by [section 36](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS166663) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS192924"></a>
+
+#### 116E Director-General of Health to publish list of responsible authorities
+
+(1) The Director-General of Health must—
+
+- (a) maintain a list of responsible authorities appointed by or under this Act and the health professions in respect of which each of those authorities is appointed; and
+- (b) publish that list in the *Gazette*.
+
+(2) The Director-General of Health must republish the list if an Order in Council is made under—
+
+- (a) [section 115](#DLM204330); or
+- (b) [section 116A](#LMS192897).
+
+<details><summary>Amendment history</summary>
+
+- Section 116E: inserted, on 12 April 2019, by [section 36](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS166663) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 ### Status and functions of authorities
 
 <a id="DLM204333"></a>
@@ -2577,14 +3090,23 @@ The functions of each authority appointed in respect of a health profession are 
 - (c) to consider applications for annual practising certificates:
 - (d) to review and promote the competence of health practitioners:
 - (e) to recognise, accredit, and set programmes to ensure the ongoing competence of health practitioners:
-- (f) to receive and act on information from health practitioners, employers, and the Health and Disability Commissioner about the competence of health practitioners:
+- (f) to receive information from any person about the practice, conduct, or competence of health practitioners and, if it is appropriate to do so, act on that information:
 - (g) to notify employers, the Accident Compensation Corporation, the Director-General of Health, and the Health and Disability Commissioner that the practice of a health practitioner may pose a risk of harm to the public:
 - (h) to consider the cases of health practitioners who may be unable to perform the functions required for the practice of the profession:
-- (i) to set standards of clinical competence, cultural competence, and ethical conduct to be observed by health practitioners of the profession:
+- (i) to set standards of clinical competence, cultural competence (including competencies that will enable effective and respectful interaction with Māori), and ethical conduct to be observed by health practitioners of the profession:
 - (j) to liaise with other authorities appointed under this Act about matters of common interest:
+- (ja) to promote and facilitate inter-disciplinary collaboration and co-operation in the delivery of health services:
 - (k) to promote education and training in the profession:
 - (l) to promote public awareness of the responsibilities of the authority:
 - (m) to exercise and perform any other functions, powers, and duties that are conferred or imposed on it by or under this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 118(f): replaced, on 12 April 2019, by [section 37(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(i): amended, on 12 April 2019, by [section 37(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 118(ja): inserted, on 12 April 2019, by [section 37(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12004) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204335"></a>
 
@@ -2632,6 +3154,14 @@ The functions of each authority appointed in respect of a health profession are 
 
 (5) If an elected practitioner ceases to hold office before the expiry of his or her term, the Minister may, by notice in the *Gazette*, appoint a person who has not been elected as a member of the authority for the remainder of the term of that elected practitioner.
 
+(6) If an authority is established by Order in Council under [section 115(1)(b)(i)](#DLM204330), then, for a period not exceeding 3 months commencing on the day the order is made, subsection (2)(a) must be read as if the reference in that subsection to health practitioners were a reference to persons who are proposing to apply for registration as health practitioners with that authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 120(6): inserted, on 12 April 2019, by [section 38](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS59436) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM204339"></a>
 
 #### 121 Term of office
@@ -2673,6 +3203,70 @@ The functions of each authority appointed in respect of a health profession are 
 <details><summary>Amendment history</summary>
 
 - Section 122(2)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+
+</details>
+
+### Performance reviews of authorities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 April 2019, by [section 39](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12009) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193149"></a>
+
+#### 122A Performance reviews
+
+(1) From time to time, there must be conducted in respect of each authority a review of how effectively and efficiently the authority is performing its functions (a **performance review**).
+
+(2) The first performance review must be conducted within 3 years after the commencement of this section.
+
+(3) Subsequent performance reviews must be conducted at intervals that are no more than 5 years apart.
+
+(4) For each performance review to be conducted in respect of an authority, the Ministry of Health must, in consultation with the authority,—
+
+- (a) appoint an independent person to conduct the review (a **reviewer**); and
+- (b) set the terms of reference for the review.
+
+(5) Before setting the terms of reference for a review, the Ministry of Health may, but is not obliged to, consult any other person, organisation, or group about the terms of reference.
+
+(6) A reviewer must, as soon as practicable after conducting a review,—
+
+- (a) prepare a written report on the conclusions reached and of any recommendations; and
+- (b) give a copy of the report to—
+  - (i) the Minister; and
+  - (ii) the authority.
+
+(7) On receipt of a report under subsection (6)(b)(ii), an authority must, as soon as practicable, publish the report on its Internet site.
+
+(8) The costs of conducting a performance review in respect of an authority must be met by the authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 122A: inserted, on 12 April 2019, by [section 39](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12009) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193151"></a>
+
+#### 122B Information about implementation of recommendations to be included in annual report
+
+(1) If a performance review has been completed in respect of any authority during the first 6 months of the authority’s financial year and the report prepared under [section 122A(6)(a)](#LMS193149) in respect of that review contains recommendations, the authority must include in its annual report for that financial year delivered to the Minister under [section 134](#DLM204358) the information specified in subsection (3).
+
+(2) If a performance review has been completed in respect of any authority during the last 6 months of the authority’s financial year and the report prepared under [section 122A(6)(a)](#LMS193149) in respect of that review contains recommendations, the authority must include in its annual report for the following financial year delivered to the Minister under [section 134](#DLM204358) the information specified in subsection (3).
+
+(3) The information referred to in subsections (1) and (2) is—
+
+- (a) which of the recommendations the authority—
+  - (i) proposes to implement; and
+  - (ii) does not propose to implement; and
+- (b) the time frame for implementing the recommendations identified under paragraph (a)(i); and
+- (c) the reason for not implementing the recommendations identified under paragraph (a)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Section 122B: inserted, on 12 April 2019, by [section 39](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12009) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 
 </details>
 
@@ -2890,13 +3484,59 @@ The functions of each authority appointed in respect of a health profession are 
 
 #### 134 Annual report
 
-(1) As soon as practicable after the end of each financial year, each authority must deliver to the Minister a report on the operation of the authority during that financial year, and every report to the Minister must include the audited financial statements of the authority for that financial year.
+(1) As soon as is reasonably practicable after the end of each financial year, each authority must deliver to the Minister a report on the operation of the authority during that financial year, and every report to the Minister must include—
+
+- (a) the audited financial statements of the authority for that financial year; and
+- (b) any information that [section 122B](#LMS193151) may require to be included in the report.
 
 (2) In subsection (1), **financial year**, in relation to an authority, means a period ending in each calendar year on a balance date adopted by the authority.
 
 (3) An authority that is established by this Act need not adopt a balance date in the calendar year in which it is established as long as its first balance date is not later than 15 months after the date on which it is established.
 
 (4) Within 16 sitting days of receiving the annual report from an authority, the Minister must present a copy of the report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 134(1): replaced, on 12 April 2019, by [section 40](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57898) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+### Information about health practitioners
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 April 2019, by [section 41](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12013) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193179"></a>
+
+#### 134A Authority to provide to Director-General of Health information about health practitioners
+
+(1) Each authority must provide to the Director-General of Health (the **Director-General**) information held by the authority that—
+
+- (a) relates to health practitioners who are registered with the authority and who hold current practising certificates; and
+- (b) is of a kind specified for the purpose of this section by the Director-General after consultation with the authority (including, without limitation, a health practitioner’s name, date of birth, ethnicity, gender, employer, place or places of work, and the average weekly number of hours worked by the health practitioner at each place of work).
+
+(2) The Director-General may use the information only for the purpose of supporting the Ministry of Health’s responsibilities for workplace planning and development.
+
+(3) The information must be provided—
+
+- (a) annually, on a date set by the Director-General after consultation with the authority; and
+- (b) in a form or manner set by the Director-General.
+
+(4) Information that is provided to the Director-General under this section and that is not publicly available must not be published or disclosed by the Director-General in a manner that—
+
+- (a) identifies any health practitioner to whom the information relates; or
+- (b) could reasonably be expected to identify any health practitioner to whom the information relates.
+
+(5) This section overrides provisions in contracts, deeds, documents, and other enactments that are inconsistent with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 134A: inserted, on 12 April 2019, by [section 41](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12013) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 ### Corporate and administrative matters governed by Schedule 3
 
@@ -2959,11 +3599,20 @@ On payment of the fee (if any) set by the Registrar's authority, the Registrar m
 
 <a id="DLM204367"></a>
 
-#### 140 Health practitioners must notify Registrar of address
+#### 140 Health practitioners must notify Registrar of addresses for service
 
-(1) A health practitioner who is first registered with an authority must ensure that the Registrar has the practitioner's current postal address, current residential address, and (if applicable) current work address.
+(1) A health practitioner must provide to the Registrar of the authority the health practitioner is registered with—
 
-(2) A health practitioner must promptly give the Registrar of the responsible authority written notice of any change in the practitioner's postal address, residential address, and (if applicable) work address.
+- (a) a postal address for service; and
+- (b) an electronic address for service.
+
+(2) A health practitioner may change any address for service by notifying the Registrar of the change.
+
+<details><summary>Amendment history</summary>
+
+- Section 140: replaced, on 12 April 2019, by [section 42](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57899) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204368"></a>
 
@@ -3043,13 +3692,13 @@ On payment of the fee (if any) set by the Registrar's authority, the Registrar m
 
 #### 147 Removal of qualifications, or cancellation of registration, overseas
 
-(1) The responsible authority may review the registration of a health practitioner who is registered by virtue of an overseas qualification if satisfied that—
+(1) The responsible authority may review the registration of a health practitioner if the authority is satisfied that—
 
-- (a) the educational establishment that gave him or her the overseas qualification has cancelled or suspended it (or taken action equivalent to cancelling or suspending it); or
+- (a) the health practitioner is registered by virtue of an overseas qualification and the educational establishment that gave the practitioner the qualification has cancelled or suspended it (or taken action equivalent to cancelling or suspending it); or
 - (b) an overseas authority that maintains a register of people registered or licensed as health professionals has, as a result of disciplinary action taken against the health practitioner,—
-  - (i) removed his or her name from that register; or
-  - (ii) suspended his or her registration; or
-  - (iii) taken action equivalent to removing his or her name from that register or suspending his or her registration.
+  - (i) removed the practitioner’s name from the register; or
+  - (ii) suspended the practitioner’s registration; or
+  - (iii) taken action equivalent to removing the practitioner’s name from the register or suspending the practitioner’s registration.
 
 (2) The authority must take all reasonably practicable steps to ensure that the health practitioner is given—
 
@@ -3069,6 +3718,12 @@ On payment of the fee (if any) set by the Registrar's authority, the Registrar m
   - (ii) direct the Registrar to cancel the entry in the register relating to the health practitioner.
 
 (6) The Registrar must take all reasonably practicable steps to ensure that the health practitioner is given a copy of any direction under subsection (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 147(1): replaced, on 12 April 2019, by [section 43](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS59437) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204376"></a>
 
@@ -3193,15 +3848,62 @@ Nothing in this Act requires an authority to make available to an individual inf
 
 - (a) by delivering it personally or by an agent (such as a courier) to the person; or
 - (b) by sending it by pre-paid post addressed to the person at the person's usual or last known place of residence or business; or
-- (c) in any other manner a District Court Judge directs.
+- (c) by sending it to the electronic address provided by the person as an address for service.
 
-(2) In the absence of proof to the contrary, a notice, document, or notification sent by post to a person in accordance with subsection (1)(b) must be treated as having been given to the person when it would have been delivered in the ordinary course of the post; and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
+(2) In the absence of proof to the contrary, a notice, document, or notification sent by post to a person in accordance with subsection (1)(b) must be treated as having been received by the person when it would have been delivered in the ordinary course of the post; and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted.
+
+(2A) A notice, document, or notification sent to a person’s electronic address must be treated as having been received by the person on the working day after the date on which it was sent, and in proving service it is sufficient to prove that the notice, document, or notification was properly sent.
 
 (3) If a person is absent from New Zealand, a notice, document, or notification given to the person's agent in New Zealand in accordance with subsection (1) must be treated as having been given to him or her.
 
 (4) If a person has died, the notice, document, or notification may be given, in accordance with subsection (1), to his or her personal representative.
 
 1995 No 95 s 137
+
+<details><summary>Amendment history</summary>
+
+- Section 156(1)(c): replaced, on 12 April 2019, by [section 44(1)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57900) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 156(2): amended, on 12 April 2019, by [section 44(2)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57900) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 156(2A): inserted, on 12 April 2019, by [section 44(3)](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57900) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193186"></a>
+
+#### 156A Orders of authority
+
+(1) An order made by a responsible authority must—
+
+- (a) be in writing; and
+- (b) state the reasons why it was made; and
+- (c) state clearly the health practitioner’s right to appeal to the District Court against the order; and
+- (d) be signed by the Registrar of the authority.
+
+(2) The Registrar of a responsible authority must, as soon as practicable after an order is made by the authority,—
+
+- (a) ensure that a copy of the order is given to—
+  - (i) the health practitioner concerned; and
+  - (ii) any employer of the health practitioner; and
+  - (iii) any person who works in partnership or association with the practitioner; and
+- (b) take all administrative steps necessary to give effect to the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 156A: inserted, on 12 April 2019, by [section 45](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57901) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193188"></a>
+
+#### 156B When orders of authority or Tribunal take effect
+
+Unless otherwise provided in this Act, an order made by an authority or the Tribunal takes effect on the day on which, under [section 156](#DLM204388), the order is to be treated as having been received by the health practitioner concerned, or any later date specified in the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 156B: inserted, on 12 April 2019, by [section 45](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57901) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204389"></a>
 
@@ -3233,6 +3935,147 @@ Nothing in this Act requires an authority to make available to an individual inf
 (5) In this section, the term **health practitioner** includes a former health practitioner.
 
 1995 No 95 s 138
+
+<a id="LMS193190"></a>
+
+#### 157A Meaning of naming policy
+
+In [sections 157B to 157I](#LMS193191), **naming policy** means a policy issued by an authority relating to the naming of a health practitioner in a notice published by the authority under [section 157(1)](#DLM204389).
+
+<details><summary>Amendment history</summary>
+
+- Section 157A: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193191"></a>
+
+#### 157B Authorities to issue naming policies
+
+(1) Each authority must issue a naming policy not later than 12 months after this section comes into force.
+
+(2) The purpose of the naming policy is to—
+
+- (a) enhance public confidence in the health professions for which the authority is responsible and their disciplinary procedures by providing transparency about their decision-making processes; and
+- (b) ensure that health practitioners whose conduct has not met expected standards may be named where it is in the public interest to do so; and
+- (c) improve the safety and quality of health care.
+
+(3) A naming policy must set out—
+
+- (a) the class or classes of health practitioners in respect of whom the naming policy applies; and
+- (b) the circumstances in which a health practitioner may be named; and
+- (c) the general principles that will guide the authority’s naming decisions; and
+- (d) the criteria that the authority must apply when making a naming decision; and
+- (e) the requirement to have regard to the consequences for the health practitioner of being named, including the likely harm to the health practitioner’s reputation; and
+- (f) the procedures that the authority must follow when making a naming decision; and
+- (g) the information the authority may disclose when naming a health practitioner; and
+- (h) the means by which a health practitioner may be named.
+
+<details><summary>Amendment history</summary>
+
+- Section 157B: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193211"></a>
+
+#### 157C Consultation on naming policies
+
+Before issuing its naming policy, an authority must consult, and take into account any comments received from, the following persons:
+
+- (a) the health practitioners registered with the authority; and
+- (b) the Privacy Commissioner; and
+- (c) the Director-General of Health; and
+- (d) the Health and Disability Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 157C: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193213"></a>
+
+#### 157D Naming policies to be available on Internet
+
+Immediately after issuing a naming policy, an authority must make its naming policy available on an Internet site maintained by or on behalf of the authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 157D: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193215"></a>
+
+#### 157E When naming policies come into force
+
+A naming policy comes into force on the day after the date on which it is issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 157E: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193217"></a>
+
+#### 157F Review of naming policies
+
+(1) An authority must review its naming policy within 3 years after the policy comes into force, and then at intervals of not more than 3 years.
+
+(2) [Sections 157B to 157E](#LMS193191) apply with all necessary modifications to the review of a naming policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 157F: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193219"></a>
+
+#### 157G Naming policies to be consistent with law
+
+A naming policy must be consistent with—
+
+- (a) this Act; and
+- (b) the information privacy principles in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; and
+- (c) the general law (including natural justice rights).
+
+<details><summary>Amendment history</summary>
+
+- Section 157G: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193221"></a>
+
+#### 157H Status of naming policies
+
+A naming policy is—
+
+- (a) not—
+  - (i) a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); or
+  - (ii) a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) not required to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 157H: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193223"></a>
+
+#### 157I Authority naming health practitioner in accordance with naming policy protected by qualified privilege
+
+For the purposes of [clause 3](../1992/105-defamation-act-1992.md#DLM281290) of Part 2 of Schedule 1 of the Defamation Act 1992, any notice published by an authority under [section 157(1)](#DLM204389) that names a health practitioner in accordance with a naming policy issued by the authority must be treated as an official report made by a person holding an inquiry under the authority of the Parliament of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 157I: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM204391"></a>
 
@@ -4031,6 +4874,63 @@ Any competence review, competence programme, or recertification programme commen
 
 On the date that this section comes into force, the Pharmaceutical Society, the old Dental Council, and the Dental Technicians Board are each dissolved.
 
+<a id="LMS193584"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS191095)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 12 April 2019, by [section 47](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12027) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193595"></a>
+
+## Part 1 Provisions relating to Health Practitioners Competence Assurance Amendment Act 2019
+
+<a id="LMS193589"></a>
+
+#### 1 Interim suspension of registration or imposition of restrictions on practice
+
+(1) [Section 93(1)](#DLM204302), as in force immediately before the commencement date, continues to apply as if the amendment Act had not been enacted in any case where the alleged conduct that is the subject of the charge against a health practitioner occurred—
+
+- (a) before the commencement date; or
+- (b) before the commencement date and continued after the commencement date.
+
+(2) In this clause,—
+
+**amendment Act** means the [Health Practitioners Competence Assurance Amendment Act 2019](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11952)
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 12 April 2019, by section 47 of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
+<a id="LMS193594"></a>
+
+#### 2 Effect of amalgamation on registration and practice
+
+(1) A health practitioner who is, or is deemed to be, registered with an amalgamating authority is to be treated, from the date of the amalgamation, as being registered with the amalgamated authority.
+
+(2) An annual practising certificate issued by the Registrar of an amalgamating authority must be treated, from the date of the amalgamation, as being issued by the Registrar of the amalgamated authority.
+
+(3) In this clause,—
+
+**amalgamated authority** means the authority under which the amalgamating authorities are continued from the date of the amalgamation
+
+**amalgamating authority** means an authority that, under [section 116A](#LMS192897), is amalgamating with 1 or more other authorities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 12 April 2019, by [section 47](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12027) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
+
 <a id="DLM205210"></a>
 
 ## Schedule 1 Provisions applying to Health Practitioners Disciplinary Tribunal
@@ -4133,11 +5033,17 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 
 (4) The Tribunal may permit a person appearing as a witness before it to give evidence by tendering a written statement and, if the Tribunal thinks fit, verifying it by oath.
 
-(5) The [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+(5) The [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) applies to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
 
 (6) Subclause (5) is subject to subclauses (1) to (3).
 
 1995 No 95 Schedule 1 cl 6
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(5): amended, on 12 April 2019, by [section 48](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12028) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM205218"></a>
 
@@ -4588,7 +5494,12 @@ Each authority may from time to time appoint 1 or more committees of the authori
 
 #### 17 Delegation by authorities
 
-(1) Each authority may from time to time, by written notice, delegate any of its functions, duties, or powers (other than any power under [section 69](#DLM203874) or [section 71](#DLM203877)) to a committee appointed under [clause 16](#DLM205254) or to its Registrar.
+(1) An authority may from time to time, by written notice, delegate any of its functions, duties, or powers to a committee appointed under [clause 16](#DLM205254) or to its Registrar.
+
+(1A) However, an authority may not delegate—
+
+- (a) any power under [section 69](#DLM203874) to a committee appointed under [clause 16](#DLM205254):
+- (b) any power under [section 69](#DLM203874) or [71](#DLM203877) to its Registrar.
 
 (2) A delegation under this clause may be subject to any conditions stated in the delegation.
 
@@ -4605,6 +5516,13 @@ Each authority may from time to time appoint 1 or more committees of the authori
 (6) Every delegate purporting to act under a delegation under this clause is, until the contrary is proved, presumed to be acting in accordance with the terms of the delegation.
 
 1995 No 95 Schedule 2 cl 14
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 17(1): replaced, on 12 April 2019, by [section 49](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12029) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Schedule 3 clause 17(1A): inserted, on 12 April 2019, by [section 49](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12029) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+
+</details>
 
 <a id="DLM205256"></a>
 
@@ -5595,6 +6513,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Health Practitioners Competence Assurance Amendment Act 2019](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS11952) (2019 No 11)
+
 Statutes Amendment Act 2016 (2016 No 104): [Part 15](../2016/104-statutes-amendment-act-2016.md#DLM6623821)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -5619,6 +6539,6 @@ Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-200
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
-Coroners Act 2006 (2006 No 38): [section 146](../2006/38-coroners-act-2006.md#DLM378302)
+Coroners Act 2006 (2006 No 38): [section 146](../2006/38-coroners-act-2006.md#DLM378303)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
