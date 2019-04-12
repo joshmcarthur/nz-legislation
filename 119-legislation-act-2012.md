@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 12 April 2019
 
 **Assent:** 11 December 2012
 
@@ -4278,9 +4278,11 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 | Agricultural Compounds and Veterinary Medicines Act 1997 | [81E](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1103801) |
 | Animal Products Act 1999 | [118](../1999/93-animal-products-act-1999.md#DLM35725) |
 | Antarctica (Environmental Protection) Act 1994 | [55(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343622) |
+| Arms Act 1983 | [74A(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
 | Arms Act 1983 | [74A(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
 | Arms Act 1983 | [74A(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
 | Arms Act 1983 | [74A(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Arms Act 1983 | [74A(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
 | Biosecurity Act 1993 | [100L](../1993/95-biosecurity-act-1993.md#DLM4758114) |
 | Biosecurity Act 1993 | [100ZB](../1993/95-biosecurity-act-1993.md#DLM4758148) |
 | Biosecurity Act 1993 | [137](../1993/95-biosecurity-act-1993.md#DLM316373) |
@@ -4333,6 +4335,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 - Schedule 2: amended, on 30 December 2018, by [section 65](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6999719) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Schedule 2: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Schedule 2: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
@@ -4356,6 +4359,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
