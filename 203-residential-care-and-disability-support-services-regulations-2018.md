@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2019
+**Version as at:** 16 April 2019
 
 Patsy Reddy, Governor-General
 
@@ -497,11 +497,13 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 18 | Direct disability support payments to which [clause 30](#LMS96046) applies | Exempt assets of A (*see* [clause 29](#LMS96045)) |  |
 | 19 | Housing New Zealand Corporation lump sum payment to which [clause 31](#LMS147001) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 20 | Christchurch mosques attack support payment and income to which [clause 33](#LMS182352) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 21 | Refund of a debt repayment and income to which [clause 35](#LMS193573) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the date the refund is made |
 
 SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 16 April 2019, by [regulation 4(1)](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186930) of the Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/77).
 - Schedule 3 clause 1 table: amended, on 2 April 2019, by [regulation 4(1)](../2019/69-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS179839) of the Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/69).
 - Schedule 3 clause 1 table: amended, on 1 April 2019, by [regulation 7(1)](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157325) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
 - Schedule 3 clause 1 table: amended, on 30 November 2018, by [regulation 4(1)](238-residential-care-and-disability-support-services-exempt-assets-amendment.md#LMS129491) of the Residential Care and Disability Support Services (Exempt Assets) Amendment Regulations 2018 (LI 2018/238).
@@ -1139,6 +1141,47 @@ This clause applies to—
 
 </details>
 
+<a id="LMS193574"></a>
+
+## Part 20 Refunds of debt repayments made by recipients of recoverable financial assistance relating to alleged methamphetamine contamination
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 20: inserted, on 16 April 2019, by [regulation 4(2)](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186930) of the Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/77).
+
+</details>
+
+<a id="LMS193572"></a>
+
+#### 34 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**specified debt repayment** means a debt repayment made to MSD, on or after 1 July 2013, in respect of recoverable financial assistance granted to A to meet certain costs arising from Housing New Zealand Corporation’s zero-tolerance methamphetamine contamination policy
+
+**Housing New Zealand Corporation’s zero-tolerance methamphetamine contamination policy** means the policy applied by Housing New Zealand Corporation on methamphetamine contamination between 1 July 2013 and 1 June 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 34: inserted, on 16 April 2019, by [regulation 4(2)](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186930) of the Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/77).
+
+</details>
+
+<a id="LMS193573"></a>
+
+#### 35 Payments and income
+
+This clause applies to—
+
+- (a) a refund to a person (**A**) of the amount of a specified debt repayment; and
+- (b) any income derived (directly or indirectly) by A from the refund referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 35: inserted, on 16 April 2019, by [regulation 4(2)](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186930) of the Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/77).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -1160,6 +1203,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186922) (LI 2019/77)
 
 [Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019](../2019/69-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS179831) (LI 2019/69)
 
