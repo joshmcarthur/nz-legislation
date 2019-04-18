@@ -10,9 +10,9 @@ gazetted: "2018-07-26"
 
 # Local Government Members (2018/19) (Local Authorities) Determination 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/124/en/2018-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/124/en/2019-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2018
+**Version as at:** 18 April 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1187,11 +1187,11 @@ determination is deemed to have come into force on 1 July 2018.
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 87,775 |
-| Deputy Mayor | 33,767 |
-| Chair, Finance, Audit and Risk | 27,463 |
-| Chair, Infrastructure and Zone Committee Representative | 27,463 |
-| Chair, Public Services and Hanmer Springs Thermal Pools and Spa Management Committee (3) | 27,463 |
-| Councillor with additional duties relating to earthquake recovery | 20,634 |
+| Deputy Mayor | 34,616 |
+| Finance Audit and Risk Committee Chair | 28,312 |
+| Infrastructure Services Committee Chair | 28,312 |
+| Public Services Committee Chair | 28,312 |
+| Councillor with additional duties relating to earthquake recovery (5) | 21,484 |
 
 <a id="LMS68485"></a>
 
@@ -1210,7 +1210,7 @@ determination is deemed to have come into force on 1 July 2018.
 | --- | --- |
 | Mayor | 148,949 |
 | Deputy Mayor | 81,442 |
-| Committee Chairperson (4) | 62,438 |
+| Committee Chairperson (3) | 62,438 |
 | Hutt Valley Services Committee Chairperson | 58,366 |
 | Arts and Culture Sub-Committee Chairperson | 58,366 |
 | Councillor | 54,295 |
@@ -1588,6 +1588,7 @@ determination is deemed to have come into force on 1 July 2018.
 | Mayor | 118,079 |
 | Deputy Mayor | 41,587 |
 | Committee Chair (4) | 39,070 |
+| Councillor and Wanaka Community Board Chair | 39,070 |
 | Councillor | 33,538 |
 
 <a id="LMS68561"></a>
@@ -1606,10 +1607,9 @@ determination is deemed to have come into force on 1 July 2018.
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 91,447 |
-| Deputy Mayor/Assets and Infrastructure Committee Chairperson | 37,354 |
+| Deputy Mayor | 38,613 |
 | Committee Chairperson (2) | 29,379 |
-| Deputy Committee Chairperson/Chairperson Chief Executive Review Committee | 24,762 |
-| Deputy Committee Chairperson (2) | 23,503 |
+| Deputy Committee Chairperson (3) | 23,503 |
 | Councillor | 20,985 |
 
 <a id="LMS68565"></a>
@@ -1697,7 +1697,8 @@ determination is deemed to have come into force on 1 July 2018.
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 122,795 |
-| Deputy Mayor | 41,409 |
+| Deputy Mayor | 44,572 |
+| Councillor with additional responsibilities | 39,098 |
 | Councillor | 36,115 |
 
 <a id="LMS68583"></a>
@@ -2005,8 +2006,8 @@ determination is deemed to have come into force on 1 July 2018.
 | --- | --- |
 | Mayor | 155,896 |
 | Deputy Mayor | 92,588 |
-| Committee Chairperson (5) | 78,699 |
-| Deputy Committee Chairperson (1) | 77,928 |
+| Committee Chairperson (4) | 78,699 |
+| Committee Deputy Chairperson (3) | 77,928 |
 | Councillor | 77,156 |
 
 <a id="LMS68659"></a>
@@ -2506,7 +2507,21 @@ determination is deemed to have come into force on 1 July 2018.
 - Schedule Part 2 Clutha District Council: amended (with effect on 1 July 2018), on 8 November 2018, by [clause 5(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
 - Schedule Part 2 Far North District Council: amended (with effect on 1 July 2018), on 8 November 2018, by [clause 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
 - Schedule Part 2 Hauraki District Council: amended (with effect on 1 July 2018), on 8 November 2018, by [clause 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Hutt City Council: amended (with effect on 11 December 2018), on 18 April 2019, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Queenstown–Lakes District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Rangitikei District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Rangitikei District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Rangitikei District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Selwyn District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Selwyn District Council: amended (with effect on 1 July 2018), on 18 April 2019, by [clause 4(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
 - Schedule Part 2 Selwyn District Council: amended (with effect on 1 July 2018), on 8 November 2018, by [clause 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
+- Schedule Part 2 Tauranga City Council: amended (with effect on 6 March 2019), on 18 April 2019, by [clause 4(6)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
+- Schedule Part 2 Tauranga City Council: amended (with effect on 6 March 2019), on 18 April 2019, by [clause 4(6)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019 (LI 2019/80).
 - Schedule Part 2 Waitaki District Council: amended (with effect on 1 July 2018), on 8 November 2018, by [clause 5(8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
 - Schedule Part 2 Waitaki District Council: amended (with effect on 1 July 2018), on 8 November 2018, by [clause 5(8)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
 - Schedule Part 2 Waitaki District Council: amended (with effect on 1 July 2018), on 8 November 2018, by [clause 5(8)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
@@ -2529,6 +2544,7 @@ Len Cook,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019**
 - **Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
@@ -2567,6 +2583,7 @@ No amendments have been made to other allowances in this determination.
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019**
 - **Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -2588,5 +2605,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) (LI 2019/80)
 
 [Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) (LI 2018/221)
