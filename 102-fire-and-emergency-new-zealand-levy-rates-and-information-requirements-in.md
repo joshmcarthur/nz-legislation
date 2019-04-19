@@ -10,7 +10,9 @@ gazetted: "2017-05-18"
 
 # Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/102/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/102-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/102/en/2019-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 April 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 15th day of May 2017
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Department of Internal Affairs.
 
 These regulations are made under [clause 27](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888532) of Schedule 1 of the [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700)—
 
@@ -102,53 +110,40 @@ For the purposes of [subpart 3](../../../act/public/2017/17-fire-and-emergency-n
 
 #### 7 Revocation
 
-These regulations are revoked on the earlier of—
+These regulations are revoked on the date on which [sections 80 to 140](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888261) of the Act come into force in accordance with [section 2(5) or (6)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712705) of the Act.
 
-- (a) the date on which [sections 80 to 140](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888261) of the Act come into force in accordance with [section 2(5)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712705) of the Act; and
-- (b) 1 July 2019.
-
-2019-07-01
+2026-07-01
 
 [Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Regulations 2017](#DLM7249404)
 
-LI 2017/103 (which would have brought sections 80 to 140 into force) was revoked before coming into force, meaning that these regulations will continue to be in force until 1 July 2019.
+Revocation occurs on 1 July 2026 (as per section 2(5) of Act) or unless earlier brought into force on a date appointed by the Governor-General by Order in Council .
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 19 April 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/78-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) of the Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Amendment Regulations 2019 (LI 2019/78).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM7249419"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 July 2017, are made under [clause 27](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888532) of Schedule 1 of the Fire and Emergency New Zealand Act 2017 (the **Act**). These regulations set rates of levy (*[regulation 4](#DLM7249381)*) and specify information that must be provided to Fire and Emergency New Zealand (**FENZ**) in certain cases (*[regulation 5](#DLM7249391)*).
-
-[Subpart 3](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888521) of Part 1 of Schedule 1 of the Act provides for a levy to fund FENZ during the transitional period. [Clause 25](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888530) of Schedule 1 provides that every insurance company with which any property is insured against fire under any contract of fire insurance made in New Zealand must pay a levy to FENZ in accordance with subpart 3 of Part 1 of that schedule. [Clause 26](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888531) of Schedule 1 of the Act provides for various provisions of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) related to the payment of the levy to be continued for the duration of the transitional period.
-
-The transitional period commences on 1 July 2017 and will last between 1 and 2 years. The transitional period will end when more permanent levy arrangements (set out in [sections 80 to 140](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888261) of the Act) come into force on—
-
-- a date between 1 July 2018 and 1 July 2019 to be appointed by Order in Council; or
-- if no such Order in Council is made, 1 July 2019.
-
-*[Regulation 4](#DLM7249381)* sets rates of levy for property that is insured against fire under any contract of fire insurance made in New Zealand. The regulation sets a rate for motor vehicles (which is the same amount regardless of the amount for which the motor vehicle is insured). For all other property, the rate is based on the amount for which the property is insured. Both rates are expressed as annual rates. [Clause 27(3)](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888532) of Schedule 1 of the Act provides that the levy must be calculated on a pro rata basis if the period of the contract is any period other than a complete year.
-
-*[Regulation 5](#DLM7249391)* specifies information that must be provided to FENZ in relation to contracts of insurance for which the amount of levy payable is equal to or greater than $1,000 per annum (or equal to or greater than a proportional amount if the period of the contract is any period other than a year).
-
-*[Regulation 6](#DLM7249393)* fixes certain amounts for the purposes of [subpart 3](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888521) of Part 1 of Schedule 1 of the Act. Certain provisions of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) that are continued by [clause 26](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888531) of Schedule 1 of the Act rely on provisions of the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) for the calculation of the amounts for which property is insured. In effect, those calculations establish caps on the amount of levy payable in respect of certain property. [Clause 27](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888532) of Schedule 1 of the Act provides for certain amounts that form part of those calculations (and that are provided for in the Earthquake Commission Act 1993) to be fixed by regulations made under the Act for the purposes of the levy for the transitional period. Accordingly, *regulation 6* fixes amounts for that purpose. (In each case, the amount fixed under these regulations is the same amount as is provided for in the Earthquake Commission Act 1993.)
-
-*[Regulation 7](#DLM7249400)* revokes these regulations at the end of the transitional period.
-
-**Regulatory impact statement**
-
-The Department of Internal Affairs produced a cost recovery impact statement on 2 March 2017 (levy rates) and a regulatory impact statement on 3 March 2017 (information requirements) to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of the statements can be found at—
-
-- https://www.dia.govt.nz/diawebsite.nsf/wpg\_URL/Resource-material-Regulatory-Impact-Statements-Index
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 May 2017.
 
-These regulations are administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fire and Emergency New Zealand (Levy Rates and Information Requirements in Transitional Period) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/78-fire-and-emergency-new-zealand-levy-rates-and-information-requirements-in.md) (LI 2019/78)
