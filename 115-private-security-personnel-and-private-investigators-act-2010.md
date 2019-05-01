@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 May 2019
 
 **Assent:** 20 September 2010
 
@@ -481,7 +481,7 @@ Nothing in this Act—
 
 (1) An application by an individual for a licence must be made to a Licensing Authority in the manner prescribed by regulations made under this Act and must—
 
-- (a) be in the prescribed form; and
+- (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 - (b) be accompanied by a photograph of the applicant, authenticated in accordance with any prescribed requirements; and
 - (c) be accompanied by the prescribed fee (if any).
 
@@ -502,6 +502,7 @@ Nothing in this Act—
 <details><summary>Amendment history</summary>
 
 - Section 24(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 24(1)(a): amended, on 1 May 2019, by [section 181(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374478) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 24(1)(c): amended, on 14 November 2018, by [section 181(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374478) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -512,7 +513,7 @@ Nothing in this Act—
 
 (1) An application by a company for a licence must be made to a Licensing Authority in the manner prescribed by regulations made under this Act and must—
 
-- (a) be in the prescribed form; and
+- (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 - (b) specify the names of the officers of the company and be accompanied by a statement by each of those officers as to whether any ground of disqualification applies to him or her and, if so, which ground; and
 - (c) be accompanied by the prescribed fee (if any).
 
@@ -531,6 +532,7 @@ Nothing in this Act—
 <details><summary>Amendment history</summary>
 
 - Section 25(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 25(1)(a): amended, on 1 May 2019, by [section 182(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374479) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 25(1)(c): amended, on 14 November 2018, by [section 182(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374479) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -558,13 +560,14 @@ Nothing in this Act—
 
 (1) A Licensing Authority must serve on the Police a notice of every application for a licence and the information contained in it.
 
-(2) Every applicant for a licence must publish a notice of the applicant's intention to make the application in the prescribed form (if any) and in the prescribed manner.
+(2) Every applicant for a licence must publish a notice of the applicant's intention to make the application in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities (if any) and in the prescribed manner.
 
 (3) The application must not be heard before the expiry of 20 working days after subsections (1) and (2) have been complied with.
 
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 27(2): amended, on 1 May 2019, by [section 183(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374480) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 27(3): amended, on 14 November 2018, by [section 183(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374480) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -733,7 +736,7 @@ If an application relates to more than 1 class of private security business a Li
 
 #### 34 Issue of licence
 
-(1) If a Licensing Authority grants an application in whole or in part under [section 33](#DLM1594543), the Licensing Authority must issue a licence in the prescribed form specifying—
+(1) If a Licensing Authority grants an application in whole or in part under [section 33](#DLM1594543), the Licensing Authority must issue a licence in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities specifying—
 
 - (a) the class or, if more than 1, each class of business in respect of which the Authority has granted the application; and
 - (b) the registered office or the principal place of business, as the case may be, of the applicant; and
@@ -744,6 +747,7 @@ If an application relates to more than 1 class of private security business a Li
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1): amended, on 1 May 2019, by [section 187(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374484) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 34(1): amended, on 14 November 2018, by [section 187(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374484) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -846,7 +850,7 @@ A Licensing Authority must, after issuing a licence, notify the Commissioner of 
 
 (2) A licensee may at any time apply in writing to a Licensing Authority for approval of any person under subsection (1).
 
-(3) An application for approval of any person must be in the prescribed form and accompanied by the prescribed fee (if any).
+(3) An application for approval of any person must be in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities and accompanied by the prescribed fee (if any).
 
 (4) A Licensing Authority must not give its approval under subsection (1) in respect of a person unless the Licensing Authority is satisfied that—
 
@@ -863,6 +867,7 @@ A Licensing Authority must, after issuing a licence, notify the Commissioner of 
 
 - Section 40(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 40(2): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 40(3): amended, on 1 May 2019, by [section 188](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374485) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 40(4): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 40(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 40(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -992,7 +997,7 @@ A Licensing Authority must, after issuing a licence, notify the Commissioner of 
 
 (1) An application for a certificate of approval must be made to a Licensing Authority in the manner prescribed by regulations made under this Act and must—
 
-- (a) be in the prescribed form; and
+- (a) be in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities; and
 - (b) be accompanied by a photograph of the applicant, authenticated in accordance with any prescribed requirements; and
 - (c) be accompanied by the prescribed fee (if any).
 
@@ -1010,6 +1015,7 @@ A Licensing Authority must, after issuing a licence, notify the Commissioner of 
 <details><summary>Amendment history</summary>
 
 - Section 46(1): amended, on 14 November 2018, by [section 228](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 46(1)(a): amended, on 1 May 2019, by [section 191(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374487) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 46(1)(c): amended, on 14 November 2018, by [section 191(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374487) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -1175,7 +1181,7 @@ If an application relates to more than 1 class of responsible employee, a Licens
 
 #### 54 Issue of certificate of approval
 
-(1) If a Licensing Authority grants an application in whole or in part under [section 53](#DLM1594575), the Licensing Authority must issue a certificate of approval in the prescribed form specifying—
+(1) If a Licensing Authority grants an application in whole or in part under [section 53](#DLM1594575), the Licensing Authority must issue a certificate of approval in a form approved by the chief executive of the Ministry of Justice after consultation with all Licensing Authorities specifying—
 
 - (a) the class or, if more than 1, each class of responsible employee in respect of which the Authority has granted the application; and
 - (b) any other prescribed matter.
@@ -1184,6 +1190,7 @@ If an application relates to more than 1 class of responsible employee, a Licens
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1): amended, on 1 May 2019, by [section 195(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374490) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 54(1): amended, on 14 November 2018, by [section 195(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374490) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
