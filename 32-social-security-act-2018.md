@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 1 May 2019
 
 **Assent:** 28 September 2018
 
@@ -1341,13 +1341,24 @@ In this subpart, [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4, 
 
 - (a) the qualifying benefit is payable at a rate prescribed in respect of a person who is in a relationship, and MSD has determined under subsection (3) that the person’s spouse or partner is entitled to a winter energy payment; or
 - (b) the rate of the person’s qualifying benefit is required by [section 206(2)](#DLM6783545) to be reduced to the rate payable to long-term hospital patients, and the payment has been reviewed under [section 304](#DLM6783774) and terminated under [section 75](#LMS4448) (*see also* [section 309](#LMS4707)); or
-- (c) the person is receiving long-term residential care in a hospital or rest home, and that care is funded, in whole or in part, under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
-- (d) the person is receiving residential care services, and those services are funded, in whole or in part, under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
+- (c) the person is aged 65 years or over, is a qualifying person as defined in [section 12](33-residential-care-and-disability-support-services-act-2018.md#LMS41555) of the Residential Care and Disability Support Services Act 2018, and must under [section 17](33-residential-care-and-disability-support-services-act-2018.md#LMS41563) of that Act pay a contribution based on income towards the cost of that person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
+- (ca) the person is aged 50 to 64 years, is a 50+ single person as defined in [section 21](33-residential-care-and-disability-support-services-act-2018.md#LMS41571) of the Residential Care and Disability Support Services Act 2018, and is under [section 22](33-residential-care-and-disability-support-services-act-2018.md#LMS41574) of that Act liable to make a contribution based on income towards the cost of the person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
+- (d) neither paragraph (c) nor paragraph (ca) applies to the person, and the person is—
+  - (i) receiving, in relation to the person’s disability or long-term chronic health condition, residential care services that are partly funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
+  - (ii) contributing to the cost of those services by a payment redirected under [section 339(1)(a) or (c)(i)](#DLM6783824), or [sections 341](#DLM6783826) and [344](#DLM6783831), of this Act; or
 - (e) the person has made, and not revoked, an election not to receive the payment (*see* [section 73](#LMS4445)).
 
 (3) If the qualifying benefit is payable at a rate prescribed in respect of a person who is in a relationship, MSD must determine which 1 of the spouses or partners is (as only 1 of them can be) entitled to a winter energy payment.
 
 1964 No 136 [s 61FG](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2)(c): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+- Section 72(2)(ca): inserted, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+- Section 72(2)(d): replaced, on 1 May 2019, by [section 4](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165796) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+</details>
 
 <a id="LMS4445"></a>
 
@@ -3836,14 +3847,20 @@ In [section 213](#DLM6783566),—
 
 (1) The winter energy payment is not payable for 1 or more days while a beneficiary is absent from New Zealand unless it is so payable under subsection (2).
 
-(2) The winter energy payment is payable to a beneficiary for 1 or more days during any 1 or more absences of the beneficiary from New Zealand so long as each such absence is equal to or shorter than 4 weeks during the winter period (as defined in [section 71](#LMS4443)) and—
+(2) The winter energy payment is payable to a beneficiary for up to a maximum of 28 days of any 1 or more absences (however long each absence lasts in total) of the beneficiary from New Zealand during the winter period (as defined in [section 71](#LMS4443)) if—
 
-- (a) the payment would, but for those 1 or more absences, be payable to the beneficiary; and
-- (b) the chief executive is satisfied that the 1 or more absences do not affect the beneficiary’s eligibility for the payment under [section 72](#LMS4444).
+- (a) the payment would be payable to the beneficiary were it not for those days of those absences; and
+- (b) MSD is satisfied that those days of those absences do not affect the beneficiary’s eligibility for the payment under [section 72](#LMS4444).
 
 (3) [Sections 219](#DLM6783585) and [436](#DLM6784008) do not apply to the winter energy payment.
 
 1964 No 136 [s 61FJ(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 220(2): replaced, on 1 May 2019, by [section 5](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165797) of the Social Security (Winter Energy Payment) Amendment Act 2019 (2019 No 13).
+
+</details>
 
 ### Factors affecting benefit: additional dependent child
 
@@ -11045,7 +11062,7 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 #### 2 Power to obtain information
 
-(1) MSD may for all or any of the purposes specified in [clause 3](#DLM6784817), by written notice given to a person (**P**), require P, without charge, and within a period (of 5 or more working days after the notice is given), and in the manner, stated in the notice,—
+(1) MSD may for all or any of the purposes specified in [clause 3](#DLM6784904), by written notice given to a person (**P**), require P, without charge, and within a period (of 5 or more working days after the notice is given), and in the manner, stated in the notice,—
 
 - (a) to give MSD information (even if the information is not contained in a document) that MSD requires; or
 - (b) to give MSD, and allow MSD to make copies of or take extracts from, a document (for example, a record) in or under P’s custody or control; or
