@@ -10,7 +10,9 @@ gazetted: "2015-02-19"
 
 # Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/24/en/2015-02-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/24/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2019
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 16th day of February 2015
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015: revoked, on 1 May 2019, pursuant to [section 340(1)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -63,8 +77,6 @@ Re regulation 2(2). The rest of these regulations come into force on 6 March 201
 (1) In the Schedule, [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md), under the heading “**Class(es) of business**”, after the item relating to crowd controller, insert:
 
 > Repossession agent
-
-.
 
 (2) In the Schedule, [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md), under the heading “**Grounds of disqualification under section 62**”, after the paragraph relating to the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438), insert:
 
@@ -159,8 +171,6 @@ In the Schedule, [form 6](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 > Repossession employee
 
-.
-
 (2) In the Schedule, [form 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md), under the heading “**Grounds of disqualification under section 62**”, after the paragraph relating to the [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96438), insert:
 
 > I have/have not\*, within the past 7 years, been convicted of an offence under section 103(1) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act.
@@ -187,4 +197,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 19 February 2015.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(1)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
