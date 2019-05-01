@@ -10,7 +10,9 @@ gazetted: "2013-08-29"
 
 # Private Security Personnel and Private Investigators (Minimum Training) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/321/en/2013-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/321/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2019
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 26th day of August 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -70,6 +78,18 @@ In these regulations, unless the context otherwise requires,—
 
 **property guard employee** has the meaning given to it in [section 17](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840721) of the Act.
 
+<a id="LMS194585"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS194596) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 May 2019, by [regulation 4](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153333) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
+
 <a id="DLM5520935"></a>
 
 #### 4 Minimum training requirements
@@ -84,6 +104,14 @@ In these regulations, unless the context otherwise requires,—
 
 (3) Despite subclauses (1) and (2), the Licensing Authority may, in accordance with [section 60(3)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594583) of the Act, issue a temporary certificate of approval to a crowd controller employee, property guard employee, or personal guard employee who does not meet the minimum training requirements to enable that person to obtain the required training.
 
+(4) This regulation is subject to [regulation 5A](#LMS194589).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(4): inserted, on 1 May 2019, by [regulation 5](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153334) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
+
 <a id="DLM5520936"></a>
 
 #### 5 Equivalents
@@ -95,39 +123,127 @@ In these regulations, unless the context otherwise requires,—
 
 (2) A person who holds an NZQA unit standard 22604 that was issued before the date these regulations came into force is deemed to meet the minimum training requirements set out in [regulation 4(1)(a)](#DLM5520935).
 
+(3) A person who holds one of the following qualifications is deemed to meet the minimum training requirements set out in [regulation 4(1)(a)](#DLM5520935):
+
+- (a) NZQF New Zealand Certificate in Security (Foundation) (Level 3):
+- (b) NZQF New Zealand Certificate in Security (Advanced) (Level 4):
+- (c) NZQF New Zealand Diploma in Security (Level 6).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(3): inserted, on 1 May 2019, by [regulation 6](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153335) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
+
+<a id="LMS194589"></a>
+
+#### 5A Exemptions
+
+[Regulation 4](#DLM5520935) does not apply to—
+
+- (a) a property guard who carries on only a business described in [section 9(1)(b)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594505) of the Act:
+- (b) a property guard employee who does only the work described in [section 17(b)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840721) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 May 2019, by [regulation 7](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153337) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
+
 <a id="DLM5520937"></a>
 
 #### 6 Transitional provision
 
-The following people are not required to meet the minimum training requirements set out in [regulation 4(1)](#DLM5520935) until 1 October 2014:
+<details><summary>Amendment history</summary>
 
-- (a) a person who held a licence or certificate of approval immediately before the date these regulations came into force:
-- (b) a person who submitted an application for a licence or certificate of approval to the Licensing Authority before the date these regulations came into force if the application—
-  - (i) complied with [section 24](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594531) or [46](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594565) of the Act (as the case may be); and
-  - (ii) was not determined before the date these regulations came into force.
+- Regulation 6: revoked, on 1 May 2019, by [regulation 8](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153338) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS194596"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#LMS194585)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 May 2019, by [regulation 9](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153339) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
+
+<a id="LMS194622"></a>
+
+## Part 1 Provisions relating to Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019
+
+<a id="LMS194620"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**commencement date** means 1 May 2019
+
+**pending certificate of approval application** means an application that—
+
+- (a) is for a certificate of approval for the class of responsible employee defined in [section 17](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840721) of the Act; and
+- (b) was made, but not determined, before the commencement date
+
+**pending licence application** means an application that—
+
+- (a) is for a licence for a class of business described in [section 9](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594505) of the Act; and
+- (b) was made, but not determined, before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 May 2019, by [regulation 9](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153339) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
+
+<a id="LMS194621"></a>
+
+#### 2 Transitional provision relating to pending applications
+
+(1) [Regulation 4](#DLM5520935) does not apply to a person who has—
+
+- (a) a pending licence application; and
+- (b) advised the Licensing Authority that the person is seeking a licence to carry on only a business described in [section 9(1)(b)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594505) of the Act; and
+- (c) not completed the training requirements set out in [regulation 4(1)](#DLM5520935).
+
+(2) [Regulation 4](#DLM5520935) does not apply to a person who has—
+
+- (a) a pending certificate of approval application; and
+- (b) advised the Licensing Authority that the person is seeking a certificate of approval to do only the work described in [section 17(b)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840721) of the Act; and
+- (c) not completed the training requirements set out in [regulation 4(1)](#DLM5520935).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 May 2019, by [regulation 9](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153339) of the Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019 (LI 2019/58).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM5520939"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 October 2013, prescribe minimum training requirements for crowd controllers, crowd controller employees, property guards, property guard employees, personal guards, and personal guard employees.
-
-The regulations require security personnel to hold—
-
-- NZQA unit standard 27364 to demonstrate basic pre-employment knowledge of the security industry; and
-- NZQA unit standards 27360 and 27361 to demonstrate basic and intermediate skills for managing conflict situations in a security context.
-
-The regulations also—
-
-- deem certain holders of NZQA unit standard 22604 and certain holders of an NZQF National Certificate in Security to have the basic knowledge of the security industry required by NZQA unit standard 27364; and
-- give existing licence and certificate of approval holders (and people who applied for a licence or certificate before the regulations came into force) until 1 October 2014 to meet the minimum training requirements.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 August 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Private Security Personnel and Private Investigators (Minimum Training) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019](../2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md#LMS153325) (LI 2019/58)
