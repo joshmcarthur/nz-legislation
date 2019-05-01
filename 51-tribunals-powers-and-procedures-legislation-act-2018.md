@@ -9,11 +9,19 @@ assent: "2018-11-13"
 
 # Tribunals Powers and Procedures Legislation Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/51/en/2018-11-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/51/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2019
 
 **Assent:** 13 November 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -34,6 +42,12 @@ This Act is the Tribunals Powers and Procedures Legislation Act 2018.
 (3) [Sections 305](#LMS104705), [306](#LMS104706), [307(1)](#LMS104707), [308](#LMS104708), and [309(1) to (9), (11), and (12)](#LMS104717) come into force on 26 November 2018.
 
 (4) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 181(1), 182(1), 183(1), 187(2), 188, 191(1), 195(2), and 340(1) brought into force, on 1 May 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/59-tribunals-powers-and-procedures-legislation-act-commencement-order-2019.md#LMS154689) of the Tribunals Powers and Procedures Legislation Act Commencement Order 2019 (LI 2019/59).
+
+</details>
 
 <a id="DLM7374133"></a>
 
@@ -79,11 +93,11 @@ This subpart amends the [Copyright Act 1994](../1994/143-copyright-act-1994.md#D
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 6, 7, 11, 20\]; refer s 2(1)
 
 <a id="DLM7374141"></a>
 
@@ -323,11 +337,11 @@ This subpart amends the [Customs and Excise Act 2018](4-customs-and-excise-act-2
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Customs and Excise Act 2018](4-customs-and-excise-act-2018.md#DLM7038920)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s24(7), (12), and (18)\]; refer s 2(1)
 
 <a id="LMS37247"></a>
 
@@ -477,11 +491,11 @@ This subpart amends the [Disputes Tribunal Act 1988](../1988/110-disputes-tribun
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 27, 32, 33(1), 35 to 39, 40(2) to (5), 41, 44, 45, 47, 52 to 55, 56, 57, 62\]; refer s 2(1)
 
 <a id="DLM7374193"></a>
 
@@ -934,11 +948,11 @@ This subpart amends the [Education Act 1989](https://github.com/joshmcarthur/nz-
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s 70\]; refer s 2(1)
 
 <a id="DLM7374259"></a>
 
@@ -1179,11 +1193,11 @@ This subpart amends the [Human Rights Act 1993](../1993/82-human-rights-act-1993
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 77, 89(6), 95\]; refer s 2(1)
 
 <a id="DLM7374287"></a>
 
@@ -1473,7 +1487,7 @@ After [section 121](../1993/82-human-rights-act-1993.md#DLM305438), insert:
 
 #### 95 New sections 121B and 121C inserted
 
-After section 121A, insert:
+After [section 121A](../1993/82-human-rights-act-1993.md#LMS136566), insert:
 
 > #### 121B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -1544,11 +1558,11 @@ This subpart amends the [Immigration Act 2009](../2009/51-immigration-act-2009.m
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s 106(2) and (6)\]; refer s 2(1)
 
 <a id="DLM7374310"></a>
 
@@ -1679,11 +1693,11 @@ This subpart amends the [Immigration Advisers Licensing Act 2007](../2007/15-imm
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s 109, 114(5) and (11)\]; refer s 2(1)
 
 <a id="DLM7374319"></a>
 
@@ -1850,7 +1864,7 @@ In [section 93(3)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM4076
 >
 > (2) The practice notes must not be inconsistent with this Act or any regulations made under it, and are for the guidance of members of the Tribunal, officers of the Tribunal, and parties before the Tribunal.
 
-(11) In the Schedule, after [clause 12](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407313), insert:
+(11) In the Schedule, after [clause 12](../2007/15-immigration-advisers-licensing-act-2007.md#LMS137193), insert:
 
 > #### 13 Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -1895,11 +1909,11 @@ This subpart amends the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-an
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 119, 121(5), 125, 128, 135(4)\]; refer s 2(1)
 
 <a id="DLM7374343"></a>
 
@@ -2279,11 +2293,11 @@ This subpart amends the [Legal Services Act 2011](../2011/4-legal-services-act-2
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 138, 140, 149, 152(6)\]; refer s 2(1)
 
 <a id="DLM7374380"></a>
 
@@ -2644,11 +2658,11 @@ This subpart amends the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s 171(2), (4), (9), and (13)\]; refer s 2(1)
 
 <a id="DLM7374425"></a>
 
@@ -2918,11 +2932,11 @@ This subpart amends the [Prisoners’ and Victims’ Claims Act 2005](../2005/74
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Prisoners’ and Victims’ Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s 178\]; refer s 2(1)
 
 <a id="DLM7374453"></a>
 
@@ -3001,13 +3015,13 @@ OIC LI 2019/59 2019-05-01
 
 [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400)
 
-Sections 181(1), 182(1), 183(1), 188, 191(1), 195(2) as per cl 2 of LI 2019/59
+Sections 181(1), 182(1), 183(1), 187(2), 188, 191(1), 195(2) as per cl 2 of LI 2019/59
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 197 to 199, 204(2), 206, 207(2), 208, 209(2), 219\]; refer s 2(1)
 
 <a id="DLM7374465"></a>
 
@@ -3601,11 +3615,11 @@ This subpart amends the [Real Estate Agents Act 2008](../2008/66-real-estate-age
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 233(2), 243, 248, 254(6)\]; refer s 2(1)
 
 <a id="DLM7374535"></a>
 
@@ -3973,11 +3987,11 @@ This subpart amends the [Residential Tenancies Act 1986](../1986/120-residential
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s 258, 262, 266\]; refer s 2(1)
 
 <a id="DLM7374571"></a>
 
@@ -4163,11 +4177,11 @@ This subpart amends the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-a
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 272, 273\]; refer s 2(1)
 
 <a id="DLM7374590"></a>
 
@@ -4273,11 +4287,11 @@ This subpart amends the [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 276(1) and (4), 277, 279 to 283, 288, 289, 299\]; refer s 2(1)
 
 <a id="DLM7374602"></a>
 
@@ -4721,11 +4735,11 @@ This subpart amends the [Social Security Act 2018](32-social-security-act-2018.m
 
 refer s 2(3)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 307(2), 309(10)\]; refer s 2(1)
 
 <a id="LMS104706"></a>
 
@@ -4888,11 +4902,11 @@ This subpart amends the [Taxation Review Authorities Act 1994](../1994/165-taxat
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[s 321\]; refer s 2(1)
 
 <a id="LMS37290"></a>
 
@@ -5078,11 +5092,11 @@ This subpart amends the [Weathertight Homes Resolution Services Act 2006](../200
 
 refer s 2(4)
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 324, 325, 328, 332, 337(4)\]; refer s 2(1)
 
 <a id="DLM7374700"></a>
 
@@ -5324,11 +5338,11 @@ refer s 2(4)
 
 (3) Amend the legislative instruments specified in Part 3 of [Schedule 8](#DLM7374745) as set out in that schedule.
 
-2020-07-01
+OIC LI 2019/224 2019-10-29
 
 [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) [Contract and Commercial Law Act 2017](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844000) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Copyright (Infringing File Sharing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md#DLM3886622) [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030) [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md#DLM128837) [Human Rights Regulations 1993](../../../secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md#DLM184860) [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md#DLM110811) [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md#DLM3250400) [Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md#DLM1386400) [Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Regulations 2008](../../../secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md#DLM1376380) [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md#DLM224861) [Real Estate Agents (Complaints and Discipline) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md#DLM2375500) [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5736955) [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md#DLM312485) [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855)
 
-if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+remaining provisions brought into force: \[ss 340(2) and 340(3)\]; refer s 2(1)
 
 OIC LI 2019/59 2019-05-01
 
@@ -6206,22 +6220,20 @@ In [regulation 35(1) and (2)](../../../secondary-legislation/pco-drafted/1998/46
 
 In the [Schedule](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM272241), revoke form 1.
 
-**Legislative history**
+**Reprints notes**
 
-2017-08-01 Introduction (Bill 286–1)
+### 1 General
 
-2017-08-15 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Tribunals Powers and Procedures Legislation Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-11-08 Reinstated before Justice Committee
+### 2 Legal status
 
-2018-05-25 Reported from Justice Committee (Bill 286–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-07-24 Second reading
+### 3 Editorial and format changes
 
-2018-10-30 Committee of the whole House (Bill 286–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-11-07 Third reading
+### 4 Amendments incorporated in this reprint
 
-2018-11-13 Royal assent
-
-This Act is administered by the Ministry of Justice.
+[Tribunals Powers and Procedures Legislation Act Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/59-tribunals-powers-and-procedures-legislation-act-commencement-order-2019.md#LMS154685) (LI 2019/59)
