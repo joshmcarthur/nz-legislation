@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Private Security Personnel and Private Investigators (Forms) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/73/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/73/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2015
+**Version as at:** 1 May 2019
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the Private Security Personnel and Private Investigators Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Private Security Personnel and Private Investigators (Forms) Regulations 2011: revoked, on 1 May 2019, by [section 340(1)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+Pursuant to [section 114](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594649) of the [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -224,7 +230,7 @@ I have/have not\*, within the past 7 years, been convicted of an offence under [
 
 I have/have not\*, within the past 7 years, been convicted of an offence against [section 6](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in [Schedule 5](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436784) of that Act.
 
-I have/have not\*, within the past 7 years, been convicted of an offence of dishonesty, as defined in [section 4](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594495) of the Private Security Personnel and Private Investigators Act 2010 .
+I have/have not\*, within the past 7 years, been convicted of an offence of dishonesty, as defined in [section 4](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594439) of the Private Security Personnel and Private Investigators Act 2010 .
 
 I have/have not\*, within the past 7 years, been convicted of an offence of violence, as defined in [section 4](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594439) of the Private Security Personnel and Private Investigators Act 2010.
 
@@ -1108,6 +1114,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(1)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
 [Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) (LI 2015/24)
 
