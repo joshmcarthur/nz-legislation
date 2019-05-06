@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 6 May 2019
 
 **Assent:** 19 August 2000
 
@@ -630,6 +630,35 @@ A union must deliver to the Registrar of Unions, not later than 1 June in each c
 
 (3) A union may represent an employee in relation to the employee's individual rights as an employee only if the union has an authority from the employee to do so given under [section 236](#DLM61477).
 
+<a id="LMS195839"></a>
+
+#### 18A Union delegates entitled to reasonable paid time to represent employees
+
+(1) An employee is entitled to spend reasonable paid time undertaking union activities during the employee’s normal hours of work if—
+
+- (a) the employee has been appointed or elected as a union delegate, in accordance with the rules or procedures of the union, to represent other employees of the employee’s employer who are members of the union on matters relating to their employment; and
+- (b) the activities relate to representation of employees of the employer; and
+- (c) the activities would not unreasonably disrupt the employer’s business or the union delegate’s performance of employment duties.
+
+(2) Before undertaking activities under subsection (1), an employee must—
+
+- (a) agree with the employer that the employee may undertake activities under this section from time to time without notice; or
+- (b) notify the employer—
+  - (i) when the employee intends to undertake the activities; and
+  - (ii) how long the employee intends to spend undertaking the activities.
+
+(3) The employer may refuse to allow an employee to undertake the activities only if the employer is satisfied, on reasonable grounds, that the activities would unreasonably disrupt the employer’s business or the union delegate’s performance of employment duties.
+
+(4) An employer must pay the employee for any time spent undertaking union activities under subsection (1) at the rate of pay that the employee would otherwise have received if the employee were performing their ordinary employment duties during that time.
+
+(5) This section does not prevent an employer from providing an employee with enhanced or additional entitlements to spend paid time undertaking union activities on a basis agreed with the employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 6 May 2019, by [section 6](../2018/53-employment-relations-amendment-act-2018.md#LMS8124) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
 ### Access to workplaces
 
 <a id="DLM58642"></a>
@@ -888,6 +917,49 @@ The following persons have standing to commence or be a party to or be heard on 
 
 Every person commits an offence and is liable on conviction by the court to a fine not exceeding $5,000 who does or says anything, or omits to do or say anything, with the intention of misleading or attempting to mislead the Registrar of Unions.
 
+### Employer’s information sharing obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 May 2019, by [section 11](../2018/53-employment-relations-amendment-act-2018.md#LMS73151) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
+<a id="LMS195842"></a>
+
+#### 30A Union may provide employer with information about role and functions of union to pass on to prospective employees
+
+(1) A union that is a party to a collective agreement may, at any time, request an employer that is a party to the agreement to provide certain specified information about the role and functions of the union to prospective employees under [section 63B(3)(b)](#LMS195979).
+
+(2) The union must—
+
+- (a) specify the information that the union requests the employer to provide to prospective employees; and
+- (b) specify the form in which the union requests the employer to provide the information to prospective employees; and
+- (c) provide the information to the employer in the specified form.
+
+(3) The employer or a representative of the employer may refuse to comply with the request only if—
+
+- (a) the information is confidential; or
+- (b) the information—
+  - (i) is about the employer; and
+  - (ii) would, or is likely to, mislead or deceive the prospective employee; and
+  - (iii) would significantly undermine bargaining between the employer and the prospective employee.
+
+(4) An employer who agrees to comply with the request must provide the information to prospective employees under [section 63B(3)(b)](#LMS195979) in the specified form.
+
+(5) An employer must be treated as having agreed to comply with the request if the employer or a representative of the employer does not respond to the request within 15 working days.
+
+(6) If the union requests under subsection (2)(b) that the employer provide hard copies of the information to prospective employees,—
+
+- (a) the union must supply to the employer any hard copies of the information that the employer is requested to provide to prospective employees; and
+- (b) the employer must notify the union in writing when the employer requires further hard copies of the information to comply with the request.
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 6 May 2019, by [section 11](../2018/53-employment-relations-amendment-act-2018.md#LMS73151) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
 <a id="DLM58658"></a>
 
 ## Part 5 Collective bargaining
@@ -899,6 +971,7 @@ Every person commits an offence and is liable on conviction by the court to a fi
 The object of this Part is—
 
 - (a) to provide the core requirements of the duty of good faith in relation to collective bargaining; and
+- (aa) to provide that the duty of good faith in [section 4](#DLM58328) requires parties bargaining for a collective agreement to conclude a collective agreement unless there is a genuine reason, based on reasonable grounds, not to; and
 - (aa) *\[Repealed\]*
 - (b) to provide for 1 or more codes of good faith to assist the parties to understand what good faith means in collective bargaining; and
 - (c) to recognise the view of parties to collective bargaining as to what constitutes good faith; and
@@ -907,6 +980,7 @@ The object of this Part is—
 
 <details><summary>Amendment history</summary>
 
+- Section 31(aa): inserted, on 6 May 2019, by [section 12](../2018/53-employment-relations-amendment-act-2018.md#LMS8130) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 31(aa): repealed, on 6 March 2015, by [section 7](../2014/61-employment-relations-amendment-act-2014.md#DLM5728300) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
 </details>
@@ -922,6 +996,7 @@ The object of this Part is—
 - (a) the union and the employer must use their best endeavours to enter into an arrangement, as soon as possible after the initiation of bargaining, that sets out a process for conducting the bargaining in an effective and efficient manner; and
 - (b) the union and the employer must meet each other, from time to time, for the purposes of the bargaining; and
 - (c) the union and employer must consider and respond to proposals made by each other; and
+- (ca) even though the union and the employer have come to a standstill or reached a deadlock about a matter, they must continue to bargain (including doing the things specified in paragraphs (b) and (c)) about any other matters on which they have not reached agreement; and
 - (ca) *\[Repealed\]*
 - (d) the union and the employer—
   - (i) must recognise the role and authority of any person chosen by each to be its representative or advocate; and
@@ -949,6 +1024,7 @@ The object of this Part is—
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1)(ca): inserted, on 6 May 2019, by [section 13](../2018/53-employment-relations-amendment-act-2018.md#LMS8131) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 32(1)(ca): repealed, on 6 March 2015, by [section 8](../2014/61-employment-relations-amendment-act-2014.md#DLM5728301) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 32(6): added, on 1 April 2011, by [section 9](../2010/125-employment-relations-amendment-act-2010.md#DLM3172524) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
@@ -956,21 +1032,26 @@ The object of this Part is—
 
 <a id="DLM58664"></a>
 
-#### 33 Duty of good faith does not require collective agreement to be concluded
+#### 33 Duty of good faith requires parties to conclude collective agreement unless genuine reason not to
 
-(1) The duty of good faith in [section 4](#DLM58328) does not require a union and an employer bargaining for a collective agreement—
+(1) The duty of good faith in [section 4](#DLM58328) requires a union and an employer bargaining for a collective agreement to conclude a collective agreement unless there is a genuine reason, based on reasonable grounds, not to.
 
-- (a) to enter into a collective agreement; or
-- (b) to agree on any matter for inclusion in a collective agreement.
+(2) For the purposes of subsection (1), **genuine reason** does not include—
 
-(2) However, an employer does not comply with the duty of good faith in [section 4](#DLM58328) if—
+- (a) opposition or objection in principle to—
+  - (i) bargaining for, or being a party to, a collective agreement; or
+  - (ii) including rates of wages or salary in a collective agreement; or
+- (b) disagreement about including a bargaining fee clause under [Part 6B](#DLM59913) in a collective agreement.
 
-- (a) the employer refuses to enter into a collective agreement; and
-- (b) the employer does so because the employer is opposed, or objects in principle, to bargaining for or being a party to a collective agreement.
+(3) For the purposes of subsection (1), opposition to concluding a multi-employer collective agreement is a genuine reason not to conclude a collective agreement if that opposition is based on reasonable grounds.
+
+(4) [Clause 6](#DLM61745) of Schedule 1B overrides subsection (3).
+
+(5) In this section and in [clause 6](#DLM61745) of Schedule 1B, **multi-employer collective agreement** means a single collective agreement involving 2 or more employers.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: replaced, on 6 March 2015, by [section 9](../2014/61-employment-relations-amendment-act-2014.md#DLM5728302) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 33: replaced, on 6 May 2019, by [section 14](../2018/53-employment-relations-amendment-act-2018.md#LMS8134) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -1643,6 +1724,7 @@ During facilitation, a party to bargaining for a collective agreement must deal 
 
 - (a) must contain—
   - (i) a coverage clause; and
+  - (ii) the rates of wages or salary payable to employees bound by the agreement; and
   - (ii) *\[Repealed\]*
   - (iii) a plain language explanation of the services available for the resolution of employment relationship problems, including a reference to the period of 90 days in [section 114](#DLM60354) within which a personal grievance must be raised; and
   - (iv) a clause providing how the agreement can be varied; and
@@ -1651,9 +1733,19 @@ During facilitation, a party to bargaining for a collective agreement must deal 
   - (i) contrary to law; or
   - (ii) inconsistent with this Act.
 
+(4) For the purposes of subsection (3)(a)(ii), a collective agreement **contains the rates of wages or salary payable to employees bound by the agreement** if it—
+
+- (a) contains, in respect of the employees bound by the collective agreement (whether by reference to the work or types of work done by the employees or by reference to named employees or types of employees),—
+  - (i) the rates of wages or salary payable for certain work or types of work or to certain employees or types of employees; or
+  - (ii) the minimum rates of wages or salary payable for certain work or types of work or to certain employees or types of employees; or
+  - (iii) 1 or more methods of calculating the rates or minimum rates of wages or salary payable for certain work or types of work or to certain employees or types of employees; and
+- (b) indicates how the rate of wages or salary payable to an employee bound by the agreement may increase during the term of the agreement.
+
 <details><summary>Amendment history</summary>
 
+- Section 54(3)(a)(ii): inserted, on 6 May 2019, by [section 19(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8139) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 54(3)(a)(ii): repealed, on 1 December 2004, by [section 15](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315943) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 54(4): inserted, on 6 May 2019, by [section 19(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8139) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -1892,6 +1984,14 @@ The object of this Part is—
 
 </details>
 
+### Good faith
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 May 2019, by [section 20](../2018/53-employment-relations-amendment-act-2018.md#LMS71054) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
 <a id="DLM59139"></a>
 
 #### 60A Good faith in bargaining for individual employment agreement
@@ -1906,6 +2006,14 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 60A: inserted, on 1 December 2004, by [section 20](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315954) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+
+</details>
+
+### Terms and conditions of employment if work covered by collective agreement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 May 2019, by [section 21](../2018/53-employment-relations-amendment-act-2018.md#LMS71058) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -1925,7 +2033,7 @@ The object of this Part is—
 
 <a id="DLM59143"></a>
 
-#### 62 Employer's obligations in respect of new employee who is not member of union
+#### 62 Terms and conditions for first 30 days of employment of new employee who is not member of union
 
 (1) This section—
 
@@ -1936,32 +2044,80 @@ The object of this Part is—
   - (i) resigns as a member of a union and enters into an individual employment agreement with the same employer; or
   - (ii) enters into a new individual employment agreement with the same employer.
 
-(1A) For the purposes of subsection (1), a collective agreement that includes a coverage clause referring to named employees, or the work done by named employees, to whom the collective agreement applies, must be treated as covering the work or type of work done by the named employees (whether done by those employees or any other employees).
+(2) For the purposes of subsection (1)(a), a collective agreement that includes a coverage clause referring to named employees, or the work done by named employees, to whom the collective agreement applies must be treated as covering the work or type of work done by the named employees (whether done by those employees or any other employees).
 
-(2) At the time when the employee enters into the individual employment agreement with an employer, the employer must—
+(3) For the first 30 days after the new employee commences employment with the employer, the employee's terms and conditions of employment comprise—
 
-- (a) inform the employee—
-  - (i) that the collective agreement exists and covers work to be done by the employee; and
-  - (ii) that the employee may join the union that is a party to the collective agreement; and
-  - (iii) about how to contact the union; and
-  - (iv) that, if the employee joins the union, the employee will be bound by the collective agreement; and
-  - (v) *\[Repealed\]*
-- (b) give the employee a copy of the collective agreement; and
-- (c) if the employee agrees, inform the union as soon as practicable that the employee has entered into the individual employment agreement with the employer.
+- (a) the terms and conditions in the collective agreement that would bind the employee if the employee were a member of the union (other than any bargaining fee payable under [Part 6B](#DLM59913)); and
+- (b) any additional terms and conditions mutually agreed to by the employee and employer that are no less favourable to the employee than the terms and conditions in the collective agreement.
 
-(3) If the work to be done by the employee is covered by more than 1 collective agreement, the employer must—
+(4) If the work to be done by the new employee is covered by more than 1 collective agreement, subsection (3)(a) applies to the collective agreement that binds the greatest number of the employer's employees in relation to the work the employee will be performing.
 
-- (a) comply with subsection (2) in relation to the collective agreement that binds more of the employer's employees in relation to the work the new employee will be performing than any of the other collective agreements; and
-- (b) inform the employee of the existence of the other agreement or agreements.
+(5) No term or condition of employment may be expressed to alter automatically after the 30-day period in a way that makes it less favourable to the employee than the collective agreement.
 
-(4) Every employer who fails to comply with this section is liable to a penalty imposed by the Authority.
+(6) For an employee who holds a minimum wage exemption permit under [section 8](../1983/115-minimum-wage-act-1983.md#DLM74421) of the Minimum Wage Act 1983, the terms and conditions under subsection (3) are subject to the terms of the permit relating to the wages to be paid.
 
 <details><summary>Amendment history</summary>
 
-- Section 62(1)(a): substituted, on 1 December 2004, by [section 21(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315957) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 62(1A): inserted, on 1 December 2004, by [section 21(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315957) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 62(2)(a)(v): repealed, on 6 March 2015, by [section 17](../2014/61-employment-relations-amendment-act-2014.md#DLM5160234) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 62(3)(a): amended, on 1 December 2004, by [section 21(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315957) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 62: replaced, on 6 May 2019, by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
+<a id="LMS195867"></a>
+
+#### 62A Employer must share new employee information with union unless employee objects
+
+(1) This section applies to an employer who enters into an individual employment agreement with a new employee under [section 62](#DLM59143).
+
+(2) The employer must, within 10 days after the employee commences employment with the employer, provide the employee with a form approved by the chief executive under [section 237AA](#DLM6408481) that the employee may complete and return in accordance with subsection (4) for the purposes of—
+
+- (a) notifying the employer whether the employee intends to join a union (or a particular union):
+- (b) objecting to the employer providing information about the employee to,—
+  - (i) if the employee does not intend to join a union, any union; or
+  - (ii) if the employee intends to join a particular union, any other union.
+
+(3) The form must be accompanied by a notice that—
+
+- (a) specifies the period during which the employee may complete and return the form, which is the period described in subsection (4); and
+- (b) explains that, unless the employee objects in accordance with this section, the employer will provide the following information to each union that is a party to a collective agreement that covers the work to be done by the employee:
+  - (i) the name of the employee:
+  - (ii) whether the employee has, during the period,—
+    - (A) notified the employer that the employee intends to join the union; or
+    - (B) notified the employer that the employee does not intend to join the union; or
+    - (C) not completed and returned the form.
+
+(4) The employee may complete and return the form during the period that—
+
+- (a) starts when the employee receives the form; and
+- (b) ends 30 days after the employee commences employment with the employer.
+
+(5) The employer must, within 10 working days of the expiry of the period described in subsection (4), provide the following to each union that is a party to a collective agreement that covers the work to be done by the employee (unless the employee has objected in accordance with this section):
+
+- (a) the name of the employee:
+- (b) if the employee completes and returns a form in accordance with this section, the completed form:
+- (c) if the employee does not complete and return the form in accordance with this section, notice that the employee did not complete and return the form.
+
+(6) Nothing in this section limits or affects the right of an employee to become, or not to become, a member of a union or a particular union at any time.
+
+(7) An employer who fails to comply with this section is liable to a penalty imposed by the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 6 May 2019, by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
+<a id="LMS195873"></a>
+
+#### 63 Terms and conditions of employment of employee who is not member of union after expiry of 30-day period
+
+(1) This section applies after the expiry of the 30-day period described in [section 62(3)](#DLM59143) to an employee who is not a member of a union that is a party to a collective agreement that covers the work done by the employee.
+
+(2) The employee and the employee’s employer may, by mutual agreement, vary the individual employment agreement entered into under [section 62](#DLM59143) as they think fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 63: inserted, on 6 May 2019, by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -1977,6 +2133,14 @@ The object of this Part is—
 
 *\[Repealed\]*
 
+### Bargaining
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 May 2019, by [section 22](../2018/53-employment-relations-amendment-act-2018.md#LMS8147) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
 <a id="DLM59152"></a>
 
 #### 63A Bargaining for individual employment agreement or individual terms and conditions in employment agreement
@@ -1987,9 +2151,11 @@ The object of this Part is—
 - (b) under [section 61(2)](#DLM59142), in relation to—
   - (i) additional terms and conditions to the collective agreement on which the individual employment agreement is based; and
   - (ii) variations to the individual employment agreement in subparagraph (i):
+- (c) under [section 62(3)](#DLM59143), in relation to additional terms and conditions for the first 30 days of an employee’s employment:
 - (c) *\[Repealed\]*
+- (d) under [section 63(2)](#LMS195873), in relation to variations to terms and conditions of an individual employment agreement after the 30-day period:
 - (d) *\[Repealed\]*
-- (e) in relation to terms and conditions of an individual employment agreement, including any variations to that agreement:
+- (e) in relation to the terms and conditions of an individual employment agreement (including any variations to that agreement) for an employee if no collective agreement covers the work done, or to be done, by the employee:
 - (f) where a fixed term of employment, or probationary or trial period of employment, is proposed:
 - (g) under [section 69OJ](#DLM59901) in relation to employee protection provisions in individual employment agreements:
 - (h) under [section 69N](#DLM59651) in relation to redundancy entitlements with a new employer.
@@ -2007,6 +2173,8 @@ The object of this Part is—
 
 (5) The requirements imposed by this section are in addition to any requirements that may be imposed under any provision in this Act.
 
+(6) For the purpose of subsection (1)(e), a collective agreement that includes a coverage clause referring to named employees, or the work done by named employees, to whom the collective agreement applies must be treated as covering the work or type of work done by the named employees (whether done by those employees or any other employees).
+
 (6) *\[Repealed\]*
 
 (7) In this section, **employee** includes a prospective employee.
@@ -2014,14 +2182,54 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 63A: inserted, on 1 December 2004, by [section 23](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315959) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 63A(1)(c): inserted, on 6 May 2019, by [section 23(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8148) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 63A(1)(c): repealed, on 6 March 2015, by [section 19(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 63A(1)(d): inserted, on 6 May 2019, by [section 23(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8148) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 63A(1)(d): repealed, on 6 March 2015, by [section 19(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 63A(1)(e): amended, on 6 March 2015, by [section 19(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 63A(1)(e): replaced, on 6 May 2019, by [section 23(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8148) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 63A(1)(g): amended, on 6 March 2015, by [section 19(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 63A(1)(h): amended, on 6 March 2015, by [section 19(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 63A(2)(a): amended, on 1 April 2011, by [section 10(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331907) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 63A(2)(b): amended, on 1 April 2011, by [section 10(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331907) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 63A(6): inserted, on 6 May 2019, by [section 23(3)](../2018/53-employment-relations-amendment-act-2018.md#LMS8148) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 63A(6): repealed, on 6 March 2015, by [section 19(5)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160236) of the Employment Relations Amendment Act 2014 (2014 No 61).
+
+</details>
+
+<a id="LMS195979"></a>
+
+#### 63B Additional employer obligations when bargaining for terms and conditions of employment under section 62
+
+(1) This section applies to an employer who is bargaining with a prospective employee for terms and conditions of employment for the first 30 days of an individual employment agreement under [section 62(3)](#DLM59143).
+
+(2) The employer must, in addition to doing the things described in [section 63A(2)](#DLM59152), inform the prospective employee—
+
+- (a) that a collective agreement exists and covers work to be done by the prospective employee; and
+- (b) that the prospective employee may join a union that is a party to the collective agreement; and
+- (c) how to contact the union; and
+- (d) that, if the prospective employee joins the union, the prospective employee will be bound by the collective agreement; and
+- (e) that, if the prospective employee enters into an individual employment agreement with the employer, the prospective employee's terms and conditions of employment will, during the first 30 days of the prospective employee's employment, comprise—
+  - (i) the terms and conditions in the collective agreement that would bind the prospective employee if the prospective employee were a member of the union; and
+  - (ii) any additional terms and conditions mutually agreed to by the prospective employee and employer that are no less favourable to the employee than the terms and conditions in the collective agreement.
+
+(3) The employer must also provide to the prospective employee—
+
+- (a) a copy of the collective agreement; and
+- (b) any information about the role and functions of the union that the employer is required to provide to prospective employees in accordance with a request by a union under [section 30A](#LMS195842).
+
+(4) An employer who fails to comply with this section is liable to a penalty imposed by the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 63B: inserted, on 6 May 2019, by [section 24](../2018/53-employment-relations-amendment-act-2018.md#LMS71070) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
+
+### Individual employment agreements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 May 2019, by [section 24](../2018/53-employment-relations-amendment-act-2018.md#LMS71070) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -2191,26 +2399,21 @@ The object of this Part is—
 
 #### 67A When employment agreement may contain provision for trial period for 90 days or less
 
-(1) An employment agreement containing a trial provision, as defined in subsection (2), may be entered into by an employee, as defined in subsection (3), and an employer.
+(1) An employment agreement containing a trial provision may be entered into by a small-to-medium-sized employer and an employee who has not previously been employed by the small-to-medium-sized employer.
 
-(2) **Trial provision** means a written provision in an employment agreement that states, or is to the effect, that—
+(2) For the purposes of this section and [section 67B](#DLM1867208),—
 
-- (a) for a specified period (not exceeding 90 days), starting at the beginning of the employee's employment, the employee is to serve a trial period; and
-- (b) during that period the employer may dismiss the employee; and
-- (c) if the employer does so, the employee is not entitled to bring a personal grievance or other legal proceedings in respect of the dismissal.
+**small-to-medium-sized employer** means an employer who employs fewer than 20 employees at the beginning of the day on which the employment agreement is entered into
 
-(3) **Employee** means an employee who has not been previously employed by the employer.
+**trial provision** means a written provision in an employment agreement that states, or is to the effect, that—
 
-(4) *\[Repealed\]*
-
-(5) To avoid doubt, a trial provision may be included in an employment agreement under [section 61(1)(a)](#DLM59142), but subject to section 61(1)(b).
+- (a) for a specified period (not exceeding 90 days), starting at the beginning of the employee’s employment, the employee is to serve a trial period; and
+- (b) during that period, the small-to-medium-sized employer may dismiss the employee; and
+- (c) if the small-to-medium-sized employer does so, the employee is not entitled to bring a personal grievance or other legal proceedings in respect of the dismissal.
 
 <details><summary>Amendment history</summary>
 
-- Section 67A: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
-- Section 67A(1): amended, on 1 April 2011, by [section 13(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172528) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 67A(4): repealed, on 1 April 2011, by [section 13(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172528) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 67A(5): replaced, on 6 March 2015, by [section 21](../2014/61-employment-relations-amendment-act-2014.md#DLM5160238) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 67A: replaced, on 6 May 2019, by [section 36](../2018/53-employment-relations-amendment-act-2018.md#LMS8167) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -2218,7 +2421,7 @@ The object of this Part is—
 
 #### 67B Effect of trial provision under section 67A
 
-(1) This section applies if an employer terminates an employment agreement containing a trial provision under [section 67A](#DLM1867204) by giving the employee notice of the termination before the end of the trial period, whether the termination takes effect before, at, or after the end of the trial period.
+(1) This section applies if a small-to-medium-sized employer terminates an employment agreement containing a trial provision under [section 67A](#DLM1867204) by giving the employee notice of the termination before the end of the trial period, whether the termination takes effect before, at, or after the end of the trial period.
 
 (2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal.
 
@@ -2228,13 +2431,16 @@ The object of this Part is—
 
 (5) Subsection (4) applies subject to the following provisions:
 
-- (a) in observing the obligation in [section 4](#DLM58328) of dealing in good faith with the employee, the employer is not required to comply with section 4(1A)(c) in making a decision whether to terminate an employment agreement under this section; and
-- (b) the employer is not required to comply with a request under [section 120](#DLM60360) that relates to terminating an employment agreement under this section.
+- (a) in observing the obligation in [section 4](#DLM58328) of dealing in good faith with the employee, the small-to-medium-sized employer is not required to comply with section 4(1A)(c) in making a decision whether to terminate an employment agreement under this section; and
+- (b) the small-to-medium-sized employer is not required to comply with a request under [section 120](#DLM60360) that relates to terminating an employment agreement under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 67B(1): amended, on 6 May 2019, by [section 37(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 67B(3): amended, on 31 March 2017, by [section 4](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148301) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 67B(5)(a): amended, on 6 May 2019, by [section 37(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 67B(5)(b): amended, on 6 May 2019, by [section 37(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS72959) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -3135,11 +3341,12 @@ An employee may challenge his or her employer’s refusal of a request, or failu
   - (i) subject to their employment agreements, to bargain for redundancy entitlements from the other person if made redundant by the other person for reasons relating to the transfer of the employees or to the circumstances arising from the transfer of the employees; and
   - (ii) if redundancy entitlements cannot be agreed with the other person, to have the redundancy entitlements determined by the Authority.
 
-(4) The protection provided by this subpart does not apply if the other person who is to perform the employees' work is an exempt employer.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 69A: replaced, on 6 March 2015, by [section 31](../2014/61-employment-relations-amendment-act-2014.md#DLM5790409) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69A(4): repealed, on 6 May 2019, by [section 38](../2018/53-employment-relations-amendment-act-2018.md#LMS8169) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -3151,13 +3358,9 @@ In this subpart, unless the context otherwise requires,—
 
 **agreement** means a contract or arrangement
 
-**associated person** means a person who (under [section 69DA](#DLM6408302)) is an associated person of a person providing a warranty under [section 69CA](#DLM6402008)
-
 **contracting in** has the meaning set out in [section 69C](#DLM59604)
 
 **contracting out** has the meaning set out in [section 69C](#DLM59604)
-
-**exempt employer** has the meaning given to it by [section 69CA](#DLM6402008)
 
 **independent contractor** means a person engaged to perform work under an agreement that is not an employment agreement
 
@@ -3192,8 +3395,8 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 69B: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
-- Section 69B **associated person**: inserted, on 6 March 2015, by [section 32](../2014/61-employment-relations-amendment-act-2014.md#DLM5728315) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69B **exempt employer**: inserted, on 6 March 2015, by [section 32](../2014/61-employment-relations-amendment-act-2014.md#DLM5728315) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69B **associated person**: repealed, on 6 May 2019, by [section 39](../2018/53-employment-relations-amendment-act-2018.md#LMS8172) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 69B **exempt employer**: repealed, on 6 May 2019, by [section 39](../2018/53-employment-relations-amendment-act-2018.md#LMS8172) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 69B **specified date**: inserted, on 6 March 2015, by [section 32](../2014/61-employment-relations-amendment-act-2014.md#DLM5728315) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
 </details>
@@ -3251,221 +3454,61 @@ In this subpart, unless the context otherwise requires,—
 
 #### 69CA Exempt employer
 
-(1) For the purposes of this subpart, an employer is an exempt employer if—
-
-- (a) the employer is a person described in subsection (2); and
-- (b) the employer, together with any associated person of the employer (as at the date on which the employer provides a warranty under [section 69CB](#DLM6402004)),—
-  - (i) has no employees; or
-  - (ii) employs 19 or fewer employees; and
-- (c) the employer provides a warranty that complies with [section 69CB](#DLM6402004).
-
-(2) A person is an employer for the purposes of subsection (1)(a) if the person would, were the restructuring to proceed, be—
-
-- (a) person A in a contracting in:
-- (b) person B in a contracting out:
-- (c) person C in a subsequent contracting:
-- (d) the person to whom an employer's business (or part of it) is sold or transferred:
-- (e) a subcontractor if the work or part of the work would be performed not by employees of person B in a contracting out or of person C in a subsequent contracting but by employees of the subcontractor.
-
-(3) An employer that does not provide a warranty that complies with [section 69CB](#DLM6402004) must comply in full with the requirements of this subpart.
-
-(4) To avoid doubt,—
-
-- (a) an employer who is an exempt employer is an exempt employer only in relation to the restructuring that the employer provides a warranty for; and
-- (b) if the work concerned is performed by the employees of 2 or more employers and warranties are provided in accordance with this subpart to some but not all of the employers, a failure to provide the other warranty or warranties does not invalidate the warranties provided.
-
 <details><summary>Amendment history</summary>
 
-- Section 69CA: inserted, on 6 March 2015, by [section 33](../2014/61-employment-relations-amendment-act-2014.md#DLM5790411) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69CA: repealed, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6402004"></a>
 
 #### 69CB Warranty
 
-A warranty under [section 69CA](#DLM6402008) must—
-
-- (a) be in writing; and
-- (b) confirm that, on the date on which the warranty is provided, the employer (together with any associated person of the employer)—
-  - (i) has no employees; or
-  - (ii) has 19 or fewer employees; and
-- (c) be provided in accordance with [sections 69CC to 69CE](#DLM6402010).
-
 <details><summary>Amendment history</summary>
 
-- Section 69CB: inserted, on 6 March 2015, by [section 33](../2014/61-employment-relations-amendment-act-2014.md#DLM5790411) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69CB: repealed, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6402010"></a>
 
 #### 69CC Persons warranty to be provided to
 
-(1) The warranty must be provided to the persons as specified in subsections (2) to (5).
-
-**Contracting in**
-
-(2) In a contracting in or proposed contracting in, the warranty must be provided by person A to—
-
-- (a) person B if the work concerned is performed by person B's employees; or
-- (b) a subcontractor if the work concerned is performed by employees of the subcontractor; or
-- (c) person B and the subcontractor if the work concerned is performed partly by employees of person B and partly by employees of the subcontractor.
-
-**Contracting out**
-
-(3) In a contracting out or proposed contracting out, the warranty must be provided by—
-
-- (a) person B to person A if the work concerned is to be performed by person B or employees (if any) of person B; or
-- (b) a subcontractor to person A if the work concerned is to be performed by the subcontractor or employees (if any) of the subcontractor; or
-- (c) person B and the subcontractor to person A if the work concerned is to be performed partly by person B or employees (if any) of person B and partly by the subcontractor or employees (if any) of the subcontractor.
-
-**Subsequent contracting**
-
-(4) In a subsequent contracting or proposed subsequent contracting, the warranty must be provided by—
-
-- (a) person C to person B if the work, or some of the work, concerned—
-  - (i) is performed by employees of person B; and
-  - (ii) is to be performed by person C or employees (if any) of person C:
-- (b) a subcontractor to person B if the work, or some of the work, concerned—
-  - (i) is performed by employees of person B; and
-  - (ii) is to be performed by the subcontractor or employees (if any) of the subcontractor:
-- (c) person C to a subcontractor if the work, or some of the work, concerned—
-  - (i) is performed by employees of the subcontractor; and
-  - (ii) is to be performed by person C or the employees (if any) of person C:
-- (d) a subcontractor to another subcontractor if the work, or some of the work, concerned—
-  - (i) is performed by employees of the other subcontractor; and
-  - (ii) is to be performed by the subcontractor or employees (if any) of the subcontractor.
-
-**Sale or transfer of business**
-
-(5) In the sale or transfer of a business (or part of it), the warranty must be provided by the purchaser or transferee to the seller or transferor.
-
 <details><summary>Amendment history</summary>
 
-- Section 69CC: inserted, on 6 March 2015, by [section 33](../2014/61-employment-relations-amendment-act-2014.md#DLM5790411) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69CC: repealed, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6408365"></a>
 
 #### 69CD Provision of information for purposes of giving warranty
 
-(1) The purpose of this section is to provide for the disclosure of information so that a person wishing to provide a warranty under [section 69CA](#DLM6402008) has sufficient information to identify and contact the employer of the employees who perform work that is to be performed by the employees of another person as a result of a proposed restructuring.
-
-(2) An obligation under this section to request or provide information does not apply if, or to the extent that, the person required to make the request or the person to whom information is to be provided already has the information.
-
-**Contracting in**
-
-(3) In a contracting in or proposed contracting in, person A may request person B—
-
-- (a) to confirm whether all the work concerned is performed by the employees of person B; and
-- (b) if some or all of the work concerned has been subcontracted, to provide information that identifies the subcontractor and that contains the contact details of the subcontractor.
-
-(4) If person B provides information under subsection (3)(b), person A may make the same request to the subcontractor as made under subsection (3) and that subsection applies with the necessary modifications.
-
-(5) The process under subsections (3) and (4) may be repeated (and those provisions apply accordingly with the necessary modifications) until person A has the information that identifies and contains the contact details of all the employers of the employees performing the work concerned.
-
-**Contracting out**
-
-(6) In a contracting out or proposed contracting out, if some or all of the work is to be subcontracted, person B must—
-
-- (a) provide information to person A that identifies the subcontractor and contains the contact details of the subcontractor; and
-- (b) provide information to the subcontractor that identifies person A and contains the contact details of person A.
-
-(7) Person B must ask the subcontractor—
-
-- (a) to confirm whether all the work concerned is to be performed by the employees of the subcontractor; and
-- (b) if some or all of the work concerned is to be further subcontracted, to provide information that identifies the subcontractor and that contains the contact details of the subcontractor.
-
-(8) If the subcontractor provides information under subsection (7)(b), person B must provide the same information and make the same request to the other subcontractor as provided under subsections (6) and (7) and those subsections apply with all necessary modifications.
-
-(9) The process under subsections (7) and (8) must be repeated (and those provisions apply accordingly with the necessary modifications) until person B has the information that identifies and contains the contact details of all the employers of the employees who are to perform the work concerned.
-
-(10) Person B must provide the information obtained under subsections (7) to (9) to person A.
-
-**Subsequent contracting**
-
-(11) In a subsequent contracting or proposed subsequent contracting, person A must ask person B—
-
-- (a) to confirm whether all the work concerned is performed by employees of person B; and
-- (b) if some or all of the work concerned has been subcontracted, to provide information that identifies the subcontractor and contains the contact details of the subcontractor.
-
-(12) If person B provides information under subsection (11)(b), person A must make the same request to the subcontractor as made under subsection (11) and that subsection applies with the necessary modifications.
-
-(13) The process under subsections (11) and (12) must be repeated (and those provisions apply accordingly with the necessary modifications) until person A has the information that identifies and contains the contact details of all the employers of the employees performing the work concerned.
-
-(14) Person A must—
-
-- (a) advise person C that the work concerned is not performed by employees of person A but by employees of another person; and
-- (b) provide the information obtained under subsections (11) to (13) to person C if the information is requested by person C.
-
-(15) If some or all of the work is to be subcontracted, person C must provide to the subcontractor information person C obtains under subsection (14).
-
-**Compliance**
-
-(16) Information must be sought and provided under this section as follows:
-
-- (a) in a contracting in, a person who receives a request for information under subsection (3) or (4) must provide the information immediately:
-- (b) in a contracting out—
-  - (i) person B must provide and ask for the information under subsections (6) to (10) in time for any warranty to be provided in accordance with this subpart; and
-  - (ii) a person receiving a request under subsection (7) or (8) must provide the information immediately:
-- (c) in a subsequent contracting—
-  - (i) person A must make a request under subsections (11) and (12) in time for any warranty to be provided in accordance with this subpart:
-  - (ii) a person receiving a request under subsection (11) or (12) must provide the information immediately:
-  - (iii) person A must provide information under subsection (14)(a) in time for any warranty to be provided in accordance with this subpart:
-  - (iv) person A must provide information to person C under subsection (14)(b) immediately after receiving a request to provide it:
-  - (v) person C must provide information under subsection (15) in time for any warranty to be provided in accordance with this subpart.
-
-**Penalty**
-
-(17) A person who, without reasonable excuse, fails to comply with this section is liable to a penalty imposed by the Authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 69CD: inserted, on 6 March 2015, by [section 33](../2014/61-employment-relations-amendment-act-2014.md#DLM5790411) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69CD: repealed, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6408367"></a>
 
 #### 69CE When warranty must be provided
 
-(1) A warranty must be provided on the date or dates specified in this section.
-
-**Contracting in**
-
-(2) If [section 69CC(2)](#DLM6402010) applies, the warranty must be provided on whichever of the following dates applies:
-
-- (a) the date on which person A informs person B that the agreement relating to the work concerned is or will be terminated:
-- (b) the date on which the agreement relating to the work concerned expires.
-
-**Contracting out**
-
-(3) If [section 69CC(3)](#DLM6402010) applies, the warranty must be provided on—
-
-- (a) the date on which a tender (if any) relating to the work concerned is provided by person B to person A; and
-- (b) the date on which the agreement relating to the work concerned is signed.
-
-**Subsequent contracting**
-
-(4) If [section 69CC(4)](#DLM6402010) applies, the warranty must be provided on—
-
-- (a) the date on which a tender (if any) relating to the work concerned is provided by person C to person A; and
-- (b) the date on which the agreement relating to the work is signed.
-
-**Sale or transfer of business**
-
-(5) If [section 69CC(5)](#DLM6402010) applies, the warranty must be provided on—
-
-- (a) the date on which a tender (if any) is submitted to the seller or transferor of the business; and
-- (b) the date on which the agreement for sale and purchase is entered into or the agreement to transfer is entered into.
-
 <details><summary>Amendment history</summary>
 
-- Section 69CE: inserted, on 6 March 2015, by [section 33](../2014/61-employment-relations-amendment-act-2014.md#DLM5790411) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69CE: repealed, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM59618"></a>
 
@@ -3476,10 +3519,10 @@ A warranty under [section 69CA](#DLM6402008) must—
 - (a) in relation to contracting in, means person A in the definition of that term:
 - (b) in relation to contracting out,—
   - (i) means person B in the definition of that term; but
-  - (ii) if, instead of person B or employees (if any) of person B performing the work concerned, person B subcontracts the work (whether before or at the same time as the contracting out), means the subcontractor:
+  - (ii) if person B subcontracts the work (whether before or at the same time as the contracting out), means the subcontractor:
 - (c) in relation to subsequent contracting,—
   - (i) means person C in the definition of that term; but
-  - (ii) if, instead of person C or employees (if any) of person C performing the work concerned, person C subcontracts the work (whether before or at the same time as the subsequent contracting), means the subcontractor:
+  - (ii) if person C subcontracts the work (whether before or at the same time as the subsequent contracting), means the subcontractor:
 - (d) in relation to the sale or transfer of an employer's business (or part of it), means the person to whom the business (or part of it) is sold or transferred.
 
 (2) In the rest of this subpart, **new employer** means the person to whom an employee—
@@ -3489,7 +3532,7 @@ A warranty under [section 69CA](#DLM6402008) must—
 
 <details><summary>Amendment history</summary>
 
-- Section 69D: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
+- Section 69D: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -3497,24 +3540,13 @@ A warranty under [section 69CA](#DLM6402008) must—
 
 #### 69DA Associated person
 
-(1) For the purposes of this subpart, a person is an associated person of a person providing a warranty under [section 69CA](#DLM6402008) if—
-
-- (a) the person is a holding company or subsidiary of the person providing the warranty:
-- (b) the person and the person providing the warranty are both subsidiaries of the same body corporate:
-- (c) the person providing the warranty—
-  - (i) is a subcontractor of the person; and
-  - (ii) was engaged, either before the restructuring or on the date on which the restructuring takes effect, to perform the work concerned:
-- (d) the person (not being a person to which paragraph (a), (b), or (c) applies) has, either before the restructuring or on the date on which the restructuring takes effect, granted a franchise to the person providing the warranty to perform work that is, or will be, the same type of work as the work concerned.
-
-(2) However, subsection (1)(d) does not apply if the person granting the franchise will not be, or has not been, involved in negotiating, tendering, or entering into an agreement under which the person providing the warranty is to perform the work concerned.
-
-(3) In subsection (1), **holding company** and **subsidiary** have the same meaning as in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993.
-
 <details><summary>Amendment history</summary>
 
-- Section 69DA: inserted, on 6 March 2015, by [section 34](../2014/61-employment-relations-amendment-act-2014.md#DLM5790417) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69DA: repealed, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM59623"></a>
 
@@ -3522,10 +3554,7 @@ A warranty under [section 69CA](#DLM6402008) must—
 
 (1) This section contains examples of contracting in, contracting out, and subsequent contracting.
 
-(2) Whether, in the following examples, an employee has the right to elect to transfer to a new employer depends on whether—
-
-- (a) [section 69F](#DLM59626) applies to the employee; and
-- (b) the new employer is an exempt employer.
+(2) Whether, in the following examples, an employee comes within the protection provided by this subpart depends on whether [section 69F](#DLM59626) applies to the employee.
 
 (3) This subsection sets out examples of contracting in.
 
@@ -3578,7 +3607,7 @@ The employees of the school to whom section 69F applies may elect to transfer to
 
 **Note**
 
-Example C would not be a contracting out if, at the outset, the school did not have employees providing cleaning services.
+Example C would not be a contracting out if, at the outset, the school does not have employees providing cleaning services.
 
 In example C, the persons relate to the definition of contracting out as follows:
 
@@ -3658,8 +3687,7 @@ In example F, the persons relate to the definition of subsequent contracting as 
 
 <details><summary>Amendment history</summary>
 
-- Section 69E: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
-- Section 69E(2): replaced, on 6 March 2015, by [section 35](../2014/61-employment-relations-amendment-act-2014.md#DLM5728327) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69E: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -3669,16 +3697,16 @@ In example F, the persons relate to the definition of subsequent contracting as 
 
 (1) This subpart applies to an employee if—
 
-- (a) [Schedule 1A](#DLM61724) applies to the employee; and
+- (a) the employee is in a category specified in [Schedule 1A](#DLM61724); and
 - (b) as a result of a proposed restructuring,—
-  - (i) the employee will no longer be required by his or her employer to perform the work performed by the employee; and
+  - (i) the employee will no longer be required by the employee’s employer to perform the work performed by the employee; and
   - (ii) the work performed by the employee (or work that is substantially similar) is to be performed by or on behalf of another person.
 
-(2) To avoid doubt, this subpart applies even though the performance of the work by or on behalf of the other person does not begin immediately after an employee ceases to perform the work for his or her employer.
+(2) To avoid doubt, this subpart applies even though the performance of the work by or on behalf of the other person does not begin immediately after an employee ceases to perform the work for the employee’s employer.
 
 <details><summary>Amendment history</summary>
 
-- Section 69F: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
+- Section 69F: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -3690,7 +3718,7 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
 
 <details><summary>Amendment history</summary>
 
-- Section 69FA: inserted, on 6 March 2015, by [section 36](../2014/61-employment-relations-amendment-act-2014.md#DLM5790421) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69FA: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -3698,13 +3726,13 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
 
 #### 69G Notice of right to make election
 
-(1) As soon as practicable, but no later than 15 working days before the date on which a restructuring takes effect, the employer of the employees who will be affected by a restructuring must provide the affected employees with—
+(1) As soon as practicable, but no later than 20 working days before the date on which a restructuring takes effect, the employer of the employees who will be affected by the restructuring must provide the affected employees with—
 
 - (a) information about whether the employees have a right to make an election under [section 69I](#DLM59635); and
 - (b) if the employees have a right to make an election under [section 69I](#DLM59635), an opportunity to exercise that right; and
 - (c) information sufficient for the employees to make an informed decision about whether to exercise any right to make an election; and
 - (d) the date by which any right to make an election must be exercised, which is—
-  - (i) the date that is 5 working days after the day on which the employees are provided with the information described in paragraphs (a) to (c); or
+  - (i) the date that is 10 working days after the day on which the employees are provided with the information described in paragraphs (a) to (c); or
   - (ii) if the employees' employer and the new employer agree to a later date, that agreed date.
 
 (2) Without limiting the information to be provided under subsection (1)(c), the information provided under that provision must include—
@@ -3712,46 +3740,32 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
 - (a) the name of the new employer:
 - (b) the nature and scope of the restructuring:
 - (c) the date on which the restructuring is to take effect:
-- (d) a statement to the effect that an election must be made in writing, signed by the employee, and sent to the employee’s employer:
-- (e) notice that—
-  - (i) certain information will be provided to the new employer about employees who elect to transfer; and
-  - (ii) those employees are entitled to access the information, and to request correction of the information, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (d) a statement to the effect that an election—
+  - (i) must be made in writing and signed by the employee; and
+  - (ii) may be delivered, sent by post, or sent by electronic means (for example, by fax or email) to the employee’s employer:
+- (e) notice in writing—
+  - (i) that employee transfer costs information and individualised employee information (as those terms are defined in [section 69OB](#DLM59663)) relating to employees who elect to transfer will be provided to the new employer; and
+  - (ii) that explains that individualised employee information includes (but is not limited to) information about any disciplinary matters relating to those employees and any personal grievances raised by those employees against the employer; and
+  - (iii) that those employees are entitled to access the information, and to request correction of the information, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
-(3) A notice under subsection (1) must specify that an election may be delivered, sent by post, or sent by electronic means (for example, by fax or email) to the employee's employer.
+(3) The employees' employer must send an election that complies with subsections (1)(d) and (2)(d) to the new employer as soon as practicable, but no later than 5 working days after the day on which that election is received by the employees' employer.
 
-(4) If the employees do not have any right to make an election under [section 69I](#DLM59635), the employees’ employer must also provide the following information to the employees:
+(4) If an employee sends an election that complies with subsection (2)(d) by post or electronic means before the date described in subsection (1)(d), the employee must be treated as having exercised the employee’s right to make an election by that date.
 
-- (a) that the new employer has provided a written warranty that, on the date of giving the warranty, the new employer is an exempt employer; and
-- (b) that the employees therefore do not have any right to transfer to the new employer; and
-- (c) that, if the warranty is false, the employees may raise a personal grievance against the new employer as if the employees—
-  - (i) had elected to transfer to the new employer under subsection (1); and
-  - (ii) were unjustifiably dismissed (as provided for in [section 103(1)(a)](#DLM60322)); but
-- (d) that the remedies available in respect of a personal grievance referred to in paragraph (c) do not include an order for reinstatement.
+(5) If the employee’s employer sends an election to the new employer by post or electronic means before the date that is 5 working days after the day on which the employee’s employer received that election, the employee’s employer must be treated as having met the deadline specified in subsection (3).
 
-(5) In subsection (4)—
+(6) If the restructuring is a contracting in or a subsequent contracting, person A in the definition that applies must give the employer sufficient notice of, and information about, the restructuring to enable the employer to comply with subsection (1).
 
-**exempt employer** means an employer who is an exempt employer within the meaning of [section 69CA(1)(a) and (b)](#DLM6402008)
-
-**new employer** means a person who is a new employer within the meaning of [section 69D(1)](#DLM59618).
-
-(6) The employees' employer must send an election that complies with subsections (1)(d) and (2)(d) to the new employer as soon as practicable, but no later than 5 working days after the day on which that election is received by the employees' employer.
-
-(7) If an employee sends an election that complies with subsection (2)(d) by post or electronic means before the date described in subsection (1)(d), the employee must be treated as having exercised his or her right to make an election by that date.
-
-(8) If the employee’s employer sends an election to the new employer by post or electronic means before the date that is 5 working days after the day on which the employee’s employer received that election, the employee’s employer must be treated as having met the deadline specified in subsection (6).
-
-(9) If the restructuring is a contracting in or a subsequent contracting, person A in the definition that applies must give the employer sufficient notice of, and information about, the restructuring to enable the employer to comply with subsection (1).
-
-(10) In subsection (9), **sufficient notice** means—
+(7) In subsection (6), **sufficient notice** means—
 
 - (a) as soon as practicable; but
-- (b) no later than 20 working days before the date on which the restructuring takes effect.
+- (b) no later than 25 working days before the date on which the restructuring takes effect.
 
-(11) An employer or other person who fails to comply with this section is liable to a penalty imposed by the Authority.
+(8) An employer or other person who fails to comply with this section is liable to a penalty imposed by the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 69G: replaced, on 6 March 2015, by [section 37](../2014/61-employment-relations-amendment-act-2014.md#DLM5728328) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69G: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -3759,7 +3773,7 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
 
 #### 69H Employee bargaining for alternative arrangements
 
-(1) To avoid doubt, an employee may, after his or her employer has complied with [section 69G(1)](#DLM59629) and before deciding whether to exercise any right to elect to transfer to the new employer, bargain with his or her employer for alternative arrangements.
+(1) To avoid doubt, an employee may, after the employee’s employer has complied with [section 69G(1)](#DLM59629) and before deciding whether to exercise any right to elect to transfer to the new employer, bargain with the employee's employer for alternative arrangements.
 
 (2) If the employee and employer agree on alternative arrangements,—
 
@@ -3768,24 +3782,21 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
 
 <details><summary>Amendment history</summary>
 
-- Section 69H: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
-- Section 69H(1): amended, on 6 March 2015, by [section 38](../2014/61-employment-relations-amendment-act-2014.md#DLM5728330) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69H: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
 <a id="DLM59635"></a>
 
-#### 69I Employee may elect to transfer to new employer in certain circumstances
+#### 69I Employee may elect to transfer to new employer
 
 (1) An employee to whom this subpart applies may, before the date provided to the employee under [section 69G(1)(d)](#DLM59629), elect to transfer to the new employer.
 
-(1A) However, subsection (1) does not apply if the new employer is an exempt employer.
-
-(2) If an employee elects to transfer to the new employer, then to the extent that the employee's work is to be performed by the new employer, the employee—
+(2) If an employee elects to transfer to the new employer, then, to the extent that the employee's work is to be performed by the new employer, the employee—
 
 - (a) becomes an employee of the new employer on and from the specified date; and
-- (b) is employed on the same terms and conditions by the new employer as applied to the employee immediately before the specified date, including terms and conditions relating to whether the employee is employed full-time or part-time; and
-- (c) is not entitled to any redundancy entitlements under those terms and conditions of employment from his or her previous employer because of the transfer.
+- (b) is employed by the new employer on the same terms and conditions as applied to the employee immediately before the specified date, including terms and conditions relating to whether the employee is employed full-time or part-time; and
+- (c) is not entitled to any redundancy entitlements under those terms and conditions of employment from the employee's previous employer because of the transfer.
 
 (3) To avoid doubt,—
 
@@ -3793,8 +3804,8 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
   - (i) only part of the employee's work is affected by the restructuring; or
   - (ii) the work performed by the employee will be performed by or on behalf of more than 1 new employer; and
 - (b) a person becomes the new employer of an employee who elects to transfer to the new employer whether or not the new employer—
-  - (i) has, or intends to have, employees performing the type of work (or work that is substantially similar) to the work performed by the employee who has elected to transfer to the new employer; or
-  - (ii) was an employer before the employee transferred to the new employer:
+  - (i) has, or intends to have, employees performing the same type of work as (or work that is substantially similar to) the work performed by the employee who has elected to transfer to the new employer; or
+  - (ii) was an employer before the employee transferred to the new employer; and
 - (c) this section does not affect the employment agreement of an employee who elects not to transfer to the new employer.
 
 **Example**
@@ -3809,19 +3820,13 @@ The retailer enters into a cleaning contract with a second independent contracto
 
 As a result, the first independent contractor no longer requires the cleaner to clean 1 of the shops.
 
-The second independent contractor did not provide, under section 69CA(1), any warranty about exempt employer status to the retailer.
-
 The cleaner may elect to transfer and become an employee of the second independent contractor in relation to 1 shop while remaining an employee of the first independent contractor in relation to the other 2 shops.
 
 (4) In this section, **specified date** means the date on which the restructuring takes effect.
 
 <details><summary>Amendment history</summary>
 
-- Section 69I: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
-- Section 69I heading: amended, on 6 March 2015, by [section 39(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728331) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69I(1): amended, on 6 March 2015, by [section 39(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728331) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69I(1A): inserted, on 6 March 2015, by [section 39(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728331) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69I(3) example: amended, on 6 March 2015, by [section 39(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728331) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69I: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -4055,29 +4060,13 @@ The cleaner may elect to transfer and become an employee of the second independe
 
 #### 69OAA False warranty: exempt employer
 
-(1) A person who provides a false warranty is liable to a penalty imposed by the Authority.
-
-(2) An employee affected by the restructuring may raise a personal grievance against the person who provided the false warranty as if the employee had—
-
-- (a) elected to transfer to the person under [section 69I](#DLM59635); and
-- (b) been unjustifiably dismissed (within the meaning given in [section 103(1)(a)](#DLM60322)).
-
-(3) However, where the Authority or the court determines that the employee has a personal grievance, neither the Authority nor the court may make an order for reinstatement under [sections 123(1)(a)](#DLM60364) and [125](#DLM60368) in relation to that employee.
-
-(4) An employer to whom the false warranty was provided under [section 69CC](#DLM6402010) may commence proceedings for damages, in a court of competent jurisdiction, against the person who provided the warranty.
-
-(5) In this section, **false warranty** means a warranty under [section 69CA](#DLM6402008)—
-
-- (a) that confirms, on the date that the warranty is provided, the employer (together with any associated person or persons, if applicable) employs 19 or fewer employees; but
-- (b) where, on the date that the warranty is provided, the employer (together with any associated person or persons, if applicable) employs more than 19 employees.
-
-(6) To avoid doubt, whether or not the person giving the warranty, or any other person, knew, or ought reasonably to have known, that the warranty was a false warranty is irrelevant.
-
 <details><summary>Amendment history</summary>
 
-- Section 69OAA: inserted, on 6 March 2015, by [section 41](../2014/61-employment-relations-amendment-act-2014.md#DLM5728336) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69OAA: repealed, on 6 May 2019, by [section 41](../2018/53-employment-relations-amendment-act-2018.md#LMS8185) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM59657"></a>
 
@@ -4175,7 +4164,7 @@ The object of this subpart is to make provision for the disclosure of employee t
   - (i) a subcontractor engaged to perform the work for person B in a contracting out:
   - (ii) a subcontractor engaged to perform the work for person C in a subsequent contracting.
 
-(2A) However, an employer or other person that would be an exempt employer if the proposed restructuring were to take effect cannot make a request for disclosure of employee transfer costs information.
+(2A) *\[Repealed\]*
 
 (3) The persons to whom a request may be made are the persons who would, if the restructuring were to proceed and they were parties to the restructuring, be—
 
@@ -4184,9 +4173,9 @@ The object of this subpart is to make provision for the disclosure of employee t
 - (c) person A in the definition of subsequent contracting:
 - (d) the seller or transferor in the case of the sale or transfer of an employer's business (or part of it).
 
-(3A) A request for disclosure of employee transfer costs information must be accompanied by a written warranty stating that, on the date on which the warranty is provided, the person making the request is not an exempt employer.
+(3A) *\[Repealed\]*
 
-(3B) If a request is not accompanied by the warranty described in subsection (3A), the person to whom the request is made must decline to provide employee transfer costs information to the person who made the request.
+(3B) *\[Repealed\]*
 
 (3C) A person to whom a request is made for a purpose described in subsection (1)(a) must provide the information in sufficient time for the person who made the request to take the information into account for that purpose.
 
@@ -4199,19 +4188,19 @@ The object of this subpart is to make provision for the disclosure of employee t
 - (a) in aggregate form; and
 - (b) to the extent practicable, in a form that protects the privacy of the employees concerned.
 
-(7) In subsections (2A) and (3A), **exempt employer** means an employer who is an exempt employer within the meaning of [section 69CA(1)(a) and (b)](#DLM6402008).
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 69OC: inserted, on 13 December 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 69OC(1): replaced, on 6 March 2015, by [section 45(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 69OC(2): replaced, on 6 March 2015, by [section 45(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69OC(2A): inserted, on 6 March 2015, by [section 45(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69OC(3A): inserted, on 6 March 2015, by [section 45(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69OC(3B): inserted, on 6 March 2015, by [section 45(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69OC(2A): repealed, on 6 May 2019, by [section 42](../2018/53-employment-relations-amendment-act-2018.md#LMS8186) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 69OC(3A): repealed, on 6 May 2019, by [section 42](../2018/53-employment-relations-amendment-act-2018.md#LMS8186) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 69OC(3B): repealed, on 6 May 2019, by [section 42](../2018/53-employment-relations-amendment-act-2018.md#LMS8186) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 69OC(3C): inserted, on 6 March 2015, by [section 45(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 69OC(5): repealed, on 6 March 2015, by [section 45(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69OC(7): inserted, on 6 March 2015, by [section 45(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5728348) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69OC(7): repealed, on 6 May 2019, by [section 42](../2018/53-employment-relations-amendment-act-2018.md#LMS8186) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -4719,105 +4708,188 @@ An employer who does not comply with [section 69Y](#DLM1940663) is liable to a p
 
 #### 69ZC Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**compensatory measure**—
-
-- (a) means a measure that is designed to compensate an employee for a failure to provide rest breaks or meal breaks in accordance with [section 69ZD(1)](#DLM1940671); and
-- (b) includes (without limitation) a measure that provides the employee with time off work at an alternative time during the employee's work period, for example, by allowing a later start time, an earlier finish time, or an accumulation of time off work that may be taken on 1 or more occasions
-
-**work period—**
+In this Part, unless the context otherwise requires, **work period**—
 
 - (a) means the period—
-  - (i) beginning with the time when, in accordance with an employee's terms and conditions of employment, an employee starts work; and
-  - (ii) ending with the time when, in accordance with an employee's terms and conditions of employment, an employee finishes work; and
-- (b) to avoid doubt, includes all authorised breaks (whether paid or not) provided to an employee or to which an employee is entitled during the period specified in paragraph (a).
+  - (i) beginning with the time at which, in accordance with an employee’s terms and conditions of employment, an employee starts work; and
+  - (ii) ending with the time at which, in accordance with an employee’s terms and conditions of employment, an employee finishes work; and
+- (b) includes all authorised breaks (whether paid or not) provided to an employee or to which an employee is entitled during the period specified in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Section 69ZC: replaced, on 6 March 2015, by [section 49](../2014/61-employment-relations-amendment-act-2014.md#DLM5160287) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69ZC: replaced, on 6 May 2019, by [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
 <a id="DLM1940671"></a>
 
-#### 69ZD Employee's entitlement to rest breaks and meal breaks
+#### 69ZD Employee’s entitlement to, and employer’s duty to provide, rest breaks and meal breaks
 
-(1) An employee is entitled to, and an employer must provide the employee with, rest breaks and meal breaks that—
+**Entitlement and duty**
 
-- (a) provide the employee with a reasonable opportunity, during the employee's work period, for rest, refreshment, and attention to personal matters; and
-- (b) are appropriate for the duration of the employee's work period.
+(1) An employee is entitled to, and the employee’s employer must provide the employee with, rest breaks and meal breaks in accordance with this Part.
 
-(2) The employee's entitlement to rest breaks and meal breaks may be subject to restrictions, but only if the restrictions—
+**Work period between 2 hours and 4 hours**
 
-- (a) are—
-  - (i) reasonable and necessary, having regard to the nature of the employee's work; or
-  - (ii) if subparagraph (i) does not apply, reasonable and agreed to by the employer and employee (whether in an employment agreement or otherwise); and
-- (b) relate to 1 or more of the following:
-  - (i) the employee continuing to be aware of his or her work duties or, if required, continuing to perform some of his or her work duties, during the break:
-  - (ii) the circumstances when an employee's break may be interrupted:
-  - (iii) the employee taking his or her break in the workplace or at a specified place within the workplace.
+(2) If an employee’s work period is 2 hours or more but not more than 4 hours, the employee is entitled to one 10-minute paid rest break.
 
-(3) An employee's entitlement to rest breaks under this section is to paid rest breaks.
+**Work period between 4 hours and 6 hours**
+
+(3) If an employee’s work period is more than 4 hours but not more than 6 hours, the employee is entitled to—
+
+- (a) one 10-minute paid rest break; and
+- (b) one 30-minute meal break.
+
+**Work period between 6 hours and 8 hours**
+
+(4) If an employee’s work period is more than 6 hours but not more than 8 hours, the employee is entitled to—
+
+- (a) two 10-minute paid rest breaks; and
+- (b) one 30-minute meal break.
+
+**Work period over 8 hours**
+
+(5) If an employee’s work period is more than 8 hours, the employee is entitled to the rest breaks and meal breaks in accordance with subsections (6) and (7).
+
+(6) During the work period of 8 hours, the employee is entitled to—
+
+- (a) two 10-minute paid rest breaks; and
+- (b) one 30-minute meal break.
+
+(7) During the work period beyond 8 hours (the **subsequent period**), the employee is entitled to the following:
+
+- (a) if the subsequent period is 2 hours or more but not more than 4 hours, to one 10-minute paid rest break:
+- (b) if the subsequent period is more than 4 hours but not more than 6 hours, to—
+  - (i) one 10-minute paid rest break; and
+  - (ii) one 30-minute meal break:
+- (c) if the subsequent period is more than 6 hours but not more than 8 hours, to—
+  - (i) two 10-minute paid rest breaks; and
+  - (ii) one 30-minute meal break.
 
 <details><summary>Amendment history</summary>
 
-- Section 69ZD: replaced, on 6 March 2015, by [section 50](../2014/61-employment-relations-amendment-act-2014.md#DLM5160293) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69ZD: replaced, on 6 May 2019, by [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
 <a id="DLM1940672"></a>
 
-#### 69ZE Timing and duration of rest breaks and meal breaks
+#### 69ZE Timing of rest breaks and meal breaks
 
-(1) An employee must take his or her rest breaks and meal breaks—
+**Timing of breaks as agreed**
 
-- (a) at the times and for the duration agreed between the employee and his or her employer; but
-- (b) in the absence of such agreement, at the reasonable times and for the reasonable duration specified by the employer.
+(1) If an employee and employer have agreed on the times at which the employee is to take rest breaks and meal breaks during the employee’s work period, the rest breaks and meal breaks are to be taken at those times.
 
-(2) For the purposes of subsection (1)(b), an employer may specify reasonable times and durations that, having regard to the employer's operational environment or resources and the employee's interests, enable the employer to maintain continuity of service or production.
+**Timing of breaks in absence of agreement**
 
-(3) An employer must provide an employee with a reasonable opportunity to negotiate with the employer and reach agreement under subsection (1)(a) on the times when the employee's rest breaks and meal breaks are to be taken and on the duration of the breaks.
+(2) In the absence of an agreement, the rest breaks and meal breaks are to be taken in accordance with the applicable provision in subsections (3) to (7).
 
-(4) To avoid doubt, subsection (3) does not limit the requirement of the employer and employee to deal with each other in good faith as set out in section 4.
+**Work period between 2 hours and 4 hours**
+
+(3) If [section 69ZD(2)](#DLM1940671) applies, an employer must, so far as is reasonable and practicable, provide the employee with the rest break in the middle of the work period.
+
+**Work period between 4 hours and 6 hours**
+
+(4) If [section 69ZD(3)](#DLM1940671) applies, an employer must, so far as is reasonable and practicable, provide the employee with—
+
+- (a) the rest break one-third of the way through the work period; and
+- (b) the meal break two-thirds of the way through the work period.
+
+**Work period between 6 hours and 8 hours**
+
+(5) If[section 69ZD(4)](#DLM1940671) applies, an employer must, so far as is reasonable and practicable, provide the employee with—
+
+- (a) a rest break halfway between the start of work and the meal break; and
+- (b) the meal break in the middle of the work period; and
+- (c) a rest break halfway between the meal break and the finish of the work period.
+
+**Work period over 8 hours**
+
+(6) If [section 69ZD(5) and (6)](#DLM1940671) apply, an employer must, so far as is reasonable and practicable, provide the employee with—
+
+- (a) a rest break halfway between the start of work and the meal break; and
+- (b) the meal break in the middle of the work period; and
+- (c) a rest break halfway between the meal break and the finish of the work period.
+
+(7) If [section 69ZD(5) and (7)](#DLM1940671) apply, an employer must, so far as is reasonable and practicable, provide the employee with the breaks as follows:
+
+- (a) if the subsequent period is 2 hours or more but not more than 4 hours, the rest break in the middle of the subsequent period:
+- (b) if the subsequent period is more than 4 hours but not more than 6 hours,—
+  - (i) the rest break one-third of the way through the subsequent period; and
+  - (ii) the meal break two-thirds of the way through the subsequent period:
+- (c) if the subsequent period is more than 6 hours but not more than 8 hours,—
+  - (i) a rest break halfway between the start of the subsequent period and the meal break; and
+  - (ii) the meal break in the middle of the subsequent period; and
+  - (iii) a rest break halfway between the meal break and the finish of the subsequent period.
 
 <details><summary>Amendment history</summary>
 
-- Section 69ZE: replaced, on 6 March 2015, by [section 50](../2014/61-employment-relations-amendment-act-2014.md#DLM5160293) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69ZE: replaced, on 6 May 2019, by [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
 <a id="DLM6405981"></a>
 
-#### 69ZEA Compensatory measures
+#### 69ZEA Exemption from requirement to provide rest breaks and meal breaks
 
-(1) An employer is exempt from the requirement to provide rest breaks and meal breaks in accordance with [section 69ZD(1)](#DLM1940671)—
+(1) An employer is exempt from the requirement to provide rest breaks and meal breaks in accordance with [section 69ZD(1)](#DLM1940671) if subsection (2) or (3) applies.
 
-- (a) to the extent that the employer and the employee agree that the employee is to be provided with compensatory measures; or
-- (b) if paragraph (a) does not apply, only to the extent that, having regard to the nature of the work performed by the employee, the employer cannot reasonably provide the employee with rest breaks and meal breaks.
+(2) This subsection applies if—
 
-(2) To the extent that an employer is not required to provide rest breaks and meal breaks under subsection (1), an employee is entitled to, and the employee's employer must provide the employee with, compensatory measures.
+- (a) the employer is engaged in the protection of New Zealand’s national security; and
+- (b) continuity of service is critical to New Zealand’s national security; and
+- (c) the employer would incur unreasonable costs in replacing an employee, employed in the protection of New Zealand’s national security, during the rest breaks and meal breaks—
+  - (i) with another person who has sufficient skills and experience; and
+  - (ii) without compromising New Zealand’s national security.
+
+(3) This subsection applies if—
+
+- (a) the employer is engaged in an essential service; and
+- (b) continuity of service or production in the essential service is critical to the public interest, including (without limitation) services affecting public safety; and
+- (c) the employer would incur unreasonable costs in replacing an employee, employed in the essential service, during the rest breaks and meal breaks—
+  - (i) with another person who has sufficient skills and experience; and
+  - (ii) without compromising public safety.
+
+(4) If subsection (2) or (3) applies, the employer and employee may agree that any rest breaks and meal breaks are to be taken in a different manner (including the number and timing of breaks) than specified in this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 69ZEA: inserted, on 6 March 2015, by [section 50](../2014/61-employment-relations-amendment-act-2014.md#DLM5160293) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69ZEA: replaced, on 6 May 2019, by [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
 <a id="DLM6408405"></a>
 
-#### 69ZEB Compensatory measure must be reasonable
+#### 69ZEB Compensatory measures
 
-(1) A compensatory measure provided to an employee under [section 69ZEA](#DLM6405981) must be reasonable.
+(1) If the employer and employee are unable to reach agreement under [section 69ZEA(4)](#DLM6405981), an employee is entitled to, and the employee’s employer must provide the employee with, compensatory measures.
 
-(2) To avoid doubt, if an employer provides an employee with a compensatory measure that involves time off work at an alternative time during the employee's work period, that measure is to be treated as complying with subsection (1) if—
+(2) In this section, **compensatory measure**—
 
-- (a) the employee is provided with an equivalent amount of time off work (that is, the same amount of time that the employee would otherwise have taken as a rest break or meal break); and
-- (b) the time off work at an alternative time is provided on the same basis as the rest break or meal break that the employee would have otherwise taken.
+- (a) means a measure that is reasonable and designed to compensate an employee for a failure to provide rest breaks or meal breaks in accordance with [section 69ZD(1)](#DLM1940671); and
+- (b) may include (without limitation)—
+  - (i) a measure that provides the employee with time off work at an alternative time during the employee’s work period (for example, by allowing a later start time, an earlier finish time, or an accumulation of time off work that may be taken on 1 or more occasions); or
+  - (ii) financial compensation; or
+  - (iii) both time off work at an alternative time and financial compensation.
+
+(3) For the purposes of subsection (2),—
+
+- (a) if the compensatory measure provided is time off work at an alternative time,—
+  - (i) the employee must be provided with at least an equivalent amount of time off work (that is, the same amount of time that the employee would otherwise have taken as a rest break or meal break); and
+  - (ii) the time off work at an alternative time must be provided on the same basis as the rest break or meal break that the employee would otherwise have taken:
+- (b) if the compensatory measure provided is financial compensation, that financial compensation, at a minimum, must relate to the amount of time that the employee was required to work but would otherwise have taken as a rest break or meal break, and must,—
+  - (i) in the case of an employee paid at variable rates during a work period, be calculated at the employee’s average rate of pay in the relevant work period; or
+  - (ii) in the case of any other employee, be calculated at the employee’s ordinary rate of pay:
+- (c) if the compensatory measure includes both time off work at an alternative time and financial compensation, the total amount of alternative time plus time for which payment is made must be at least equivalent to the amount of time that the employee would otherwise have taken as a rest break or meal break.
+
+(4) For the purposes of subsection (3)(c), any financial compensation must,—
+
+- (a) in the case of an employee paid at variable rates during a work period, be calculated at the employee’s average rate of pay in the relevant work period; or
+- (b) in the case of any other employee, be calculated at the employee’s ordinary rate of pay.
 
 <details><summary>Amendment history</summary>
 
-- Section 69ZEB: inserted, on 6 March 2015, by [section 50](../2014/61-employment-relations-amendment-act-2014.md#DLM5160293) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69ZEB: replaced, on 6 May 2019, by [section 43](../2018/53-employment-relations-amendment-act-2018.md#LMS8196) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
@@ -4840,33 +4912,40 @@ An employer who does not comply with any of [sections 69ZD to 69ZEB](#DLM1940671
 
 (1) This Part does not prevent an employer from providing an employee with enhanced or additional entitlements to rest breaks and meal breaks (whether specified in an employment agreement or otherwise) on a basis agreed with the employee.
 
-(2) An employment agreement that excludes or reduces an employee's entitlement to rest breaks and meal breaks under [section 69ZD(1) or (3)](#DLM1940671) or [69ZE](#DLM1940672) or to compensatory measures under [section 69ZEA](#DLM6405981)—
+(2) An employment agreement that excludes, restricts, or reduces an employee’s entitlements under [section 69ZD](#DLM1940671) or [69ZE](#DLM1940672) or fails to comply with [section 69ZEA](#DLM6405981) or [69ZEB](#DLM6408405)—
 
 - (a) has no effect to the extent that it does so; but
 - (b) is not an illegal contract under [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
 
-(3) An employment agreement that restricts an employee's rest breaks or meal breaks otherwise than in accordance with [section 69ZD(2)](#DLM1940671)—
-
-- (a) has no effect to the extent that it does so; but
-- (b) is not an illegal contract under [subpart 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844158) of Part 2 of the Contract and Commercial Law Act 2017.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZG: replaced, on 6 March 2015, by [section 52](../2014/61-employment-relations-amendment-act-2014.md#DLM5160298) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69ZG(2)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 69ZG(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 69ZG(2): replaced, on 6 May 2019, by [section 44](../2018/53-employment-relations-amendment-act-2018.md#LMS8197) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 69ZG(3): repealed, on 6 May 2019, by [section 44](../2018/53-employment-relations-amendment-act-2018.md#LMS8197) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
 <a id="DLM1940675"></a>
 
-#### 69ZH Relationship between Part and other enactments
+#### 69ZH Relationship between this Part and other enactments
 
-Where an employee is a person who is required to take rest breaks or meal breaks by, or under, an enactment other than this Part, the requirement for rest breaks or meal breaks defined by, or under, the other enactment applies instead of this Part.
+(1) If an employee is provided with, or entitled to, rest breaks or meal breaks under an enactment other than this Part,—
+
+- (a) this Part prevails if the breaks provided under this Part are additional or enhanced breaks:
+- (b) the other enactment prevails if the breaks provided under the other enactment are additional or enhanced breaks.
+
+(2) If an employee is required to take a rest break by, or under, an enactment other than this Part, the requirement for a rest break defined by, or under, the other enactment applies instead of the provisions or entitlements for rest breaks or meal breaks provided under this Part.
+
+(3) However, if subsection (2) applies, the employee’s employer must provide the employee with—
+
+- (a) at least the same number of breaks as provided under this Part; and
+- (b) breaks of at least the same duration as the breaks provided under this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 69ZH: replaced, on 6 March 2015, by [section 52](../2014/61-employment-relations-amendment-act-2014.md#DLM5160298) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69ZH: replaced, on 6 May 2019, by [section 45](../2018/53-employment-relations-amendment-act-2018.md#LMS8199) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
