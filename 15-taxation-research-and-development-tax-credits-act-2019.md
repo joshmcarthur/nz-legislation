@@ -9,7 +9,7 @@ assent: "2019-05-07"
 
 # Taxation (Research and Development Tax Credits) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/15/en/2019-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/15-taxation-research-and-development-tax-credits-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/15/en/2019-05-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 May 2019
 
@@ -129,7 +129,7 @@ Before the heading to [subpart GC](../2007/97-income-tax-act-2007.md#DLM1517067)
 
 #### 10 New subpart LY inserted (Research and development tax credits)
 
-After subpart LX, insert:
+After [subpart LU](../2007/97-income-tax-act-2007.md#DLM6037627), insert:
 
 > ### Subpart LY Research and development tax credits
 >
@@ -553,7 +553,7 @@ Replace [section OP 5(2)(bb)](../2007/97-income-tax-act-2007.md#DLM1519420) with
 
 > - (gb) income tax paid by crediting a research and development tax credit against income tax liability; or
 
-(2) In [section OB 7](../2007/97-income-tax-act-2007.md#DLM1518712), in the list of defined terms, insert “research and development tax credit”.
+(2) In [section OP 7](../2007/97-income-tax-act-2007.md#DLM1519425), in the list of defined terms, insert “research and development tax credit”.
 
 <a id="LMS110304"></a>
 
@@ -607,7 +607,7 @@ Before table O19, row 7, insert:
 
 (5) In the definition of **continuity provisions**, before paragraph (fb), insert:
 
-> - (fba) section LY 8 (Carry forward for remaining research and development tax credits):
+> - (fba) section LY 8 (Carry forward for remaining research and development tax credits); and
 
 (6) Insert, in appropriate alphabetical order:
 
@@ -620,7 +620,7 @@ Before table O19, row 7, insert:
 (8) In the definition of **goods**,—
 
 - (a) replace “in subpart MX (Tax credits for R&D tax losses)” with “in subparts LY (Research and development tax credits) and MX (Tax credits for R&D tax losses)”:
-- (b) replace “and EA 3 (Prepayments)” with “EA 3 (Prepayments), and GB 56 (Arrangements involving research and development tax credits)”.
+- (b) replace “EA 3 (Prepayments)” with “EA 3 (Prepayments), GB 56 (Arrangements involving research and development tax credits)”.
 
 (9) Insert, in appropriate alphabetical order:
 
@@ -805,7 +805,7 @@ After [section 36BD](../1994/166-tax-administration-act-1994.md#LMS32483), inser
 
 #### 29 Section 36C amended (Particulars furnished in electronic format)
 
-In [section 36C(1)](../1994/166-tax-administration-act-1994.md#DLM351151), replace “35, 36” with “33E, 35, 36, 36BE”.
+In [section 36C(1)](../1994/166-tax-administration-act-1994.md#DLM351151), replace “35, 36, 36A, 36AB, 36B, 36BB, 36BC, or 36BD,” with “33E, 35, 36, 36A, 36AB, 36B, 36BB, 36BC, 36BD, or 36BE”.
 
 <a id="LMS110348"></a>
 
