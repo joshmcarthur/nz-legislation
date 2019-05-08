@@ -9,9 +9,9 @@ assent: "1996-09-02"
 
 # Arbitration Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2019-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 8 May 2019
 
 **Assent:** 2 September 1996
 
@@ -756,6 +756,14 @@ and no procedure for the appointment of arbitrators has been agreed upon, the ap
 
 (3) The arbitral tribunal may rule on a plea referred to in paragraph (2) either as a preliminary question or in an award on the merits. If the arbitral tribunal rules on such a plea as a preliminary question, any party may request, within 30 days after having received notice of that ruling, the High Court to decide the matter, which decision shall be subject to no appeal; while such a request is pending, the arbitral tribunal may continue the arbitral proceedings and make an award.
 
+(4) To avoid doubt, it is declared that the failure to pursue a request made under paragraph (3) in a timely manner operates as a waiver of any right to later object to a ruling of the arbitral tribunal as to its jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 article 16(4): inserted, on 8 May 2019, by [section 4(1)](../2019/14-arbitration-amendment-act-2019.md#DLM7153613) of the Arbitration Amendment Act 2019 (2019 No 14).
+
+</details>
+
 <a id="DLM1075848"></a>
 
 ### Chapter 4A Interim measures and preliminary orders
@@ -1214,7 +1222,7 @@ In arbitral proceedings with more than 1 arbitrator, any decision of the arbitra
 
 (1) The award shall be made in writing and shall be signed by the arbitrator or arbitrators. In arbitral proceedings with more than 1 arbitrator, the signatures of the majority of all members of the arbitral tribunal shall suffice, provided that the reason for any omitted signature is stated.
 
-(2) The award shall state the reasons upon which it is based, unless the parties have agreed that no reasons are to be given or the award is an award on agreed terms under [article 30](#DLM405754).
+(2) The award shall state the reasons upon which it is based, unless the parties have agreed that no reasons are to be given or the award is an award on agreed terms under [article 30](#DLM405753).
 
 (3) The award shall state its date and the place of arbitration as determined in accordance with [article 20(1)](#DLM405742). The award shall be deemed to have been made at that place.
 
@@ -1275,7 +1283,7 @@ If the arbitral tribunal considers the request to be justified, it shall make th
   - (i) a party to the arbitration agreement was under some incapacity, or the said agreement is not valid under the law to which the parties have subjected it, or, failing any indication on that question, under the law of New Zealand; or
   - (ii) the party making the application was not given proper notice of the appointment of an arbitrator or of the arbitral proceedings or was otherwise unable to present that party’s case; or
   - (iii) the award deals with a dispute not contemplated by or not falling within the terms of the submission to arbitration, or contains decisions on matters beyond the scope of the submission to arbitration, provided that, if the decisions on matters submitted to arbitration can be separated from those not so submitted, only that part of the award which contains decisions on matters not submitted to arbitration may be set aside; or
-  - (iv) the composition of the arbitral tribunal or the arbitral procedure was not in accordance with the agreement of the parties, unless such agreement was in conflict with a provision of this schedule from which the parties cannot derogate, or, failing such agreement, was not in accordance with this schedule; or
+  - (iv) the composition of the arbitral tribunal or the arbitral procedure was not in accordance with the agreement of the parties, unless such agreement was in conflict with a provision of this Act from which the parties cannot derogate, or, failing such agreement, was not in accordance with this Act; or
 - (b) the High Court finds that—
   - (i) the subject matter of the dispute is not capable of settlement by arbitration under the law of New Zealand; or
   - (ii) the award is in conflict with the public policy of New Zealand.
@@ -1292,6 +1300,12 @@ If the arbitral tribunal considers the request to be justified, it shall make th
 - (b) a breach of the rules of natural justice occurred—
   - (i) during the arbitral proceedings; or
   - (ii) in connection with the making of the award.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 article 34(2)(a)(iv): replaced, on 8 May 2019, by [section 4(2)](../2019/14-arbitration-amendment-act-2019.md#DLM7153613) of the Arbitration Amendment Act 2019 (2019 No 14).
+
+</details>
 
 <a id="DLM405759"></a>
 
@@ -1363,7 +1377,7 @@ If the arbitral tribunal considers the request to be justified, it shall make th
 
 #### 1 Default appointment of arbitrators
 
-(1) For the purposes of [article 11](#DLM405731) of Schedule 1, the parties shall be taken as having agreed on the procedure for appointing the arbitrator or arbitrators set out in subclauses (2) to (5), unless the parties agree otherwise.
+(1) For the purposes of [article 11](#DLM405731) of Schedule 1, the parties shall be taken as having agreed on the procedure for appointing the arbitrator or arbitrators set out in subclauses (2) and (3), unless the parties agree otherwise.
 
 (2) In an arbitration with 3 arbitrators and 2 parties, each party shall appoint 1 arbitrator, and the 2 arbitrators thus appointed shall appoint the third arbitrator.
 
@@ -1375,18 +1389,17 @@ If the arbitral tribunal considers the request to be justified, it shall make th
 
 the parties shall agree on the person or persons to be appointed as arbitrator.
 
-(4) Where, under subclause (2) or subclause (3), or any other appointment procedure agreed upon by the parties,—
+(4) *\[Repealed\]*
 
-- (a) a party fails to act as required under such procedure; or
-- (b) the parties, or the arbitrators, are unable to reach an agreement expected of them under such procedure; or
-- (c) a third party, including an institution, fails to perform any function entrusted to it under such procedure,—
+(5) *\[Repealed\]*
 
-any party may, by written communication delivered to every such party, arbitrator or third party, specify the details of that person’s default and propose that, if that default is not remedied within the period specified in the communication (being not less than 7 days after the date on which the communication is received by all of the persons to whom it is delivered), a person named in the communication shall be appointed to such vacant office of arbitrator as is specified in the communication, or the arbitral tribunal shall consist only of the person or persons who have already been appointed to the office of arbitrator.
+<details><summary>Amendment history</summary>
 
-(5) If the default specified in the communication is not remedied within the period specified in the communication,—
+- Schedule 2 clause 1(1): amended, on 8 May 2019, by [section 5(1)](../2019/14-arbitration-amendment-act-2019.md#LMS182761) of the Arbitration Amendment Act 2019 (2019 No 14).
+- Schedule 2 clause 1(4): repealed, on 8 May 2019, by [section 5(2)](../2019/14-arbitration-amendment-act-2019.md#LMS182761) of the Arbitration Amendment Act 2019 (2019 No 14).
+- Schedule 2 clause 1(5): repealed, on 8 May 2019, by [section 5(2)](../2019/14-arbitration-amendment-act-2019.md#LMS182761) of the Arbitration Amendment Act 2019 (2019 No 14).
 
-- (a) the proposal made in the communication shall take effect as part of the arbitration agreement on the day after the expiration of that period; and
-- (b) the arbitration agreement shall be read with all necessary modifications accordingly.
+</details>
 
 <a id="DLM405764"></a>
 
@@ -1453,7 +1466,7 @@ any party may, by written communication delivered to every such party, arbitrato
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 article 3(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 2 clause 3(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1561,7 +1574,7 @@ the High Court may order the arbitral tribunal to release the award on such cond
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 article 7(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 2 clause 7(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1994,6 +2007,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Arbitration Amendment Act 2019](../2019/14-arbitration-amendment-act-2019.md#DLM7153600) (2019 No 14)
 
 [Arbitration Amendment Act 2016](../2016/53-arbitration-amendment-act-2016.md#DLM6943702) (2016 No 53)
 
