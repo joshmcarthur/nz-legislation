@@ -9,11 +9,19 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2017-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2019-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 May 2019
 
 **Assent:** 11 May 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -49,9 +57,15 @@ This Act is the Fire and Emergency New Zealand Act 2017.
 
 (5) [Sections 80 to 140](#DLM6888261) (which relate to levies) come into force on a date, not earlier than 1 July 2018, appointed by the Governor-General by Order in Council.
 
-(6) If [sections 80 to 140](#DLM6888261) are not previously brought into force under subsection (5), those sections come into force on 1 July 2019.
+(6) If [sections 80 to 140](#DLM6888261) are not previously brought into force under subsection (5), those sections come into force on 1 July 2024.
 
 (7) The rest of this Act comes into force on 1 July 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(6): amended, on 8 May 2019, by [section 4](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116988) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+
+</details>
 
 <a id="DLM6678607"></a>
 
@@ -2700,7 +2714,7 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 #### 141 Levy regulations
 
-(1) For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing a levy in respect of property that is insured against physical loss or damage.
+(1) For the purpose of this Part, the Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with [sections 142](#DLM6888398) and [143](#DLM6888400), make regulations prescribing a levy in respect of property that is insured against physical loss or damage.
 
 (2) The regulations must,—
 
@@ -2742,13 +2756,22 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 - (a) the purpose set out in [section 80](#DLM6888261); and
 - (b) the likely effect of the exemption or waiver on the cost-effectiveness and efficiency of the administration of the levy and this Part.
 
+(4A) Regulations prescribing a rate of levy under subsection (2) or (3)(a) or prescribing a maximum amount of levy under subsection (3)(b) must not come into force earlier than 4 months after the date on which they are published.
+
 (5) If the Minister recommends the making of regulations under subsection (3)(e) or (f), the Minister’s reasons must be published together with the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 141(1): amended, on 8 May 2019, by [section 5(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116989) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 141(4A): inserted, on 8 May 2019, by [section 5(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116989) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+
+</details>
 
 <a id="DLM6888398"></a>
 
 #### 142 Procedure for levy regulations
 
-(1) The Minister must, in at least every third financial year, estimate the amount of FENZ’s net costs for the next period of 3 financial years (the **period**).
+(1) The Minister must, in at least every third financial year, estimate the amount of FENZ’s net costs for an upcoming period specified by the Minister (the **period**).
 
 (2) For the purposes of subsection (1), FENZ’s net costs in a period are—
 
@@ -2757,14 +2780,16 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 (3) The Minister must then determine the portion of FENZ’s net costs for the period that are to be met by levies.
 
-(4) The Minister must then recommend the making of regulations under [section 141](#DLM6888397) to recover, in each year of the period, one-third of the portion of FENZ’s net costs for the period that the Minister has determined are to be met by levies.
-
-(5) In making a recommendation, the Minister must take into account the following (in addition to the purpose of this Part):
+(4) In making a determination, the Minister must take into account the following (in addition to the purpose of this Part):
 
 - (a) an estimate of the total number of motor vehicles in respect of which the levy is payable and the likelihood of any change in that number:
 - (b) an estimate of the total amount insured for insured properties and the likelihood of any change in that amount:
-- (c) an estimate of the total amount of exemptions and waivers from the payment of levy that are expected to apply in relation to the period:
-- (d) the benefit of maintaining the stability of each rate of the levy in the long term.
+- (c) an estimate of the total amount of exemptions and waivers from the payment of the levy that are expected to apply in relation to the period:
+- (d) any amount by which actual levy income received in a preceding period exceeded FENZ’s actual net costs in a preceding period:
+- (e) any amount by which actual levy income received in a preceding period was less than FENZ’s actual net costs in a preceding period:
+- (f) the benefit of maintaining the stability of each rate of the levy in the long term.
+
+(5) The Minister must then recommend the making of regulations under [section 141](#DLM6888397) to recover, in each year of the period, the annual portion of FENZ’s net costs for the period that the Minister has determined are to be met by levies.
 
 (6) The Minister may recommend the amendment of the regulations in the period to which they apply if the Minister is satisfied that—
 
@@ -2773,11 +2798,19 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 2012 No 2 [s 57](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3331500)
 
+<details><summary>Amendment history</summary>
+
+- Section 142(1): amended, on 8 May 2019, by [section 6(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116990) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 142(4): replaced, on 8 May 2019, by [section 6(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116990) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 142(5): replaced, on 8 May 2019, by [section 6(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116990) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+
+</details>
+
 <a id="DLM6888400"></a>
 
 #### 143 Consultation about levy regulations
 
-(1) The Minister must be reasonably satisfied that subsections (2) to (4) have been complied with before the Minister makes a recommendation under [section 142(4)](#DLM6888398).
+(1) The Minister must be reasonably satisfied that subsections (2) to (4) have been complied with before the Minister makes a determination under [section 142(3)](#DLM6888398).
 
 (2) FENZ must consult levy payers, policyholders, and any other persons that FENZ considers are likely to be substantially affected, or their representatives, about—
 
@@ -2797,10 +2830,17 @@ Interest payable to FENZ under this subpart is payable immediately and without t
 
 (5) Regulations made under [section 141](#DLM6888397) are not invalid on the grounds that—
 
-- (a) subsections (2) to (4) were not complied with before the Minister recommended the making of the regulations; or
+- (a) subsections (2) to (4) were not complied with before the Minister made a determination under [section 142(3)](#DLM6888398); or
 - (b) the consultation carried out was about a specific rate or specific rates of levy that differ from the rate or rates set in the regulations.
 
 2012 No 2 [s 60](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430556)
+
+<details><summary>Amendment history</summary>
+
+- Section 143(1): amended, on 8 May 2019, by [section 7(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116991) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Section 143(5)(a): amended, on 8 May 2019, by [section 7(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116991) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+
+</details>
 
 <a id="DLM6678744"></a>
 
@@ -5065,20 +5105,20 @@ In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2004/309-resourc
 
 In [regulation 2](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50043), revoke the definition of **fire authority**.
 
-**Legislative history**
+**Reprints notes**
 
-2016-06-30 Introduction (Bill 148–1)
+### 1 General
 
-2016-07-05 First reading and referral to Government Administration Committee
+This is a reprint of the Fire and Emergency New Zealand Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-12-22 Reported from Government Administration Committee (Bill 148–2)
+### 2 Legal status
 
-2017-02-15 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-05-02 Committee of the whole House (Bill 148–3)
+### 3 Editorial and format changes
 
-2017-05-04 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-05-11 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Internal Affairs.
+[Fire and Emergency New Zealand (Levy) Amendment Act 2019](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116980) (2019 No 16)
