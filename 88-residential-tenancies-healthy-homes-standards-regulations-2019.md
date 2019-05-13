@@ -10,7 +10,7 @@ gazetted: "2019-05-14"
 
 # Residential Tenancies (Healthy Homes Standards) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2019-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2019-05-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -752,7 +752,7 @@ In relation to [regulations 25](#LMS154159) and [26](#LMS154197), the section 13
 
 (1) If the landlord need not comply with [regulation 6](#LMS147214) because of an exemption in [regulation 30](#LMS148321) or [31](#LMS148303), the section 13A statement—
 
-- (a) need not include the information required by clauses 34 to 38; but
+- (a) need not include the information required by [regulations 34 to 38](#LMS182853); but
 - (b) must include—
   - (i) a statement to the effect that the landlord is exempt from the healthy homes standards and stating which exemption is relied on; and
   - (ii) a brief description of the circumstances giving rise to the exemption.
@@ -802,6 +802,10 @@ In relation to [regulations 25](#LMS154159) and [26](#LMS154197), the section 13
 #### 41 Amendments to Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016
 
 This Part amends the [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](../2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md#DLM6856200).
+
+2019-07-01
+
+[Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](../2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md#DLM6856200)
 
 <a id="LMS168843"></a>
 
