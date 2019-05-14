@@ -9,9 +9,9 @@ assent: "2017-05-15"
 
 # Education (Update) Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/20/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/20/en/2019-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 14 May 2019
 
 **Assent:** 15 May 2017
 
@@ -41,15 +41,14 @@ This Act is the Education (Update) Amendment Act 2017.
 
 (3) [Sections 128(2)](#DLM6928885) and [129(2)](#DLM6928887) come into force on 1 January 2018.
 
-(4) [Sections 5(4) to (6)](#DLM6928622), [11](#DLM6928652), [20(2) and (3)](#DLM6928663), [22](#DLM6928665), [25 to 29](#DLM6928668), [30(2)](#DLM6928674), [32 to 34](#DLM6928676), [36(2)](#DLM6928683), [38](#DLM6928687), [39(3)](#DLM6928716), [52](#DLM7167905), [67](#DLM6928780), [70](#DLM6928785), [71](#DLM6928788), [72(1), (3), and (4)](#DLM6928790), [98](#DLM7167927), [100(1)](#DLM6928848), [107](#DLM6928858), [120](#DLM6928871), [122(2)](#DLM6928875), [125](#DLM6928877), [131 to 135](#DLM6928894), [140](#DLM6928902), 131, [142](#DLM7167942), [156(4)](#DLM6929015) and [161(3)](#DLM6929049) come into force on the earlier of—
+(4) [Sections 22](#DLM6928665), [25](#DLM6928668), and [98](#DLM7167927) come into force on the date that [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 comes into force.
 
-- (a) a date appointed by the Governor-General by Order in Council; or
-- (b) 31 December 2019.
+(5) [Sections 39(4)](#DLM6928716), [41(2) and (5)](#DLM6928729), [43](#DLM6928733), [60](#DLM6928768), [68](#DLM6928781), and [158(2)](#DLM6929036) come into force on the earlier of—
 
-(5) [Sections 39(4)](#DLM6928716), [41(2) and (5)](#DLM6928729), [43](#DLM6928733), [60](#DLM6928768), [68](#DLM6928781), [95](#DLM6928843), and [158(2)](#DLM6929036) come into force on the earlier of—
+- (a) a date appointed by the Governor-General by Order in Council:
+- (b) 1 January 2023.
 
-- (a) a date appointed by the Governor-General by Order in Council; or
-- (b) 1 January 2020.
+(5A) [Section 95](#DLM6928843) comes into force on the date that [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 comes into force.
 
 (6) One or more orders may be made under subsections (4) and (5) bringing different provisions into force on different dates.
 
@@ -57,7 +56,9 @@ This Act is the Education (Update) Amendment Act 2017.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(5)(b): amended, on 24 October 2018, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 2(4): replaced, on 14 May 2019, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 2(5): replaced, on 14 May 2019, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 2(5A): inserted, on 14 May 2019, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -95,17 +96,17 @@ See section 2(2)
 
 See section 2(3)
 
-2020-01-01
+2019-05-14
+
+[Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+ss 22, 25, 95, and 98 (see s 2(4) and (5A) above)
+
+2023-01-01
 
 [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 or earlier by OIC (see section 2(5) and (6))
-
-2019-12-31
-
-[Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-or earlier by OIC (see section 2(4) and (6))
 
 <a id="DLM6928618"></a>
 
@@ -171,24 +172,19 @@ After [section 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 (3) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **registered school**, after “State school,”, insert “a State integrated school,”.
 
-(4) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “Parts 2, 3,”, insert “3A,”.
+(4) *\[Repealed\]*
 
-(5) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), repeal the definition of **correspondence school**.
+(5) *\[Repealed\]*
 
-(6) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in their appropriate alphabetical order:
+(6) *\[Repealed\]*
 
-> **community of online learning** means—
->
-> - (a) an enrolling community of online learning; or
-> - (b) a supplementary community of online learning
->
-> **enrolling community of online learning** means a registered school or other body corporate that has been accredited to enrol students in full-time online education
->
-> **online education** means primary or secondary education delivered wholly or substantially through the Internet
->
-> **supplementary community of online learning** means a registered school or other body corporate that has been accredited to provide online education to students enrolled at another school or an enrolling community of online learning
->
-> **tertiary education provider** has the same meaning as in section 159(1)
+<details><summary>Amendment history</summary>
+
+- Section 5(4): repealed, on 14 May 2019, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 5(5): repealed, on 14 May 2019, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 5(6): repealed, on 14 May 2019, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6928641"></a>
 
@@ -284,7 +280,13 @@ After [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 #### 11 Sections 7 and 7A repealed
 
-Repeal [sections 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+<details><summary>Amendment history</summary>
+
+- Section 11: repealed, on 14 May 2019, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928653"></a>
 
@@ -377,9 +379,16 @@ In [section 11M(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 (1) In [section 16(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “an integrated school” with “a State integrated school”.
 
-(2) In [section 16(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), delete “; or”.
+(2) *\[Repealed\]*
 
-(3) Repeal [section 16(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): repealed, on 14 May 2019, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 20(3): repealed, on 14 May 2019, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6928664"></a>
 
@@ -415,12 +424,9 @@ In [section 18AA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 Replace [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
 
-> #### 20 New Zealand citizens and residents between 6 and 16 must be enrolled at registered school or enrolling community of online learning
+> #### 20 New Zealand citizens and residents between 6 and 16 must be enrolled at registered school
 >
-> (1) Every person who is a New Zealand citizen or resident must, during the period beginning on the person’s sixth birthday and ending on the person’s 16th birthday, be enrolled at—
->
-> - (a) a registered school; or
-> - (b) an enrolling community of online learning.
+> (1) Every person who is a New Zealand citizen or resident must, during the period beginning on the person’s sixth birthday and ending on the person’s 16th birthday, be enrolled at a registered school.
 >
 > (2) Before a child’s seventh birthday, the child is not required to be enrolled at any school more than 3 kilometres walking distance from the child’s residence.
 >
@@ -428,46 +434,60 @@ Replace [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 >
 > (4) This section is subject to anything else in this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 25: amended, on 14 May 2019, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 25: amended, on 14 May 2019, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
 <a id="DLM6928670"></a>
 
 #### 26 Section 21 amended (Long term exemptions from enrolment)
 
-(1) In [section 21(1)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “registered school”, insert “or enrolling community of online learning”.
+<details><summary>Amendment history</summary>
 
-(2) Replace [section 21(8A) and (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
+- Section 26: repealed, on 14 May 2019, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
-> (8A) A certificate in force under subsection (1) or (3) expires when whichever of the following happens first:
->
-> - (a) the person to whom it applies turns 16:
-> - (b) the person to whom it applies enrols in a registered school:
-> - (c) the person to whom it applies enrols in an enrolling community of online learning.
->
-> (9) A certificate in force under subsection (1) or (3) does not expire when the person to whom it applies receives tuition from a supplementary community of online learning.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928671"></a>
 
 #### 27 Section 22 amended (Secretary may exempt from enrolment)
 
-In [section 22(1)(b)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “schools”, insert “or enrolling communities of online learning”.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 14 May 2019, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928672"></a>
 
 #### 28 Section 23 amended (Effect of exemption)
 
-(1) In [section 23(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “school”, insert “or enrolling community of online learning”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 23(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “school”, insert “or enrolling community of online learning”.
+- Section 28: repealed, on 14 May 2019, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928673"></a>
 
 #### 29 Section 24 amended (Penalty for failure to enrol)
 
-Replace [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
+<details><summary>Amendment history</summary>
 
-> (1) The parent of a person required by this Act to be enrolled at a registered school or enrolling community of online learning who fails or refuses to ensure that the person is enrolled at a registered school or enrolling community of online learning—
->
-> - (a) commits an offence; and
-> - (b) is liable on conviction to a fine not exceeding $3,000.
+- Section 29: repealed, on 14 May 2019, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928674"></a>
 
@@ -480,14 +500,7 @@ Replace [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 > - (a) a student who is required by section 20 to be enrolled at a registered school:
 > - (b) a student who is aged 4 or 5 and is enrolled at a registered school.
 
-(2) Replace [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
-
-> (1) Except as provided in this Act, every student of a registered school (other than a student enrolled in an enrolling community of online learning) who fits into either or both of the following categories is required to attend the school whenever it is open:
->
-> - (a) a student who is required by section 20 to be enrolled at a registered school:
-> - (b) a student who is aged 4 or 5 and is enrolled at a registered school.
->
-> (1A) Every student enrolled in, or receiving tuition from, a community of online learning must meet the attendance requirements prescribed in regulations made under section 35ZN.
+(2) *\[Repealed\]*
 
 (3) After [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
@@ -495,6 +508,12 @@ Replace [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 >
 > - (a) the child’s parents, the principal, and the Secretary may agree a plan to help the transition of the child to school, depending on the particular needs of the child; and
 > - (b) the child is required to attend school in accordance with the plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): repealed, on 14 May 2019, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6928675"></a>
 
@@ -506,40 +525,37 @@ In [section 25A(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 #### 32 Section 28 replaced (Secretary may require parents of certain children to enrol them at correspondence school)
 
-Replace [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
+<details><summary>Amendment history</summary>
 
-> #### 28 Secretary may require parents of certain children to enrol them at enrolling community of online learning
->
-> (1) The Secretary, by notice in writing to the parent of a student who has a certificate of exemption under section 26(1)(b)(i) or (ii), may call on the parent to—
->
-> - (a) have the student enrolled at an enrolling community of online learning specified in the notice; and
-> - (b) ensure that the student meets the attendance requirements prescribed in regulations made under section 35ZN.
->
-> (2) Enrolment under subsection (1) must be—
->
-> - (a) for the period of exemption, in the case of a student exempted under section 26(1)(b); and
-> - (b) until the student turns 16, or for a shorter period specified in the notice, in every other case.
->
-> (3) A parent who fails to comply with a notice under subsection (1) to have a student enrolled at an enrolling community of online learning—
->
-> - (a) commits an offence; and
-> - (b) is liable on conviction to a fine not exceeding $3,000.
+- Section 32: repealed, on 14 May 2019, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928678"></a>
 
 #### 33 Section 29 amended (Penalty for irregular attendance)
 
-Replace [section 29(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
+<details><summary>Amendment history</summary>
 
-> - (b) while enrolled at an enrolling community of online learning, does not meet the attendance requirements prescribed in regulations made under section 35ZN,—
+- Section 33: repealed, on 14 May 2019, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928679"></a>
 
 #### 34 Section 30 amended (Employment of school-age children)
 
-(1) In [section 30(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “a correspondence school” with “an enrolling community of online learning”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 30(1)(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “a correspondence school” with “an enrolling community of online learning”.
+- Section 34: repealed, on 14 May 2019, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928680"></a>
 
@@ -562,7 +578,13 @@ After [section 35G](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 (1) In [section 35Q(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “an integrated school” with “a State integrated school”.
 
-(2) In [section 35Q(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “a correspondence school” with “an enrolling community of online learning”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2): repealed, on 14 May 2019, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6928684"></a>
 
@@ -600,321 +622,13 @@ After [section 35R](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### 38 New Part 3A inserted
 
-After section 35S (as inserted by [section 37](#DLM6928684) of this Act), insert:
+<details><summary>Amendment history</summary>
 
-> ## Part 3A Communities of online learning
->
-> ### Accreditation and review of communities of online learning
->
-> #### 35T Provisional accreditation of communities of online learning
->
-> (1) Any of the following bodies may apply to the Minister for provisional accreditation as an enrolling community of online learning or a supplementary community of online learning:
->
-> - (a) a registered school:
-> - (b) a body corporate:
-> - (c) a tertiary education provider.
->
-> (2) The Minister may, by written notice to the applicant, provisionally accredit the body as a community of online learning if the Minister is satisfied that it meets, or is likely to meet, the criteria in section 35W(2).
->
-> (3) The Minister may set conditions on provisional accreditation under section 35X.
->
-> (4) The Minister has absolute discretion to refuse to provisionally accredit any body.
->
-> #### 35U Duration of provisional accreditation of communities of online learning and renewal of accreditation
->
-> (1) Provisional accreditation of a community of online learning continues—
->
-> - (a) for 12 months (unless it is cancelled earlier under section 35ZB); or
-> - (b) until the expiry of any period specified by the Minister under subsection (2).
->
-> (2) The Minister may renew the provisional accreditation only once, for a period specified by the Minister, if he or she is satisfied that—
->
-> - (a) exceptional circumstances exist in relation to the community of online learning; and
-> - (b) the community is likely to meet the criteria for full accreditation during that period.
->
-> (3) Renewal of provisional accreditation may be made subject to conditions under section 35X.
->
-> #### 35V Review of provisionally accredited communities of online learning
->
-> (1) As soon as practicable after the Minister provisionally accredits a community of online learning, the Secretary must inform the Chief Review Officer of the provisional accreditation.
->
-> (2) The Chief Review Officer must ensure that a review officer reviews any community of online learning that is provisionally accredited either—
->
-> - (a) between 6 and 12 months after the provisional accreditation; or
-> - (b) earlier, by agreement with the community of online learning.
->
-> (3) The Minister may request a further review of a community of online learning that has its provisional registration renewed under section 35U(2).
->
-> (4) The Chief Review Officer must ensure that a review officer who conducts a review under this section prepares a written report in relation to the review and gives copies of it to the Secretary and the community of online learning.
->
-> (5) A review officer’s written report on a review under this section must include the following information:
->
-> - (a) whether the community meets the criteria for full accreditation as an enrolling or a supplementary community of online learning, as the case may be:
-> - (b) if it does not meet the criteria, the areas in which improvement is required:
-> - (c) whether the community is complying with conditions imposed on its provisional accreditation.
->
-> (6) In addition to the requirements of this section, the Chief Review Officer must ensure that a provisionally accredited community of online learning is reviewed in accordance with Part 28.
->
-> #### 35W Full accreditation of communities of online learning
->
-> (1) The Minister may, by written notice to a provisionally accredited community of online learning, fully accredit the community if he or she is satisfied, having considered any report under section 35V(4) and any other information, that the community meets the criteria for full accreditation as an enrolling or a supplementary community of online learning in subsection (2).
->
-> (2) A community of online learning must have—
->
-> - (a) a learning environment and processes that are safe and secure for its students; and
-> - (b) an appropriate curriculum for teaching, learning, and assessment, and a tuition standard, suitable to the age range and level of its students; and
-> - (c) the capacity to meet its pastoral care and student well-being responsibilities; and
-> - (d) a system and processes to safely and securely collect, manage, and store student information, including achievement and enrolment information; and
-> - (e) equipment that is suitable for the curriculum being delivered, or to be delivered, and for the mode of online education delivery; and
-> - (f) directors or managers who are fit and proper persons; and
-> - (g) sound financial practices; and
-> - (h) premises, whether owned or leased, that are suitable for a community of online learning of its type.
->
-> #### 35X Conditions on accreditation of communities of online learning
->
-> (1) The Minister may set conditions on the provisional or full accreditation of a community of online learning, including conditions that—
->
-> - (a) specify who may be enrolled at the community and the enrolment process; and
-> - (b) specify the outcomes for student achievement that must be met; and
-> - (c) set a maximum roll; and
-> - (d) specify the year levels that may be taught; and
-> - (e) specify, for enrolling communities that are not registered schools, the number or percentage of teaching positions that must be filled by people holding a practising certificate or limited authority to teach.
->
-> (2) Conditions may be set for any or all of the following:
->
-> - (a) all communities of online learning:
-> - (b) a type of community of online learning:
-> - (c) a particular community of online learning.
->
-> (3) The Minister may amend or revoke conditions or impose new conditions, with the agreement of the community of online learning.
->
-> (4) The Minister may amend or revoke conditions or impose new conditions, without the agreement of the community of online learning only if the Minister has first——
->
-> - (a) given written notice to the community of the Minister’s intention; and
-> - (b) given the community a reasonable opportunity to respond to the notice; and
-> - (c) considered any submissions made by the community in response to the notice.
->
-> (5) The Minister must give written notice to the community of online learning of any changes to conditions made under subsection (4).
->
-> #### 35Y Review of accredited communities of online learning
->
-> (1) The Chief Review Officer must ensure that a review officer reviews any community of online learning that is accredited under section 35W, in accordance with this section.
->
-> (2) The Chief Review Officer must ensure that a review officer who conducts a review under this section prepares a written report in relation to the review and gives copies of it to the Secretary and the community of online learning.
->
-> (3) The report must include the following information:
->
-> - (a) whether the community meets the criteria for full accreditation:
-> - (b) if it does not meet the criteria, the areas in which improvement is required:
-> - (c) whether the community is complying with conditions imposed on its accreditation.
->
-> (4) In addition to the requirements of this section, the Chief Review Officer must ensure that a community accredited under section 35W is reviewed in accordance with Part 28.
->
-> ### Actions by Minister or Secretary in respect of communities of online learning
->
-> #### 35Z Application of interventions in communities of online learning
->
-> (1) The following interventions are available in respect of a community of online learning:
->
-> - (a) the Minister may require information:
-> - (b) the Minister may require that the community engage specialist help:
-> - (c) the Minister may require that the community prepare and carry out an action plan:
-> - (d) the Minister may require that the community comply with a performance notice issued by the Minister.
->
-> (2) The Minister may apply any of the interventions described in subsection (1) if he or she has reasonable grounds to believe that there is a risk to the operation of the community of online learning, or to the welfare or educational performance of its students.
->
-> (3) When applying an intervention, the Minister must apply whichever intervention he or she considers is reasonable to deal with the risk without intervening more than necessary.
->
-> (4) The application of any intervention does not preclude the application of any other intervention, either simultaneously or at any other time.
->
-> (5) The interventions in this section are in addition to any other interventions available under this Act.
->
-> #### 35ZA Minister’s actions in regard to accredited communities of online learning
->
-> (1) The Minister may take action in regard to a provisionally or fully accredited community of online learning if—
->
-> - (a) the Minister considers that the community is not meeting all or any of the criteria for provisional or full accreditation, as the case may be; or
-> - (b) a review conducted under section 35V or 35Y indicates that the community does not, or is likely not to, meet all or any of the criteria for its accreditation; or
-> - (c) the community has breached or is breaching its statutory duties in relation to the community under this or any other enactment; or
-> - (d) the Minister has reasonable grounds to believe that unlawful activity is occurring in the community of online learning.
->
-> (2) If the Minister decides to take action, the Minister may do 1 or more of the following:
->
-> - (a) issue the community of online learning with a notice to comply:
-> - (b) require the community to inform parents of the community’s students that it is not meeting the criteria for accreditation as a community of online learning:
-> - (c) impose conditions on the provisional or full accreditation of the community:
-> - (d) cancel the provisional or full accreditation of the community.
->
-> (3) Any action taken by the Minister under subsection (2) must be proportionate to the seriousness of the situation of the community of online learning.
->
-> #### 35ZB Cancellation of accreditation in particular cases
->
-> (1) The Minister may cancel the provisional or full accreditation of a community of online learning if he or she has reasonable grounds to believe that it is necessary to do so because—
->
-> - (a) the community no longer meets 1 or more of the criteria for provisional or full accreditation, as the case may be; or
-> - (b) the community is not complying with 1 or more of the conditions of its provisional or full accreditation, is not performing any relevant duties, or is not fulfilling its obligations under this Act; or
-> - (c) there is a risk to the operation of the community or the educational performance or welfare of the students.
->
-> (2) The Minister must, before cancelling accreditation under subsection (1), by written notice to the community, give 28 days’ notice of the cancellation and set out the reasons for the cancellation.
->
-> (3) Before cancelling the accreditation, the Minister must consider any responses received from the community within the 28-day notice period.
->
-> #### 35ZC Suspension of accreditation if welfare of students may be at risk
->
-> The Secretary may suspend the provisional or full accreditation of a community of online learning if he or she has reasonable grounds to believe that the welfare of the students of the community of online learning is at risk, and—
->
-> - (a) that it is unlikely that the risk can be managed by any practicable means other than by suspension of the accreditation; or
-> - (b) that, although the risk could be managed by means other than by suspension of the accreditation, the amount of time necessary to do so is likely, in the opinion of the Secretary, to be excessive.
->
-> ### Operation of communities of online learning
->
-> #### 35ZD Duties of communities of online learning
->
-> (1) A community of online learning must perform its functions and exercise its powers in such a way as to ensure that every student at the community is able to attain his or her highest possible standard in educational achievement.
->
-> (2) An enrolling community of online learning must also take all reasonable steps to ensure that—
->
-> - (a) students get good guidance and counselling; and
-> - (b) students in form 1 and above are provided with appropriate career education and guidance that is designed to prepare them to join the workforce or undertake further education or training when they leave secondary education; and
-> - (c) a student’s parents are told of matters that, in the opinion of the leader of the community of online learning,—
->   - (i) are preventing or slowing the student’s progress through the school; or
->   - (ii) are harming the student’s relationships within the community of online learning; and
-> - (d) it provides a safe emotional learning environment for its students.
->
-> (3) An enrolling community of online learning has overall responsibility for the programmes for its students and the students’ progress.
->
-> (4) A community of online learning operated by—
->
-> - (a) a State school must, when complying with subsection (1), have particular regard to any statement of National Education and Learning Priorities issued under section 1A:
-> - (b) a partnership school kura hourua, a school registered under section 35A, a body corporate, or a tertiary education provider must, when complying with subsection (1), have regard to any statement of National Education and Learning Priorities issued under section 1A.
->
-> (5) In subsection (2), **leader** has the meaning given to **professional leader** in section 348 and, in respect of a community of online learning not covered by that definition, means the person appointed by the community of online learning to undertake the responsibilities in subsection (2)(c).
->
-> #### 35ZE Enrolment at enrolling communities of online learning
->
-> (1) A person must not be enrolled at an enrolling community of online learning unless the person’s enrolment is in accordance with any conditions set by the Minister on accreditation of the community.
->
-> (2) A person who is enrolled at an enrolling community of online learning that is operated by a tertiary education provider is not, by reason only of the person’s enrolment in the community, also enrolled in the tertiary education provider.
->
-> #### 35ZF Fees for enrolment or tuition at communities of online learning
->
-> A community of online learning may charge fees to the categories of students specified in regulations made under section 35ZN.
->
-> #### 35ZG Suspensions and expulsions of students from enrolling communities of online learning to be notified to Secretary
->
-> (1) As soon as practicable after a student has been suspended from attendance at, or expelled from, an enrolling community of online learning that is not a registered school, the community must give the Secretary—
->
-> - (a) written notice of—
->   - (i) the student’s name and last known address; and
->   - (ii) the day on which the student was suspended or expelled or, if the student was first suspended and later expelled, the days on which the student was suspended and expelled, and the length of the suspension; and
-> - (b) a written statement of the reasons for the student’s suspension or expulsion.
->
-> (2) Unless the student is within a reasonable time reinstated or enrolled at another community of online learning or a registered school, the Secretary must (if the student is younger than 16) and may (if the student is 16 or older)—
->
-> - (a) arrange for the student to be enrolled at some other reasonably convenient registered school that the student can attend; or
-> - (b) direct the board of a State school that is not an integrated school to enrol the student at the school; and, in that case, the board must do so; or
-> - (c) direct a parent of the student to have the student enrolled at another community of online learning.
->
-> (3) The Secretary must not give a direction under subsection (2) unless he or she has made all reasonable attempts to consult the student, the student’s parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or able to advise on or help with, the student’s education or welfare.
->
-> (4) A direction under subsection (2)(b) overrides section 11P and the provisions of any enrolment scheme the school may have in place.
->
-> #### 35ZH Provision by community of online learning for students enrolled at enrolling community of online learning or State school
->
-> (1) Subject to subsections (2) to (4) of this section,—
->
-> - (a) students may,—
->   - (i) if enrolled at an enrolling community of online learning, receive tuition from another community of online learning or from, or at, a State school; or
->   - (ii) if enrolled at a State school, receive tuition from a community of online learning; and
-> - (b) the enrolling community of online learning or the board of the State school at which the students are enrolled may pay for the tuition.
->
-> (2) The arrangements described in subsection (1)—
->
-> - (a) may be entered into only by agreement between the communities of online learning involved or the community of online learning and the school involved, as the case may be; and
-> - (b) are subject to any conditions on the accreditation of the communities of online learning concerned.
->
-> (3) A community of online learning that is delivering tuition to a student enrolled at another community of learning or a State school may terminate that delivery before the end of the programme only if the student—
->
-> - (a) commits a serious breach of behaviour standards specified in the community’s conditions of accreditation; or
-> - (b) significantly fails to meet the course requirements specified in the community’s conditions of accreditation.
->
-> (4) Before a community of online learning terminates the tuition it must—
->
-> - (a) provide the parents and student (if applicable) with the reasons for the proposed action and provide a reasonable opportunity for them to respond; and
-> - (b) inform the enrolling school or enrolling community of online learning.
->
-> ### Grants, record keeping, and provision of accounts
->
-> #### 35ZI Grants for communities of online learning
->
-> (1) The Minister may make grants to fully and provisionally accredited communities of online learning out of money appropriated by Parliament for the purpose.
->
-> (2) The Minister must determine the amount of each grant made.
->
-> (3) A grant may be made unconditionally or subject to conditions determined by the Minister.
->
-> (4) A community of online learning to which a grant is made subject to conditions must take all reasonable steps to ensure that the conditions are complied with.
->
-> #### 35ZJ Record keeping in relation to grants made to communities of online learning
->
-> (1) This section applies to a community of online learning that is not a State school or a tertiary education provider.
->
-> (2) A community of online learning to which this section applies and to which a grant has been made under section 35ZI must ensure that records are kept—
->
-> - (a) in respect of the year in which the grant was made and the year after; and
-> - (b) in a manner approved by the Minister.
->
-> (3) The records must—
->
-> - (a) show fully and correctly all the financial transactions, assets, liabilities, and funds of the community of online learning; and
-> - (b) show that the conditions of the grant (if any) have been complied with; and
-> - (c) be available for inspection at all reasonable times by any employee of the Ministry approved by the Secretary for the purpose.
->
-> (4) For the purposes of this section and section 35ZK, the financial year of a community of learning ends—
->
-> - (a) at the close of the day specified by the Minister for the purpose; or
-> - (b) at the close of 30 June, if the Minister has not specified a day for the purpose.
->
-> #### 35ZK Providing accounts for communities of online learning to Secretary
->
-> As soon as practicable after the end of each financial year during which a community of online learning is required by section 35ZJ to keep records, it must—
->
-> - (a) prepare an income and expenditure account that shows all financial transactions of the community of online learning for that year; and
-> - (b) have the account audited by a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013); and
-> - (c) give the Secretary copies of the account and the audit report on it.
->
-> ### Register of communities of online learning, ceasing operation as community of online learning, and regulations
->
-> #### 35ZL Secretary must publish register of accredited communities of online learning
->
-> The Secretary must publish and maintain on the Ministry’s website a register that shows, in relation to each community of online learning, the following information:
->
-> - (a) its name and address:
-> - (b) whether it—
->   - (i) is an enrolling community of online learning or a supplementary community of online learning; and
->   - (ii) has provisional or full accreditation; and
-> - (c) any conditions on accreditation.
->
-> #### 35ZM Communities of online learning must advise Secretary if ceasing operation
->
-> A community of online learning that intends to cease to operate as a community of online learning must inform the Secretary—
->
-> - (a) that it will cease to operate; and
-> - (b) of the date on which it will cease to operate.
->
-> #### 35ZN Regulations relating to communities of online learning
->
-> The Governor-General may, by Order in Council, make regulations for communities of online learning, and the regulations may prescribe any or all of the following matters:
->
-> - (a) details about the application of the accreditation criteria, and the process for the application of the criteria, for provisional and full accreditation, which may be different for different types of body that apply and for enrolling and supplementary communities of online learning:
-> - (b) criteria for enrolment at an enrolling community, and different criteria may be fixed for all or any of the following:
->   - (i) different communities:
->   - (ii) communities of different classes or descriptions:
->   - (iii) early childhood, primary, and secondary classes at communities:
-> - (c) the categories of communities of online learning that may charge, and the categories of students that may be charged, fees for enrolment and tuition:
-> - (d) requirements for attendance in sections 20 and 25:
-> - (e) planning and reporting requirements:
-> - (f) any other matters contemplated by, or necessary for giving full effect to, the provisions of this Part.
+- Section 38: repealed, on 14 May 2019, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928716"></a>
 
@@ -926,11 +640,15 @@ After section 35S (as inserted by [section 37](#DLM6928684) of this Act), insert
 
 > **community of learning** means a community of learning approved by the Minister in accordance with section 71C
 
-(3) In [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
-
-> **community of online learning** has the meaning given in section 2(1)
+(3) *\[Repealed\]*
 
 (4) In [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), repeal the definition of **charter**.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(3): repealed, on 14 May 2019, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6928727"></a>
 
@@ -1153,13 +871,13 @@ After [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 #### 52 Section 78A amended (Powers of entry and inspection)
 
-(1) In [section 78A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “school”, insert “or community of online learning”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 78A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “school”, insert “or community”.
+- Section 52: repealed, on 14 May 2019, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
-(3) In [section 78A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “school”, insert “or community” in each place.
+</details>
 
-(4) In [section 78A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “school”, insert “or community of online learning”.
+*\[Repealed\]*
 
 <a id="DLM6928759"></a>
 
@@ -1374,7 +1092,13 @@ In the [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 #### 67 Section 81A repealed (Grants for correspondence schools)
 
-Repeal [section 81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+<details><summary>Amendment history</summary>
+
+- Section 67: repealed, on 14 May 2019, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928781"></a>
 
@@ -1443,43 +1167,49 @@ After [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### 70 Section 91A amended (Interpretation)
 
-In [section 91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
+<details><summary>Amendment history</summary>
 
-> **enrolling community of online learning** has the same meaning as in section 2(1)
+- Section 70: repealed, on 14 May 2019, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928788"></a>
 
 #### 71 Section 91B replaced (Application)
 
-Replace [section 91B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) with:
+<details><summary>Amendment history</summary>
 
-> #### 91B Application
->
-> Section 91C applies to every State school other than an enrolling community of online learning.
+- Section 71: repealed, on 14 May 2019, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928790"></a>
 
 #### 72 Section 92 amended (Interpretation)
 
-(1) In [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), repeal the definition of **correspondence school**.
+(1) *\[Repealed\]*
 
 (2) In [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), repeal the definition of **integrated**.
 
-(3) In [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **special institution**, repeal paragraph (b).
+(3) *\[Repealed\]*
 
-(4) In [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in their appropriate alphabetical order:
-
-> **community of online learning** has the same meaning as in section 2(1)
->
-> **enrolling community of online learning** has the same meaning as in section 2(1)
->
-> **online education** has the same meaning as in section 2(1)
->
-> **supplementary community of online learning** has the same meaning as in section 2(1)
+(4) *\[Repealed\]*
 
 (5) In [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
 
 > **integrated** has the same meaning as in section 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): repealed, on 14 May 2019, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 72(3): repealed, on 14 May 2019, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 72(4): repealed, on 14 May 2019, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6928804"></a>
 
@@ -1897,7 +1627,7 @@ Repeal [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 >
 > - (a) the board of any State school (within the meaning of section 2(1)):
 > - (b) *\[Repealed\]*
-> - (c) a community of online learning:
+> - (c) *\[Repealed\]*
 > - (d) the service provider who operates any licensed early childhood service (within the meaning of section 309) or any certificated playgroup:
 > - (e) the managers of any school registered under section 35A.
 >
@@ -1909,6 +1639,7 @@ Repeal [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <details><summary>Amendment history</summary>
 
+- Section 98(1): amended, on 14 May 2019, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 98(1): amended, on 24 October 2018, by [section 23(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 
 </details>
@@ -1931,13 +1662,19 @@ Before [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 #### 100 Section 145 amended (Interpretation)
 
-(1) In [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), repeal the definition of **correspondence school**.
+(1) *\[Repealed\]*
 
 (2) In [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), repeal the definition of **integrated school**.
 
 (3) In [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
 
 > **State integrated school** has the same meaning as in section 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 100(1): repealed, on 14 May 2019, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6928853"></a>
 
@@ -1983,7 +1720,13 @@ In [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 107 Section 152 repealed (Correspondence schools)
 
-Repeal [section 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+<details><summary>Amendment history</summary>
+
+- Section 107: repealed, on 14 May 2019, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928859"></a>
 
@@ -2154,9 +1897,13 @@ In [section 156AC(1) and (4)](https://github.com/joshmcarthur/nz-legislation/blo
 
 #### 120 Section 158A amended (Interpretation)
 
-In [section 158A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
+<details><summary>Amendment history</summary>
 
-> **enrolling community of online learning** has the same meaning as in section 2(1)
+- Section 120: repealed, on 14 May 2019, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928874"></a>
 
@@ -2172,7 +1919,13 @@ After [section 158G(b)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 (1) In [section 158R(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “an integrated school” with “a State integrated school”.
 
-(2) In [section 158R(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “a correspondence school” with “an enrolling community of online learning”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 122(2): repealed, on 14 May 2019, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM7167934"></a>
 
@@ -2194,13 +1947,13 @@ In [section 159AAA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 125 Section 159 amended (Interpretation)
 
-(1) In [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
+<details><summary>Amendment history</summary>
 
-> **enrolling community of online learning** has the same meaning as in section 2(1)
+- Section 125: repealed, on 14 May 2019, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
-(2) In [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace the definition of **private training establishment** with:
+</details>
 
-> **private training establishment** means an establishment, other than an institution, that provides post-school education or vocational training and includes an establishment that is accredited as a community of online learning
+*\[Repealed\]*
 
 <a id="DLM6928883"></a>
 
@@ -2307,43 +2060,61 @@ After [section 159F](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 #### 131 Section 192 amended (Powers of institutions)
 
-After [section 192(2)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
+<details><summary>Amendment history</summary>
 
-> - (ac) in the case of an institution that is accredited to be a community of online learning, functions characteristic of a body that is a community of online learning; or
+- Section 131: repealed, on 14 May 2019, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928895"></a>
 
 #### 132 Section 238D amended (Interpretation)
 
-In [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **provider**, after paragraph (a), insert:
+<details><summary>Amendment history</summary>
 
-> - (aa) an enrolling community of online learning; or
+- Section 132: repealed, on 14 May 2019, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928897"></a>
 
 #### 133 Section 238I amended (Purpose and administration of export education levy)
 
-In [section 238I(1A) and (1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “establishment”, insert “or enrolling community of online learning” in each place.
+<details><summary>Amendment history</summary>
+
+- Section 133: repealed, on 14 May 2019, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928898"></a>
 
 #### 134 Section 246 amended (Interpretation)
 
-(1) In [section 246](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **relevant school**, after paragraph (c), insert:
+<details><summary>Amendment history</summary>
 
-> - (ca) a community of online learning; or
+- Section 134: repealed, on 14 May 2019, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
-(2) In [section 246](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
+</details>
 
-> **community of online learning** has the meaning given by section 2(1)
+*\[Repealed\]*
 
 <a id="DLM7167937"></a>
 
 #### 135 Section 253 amended (Rules)
 
-After [section 253(1)(gb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
+<details><summary>Amendment history</summary>
 
-> - (gc) prescribing quality assurance requirements that must be met by communities of online learning:
+- Section 135: repealed, on 14 May 2019, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928900"></a>
 
@@ -2373,13 +2144,13 @@ In [section 319J(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 #### 140 Section 342 amended (Interpretation)
 
-(1) In [section 342](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in its appropriate alphabetical order:
+<details><summary>Amendment history</summary>
 
-> **community of online learning** has the same meaning as in section 2(1)
+- Section 140: repealed, on 14 May 2019, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
-(2) In [section 342](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **education provider**, after paragraph (b), insert:
+</details>
 
-> - (ba) a community of online learning; and
+*\[Repealed\]*
 
 <a id="DLM7167940"></a>
 
@@ -2397,13 +2168,13 @@ After [section 350](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### 142 Section 350A replaced (Special provision for chief executive of correspondence school)
 
-Replace section 350A with:
+<details><summary>Amendment history</summary>
 
-> #### 350A Special provision for chief executive of enrolling community of online learning that was correspondence school
->
-> (1) The chief executive of the enrolling community of online learning that was a correspondence school immediately before the commencement of this section is not required to be registered.
->
-> (2) This section overrides sections 349 and 350.
+- Section 142: repealed, on 14 May 2019, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6928908"></a>
 
@@ -3283,7 +3054,7 @@ After [Part 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >
 > #### 4 Interpretation
 >
-> In this schedule, unless the context otherwise requires,—
+> In this Part, unless the context otherwise requires,—
 >
 > **assets** has the same meaning as in clause 2 of Schedule 20
 >
@@ -3351,19 +3122,14 @@ After [Part 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >
 > (3) This clause overrides section 5B(3) and (4).
 
-(4) After Part 5 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
+(4) *\[Repealed\]*
 
-> ## Part 6 Provisions relating to communities of online learning
->
-> #### 12 Transitional provisions relating to communities of online learning
->
-> (1) A school that was, immediately before the commencement of this clause, a correspondence school is to be treated as fully accredited as an enrolling community of online learning.
->
-> (2) A school that was, immediately before the commencement of this clause, a correspondence school offering early childhood education classes may continue to offer such classes.
->
-> (3) Every person who is lawfully enrolled at a correspondence school immediately before the commencement of this clause and who is entitled under section 3 to a free education at a State school is to be treated as having been enrolled at that school.
->
-> (4) In this clause, **enrolling community of online learning** has the same meaning as in section 2(1).
+<details><summary>Amendment history</summary>
+
+- Section 156(2): amended, on 14 May 2019, by [section 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 156(4): repealed, on 14 May 2019, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
 
 <a id="DLM6929035"></a>
 
@@ -3390,13 +3156,13 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > (2) A board must prepare its first strategic plan and annual implementation plan when required by regulations made under section 118A to do so.
 >
-> (2A) If, at the commencement of this clause, a board has a charter in effect for the 2019 year, the charter will be treated as the board’s first strategic plan.
+> (2A) If, at the commencement of this clause, a board has a charter in effect for the 2022 year, the charter will be treated as the board’s first strategic plan.
 >
-> (2B) If a board’s strategic plan is its 2019 school charter, the statement of variance is not required to include a comparison with an annual implementation plan.
+> (2B) If a board’s strategic plan is its 2022 school charter, the statement of variance is not required to include a comparison with an annual implementation plan.
 >
-> (2C) However, a board with a 2019 school charter as its strategic plan must continue to update the annually updated sections of its charter until its first annual implementation plan is required under regulations made under section 118A.
+> (2C) However, a board with a 2022 school charter as its strategic plan must continue to update the annually updated sections of its charter until its first annual implementation plan is required under regulations made under section 118A.
 >
-> (2D) The annually updated sections of a 2019 school charter must be updated no later than a date fixed by the Secretary.
+> (2D) The annually updated sections of a 2022 school charter must be updated no later than a date fixed by the Secretary.
 >
 > (3) A board that has been accredited as a community of online learning must fulfil any requirements specified in regulations made under section 35ZN.
 >
@@ -3450,7 +3216,7 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > (1) A strategic plan expires 3 years after the plan takes effect.
 >
-> (2) However, a 2019 school charter (which is a document that is to be treated as a board’s first strategic plan) expires when replaced by a strategic plan adopted in accordance with regulations made under section 118A.
+> (2) However, a 2022 school charter (which is a document that is to be treated as a board’s first strategic plan) expires when replaced by a strategic plan adopted in accordance with regulations made under section 118A.
 >
 > (3) If there is no new plan to replace the expired plan, the expired plan will continue to apply for a period approved by the Secretary.
 >
@@ -3484,6 +3250,7 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 
 <details><summary>Amendment history</summary>
 
+- Section 158(2): amended, on 14 May 2019, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 158(2): amended, on 24 October 2018, by [section 23(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 158(2): amended, on 24 October 2018, by [section 23(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 158(2): amended, on 24 October 2018, by [section 23(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
@@ -3530,7 +3297,7 @@ The [Private Schools Conditional Integration Act 1975](https://github.com/joshmc
 
 (2) Amend the enactments specified in [Part 2](#DLM6929129) of Schedule 3 as set out in that Part.
 
-(3) Amend the enactments specified in [Part 3](#DLM6929134) of Schedule 3 as set out in that Part.
+(3) *\[Repealed\]*
 
 2017-05-19
 
@@ -3544,11 +3311,11 @@ Section 161(1)
 
 Section 161(2)
 
-2019-12-31
+<details><summary>Amendment history</summary>
 
-[Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) [Taranaki Scholarships Trust Board Act 1957](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM317731) [Vulnerable Children Act 2014](../2014/40-vulnerable-children-act-2014.md#DLM5501600)
+- Section 161(3): repealed, on 14 May 2019, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
-or earlier by OIC (see section 2(4) and (6). Section 161(3)
+</details>
 
 <a id="DLM6929050"></a>
 
@@ -4128,37 +3895,11 @@ In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, delete “Ca
 
 ### Part 3
 
-<a id="DLM6929135"></a>
+<details><summary>Amendment history</summary>
 
-#### Crown Entities Act 2004 (2004 No 115)
+- Schedule 3 Part 3: repealed, on 14 May 2019, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
-In [section 7(1)(d)](../2004/115-crown-entities-act-2004.md#DLM329641), delete “(including correspondence schools)”.
-
-<a id="DLM6929137"></a>
-
-#### Social Security Act 1964 (1964 No 136)
-
-In [section 60RAB(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “a school that is currently designated under section 152(1) of the Education Act 1989 as a correspondence school” with “Te Aho o Te Kura Pounamu The Correspondence School”.
-
-<a id="DLM6929138"></a>
-
-#### Taranaki Scholarships Trust Board Act 1957 (1957 No 108)
-
-In [section 2](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM317737), insert in its appropriate alphabetical order:
-
-> **enrolling community of online learning** has the same meaning as in section 2(1) of the Education Act 1989
-
-In [section 12(4)](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM317766), replace “a correspondence school” with “an enrolling community of online learning”.
-
-In [section 12(5)](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM317766), replace “a correspondence school established by the Minister of Education” with “an enrolling community of online learning”.
-
-<a id="DLM6929141"></a>
-
-#### Vulnerable Children Act 2014 (2014 No 40)
-
-In [Schedule 1](../2014/40-vulnerable-children-act-2014.md#DLM6006325), after item (27), insert:
-
-> (27A) education services provided by a community of online learning (as defined in section 2(1) of the Education Act 1989):
+</details>
 
 **Reprints notes**
 
@@ -4175,5 +3916,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Amendment Act 2019 (2019 No 18): Part 2 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md)
 
 Education Amendment Act 2018 (2018 No 40): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
