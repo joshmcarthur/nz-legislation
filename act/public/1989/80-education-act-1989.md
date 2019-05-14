@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2019-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 14 May 2019
 
 **Assent:** 29 September 1989
 
@@ -631,6 +631,20 @@ The Minister may, by notice in the *Gazette*, exempt international students of a
 <details><summary>Amendment history</summary>
 
 - Section 5C: inserted, on 3 July 2017, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+
+</details>
+
+<a id="LMS199725"></a>
+
+#### 5D Publication of mid-term dates
+
+(1) The Minister must, before 1 July in any year, publish in the *Gazette* (by reference to specific dates) the mid-term start dates for the following year.
+
+(2) A mid-term start date must be the Monday that is closest to the date that is halfway between the first and last dates of a term.
+
+<details><summary>Amendment history</summary>
+
+- Section 5D: inserted, on 14 May 2019, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -1387,7 +1401,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 
 #### 11PB Enrolment schemes of certain State schools
 
-(1) [Sections 11A to 11PA](#DLM177484) apply to Kura Kaupapa Maori, designated character schools, State integrated schools, State schools that are accredited as enrolling communities of online learning, and special schools, and to their enrolment schemes, subject to the following modifications:
+(1) [Sections 11A to 11PA](#DLM177484) apply to Kura Kaupapa Maori, designated character schools, State integrated schools,  and special schools, and to their enrolment schemes, subject to the following modifications:
 
 - (a) all references to overcrowding or the likelihood of overcrowding must be read as if they were references to there being, or being likely to be, more applicants for enrolments at the school than there are places available; and
 - (b) the enrolment scheme need not define a home zone for the school, nor provide for balloting of applicants who live outside any home zone, but must accord priority to applicants for whom the school is a reasonably convenient school; and
@@ -1395,7 +1409,7 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
   - (i) subsection (1) applies as if paragraph (a) read “a general description of the enrolment scheme”; and
   - (ii) subsection (2) applies as if paragraphs (a) to (c) were replaced with the words “the likely number of places available and the significant pre-enrolment dates and procedures that will apply”; and
   - (iii) subsection (3)(b) does not apply; and
-- (ca) in the case of an enrolling community of online learning operated by a State school, the application of the sections must not result in inconsistency with conditions set by the Minister under section 35X; and
+- (ca) *\[Repealed\]*
 - (d) in the case of a Kura Kaupapa Maori, the application of the sections must not result in inconsistency with [section 156](#DLM182464); and
 - (e) in the case of a designated character school, the application of the sections must not result in inconsistency with the school's charter or [section 156](#DLM182464); and
 - (f) in the case of a State integrated school, the application of the sections must not result in inconsistency with the school's integration agreement or [Part 33](#DLM7270018).
@@ -1405,8 +1419,9 @@ In [sections 11C to 11PB](#DLM177801), unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 11PB: inserted, on 8 July 2000, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11PB(1): amended, on 14 May 2019, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 11PB(1): amended, on 19 May 2017, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 11PB(1)(ca): inserted, on 19 May 2017, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 11PB(1)(ca): repealed, on 14 May 2019, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 11PB(1)(d): amended, on 19 May 2017, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 11PB(1)(f): amended, on 19 May 2017, by [section 19(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 11PB(1)(f): amended, on 19 May 2017, by [section 19(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
@@ -1620,11 +1635,17 @@ The purpose of the provisions of this Act concerning the standing-down, suspensi
 
 #### 17B Who may attend board meeting concerning suspensions
 
-If a student has been suspended, the student, the student's parents, and their representatives are entitled to attend at least 1 meeting of the board and speak at that meeting, and to have their views considered by the board before it decides whether to lift or extend the suspension or exclude or expel the student (whether under [section 15](#DLM177888) or [section 17](#DLM177895)).
+(1) If a student has been suspended, the student, the student's parents, and their representatives are entitled to attend at least 1 meeting of the board and speak at that meeting, and to have their views considered by the board before it decides whether to lift or extend the suspension or exclude or expel the student (whether under [section 15](#DLM177888) or [section 17](#DLM177895)).
+
+(2) Instead of attending and speaking at a meeting of the board in person, the student, the student’s parents, and their representatives may attend and speak by way of telephone conference or video link.
+
+(3) A telephone conference or video link may be used only if the student and his or her parents have requested the use of a telephone conference or video link (as the case may be).
 
 <details><summary>Amendment history</summary>
 
 - Sections 17B: inserted, on 12 July 1999, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 17B(2): inserted, on 14 May 2019, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 17B(3): inserted, on 14 May 2019, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -1826,19 +1847,19 @@ that the student has been precluded, and why.
 
 <a id="DLM178225"></a>
 
-#### 20 New Zealand citizens and residents between 6 and 16 to go to school
+#### 20 New Zealand citizens and residents between 6 and 16 must be enrolled at registered school
 
-(1) Except as provided in this Act, every person who is not an international student is required to be enrolled at a registered school at all times during the period beginning on the person's sixth birthday and ending on the person's 16th birthday.
+(1) Every person who is a New Zealand citizen or resident must, during the period beginning on the person’s sixth birthday and ending on the person’s 16th birthday, be enrolled at a registered school.
 
-(2) Before a child's seventh birthday, the child is not required to be enrolled at any school more than 3 kilometres walking distance from the child's residence.
+(2) Before a child’s seventh birthday, the child is not required to be enrolled at any school more than 3 kilometres walking distance from the child’s residence.
 
-1964 No 135 [ss 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+(3) Subsections (1) and (2) do not apply to international students.
+
+(4) This section is subject to anything else in this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 20 heading: amended, on 1 January 1993, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 20(1): amended, on 30 August 2011, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 20(1): amended, on 1 January 1993, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 20: replaced, on 14 May 2019, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -2212,7 +2233,7 @@ commits an offence, and is liable on conviction to a fine not exceeding an amoun
 
 (3) The imposition of a penalty under this section does not affect or restrict the operation of any provision of the [Oranga Tamariki Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
-1964 No 135[ss 119(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+1964 No 135 [ss 119(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
@@ -2679,11 +2700,13 @@ The criteria for registration as a private school under [section 35A](#DLM178265
 - (d) has equipment that is suitable for the curriculum being delivered or to be delivered at the school; and
 - (e) has a curriculum for teaching, learning, and assessment and makes details of the curriculum and its programme for delivery available for parents; and
 - (f) has suitable tuition standards, as described in [section 35F](#DLM3487044); and
-- (g) has managers who are fit and proper persons (as described in [section 35G](#DLM3487045)) to be managers of a private school.
+- (g) has managers who are fit and proper persons (as described in [section 35G](#DLM3487045)) to be managers of a private school; and
+- (h) is a physically and emotionally safe place for students.
 
 <details><summary>Amendment history</summary>
 
 - Section 35C: replaced, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35C(h): inserted, on 14 May 2019, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -2890,16 +2913,13 @@ The managers of a school registered under [section 35A](#DLM178265) that is abou
 
 #### 35K Suspension of registration if welfare of students may be at risk
 
-The Secretary may at any time suspend the registration of a school registered under [section 35A](#DLM178265) if he or she has reasonable grounds to believe that the welfare of the students at the school is at risk, and—
-
-- (a) that it is unlikely that the risk can be managed by any practicable means other than by suspension of the registration; or
-- (b) that, although the risk could be managed by means other than by suspension of the registration, the amount of time necessary to do so is likely, in the opinion of the Secretary, to be excessive.
-
 <details><summary>Amendment history</summary>
 
-- Section 35K: inserted, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35K: repealed, on 14 May 2019, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3487053"></a>
 
@@ -2910,14 +2930,12 @@ The Secretary may at any time suspend the registration of a school registered un
 - (a) is satisfied that the managers of the school have complied with all requirements imposed by him or her under any of paragraphs (a) to (c) of [section 35J(2)](#DLM3487051); or
 - (b) cancels the school's registration under [section 35M](#DLM3487054).
 
-(2) Suspension under [section 35K](#DLM3487052) continues until the Secretary—
-
-- (a) is satisfied that the welfare of the students at the school is no longer at risk; or
-- (b) cancels the school's registration under [section 35M](#DLM3487054), after taking action under [section 35J(2)](#DLM3487051).
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 35L: inserted, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35L(2): repealed, on 14 May 2019, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -7157,6 +7175,42 @@ The provisions set out in [Schedule 6](#DLM187901) apply to boards.
 
 </details>
 
+<a id="LMS203111"></a>
+
+#### 118A Regulations about planning, implementation, monitoring, and reporting
+
+(1) The Governor-General may, by Order in Council, make regulations that make provision for 1 or more of the following:
+
+- (a) the development of school strategic plans and annual implementation plans under clauses 7 to 10 of Schedule 6; and
+- (b) the monitoring of and reporting of a board’s performance under clause 11 of Schedule 6; and
+- (c) the monitoring of and reporting on the performance of a school’s students under section 62; and
+- (d) the preparation and delivery of statements of variance and annual reports under section 87.
+
+(2) Without limiting subsection (1), the regulations may make provision in relation to 1 or more of the following:
+
+- (a) the form of plans:
+- (b) matters that must be dealt with in plans:
+- (c) when plans must be prepared or submitted:
+- (d) requirements for consultation in the development and implementation of plans:
+- (da) requirements for how and when plans are amended or expire:
+- (e) the information that must be included in a statement of variance under section 87(1)(a):
+- (f) the form of statements of variance:
+- (g) the information that must be included in an annual report under section 87(2)(a):
+- (h) the form and contents of annual reports, including financial statements:
+- (i) the form of reports on the performance of a school’s students:
+- (j) the information that must be included in reports on the performance of a school’s students:
+- (k) any other matters contemplated by, or necessary for giving full effect to, any of the following provisions:
+  - (i) section 60A(1)(c):
+  - (ii) section 62:
+  - (iii) sections 87 to 87AB:
+  - (iv) clauses 7 to 11 of Schedule 6.
+
+<details><summary>Amendment history</summary>
+
+- Section 118A: inserted, on 14 May 2019, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+
+</details>
+
 <a id="DLM180870"></a>
 
 #### 119 Savings
@@ -8551,7 +8605,7 @@ Nothing in [section 139AAA](#DLM5879803) or [139AAB](#DLM5879812) limits or affe
 <details><summary>Amendment history</summary>
 
 - Section 139B: inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
-- Section 139B heading: amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 139B heading: replaced, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 139B(1): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 139B(2): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
@@ -8707,14 +8761,17 @@ to the Department of Education, or to the Director-General or Director of Educat
 
 #### 144A Secretary may require information for proper administration of Act
 
-(1) The Secretary may, by written notice to—
+(1AAA) The Secretary may, by written notice that complies with subsection (1AAB), require any of the following individuals or bodies to provide information:
 
-- (a) the board of any State school (within the meaning of [section 2(1)](#DLM175965)); or
-- (ab) *\[Repealed\]*
-- (b) the service provider who operates any licensed early childhood service (within the meaning of [section 309](#DLM187091)) or any certificated playgroup; or
-- (c) the managers of any school registered under [section 35A](#DLM178265),—
+- (a) the board of any State school (within the meaning of [section 2(1)](#DLM175965)):
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) the service provider who operates any licensed early childhood service (within the meaning of [section 309](#DLM187091)) or any certificated playgroup:
+- (e) the managers of any school registered under [section 35A](#DLM178265).
 
-require the board, service provider, or managers to give the Secretary, within a time specified in the notice, any information specified in the notice; and the board, service provider, or managers shall within that time give the Secretary in writing all information so required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
+(1AAB) The notice must specify the information required and the time period within which it must be provided.
+
+(1) The individual or body concerned must, within the specified time period, provide all information required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
 
 (1A) Information required by the Secretary under this section that identifies individuals may be used only for the following purposes:
 
@@ -8724,21 +8781,19 @@ require the board, service provider, or managers to give the Secretary, within a
 
 (2) For the purposes of the provisions of this Act relating to the registration and inspection of private schools, the following information is relevant to the question of whether or not a school meets the criteria for registration as a private school:
 
-- (a) information that is required under subsection (1) to be given to the Secretary; and
+- (a) information that is required under this section to be given to the Secretary; and
 - (b) information that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 144A: inserted, on 23 July 1990, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 144A heading: amended, on 25 October 2001, by [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 144A(1): amended, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Section 144A(1): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 144A(1): amended, on 25 October 2001, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 144A(1)(ab): repealed, on 24 October 2018, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
-- Section 144A(1)(b): replaced, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 144A(1)(c): amended, on 21 December 2010, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 144A(1AAA): inserted, on 14 May 2019, by [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 144A(1AAB): inserted, on 14 May 2019, by [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 144A(1): replaced, on 14 May 2019, by [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 144A(1A): inserted, on 25 October 2001, by [section 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 144A(2): replaced, on 21 December 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 144A(2)(a): amended, on 14 May 2019, by [section 98(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
 
@@ -12111,7 +12166,15 @@ and a reference in any other Act to an institution established under this Act sh
   - (iii) a university is characterised by a wide diversity of teaching and research, especially at a higher level, that maintains, advances, disseminates, and assists the application of, knowledge, develops intellectual independence, and promotes community learning:
   - (iv) a wananga is characterised by teaching and research that maintains, advances, and disseminates knowledge and develops intellectual independence, and assists the application of knowledge regarding ahuatanga Maori (Maori tradition) according to tikanga Maori (Maori custom).
 
-(5) The Minister may, on the recommendation of the council of the institution concerned, change the name of an institution by notice published in the *Gazette*.
+(5) In the case of a college of education, polytechnic, specialist college, or wananga, the Minister may, on the recommendation of its council, change the name of the college of education, polytechnic, specialist college, or wananga by notice published in the *Gazette*.
+
+(6) In the case of a university, its name may be changed if the procedure set out in subsections (7) to (9) is followed.
+
+(7) The university must give written notice to the Minister of the proposed name change.
+
+(8) If notice is given, the Minister must present the proposal to the House of Representatives.
+
+(9) If the House of Representatives, by resolution, accepts the proposed name change, the Minister must change the name of the university by notice published in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
@@ -12120,6 +12183,11 @@ and a reference in any other Act to an institution established under this Act sh
 - Section 162(3)(ab): inserted, on 1 January 2003, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 162(4): amended, on 1 January 2003, by[section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 162(4)(b)(iia): inserted, on 1 January 2003, by [section 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 162(5): replaced, on 14 May 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 162(6): inserted, on 14 May 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 162(7): inserted, on 14 May 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 162(8): inserted, on 14 May 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 162(9): inserted, on 14 May 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -23377,14 +23445,22 @@ The collective and individual duties of members of the Teaching Council are set 
 - (c) to identify and disseminate best practice in teaching and leadership and foster the education profession’s continued development in light of research, and evidence of changes in society and technology:
 - (d) to carry out the functions under [Part 31](#DLM6526226) relating to teacher registration:
 - (e) to establish and maintain any criteria for teacher registration under [Part 31](#DLM6526226) that the Teaching Council considers necessary or desirable:
+- (ea) to review, at any time, the criteria for teacher registration established under paragraph (e) and, after consultation with the Minister,—
+  - (i) vary, delete, or replace 1 or more of the criteria; or
+  - (ii) add 1 or more criteria; or
+  - (iii) delete all of the criteria and substitute new criteria:
 - (f) to establish and maintain standards for qualifications that lead to teacher registration:
+- (fa) to review, at any time, the standards for qualifications established under paragraph (f) and, after consultation with the Minister,—
+  - (i) vary, delete, or replace 1 or more of the standards; or
+  - (ii) add 1 or more standards; or
+  - (iii) delete all of the standards and substitute new standards:
 - (g) to conduct, in conjunction with quality assurance agencies, approvals of teacher education programmes:
 - (h) to establish and maintain—
   - (i) standards for ongoing practice; and
   - (ii) criteria for the issue of practising certificates of different kinds:
 - (i) to ensure that appraisals made by professional leaders for the issue and renewal of practising certificates achieve a reasonable and consistent standard, by auditing and moderating the appraisals made for at least 10% of the practising certificates issued or renewed in each year:
 - (j) to establish and maintain a code of conduct for teachers under [section 387](#DLM6526316):
-- (k) to monitor and enforce the requirements relating to mandatory reporting in this Part and[Part 31](#DLM6526226):
+- (k) to monitor and enforce the requirements relating to mandatory reporting in this Part and [Part 31](#DLM6526226):
 - (l) to perform the disciplinary functions in this Part relating to teacher misconduct and reports of teacher convictions:
 - (m) to set the criteria for reporting serious misconduct and for reporting on competence issues:
 - (n) to perform the functions in this Part relating to teacher competence:
@@ -23403,7 +23479,37 @@ The collective and individual duties of members of the Teaching Council are set 
 - Section 382 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 382(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 382(1)(e): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(1)(ea): inserted, on 14 May 2019, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+- Section 382(1)(fa): inserted, on 14 May 2019, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 382(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
+
+<a id="LMS199756"></a>
+
+#### 382A Issue of statement of Government policy relating to Teaching Council’s functions
+
+(1) The Minister may, at any time, issue a statement of Government policy relating to 1 or more of the Teaching Council’s functions specified in [section 382(1)](#DLM6526306).
+
+(2) Before issuing a statement of Government policy, the Minister must consult the Teaching Council.
+
+(3) Every statement of Government policy must be—
+
+- (a) given in writing to the Teaching Council; and
+- (b) published in the *Gazette*; and
+- (c) presented to the House of Representatives.
+
+(4) A statement of Government policy comes into effect on the date specified in the *Gazette* notice, which date must be on or after the date of the notice and is to be treated as the date on which the statement is issued.
+
+(5) When performing its functions, the Teaching Council must have regard to any relevant statement of Government policy.
+
+(6) A statement of Government policy may be amended, revoked, or replaced in the same way as it is given.
+
+(7) A statement of Government policy issued under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 382A: inserted, on 14 May 2019, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -26051,6 +26157,73 @@ Neither the Crown nor a council is liable to compensate a member of the council 
 
 (3) The Minister must consult the council before giving the directions.
 
+<a id="LMS199767"></a>
+
+## Part 8 Provisions relating to Education Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 8: inserted, on 14 May 2019, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+<a id="LMS199764"></a>
+
+#### 24A Interpretation
+
+In this Part,—
+
+**amendment Act** means the [Education Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md)
+
+**commencement date** means the date on which this clause comes into force
+
+**transition period** means the period beginning on the commencement date and ending on the date that is 6 months after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 24A: inserted, on 14 May 2019, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+<a id="LMS199765"></a>
+
+#### 24B Transitional provision in relation to criteria for registration as private school
+
+(1) A school that is provisionally or fully registered as a private school under [section 35A](#DLM178265) before the commencement date—
+
+- (a) is to be treated as having met the criterion specified in [section 35C(h)](#DLM178277) during the transition period; and
+- (b) must be able to show, after the expiry of the transition period, that it meets that criterion.
+
+(2) Despite subclause (1), a school that is provisionally registered under [section 35A](#DLM178265) must meet the criterion specified in [section 35C(h)](#DLM178277) if—
+
+- (a) the school’s provisional registration is being renewed under [section 35A(4)](#DLM178265); or
+- (b) the school is being reviewed pursuant to a request made under [section 35A(5)](#DLM178265); or
+- (c) the school is being fully registered under [section 35A(6)](#DLM178265).
+
+(3) An application to be registered as a private school made under [section 35A](#DLM178265) before the commencement date, but not determined by that date, is to be treated as an application received on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 24B: inserted, on 14 May 2019, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
+<a id="LMS199766"></a>
+
+#### 25 Transitional provision in relation to suspension of private school
+
+(1) Any process for the suspension of a school commenced before the commencement date is to be completed under this Act as if the amendment Act had not been enacted.
+
+(2) A suspension resulting from the process specified in subsection (1) is to be dealt with under this Act as if the amendment Act had not been enacted.
+
+(3) A complaint made under this Act before the commencement date, but not determined by that date, is to be dealt with under this Act as if the amendment Act had not been enacted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25: inserted, on 14 May 2019, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
+
+</details>
+
 <a id="DLM187629"></a>
 
 ## Schedule 2 Administrative provisions applying to Board continued by section 37
@@ -26169,7 +26342,7 @@ Westbridge Residential School, Auckland
 | [Section 159](../2004/115-crown-entities-act-2004.md#DLM330564) | Application of acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules |
 | [Sections 160 to 164](../2004/115-crown-entities-act-2004.md#DLM330565) | Restrictions on acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions |
 | [Section 167](../2004/115-crown-entities-act-2004.md#DLM330573) | Gifts |
-| [Section 168(1) and (2)](../2004/115-crown-entities-act-2004.md#DLM330574), except that the reference to [section 154](../2004/115-crown-entities-act-2004.md#DLM330556) must be read as a reference to regulations made under section 118A of the Education Act 1989 | Accounting records |
+| [Section 168(1) and (2)](../2004/115-crown-entities-act-2004.md#DLM330574), except that the reference to [section 154](../2004/115-crown-entities-act-2004.md#DLM330556) must be read as a reference to regulations made under [section 118A](#LMS203111) of the Education Act 1989 | Accounting records |
 | [Section 173](../2004/115-crown-entities-act-2004.md#DLM330580) | Regulations |
 | [Section 176](../2004/115-crown-entities-act-2004.md#DLM330583) | Application of provisions of the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808) |
 | [Section 178](../2004/115-crown-entities-act-2004.md#DLM330587) | Application of Archives Act 1957 |
@@ -29274,6 +29447,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education Amendment Act 2019 (2019 No 18): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md)
+
 Children's Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 5](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374256)
@@ -29296,7 +29471,7 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
-[Education (Update) Amendment Act 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) (2017 No 20)
+[Education (Update) Amendment Act 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) (2017 No 20) (as amended by [Education Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) (2018 No 40) and [Education Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) (2019 No 18))
 
 Intelligence and Security Act 2017 (2017 No 10): [section 260](../2017/10-intelligence-and-security-act-2017.md#DLM6921321)
 
