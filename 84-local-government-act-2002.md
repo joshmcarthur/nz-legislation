@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2019-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 14 May 2019
 
 **Assent:** 24 December 2002
 
@@ -50,11 +50,11 @@ The purpose of this Act is to provide for democratic and effective local governm
 - (a) states the purpose of local government; and
 - (b) provides a framework and powers for local authorities to decide which activities they undertake and the manner in which they will undertake them; and
 - (c) promotes the accountability of local authorities to their communities; and
-- (d) provides for local authorities to play a broad role in meeting the current and future needs of their communities for good-quality local infrastructure, local public services, and performance of regulatory functions.
+- (d) provides for local authorities to play a broad role in promoting the social, economic, environmental, and cultural well-being of their communities, taking a sustainable development approach.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(d): replaced, on 5 December 2012, by [section 4](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499212) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 3(d): replaced, on 14 May 2019, by [section 4](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30978) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
 
@@ -109,7 +109,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **community facilities** has the meaning set out in [section 197(2)](#DLM173499)
 
-**community outcomes** means the outcomes that a local authority aims to achieve in meeting the current and future needs of communities for good-quality local infrastructure, local public services, and performance of regulatory functions
+**community outcomes** means the outcomes that a local authority aims to achieve in order to promote the social, economic, environmental, and cultural well-being of its district or region in the present and for the future
 
 **council-controlled organisation** has the meaning set out in [section 6](#DLM171482)
 
@@ -131,7 +131,11 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
-**good-quality**, in relation to local infrastructure, local public services, and performance of regulatory functions, has the meaning given in [section 10(2)](#DLM171803)
+**good-quality**, in relation to local infrastructure, local public services, and performance of regulatory functions, means infrastructure, services, and performance that are—
+
+- (a) efficient; and
+- (b) effective; and
+- (c) appropriate to present and anticipated future circumstances
 
 **governing body**,—
 
@@ -224,7 +228,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **significance**, in relation to any issue, proposal, decision, or other matter that concerns or is before a local authority, means the degree of importance of the issue, proposal, decision, or matter, as assessed by the local authority, in terms of its likely impact on, and likely consequences for,—
 
-- (a) the district or region:
+- (a) the current and future social, economic, environmental, or cultural well-being of the district or region:
 - (b) any persons who are likely to be particularly affected by, or interested in, the issue, proposal, decision, or matter:
 - (c) the capacity of the local authority to perform its role, and the financial and other costs of doing so
 
@@ -304,12 +308,12 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **community facilities**: substituted, on 28 June 2006, by [section 4(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 5(1) **community facilities**: amended, on 5 December 2012, by [section 5(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **community infrastructure**: repealed, on 8 August 2014, by [section 4(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 5(1) **community outcomes**: replaced, on 5 December 2012, by [section 5(4)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **community outcomes**: replaced, on 14 May 2019, by [section 5(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30986) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 5(1) **development contribution**: amended, on 5 December 2012, by [section 5(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution policy**: amended, on 5 December 2012, by [section 5(6)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 5(1) **good-quality**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **good-quality**: replaced, on 14 May 2019, by [section 5(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30986) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 5(1) **governing body**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **Internet site**: inserted, on 21 March 2019, by [section 14(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 5(1) **land value**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -333,7 +337,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **reorganisation scheme**: repealed, on 5 December 2012, by [section 5(10)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **reserve fund**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **resource consent**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 5(1) **significance** paragraph (a): replaced, on 5 December 2012, by [section 5(8)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 5(1) **significance** paragraph (a): replaced, on 14 May 2019, by [section 5(3)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30986) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 5(1) **statutory obligation**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **strategic asset** paragraph (a): amended, on 8 August 2014, by [section 4(6)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **waterworks**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -513,18 +517,14 @@ This Part—
 (1) The purpose of local government is—
 
 - (a) to enable democratic local decision-making and action by, and on behalf of, communities; and
-- (b) to meet the current and future needs of communities for good-quality local infrastructure, local public services, and performance of regulatory functions in a way that is most cost-effective for households and businesses.
+- (b) to promote the social, economic, environmental, and cultural well-being of communities in the present and for the future.
 
-(2) In this Act, **good-quality**, in relation to local infrastructure, local public services, and performance of regulatory functions, means infrastructure, services, and performance that are—
-
-- (a) efficient; and
-- (b) effective; and
-- (c) appropriate to present and anticipated future circumstances.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1)(b): replaced, on 5 December 2012, by [section 7(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499223) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 10(2): inserted, on 5 December 2012, by [section 7(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499223) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 10(1)(b): replaced, on 14 May 2019, by [section 6(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30987) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 10(2): repealed, on 14 May 2019, by [section 6(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30987) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
 
@@ -545,20 +545,13 @@ The role of a local authority is to—
 
 #### 11A Core services to be considered in performing role
 
-In performing its role, a local authority must have particular regard to the contribution that the following core services make to its communities:
-
-- (a) network infrastructure:
-- (b) public transport services:
-- (c) solid waste collection and disposal:
-- (d) the avoidance or mitigation of natural hazards:
-- (e) libraries, museums, reserves, and other recreational facilities and community amenities.
-
 <details><summary>Amendment history</summary>
 
-- Section 11A: inserted, on 27 November 2010, by [section 5](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922424) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 11A(e): replaced, on 8 August 2014, by [section 7](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706843) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 11A: repealed, on 14 May 2019, by [section 10](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30992) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM171806"></a>
 
@@ -615,7 +608,7 @@ In performing its role, a local authority must have particular regard to the con
 - (c) when making a decision, a local authority should take account of—
   - (i) the diversity of the community, and the community's interests, within its district or region; and
   - (ii) the interests of future as well as current communities; and
-  - (iii) the likely impact of any decision on the interests referred to in subparagraphs (i) and (ii):
+  - (iii) the likely impact of any decision on each aspect of well-being referred to in [section 10](#DLM171803):
 - (d) a local authority should provide opportunities for Māori to contribute to its decision-making processes:
 - (e) a local authority should actively seek to collaborate and co-operate with other local authorities and bodies to improve the effectiveness and efficiency with which it achieves its identified priorities and desired outcomes; and
 - (f) a local authority should undertake any commercial transactions in accordance with sound business practices; and
@@ -624,19 +617,20 @@ In performing its role, a local authority must have particular regard to the con
   - (ii) satisfy itself that the expected returns are likely to outweigh the risks inherent in the investment or activity; and
 - (g) a local authority should ensure prudent stewardship and the efficient and effective use of its resources in the interests of its district or region, including by planning effectively for the future management of its assets; and
 - (h) in taking a sustainable development approach, a local authority should take into account—
-  - (i) the social, economic, and cultural interests of people and communities; and
+  - (i) the social, economic, and cultural well-being of people and communities; and
   - (ii) the need to maintain and enhance the quality of the environment; and
   - (iii) the reasonably foreseeable needs of future generations.
 
-(2) If any of these principles conflict in any particular case, the local authority should resolve the conflict in accordance with the principle in subsection (1)(a)(i).
+(2) If any of these principles, or any aspects of well-being referred to in [section 10](#DLM171803), are in conflict in any particular case, the local authority should resolve the conflict in accordance with the principle in subsection (1)(a)(i).
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(c)(iii): replaced, on 5 December 2012, by [section 8(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 14(1)(c)(iii): replaced, on 14 May 2019, by [section 7(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30988) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 14(1)(e): replaced, on 8 August 2014, by [section 8(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706844) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(1)(fa): inserted, on 27 November 2010, by [section 6](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922426) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 14(1)(g): replaced, on 8 August 2014, by [section 8(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706844) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 14(1)(h)(i): amended, on 5 December 2012, by [section 8(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 14(1)(h)(i): amended, on 14 May 2019, by [section 7(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30988) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 14(2): amended, on 14 May 2019, by [section 7(3)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30988) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 14(2): amended, on 5 December 2012, by [section 8(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499225) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
@@ -3509,14 +3503,14 @@ If a local authority carries out consultation in relation to an amendment to a l
   - (iii) the period in or over which those benefits are expected to occur; and
   - (iv) the extent to which the actions or inaction of particular individuals or a group contribute to the need to undertake the activity; and
   - (v) the costs and benefits, including consequences for transparency and accountability, of funding the activity distinctly from other activities; and
-- (b) the overall impact of any allocation of liability for revenue needs on the community.
+- (b) the overall impact of any allocation of liability for revenue needs on the current and future social, economic, environmental, and cultural well-being of the community.
 
 1974 No 66 [s 122C(1)(a)–(c), (f)](../1974/66-local-government-act-1974.md#DLM418460)
 
 <details><summary>Amendment history</summary>
 
 - Section 101(2): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 101(3)(b): amended, on 5 December 2012, by [section 29](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499245) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 101(3)(b): replaced, on 14 May 2019, by [section 8](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30989) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
 
@@ -6075,11 +6069,10 @@ All persons exercising duties and functions under this subpart must take into ac
 
 **community facilities** means reserves, network infrastructure, or community infrastructure for which development contributions may be required in accordance with [section 199](#DLM173834)
 
-**community infrastructure** means the following assets when owned, operated, or controlled by a territorial authority:
+**community infrastructure**—
 
-- (a) community centres or halls for the use of a local community or neighbourhood, and the land on which they are or will be situated:
-- (b) play equipment that is located on a neighbourhood reserve:
-- (c) toilets for use by the public
+- (a) means land, or development assets on land, owned or controlled by the territorial authority for the purpose of providing public amenities; and
+- (b) includes land that the territorial authority will acquire for that purpose
 
 **development agreement** means a voluntary contractual agreement made under [sections 207A to 207F](#DLM6240725) between 1 or more developers and 1 or more territorial authorities for the provision, supply, or exchange of infrastructure, land, or money to provide network infrastructure, community infrastructure, or reserves in 1 or more districts or a part of a district
 
@@ -6118,7 +6111,7 @@ All persons exercising duties and functions under this subpart must take into ac
 - Section 197(1) **service connection**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(2): inserted, on 5 December 2012, by [section 30(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(2) **accommodation units**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 197(2) **community infrastructure**: replaced, on 8 August 2014, by [section 51(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197(2) **community infrastructure**: replaced, on 14 May 2019, by [section 11](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30996) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 197(2) **development agreement**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 197(2) **development contribution objection**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 197(2) **development contributions commissioner**: inserted, on 8 August 2014, by [section 51(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -6177,20 +6170,13 @@ All persons exercising duties and functions under this subpart must take into ac
 
 #### 198A Restrictions on power to require contributions for reserves
 
-(1) Despite [section 198(1)](#DLM173823), a territorial authority may not require a development contribution to be made to the territorial authority for the provision of any reserve—
-
-- (a) if the development is non-residential in nature; or
-- (b) for the non-residential component of a development that has both a residential component and a non-residential component.
-
-(2) For the purpose of subsection (1), accommodation units are deemed to be residential.
-
-(3) In this section, **reserve** does not include land that forms or is to form part of any road or is used or is to be used for stormwater management purposes.
-
 <details><summary>Amendment history</summary>
 
-- Section 198A: inserted, on 8 August 2014, by [section 53](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707263) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 198A: repealed, on 14 May 2019, by [section 12](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30997) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM173834"></a>
 
@@ -6529,6 +6515,24 @@ A territorial authority must supply all secretarial and administrative services 
 
 (4) Despite subsection (1)(ba), a territorial authority may require another development contribution to be made for the same purpose if the further development contribution is required to reflect an increase in the scale or intensity of the development since the original contribution was required.
 
+(5) Subsection (6) applies if a territorial authority or a council-controlled organisation has entered a funding agreement with the New Zealand Transport Agency under which—
+
+- (a) a specified amount of additional financial assistance is to be provided from the national land transport fund to the territorial authority or the council-controlled organisation to fund a specified network infrastructure project; and
+- (b) that specified amount of additional financial assistance is to be offset by reduced funding for 1 or more other projects or programmes.
+
+(6) If this subsection applies, the specified amount of additional financial assistance must not be treated as third-party funding for the purposes of subsection (1)(c).
+
+(7) Subsection (8) applies if a funding agreement referred to in subsection (5)—
+
+- (a) provides for some or all of the specified amount of additional financial assistance to be offset by the provision of a reduced amount of financial assistance for 1 or more other network infrastructure projects; and
+- (b) specifies the amount of financial assistance for each other network infrastructure project that would otherwise have been provided.
+
+(8) If this subsection applies, to the extent that a network infrastructure project receives a reduced amount of financial assistance, subsection (1)(c) applies as if the amount of financial assistance provided for that project were the amount that would otherwise have been provided, and not the reduced amount.
+
+(9) In this section, **additional financial assistance** means an amount of financial assistance for a network infrastructure project that is greater than the amount (if any) that would otherwise be provided from the national land transport fund in respect of that project.
+
+(10) Subsections (5) to (9) prevail over subsection (1)(c).
+
 <details><summary>Amendment history</summary>
 
 - Section 200(1)(ba): inserted, on 8 August 2014, by [section 56(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -6537,6 +6541,12 @@ A territorial authority must supply all secretarial and administrative services 
 - Section 200(3)(a)(v): amended, on 27 June 2018, by [section 10(3)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 200(3)(a)(vi): inserted, on 27 June 2018, by [section 10(4)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 200(4): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(5): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(6): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(7): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(8): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(9): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 200(10): inserted, on 14 May 2019, by [section 13](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30999) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
 
@@ -9904,13 +9914,24 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 
 <a id="DLM6241709"></a>
 
-## Schedule 1AA Application, savings, and transitional provisions relating to amendments to this Act made by the Local Government Act 2002 Amendment Act 2014
+## Schedule 1AA Application, savings, and transitional provisions
 
 [s 8A](#DLM6236154)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA: inserted, on 8 August 2014, by [section 68](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707305) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Schedule 1AA heading: replaced, on 14 May 2019, by [section 14(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS190898) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+
+</details>
+
+<a id="LMS199971"></a>
+
+## Part 1 Provisions relating to Local Government Act 2002 Amendment Act 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 heading: inserted, on 14 May 2019, by [section 14(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS190898) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
 
@@ -9987,26 +10008,13 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 
 #### 8 Transitional provision regarding development contributions for community infrastructure
 
-(1) This clause applies to any work or programme that—
+<details><summary>Amendment history</summary>
 
-- (a) was within the definition of community infrastructure as it was immediately before the commencement of [section 51](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014, but is not within that definition as it was immediately after the commencement of section 51 of the Local Government Act 2002 Amendment Act 2014; and
-- (b) in relation to which development contributions were authorised by a development contributions policy in force immediately before the commencement of [section 51](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014.
+- Schedule 1AA clause 8: repealed, on 14 May 2019, by [section 14(3)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS190898) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
-(2) In relation to a resource consent, building consent, certificate of acceptance, or authorisation for service connection for which an application is submitted on or after the commencement of this clause, a territorial authority may require and collect development contributions in relation to the work or programme if, and only if,—
+</details>
 
-- (a) immediately before the commencement of this clause,—
-  - (i) the work or programme had been completed; or
-  - (ii) substantial progress or effort had been made to complete the work or programme; and
-- (b) the development contributions are authorised by the development contributions policy in force at the time the application is made.
-
-(3) If development contributions are required under subclause (2),—
-
-- (a) the work or programme must be separately identified in the schedule required by [section 201A](#DLM6240701); and
-- (b) for each work or programme separately identified, the following must be identified in that schedule, in addition to the matters described in [section 201A(1)](#DLM6240701):
-  - (i) the amount of the total cost of capital expenditure that is still to be recovered through development contributions (at the time the schedule is updated); and
-  - (ii) the date by which the territorial authority expects to complete recovery of that cost.
-
-(4) If subclause (2) does not apply, the territorial authority must not require a development contribution in relation to that work or programme.
+*\[Repealed\]*
 
 <a id="DLM6241718"></a>
 
@@ -10064,6 +10072,54 @@ The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.
 #### 13 Transitional provision relating to annual reports
 
 The amendments to [Schedule 10](#DLM3418900) made by the 10th to 13th items in [Schedule 5](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707364) of the Local Government Act 2002 Amendment Act 2014 apply only to annual reports for the period commencing on 1 July 2013 and ending on 30 June 2014 and subsequent annual reports.
+
+<a id="LMS199972"></a>
+
+## Part 2 Provisions relating to Local Government (Community Well-being) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 14 May 2019, by [section 14(4)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS190898) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+
+</details>
+
+<a id="LMS199978"></a>
+
+#### 14 Interpretation in this Part
+
+In this Part, **2019 Act** means the [Local Government (Community Well-being) Amendment Act 2019](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30965).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 14 May 2019, by [section 14(4)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS190898) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+
+</details>
+
+<a id="LMS199979"></a>
+
+#### 15 Transitional provision relating to development contributions for certain community infrastructure
+
+(1) This clause applies to any work or programme that—
+
+- (a) was not within the definition of community infrastructure as it was immediately before the commencement of [section 11](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30996) of the 2019 Act, but is within the definition of community infrastructure immediately after the commencement of that section; and
+- (b) was completed on or after 8 August 2014 and before the commencement of [section 11](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30996) of the 2019 Act.
+
+(2) If a territorial authority amends its development contribution policy to require development contributions in relation to any work or programme described in subclause (1),—
+
+- (a) the work or programme must be separately identified in the schedule required by [section 201A](#DLM6240701); and
+- (b) for each work or programme separately identified, instead of the matters specified in [section 201A(1)(c) and (d)](#DLM6240701), the schedule must list—
+  - (i) the proportion of the capital cost of the work or programme that the territorial authority would have proposed to recover through development contributions had it been possible to recover development contributions in respect of all developments that meet the criteria in the amended policy; and
+  - (ii) the proportion of the capital cost of the work or programme that the territorial authority would have proposed to recover from other sources had it been possible to recover development contributions in respect of all developments that meet the criteria in the amended policy; and
+  - (iii) based on the proportion specified under subparagraph (i), the amount that would have been recoverable in respect of resource consents granted, building consents granted, and service connections granted before the date on which the amendment to the development contribution policy came into effect (and which therefore cannot be recovered through development contributions); and
+  - (iv) after taking into account the territorial authority’s inability to recover the amount specified in subparagraph (iii) from development contributions,—
+    - (A) the adjusted proportion of the capital cost that the territorial authority proposes to recover through development contributions; and
+    - (B) the adjusted proportion of the capital cost that the territorial authority proposes to recover from other sources.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 14 May 2019, by [section 14(4)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS190898) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+
+</details>
 
 <a id="DLM174248"></a>
 
@@ -13702,7 +13758,7 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 - (a) identify the activities within the group of activities:
 - (b) identify the rationale for delivery of the group of activities (including the community outcomes to which the group of activities primarily contributes):
-- (c) outline any significant negative effects that any activity within the group of activities may have on the local community:
+- (c) outline any significant negative effects that any activity within the group of activities may have on the social, economic, environmental, or cultural well-being of the local community:
 - (d) include the information specified in [clauses 4](#DLM3419213) and [5](#DLM3419214)—
   - (i) in detail in relation to each of the first 3 financial years covered by the plan; and
   - (ii) in outline in relation to each of the subsequent financial years covered by the plan.
@@ -13719,7 +13775,7 @@ A long-term plan must, to the extent determined appropriate by the local authori
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 2(1)(c): amended, on 5 December 2012, by [section 39(2)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499299) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Schedule 10 clause 2(1)(c): replaced, on 14 May 2019, by [section 9(1)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30990) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
 
@@ -14078,11 +14134,11 @@ An annual report must, in relation to each group of activities of the local auth
 - (a) identify the activities within the group of activities; and
 - (b) identify the community outcomes to which the group of activities primarily contributes; and
 - (c) report the results of any measurement undertaken during the year of progress towards the achievement of those outcomes; and
-- (d) describe any identified effects that any activity within the group of activities has had on the community.
+- (d) describe any identified effects that any activity within the group of activities has had on the social, economic, environmental, or cultural well-being of the community.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 10 clause 23(d): amended, on 5 December 2012, by [section 39(3)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499299) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Schedule 10 clause 23(d): replaced, on 14 May 2019, by [section 9(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30990) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 
 </details>
 
@@ -19611,6 +19667,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government (Community Well-being) Amendment Act 2019](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30965) (2019 No 17)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
