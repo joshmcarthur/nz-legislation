@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Education Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2019-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 May 2017
+**Version as at:** 14 May 2019
 
 **Assent:** 4 December 1964
 
@@ -41,7 +41,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): this Act brought into force, on 15 October 1965, by the [Education Act Commencement Order 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/174-education-act-commencement-order-1965.md) (SR 1965/174).
+- Section 1(2): this Act brought into force, on 15 October 1965, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/174-education-act-commencement-order-1965.md) of the Education Act Commencement Order 1965 (SR 1965/174).
 
 </details>
 
@@ -63,11 +63,13 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **contributing school** means a State primary school that is for the time being established under this Act without provision for classes for pupils of forms 1 and 2 or either of those forms
 
+**correspondence school** or **correspondence classes** means any school or institution, or any classes, established by the Minister to provide instruction by correspondence
+
 **Department** means the Ministry of Education
 
 **Director-General** means the chief executive of the Ministry of Education
 
-**Disciplinary Board** means the Teachers' Disciplinary Board established by [section 158A](#DLM358655)
+**Disciplinary Board** means the Teachers' Disciplinary Board established by section 158A
 
 **disciplinary offence** means a disciplinary offence specified in [section 158(1)](#DLM358653)
 
@@ -79,9 +81,9 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **education authority** means a body that is an education board, the governing body of a secondary school, technical institute, or community college, a secondary schools council, a teachers college council, or a body declared to be an education authority by the Governor-General by Order in Council
 
-**education centre** means an education centre established under [section 107A(1)](#DLM358193)
+**education centre** means an education centre established under [section 107A(1)](#DLM358195)
 
-**education centre council** means an education centre council constituted under [section 107B(2)](#DLM358193)
+**education centre council** means an education centre council constituted under [section 107B(2)](#DLM358198)
 
 **employing authority**, in relation to any teacher, means the education board, board of governors, or other body or person, that controls the kindergarten, school, institute, or college, in which the teacher is employed
 
@@ -175,6 +177,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **composite school**: inserted, on 1 November 1976, by section 2(1) of the Education Amendment Act 1976 (1976 No 42).
 - Section 2(1) **continuation education**: repealed, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) **continuing education**: inserted, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 2(1) **correspondence school** or **correspondence classes**: inserted, on 14 May 2019, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 - Section 2(1) **correspondence school** or **correspondence classes**: repealed, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) **Department**: substituted, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **Director-General**: substituted, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
@@ -2112,6 +2115,18 @@ Within 4 months after the date of the close of the instruction in any year, the 
 <details><summary>Amendment history</summary>
 
 - Section 95: substituted, on 8 November 1974, by section 18 of the Education Amendment Act (No 2) 1974 (1974 No 136).
+
+</details>
+
+<a id="LMS199812"></a>
+
+#### 96 Correspondence schools and classes for continuing education
+
+Having regard to the provision of continuing education, the Minister may establish any school or classes to provide instruction by correspondence for that purpose; and any school or class so established shall be controlled in such manner, and shall charge such fees for the instruction provided, as the Minister may determine.
+
+<details><summary>Amendment history</summary>
+
+- Section 96: inserted, on 14 May 2019, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md) of the Education Amendment Act 2019 (2019 No 18).
 
 </details>
 
@@ -4306,6 +4321,8 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 see section 1
 
+<a id="LMS82321"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Education Amendment Act (No 2) 1987, and shall be read together with and deemed part of the Education Act 1964 (hereinafter referred to as “the principal Act”).
@@ -4313,6 +4330,8 @@ see section 1
 (2) Sections 2, 14, 15, and 21 shall come into force on a date specified by the Governor-General by Order in Council; and a different date may be specified for each section.
 
 (3) Subject to subsection (2) and to sections 11(3) and 12 (2), this Act shall come into force on the day on which it receives the Governor-General's assent.
+
+<a id="LMS82323"></a>
 
 #### 8 Regulations relating to composite schools
 
@@ -4329,6 +4348,8 @@ see section 1
 
 (2) Every regulation made under the principal Act before the commencement of this Act is hereby declared to be and to have been, as from its commencement, as valid and effectual as if this section had been in force when it was made.
 
+<a id="LMS82324"></a>
+
 #### 31 Validation
 
 Every notice in the *Gazette* constituting the board of governors of an integrated secondary school that became an integrated secondary school before the commencement of this Act is hereby deemed to have been published on the day before the school became an integrated secondary school.
@@ -4339,17 +4360,25 @@ Every notice in the *Gazette* constituting the board of governors of an integrat
 
 see section 1(2)
 
+<a id="LMS82325"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md).
 
 (2) This Act shall come into force on 1 January 1990.
 
+<a id="LMS82329"></a>
+
 ## Part 2 Amendments to Education Act 1964
+
+<a id="LMS82327"></a>
 
 #### 16 Part to be read with Education Act 1964
 
 This Part shall be read together with and deemed part of the Education Act 1964 (in this Part referred to as the **principal Act**).
+
+<a id="LMS82328"></a>
 
 #### 23 Bulk funding of early childhood educational institutions
 
@@ -4390,6 +4419,8 @@ This Part shall be read together with and deemed part of the Education Act 1964 
 
 see section 1
 
+<a id="LMS82330"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md), and shall be read together with and deemed part of the Education Act 1989 (hereinafter referred to as “the principal Act”).
@@ -4404,7 +4435,11 @@ see section 1
 
 (6) The remaining provisions of this Act shall come into force on the day on which this Act receives the Royal assent.
 
+<a id="LMS82332"></a>
+
 ## Part 1 Miscellaneous amendments to principal Act
+
+<a id="LMS82331"></a>
 
 #### 2 Interpretation
 
@@ -4429,6 +4464,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Amendment Act 2019 (2019 No 18): Part 2 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/18-education-amendment-act-2019.md)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
