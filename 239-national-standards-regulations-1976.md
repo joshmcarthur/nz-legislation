@@ -10,9 +10,9 @@ gazetted: "1976-08-26"
 
 # National Standards Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/239/en/2014-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/239/en/2019-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2014
+**Version as at:** 20 May 2019
 
 Denis Blundell, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- National Standards Regulations 1976: revoked, on 20 May 2019, by [regulation 9](../2019/91-measurement-standards-regulations-2019.md#LMS169060) of the Measurement Standards Regulations 2019 (LI 2019/91).
+
+</details>
 
 Pursuant to the Scientific and Industrial Research Act 1974, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -86,7 +92,7 @@ It is hereby declared that a standard of measurement may—
 
 #### 4 Matters prescribed in Schedule
 
-(1) For each of the physical quantities specified in [Parts 1](#DLM52656), [2](#DLM52659), and [3](#DLM52661) of the Schedule, a unit of measurement of the quantity is prescribed in relation thereto in the second column of that schedule.
+(1) For each of the physical quantities specified in Parts 1, 2, and 3 of the Schedule, a unit of measurement of the quantity is prescribed in relation thereto in the second column of that schedule.
 
 (2) The abbreviation specified in the third column of [Parts 1](#DLM52656), [2](#DLM52659), and [3](#DLM52661) of the Schedule in relation to each of those units shall be the abbreviation by which reference may be made to that unit.
 
@@ -269,6 +275,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Measurement Standards Regulations 2019 (LI 2019/91): [regulation 9](../2019/91-measurement-standards-regulations-2019.md#LMS169060)
 
 [National Standards Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/68-national-standards-amendment-regulations-2014.md) (LI 2014/68)
 
