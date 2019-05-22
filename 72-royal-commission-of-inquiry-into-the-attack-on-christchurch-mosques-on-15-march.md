@@ -10,13 +10,22 @@ gazetted: "2019-04-08"
 
 # Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/72/en/2019-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/72/en/2019-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 May 2019
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Department of Internal Affairs.
 
 Elizabeth the Second, by the Grace of God Queen of New Zealand and her Other Realms and Territories, Head of the Commonwealth, Defender of the Faith:
 
 To—
 
 - The Honourable Sir William Gillow Gibbes Austen Young, KNZM:
+- Jacqueline Emma Caine, Director—Special Projects at Te Rūnanga o Ngāi Tahu and former Ambassador of New Zealand to Chile:
 
 Greeting!
 
@@ -31,6 +40,12 @@ This Order in Council constituting Our Commission is made—
 |  |
 | --- |
 | \*SR 1983/225 |
+
+<details><summary>Amendment history</summary>
+
+- Preamble: amended, on 22 May 2019, by [clause 4](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201398) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019 (LI 2019/105).
+
+</details>
 
 **Order**
 
@@ -75,9 +90,20 @@ The matter of public importance that the inquiry is directed to examine is—
 
 <a id="LMS184001"></a>
 
-#### 6 Member of inquiry
+#### 6 Members and chairperson of inquiry
 
-The Honourable Sir William Gillow Gibbes Austen Young, KNZM, is appointed the member of the inquiry.
+(1) The following persons are appointed to be the members of the inquiry:
+
+- (a) The Honourable Sir William Gillow Gibbes Austen Young, KNZM:
+- (b) Jacqueline Emma Caine.
+
+(2) The person who is to be the chairperson of the inquiry is the Honourable Sir William Gillow Gibbes Austen Young, KNZM.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: replaced, on 22 May 2019, by [clause 5](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201400) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019 (LI 2019/105).
+
+</details>
 
 <a id="LMS184002"></a>
 
@@ -107,7 +133,7 @@ For the purposes of [section 4](../../../act/public/2013/60-inquiries-act-2013.m
 
 #### 1 Background
 
-(1) On 15 March 2019, 50 people were killed and over 50 others injured, some seriously, when an individual attacked the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch while worshippers were at prayer. An individual has been charged with offences in relation to the attack and awaits trial.
+(1) On 15 March 2019, an individual attacked the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch while worshippers were at prayer. Fifty-one people were killed and over 50 others injured, some seriously. An individual has been charged with offences in relation to the attack and awaits trial.
 
 (2) The Government has announced that a Royal Commission will be appointed to inquire into what relevant State sector agencies knew about the individual’s activities before the attack, what, if anything, they did with that information, what measures agencies could have taken to prevent the attack, and what measures agencies should take to prevent such attacks in the future.
 
@@ -116,6 +142,12 @@ For the purposes of [section 4](../../../act/public/2013/60-inquiries-act-2013.m
 (4) The Government expects the inquiry to connect with New Zealand’s Muslim communities on these matters.
 
 (5) The Government has received assurances and expects that all relevant State sector agencies, officers, and employees will do their utmost to co-operate with the inquiry given the importance of the issues it is charged with examining and reporting on.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1(1): replaced, on 22 May 2019, by [clause 6(1)](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201401) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019 (LI 2019/105).
+
+</details>
 
 <a id="LMS184008"></a>
 
@@ -225,7 +257,13 @@ In conducting its inquiry, the inquiry is expected to consider evidence of—
   - (vi) ensure that current or future criminal, civil, disciplinary, or other proceedings are not prejudiced; or
 - (b) for any other reason that the inquiry considers appropriate.
 
-(4) The inquiry report must not disclose sensitive information (as defined in [section 202(1) and (2)(a), (b), or (c)](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM7119036) of the Intelligence and Security Act 2017).
+(4) The inquiry report must not disclose sensitive information (as defined in [section 202](../../../act/public/2017/10-intelligence-and-security-act-2017.md#DLM7119036) of the Intelligence and Security Act 2017).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10(4): amended, on 22 May 2019, by [clause 6(2)](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201401) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019 (LI 2019/105).
+
+</details>
 
 <a id="LMS184017"></a>
 
@@ -260,4 +298,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 8 April 2019.
 
-This order is administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201390) (LI 2019/105)
