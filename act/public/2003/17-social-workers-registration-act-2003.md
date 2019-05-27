@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2019-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2019-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 February 2019
+**Version as at:** 27 May 2019
 
 **Assent:** 9 April 2003
 
@@ -2943,15 +2943,17 @@ The Minister may not give a direction under [section 103](../2004/115-crown-enti
 
 (1) The Board comprises—
 
-- (a) 6 registered social workers (not being registered social workers whose registration is suspended); and
-- (b) 4 other people.
+- (a) 4 social workers (not being social workers whose registration or practising certificate is suspended); and
+- (b) 3 other people.
 
-(2) Before the transition day, the references in subsection (1)(a) and [clause 37](#DLM190955) of Schedule 1 to registered social workers must be read as references to people engaged or employed as a social worker.
+(2) *\[Repealed\]*
 
 (3) Members of the Board are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 <details><summary>Amendment history</summary>
 
+- Section 106(1): replaced, on 27 May 2019, by [section 116(1)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396703) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 106(2): repealed, on 27 May 2019, by [section 116(2)](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396703) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
 - Section 106(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
