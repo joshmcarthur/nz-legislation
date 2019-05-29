@@ -9,7 +9,7 @@ assent: "2019-05-29"
 
 # Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2019-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/19/en/2019-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 May 2019
 
@@ -1761,7 +1761,7 @@ A customary marine title hapū may not charge for the exercise of its rights und
 - (d) the Minister for Māori Development; and
 - (e) the chief executive of the Ministry of Justice; and
 - (f) the chief executive of Land Information New Zealand; and
-- (g) the chief executive of the Department of Conservation.
+- (g) the Director-General.
 
 (5) The notice published in the *Gazette*—
 
@@ -1814,7 +1814,7 @@ The following activities cannot be recognised as protected customary activities:
 - (b) an activity that is a commercial aquaculture activity (within the meaning of [section 4](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324356) of the Maori Commercial Aquaculture Claims Settlement Act 2004):
 - (c) an activity that involves the exercise of—
   - (i) any commercial Māori fishing right or interest, being a right or an interest declared by [section 9](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281460) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 to be settled; or
-  - (ii) any non-commercial Māori fishing right or interest, being a right or an interest subject to the declarations in [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992: or
+  - (ii) any non-commercial Māori fishing right or interest, being a right or an interest subject to the declarations in [section 10](../1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992:
 - (d) an activity that relates to—
   - (i) wildlife within the meaning of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), or any animals specified in [Schedule 6](../1953/31-wildlife-act-1953.md#DLM278592) of that Act; or
   - (ii) marine mammals within the meaning of the Marine Mammals Protection Act 1978.
