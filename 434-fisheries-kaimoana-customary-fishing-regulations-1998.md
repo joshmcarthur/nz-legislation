@@ -10,9 +10,9 @@ gazetted: "1998-12-10"
 
 # Fisheries (Kaimoana Customary Fishing) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2017-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/434/en/2019-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 August 2017
+**Version as at:** 30 May 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -32,17 +32,17 @@ Whereas—
 
 - (A) the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432) records that—
   - (a) on 26 and 27 August 1992 representatives of the Crown and Māori met to discuss differences with a view to settling outstanding claims and Treaty grievances of Māori in relation to fisheries, and on 27 August 1992 agreed on a proposal for settlement:
-  - (b) the Crown and Māori wish to seek to resolve their disputes in relation to fishing rights and interests and the quota management system and seek a just and honourable solution in conformity with the principles of the [Treaty of Waitangi](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
+  - (b) the Crown and Māori wish to seek to resolve their disputes in relation to fishing rights and interests and the quota management system and seek a just and honourable solution in conformity with the principles of the Treaty of Waitangi:
   - (c) the Crown recognises that traditional fisheries are of importance to Māori and that the Crown’s Treaty duty is to help recognise use and management practices and provide protection for and scope for exercise of rangatiratanga in respect of traditional fisheries:
   - (d) on 23 September 1992, the Crown and representatives of Māori entered into a deed to effect the settlement of outstanding Māori claims and Treaty grievances in relation to fisheries:
 - (B) under the deed of settlement the Crown agreed, among other things, to introduce legislation empowering the making of regulations recognising and providing for customary food gathering and the special relationship between the tangata whenua and places of importance for customary food gathering (including tauranga ika and mahinga mātaitai), to the extent that such food gathering is not commercial in any way nor involves commercial gain or trade:
 - (C) in accordance with the Crown’s obligations under the deed to introduce the legislation, the Treaty of Waitangi (Fisheries Claims) Settlement Bill was introduced into Parliament, enacted, and came into force on 23 December 1992:
-- (D) the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432) records that non-commercial fishing rights of Māori continue to be subject to the principles of the [Treaty of Waitangi](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (which principles apply to Māori and the Crown) as set out in that Act:
+- (D) the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432) records that non-commercial fishing rights of Māori continue to be subject to the principles of the Treaty of Waitangi (which principles apply to Māori and the Crown) as set out in that Act:
 - (E) [section 10](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281461) of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 requires the Minister of Fisheries to recommend to the Governor-General in Council the making of regulations pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 to recognise and provide for customary food gathering by Māori and the special relationship between tangata whenua and those places which are of customary food gathering importance (including tauranga ika and mahinga mātaitai), to the extent that such food gathering is neither commercial in any way nor involves commercial gain or trade:
 - (F) [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) of the Fisheries Act 1996 re-enacts the regulation-making provisions of [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983:
 - (G) the Minister of Fisheries has, in accordance with the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432) consulted with representatives of iwi and hapu and other persons and organisations likely to be affected by these regulations and, following that consultation, has recommended the making of these regulations:
 
-Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 and [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) and [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) and [section 186](../../../act/public/1996/88-fisheries-act-1996.md#DLM397972) and [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -64,7 +64,7 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 
 **chief executive** means, subject to any enactment, the chief executive for the time being of the Ministry that has, with the authority of the Prime Minister, assumed responsibility for the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
-**customary food gathering** means the traditional rights confirmed by the [Treaty of Waitangi](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432), being the taking of fish, aquatic life, or seaweed or managing of fisheries resources, for a purpose authorised by Tangata Kaitiaki/Tiaki, including koha, to the extent that such purpose is consistent with Tikanga Māori and is neither commercial in any way nor for pecuniary gain or trade
+**customary food gathering** means the traditional rights confirmed by the Treaty of Waitangi and the [Treaty of Waitangi (Fisheries Claims) Settlement Act 1992](../../../act/public/1992/121-treaty-of-waitangi-fisheries-claims-settlement-act-1992.md#DLM281432), being the taking of fish, aquatic life, or seaweed or managing of fisheries resources, for a purpose authorised by Tangata Kaitiaki/Tiaki, including koha, to the extent that such purpose is consistent with Tikanga Māori and is neither commercial in any way nor for pecuniary gain or trade
 
 **fisheries resources** means any 1 or more stocks or species of fish, aquatic life, or seaweed
 
@@ -136,7 +136,8 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 (1A) However, these regulations do not limit any regulations made under—
 
 - (a) [section 74](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382115) of the Te Arawa Lakes Settlement Act 2006, to the extent to which the later regulations relate to included species in the Te Arawa fisheries area:
-- (b) [section 93(3)](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630170) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010.
+- (b) [section 93(3)](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630170) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010:
+- (c) [section 49](../../../act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16840) of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019.
 
 (1B) These regulations do not limit the [Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017](../2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md#DLM7292700).
 
@@ -147,6 +148,7 @@ Now, therefore, pursuant to [section 89](https://github.com/joshmcarthur/nz-legi
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1A): substituted, on 25 November 2010, by [section 96](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630172) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
+- Regulation 4(1A)(c): inserted, on 30 May 2019, by [section 131](../../../act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16984) of the Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019 (2019 No 19).
 - Regulation 4(1B): inserted, on 10 August 2017, by [regulation 26(2)](../2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md#DLM7292793) of the Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017 (LI 2017/158).
 - Regulation 4(2): amended, on 1 March 2006, by [regulation 3](../2005/342-fisheries-kaimoana-customary-fishing-amendment-regulations-2005.md#DLM364552) of the Fisheries (Kaimoana Customary Fishing) Amendment Regulations 2005 (SR 2005/342).
 
@@ -276,7 +278,7 @@ On being notified of a proposed Tangata Kaitiaki/Tiaki under [regulation 5](#DLM
 - (i) the venue at which the catch may be used; and
 - (j) any other matters concerning customary food gathering the Tangata Kaitiaki/Tiaki may reasonably specify, including instructions for the disposal of any fish, aquatic life, or seaweed taken as an inevitable consequence of taking the fish, aquatic life, or seaweed to which the authorisation relates.
 
-(4) Despite subclause (2), if the Tangata Kaitiaki/Tiaki and the chief executive agree to a process and form of authorisation other than that prescribed in subclause (2) (which may include, but is not restricted to, the granting of oral authorisations), that process and form of authorisation replaces that prescribed in subclause (2) from an agreed date and for the area/rohe mana described in [regulation 9(2)(b)](#DLM268634), and every authorisation made in that form has the same effect as an authorisation made under subclause (1).
+(4) Despite subclause (3), if the Tangata Kaitiaki/Tiaki and the chief executive agree to a process and form of authorisation other than that prescribed in subclause (3) (which may include, but is not restricted to, the granting of oral authorisations), that process and form of authorisation replaces that prescribed in subclause (3) from an agreed date and for the area/rohe mana described in [regulation 9(2)(b)](#DLM268634), and every authorisation made in that form has the same effect as an authorisation made under subclause (1).
 
 (5) Any authorisation granted under subclause (4) must specify the matters referred to in paragraphs (a) to (j) of subclause (3).
 
@@ -917,6 +919,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019 (2019 No 19): [section 131](../../../act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16984)
 
 Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017 (LI 2017/158): [regulation 26](../2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md#DLM7292793)
 
