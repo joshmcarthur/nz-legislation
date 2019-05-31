@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 31 May 2019
 
 **Assent:** 1 November 2007
 
@@ -95553,7 +95553,7 @@ amount, amount of tax, chief executive of the administering department, Commissi
 
 (3) The total amount of tax for all payments of salary or wages is the amount that would be required to be withheld if all the payments were treated as 1 payment made by the employer for the week.
 
-amount of tax, casual agricultural employee election-day workeremployee, employer, employment, non-resident seasonal worker, pay, salary or wages
+amount of tax, casual agricultural employee, election-day workeremployee, employer, employment, non-resident seasonal worker, pay, salary or wages
 
 <details><summary>Amendment history</summary>
 
@@ -115811,7 +115811,7 @@ In this schedule,—
 
 ## Schedule 35 Public purpose Crown-controlled companies
 
-ss CW 38B, [YA 1](#DLM1520575)
+ss [CW 38B](#LMS179105), [YA 1](#DLM1520575)
 
 <details><summary>Amendment history</summary>
 
@@ -115827,6 +115827,8 @@ Crown Infrastructure Partners Limited
 
 Education Payroll Limited
 
+New Zealand Green Investment Finance Limited
+
 Ōtākaro Limited
 
 Research and Education Advanced Network New Zealand Limited
@@ -115838,6 +115840,12 @@ Tāmaki Redevelopment Company Limited
 Tāmaki Regeneration Limited
 
 The Network for Learning Limited
+
+<details><summary>Amendment history</summary>
+
+- Schedule 35 New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md#LMS200712) of the Income Tax (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/119).
+
+</details>
 
 <a id="DLM1523394"></a>
 
@@ -132436,7 +132444,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 4 to 22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110242)
+[Income Tax (New Zealand Green Investment Finance Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md#LMS200707) (LI 2019/119)
+
+Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 4–22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110242)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [Part 3](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55638)
 
