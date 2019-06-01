@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2019-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 June 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -150,7 +150,7 @@ In this rule, unless the context otherwise requires,—
 
 **civil defence emergency vehicle** means a vehicle operated under the instructions of a controller appointed under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 in an emergency as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of that Act
 
-**controlled intersection** means any intersection where the traffic is for the time being controlled by an enforcement officer, a stop sign, a give-way sign, a hand-held stop sign, a roundabout, or traffic signals
+**controlled intersection** means any intersection where the traffic is for the time being controlled by an enforcement officer, a stop sign, a give-way sign, a manually controlled stop sign, a roundabout, or traffic signals
 
 **cycle**—
 
@@ -236,9 +236,14 @@ In this rule, unless the context otherwise requires,—
   - (ii) a dipped-beam headlamp, a main-beam headlamp, or a combination of the two:
 - (b) for a cycle, means a lamp that is—
   - (i) forward-facing; and
-  - (ii) sufficiently brilliant to be visible in normal atmospheric conditions for a distance of at least 100 m when it is switched on
+  - (ii) sufficiently brilliant to be visible in normal atmospheric conditions for a distance of at least 200 m when it is switched on.
 
 **heavy motor vehicle** means a motor vehicle that has a gross vehicle mass exceeding 3 500 kg
+
+**heavy vehicle lane** means a lane reserved for the use of heavy vehicles by a marking or sign installed—
+
+- (a) at the start of the lane; and
+- (b) at each point at which the lane resumes after an intersection
 
 **high-mounted stop lamp** means a stop lamp that is designed to be fitted in a central, high-mounted position at the rear of a vehicle
 
@@ -306,6 +311,13 @@ In this rule, unless the context otherwise requires,—
 **longitudinal walking beam** means a device connecting 2 or more axles to the chassis of a vehicle in such a manner that the vertical force applied by the pressure of the road surface on one of those axles results in a vertical force in the opposite direction applied on another of those axles
 
 **main-beam headlamp** means a headlamp designed to illuminate the road over a long distance ahead of a vehicle; and includes a driving lamp and any main-beam lamp that complies with a vehicle standard for headlamps specified in Schedule 1 of Land Transport Rule 32005: Vehicle Lighting 2004
+
+**manually controlled stop sign**—
+
+- (a) means a stop sign controlled by a person who—
+  - (i) is at the location where the stop sign is displayed; and
+  - (ii) has direct line of sight of traffic approaching the stop sign; and
+- (b) includes a hand-held stop sign
 
 **marking** means a line, symbol, pattern, message, numeral, pavement marker, or other device set in the roadway or applied or attached to the road surface
 
@@ -465,9 +477,9 @@ In this rule, unless the context otherwise requires,—
 
 **specified school bus sign** means the sign specified as W17–1.3 in Schedule 1 of Land Transport Rule: Traffic Control Devices 2004 (symbolic children plus flashing lights)
 
-**static roll threshold** has the same meaning as the term **Static Roll Threshold (SRT)** in Part 2 of Land Transport Rule 41001: Vehicle Dimensions and Mass 2002
+**static roll threshold** has the same meaning as the term Static Roll Threshold (SRT) in Part 2 of Land Transport Rule: Vehicle Dimensions and Mass 2016
 
-**static roll threshold compliance certificate** means the document referred to in paragraph 3.6(1)(b) of Land Transport Rule 41001: Vehicle Dimensions and Mass 2002
+**static roll threshold document of compliance** means the document referred to in paragraph 3.18(1)(b) of Land Transport Rule: Vehicle Dimensions and Mass 2016
 
 **stop lamp** means a lamp that is designed to operate when the service brake is activated
 
@@ -513,12 +525,12 @@ In this rule, unless the context otherwise requires,—
   - (v) mopeds; and
 - (b) electric vehicles (if specifically included by a sign installed at the start of the lane)
 
-**turn** means to change direction; but if a roadway is marked with a centre line to show the normal path of vehicles,—
+**turn** means to change direction; but if a roadway is marked with a centre line, or has another traffic control device installed, to show the normal path of vehicles,—
 
 - (a) a vehicle must be regarded as having turned if it leaves that path to enter another roadway or driveway or joins that path from another roadway or driveway; and
-- (b) a vehicle following the markings must not be regarded as having turned even though an intersection occurs at a point where the markings are laid out in a curve
+- (b) a vehicle following the centre line markings, or the indications of another traffic control device, must not be regarded as having turned even though an intersection occurs at a point where the centre line markings indicate, or the other traffic control device indicates, that the road is curved
 
-**uncontrolled intersection** means any intersection at which the traffic is not for the time being controlled by an enforcement officer, a stop sign, a give-way sign, a hand-held stop sign, a roundabout, or traffic signals
+**uncontrolled intersection** means any intersection at which the traffic is not for the time being controlled by an enforcement officer, a stop sign, a give-way sign, a manually controlled stop sign, a roundabout, or traffic signals
 
 **UN/ECE** is an abbreviation for a regulation of the United Nations Economic Commission for Europe
 
@@ -561,6 +573,7 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **bus lane** paragraph (c): inserted, on 1 September 2017, by [clause 6(3)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 - Clause 1.6 **child restraint**: inserted, on 1 November 2013, by [clause 6(2)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272438) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **controlled intersection**: amended, on 1 June 2019, by [clause 6(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **defence fire brigade**: amended, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Clause 1.6 **defence force emergency vehicle**: replaced, on 1 November 2012, by [clause 6(1)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
@@ -574,7 +587,10 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **Fire Authority**: revoked, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Clause 1.6 **fire service vehicle**: replaced, on 1 July 2017, by [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Clause 1.6 **headlamp**: substituted, on 1 November 2009, by [clause 6(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **headlamp** paragraph (b)(ii): replaced, on 1 June 2019, by [clause 6(3)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 1.6 **heavy vehicle lane**: inserted, on 1 June 2019, by [clause 6(1)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 1.6 **large passenger service vehicle**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 1.6 **manually controlled stop sign**: inserted, on 1 June 2019, by [clause 6(1)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 1.6 **mobile phone**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **mobility device**: substituted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -598,10 +614,16 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **small passenger service vehicle**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **special signal for pedestrians**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **specified school bus sign**: inserted, on 1 October 2011, by [clause 6(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972754) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 1.6 **static roll threshold**: replaced, on 1 June 2019, by [clause 6(4)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 1.6 **static roll threshold compliance certificate**: revoked, on 1 June 2019, by [clause 6(5)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 1.6 **static roll threshold document of compliance**: inserted, on 1 June 2019, by [clause 6(1)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 1.6 **stop lamp**: substituted, on 1 October 2007, by [clause 6(2)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971932) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 1.6 **territorial authority**: inserted, on 17 January 2008, by [clause 6](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063609) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
 - Clause 1.6 **towing connection**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **transit lane**: replaced, on 1 September 2017, by [clause 6(4)](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359818) of the Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
+- Clause 1.6 **turn**: amended, on 1 June 2019, by [clause 6(6)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 1.6 **turn** paragraph (b): replaced, on 1 June 2019, by [clause 6(7)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 1.6 **uncontrolled intersection**: amended, on 1 June 2019, by [clause 6(8)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136241) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 1.6 **vehicle recovery service vehicle**: amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 1.6 **wheeled recreational device** paragraph (b): amended, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -954,6 +976,18 @@ A driver must not drive a motor vehicle on a lawn, garden, or other cultivation 
 
 SR 1976/227 [r 18(1), (3), (6)](../1976/227-traffic-regulations-1976.md#DLM50879)
 
+<a id="LMS207776"></a>
+
+#### 3.1A Traffic signs prohibiting turning manoeuvres
+
+A driver must not make a turn, or enter into a road or part of a road, if a traffic sign prohibits that turning manoeuvre or entry into that road or part of a road.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3.1A: inserted, on 1 June 2019, by [clause 7](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136243) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+
+</details>
+
 <a id="DLM303062"></a>
 
 #### 3.2 Traffic signals in form of disc
@@ -1055,16 +1089,16 @@ SR 1976/227 [r 18(5)(h), (i)](../1976/227-traffic-regulations-1976.md#DLM50879)
 
 #### 3.6 Traffic signals in form of T or B
 
-(1) While a white T or a white B signal is displayed, a driver of a light rail vehicle (in the case of a white T) or a bus (in the case of a white B) facing the traffic signal may—
+(1) While a white T or a white B signal is displayed, a driver of a light rail vehicle (in the case of a white T) or a bus (in the case of a white B) that is travelling in a special vehicle lane and is facing the traffic signal may—
 
 - (a) travel straight ahead or turn right or turn left; or
 - (b) turn right or turn left even though a traffic signal is displaying a red signal in the form of a disc.
 
-(2) While a yellow T or a yellow B signal alone is displayed, a driver of a light rail vehicle (in the case of a yellow T) or a bus (in the case of a yellow B) facing the traffic signal must not enter the controlled area.
+(2) While a yellow T or a yellow B signal alone is displayed, a driver of a light rail vehicle (in the case of a yellow T) or a bus (in the case of a yellow B) that is travelling in a special vehicle lane and is facing the traffic signal must not enter the controlled area.
 
 (3) However, if the driver of the light rail vehicle (in the case of a yellow T) or bus (in the case of a yellow B) is so close to the limit line or intersection when the yellow T or yellow B signal first appears that the driver cannot safely stop the vehicle before passing the limit line or entering the intersection, the driver may proceed with the movement otherwise prohibited by subclause (2).
 
-(4) While a red T or a red B signal alone is displayed, a driver of a light rail vehicle (in the case of red T) or a bus (in the case of red B) facing the traffic signal must not—
+(4) While a red T or a red B signal alone is displayed, a driver of a light rail vehicle (in the case of red T) or a bus (in the case of red B) that is travelling in a special vehicle lane and is facing the traffic signal must not—
 
 - (a) proceed beyond any limit line associated with the traffic signal; or
 - (b) in the absence of a limit line, enter the intersection at or near which the traffic signal is installed.
@@ -1078,6 +1112,9 @@ SR 1976/227 [r 18(5)(k)–(m)](../1976/227-traffic-regulations-1976.md#DLM50879)
 
 <details><summary>Amendment history</summary>
 
+- Clause 3.6(1): amended, on 1 June 2019, by [clause 8](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136244) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 3.6(2): amended, on 1 June 2019, by [clause 8](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136244) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 3.6(4): amended, on 1 June 2019, by [clause 8](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136244) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 3.6(5): replaced, on 1 September 2017, by [clause 7](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359826) of the  Land Transport (Road User) Amendment Rule 2017 (LI 2017/171).
 
 </details>
@@ -1096,16 +1133,25 @@ SR 1976/227 [r 18(5)(n)–(p)](../1976/227-traffic-regulations-1976.md#DLM50879)
 
 <a id="DLM303068"></a>
 
-#### 3.8 Hand-held stop signs
+#### 3.8 Manually controlled stop signs
 
-(1) This clause applies if a person is directing traffic with a hand-held stop sign in accordance with any enactment.
+(1) This clause applies if a person is directing traffic with a manually controlled stop sign in accordance with any enactment.
 
-(2) A driver approaching a hand-held stop sign—
+(2) A driver approaching a manually controlled stop sign—
 
 - (a) must stop before reaching the sign; and
-- (b) must not proceed until the person holding the sign—
+- (b) must not proceed until the person controlling the sign—
   - (i) displays a “go” sign or a “slow” sign towards the driver; or
   - (ii) stops displaying a sign towards the driver.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3.8 heading: amended, on 1 June 2019, by [clause 9(1)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136245) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 3.8(1): amended, on 1 June 2019, by [clause 9(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136245) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 3.8(2): amended, on 1 June 2019, by [clause 9(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136245) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 3.8(2)(b): amended, on 1 June 2019, by [clause 9(3)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136245) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+
+</details>
 
 <a id="DLM303069"></a>
 
@@ -1243,8 +1289,8 @@ SR 1976/227 [r 9(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 **continuing road** means—
 
-- (a) the 2 sections of road that meet at a T-intersection and are connected by a marked centre line to indicate the normal flow of traffic; or
-- (b) if no centre line is marked through a T-intersection, the 2 sections of road that continue generally in the same direction
+- (a) the 2 sections of road that meet at a T-intersection and are connected by a marked centre line, or other traffic control device, to indicate the normal flow of traffic; or
+- (b) if no centre line is marked and no other traffic control device indicates the normal flow of traffic through a T-intersection, the 2 sections of road that continue generally in the same direction
 
 **T-intersection**—
 
@@ -1267,6 +1313,8 @@ SR 1976/227 [r 9(3), (4)](../1976/227-traffic-regulations-1976.md#DLM50848)
 - Clause 4.2(3): amended, at 5 am on 25 March 2012, by [clause 10(3)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 4.2(4): inserted, at 5 am on 25 March 2012, by [clause 10(4)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 4.2(5): replaced, on 1 November 2012, by [clause 8](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773747) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
+- Clause 4.2(5) **continuing road** paragraph (a): amended, on 1 June 2019, by [clause 10(a)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136247) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 4.2(5) **continuing road** paragraph (b): amended, on 1 June 2019, by [clause 10(b)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136247) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 
 </details>
 
@@ -1359,7 +1407,7 @@ SR 1976/227 [r 5(3)](../1976/227-traffic-regulations-1976.md#DLM50832)
 
 #### 5.1 Drivers must not exceed speed limits
 
-(1) A driver must not drive a vehicle at a speed exceeding the applicable speed limit (being a permanent, variable, holiday, urban, rural, temporary, or other speed limit).
+(1) A driver must not drive a vehicle at a speed exceeding the applicable speed limit (being a permanent, variable, seasonal, urban, rural, temporary, or other speed limit).
 
 (2) The fact that a vehicle is driven at a speed that does not exceed the applicable speed limit does not excuse an alleged breach of a provision of any other Part of this rule.
 
@@ -1370,6 +1418,12 @@ SR 1976/227 [r 5(3)](../1976/227-traffic-regulations-1976.md#DLM50832)
 - (c) the vehicle was being used (on a road subject to a speed limit of 60 km per hour or more) to convey a member of the Executive Council engaged on urgent public business, or to convey any other person authorised for the purpose by the Minister and engaged on urgent public business in the execution of the person's functions.
 
 SR 1976/227 [r 21(11)](../1976/227-traffic-regulations-1976.md#DLM50898)
+
+<details><summary>Amendment history</summary>
+
+- Clause 5.1(1): amended, on 1 June 2019, by [clause 11](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136248) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+
+</details>
 
 <a id="DLM303084"></a>
 
@@ -1576,6 +1630,8 @@ SR 1976/227 [r 35(2)(a), (d)](../1976/227-traffic-regulations-1976.md#DLM51084)
 - (a) the driver or any passenger is disabled; and
 - (b) an approved disabled person’s parking permit is prominently displayed in the vehicle.
 
+(1B) Without limiting subclause (1), a driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any parking area reserved for the charging of electric vehicles unless the vehicle is an electric vehicle.
+
 (2) A sign that imposes a parking restriction and incorporates the symbol “P” or “P$” on the top of the sign, or relates to a loading zone, applies between the hours of 8 am and 6 pm on days other than public holidays, unless otherwise specified on the sign or on a supplementary sign. All other signs apply at all hours of the day and night, unless a time period is specified on the sign.
 
 (3) The words “other times”, or any words of similar effect, on a parking sign mean that any restriction on the sign applies while the sign applies under subclause (2), but does not apply during the times specified by an immediately adjacent sign that notifies a different restriction.
@@ -1588,6 +1644,7 @@ SR 1976/227 [rr 35(2)(d), (e)](../1976/227-traffic-regulations-1976.md#DLM51084)
 
 - Clause 6.4(1): substituted, on 1 November 2009, by [clause 20](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255786) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 6.4(1A): inserted, on 17 January 2008, by [clause 8](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063615) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 6.4(1B): inserted, on 1 June 2019, by [clause 12](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136249) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 6.4(2): amended, on 1 October 2011, by [clause 13](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972772) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 
 </details>
@@ -2068,7 +2125,7 @@ SR 1976/227 [r 30A](../1976/227-traffic-regulations-1976.md#DLM51057)
 
 #### 7.11 Exceptions to application of requirements relating to use of child restraints and seat belts
 
-(1) The requirements of [clauses 7.6 to 7.10](#DLM303624) do not apply to a driver (whether imposed in respect of himself or herself or any child), or to a passenger in any motor vehicle, if the driver or passenger produces to an enforcement officer, whenever required to do so by that officer, a certificate from a registered medical practitioner certifying that the restraining of the person who would otherwise be required by those provisions to be restrained by a child restraint or seat belt is impracticable or undesirable for medical reasons.
+(1) The requirements of [clauses 7.6 to 7.10](#DLM303624) do not apply to a driver (whether imposed in respect of himself or herself or any child), or to a passenger in any motor vehicle, if the driver or passenger produces to an enforcement officer, whenever required to do so by that officer, a certificate from a health practitioner certifying that the restraining of the person who would otherwise be required by those provisions to be restrained by a child restraint or seat belt is impracticable or undesirable for medical reasons.
 
 (2) A driver or passenger who is required to produce a certificate to an enforcement officer under subclause (1) has 7 days, after the day on which the requirement is imposed, to do so.
 
@@ -2108,6 +2165,7 @@ SR 1976/227 [r 30C](../1976/227-traffic-regulations-1976.md#DLM51063)
 
 <details><summary>Amendment history</summary>
 
+- Clause 7.11(1): amended, on 1 June 2019, by [clause 13](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136250) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 7.11(1): amended, on 1 November 2013, by [clause 9(1)](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272444) of the Land Transport (Road User) Amendment Rule (No 2) 2013 (SR 2013/278).
 - Clause 7.11(2): substituted, on 1 October 2011, by [clause 16(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
 - Clause 7.11(2A): inserted, on 1 October 2011, by [clause 16(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972775) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
@@ -2195,7 +2253,7 @@ SR 1976/227 [r 31(2), (3)](../1976/227-traffic-regulations-1976.md#DLM51070)
 
 #### 7.14 Certificate of exemption
 
-(1) The Agency may issue a certificate of exemption from the requirement in [clause 7.12](#DLM303630) to wear a safety helmet to any person who produces a medical certificate, issued by a registered medical practitioner not more than 60 days before the date on which the person applies to the Agency, to the effect that the person is unable, because of a medical condition, to wear a safety helmet.
+(1) The Agency may issue a certificate of exemption from the requirement in [clause 7.12](#DLM303630) to wear a safety helmet to any person who produces a medical certificate, issued by a health practitioner not more than 60 days before the date on which the person applies to the Agency, to the effect that the person is unable, because of a medical condition, to wear a safety helmet.
 
 (2) A certificate of exemption is current for a period not exceeding 2 years, and is subject to any terms and conditions that the Agency thinks fit to impose.
 
@@ -2203,6 +2261,7 @@ SR 1976/227 [r 31(3A), (3B)](../1976/227-traffic-regulations-1976.md#DLM51070)
 
 <details><summary>Amendment history</summary>
 
+- Clause 7.14(1): amended, on 1 June 2019, by [clause 14](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136251) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 7.14(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 7.14(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -2436,7 +2495,7 @@ SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DL
 - (b) a red beacon fitted to an emergency vehicle that is being operated in an emergency; or
 - (c) a green beacon fitted to a vehicle operated by a registered medical practitioner or registered nurse or registered midwife while on urgent medical service; or
 - (d) a white forward-facing beacon fitted to an emergency vehicle being operated in an emergency and that is also operating a red beacon or a blue beacon or both a red beacon and a blue beacon; or
-- (e) an amber beacon or a purple beacon fitted to a vehicle operated in compliance with Land Transport Rule 41001: Vehicle Dimensions and Mass 2002; or
+- (e) an amber beacon or a purple beacon fitted to a vehicle operated in compliance with Land Transport Rule: Vehicle Dimensions and Mass 2016; or
 - (f) an amber beacon fitted to a vehicle operated in accordance with a traffic management plan approved by a road controlling authority; or
 - (g) an amber beacon fitted to a vehicle for use when the vehicle is stationary or being driven slowly and the operation of the beacon is necessary to warn other road users of a hazard due to the presence of the vehicle or of persons carrying out a lawful activity on the road in the vicinity of the vehicle.
 
@@ -2457,7 +2516,7 @@ SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DL
 (2) A device that allows headlamps to flash alternately may be used by—
 
 - (a) an emergency vehicle being operated in an emergency:
-- (b) a pilot vehicle being operated in compliance with Land Transport Rule 41001: Vehicle Dimensions and Mass 2002.
+- (b) a pilot vehicle being operated in compliance with Land Transport Rule: Vehicle Dimensions and Mass 2016.
 
 (3) The device referred to in subclause (2) may not be used during the hours of darkness.
 
@@ -2467,11 +2526,13 @@ SR 1976/227 [r 67](../1976/227-traffic-regulations-1976.md#DLM51568)
 
 - Clause 8.5(1)(ab): inserted, on 1 November 2009, by [clause 31](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257002) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 8.5(1)(ab)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 8.5(1)(e): amended, on 1 June 2019, by [clause 15](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136252) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 - Clause 8.5(1A): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(1B): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(1C): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(1D): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(2): amended, on 1 October 2007, by [clause 8](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971938) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
+- Clause 8.5(2)(b): amended, on 1 June 2019, by [clause 15](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136252) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
 
 </details>
 
@@ -2542,15 +2603,23 @@ SR 1976/227 [r 73(3)](../1976/227-traffic-regulations-1976.md#DLM51600)
 
 #### 8.10 Requirements for motor vehicles complying with static roll threshold
 
-(1) If a motor vehicle is required by Land Transport Rule 41001: Vehicle Dimensions and Mass 2002 to comply with a static roll threshold of at least 0.35 g and be certified for static roll threshold, the vehicle must be operated in accordance with the load height and gross mass limits that are specified on—
+(1) If a motor vehicle is required by Land Transport Rule: Vehicle Dimensions and Mass 2016 to comply with a static roll threshold of at least 0.35 g and be certified for static roll threshold, the vehicle must be operated in accordance with the load height and gross mass limits that are specified on—
 
 - (a) the certificate of loading; or
-- (b) a static roll threshold compliance certificate issued by a vehicle inspector or inspecting organisation.
+- (b) a static roll threshold document of compliance issued by a vehicle inspector or inspecting organisation.
 
-(2) If a motor vehicle is operated in accordance with a static roll threshold compliance certificate, the certificate must be—
+(2) If a motor vehicle is operated in accordance with a static roll threshold document of compliance, the certificate must be—
 
 - (a) carried in the vehicle; and
 - (b) produced for inspection on demand by an enforcement officer.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8.10(1): amended, on 1 June 2019, by [clause 16(1)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136253) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 8.10(1)(b): amended, on 1 June 2019, by [clause 16(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136253) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+- Clause 8.10(2): amended, on 1 June 2019, by [clause 16(2)](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136253) of the Land Transport (Road User) Amendment Rule 2019 (LI 2019/83).
+
+</details>
 
 <a id="DLM303655"></a>
 
@@ -3124,6 +3193,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Road User) Amendment Rule 2019](../2019/83-land-transport-road-user-amendment-rule-2019.md#LMS136217) (LI 2019/83)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
