@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2019-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2019-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2019
+**Version as at:** 1 June 2019
 
 **Assent:** 17 May 1993
 
@@ -4316,6 +4316,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Arts Council of New Zealand Toi Aotearoa Act 2014 | [Section 12](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007346) |
 | Auditor Regulation Act 2011 | [Section 38](../2011/21-auditor-regulation-act-2011.md#DLM3231472) |
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 | [Sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
+| Brokering (Weapons and Related Items) Control Act 2018 | [Section 43](../2018/9-brokering-weapons-and-related-items-controls-act-2018.md#DLM7318305) |
 | Building Act 2004 | [Sections 216](../2004/72-building-act-2004.md#DLM307859), [273](../2004/72-building-act-2004.md#DLM308255), and [298](../2004/72-building-act-2004.md#DLM308616) |
 | Building Societies Act 1965 | [Section 121A](../1965/22-building-societies-act-1965.md#DLM1001204) |
 | Chartered Professional Engineers of New Zealand Act 2002 | [Sections 16 to 19](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144839) |
@@ -4367,6 +4368,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 June 2019, by [section 44](../2018/9-brokering-weapons-and-related-items-controls-act-2018.md#DLM7318306) of the Brokering (Weapons and Related Items) Controls Act 2018 (2018 No 9).
 - Schedule 2 Part 1: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 Part 1: amended, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Schedule 2 Part 1: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
@@ -5070,6 +5072,8 @@ Children’s Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childre
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
+
+Brokering (Weapons and Related Items) Controls Act 2018 (2018 No 9): [section 44](../2018/9-brokering-weapons-and-related-items-controls-act-2018.md#DLM7318306)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
