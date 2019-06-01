@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2019-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 1 June 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -265,7 +265,7 @@ A notice acknowledging the seizure and impoundment of a motor vehicle that is to
 
 #### 8A Impoundment of motor vehicles under section 96A of Act
 
-A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered person, and to the storage provider under [section 96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435033)of the Act, must be in the form set out in [Schedule 5](#DLM1134344) or a form to the same effect.
+A notice acknowledging the seizure and impoundment of a motor vehicle that is to be given to the driver and registered person, and to the storage provider under [section 96A](../../../act/public/1998/110-land-transport-act-1998.md#DLM435045) of the Act, must be in the form set out in [Schedule 5](#DLM1134344) or a form to the same effect.
 
 <details><summary>Amendment history</summary>
 
@@ -339,7 +339,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [31(1)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434636) | Person fails to produce zero alcohol licence | — | — | 400 | — |
 | [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is a heavy motor vehicle or is used in a transport service | — | — | 600 | — |
 | [34(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434649) | Operating vehicle without displaying current evidence of vehicle inspection or certificate of loading, where the vehicle is not a heavy motor vehicle or is not used in a transport service | — | — | 200 | — |
-| [36A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434651) | Without reasonable excuse, intentionally pouring on, placing on, or allowing to spill onto a road any petrol, oil, or diesel fuel, etc | — | — | 600 | — |
+| [36A(1)(b)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434653) | Without reasonable excuse, intentionally pouring on, placing on, or allowing to spill onto a road any petrol, oil, or diesel fuel, etc | — | — | 600 | — |
 | [42(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434667) | Failing to secure load | — | — | 600 | — |
 | [44(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434673) | Making a false or misleading statutory declaration, etc | — | — | 750 | — |
 | [46(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434675) | Contravening requirements, conditions, or directions about traffic surveys | — | — | 500 | — |
@@ -517,6 +517,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [2.12(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303055) | Reverse or U-turn on motorway | 1,000 | — | 150 | — |
 | [2.13](../2004/427-land-transport-road-user-rule-2004.md#DLM303057) | Drive motor vehicle along footpath | 1,000 | — | 150 | — |
 | [2.14](../2004/427-land-transport-road-user-rule-2004.md#DLM303058) | Drive on lawn etc, adjacent to or part of road | 1,000 | — | 150 | — |
+| [3.1A](../2004/427-land-transport-road-user-rule-2004.md#LMS207776) | Driver turns or enters into road or part of a road when traffic sign prohibits that turning manoeuvre or entry | 1,000 | — | 150 | — |
 | [3.2(1)(b)(i)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal fails to proceed with due regard for safety | 1,000 | — | 150 | — |
 | [3.2(1)(b)(ii)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver facing green disc signal fails to give way to pedestrians, riders of mobility devices, and riders of wheeled recreational devices lawfully crossing roadway | 1,000 | — | 150 | — |
 | [3.2(1)(b)(iii)](../2004/427-land-transport-road-user-rule-2004.md#DLM303062) | Driver turning at green disc signal fails to give way to motor vehicles and cycles lawfully proceeding straight ahead | 1,000 | — | 150 | — |
@@ -540,7 +541,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [3.6(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303066) | Driver of bus or rider of cycle, moped, or motorcycle enters controlled area when red B signal displayed | 1,000 | — | 150 | — |
 | [3.7(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303067) | Cyclist fails to stop outside controlled area when yellow cycle signal displayed | 1,000 | — | 150 | — |
 | [3.7(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303067) | Cyclist enters controlled area when red cycle signal displayed | 1,000 | — | 150 | — |
-| [3.8(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303068) | Fail to comply with hand-held stop sign | 1,000 | — | 150 | — |
+| [3.8(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303068) | Fail to comply with manually controlled stop sign | 1,000 | — | 150 | — |
 | [3.9](../2004/427-land-transport-road-user-rule-2004.md#DLM303069) | Fail to comply with school patrol sign | 1,000 | — | 150 | — |
 | [3.10(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver fails to signal intention to stop or reduce speed | 1,000 | — | 150 | — |
 | [3.10(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303071) | Driver fails to signal intention to move to right | 1,000 | — | 150 | — |
@@ -592,6 +593,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [6.3(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303099) | Unauthorised parking, etc, on or within 6 m of intersection | 1,000 | 1,000 | 60 | 60 |
 | [6.4(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park contrary to traffic sign, etc | — | 1,000 | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
 | [6.4(1A)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, in parking area reserved for disabled persons | 1,000 | 1,000 | 150 | 150 |
+| [6.4(1B)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, a non-electric vehicle in parking area reserved for charging electric vehicles | 1,000 | — | 60 | — |
 | [6.4(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303600) | Park, etc, on broken yellow lines | 1,000 | 1,000 | 60 | 60 |
 | [6.5(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle on pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
 | [6.5(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303601) | Park, etc, vehicle within 6 m of driver’s approach to pedestrian crossing | 1,000 | 1,000 | 60 | 60 |
@@ -680,11 +682,11 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | [8.10(1)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to operate within load height/gross mass limits specified on certificate of loading: |  |  |  |  |
 |  | \_\_\_\_ breach of height limit | 1,000 | 1,000 | 600 | 600 |
 |  | \_\_\_\_ breach of gross mass limit | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
-| [8.10(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to operate within static roll threshold compliance certificate limits: |  |  |  |  |
+| [8.10(1)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to operate within static roll threshold document of compliance limits: |  |  |  |  |
 |  | \_\_\_\_ breach of height limit | 1,000 | 1,000 | 600 | 600 |
 |  | \_\_\_\_ breach of gross mass limit | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1A](#DLM280187) | as per scale set out in [Schedule 1B](#DLM280197) | as per scale set out in [Schedule 1B](#DLM280197) |
-| [8.10(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to carry static roll threshold compliance certificate | 1,000 | — | 150 | — |
-| [8.10(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to produce static roll threshold compliance certificate | 1,000 | — | 150 | — |
+| [8.10(2)(a)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to carry static roll threshold document of compliance | 1,000 | — | 150 | — |
+| [8.10(2)(b)](../2004/427-land-transport-road-user-rule-2004.md#DLM303654) | Fail to produce static roll threshold document of compliance | 1,000 | — | 150 | — |
 | [9.1(2)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) | Driver fails to give way to rail vehicle on level crossing | 20,000 | — | 150 | — |
 | [9.1(3)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) | Walk across level crossing when risk of collision with rail vehicle | 20,000 | — | 150 | — |
 | [9.1(4)](../2004/427-land-transport-road-user-rule-2004.md#DLM303656) | Drive, etc, vehicle, or animal across level crossing when risk of collision with rail vehicle | 20,000 | — | 150 | — |
@@ -826,7 +828,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 4.1 | User of traction engine in public place fails to carry and produce appropriate driver licence on demand by enforcement officer | 1,000 | — | 55 | — |
 | 4.1 | User of traction engine in public place fails to carry and produce copy of prescribed qualification on demand by enforcement officer | 1,000 | — | 55 | — |
 | *Traffic Control Devices 2004 (54002):* |  |  |  |  |  |
-| 13.3 | Responsibilities of operators of hand-held stop signs | 500 | 500 | 150 | 150 |
+| 13.3 | Responsibilities of operators of manually controlled stop signs | 500 | 500 | 150 | 150 |
 | 13.4 | Responsibilities of members of Boards of Trustees | 500 | 500 | 150 | 150 |
 | 13.6A | Responsibilities of school bus operators | 500 | 500 | 150 | 150 |
 | 13.7 | Responsibilities of all persons | 1,000 | 1,000 | 150 | 150 |
@@ -899,6 +901,10 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 June 2019, by [regulation 4(1)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
+- Schedule 1: amended, on 1 June 2019, by [regulation 4(2)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
+- Schedule 1: amended, on 1 June 2019, by [regulation 4(3)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
+- Schedule 1: amended, on 1 June 2019, by [regulation 4(4)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
 - Schedule 1: amended, on 1 October 2017, by [regulation 4(1)](../2017/252-land-transport-offences-and-penalties-amendment-regulations-2017.md#DLM7417069) of the Land Transport (Offences and Penalties) Amendment Regulations 2017 (LI 2017/252).
 - Schedule 1: amended, on 1 October 2017, by [regulation 4(2)](../2017/252-land-transport-offences-and-penalties-amendment-regulations-2017.md#DLM7417069) of the Land Transport (Offences and Penalties) Amendment Regulations 2017 (LI 2017/252).
 - Schedule 1: amended, on 11 August 2017, by [section 107(5)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7158325) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1507,7 +1513,7 @@ Location:
   - □ (b) you have undergone a blood test under the Act and your blood alcohol concentration was found to exceed 130 milligrams of alcohol per 100 millilitres of blood; or
   - □ (c) you failed or refused to undergo a blood test after having been required or requested to do so under [section 72](../../../act/public/1998/110-land-transport-act-1998.md#DLM434833) or [section 73](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836) of the Act; or
   - □ (d) you drove a motor vehicle on a road at a speed exceeding the applicable permanent posted speed limit by more than 40 km/h (which speed was detected by a means other than approved vehicle surveillance equipment); or
-  - □ (e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434836), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
+  - □ (e) you have been convicted of a previous offence against any of [sections 56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential breath test under the Act and your breath alcohol concentration was found to exceed 400 micrograms of alcohol per litre of breath; or
   - □ (f) you have been convicted of a previous offence against any of sections [56(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434692), [57A](../../../act/public/1998/110-land-transport-act-1998.md#DLM2507342), [58(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434697), [60(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434802), or [61(1) or (2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434807) of the Act within the last 4 years, and you have undergone an evidential blood test under the Act and your blood alcohol concentration was found to exceed 80 milligrams of alcohol per 100 millilitres of blood; or
   - □ (g) you drove a motor vehicle on a road at a speed exceeding the applicable speed limit by more than 50 km/h (which speed was detected by means other than approved vehicle surveillance equipment).
 - 2 You are required to immediately surrender your driver licence to me. It will be forwarded to the New Zealand Transport Agency.
@@ -2288,6 +2294,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2019](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136686) (LI 2019/74)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2017](../2017/252-land-transport-offences-and-penalties-amendment-regulations-2017.md#DLM7417076) (LI 2017/252)
 
