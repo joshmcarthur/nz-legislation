@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2019-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 June 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -104,7 +104,8 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 **approved motorcycle** means the make and model of any motorcycle that—
 
 - (a) has an engine capacity of 250 cc or less, unless the Agency has prohibited the use of that make and model of motorcycle by notice published on the Agency's Internet site; or
-- (b) has an engine capacity of more than 250 cc but not more than 660 cc and a power-to-weight ratio of not more than 150 kilowatts per tonne and is approved for use by the Agency by notice published on the Agency's Internet site
+- (b) has an engine capacity of more than 250 cc but not more than 660 cc and a power-to-weight ratio of not more than 150 kilowatts per tonne and is approved for use by the Agency by notice published on the Agency's Internet site; or
+- (c) is powered by motive power wholly derived from an external source of electricity and is approved for use by the Agency by notice published on the Agency’s Internet site
 
 **articulated bus** means a bus consisting of 2 or more rigid sections that—
 
@@ -169,8 +170,6 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **light trailer** means a trailer whose gross laden weight does not exceed 3 500 kg
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
-
 **mobility device** means—
 
 - (a) a vehicle that—
@@ -202,11 +201,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 
 **national register of driver licences** means the register maintained by the Authority under [section 199](../../../act/public/1998/110-land-transport-act-1998.md#DLM435603) of the Act
 
-**occupational therapist** means a health practitioner who is, or is deemed to be, registered with the Occupational Therapy Board continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of occupational therapy
-
 **on-road safety test** means the test specified in [clause 49](#DLM281546)
-
-**optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
 
 **parent** has the same meaning as in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
@@ -311,6 +306,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **all-terrain vehicle**: amended, on 1 June 2013, by [clause 6(2)](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102233) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
 - Clause 2(1) **ambulance**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 2(1) **approved motorcycle**: inserted, on 1 October 2012, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 2(1) **approved motorcycle** paragraph (c): inserted, on 1 June 2019, by [clause 6(1)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136011) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 2(1) **Authority**: substituted, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Clause 2(1) **Authority**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **combination vehicle**: amended, on 4 October 1999, by [clause 2(1)](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293670) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
@@ -330,7 +326,7 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **licensing agent**: amended, on 1 October 2011, by [clause 6(2)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **licensing agent**: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **light trailer**: inserted, on 1 June 2006, by [clause 3(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM375678) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
-- Clause 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Clause 2(1) **medical practitioner**: revoked, on 1 June 2019, by [clause 6(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136011) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 2(1) **mobility device**: inserted, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **mobility device** paragraph (b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **moped**: substituted, on 1 May 2011, by [section 35(6)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -341,11 +337,11 @@ Pursuant to the [Land Transport Act 1998](../../../act/public/1998/110-land-tran
 - Clause 2(1) **motor vehicle** paragraph (c)(vii): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 2(1) **motor vehicle** paragraph (c)(viii): added, on 22 June 2005, by [section 95(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 2(1) **motorcycle**: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 2(1) **occupational therapist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Clause 2(1) **occupational therapist**: revoked, on 1 June 2019, by [clause 6(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136011) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 2(1) **older driver test**: revoked, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 2(1) **on-road safety test**: inserted, on 4 December 2006, by [clause 6](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386141) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 2(1) **on-road safety test**: amended, on 1 August 2011, by [section 100(4)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Clause 2(1) **optometrist**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Clause 2(1) **optometrist**: revoked, on 1 June 2019, by [clause 6(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136011) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 2(1) **parent**: inserted, on 1 October 2011, by [clause 6(3)](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956501) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 - Clause 2(1) **parent**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Clause 2(1) **partner**: inserted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -1634,7 +1630,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 (3) A person who is nominated to undertake a medical examination under subclause (1) must be a member of one of the class or classes of registered health professional that, in the opinion of the Agency, is appropriately qualified to undertake the examination in the particular case.
 
-(4) A medical examination required under [clause 40(1)](#DLM281515) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners.
+(4) A medical examination required under [clause 40(1)](#DLM281515) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners.
 
 <details><summary>Amendment history</summary>
 
@@ -1646,6 +1642,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 - Clause 41(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 41(2)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 41(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 41(4): amended, on 1 June 2019, by [clause 7](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136012) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 41(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -1695,7 +1692,7 @@ The Agency must give written notice to an applicant whose application for the is
 
 (1) A person who is required by this rule to produce a medical certificate to any person must—
 
-- (a) obtain, from a person who is a member of 1 or more of the class or classes of registered health professional qualified to issue the certificate, a certificate that states whether the person is medically fit to drive under the applicable class of licence or type of endorsement, having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners; and
+- (a) obtain, from a person who is a member of 1 or more of the class or classes of health practitioner qualified to issue the certificate, a certificate that states whether the person is medically fit to drive under the applicable class of licence or type of endorsement, having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners; and
 - (b) pay the appropriate fee (if any) specified in or assessed in accordance with regulations made under the Act.
 
 (1A) In the case of a person applying for a driver licence of Classes 2 to 5, a Class 1 medical certificate issued under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 and Part 67 of the Civil Aviation Rules may be produced instead of a medical certificate described in subclause (1)(a).
@@ -1705,7 +1702,7 @@ The Agency must give written notice to an applicant whose application for the is
 (2A) A medical certificate produced under subclause (1A) may be—
 
 - (a) the original certificate; or
-- (b) a copy of that certificate certified by a solicitor of the High Court of New Zealand, a registrar of a District Court, a Justice of the Peace, or the medical practitioner who issued the certificate.
+- (b) a copy of that certificate certified by a solicitor of the High Court of New Zealand, a registrar of a District Court, a Justice of the Peace, or the health practitioner who issued the certificate.
 
 (3) A person who would otherwise be required by this rule to produce a medical certificate is not required to do so if—
 
@@ -1721,9 +1718,12 @@ The Agency must give written notice to an applicant whose application for the is
 
 <details><summary>Amendment history</summary>
 
+- Clause 44(1)(a): amended, on 1 June 2019, by [clause 8(1)(a)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
+- Clause 44(1)(a): amended, on 1 June 2019, by [clause 8(1)(b)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 44(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 44(1A): inserted, on 1 June 2006, by [clause 16(1)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 44(2A): inserted, on 1 June 2006, by [clause 16(2)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376105) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 44(2A)(b): amended, on 1 June 2019, by [clause 8(2)](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136013) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 44(4): substituted, on 1 October 2011, by [clause 24](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956729) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
 </details>
@@ -1865,7 +1865,7 @@ A theory test must be conducted by a licensing agent or a testing officer.
 (1) This clause applies to an applicant for a driver licence who—
 
 - (a) is 80 years of age or over; and
-- (b) failed his or her most recent attempt at the test in [Part F](#DLM282294) of Schedule 6 before the commencement of this clause.
+- (b) failed his or her most recent attempt at the test in Part F of [Schedule 6](#DLM282254) before the commencement of this clause.
 
 (2) The applicant must pass the on-road safety test in order to obtain his or her licence, in addition to the other requirements of this rule.
 
@@ -2732,7 +2732,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 
 (4) A person who is nominated to carry out a medical examination under subclause (2) must be a member of one of the class or classes of registered health professional that, in the opinion of the Agency, is appropriately qualified to carry out the examination in the particular case.
 
-(5) A medical examination required under subclause (1) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Medical Practitioners.
+(5) A medical examination required under subclause (1) must be carried out having regard to the document issued by the Agency entitled Medical Aspects of Fitness to Drive: A Guide for Health Practitioners.
 
 <details><summary>Amendment history</summary>
 
@@ -2750,6 +2750,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 - Clause 77(3)(b): amended, on 1 June 2006, by [clause 29(6)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 77(4): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 77(4): amended, on 1 June 2006, by [clause 29(7)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 77(5): amended, on 1 June 2019, by [clause 9](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS136014) of the Land Transport (Driver Licensing) Amendment Rule 2019 (LI 2019/82).
 - Clause 77(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -4279,6 +4280,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Driver Licensing) Amendment Rule 2019](../2019/82-land-transport-driver-licensing-amendment-rule-2019.md#LMS135998) (LI 2019/82)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
