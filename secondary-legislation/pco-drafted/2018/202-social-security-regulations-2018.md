@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 April 2019
+**Version as at:** 3 June 2019
 
 Patsy Reddy, Governor-General
 
@@ -102,7 +102,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 [Part 2](#LMS96443) deals with various topics as follows:
 
-- (a) [subpart 1](#LMS96244) ([regulations 6](#LMS96241) and [7](#LMS96243)) deals with a beneficiary’s absence from or presence in New Zealand, and the treatment of persons who have had income tax deducted or withheld from earnings from employment overseas:
+- (a) [subpart 1](#LMS96244) ([regulations 6](#LMS96241), [7](#LMS96243), and [7A](#LMS207874)) deals with a beneficiary’s absence from or presence in New Zealand, the treatment of persons who have had income tax deducted or withheld from earnings from employment overseas, and circumstances in which certain holders of, or people who would have been eligible for, a Christchurch response visa are taken to meet the residential requirement:
 - (b) [subpart 2](#LMS96247) ([regulations 8](#LMS96245) and [9](#LMS96246)) deals with prescribing health practitioners for jobseeker support certificates and medical examinations:
 - (c) [subpart 3](#LMS96250) ([regulations 10](#LMS96248) and [11](#LMS96249)) prescribes a minimum period of eligibility for, and health practitioners for certificates and medical examinations for, supported living payments:
 - (d) [subpart 4](#LMS96254) ([regulations 12 to 14](#LMS96251)) sets out criteria for youth payment incentive payments:
@@ -112,6 +112,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 - (h) [subpart 8](#LMS96337) ([regulations 50 to 52](#LMS96334)) provides for special categories of eligibility for, and prescribes health practitioners for medical examinations for, disability allowances:
 - (i) [subpart 9](#LMS96341) ([regulations 53 to 55](#LMS96338)) provides for methods and amounts of payments of funeral grants:
 - (j) [subpart 10](#LMS96442) ([regulations 56 to 71](#LMS96343)) provides for temporary additional support.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(a): replaced, on 3 June 2019, by [regulation 4](../2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md#LMS204481) of the Social Security (Residential Requirement—Christchurch Response Visa) Amendment Regulations 2019 (LI 2019/115).
+
+</details>
 
 <a id="LMS96244"></a>
 
@@ -158,6 +164,41 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 (4) Nothing in subclause (3) may be construed to derogate from [section 219](../../../act/public/2018/32-social-security-act-2018.md#DLM6783585) of the Act, or any regulations referred to in that section.
 
 1964 No 136 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS207874"></a>
+
+#### 7A Circumstances in which certain holders of, or people who would have been eligible for, Christchurch response visa are taken to meet residential requirement
+
+(1) A person to whom this regulation applies is taken to meet the residential requirement for a benefit.
+
+(2) This regulation applies to a person who, on or after 3 June 2019,—
+
+- (a) is not a New Zealand citizen, but holds a residence class visa that is a Christchurch response visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+- (b) is ordinarily resident in New Zealand when the person first applies for the benefit; and
+- (c) has not resided continuously in New Zealand for a period of at least 2 years at any one time after becoming a resident.
+
+(3) This regulation also applies to a person who, on or after 3 June 2019,—
+
+- (a) is a New Zealand citizen or holds a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+- (b) would have been eligible for a Christchurch response visa if the person was not a New Zealand citizen or did not hold a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+- (c) is ordinarily resident in New Zealand when the person first applies for the benefit; and
+- (d) has not resided continuously in New Zealand for a period of at least 2 years at any one time after becoming a citizen or resident.
+
+(4) In this regulation, **Christchurch response visa** means a permanent resident visa of a kind described in the following immigration instructions:
+
+- (a) RV2.16 (Permanent resident visas for residents affected by terrorist attacks on 15 March 2019); and
+- (b) S4.30 (Christchurch Response (2019) Category).
+
+(5) In this regulation, **immigration instructions** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009, and a reference in subclause (4) to a specified immigration instruction—
+
+- (a) is one to it as at 3 June 2019 and as published by the chief executive of the department responsible for the administration of that Act; and
+- (b) includes a reference to any later immigration instruction that, with or without modification, replaces, or that corresponds to, it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 3 June 2019, by [regulation 5](../2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md#LMS204485) of the Social Security (Residential Requirement—Christchurch Response Visa) Amendment Regulations 2019 (LI 2019/115).
+
+</details>
 
 <a id="LMS96247"></a>
 
@@ -340,7 +381,7 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 - (f) for a single non-beneficiary with 1 or more dependent children,—
   - (i) the appropriate maximum weekly rate of jobseeker support; plus
   - (ii) the annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 years under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
-- (g) for any other single non-beneficiary, the weekly rate of jobseeker support at the rate in [clause 1(d) of Part 1 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of the Act before any abatement or deduction:
+- (g) for any other single non-beneficiary, the weekly rate of jobseeker support at the rate in clause 1(d) of [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act before any abatement or deduction:
 
 **Non-beneficiaries who are in relationship**
 
@@ -364,8 +405,8 @@ A person’s cash assets, under [sections 68(2)(c)](../../../act/public/2018/32-
 
 (3) The income level mentioned in subclause (2) is the amount of income that would prevent payment of jobseeker support,—
 
-- (a) for a single applicant without dependent children, at the maximum rate in [clause 1(d) of Part 1 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of the Act; or
-- (b) for a sole parent, at the appropriate maximum rate in [clause 1(e) or (f) of Part 1 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of the Act as if Income Test 3 applied to that rate instead of Income Test 1; or
+- (a) for a single applicant without dependent children, at the maximum rate in clause 1(d) of [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act; or
+- (b) for a sole parent, at the appropriate maximum rate in clause 1(e) or (f) of [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act as if Income Test 3 applied to that rate instead of Income Test 1; or
 - (c) for any other applicant, at the appropriate maximum rate in [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act.
 
 1964 No 136 [s 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definitions of beneficiary and non-beneficiary, [Schedule 18, Part 1, cl 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -1082,8 +1123,8 @@ SR 2005/334 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
     - (A) in respect of which a disability allowance under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act has been granted; but
     - (B) that are in excess of the maximum amount of a disability allowance under [section 85](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act:
 - (e) a person whose cash assets together with the cash assets of the person’s spouse or partner (if any) exceed in value,—
-  - (i) for a single person, the amount in [clause 1 of Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act; or
-  - (ii) for a person who is in a relationship, or a sole parent, the amount in [clause 2 of Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act.
+  - (i) for a single person, the amount in clause 1 of [Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act; or
+  - (ii) for a person who is in a relationship, or a sole parent, the amount in clause 2 of [Schedule 5](../../../act/public/2018/32-social-security-act-2018.md#DLM6784890) of the Act.
 
 SR 2005/334 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md)
 
@@ -3902,7 +3943,7 @@ SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (3) In this subpart, **specified payment**, in relation to a young person, means,—
 
 - (a) in accordance with [section 341(3)(a) to (c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783826) of the Act,—
-  - (i) any youth support payment (including the in-hand allowance up to the maximum amount set out in [clause 7 of Part 6 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784867) of the Act):
+  - (i) any youth support payment (including the in-hand allowance up to the maximum amount set out in clause 7 of [Part 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784867) of Schedule 4 of the Act):
   - (ii) any WFF tax credit payable to a young person by MSD:
   - (iii) the amount of any child disability allowance or disability allowance to which a young person is entitled:
 - (b) for the purposes of [section 341(3)(d)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783826) of the Act,—
@@ -3922,7 +3963,7 @@ SR 2012/207 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) first, by paying such amount as MSD thinks reasonable in the circumstances of the young person directly towards the young person’s accommodation costs and service costs:
 - (b) secondly, by paying such amount as MSD thinks reasonable in the circumstances of the young person directly towards the young person’s debts or other liabilities (including any reduction or deduction required or authorised under the Act):
-- (c) thirdly, by paying to or on account of the young person the in-hand allowance up to the amount specified in [clause 7 of Part 6 of Schedule 4](../../../act/public/2018/32-social-security-act-2018.md#DLM6784867) of the Act:
+- (c) thirdly, by paying to or on account of the young person the in-hand allowance up to the amount specified in clause 7 of [Part 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784867) of Schedule 4 of the Act:
 - (d) fourthly, unless subclause (2) applies, by crediting such amount as MSD thinks reasonable in the circumstances of the young person to a payment card, voucher, or device that enables the young person to obtain goods or services from a participating supplier.
 
 (2) Subclause (1) is subject to [section 282(3)(c)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783732) of the Act.
@@ -7121,6 +7162,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Residential Requirement—Christchurch Response Visa) Amendment Regulations 2019](../2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md#LMS204474) (LI 2019/115)
 
 [Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185140) (LI 2019/76)
 
