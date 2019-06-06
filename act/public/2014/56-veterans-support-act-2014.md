@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 6 June 2019
 
 **Assent:** 7 August 2014
 
@@ -1801,7 +1801,7 @@ This Part applies to veterans to whom Part [3](#DLM5537946) or [4](#DLM5537985) 
 (2) However, VANZ is not responsible for paying or contributing to the cost of treatment if—
 
 - (a) the veteran is a member of the armed forces and the Defence Force is paying or contributing to the cost of the veteran's treatment; or
-- (b) the treatment is available under the New Zealand Public Health and Disability Act 2000; or
+- (b) the treatment is available under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
 - (c) ACC is paying or contributing to the cost of the veteran's treatment.
 
 <a id="DLM5618919"></a>
@@ -1830,7 +1830,7 @@ This Part applies to veterans to whom Part [3](#DLM5537946) or [4](#DLM5537985) 
 - (b) pharmaceuticals prescribed by a treatment provider who has statutory authority to prescribe pharmaceuticals:
 - (c) laboratory tests requested by a health practitioner.
 
-(2) This section applies subject to any regulations made under section [265](#DLM5551225).
+(2) This section applies subject to any regulations made under [section 265](#DLM5551225).
 
 2001 No 49 Schedule 1 cl 3
 
@@ -1846,7 +1846,7 @@ This Part applies to veterans to whom Part [3](#DLM5537946) or [4](#DLM5537985) 
 - (b) to include additional treatment; or
 - (c) to do both.
 
-(3) In deciding whether to grant an application under subsection (2), VANZ must take into account the matters specified in section [108](#DLM5618919)(2).
+(3) In deciding whether to grant an application under subsection (2), VANZ must take into account the matters specified in [section 108(2)](#DLM5618919).
 
 <a id="DLM5618921"></a>
 
@@ -2610,8 +2610,8 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 (2) Unless the context otherwise requires,—
 
-- (a) any word or expression used in this Part but not defined in this Part has the same meaning as it has in section [7](#DLM5537730) of this Act; and
-- (b) any word or expression used in this Part but not defined in this Part or in section [7](#DLM5537730) of this Act has the meaning given to it in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
+- (a) any word or expression used in this Part but not defined in this Part has the same meaning as it has in [section 7](#DLM5537730) of this Act; and
+- (b) any word or expression used in this Part but not defined in this Part or in [section 7](#DLM5537730) of this Act has the meaning given to it in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018.
 
 <details><summary>Amendment history</summary>
 
@@ -5133,6 +5133,43 @@ In this Part,—
 
 (4) In determining for the purposes of [section 191(4)(c)](#DLM5537707) whether a person has met the residential qualification for New Zealand superannuation under [section 8(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
+<a id="LMS209703"></a>
+
+## Part 4 Provision relating to Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 4: inserted, on 6 June 2019, by [section 21](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206333) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
+<a id="LMS209702"></a>
+
+#### 21 Exercise of powers after enactment and before 1 April 2020
+
+(1) This clause applies to a power conferred by [section 265(1)(29A)](#DLM5551225) (as that section is to be inserted by the [Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206271)).
+
+(2) The power may be exercised after the enactment of that Act and before the commencement on 1 April 2020 of that section.
+
+(3) If this clause is to be, or has been, relied on to exercise a power,—
+
+- (a) all other enactments relevant to the power’s exercise, and that have not yet commenced, must be treated as if they had commenced; and
+- (b) a legal position that would be conferred or imposed by an enactment relevant to the power’s exercise, and that has not yet commenced, must be treated as if it has accrued or been imposed.
+
+(4) Anything that results from the exercise of the power may take effect only on or after 1 April 2020.
+
+(5) However, that limit does not apply if the exercise of the power is necessary or desirable—
+
+- (a) to bring the power, and all other enactments relevant to the power’s exercise, into operation; or
+- (b) in connection with bringing the power, and all other enactments relevant to the power’s exercise, into operation; or
+- (c) to amend, revoke, or replace anything previously done in reliance on this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21: inserted, on 6 June 2019, by [section 21](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206333) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
 <a id="DLM5602265"></a>
 
 ## Schedule 2 Entitlements
@@ -7253,6 +7290,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): Part 2 [subpart 2](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206334)
 
 Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
 
