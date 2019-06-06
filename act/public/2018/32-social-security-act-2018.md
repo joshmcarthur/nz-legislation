@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2019
+**Version as at:** 6 June 2019
 
 **Assent:** 28 September 2018
 
@@ -8079,9 +8079,50 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 
 1964 No 136 [s 61H(1), (1A), (2), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Schedule 32, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS209600"></a>
+
+#### 452A Orders in Council: mandatory annual average weekly earnings adjustment of rates of main benefits
+
+(1) The rates of benefits set out in the provisions to which this subsection applies must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in average ordinary time weekly earnings between—
+
+- (a) average ordinary time weekly earnings, expressed on a base quarter, last published before 1 March in that year; and
+- (b) average ordinary time weekly earnings expressed on the same base quarter of the year immediately preceding the year of the base quarter referred to in paragraph (a).
+
+(2) Subsection (1) applies to the following provisions:
+
+- (a) [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support):
+- (b) [Part 2](#DLM6784854) of Schedule 4 (rates of sole parent support):
+- (c) [Part 3](#DLM6784861) of Schedule 4, including clause 2, but excluding clauses 3 and 4 (rates of supported living payment):
+- (d) [Part 6](#DLM6784867) of Schedule 4, other than any rate of incentive payment in [subpart 3](#DLM6784873) of Part 6 of Schedule 4 (rates and component of youth payment and young parent payment, and criteria for incentive payments):
+- (e) [Part 10](#DLM6784882) of Schedule 4 (rates of generally abolished former widows’ benefits under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
+- (f) [Part 11](#DLM6784885) of Schedule 4 (rates of generally abolished former DPB for solo parents under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients).
+
+(3) An adjustment under subsection (1) also affects the maximum rate at which MSD may grant an emergency benefit (*see* [section 63(4)](#DLM6783236)).
+
+(4) An adjustment under subsection (1) must not reduce the weekly amounts of benefits payable under those Parts of [Schedule 4](#DLM6784849).
+
+(5) Every Order in Council made under subsection (1)—
+
+- (a) comes into force or is considered to come into force on 1 April of the calendar year in which it is made; and
+- (b) applies to benefits payable on and after that date.
+
+(6) In this section,—
+
+**average ordinary time weekly earnings** means average ordinary time weekly earnings (per full-time equivalent) as determined by the Quarterly Employment Survey of wages published (as original, or revised, statistics) by Statistics New Zealand (after the deduction of standard tax, and the earner levies, payable as at 1 April of the following year, on those earnings)
+
+**earner levies** means the levies payable under [section 219(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Accident Compensation Act 2001
+
+**standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, clause 4, table row 1 of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 452A: inserted, on 6 June 2019, by [section 8](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206301) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
+
 <a id="DLM6784028"></a>
 
-#### 453 Orders in Council: mandatory annual CPI adjustment of rates of certain benefits
+#### 453 Orders in Council: mandatory annual CPI adjustment of rates of certain benefits that are not main benefits
 
 (1) The rates of benefits set out in the provisions to which this subsection applies must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between—
 
@@ -8090,22 +8131,16 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 
 (2) Subsection (1) applies to the following provisions:
 
-- (a) [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support):
-- (b) [Part 2](#DLM6784854) of Schedule 4 (rates of sole parent support):
-- (c) [Part 3](#DLM6784861) of Schedule 4, including clause 2, but excluding clauses 3 and 4 (rates of supported living payment):
-- (d) [Part 4](#DLM6784865) of Schedule 4 (orphan’s benefit):
-- (e) [Part 5](#LMS6013) of Schedule 4 (unsupported child’s benefit):
-- (f) [Part 6](#DLM6784867) of Schedule 4, other than any rate of incentive payment in [subpart 3](#DLM6784873) of Part 6 of Schedule 4 (rates and component of youth payment and young parent payment, and criteria for incentive payments):
-- (g) [Part 10](#DLM6784882) of Schedule 4 (rates of generally abolished former widows' benefits under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
-- (h) [Part 11](#DLM6784885) of Schedule 4 (rates of generally abolished former DPB for solo parents under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as saved by [clause 55](#DLM6784359) of Schedule 1 for reciprocity agreement applicants or recipients):
-- (i) [Part 12](#DLM6784888) of Schedule 4 (rates of benefits payable to long-term hospital patients).
+- (a) [Part 4](#DLM6784865) of Schedule 4 (orphan’s benefit):
+- (b) [Part 5](#LMS6013) of Schedule 4 (unsupported child’s benefit):
+- (c) [Part 12](#DLM6784888) of Schedule 4 (rates of benefits payable to long-term hospital patients).
 
 (3) The adjustments (by any percentage movement upwards in the CPI) required under subsection (1) as at 1 April in any year from 2018 to 2021 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
 - (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the Consumers Price Index (All Groups) published by Statistics New Zealand; and
 - (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the Consumers Price Index (All Groups Excluding Cigarettes and Other Tobacco Products) published by Statistics New Zealand.
 
-(4) An adjustment under subsection (1) must not reduce the weekly amounts of benefits payable under those schedules.
+(4) An adjustment under subsection (1) must not reduce the weekly amounts of benefits payable under those Parts of [Schedule 4](#DLM6784849).
 
 (5) Every Order in Council made under subsection (1)—
 
@@ -8115,6 +8150,14 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 (6) In this section, **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand.
 
 1964 No 136 [s 61HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 453 heading: amended, on 6 June 2019, by [section 9(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 453(2): replaced, on 6 June 2019, by [section 9(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 453(4): amended, on 6 June 2019, by [section 9(3)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206302) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 ### Confirmable instruments
 
@@ -8896,9 +8939,16 @@ Approvals of activities, if given under [section 123B](https://github.com/joshmc
 - (b) the agreement or convention, or any replacement agreement or convention, continues in force in relation to New Zealand; and
 - (c) the person continues to be ordinarily resident in New Zealand or the overseas country to which that agreement or convention applies.
 
-**Alteration, and annual CPI adjustment, of rates of saved former benefits**
+**Alteration, and annual average weekly earnings adjustment, of rates of saved former benefits**
 
-(6) [Sections 452](#DLM6784026) and [453](#DLM6784028) authorise amendments and require adjustments to [Parts 10](#DLM6784882) and [11](#DLM6784885) of Schedule 4.
+(6) [Sections 452](#DLM6784026) and [452A](#LMS209600) authorise amendments and require adjustments to [Parts 10](#DLM6784882) and [11](#DLM6784885) of Schedule 4.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 55(6) heading: amended, on 6 June 2019, by [section 10(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206304) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 1 clause 55(6): amended, on 6 June 2019, by [section 10(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206304) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 <a id="DLM6784361"></a>
 
@@ -9240,6 +9290,8 @@ In this Act, unless the context otherwise requires,—
 
 **assessable estate** is defined in [section 90(2)](#DLM6783287) for the purposes of [subpart 15](#DLM6783286) of Part 2 (funeral grants)
 
+**average ordinary time weekly earnings** is defined in [section 452A(6)](#LMS209600) for the purposes of section 452A
+
 **bank account** is defined in [section 111(2)](#DLM6783333) for the purposes of section 111(1)
 
 **base rate**, of accommodation supplement, has the meaning given to it by regulations made under [section 423(1)(d)](#DLM6783993)
@@ -9419,6 +9471,8 @@ In this Act, unless the context otherwise requires,—
 
 **drug-testing obligation**, in [sections 250](#DLM6783653), [261](#DLM6783679), [263](#DLM6783683), and [418(1)(j)](#DLM6783988), means an obligation under [section 146(1)(e)](#DLM6783387) (*see also* [sections 265](#DLM6783689) and [411](#DLM6783974))
 
+**earner levies** is defined in [section 452A(6)](#LMS209600) for the purposes of section 452A
+
 **employee** is defined in [clause 20(5)](#DLM6784936) of Schedule 6 for the purposes of clause 20 of Schedule 6
 
 **employment**,—
@@ -9541,7 +9595,7 @@ In this Act, unless the context otherwise requires,—
 
 **in-hand allowance** means, for the purposes of [sections 270](#DLM6783715), [280](#DLM6783728), and [341](#DLM6783826), the component of a youth support payment set out in clause 7 of Part 6 of [Schedule 4](#DLM6784849)
 
-**incentive payment**, for the purposes of sections [55](#DLM6783217), [62](#DLM6783234), [166](#DLM6783439), [167](#DLM6783441), [270](#DLM6783715), [271](#DLM6783717), [276](#DLM6783725), [280 to 282](#DLM6783728), [288](#DLM6783744), [289](#DLM6783745), [418(1)(c) and (d)](#DLM6783988), [452(2)(i)](#DLM6784026), and [453(2)(f)](#DLM6784028), means a payment referred to in any of clauses 8 to 10 of Part 6 of [Schedule 4](#DLM6784849)
+**incentive payment**, for the purposes of sections [55](#DLM6783217), [62](#DLM6783234), [166](#DLM6783439), [167](#DLM6783441), [270](#DLM6783715), [271](#DLM6783717), [276](#DLM6783725), [280 to 282](#DLM6783728), [288](#DLM6783744), [289](#DLM6783745), [418(1)(c) and (d)](#DLM6783988), [452(2)(i)](#DLM6784026), and [452A(2)(d)](#LMS209600), means a payment referred to in any of clauses 8 to 10 of Part 6 of [Schedule 4](#DLM6784849)
 
 **income** has the meaning given to it by [Part 2](#DLM6784816) of Schedule 3, unless that meaning is modified by other enactments in or made under this Act (for example, the following enactments:
 
@@ -9888,6 +9942,8 @@ In this Act, unless the context otherwise requires,—
 
 **standard costs** is defined in [sections 98](#DLM6783293) and [428(2)(b)](#DLM6783998) for the purposes of [subpart 16](#DLM6783288) of Part 2 and [section 428](#DLM6783998)
 
+**standard tax** is defined in [section 452A(6)](#LMS209600) for the purposes of section 452A
+
 **start date** is defined in [section 264(4)](#DLM6783686) for the purposes of section 264
 
 **strike** has the same meaning as in [section 81](../2000/24-employment-relations-act-2000.md#DLM59966) of the Employment Relations Act 2000
@@ -10025,6 +10081,15 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - (b) in [subpart 3](#DLM6783694) of Part 5, in relation to a young person who is a spouse or partner of a specified beneficiary and is subject to obligations under [section 166](#DLM6783439), has the extended meaning provided in [section 268](#DLM6783696)
 
 **youth support payment** means a young parent payment or youth payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 **average ordinary time weekly earnings**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **incentive payment**: amended, on 6 June 2019, by [section 11(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 <a id="DLM6784812"></a>
 
@@ -10437,7 +10502,13 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 
 ## Schedule 4 Rates of benefits
 
-[ss 17](#DLM6783141), [21](#DLM6783146), [38](#DLM6783182), [55](#DLM6783217), [62](#DLM6783234), [89](#DLM6783285), [165–168](#DLM6783435), [206](#DLM6783545), [282](#DLM6783732), [341](#DLM6783826), [370](#DLM6783879), [423](#DLM6783993), [442](#DLM6784014), [452](#DLM6784026), [453](#DLM6784028), [Schedules 1](#DLM6784291), [2](#DLM6784375)
+[ss 17](#DLM6783141), [21](#DLM6783146), [38](#DLM6783182), [55](#DLM6783217), [62](#DLM6783234), [89](#DLM6783285), [165–168](#DLM6783435), [206](#DLM6783545), [282](#DLM6783732), [341](#DLM6783826), [370](#DLM6783879), [423](#DLM6783993), [442](#DLM6784014), [452](#DLM6784026), [452A](#LMS209600), [453](#DLM6784028), [Schedules 1](#DLM6784291), [2](#DLM6784375)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 6 June 2019, by [section 12](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206314) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+
+</details>
 
 <a id="DLM6784850"></a>
 
@@ -14389,6 +14460,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): [Part 1](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206318)
 
 [Social Security (Winter Energy Payment) Amendment Act 2019](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165786) (2019 No 13)
 
