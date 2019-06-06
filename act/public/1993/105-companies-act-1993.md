@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 6 June 2019
 
 **Assent:** 28 September 1993
 
@@ -13927,11 +13927,11 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations prescribing—
 
-- (a) fees or other amounts payable to the Registrar in respect of the performance of functions and the exercise of powers under this Act:
+- (a) fees or other amounts payable to the Registrar in respect of the performance or exercise of the Registrar’s functions, powers, and duties under this Act:
 - (b) amounts payable to the Registrar by way of penalty for failure to deliver a document to the Registrar within the time prescribed by this Act:
 - (c) fees or other amounts payable to the Registrar in respect of any other matter under this Act.
 
-(2) The Registrar may refuse to perform a function or exercise a power until the prescribed fee or amount is paid.
+(2) The Registrar may refuse to perform or exercise a function, power, or duty until the prescribed fee or amount is paid.
 
 (3) Any Order in Council made under subsection (1) may authorise the Registrar to waive, in whole or in part and on such conditions as may be prescribed, payment of any amount referred to in paragraph (b) of that subsection.
 
@@ -13939,14 +13939,31 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 
 (3B) If the Registrar, under [section 24(1)](#DLM320128), requires a company to change its name, no fee is payable in respect of an application for the reservation of a name or an application to change the name of the company.
 
+(3C) Regulations made under this section may authorise a fee, or a portion of a fee, payable under this section to be used to recover the costs, or a share of the costs, of the Registrar of New Zealand Business Numbers in the performance or exercise of the Registrar’s functions, powers, and duties under the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
+
+(3D) The costs recovered in accordance with subsection (3C), and the functions, powers, and duties in relation to which those costs were incurred, need not be related, directly or indirectly, to the company or companies from which the fee is collected.
+
+(3E) Subsections (3C) and (3D) and this subsection are repealed on 1 July 2023.
+
 (4) Any fee or amount payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Crown.
 
 1955 No 63 s 8; 1973 No 13 s 3; 1975 No 137 s 4
 
+2023-07-01
+
+[Companies Act 1993](#DLM319569)
+
+s 372(3C), (3D), and (3E) are repealed — see s 372(3E).
+
 <details><summary>Amendment history</summary>
 
+- Section 372(1)(a): amended, on 6 June 2019, by [section 4(1)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Section 372(2): amended, on 6 June 2019, by [section 4(2)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
 - Section 372(3A): inserted, on 1 July 1994, by section 45 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 372(3B): inserted, on 1 July 1994, by section 45 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 372(3C): inserted, on 6 June 2019, by [section 4(3)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Section 372(3D): inserted, on 6 June 2019, by [section 4(3)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Section 372(3E): inserted, on 6 June 2019, by [section 4(3)](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203584) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
 
 </details>
 
@@ -14976,7 +14993,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 #### 396 Summary Proceedings Act 1957 amended
 
-*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307).*
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
 
 <a id="DLM323286"></a>
 
@@ -15049,6 +15066,25 @@ A reference in any enactment to a company incorporated under the Companies Act 1
 <details><summary>Amendment history</summary>
 
 - Section 401: inserted, on 5 December 2013, by [section 11](../2013/111-companies-amendment-act-2013.md#DLM5620814) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+<a id="LMS209678"></a>
+
+#### 402 Validation of fee used to recover costs of Registrar of New Zealand Business Numbers
+
+(1) This section applies to a fee—
+
+- (a) payable or purportedly payable on or before 30 June 2019 in accordance with the [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md#DLM190577); but
+- (b) that was (or is or will be) used (in whole or in part) to recover the costs, or a share of the costs, of the Registrar of New Zealand Business Numbers in the performance or exercise of a function, power, or duty conferred by or under the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
+
+(2) The fee is and always has been validly imposed by regulations made under [section 372](#DLM323228).
+
+(3) Money received by the Registrar of Companies in payment of the fee is and always has been lawfully collected and applied.
+
+<details><summary>Amendment history</summary>
+
+- Section 402: inserted, on 6 June 2019, by [section 5](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203586) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
 
 </details>
 
@@ -16153,267 +16189,6 @@ The liquidator may enforce a liability of a person to pay or contribute to—
 - (a) any debt or liability of an association; or
 - (b) any amount for the adjustment of the rights of members of the association among themselves.
 
-**Companies Amendment Act 2006**
-
-7 November 2006
-
-see section 2
-
-<a id="LMS137"></a>
-
-#### 1 Title
-
-This Act is the [Companies Amendment Act 2006](../2006/56-companies-amendment-act-2006.md#DLM387946).
-
-<a id="LMS138"></a>
-
-#### 2 Commencement
-
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
-
-<details><summary>Amendment history</summary>
-
-- Section 2: this Act brought into force, on 1 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973490) of the Companies Amendment Act 2006 Commencement Order 2007 (SR 2007/297).
-
-</details>
-
-<a id="LMS139"></a>
-
-#### 3 Principal Act amended
-
-This Act amends the Companies Act 1993.
-
-### Qualifications and supervision of liquidators
-
-<a id="LMS141"></a>
-
-#### 24 Qualifications of liquidators
-
-(1)–(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) Nothing in this section affects the qualification of a liquidator in office when this section came into force.
-
-### Voidable transactions
-
-<a id="LMS143"></a>
-
-#### 27 Transactions having preferential effect
-
-(1)–(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) Nothing in this section makes voidable a transaction that was completed before this section came into force, if that transaction would not have been voidable if this section had not come into force.
-
-### Schedule 7
-
-<a id="LMS145"></a>
-
-#### 40 Schedule 7 substituted
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) If a liquidator is appointed to a company before this section comes into force, the property of the company must be applied in accordance with the priorities stated in Schedule 7 as if this section had not come into force.
-
-**Companies Amendment Act (No 2) 2006**
-
-2006-11-21
-
-see section 2
-
-<a id="LMS146"></a>
-
-#### 1 Title
-
-This Act is the [Companies Amendment Act (No 2) 2006](../2006/62-companies-amendment-act-no-2-2006.md#DLM392144).
-
-<a id="DLM3400325"></a>
-
-#### 2 Commencement
-
-(1) Sections 4(3), 5 to 13, 16, and 17, and the Schedule come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
-
-(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(1): sections 4(3), 5–10, 13, 16(1), (2), and 17, and the Schedule brought into force, on 18 June 2007, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-- Section 2(1): sections 11 and 12 brought into force, on 1 September 2007, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-- Section 2(1): section 16(3) brought into force, on 29 February 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061150) of the Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007 (SR 2007/370).
-
-</details>
-
-<a id="LMS147"></a>
-
-#### 3 Principal Act amended
-
-This Act amends the Companies Act 1993.
-
-<a id="LMS148"></a>
-
-#### 5 Qualifications of directors
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) If, immediately before the commencement of this section, a person is a director of a company and is subject to an order or notice of a kind referred to in section 151(2)(eb) of the principal Act (as inserted by this section), the person is not disqualified from being a director of that company under that paragraph by reason of that order or notice.
-
-**Financial Reporting (Amendments to Other Enactments) Act 2013**
-
-2013-12-03
-
-see section 2
-
-<a id="LMS149"></a>
-
-#### 1 Title
-
-This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901).
-
-<a id="LMS151"></a>
-
-#### 2 Commencement
-
-(1) This Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made appointing different dates for different provisions and for different purposes.
-
-(2) To the extent that it is not previously brought into force under subsection (1), the rest of this Act comes into force on 1 April 2017.
-
-(3) In this section, **provision** includes any item, or any part of an item, in any of the schedules.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
-- Section 2(1): sections 18–22 brought into force, on 1 April 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
-
-</details>
-
-### Amendments to Companies Act 1993
-
-<a id="LMS154"></a>
-
-#### 23 Principal Act
-
-Sections 24 to 43 amend the Companies Act 1993 (the **principal Act**).
-
-<a id="LMS155"></a>
-
-#### 44 Transitional provision
-
-(1) The Companies Act 1993, as amended by sections 24 to 43, applies to a company or an overseas company in relation to accounting periods that commence on or after the commencement of this section.
-
-(2) The Companies Act 1993 and the Financial Reporting Act 1993 (and the regulations and order referred to in section 54(2) and (3)), as in force before the commencement of this section, continue to apply to a company or an overseas company in relation to accounting periods that commenced before the commencement of this section as if this Act and the Financial Reporting Act 2013 had not been enacted.
-
-(3) Unless the context otherwise requires, a reference to financial statements or group financial statements in the Companies Act 1993 (other than sections 200 to 207O) includes financial statements or group financial statements prepared under the Financial Reporting Act 1993 (whether under section 55 of the Financial Reporting Act 2013 or otherwise).
-
-(4) This section is subject to sections 55 and 56 of the Financial Reporting Act 2013 (which require issuers, on a transitional basis, to continue complying with the Financial Reporting Act 1993 and provide transitional rules for FMC reporting entities).
-
-**Companies Amendment Act 2014**
-
-2014-07-02
-
-see section 2
-
-<a id="LMS156"></a>
-
-#### 1 Title
-
-This Act is the [Companies Amendment Act 2014](../2014/46-companies-amendment-act-2014.md#DLM4094903).
-
-<a id="LMS158"></a>
-
-#### 2 Commencement
-
-(1) Except as provided in subsection (2), Parts 2 and 4 come into force 365 days after the date on which this Act receives the Royal assent unless they are earlier brought into force on a date appointed by the Governor-General by Order in Council.
-
-(2) Sections 58 and 59 and Schedule 2 come into force on a date appointed by the Governor-General by Order in Council.
-
-(3) For the purpose of subsection (2),—
-
-- (a) 1 or more orders may be made bringing different provisions into force on different dates and for different purposes; and
-- (b) **provision** includes any item, or any part of an item, in Schedule 2.
-
-(4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(1): Part 2 and the remaining provisions of Part 4 brought into force, on 1 May 2015, by [clause 2(4)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
-- Section 2(2): section 58 and Schedule 2 brought into force, on 1 September 2014 (relating to the insertion of new section 151(2)(eaa) and (ec) and the insertion of new section 280(1)(kaa)), by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
-- Section 2(2): section 58 and Schedule 2 brought into force, on 11 September 2014 (relating to the amendment to section 63(10) and the insertion of new section 241(4)(bb) and the amendments to section 373(1) and the insertion of new section 373(2)(ia) and the amendments to section 373(4) and section 374(1) and section 374(2)(5) and (17)), by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
-- Section 2(2): section 59 brought into force, on 11 September 2014, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2014/273-companies-amendment-act-2014-commencement-order-2014.md#DLM6209929) of the Companies Amendment Act 2014 Commencement Order 2014 (LI 2014/273).
-
-</details>
-
-<a id="LMS159"></a>
-
-#### 3 Principal Act amended
-
-This Act amends the Companies Act 1993.
-
-<a id="LMS164"></a>
-
-## Part 2 One or more directors to live in New Zealand and other measures
-
-### Transitional provision relating to requirement for 1 or more directors to live in New Zealand, etc
-
-<a id="LMS161"></a>
-
-#### 25 Transitional provision relating to requirement for 1 or more directors to live in New Zealand, etc
-
-(1) Before the close of the 180th day after the commencement of this section, section 10(d)(i) and (ii) of the principal Act do not apply to a company incorporated before the commencement of this section.
-
-(2) A company incorporated before the commencement of this section that does not comply with the requirements in section 10(d)(i) or (ii) of the principal Act must, before the close of the 180th day after the commencement of this section, do the following in order to comply with those requirements:
-
-- (a) arrange for a director who complies with the requirements in section 10(d)(i) or (ii) of the principal Act; and
-- (b) in the manner required by the Registrar, notify the Registrar of the following:
-  - (i) that a director complies with the requirements in section 10(d)(i) or (ii) of the principal Act; and
-  - (ii) the information required under section 12(2)(b)(i) to (iii) in relation to that director.
-
-(3) If a company fails to comply with subsection (2), the company does not comply with section 10 of the principal Act (*see* section 318(1)(aaa) of the principal Act).
-
-### Transitional provision relating to directors' date and place of birth information and company's ultimate holding company information
-
-<a id="LMS163"></a>
-
-#### 26 Transitional provision relating to directors' date and place of birth information and company's ultimate holding company information
-
-(1) A company incorporated before the commencement of this section must provide the Registrar with the following information (at the time and in the manner required by the Registrar):
-
-- (a) the date and place of birth of each director; and
-- (b) the company's ultimate holding company information.
-
-(2) If a company fails to comply with subsection (1),—
-
-- (a) the company commits an offence and is liable on conviction to the penalty set out in section 373(2) of the principal Act; and
-- (b) every director of the company commits an offence and is liable on conviction to the penalty set out in section 374(2) of the principal Act.
-
-(3) Sections 373(2), 374(2), and 375 to 380 of the principal Act apply as if this section were a section of the principal Act.
-
-<a id="LMS170"></a>
-
-## Part 3 Arrangements and amalgamations of code companies
-
-### Transitional provision relating to amendments to Part 13 of principal Act
-
-<a id="LMS167"></a>
-
-#### 29 Transitional provision relating to amendments to Part 13 of principal Act
-
-(1) An amalgamation proposal involving 1 or more code companies that has been approved by the boards of all amalgamating companies in accordance with section 221(1) of the principal Act before the commencement of section 28 of this Act is to be continued as if section 28 of this Act had not been enacted, except if the amalgamation takes effect on or after the 180th day after the commencement of section 28 of this Act.
-
-(2) Section 28 of this Act applies to both—
-
-- (a) an amalgamation described in subsection (1) that takes effect on or after the 180th day after the commencement of section 28; and
-- (b) any other amalgamation proposal that has not been approved by the boards of all companies in accordance with section 221(1) of the principal Act before the commencement of section 28.
-
-(3) In this section, **takes effect**, in respect of an amalgamation, means the date when the amalgamation takes effect in accordance with sections 224 and 225 of the principal Act.
-
-### Transitional provision relating to amendments to Part 15 of principal Act
-
-<a id="LMS169"></a>
-
-#### 34 Transitional provision relating to amendments to Part 15 of principal Act
-
-(1) An application for an order under section 236(1) of the principal Act that has been made before the commencement of section 30 of this Act is to be continued and determined as if section 30 of this Act had not been enacted.
-
-(2) Section 236A of the principal Act, as inserted by section 30 of this Act, applies to any application for an order under section 236(1) of the principal Act that is made after the commencement of section 30 of this Act.
-
 **Reprints notes**
 
 ### 1 General
@@ -16429,6 +16204,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25): [Part 1](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203588)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 6](../2018/27-statutes-amendment-act-2018.md#DLM7227073)
 
