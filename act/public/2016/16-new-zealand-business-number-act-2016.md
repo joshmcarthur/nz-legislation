@@ -9,9 +9,9 @@ assent: "2016-04-15"
 
 # New Zealand Business Number Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 6 June 2019
 
 **Assent:** 15 April 2016
 
@@ -576,7 +576,7 @@ If the Registrar makes any of the decisions referred to in [section 34(1) and (2
 - (d) prescribing requirements for the purposes of [section 13(2)(b)](#DLM6431563):
 - (e) prescribing how notices and other information may or must be given to, or provided to, any person under this Act and other matters relating to that procedure (including when the information is treated as received, given, or provided, for the purposes of this Act and the regulations):
 - (f) prescribing periods of time for the purpose of giving notices or other information, or within which any matter or thing must be done:
-- (g) specifying fees and charges payable, or the manner in which fees and charges payable may be calculated, for providing information to third parties under [section 26](#DLM6431581):
+- (g) *\[Repealed\]*
 - (h) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 (2) The Minister must, before making a recommendation in relation to—
@@ -585,6 +585,92 @@ If the Registrar makes any of the decisions referred to in [section 34(1) and (2
 - (b) subsection (1)(c), in addition to the requirement under paragraph (a),—
   - (i) consult the Registrar; and
   - (ii) be satisfied that the declaration is necessary or desirable in order to uphold the integrity of the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1)(g): repealed, on 6 June 2019, by [section 8](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203590) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+
+</details>
+
+<a id="LMS209773"></a>
+
+#### 37A Regulations relating to fees and charges
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees and charges that the Registrar may require to be paid to the Registrar (or the rate at which, or the method by which, fees and charges are to be calculated) in connection with the performance or exercise by the Registrar of any function, power, or duty conferred by or under this Act.
+
+(2) The regulations may—
+
+- (a) prescribe the method of payment of a fee or charge; and
+- (b) authorise the Registrar to refund or waive, in whole or in part and on any prescribed conditions, payment of a fee or charge in relation to any person or class of persons.
+
+(3) The Registrar may refuse to perform or exercise a function, power, or duty until the prescribed fee or charge is paid.
+
+(4) Any fee or charge payable to the Registrar is recoverable by the Registrar in any court of competent jurisdiction as a debt due to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 6 June 2019, by [section 9](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203594) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+
+</details>
+
+<a id="LMS209777"></a>
+
+#### 37B Regulations relating to levy
+
+(1) Every NZBN entity, or every NZBN entity that is included in a prescribed class of NZBN entities, must pay to the Crown, or a prescribed person on behalf of the Crown, a levy prescribed by regulations.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for the levies.
+
+(3) Levies must be prescribed on the basis that the following costs should be met fully out of the levies:
+
+- (a) a portion of the costs of the Registrar in performing or exercising the Registrar’s functions, powers, and duties under this Act, where the size of the portion to be met by levies under this Act is determined by the Minister; and
+- (b) the costs of collecting the levy money.
+
+(4) Levies may be prescribed on the basis that any actual cost that could have been, but has not been, recovered as a levy shortfall for a year may be recovered (along with any financing charge) over any period of up to 5 years.
+
+(5) The regulations may—
+
+- (a) specify the class or classes of NZBN entities that are required to pay a levy:
+- (b) specify the amount of levies, or method of calculating or ascertaining the amount of levies:
+- (c) include in levies, or provide for the inclusion in levies of, any shortfall in recovering the actual costs:
+- (d) refund, or provide for refunds of, any over-recovery of the actual costs:
+- (e) provide for the payment and collection of levies:
+- (f) provide different levies for different classes of NZBN entity:
+- (g) specify the financial year or part financial year to which a levy applies, and apply that levy to that financial year or part financial year and each subsequent financial year until the levy is revoked or replaced:
+- (h) require payment of a levy for a financial year or part financial year, irrespective of the fact that the regulations may be made after that financial year has commenced:
+- (i) provide for waivers or refunds of the whole or any part of a levy for any case or class of cases.
+
+(6) If an entity is in 2 or more classes of NZBN entities in respect of which different levies have been prescribed, the entity must pay each of those levies (unless the regulations provide otherwise).
+
+(7) The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the Registrar, or to any other person prescribed for the purposes of this subsection, on behalf of the Crown.
+
+2011 No 5 [s 68](../2011/5-financial-markets-authority-act-2011.md#DLM3231763)
+
+<details><summary>Amendment history</summary>
+
+- Section 37B: inserted, on 6 June 2019, by [section 9](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203594) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+
+</details>
+
+<a id="LMS209778"></a>
+
+#### 37C Minister must consult about fee, charge, or levy regulations
+
+(1) Before recommending the making of regulations under [section 37A](#LMS209773) or [37B](#LMS209777), the Minister must consult—
+
+- (a) the persons that the Minister considers are able to represent the views of the NZBN entities that will be liable to pay a fee, charge, or levy under the proposed regulations; and
+- (b) any other representatives of persons who the Minister believes will be significantly affected by the proposed regulations.
+
+(2) Regulations made under [section 37A](#LMS209773) or [37B](#LMS209777) are not invalid on the grounds that—
+
+- (a) subsection (1) was not complied with before the Minister recommended the making of the regulations; or
+- (b) the consultation carried out was about a specific rate or amount of a fee, charge, or levy that differs from the rate or amount set in the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 37C: inserted, on 6 June 2019, by [section 9](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203594) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+
+</details>
 
 <a id="DLM6431597"></a>
 
@@ -947,6 +1033,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25): [Part 2](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203595)
 
 [New Zealand Business Number (Primary Business Data) Order 2018](../../../secondary-legislation/pco-drafted/2018/273-new-zealand-business-number-primary-business-data-order-2018.md#LMS131442) (LI 2018/273)
 
