@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 6 June 2019
 
 **Assent:** 17 October 2016
 
@@ -277,15 +277,22 @@ The court has the following divisions:
 
 #### 12 Maximum number of Judges
 
-(1) The maximum number of Judges is 160.
+(1) The maximum number of Judges is 182.
 
 (2) For the purposes of subsection (1),—
 
 - (a) a Judge who is acting on a full-time basis counts as 1:
 - (b) a Judge who is acting on a part-time basis counts as an appropriate fraction of 1:
-- (c) the aggregate number (for example, 159.5) must not exceed the maximum number of Judges that is for the time being permitted.
+- (c) the aggregate number (for example, 181.5) must not exceed the maximum number of Judges that is for the time being permitted.
 
 1947 No 16 [s 5(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 6 June 2019, by [section 4](../2019/26-district-court-district-court-judges-amendment-act-2019.md#LMS206229) of the District Court (District Court Judges) Amendment Act 2019 (2019 No 26).
+- Section 12(2)(c): amended, on 6 June 2019, by [section 5](../2019/26-district-court-district-court-judges-amendment-act-2019.md#LMS206231) of the District Court (District Court Judges) Amendment Act 2019 (2019 No 26).
+
+</details>
 
 <a id="DLM6942289"></a>
 
@@ -9515,6 +9522,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Court (District Court Judges) Amendment Act 2019](../2019/26-district-court-district-court-judges-amendment-act-2019.md#LMS206219) (2019 No 26)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
