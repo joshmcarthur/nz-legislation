@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 6 June 2019
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 372](../../../act/public/1993/105-companies-act-1993.md#DLM323228) and [395](../../../act/public/1993/105-companies-act-1993.md#DLM323281) of the Companies Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [sections 372](../../../act/public/1993/105-companies-act-1993.md#DLM323228) and [395](../../../act/public/1993/105-companies-act-1993.md#DLM323281) of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -119,11 +119,23 @@ The office of each District Registrar shall be open to the public for the transa
 - (a) the statements and reports have been lodged under [section 461H](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027081) of the Financial Markets Conduct Act 2013; and
 - (b) a fee has been paid under [regulation 9](../2014/110-financial-markets-conduct-fees-regulations-2014.md#DLM6356500) of the Financial Markets Conduct (Fees) Regulations 2014 on the lodgement of the statements and reports.
 
+(2A) A portion of any fee set out in [Schedule 2](#DLM190880) may be used to recover the costs, or a share of the costs, of the Registrar of New Zealand Business Numbers in the performance or exercise of the Registrar’s functions, powers, and duties under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
+
+(2B) Subclause (2A) and this subclause are revoked on 1 July 2023.
+
 (3) The fees prescribed by subclause (1) are inclusive of goods and services tax payable under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+2023-07-01
+
+[Companies Act 1993 Regulations 1994](#DLM190577)
+
+r 5(2A) and (2B) — see r 5(2B).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(2): replaced, on 1 July 2017, by [regulation 4](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297520) of the Companies Act 1993 Amendment Regulations 2017 (LI 2017/140).
+- Regulation 5(2A): inserted, on 6 June 2019, by [section 6(2)](../../../act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203587) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
+- Regulation 5(2B): inserted, on 6 June 2019, by [section 6(2)](../../../act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203587) of the New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25).
 
 </details>
 
@@ -2207,6 +2219,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25): [section 6](../../../act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203587)
 
 [Companies Act 1993 Amendment Regulations 2017](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297512) (LI 2017/140)
 
