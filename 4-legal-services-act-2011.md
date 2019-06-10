@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 10 June 2019
 
 **Assent:** 11 April 2011
 
@@ -78,7 +78,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 **civil proceedings** includes—
 
-- (a) proceedings under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467), the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or [subparts 5](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403994), [7](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404133), [8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404150), and [9](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404170) of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
+- (a) proceedings under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467), the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), the [Canterbury Earthquakes Insurance Tribunal Act 2019](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35662), or [subparts 5](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403994), [7](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404133), [8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404150), and [9](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404170) of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
 - (b) proceedings under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), other than proceedings in respect of an offence; and
 - (c) despite paragraph (b), proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989 on the ground specified in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of that Act
 
@@ -224,6 +224,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **civil proceedings** paragraph (a): amended, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 4(1) **civil proceedings** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **civil proceedings** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **criminal proceedings** paragraph (b): amended, on 13 February 2012, by [section 26](32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
@@ -303,6 +304,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (n) any proceedings or application under or in relation to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 as in force before their repeal by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (o) all applications, submissions, and appeals under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or to the Environment Court under any other Act:
 - (p) all applications, submissions, and appeals to any Council or body in any case where an appeal in relation to its decision lies to the Environment Court:
+- (pa) proceedings before the tribunal under the [Canterbury Earthquakes Insurance Tribunal Act 2019](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35662):
 - (q) proceedings before the tribunal under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529):
 - (r) proceedings before a Tribunal under [subpart 2](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351434) of Part 2 of the Prisoners' and Victims' Claims Act 2005 in respect of 1 or more victims' claims under that subpart.
 
@@ -359,6 +361,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 7(1)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 7(1)(pa): inserted, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 7(3A): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(3A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(3B): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
@@ -4014,6 +4017,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21): [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 11](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374377)
 
