@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2019
+**Version as at:** 11 June 2019
 
 **Assent:** 19 August 2000
 
@@ -6160,7 +6160,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 #### 104 Discrimination
 
-(1) For the purposes of [section 103(1)(c)](#DLM60322), an employee is **discriminated against in that employee's employment** if the employee's employer or a representative of that employer, by reason directly or indirectly of any of the prohibited grounds of discrimination specified in [section 105](#DLM60332), or involvement in the activities of a union in terms of [section 107](#DLM60337),—
+(1) For the purposes of [section 103(1)(c)](#DLM60322), an employee is **discriminated against in that employee's employment** if the employee's employer or a representative of that employer, by reason directly or indirectly of any of the prohibited grounds of discrimination specified in [section 105](#DLM60332), or the employee’s union membership status or involvement in union activities in terms of [section 107](#DLM60337),—
 
 - (a) refuses or omits to offer or afford to that employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available for other employees of the same or substantially similar qualifications, experience, or skills employed in the same or substantially similar circumstances; or
 - (b) dismisses that employee or subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be dismissed or subjected to such detriment; or
@@ -6174,8 +6174,8 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 <details><summary>Amendment history</summary>
 
+- Section 104(1): amended, on 11 June 2019, by [section 31](../2018/53-employment-relations-amendment-act-2018.md#LMS8155) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 104(1): amended, on 4 April 2016, by [section 6](../2015/73-employment-relations-amendment-act-2015.md#DLM6565310) of the Employment Relations Amendment Act 2015 (2015 No 73).
-- Section 104(1): amended, on 5 May 2003, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
 
@@ -6235,19 +6235,25 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (b) preferential treatment granted by reason of any of the reasons set out in paragraph (a) or paragraph (b) of [section 74](../1993/82-human-rights-act-1993.md#DLM304673) of the Human Rights Act 1993 (which relate to pregnancy, childbirth, or family responsibilities); or
 - (c) retiring an employee or requiring or causing an employee to retire at a particular age that has effect by virtue of [section 149(2)](../1993/82-human-rights-act-1993.md#DLM305753) of the Human Rights Act 1993 (which is a savings provision in relation to retirement ages specified in certain employment contracts).
 
+(4) Despite [section 104](#DLM60329), an employee is not discriminated against in that employee’s employment simply because the employee’s employment agreement or terms and conditions of employment are different from those of another employee employed by the same employer by reason of the employee being a member of a union.
+
+(5) [Section 104](#DLM60329) must be read subject to [section 9(3)](#DLM58627).
+
 <details><summary>Amendment history</summary>
 
 - Section 106(1)(j): repealed, on 5 May 2007, by [section 6(2)](../2007/16-human-rights-women-in-armed-forces-amendment-act-2007.md#DLM407644) of the Human Rights (Women in Armed Forces) Amendment Act 2007 (2007 No 16).
 - Section 106(1)(m): added, on 1 December 2004, by [section 39](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316436) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 106(2)(a): amended, on 5 May 2007, by [section 6(3)](../2007/16-human-rights-women-in-armed-forces-amendment-act-2007.md#DLM407644) of the Human Rights (Women in Armed Forces) Amendment Act 2007 (2007 No 16).
+- Section 106(4): inserted, on 11 June 2019, by [section 32](../2018/53-employment-relations-amendment-act-2018.md#LMS8156) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 106(5): inserted, on 11 June 2019, by [section 32](../2018/53-employment-relations-amendment-act-2018.md#LMS8156) of the Employment Relations Amendment Act 2018 (2018 No 53).
 
 </details>
 
 <a id="DLM60337"></a>
 
-#### 107 Definition of involvement in activities of union for purposes of section 104
+#### 107 Definition of union membership status or involvement in union activities for purposes of section 104
 
-(1) For the purposes of [section 104](#DLM60329), **involvement in the activities of a union** means that, within 12 months before the action complained of, the employee—
+(1) For the purposes of [section 104](#DLM60329), **involvement in union activities** means that, within the 18 months before the action complained of, the employee—
 
 - (a) was an officer of a union or part of a union, or was a member of the committee of management of a union or part of a union, or was otherwise an official or representative of a union or part of a union; or
 - (b) had acted as a negotiator or representative of employees in collective bargaining; or
@@ -6258,13 +6264,21 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (f) had been allocated, had applied to take, or had taken any employment relations education leave under this Act; or
 - (g) was a delegate of other employees in dealing with the employer on matters relating to the employment of those employees.
 
+(2) For the purposes of [section 104](#DLM60329), **union membership status** means that, within the 18 months before the action complained of, the employee—
+
+- (a) was a member of a union; or
+- (b) intended to join a union.
+
 (2) *\[Repealed\]*
 
 1991 No 22 s 28(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 107 heading: amended, on 11 June 2019, by [section 33(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8160) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 107(1): amended, on 11 June 2019, by [section 33(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8160) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 107(1)(ba): inserted, on 1 December 2004, by [section 40](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316437) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 107(2): inserted, on 11 June 2019, by [section 33(3)](../2018/53-employment-relations-amendment-act-2018.md#LMS8160) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 107(2): repealed, on 4 April 2016, by [section 7](../2015/73-employment-relations-amendment-act-2015.md#DLM6565311) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
 </details>
@@ -6509,9 +6523,15 @@ Where a personal grievance involves allegations of sexual harassment, no account
 (1) Subsection (2) applies if, in any matter before the Authority or the court,—
 
 - (a) the employee establishes that the employer or the employer's representative took any action or omitted any action as described in any of paragraphs (a) to (c) of [section 104(1)](#DLM60329) in relation to that employee; and
-- (b) if it is a case where the employee alleges that the discrimination was by reason directly or indirectly of the employee's involvement in the activities of a union, the employee establishes that he or she was a person described in [section 107](#DLM60337).
+- (b) if it is a case where the employee alleges that the discrimination was by reason directly or indirectly of the employee's union membership status or involvement in union activities, the employee establishes that he or she was a person described in [section 107](#DLM60337).
 
 (2) If this subsection applies, there is a rebuttable presumption that the employer or representative of the employer discriminated against the employee on the grounds, or for the reason, specified in [section 104(1)](#DLM60329) and alleged by the employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 119(1)(b): amended, on 11 June 2019, by [section 34](../2018/53-employment-relations-amendment-act-2018.md#LMS8161) of the Employment Relations Amendment Act 2018 (2018 No 53).
+
+</details>
 
 <a id="DLM60360"></a>
 
