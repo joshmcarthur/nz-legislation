@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2019-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2019-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2019
+**Version as at:** 14 June 2019
 
 Jerry Mateparae, Governor-General
 
@@ -189,6 +189,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **financial service provider number**, in relation to a person, is the number given to the person on the person's registration under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
+**foreign passport fund** has the same meaning as in [regulation 3](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67791) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019
+
 **FRS-42** means the financial reporting standard known as Financial Reporting Standard No 42 (Prospective Financial Statements) that is in effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
 
 **fund** means a defined pool of assets that are held for the benefit of a group of investors and that are managed together under a single investment mandate
@@ -211,6 +213,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 **guarantor**, in relation to debt securities, means a person that guarantees the repayment of the securities offered (in whole or in part) or the payment of any interest or other money to holders of the securities
 
 **holding company** has the same meaning as in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
+
+**host economy** has the same meaning as in [section 55](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS68023) of the passport rules
 
 **investor money**, in relation to a crowd funding service or a peer-to-peer lending service, means money to which the following apply:
 
@@ -246,6 +250,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **material information** has the same meaning as in [section 59](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090997) of the Act
 
+**memorandum of cooperation** has the same meaning as memorandum has in [regulation 3](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67791) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019 (*see* [Schedule 2](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS68060) of those regulations, which sets out the text of the memorandum)
+
 **moratorium** means a variation of the terms or conditions of a debt security that extends the time for payment of the principal or interest, or reduces or cancels the principal or interest, under the debt security
 
 **multi-fund investment option** has the meaning set out in [clause 1(1)](#DLM6294145) of Schedule 4
@@ -270,6 +276,10 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 **open status**, in relation to a specified fund, multi-fund investment option, or life cycle investment option, means that the fund or option has, or should have, an open status under [clause 51(1)(ea), (ga)(iv), or (h)(iv) and (2)](#DLM6294267) of Schedule 4
 
 **overseas market** means a financial product market that is authorised to operate in an overseas jurisdiction
+
+**passport fund** means a scheme that is registered on the scheme register as a passport fund
+
+**passport rules** means the rules in Annex 3 of the memorandum of cooperation (*see* [Schedule 2](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS68060) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019)
 
 **peer-to-peer lending service** has the meaning set out in [regulation 185](#DLM6293529)
 
@@ -426,12 +436,17 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **disclosure year** paragraph (a): replaced, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (ab): inserted, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **existence**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **foreign passport fund**: inserted, on 14 June 2019, by [regulation 4](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118573) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+- Regulation 5(1) **host economy**: inserted, on 14 June 2019, by [regulation 4](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118573) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
 - Regulation 5(1) **life cycle investment option**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **life cycle stage**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 5(1) **memorandum of cooperation**: inserted, on 14 June 2019, by [regulation 4](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118573) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
 - Regulation 5(1) **multi-fund investment option**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **New Zealand Business Number**: inserted, on 31 December 2017, by [regulation 4](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490351) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
 - Regulation 5(1) **open status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 5(1) **passport fund**: inserted, on 14 June 2019, by [regulation 4](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118573) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+- Regulation 5(1) **passport rules**: inserted, on 14 June 2019, by [regulation 4](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118573) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
 - Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **quarter** paragraph (b): amended, on 28 October 2016, by [regulation 4](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984953) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 5(1) **retail investor**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -811,7 +826,12 @@ This document provides important information about \[*name of financial product 
 
 (1) Every PDS for an offer of managed investment products in a managed fund must contain all of the information specified in [Part 1](#DLM6294209) of Schedule 4 that is applicable.
 
-(2) The PDS under subclause (1) must comply with at least 1 of the following length limits:
+(1A) However, in the case of interests in a foreign passport fund that are offered under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019, the following apply (regardless of whether the fund is a managed fund):
+
+- (a) the PDS must contain all of the information specified in [Part 1](#DLM6294209) of Schedule 4 that is applicable (as modified in accordance with [Part 6](#LMS213473) of Schedule 4); and
+- (b) the PDS must be accompanied by a statement in the form set out in [Schedule 26](#LMS213619).
+
+(2) The PDS under subclause (1) or (1A) must comply with at least 1 of the following length limits:
 
 - (a) 12 A4 pages when printed:
 - (b) 6 000 words.
@@ -822,6 +842,25 @@ This document provides important information about \[*name of financial product 
 
 - (a) 60 A4 pages when printed:
 - (b) 30 000 words.
+
+(5) If a foreign passport fund referred to in subclause (1A) is not a managed fund, this regulation and the rest of these regulations apply with all necessary modifications as if—
+
+- (a) the foreign passport fund were a managed fund; and
+- (b) the interests in the foreign passport fund were managed investment products.
+
+**Example**
+
+**Example**
+
+Regulation 29(2) sets length restrictions for the key information summary. Regulation 29(2)(c), which is the length restriction for managed funds, applies to an offer of interests in a foreign passport fund.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1A): inserted, on 14 June 2019, by [regulation 5(1)](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118574) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+- Regulation 24(2): amended, on 14 June 2019, by [regulation 5(2)](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118574) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+- Regulation 24(5): inserted, on 14 June 2019, by [regulation 5(3)](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118574) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 <a id="DLM6293113"></a>
 
@@ -1060,7 +1099,15 @@ Every register entry for an offer of equity securities must contain all of the i
 
 (1) Every register entry for an offer of managed investment products in a managed fund must contain all of the information specified in [Part 2](#DLM6294266) of Schedule 4 that is applicable.
 
+(1A) However, in the case of interests in a foreign passport fund that are offered under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019, the register entry must contain all of the information specified in [Part 2](#DLM6294010) of Schedule 4 that is applicable (as modified in accordance with [Part 6](#LMS213473) of Schedule 4).
+
 (2) Every register entry for an offer of managed investment products in any other managed investment scheme must contain all of the information specified in [Part 2](#DLM6294443) of Schedule 5 that is applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1A): inserted, on 14 June 2019, by [regulation 6](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118575) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 <a id="DLM6293140"></a>
 
@@ -1967,6 +2014,18 @@ The manager of a registered scheme must—
 
 </details>
 
+<a id="LMS212905"></a>
+
+#### 61AA Fund update requirements apply to foreign passport funds
+
+If interests in a foreign passport fund are offered under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019, [regulations 56 to 61A](#DLM6293184) of these regulations apply with all necessary modifications as if the fund were a registered scheme that is a managed fund.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61AA: inserted, on 14 June 2019, by [regulation 7](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118577) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
 ### Annual reports to be made available by e-reporting entities
 
 <details><summary>Amendment history</summary>
@@ -2137,6 +2196,77 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 
 - (a) in the case of a managed fund, all of the information specified in [Part 5](#DLM6294323) of Schedule 4 that is applicable:
 - (b) in the case of any other scheme, all of the information specified in [Part 4](#DLM6294456) of Schedule 5 that is applicable.
+
+### Passport funds
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 June 2019, by [regulation 8](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118582) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS212914"></a>
+
+#### 63A Annual report requirements apply to foreign passport funds
+
+(1) If interests in a foreign passport fund are offered under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019, [regulation 62(1) and (2)](#DLM6293193) applies with all necessary modifications as if the fund were a registered scheme that is a managed fund.
+
+(2) However, the documents referred to in [regulation 62(1)(b)](#DLM6293193) are only required to be sent to a scheme participant if the participant is—
+
+- (a) resident in New Zealand (in the case of a natural person); or
+- (b) incorporated in, or established under the laws of, New Zealand.
+
+(3) The annual report of the foreign passport fund must contain all of the information specified in [Part 5](#DLM6294323) of Schedule 4 that is applicable (as modified in accordance with [Part 6](#LMS213473) of Schedule 4).
+
+(4) For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, a manager of a foreign passport fund must ensure that each annual report prepared in respect of the fund under [regulation 62](#DLM6293193) is available on the register entry for the offer on and after the date that is 28 days after it is prepared.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63A: inserted, on 14 June 2019, by [regulation 8](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118582) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS212927"></a>
+
+#### 63B Manager of passport fund must lodge certain information
+
+(1) For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, if a registered scheme becomes registered as a passport fund (*see* [regulations 82A](#LMS213143) and [82B](#LMS213145)), the manager must, as soon as practicable, lodge with the Registrar the following (for inclusion on the scheme register):
+
+- (a) an indication of the scheme’s status as a passport fund:
+- (b) the information referred to in [section 7](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67862) of Annex 2 of the memorandum of cooperation, including the Part A information set out in [Schedule 27](#LMS213621) of these regulations, subject to the exceptions referred to in section 7(1)(a) of Annex 2 (*see* [section 3(2)(a)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67858) of Annex 2).
+
+(2) If [regulation 82B(3)](#LMS213145) applies, the Part A information set out in [Schedule 27](#LMS213621) must be provided under subclause (1)(b) in relation to each relevant fund instead of in relation to the scheme (and, for that purpose, Schedule 27 applies with all necessary modifications as if each relevant fund were a scheme).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63B: inserted, on 14 June 2019, by [regulation 8](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118582) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS212942"></a>
+
+#### 63C Manager of passport fund must lodge information for updating scheme register
+
+(1) This regulation applies if—
+
+- (a) the information referred to in [section 7](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67862) of Annex 2 of the memorandum of cooperation that is recorded in the scheme register in relation to a passport fund has changed; or
+- (b) a change of circumstances has arisen that would have required different information to have been lodged under [regulation 63B](#LMS212927) had it arisen before the information was lodged.
+
+(2) For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, the manager of the passport fund must, within 5 working days after becoming aware of the matter referred to in subclause (1), lodge with the Registrar information to update the information recorded in the scheme register.
+
+**Example**
+
+**Example**
+
+Regulation 63B and section 7 of Annex 2 of the memorandum of cooperation provide for the scheme register to include a list of the host economies in which the passport fund has completed the entry process under the memorandum.
+
+After becoming registered as a passport fund, ABC Fund has completed the entry process in Japan. The manager of ABC Fund must lodge information with the Registrar to update the list on the scheme register.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63C: inserted, on 14 June 2019, by [regulation 8](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118582) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 ### Annual report for issuer of equity securities
 
@@ -2797,6 +2927,60 @@ The identification of the type of scheme may be selected from a drop-down list o
 - (b) means, in any other case, the net value of the total of—
   - (i) the scheme participant’s contributions; and
   - (ii) any other vested contributions in respect of the scheme participant.
+
+<a id="LMS213143"></a>
+
+#### 82A Passport funds are type of registered scheme
+
+A passport fund is prescribed as a type of registered scheme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82A: inserted, on 14 June 2019, by [regulation 9](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118585) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213145"></a>
+
+#### 82B Additional initial and ongoing registration requirements for passport funds
+
+(1) Every passport fund must meet the registration requirements specified in subclause (2) and, if applicable, subclause (3) (in addition to the requirements in [section 127](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091112) of the Act).
+
+(2) The requirements are as follows:
+
+- (a) the scheme is constituted or governed by a trust deed or other governing document that is interpreted and administered in accordance with New Zealand law:
+- (b) the scheme must already be registered as a registered scheme:
+- (c) a request under [section 134(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091124) of the Act for a direction that the scheme be registered as a passport fund is made and is accompanied by the Part A information set out in [Schedule 27](#LMS213621) in relation to—
+  - (i) the scheme; or
+  - (ii) if subclause (3) applies, each relevant fund (and, for that purpose, [Schedule 27](#LMS213621) applies with all necessary modifications as if each relevant fund were a scheme):
+- (d) that request is accompanied by all other information that is reasonably necessary to assess whether the scheme or, if subclause (3) applies, each relevant fund is likely to be operated in compliance with the passport rules and with financial markets legislation:
+- (e) at the time of that request, the manager of the scheme is an eligible entity under [section 3(4)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67858) of Annex 2 of the memorandum of cooperation:
+- (f) the scheme is operating, and is likely to continue to be operated, in compliance with financial markets legislation:
+- (g) the scheme,—
+  - (i) if it is not yet operating in a host economy, is likely to be operated in compliance with the passport rules; and
+  - (ii) if it is operating in a host economy, is operated in compliance with the passport rules and the relevant laws and regulations:
+- (h) no request has been made to the FMA under [section 14(1)(b)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67873) of Annex 2 of the memorandum of cooperation.
+
+(3) If, when interests in the scheme are offered in a host economy, the investment options that may be selected by investors in the host economy are or will be limited to options that involve 1 or more (but not all) specified funds in the scheme, subclause (1)(g) does not apply. Instead, the following requirements must be met:
+
+- (a) each relevant fund,—
+  - (i) if the scheme is not yet operating in the host economy, is likely to be operated in compliance with the passport rules; and
+  - (ii) if the scheme is operating in a host economy, is operated in compliance with the passport rules and the relevant laws and regulations:
+- (b) the manager’s licence is or will be subject to a condition imposed under [regulation 199A](#LMS213465).
+
+(4) In considering whether a relevant fund is likely to operate or is operating in compliance with the passport rules and the relevant laws and regulations, those rules, laws, and regulations apply with all necessary modifications as if the relevant fund were a scheme.
+
+(5) In this regulation and [regulation 63B](#LMS212927),—
+
+**relevant fund** means a specified fund referred to in subclause (3) in respect of which an investment option may be selected by investors in a host economy
+
+**relevant laws and regulations** means the laws and regulations (as defined in [paragraph 4.1(f)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67834) of the memorandum of cooperation) of each host economy in which interests in the scheme are or will be offered.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82B: inserted, on 14 June 2019, by [regulation 9](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118585) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 ### Requirements for governing document for registered scheme
 
@@ -5016,11 +5200,36 @@ I confirm that I have seen the warning statement about crowd funding and—
 
 (3) The confirmation must be obtained by the provider before the investor is authorised to use the service.
 
+<a id="LMS213164"></a>
+
+#### 197A Condition for manager of passport fund
+
+(1) A market services licence for a person acting as a manager of a passport fund is subject to a condition that, in respect of the passport fund, the manager must comply with the following to the extent that those rules, laws, or regulations apply to an operator of the fund (including rules, laws, or regulations that impose obligations on the fund):
+
+- (a) the passport rules:
+- (b) the laws and regulations (as defined in [paragraph 4.1(f)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67834) of the memorandum of cooperation) of each host economy in which the fund operates.
+
+(2) If [regulation 82B(3)](#LMS213145) applies, the reference to rules, laws, or regulations that impose obligations on the fund must be treated as the rules, laws, and regulations referred to in subclause (1)(a) and (b) applied with all necessary modifications in relation to each relevant fund as if the relevant fund were a passport fund.
+
+(3) *See* also [regulation 199A](#LMS213465) (which relates to limitations on investment options).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 197A: inserted, on 14 June 2019, by [regulation 10](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118587) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
 <a id="DLM6293568"></a>
 
 #### 198 Conditions are Part 6 services provisions
 
-The conditions imposed under [regulations 191 to 197](#DLM6293555) are Part 6 services provisions that give rise to civil liability under [section 449(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091661) of the Act.
+The conditions imposed under [regulations 191 to 197A](#DLM6293555) are Part 6 services provisions that give rise to civil liability under [section 449(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091661) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 198: amended, on 14 June 2019, by [regulation 11](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118588) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 ### Additional conditions that FMA may impose on licences
 
@@ -5039,6 +5248,20 @@ The conditions imposed under [regulations 191 to 197](#DLM6293555) are Part 6 se
 - (d) conditions for the purposes of [section 400(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702235) of the Act.
 
 (2) *See also* [section 403(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091583) of the Act (which allows the FMA to impose conditions that, for example, impose limits or restrictions on the services that are covered by the licence).
+
+<a id="LMS213465"></a>
+
+#### 199A Other FMA conditions for licences for managers of passport funds
+
+(1) This regulation applies to a market services licence for a person acting as a manager of a passport fund if [regulation 82B(3)](#LMS213145) applies.
+
+(2) The FMA may impose on the licence a condition that the manager must ensure that the investment options that may be selected by an investor in a host economy are limited to options that involve 1 or more specified funds that are listed in the condition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 199A: inserted, on 14 June 2019, by [regulation 12](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS182782) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 <a id="DLM6293571"></a>
 
@@ -6223,7 +6446,13 @@ The infringement fee for an infringement offence is the fee specified in relatio
 
 <a id="DLM6293697"></a>
 
-## Part 9 Mutual recognition, interest rates, and other miscellaneous provisions
+## Part 9 Mutual recognition with Australia, interest rates, and other miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 9 heading: amended, on 14 June 2019, by [regulation 13](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118589) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 <a id="DLM6293698"></a>
 
@@ -6256,7 +6485,10 @@ In this subpart and [subparts 2](#DLM6293728) and [3](#DLM6293753), unless the c
 
 **Australian registered scheme** means a registered scheme as defined in section 9 of the Corporations Act 2001 (Aust)
 
-**Australian regulated offer** means an offer of financial products by an Australian offeror in respect of which an Australian disclosure document is required under Australian securities legislation
+**Australian regulated offer**—
+
+- (a) means an offer of financial products by an Australian offeror in respect of which an Australian disclosure document is required under Australian securities legislation; but
+- (b) does not include an offer of interests in a passport fund (within the meaning of [regulation 3](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67791) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019) the home economy for which is not Australia
 
 **Australian regulator** means—
 
@@ -6296,6 +6528,26 @@ In this subpart and [subparts 2](#DLM6293728) and [3](#DLM6293753), unless the c
 **recognised offer** means an offer referred to in [regulation 260](#DLM6293734).
 
 SR 2008/153 [r 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 256 **Australian regulated offer**: replaced, on 14 June 2019, by [regulation 14](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118592) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213471"></a>
+
+#### 256A Offeror may act under alternative mutual recognition regime
+
+(1) [Subparts 2](#DLM6293728) and [3](#DLM6293753) do not limit the [Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67744).
+
+(2) In particular, an offeror may elect to act under either those subparts or those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 256A: inserted, on 14 June 2019, by [regulation 15](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118594) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 <a id="DLM6293728"></a>
 
@@ -12448,6 +12700,210 @@ The annual report must include a statement—
 (3) The contact details must include an address and a business telephone number.
 
 (4) A reference under this clause to an approved dispute resolution scheme must be accompanied by a statement that the scheme will not charge a fee to any complainant to investigate or resolve a complaint.
+
+<a id="LMS213473"></a>
+
+## Part 6 Modifications for funds passport recognition regime
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213665"></a>
+
+#### 84 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**independent oversight entity**, in relation to a foreign passport fund, means the entity that is the independent oversight entity of the fund under [section 14](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67906) of the passport rules
+
+**recognised offer** means a recognised offer of managed investment products under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 84: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213666"></a>
+
+#### 85 General modifications
+
+(1) If interests in a foreign passport fund are offered under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019, [clauses 1 to 8C](#DLM6294145) and [Parts 1 to 5](#DLM6294209) of this schedule apply with all necessary modifications as if—
+
+- (a) the fund were a registered scheme that is a managed fund; and
+- (b) the operator of the fund under the passport rules were the manager; and
+- (c) the constituent document (within the meaning of the passport rules) were the governing document.
+
+(2) This clause does not limit the modifications that must be made under [clauses 86 to 93](#DLM6293249).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 85: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213667"></a>
+
+#### 86 Modification relating to GAAP
+
+In the case of interests in a foreign passport fund that are offered under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019, the reference to GAAP in [clause 3](#DLM6294200) applies as if it were a reference to relevant accounting standards (as defined in [section 7(4)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67894) of the passport rules).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 86: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+### PDS
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213669"></a>
+
+#### 87 Application
+
+[Clauses 88 to 91](#DLM6293252) apply to a PDS for a recognised offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 87: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213670"></a>
+
+#### 88 Multiple-participant schemes provisions do not apply
+
+[Clause 8B](#DLM6700461) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 88: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213671"></a>
+
+#### 89 Modification relating to SIPO
+
+The PDS is not required to have a summary under [clause 23(3)(a)](#DLM6294228).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 89: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213672"></a>
+
+#### 90 Modifications relating to supervisor
+
+(1) This clause modifies [clause 44](#DLM6294255) (who else is involved?) and [clause 46](#DLM6294259) (how to complain).
+
+(2) The PDS—
+
+- (a) is not required to refer to a supervisor in the table under [clause 44](#DLM6294255); but
+- (b) must instead refer in the table to the independent oversight entity, including—
+  - (i) the name of the entity or, if the entity consists of a number of individuals, the name of each individual; and
+  - (ii) a brief description of the role of the entity.
+
+(3) The PDS—
+
+- (a) is not required to include information about the supervisor under [clause 46](#DLM6294259); but
+- (b) must instead include a statement as to whether complaints about the managed investment products or the scheme can be made to the independent oversight entity and, if so, the contact details of the entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 90: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213673"></a>
+
+#### 91 Modifications relating to scheme register
+
+(1) This clause modifies [clause 48](#DLM6294262) (where you can find more information).
+
+(2) The PDS—
+
+- (a) is not required to refer to the scheme register; but
+- (b) must instead refer to the register on which the foreign passport fund is registered.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 91: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+### Register entry
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213675"></a>
+
+#### 92 Modifications to register entry
+
+(1) [Clause 51(1)(e), (ea), (f), (g), (ga), (h), and (k) and (2)](#DLM6294267) does not apply to a register entry for a recognised offer.
+
+(2) A register entry for a recognised offer must also contain the following:
+
+- (a) confirmation of the fact that the offer is made under [Part 1](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67823) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019:
+- (b) the address required by [regulation 21](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67816) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019:
+- (c) the dates on which the offer opens and, if applicable, closes in New Zealand:
+- (d) if the operator is relying on [section 17(a)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67914) of the passport rules, the dates on which the offer opens and, if applicable, closes in the home economy (within the meaning of [regulation 3](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67791) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019):
+- (e) the manager’s Internet site address.
+
+(3) The information required by [clauses 51](#DLM6294267), [53](#DLM6294273), [53A](#DLM6857628), and [54](#DLM6294280) must be lodged in PDF format.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 92: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+### Annual report
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213677"></a>
+
+#### 93 Modifications to annual report
+
+(1) This clause applies to an annual report of a foreign passport fund.
+
+(2) [Clauses 78(1)](#DLM6294331), [79(1)(c)](#DLM6294332), [80](#DLM6294337), and [82(a)(ii)](#DLM6294340) do not apply.
+
+(3) [Clauses 77(d)](#DLM6294330), [81(1)(d)](#DLM6294338), and [83(1)(b) and (2)(b)](#DLM6294341) apply as if the references to the supervisor were references to the independent oversight entity.
+
+(4) [Clause 77(g)](#DLM6294330) applies as if the reference to the latest financial statements were a reference to the latest financial reporting statements lodged under [regulation 18](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67916) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019.
+
+(5) The annual report—
+
+- (a) is not required to refer to the scheme register under [clause 82(b)(i)](#DLM6294340); but
+- (b) must instead refer to the register on which the foreign passport fund is registered.
+
+(6) The annual report must contain the contact details of the securities registrar under [clause 83(1)(c)](#DLM6294341) regardless of the words in brackets in that paragraph.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 93: inserted, on 14 June 2019, by [regulation 16](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118614) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
 
 <a id="DLM6294342"></a>
 
@@ -19561,6 +20017,125 @@ If the financial products are able to be traded on a financial product market an
 
 The dispute resolution process described in this offer document is available only in Australia and is not available in New Zealand.
 
+<a id="LMS213619"></a>
+
+## Schedule 26 Passport fund statement
+
+[r 24(1A)(b)](#DLM6293112)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 26: inserted, on 14 June 2019, by [regulation 17](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118615) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+<a id="LMS213678"></a>
+
+### **Offer made under the Asia region funds passport initiative**
+
+###### **From the home jurisdiction of \[specify the home economy\]**
+
+The Product Disclosure Statement relating to \[*specify financial products to which the PDS relates*\] is for an offer made under the Asia Region Funds Passport initiative (**ARFP**). The manager (\[*name*\]) has completed the notification process required to make an offer in New Zealand under the ARFP and this has been recorded on the following Internet site: \[*home page of the Internet site maintained by or on behalf of the FMA*\]
+
+\[*Name of manager*\] confirms that, at all times during the period in which \[*name of foreign passport fund*\] operates in New Zealand,—
+
+- that fund will comply with the law of \[*specify the home economy*\] and the passport rules (which are rules that apply under the ARFP); and
+- \[*name of manager*\] will, in relation to that fund, comply with the law of \[*home economy*\] and the passport rules.
+
+###### About the Asia region funds passport initiative (ARFP)
+
+The intent of the ARFP is to allow managers from countries that are members of the ARFP to offer interests in funds in other countries that are members of the ARFP. Key aspects of the ARFP are that,—
+
+- before a country can become a member of the ARFP, it must satisfy the existing members that—
+  - its securities regime meets internationally recognised eligibility criteria (based on principles of the International Organization of Securities Commissions); and
+  - it is committed to implementing the ARFP rules:
+- the ARFP rules include requirements that—
+  - the manager must meet minimum requirements relating to assets under management (US\$500 million) and capital (US\$1 million plus an additional capital amount based on assets under management):
+  - the manager has a proven track record and key staff that meet minimum experience thresholds:
+  - an ARFP fund cannot offer interests in the fund in New Zealand unless there is an ongoing offer of interests in the fund (or in a subfund that forms part of the same regulated scheme as the fund) in its home economy, or at least 30% of the value of interests in funds operated by the manager are held by persons with addresses in the home jurisdiction; and
+  - investments are highly diversified and meet investment criteria:
+- an ARFP fund is first registered in its home jurisdiction and then it goes through a streamlined recognition process in each other country in which the offer is made:
+- there is mutual cooperation between member countries to give effect to the ARFP.
+
+###### Differences between Asia region funds passport offers and “standard” retail funds registered in New Zealand under the Financial Markets Conduct Act 2013
+
+Before you invest in an ARFP fund, you should be aware that there are different risks and benefits from those that arise from investing in a “standard” retail fund that is registered in New Zealand under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503). Some issues to consider are set out below. If you are uncertain about whether this investment is appropriate for you, you should seek the advice of a financial adviser to help you make an investment decision.
+
+|  |  |
+| --- | --- |
+| Additional rules | ARFP funds are required to comply with some rules that do not apply as a matter of course to “standard” retail managed investment schemes that have interests offered under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503). For example, the specific rules relating to minimum capital requirements, minimum assets under management, and what the fund can invest in to ensure that it is highly diversified. |
+| Differences in regulation | There are differences in how an ARFP fund is regulated under the law of its home jurisdiction. For example, the rights, remedies, and compensation arrangements available to New Zealand investors in these investments may differ from the rights, remedies, and compensation arrangements for investments in “standard” retail managed investment schemes. |
+| Oversight by regulators in more than 1 country | An ARFP fund will be registered in its home jurisdiction (ie, \[*specify*\]) and that registration will then be recognised in New Zealand.<br>Despite primarily being regulated overseas, the manager must comply with the ARFP rules and the disclosure and fair dealing rules of New Zealand law in respect of the New Zealand offer. Further, the manager must agree to be bound by any decisions made by the New Zealand courts in respect of any aspect of the New Zealand offer.<br>To the extent possible, the New Zealand and home regulators have agreed to cooperate in order to facilitate the enforcement of the ARFP. However, the primary regulator of the manager is the home regulator (ie, the regulator in \[*specify*\]) and practical enforcement of any New Zealand judgment is an issue to consider. |
+| Exemptions from New Zealand law | Some exemptions from the usual operation of New Zealand laws may be in place for ARFP funds. For example, the overseas registration requirements may not be the same as the registration requirements for New Zealand schemes, and financial reporting may not be made in accordance with New Zealand generally accepted accounting practice and therefore may not be comparable. You may want to seek advice from a financial adviser when considering the effect of these differences on your investment decision. |
+| Tax | The tax implications of investing in an overseas fund can be complex and may require independent advice. |
+| Currency issues | The offer may involve a currency exchange risk.<br>\*The currency for the investment in the fund is not New Zealand dollars. The value of the investment will go up or down according to changes in the exchange rate between that currency and New Zealand dollars. These changes may be significant.<br>\*If you expect the returns from the investment to pay any amounts in a currency that is not New Zealand dollars, you may incur significant fees in having the funds credited to a bank account in New Zealand in New Zealand dollars.<br>\*The fund may invest in a foreign currency, in which case there is additional currency exposure to consider.<br>|  |
+| --- |
+| \*Omit if inapplicable. | |
+
+|  |
+| --- |
+| \*Omit if inapplicable. |
+
+###### Are there any exemptions from the ARFP rules?
+
+No—this offer complies with all of the rules of the ARFP./The following exemptions from the ARFP rules apply to this offer: \[*briefly describe the exemptions*\].\*
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Further information
+
+For further information about how managers are regulated in \[*specify*\], go to the following Internet site: \[*specify the home page of the Internet site maintained by or on behalf of the home regulator*\]
+
+<a id="LMS213621"></a>
+
+## Schedule 27 Part A information for registration as passport fund
+
+[rr 63B](#LMS212927), [82B](#LMS213145)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 27: inserted, on 14 June 2019, by [regulation 17](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118615) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
+
+</details>
+
+- (1) The Part A information for registration of a scheme as a passport fund is—
+  - (a) the following information about the scheme:
+    - (i) the name of the scheme:
+    - (ii) details of the scheme (including its legal structure and its type):
+    - (iii) particulars about permitted investments, restrictions on portfolio allocation, limits on exposures, and other restrictions that show how [Parts 6](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67955) and [7](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67967) of the passport rules are and will be complied with:
+    - (iv) particulars about the offer of interests in the scheme in the home economy that show how [section 17](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67914) of the passport rules is and will be complied with:
+    - (v) particulars about fees that show how [section 47](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67953) of the passport rules is and will be complied with:
+    - (vi) the name and contact details of the auditor as referred to in [section 16(5)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67912) of the passport rules (together with the name and contact details of the auditor’s firm or business):
+    - (vii) information about whether and how the governing documents have been updated to reflect the passport rules (including updates to ensure that the documents comply with [section 4](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67883) of the passport rules):
+  - (b) the following information about the manager of the scheme:
+    - (i) the name of the manager and its business name:
+    - (ii) the address of the manager’s registered office and of its principal place of business:
+    - (iii) the manager’s contact details:
+  - (c) information that shows that the manager of the scheme is an eligible entity under [section 3(4)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67858) of Annex 2 of the memorandum of cooperation, including information to show that the manager—
+    - (i) complies with [section 3(4)(a) and (5)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67858) of Annex 2 of the memorandum of cooperation (which relates to total asset value under management); and
+    - (ii) has officers with the relevant qualifications within the meaning of [section 6](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67886) of the passport rules; and
+    - (iii) meets the financial resources test under [section 7](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67894) of the passport rules; and
+    - (iv) meets the organisational arrangements test under [section 8](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67863) of the passport rules; and
+    - (v) meets the track record test under [section 9](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67896) of the passport rules:
+  - (d) information about the delegation of functions by the manager that show how [section 11](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67898) of the passport rules is and will be complied with, including—
+    - (i) information about the functions that have been delegated or subdelegated to another entity (if any); and
+    - (ii) the name and jurisdiction of an entity if investment management functions relating to more than 20% of the value of the scheme property have been delegated or sub-delegated to that entity:
+  - (e) the following information about certain other relevant parties:
+    - (i) the name and contact details in the home economy and in the host economy (if any) of each distributor that is acting in relation to the offer as referred to in [section 2(2) and (3)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67856) of Annex 1 of the memorandum of cooperation:
+    - (ii) the name and contact details of each person who has custody of scheme property as required by [section 13](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67904) of the passport rules:
+    - (iii) the name and contact details of the supervisor:
+    - (iv) the name and contact details of the person that will conduct the annual implementation review under [section 15](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67908) of the passport rules.
+- (2) Clause 1 does not limit [regulation 82B(2)(d)](#LMS213145).
+- (3) In this schedule,—
+
+  **contact details** means an address and a telephone number
+
+  **home economy** has the same meaning as in [regulation 3](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67791) of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019.
+
+- (4) *See* [section 3(2)(a)](../2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md#LMS67858) of Annex 2 of the memorandum of cooperation (which relates to the Part A information set out in this schedule).
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -19584,6 +20159,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Financial Markets Conduct Amendment Regulations 2019](../2019/104-financial-markets-conduct-amendment-regulations-2019.md#LMS146399) (LI 2019/104)
+
+[Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118556) (LI 2019/101)
 
 [Financial Markets Conduct Amendment Regulations 2018](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14177) (LI 2018/66)
 
