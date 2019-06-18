@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2019
+**Version as at:** 18 June 2019
 
 **Assent:** 28 September 1993
 
@@ -13411,7 +13411,7 @@ do any of the following:
 
 (2) Nothing in this section limits or affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
-(3) The Registrar or a person authorised by the Registrar must consult with the Reserve Bank of New Zealand before exercising any of the powers conferred by subsection (1) if the purpose of exercising the power relates to a company that is a registered bank (within the meaning of section 2 of the Reserve Bank of New Zealand Act 1989).
+(3) The Registrar or a person authorised by the Registrar must consult with the Reserve Bank of New Zealand before exercising any of the powers conferred by subsection (1) if the purpose of exercising the power relates to a company that is a registered bank (within the meaning of [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989).
 
 (4) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
@@ -14968,11 +14968,16 @@ A requirement imposed by any provision of this Act that directors of a company m
 - (ca) prescribing countries, States, or territories outside New Zealand for the purposes of [section 151(2)(eb)](#DLM320690):
 - (caa) prescribing countries, States, or territories outside New Zealand for the purposes of [section 151(2)(ec)](#DLM320690):
 - (cb) prescribing requirements for the preparation of concise annual reports:
+- (cba) prescribing information that must be contained in a report or statement for the purpose of—
+  - (i) section 239ACZB(3), 243A(2), [255(2)(c)(ii)](#DLM321907), 255(2)(d), [257(1)(a)](#DLM321914), or 257(1)(c); or
+  - (ii) [section 24(3)](122-receiverships-act-1993.md#DLM327731) or 24A(2) of the Receiverships Act 1993, in relation to a receivership under that Act:
 - (cc) prescribing countries, States, or territories outside New Zealand for the purposes of [section 343A](#DLM322881):
 - (cd) prescribing classes of information or documents for the purposes of [section 343A](#DLM322881):
 - (d) providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
 
 (2) Different forms for the purposes of this Act may be prescribed for different classes of persons.
+
+(3) Regulations made under this section may provide for different regulations to apply in respect of different kinds or classes of persons or circumstances.
 
 <details><summary>Amendment history</summary>
 
@@ -14983,9 +14988,11 @@ A requirement imposed by any provision of this Act that directors of a company m
 - Section 395(1)(ca): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(1)(caa): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 395(1)(cb): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(1)(cba): inserted, on 18 June 2019, by [section 56(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708693) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 395(1)(cc): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(1)(cd): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(2): inserted, on 22 November 2006, by [section 15(2)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 395(3): inserted, on 18 June 2019, by [section 56(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708693) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -16204,6 +16211,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [Part 1](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921214)
 
 New Zealand Business Number Funding (Validation and Authorisation) Act 2019 (2019 No 25): [Part 1](../2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md#LMS203588)
 
