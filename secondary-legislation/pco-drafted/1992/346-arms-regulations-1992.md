@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2019-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 20 June 2019
 
 Catherine A Tizard, Governor-General
 
@@ -983,6 +983,135 @@ In [regulation 28F](#LMS188119),—
 
 </details>
 
+### Compensation for prohibited items
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+
+</details>
+
+<a id="LMS215316"></a>
+
+#### 28H Interpretation
+
+In [regulations 28I to 28W](#LMS215320), unless the context otherwise requires,—
+
+**amnesty period** has the meaning given to it in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act
+
+**approved gunsmith** means a gunsmith who is approved by the Commissioner and whose name is published on a list of approved gunsmiths available online at http://www.police.govt.nz
+
+**approved licensed dealer** means a licensed dealer who is approved by the Commissioner and whose name is published on a list of approved licensed dealers available online at http://www.police.govt.nz
+
+**compensation schedule** means a compensation schedule issued by the Commissioner under [regulation 28M](#LMS215342)
+
+**prohibited item** means all or any of the following:
+
+- (a) a prohibited firearm:
+- (b) a prohibited magazine:
+- (c) a prohibited part
+
+**prohibited part** has the meaning given to it in [section 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, but for the purposes of [regulations 28I to 28W](#LMS215320) does not include a part of a prohibited firearm that may be used on a firearm other than a prohibited firearm.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28H: inserted, on 20 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+
+</details>
+
+<a id="LMS215320"></a>
+
+#### 28I Limits on compensation
+
+The amount of compensation payable in respect of a prohibited item under these regulations that is set out in a compensation schedule, or determined by the Commissioner under regulation 28P or 28S, does not in any case include compensation for any of the following:
+
+- (a) any economic loss; or
+- (b) any consequential loss; or
+- (c) any loss for business interruption; or
+- (d) any loss attributable to intrinsic or sentimental value.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28I: inserted, on 20 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+
+</details>
+
+### Compensation scheme for delivery of prohibited items to Police during amnesty period
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+
+</details>
+
+<a id="LMS215342"></a>
+
+#### 28M Compensation schedules to be issued by Commissioner
+
+(1) The Commissioner must, as soon as is reasonably practicable, issue 1 or more compensation schedules setting out the amounts of compensation payable in respect of prohibited items delivered or surrendered to a member of the Police, or forfeited to the Crown.
+
+(2) The Commissioner may, at any time during the amnesty period, do any of the following:
+
+- (a) amend a schedule by inserting, deleting, or replacing any item in a schedule:
+- (b) issue a replacement schedule:
+- (c) issue 1 or more supplementary schedules setting out the amounts of compensation payable in respect of prohibited items not included in any previously issued schedule.
+
+(3) The Commissioner must ensure that every compensation schedule issued, and every amendment to a schedule, is—
+
+- (a) notified in the *Gazette*; and
+- (b) available online at http://www.police.govt.nz
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28M: inserted, on 20 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+
+</details>
+
+<a id="LMS215348"></a>
+
+#### 28N Information required to be set out in compensation schedules
+
+A compensation schedule must set out for each prohibited item (described by brand, type, and model)—
+
+- (a) the base price for the prohibited item, being the price that the Commissioner considers reflects the value of the item immediately before 10 March 2019, having taken into account—
+  - (i) retailers’ prices, and online prices, for the prohibited item; and
+  - (ii) advice on the valuation of the prohibited item from industry specialists; and
+  - (iii) in the case of a prohibited firearm, whether the firearm was, as at 10 March 2019, a current, superseded, or discontinued model; and
+- (b) the amount of compensation payable in respect of the prohibited item depending on its condition as determined by a member of the Police and calculated as a percentage of the base price of the item, as follows:
+  - (i) for a prohibited firearm—
+    - (A) in new or near-new condition, 95% of the base price:
+    - (B) in used condition, 70% of the base price:
+    - (C) in poor condition, 25% of the base price:
+  - (ii) for a prohibited magazine or part,—
+    - (A) in new or used condition, 70% of the base price:
+    - (B) in poor condition, 25% of the base price.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28N: inserted, on 20 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+
+</details>
+
+<a id="LMS215350"></a>
+
+#### 28O Indicators for determining condition of prohibited item to be published
+
+The Commissioner must publish online at http://www.police.govt.nz the indicators used to determine for the purposes of [regulation 28N](#LMS215348)—
+
+- (a) whether the condition of a prohibited firearm is—
+  - (i) new or near-new:
+  - (ii) used:
+  - (iii) poor; and
+- (b) whether the condition of a prohibited magazine or prohibited part is—
+  - (i) new or used:
+  - (ii) poor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28O: inserted, on 20 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM169138"></a>
@@ -1221,6 +1350,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) (LI 2019/136)
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
