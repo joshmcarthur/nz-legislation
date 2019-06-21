@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2019-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 April 2019
+**Version as at:** 21 June 2019
 
 Patsy Reddy, Governor-General
 
@@ -486,7 +486,7 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 8 | Lake Alice compensation or *ex gratia* payments to which [clause 9](#LMS95945) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 9 | Superannuation scheme items to which [clause 11](#LMS95967) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 10 | Viet Nam Veterans and Their Families Trust payments and income to which [clause 13](#LMS95976) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 11 | *Ex gratia* and compensation payments made by the Crown and to which [clause 15](#LMS95987) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
+| 11 | *Ex gratia* and compensation payments made by the Crown or a specified other entity and to which [clause 15](#LMS95987) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 12 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 17](#LMS95991) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 13 | Canterbury earthquake payment to which [clause 19(1), (3), or (5)](#LMS96001) applies | Exempt assets of the person or the person’s spouse or partner | Until the specified time (as defined in clause 20) |
 | 14 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md), and income, to which [clause 22](#LMS96012) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
@@ -503,6 +503,8 @@ SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 21 June 2019, by [regulation 4(1)(a)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
+- Schedule 3 clause 1 table: amended, on 21 June 2019, by [regulation 4(1)(b)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
 - Schedule 3 clause 1 table: amended, on 16 April 2019, by [regulation 4(1)](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186930) of the Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/77).
 - Schedule 3 clause 1 table: amended, on 2 April 2019, by [regulation 4(1)](../2019/69-residential-care-and-disability-support-services-exempt-assetschristchurch.md#LMS179839) of the Residential Care and Disability Support Services (Exempt Assets—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/69).
 - Schedule 3 clause 1 table: amended, on 1 April 2019, by [regulation 7(1)](../2019/29-residential-care-and-disability-support-services-amendment-regulations-2019.md#LMS157325) of the Residential Care and Disability Support Services Amendment Regulations 2019 (LI 2019/29).
@@ -741,7 +743,13 @@ SR 2005/183 [r 10(1)(j), (ja)](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="LMS95988"></a>
 
-## Part 10 *Ex gratia* and compensation payments made by the Crown
+## Part 10 *Ex gratia* and compensation payments made by the Crown or specified other entity
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 10 heading: amended, on 21 June 2019, by [regulation 4(2)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
+
+</details>
 
 <a id="LMS95986"></a>
 
@@ -753,12 +761,18 @@ In this Part, unless the context otherwise requires,—
 
 - (a) means a payment made—
   - (i) in satisfaction of a judgment or an order of any court or an award of any tribunal, other than an award of costs; or
-  - (ii) in settlement of a claim against the Crown (whether or not that claim has been formally filed in a court or tribunal); but
+  - (ii) in settlement of a claim against the Crown or a specified other entity (whether or not that claim has been formally filed in a court or tribunal); but
 - (b) does not include a payment made under—
   - (i) an employment relationship; or
   - (ii) a contract to provide goods or services
 
 **economic loss** means loss that is of a pecuniary nature, for example, lost wages
+
+**faith-based institution** means an organisation whose purpose or activity is connected to any religious or spiritual belief system,—
+
+- (a) however the organisation is described; and
+- (b) whether or not the organisation is formally incorporated; and
+- (c) whether or not the organisation is connected with any 1 or more particular faiths, religions, or denominations
 
 **harm**—
 
@@ -775,16 +789,37 @@ In this Part, unless the context otherwise requires,—
 
 **property** has the meaning given to it by [section 4](../../../act/public/2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007.
 
+**specified other entity** means any person who, or unincorporated body of persons that, is not the Crown (as defined in [clause 2](#LMS95927)), but is all or any of the following:
+
+- (a) any entity (that is, any society, institution, or trustees of a trust) registered as a charitable entity under the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367):
+- (b) any trustees or society incorporated as a board under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
+- (c) a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (d) a person who, when the harm or claimed harm referred to in [clause 15(b)](#LMS95987) occurred or is alleged to have occurred, was engaged, funded, licensed, or registered by the Crown (as so defined) to provide services that are related to that harm or claimed harm:
+- (e) a faith-based institution
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14 **compensation** paragraph (a)(ii): amended, on 21 June 2019, by [regulation 4(3)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
+- Schedule 3 clause 14 **faith-based institution**: inserted, on 21 June 2019, by [regulation 4(4)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
+- Schedule 3 clause 14 **specified other entity**: inserted, on 21 June 2019, by [regulation 4(4)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
+
+</details>
+
 <a id="LMS95987"></a>
 
 #### 15 Payments
 
-This clause applies to any compensation or *ex gratia* payment made—
+This clause applies to any compensation or *ex gratia* payment—
 
-- (a) by the Crown to a person; and
-- (b) in recognition of harm or in respect of a claim of harm.
+- (a) made by the Crown or a specified other entity to a person; and
+- (b) made in recognition of harm, or in respect of a claim of harm, that occurred or is alleged to have occurred in New Zealand; and
+- (c) made before 21 June 2019 and on and after that date retained (in whole or in part) by the person, or made on or after 21 June 2019.
 
-SR 2005/183 [r 10(1)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15: replaced, on 21 June 2019, by [regulation 4(5)](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209263) of the Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/129).
+
+</details>
 
 <a id="LMS95992"></a>
 
@@ -1203,6 +1238,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Care and Disability Support Services (Exempt Assets—Ex Gratia and Compensation Payments) Amendment Regulations 2019](../2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md#LMS209250) (LI 2019/129)
 
 [Residential Care and Disability Support Services (Exempt Assets—Refunds of Specified Debt Repayments) Amendment Regulations 2019](../2019/77-residential-care-and-disability-support-services-exempt-assetsrefunds-of.md#LMS186922) (LI 2019/77)
 
