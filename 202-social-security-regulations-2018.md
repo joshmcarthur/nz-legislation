@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2019
+**Version as at:** 21 June 2019
 
 Patsy Reddy, Governor-General
 
@@ -6139,7 +6139,7 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 | 3 | Canterbury earthquake payment to which [clause 8(1), (3), or (5)](#LMS97030) applies | Not cash assets for the person to whom the payment was made | Only until specified time (as defined in [clause 9](#LMS97032)) |
 | 4 | Employment and Work Readiness Assistance Programme lump sum payment to which [clause 10](#LMS97034) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 5 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 12](#LMS97038) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 6 | *Ex gratia* and compensation payments made by the Crown and to which [clause 14(a)](#LMS97049) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 6 | *Ex gratia* and compensation payments made by the Crown or a specified other entity and to which [clause 14(a)](#LMS97049) applies | Not cash assets for the person to whom the payment was made |  |
 | 7 | Health services and disability support services funded or provided by the Crown item or payment to which [clause 16(1) or (2)](#LMS97056) applies | Not cash assets for A or, as the case requires, B (referred to in [clause 16(1) or (2)](#LMS97056)) |  |
 | 8 | Lake Alice compensation or *ex gratia* payments to which [clause 19(a)](#LMS97067) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 9 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which [clause 23(a)](#LMS97081) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -6157,6 +6157,8 @@ The following are exemptions for the purposes of [sections 68(2)(c)](../../../ac
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 1 item 1A: inserted, on 1 April 2019, by [regulation 7(1)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 8 clause 1 item 6: amended, on 21 June 2019, by [regulation 4(1)(a)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+- Schedule 8 clause 1 item 6: amended, on 21 June 2019, by [regulation 4(1)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 1 item 17: inserted, on 30 November 2018, by [regulation 4(1)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 1 item 18: inserted, on 2 April 2019, by [regulation 4(1)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 - Schedule 8 clause 1 item 19: inserted, on 16 April 2019, by [regulation 4(1)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
@@ -6185,7 +6187,7 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 7 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) to which [clause 35](#LMS97149) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 8 | Viet Nam Veterans and Their Families Trust payments to which [clause 33(a)](#LMS97142) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 9 | Income from Viet Nam veterans and Their Families Trust payments to which [clause 33(a) and (b)](#LMS97142) applies | Not cash assets for the person to whom the payment was made |  |
-| 10 | *Ex gratia* and compensation payments made by the Crown and to which [clause 14(a)](#LMS97049) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 10 | *Ex gratia* and compensation payments made by the Crown or a specified other entity and to which [clause 14(a)](#LMS97049) applies | Not cash assets for the person to whom the payment was made |  |
 | 11 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 12](#LMS97038) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 12 | Canterbury earthquake payment to which [clause 8(1)](#LMS97030) applies | Not cash assets for the person to whom the payment was made | Only until specified time (as defined in [clause 9](#LMS97032)) |
 | 13 | Canterbury earthquake payment to which [clause 8(3)](#LMS97030) applies | Not cash assets for the person to whom the payment was made | Only until specified time (as defined in [clause 9](#LMS97032)) |
@@ -6200,6 +6202,8 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 2 item 1A: inserted, on 1 April 2019, by [regulation 7(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 8 clause 2 item 10: amended, on 21 June 2019, by [regulation 4(2)(a)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+- Schedule 8 clause 2 item 10: amended, on 21 June 2019, by [regulation 4(2)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 2 item 18: inserted, on 30 November 2018, by [regulation 4(2)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 2 item 19: inserted, on 2 April 2019, by [regulation 4(2)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 - Schedule 8 clause 2 item 20: inserted, on 16 April 2019, by [regulation 4(2)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
@@ -6253,7 +6257,7 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 | 2 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 3 | Canterbury earthquake payment or amount to which [clause 8(1), (2), (3), (4), or (6)](#LMS97030) applies | Not income for the person to whom the payment was made or by whom the amount was acquired |  |
 | 4 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 12](#LMS97038) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
-| 5 | *Ex gratia* and compensation payments made by the Crown and income to which [clause 14(a) and (b)](#LMS97049) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 5 | *Ex gratia* and compensation payments made by the Crown or a specified other entity and income to which [clause 14(a) and (b)](#LMS97049) applies | Not income for the person to whom the payment was made |  |
 | 6 | Health services and disability support services funded or provided by the Crown item or payment to which [clause 16(1) or (2)](#LMS97056) applies | Not income for A or, as the case requires, B (referred to in [clause 16(1) or (2)](#LMS97056)) |  |
 | 7 | Home-based care payments to which [clause 18](#LMS97065) applies | Not income for the educator to whom the payment was made |  |
 | 8 | Lake Alice compensation or *ex gratia* payments and income to which [clause 19(a) and (b)](#LMS97067) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -6278,6 +6282,8 @@ The following are exemptions for the purposes of the Act (*see* clause 9 of [Sch
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 4 item 1A: inserted, on 1 April 2019, by [regulation 7(4)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 8 clause 4 item 5: amended, on 21 June 2019, by [regulation 4(3)(a)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+- Schedule 8 clause 4 item 5: amended, on 21 June 2019, by [regulation 4(3)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 4 item 23: inserted, on 30 November 2018, by [regulation 4(4)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 4 item 24: inserted, on 2 April 2019, by [regulation 4(4)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 - Schedule 8 clause 4 item 25: inserted, on 16 April 2019, by [regulation 4(4)](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185151) of the Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019 (LI 2019/76).
@@ -6466,7 +6472,13 @@ This clause applies to—
 
 <a id="LMS97050"></a>
 
-## Part 10 *Ex gratia* and compensation payments made by the Crown
+## Part 10 *Ex gratia* and compensation payments made by the Crown or specified other entity
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 10 heading: amended, on 21 June 2019, by [regulation 4(4)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+
+</details>
 
 <a id="LMS97048"></a>
 
@@ -6478,12 +6490,18 @@ In this Part, unless the context otherwise requires,—
 
 - (a) means a payment made—
   - (i) in satisfaction of a judgment or an order of any court or an award of any tribunal, other than an award of costs; or
-  - (ii) in settlement of a claim against the Crown (whether or not that claim has been formally filed in a court or tribunal); and
+  - (ii) in settlement of a claim against the Crown or a specified other entity (whether or not that claim has been formally filed in a court or tribunal); and
 - (b) does not include a payment made under—
   - (i) an employment relationship; or
   - (ii) a contract to provide goods or services
 
 **economic loss** means loss that is of a pecuniary nature, for example, lost wages
+
+**faith-based institution** means an organisation whose purpose or activity is connected to any religious or spiritual belief system,—
+
+- (a) however the organisation is described; and
+- (b) whether or not the organisation is formally incorporated; and
+- (c) whether or not the organisation is connected with any 1 or more particular faiths, religions, or denominations
 
 **harm**—
 
@@ -6500,16 +6518,39 @@ In this Part, unless the context otherwise requires,—
 
 **property** has the meaning given to it by [section 4](../../../act/public/2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007.
 
+**specified other entity** means any person who, or unincorporated body of persons that, is not the Crown (as defined in [clause 5](#LMS97015)), but is all or any of the following:
+
+- (a) any entity (that is, any society, institution, or trustees of a trust) registered as a charitable entity under the [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md#DLM344367):
+- (b) any trustees or society incorporated as a board under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
+- (c) a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
+- (d) a person who, when the harm or claimed harm referred to in [clause 14(a)(ii)](#LMS97049) occurred or is alleged to have occurred, was engaged, funded, licensed, or registered by the Crown (as so defined) to provide services that are related to that harm or claimed harm:
+- (e) a faith-based institution
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 13 **compensation** paragraph (a)(ii): amended, on 21 June 2019, by [regulation 4(5)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+- Schedule 8 clause 13 **faith-based institution**: inserted, on 21 June 2019, by [regulation 4(6)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+- Schedule 8 clause 13 **specified other entity**: inserted, on 21 June 2019, by [regulation 4(6)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+
+</details>
+
 <a id="LMS97049"></a>
 
 #### 14 Payments and income
 
 This clause applies to—
 
-- (a) any compensation or *ex gratia* payment made—
-  - (i) by the Crown to a person; and
-  - (ii) in recognition of harm or in respect of a claim of harm; and
+- (a) any compensation or *ex gratia* payment—
+  - (i) made by the Crown or a specified other entity to a person; and
+  - (ii) made in recognition of harm, or in respect of a claim of harm, that occurred or is alleged to have occurred in New Zealand; and
+  - (iii) made before 21 June 2019 and on and after that date retained (in whole or in part) by the person, or made on or after 21 June 2019; and
 - (b) any income derived by the person from a payment referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 14(a): replaced, on 21 June 2019, by [regulation 4(7)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
+
+</details>
 
 <a id="LMS97057"></a>
 
@@ -7162,6 +7203,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209282) (LI 2019/128)
 
 [Social Security (Residential Requirement—Christchurch Response Visa) Amendment Regulations 2019](../2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md#LMS204474) (LI 2019/115)
 
