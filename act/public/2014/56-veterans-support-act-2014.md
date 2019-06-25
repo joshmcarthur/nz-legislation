@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2019
+**Version as at:** 25 June 2019
 
 **Assent:** 7 August 2014
 
@@ -348,6 +348,23 @@ In this Act, unless the context otherwise requires,—
 - (a) in the case of shortening the period, the Minister is satisfied that the deployment has ceased or will cease to pose a significant risk of harm to members of the deployed force before the expiry of the period; and
 - (b) in the case of extending the period, the Minister is satisfied that the deployment will continue to pose a significant risk of harm to members of the deployed force after the expiry of the period.
 
+(5A) The power under subsection (3) includes the power to make a declaration in respect of a deployment that has ceased, whether the deployment began before or after the commencement of this Act.
+
+(5B) In relation to any declaration referred to in subsection (5A),—
+
+- (a) the reports referred to in subsections (1) and (2) may be provided at any time; and
+- (b) subsection (3) applies with any necessary modifications; and
+- (c) subsections (4) and (5) do not apply.
+
+(5C) The Minister may, by notice in the *Gazette*, extend the period specified under subsection (3)(c) in a declaration referred to in subsection (5A) if the Minister is satisfied that the deployment continued to pose a significant risk of harm to members of the deployed force after the expiry of the period.
+
+(5D) Subsection (5E) applies in respect of a declaration (a **replacement declaration**) that—
+
+- (a) is in respect of a deployment that has ceased; and
+- (b) the Minister is satisfied replaces another declaration under this section or a decision under [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) or [80A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 (the **earlier declaration or decision**).
+
+(5E) Before making a replacement declaration, the Minister must be satisfied that support to which any particular person would, at any time (whenever arising), have been entitled under the Act as a result of the earlier declaration or decision will not be reduced as a result of the making of the replacement declaration.
+
 (6) For the purposes of this section,—
 
 **environmental threat** means a threat posed by 1 or more of the following:
@@ -366,6 +383,16 @@ In this Act, unless the context otherwise requires,—
 - (d) the risk associated with chemical, biological, radiological, and nuclear exposure:
 - (e) acts of terrorism, whether or not directed at members of the Defence Force:
 - (f) any other matter that the Minister considers poses an operational threat.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(5A): inserted, on 25 June 2019, by [section 4](../2019/31-veterans-support-amendment-act-2019.md#LMS203385) of the Veterans' Support Amendment Act 2019 (2019 No 31).
+- Section 9(5B): inserted, on 25 June 2019, by [section 4](../2019/31-veterans-support-amendment-act-2019.md#LMS203385) of the Veterans' Support Amendment Act 2019 (2019 No 31).
+- Section 9(5C): inserted, on 25 June 2019, by [section 4](../2019/31-veterans-support-amendment-act-2019.md#LMS203385) of the Veterans' Support Amendment Act 2019 (2019 No 31).
+- Section 9(5D): inserted, on 25 June 2019, by [section 4](../2019/31-veterans-support-amendment-act-2019.md#LMS203385) of the Veterans' Support Amendment Act 2019 (2019 No 31).
+- Section 9(5E): inserted, on 25 June 2019, by [section 4](../2019/31-veterans-support-amendment-act-2019.md#LMS203385) of the Veterans' Support Amendment Act 2019 (2019 No 31).
+
+</details>
 
 <a id="DLM5600003"></a>
 
@@ -7275,6 +7302,34 @@ In [regulation 10A(3)(b)(ii)](../../../secondary-legislation/pco-drafted/1998/46
 
 In [regulation 2](../../../secondary-legislation/pco-drafted/1967/42-war-pensions-arrangement-with-australia-regulations-1967.md#DLM25718), replace “section 56A of the War Pensions Act 1954 (as inserted by section 3 of the War Pensions Amendment Act 1966)” with “section [280](#DLM5538106) of the Veterans' Support Act 2014”.
 
+**Veterans' Support Amendment Act 2019**
+
+2019-06-24
+
+see section 2
+
+<a id="LMS218010"></a>
+
+#### 1 Title
+
+This Act is the [Veterans’ Support Amendment Act 2019](../2019/31-veterans-support-amendment-act-2019.md#LMS203374).
+
+<a id="LMS218033"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS218012"></a>
+
+#### 5 Validation of declarations made in respect of certain deployments
+
+No declaration made under section 9(3) of the principal Act before the commencement of this section is invalid only because 1 or more of the following applies to it:
+
+- (a) it is in respect of a deployment that began before the commencement of the principal Act:
+- (b) it is in respect of a deployment that had, when the declaration was made, ceased:
+- (c) a report referred to in section 9(1) or (2) was provided to the Minister in relation to the declaration after the deployment had ceased.
+
 **Reprints notes**
 
 ### 1 General
@@ -7290,6 +7345,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans' Support Amendment Act 2019](../2019/31-veterans-support-amendment-act-2019.md#LMS203374) (2019 No 31)
 
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): Part 2 [subpart 2](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206334)
 
