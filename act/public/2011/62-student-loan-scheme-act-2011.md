@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 26 June 2019
 
 **Assent:** 29 August 2011
 
@@ -717,12 +717,14 @@ SR 2010/341 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 22 Meaning of New Zealand-based
 
-(1) The following persons are treated as being New Zealand-based:
+(1) A borrower is **New Zealand-based** if—
 
-- (a) a borrower who is physically in New Zealand, or treated as being physically in New Zealand under [section 25(1)](#DLM3180088), for a period of 183 consecutive days:
-- (b) a borrower who—
-  - (i) is physically absent from New Zealand for a period, or aggregated periods, of no more than 31 days during a period of 183 consecutive days; but
-  - (ii) is physically in New Zealand, or treated as being physically in New Zealand under [section 25(1)](#DLM3180088), for the balance of that 183-day period, including the first day of that period.
+- (a) the borrower is physically in New Zealand for a period of 183 consecutive days; or
+- (b) the borrower is treated as being physically in New Zealand for a period of 183 consecutive days because—
+  - (i) the borrower is physically absent from New Zealand for a period, or aggregated periods, of no more than 31 days during a period of 183 consecutive days; and
+  - (ii) the borrower is physically in New Zealand for the first day of that 183-day period.
+
+(1A) A day on which a borrower is treated as being physically in New Zealand under [section 24](#DLM3180086) or [25](#DLM3180088) counts in the same way as a day on which the borrower is actually physically in New Zealand.
 
 (2) A period of 183 consecutive days may include any days before the day on which a person becomes a borrower.
 
@@ -737,17 +739,28 @@ SR 2010/341 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 1992 No 141 [s 38AB(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 22(1): replaced (with effect on 1 April 2012), on 26 June 2019, by [section 116](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137043) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 22(1A): inserted (with effect on 1 April 2012), on 26 June 2019, by [section 116](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137043) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 <a id="DLM3180085"></a>
 
 #### 23 Meaning of overseas-based
 
-(1) The following persons are treated as being overseas-based:
+(1) The following persons are **overseas-based**:
 
-- (a) a borrower who is not treated as being New Zealand-based under [section 22](#DLM3180084):
+- (a) a borrower who is not New Zealand-based under [section 22](#DLM3180084):
 - (b) a New Zealand-based borrower who is physically absent from New Zealand for a period of 184 consecutive days:
-- (c) a New Zealand-based borrower who—
-  - (i) is physically in New Zealand, or treated as being physically in New Zealand under [section 25(1)](#DLM3180088), for a period, or aggregated periods, of 31 days or less during a period of 184 consecutive days; and
-  - (ii) is physically absent from New Zealand for the balance of that 184-day period, including the first day of that period.
+- (c) a New Zealand-based borrower who is treated as physically absent from New Zealand for a period of 184 consecutive days because—
+  - (i) the borrower is physically in New Zealand for a period, or aggregated periods, of 31 days or less during a period of 184 consecutive days; and
+  - (ii) the borrower is physically absent from New Zealand for the first day of that 184-day period.
+
+(1A) A borrower must not be treated as being physically absent from New Zealand for any day on which that borrower is treated as being physically in New Zealand under [section 22(1)(b)](#DLM3180084).
+
+(1B) A day on which a borrower is treated as being physically in New Zealand under [section 24](#DLM3180086) or [25](#DLM3180088) counts in the same way as a day on which the borrower is actually physically in New Zealand.
 
 (2) A period of 184 consecutive days may include any days before the day on which a person becomes a borrower.
 
@@ -761,6 +774,14 @@ SR 2010/341 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (4) A borrower ceases to be overseas-based if that borrower becomes New Zealand-based.
 
 1992 No 141 [s 38AC(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): replaced (with effect on 1 April 2012), on 26 June 2019, by [section 117](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137045) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 23(1A): inserted (with effect on 1 April 2012), on 26 June 2019, by [section 117](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137045) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 23(1B): inserted (with effect on 1 April 2012), on 26 June 2019, by [section 117](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137045) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM3180086"></a>
 
@@ -6627,7 +6648,7 @@ Item relating to the Student Loan Scheme Act 1992 in the [Schedule](../1994/166-
 
 #### District Courts Rules 2009 (SR 2009/257)
 
-Note 2(b) of [form 67 in Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md): omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
+Note 2(b) of [form 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) in Schedule 1: omit “Student Loan Scheme Act 1992” and substitute “Student Loan Scheme Act 2011”.
 
 <a id="DLM3180533"></a>
 
@@ -6674,6 +6695,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 115–125](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137041)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019: (2019 No 5): [sections 328–333](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55677)
 
