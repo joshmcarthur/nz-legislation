@@ -9,11 +9,19 @@ assent: "2019-03-18"
 
 # Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/5/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/5/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 June 2019
 
 **Assent:** 18 March 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -87,7 +95,7 @@ This Act is the Taxation (Annual Rates for 2018–19, Modernising Tax Administra
 
 (30) [Sections 104](#LMS145073), [133](#LMS145092), [158](#LMS145107), [159](#LMS145115), [162](#LMS145129), [183](#LMS145133), [278(14), (20), (27), (28), and (37)](#LMS55630), and [287](#LMS145198) come into force on 1 January 2019.
 
-(31) [Sections 5(21), (24), (25), (26), (27), (36), (38), (43), (50), (51), (54), (61), (62), (64), (65), and (66)](#LMS55246), [6](#LMS55247), [8](#LMS55266), [15](#LMS55320), [16](#LMS55339), [17](#LMS55340), [18](#LMS55341), [19](#LMS55342), [20](#LMS55343), [22](#LMS55345), [23](#LMS55347), [24](#LMS55348), [25](#LMS55350), [31](#LMS55354), [32](#LMS55355), [36](#LMS55359), [37](#LMS55360), [38](#LMS55361), [39(1), (2), (3), and (4)](#LMS55362), [40](#LMS55363), [41](#LMS55364), [43](#LMS55365), [45](#LMS55367), [47](#LMS55368), [51](#LMS55371), [52](#LMS55372), [54(4)](#LMS55376), [70](#LMS55404), [71](#LMS55405), [72](#LMS55406), [73](#LMS145065), [74](#LMS55407), [75](#LMS55408), [77](#LMS55412), [81](#LMS145068), [82](#LMS55416), [89](#LMS55431), [92](#LMS55434), [93](#LMS55435), [94](#LMS55436), [98](#LMS55439), [99](#LMS55440), [102](#LMS145070), [103](#LMS55450), [104](#LMS145073), [105](#LMS145075), [107](#LMS145077), [108](#LMS55453), [109](#LMS55454), [111(b)](#LMS55455), [132](#LMS55476), [140](#LMS145095), [143](#LMS55485), [144](#LMS55486), [146](#LMS145096), [205](#LMS55524), [226(1) to (6) and (8) to (11)](#LMS55560), [232](#LMS55563), [240](#LMS145164), [245](#LMS55573), [246](#LMS55574), [247](#LMS55575), [248](#LMS55576), [249](#LMS55577), [250](#LMS55578), [251(2)](#LMS55579), [194](#LMS145142), [252](#LMS55581), [253](#LMS55582), [254](#LMS55583), [255](#LMS55588), [257](#LMS55590), [258](#LMS55591), [266](#LMS55596), [271](#LMS55601), [272](#LMS145169), [273](#LMS145170), [274](#LMS145171), [278(7), (11), (15), (21), (24), (26), (39), and (40)](#LMS55630), [308](#LMS55654), [314](#LMS55658), [317](#LMS55659), [319](#LMS145212), [321](#LMS55668), [323](#LMS55671), [324](#LMS55672), [325](#LMS55673), [328](#LMS55677), [329](#LMS55678), [330](#LMS55679), [331](#LMS55680), [332](#LMS55681), [333](#LMS55682), [350](#LMS55689), [351](#LMS55690), [354](#LMS55692), and [365](#LMS55703) come into force on 1 April 2019.
+(31) [Sections 5(21), (24), (25), (26), (27), (36), (38), (43), (50), (51), (54), (61), (62), (64), (65), and (66)](#LMS55246), [6](#LMS55247), [8](#LMS55266), [15](#LMS55320), [16](#LMS55339), [17](#LMS55340), [18](#LMS55341), [19](#LMS55342), [20](#LMS55343), [22](#LMS55345), [23](#LMS55347), [24](#LMS55348), [25](#LMS55350), [31](#LMS55354), [32](#LMS55355), [36](#LMS55359), [37](#LMS55360), [38](#LMS55361), [39(1), (2), (3), and (4)](#LMS55362), [40](#LMS55363), [41](#LMS55364), [43](#LMS55365), [45](#LMS55367), [47](#LMS55368), [51](#LMS55371), [52](#LMS55372), [54(4)](#LMS55376), [70](#LMS55404), [71](#LMS55405), [72](#LMS55406), [73](#LMS145065), [74](#LMS55407), [75](#LMS55408), [77](#LMS55412), [81](#LMS145068), [82](#LMS55416), [89](#LMS55431), [92](#LMS55434), [93](#LMS55435), [94](#LMS55436), [98](#LMS55439), [99](#LMS55440), [102](#LMS145070), [103](#LMS55450), [104](#LMS145073), [105](#LMS145075), [107](#LMS145077), [108](#LMS55453), [109](#LMS55454), [111(b)](#LMS55455), [132](#LMS55476), [140](#LMS145095), [143](#LMS55485), [144](#LMS55486), [146](#LMS145096), [205](#LMS55524), [226(1) to (6) and (8) to (11)](#LMS55560), [232](#LMS55563), [240](#LMS145164), [245](#LMS55573), [246](#LMS55574), [247](#LMS55575), [248](#LMS55576), [249](#LMS55577), [250](#LMS55578), [251(2)](#LMS55579), [252](#LMS55581), [253](#LMS55582), [254](#LMS55583), [255](#LMS55588), [257](#LMS55590), [258](#LMS55591), [266](#LMS55596), [271](#LMS55601), [272](#LMS145169), [273](#LMS145170), [274](#LMS145171), [278(7), (11), (15), (21), (24), (26), (39), and (40)](#LMS55630), [308](#LMS55654), [314](#LMS55658), [317](#LMS55659), [319](#LMS145212), [321](#LMS55668), [323](#LMS55671), [324](#LMS55672), [325](#LMS55673), [328](#LMS55677), [329](#LMS55678), [330](#LMS55679), [331](#LMS55680), [332](#LMS55681), [333](#LMS55682), [350](#LMS55689), [351](#LMS55690), [354](#LMS55692), and [365](#LMS55703) come into force on 1 April 2019.
 
 (32) [Sections 242](#LMS145165), [289](#LMS55633), [309](#LMS145206), [310](#LMS55655), [311](#LMS145207), [312](#LMS55656), [313](#LMS55657), [315](#LMS145208), [316](#LMS145209), [318](#LMS145210), and [320(1)](#LMS55667) come into force on 1 July 2019.
 
@@ -96,6 +104,12 @@ This Act is the Taxation (Annual Rates for 2018–19, Modernising Tax Administra
 (34) [Sections 160](#LMS145117) and [161](#LMS145120) come into force on 1 January 2020.
 
 (35) [Sections 26](#LMS55351), [27](#LMS145057), [34](#LMS55357), [35](#LMS55358), [39(5) and (6)](#LMS55362), [54(5)](#LMS55376), [85(1) and (3)](#LMS55427), [86](#LMS55428), [88](#LMS55430), [110](#LMS145078), [112](#LMS145084), [141](#LMS55484), [231](#LMS55562), [251(3)](#LMS55579), [260(2)](#LMS55593), [275](#LMS55602), and [320(2)](#LMS55667) come into force on 1 April 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(31): amended (with effect on 18 March 2019), on 26 June 2019, by [section 127](33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175817) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="LMS55120"></a>
 
@@ -5136,12 +5150,18 @@ In [section MK 2(1)(c)](../2007/97-income-tax-act-2007.md#DLM1518602), replace �
 - (c) relying on [section OP 22](../2007/97-income-tax-act-2007.md#DLM1519455) as it was before the date on which the amendments made by subsections (1) and (2) came into force; and
 - (d) to the extent to which the amount of the imputation credits referred to in paragraph (b) that are transferred to the imputation credit account of the consolidated imputation group does not exceed the amount of the debit referred to in [section OP 22(1)(b)](../2007/97-income-tax-act-2007.md#DLM1519455) arising in the imputation credit account of the consolidated imputation group immediately before the transfer.
 
-(4) To the extent to which the amendments made by subsections (1) and (2), together with the effect of subsection (3), give rise to a debit balance in an imputation credit account at the end of—
+(4) If the amendments made by subsections (1) and (2), together with the effect of subsection (3), give rise to a debit balance, or an increase in a debit balance, (the **adjustment debit amount**) in an imputation credit account of a company at the end of a tax year (the **adjustment year**) before the 2019–20 tax year,—
 
-- (a) a tax year before the 2020–21 tax year, a company is not liable for further income tax arising under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870), or imputation additional tax arising under [section OB 72](../2007/97-income-tax-act-2007.md#DLM1518894), or imputation penalty tax arising under [section 140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the Tax Administration Act 1994, for the debit balance:
-- (b) the 2020–21 tax year, a company is—
-  - (i) liable for further income tax arising under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870) for the debit balance with a due date for payment that is 60 days after the date on which this Act receives the Royal assent, despite section OB 65(3):
-  - (ii) not liable for imputation additional tax arising under [section OB 72](../2007/97-income-tax-act-2007.md#DLM1518894), or imputation penalty tax arising under [section 140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the Tax Administration Act 1994, for the debit balance.
+- (a) the company is not liable for further income tax arising under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870), or imputation additional tax arising under [section OB 72](../2007/97-income-tax-act-2007.md#DLM1518894), or imputation penalty tax arising under [section 140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the Tax Administration Act 1994, for an adjustment debit amount and an adjustment year before the 2018–19 tax year:
+- (b) a company that has an adjustment debit amount and has a debit balance (the **resulting debit balance**) in the imputation credit account at the end of the 2018–19 tax year is—
+  - (i) liable for further income tax arising under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870) for the resulting debit balance, to the extent that the resulting debit balance arises from adjustment debit amounts, with a due date for payment that is 7 March 2020, despite section OB 65(3):
+  - (ii) not liable for imputation additional tax arising under [section OB 72](../2007/97-income-tax-act-2007.md#DLM1518894), or imputation penalty tax arising under [section 140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the Tax Administration Act 1994, for the resulting debit balance to the extent that the resulting debit balance arises from the adjustment debit amounts.
+
+<details><summary>Amendment history</summary>
+
+- Section 244(4): replaced (with effect on 29 March 2018), on 26 June 2019, by [section 128](33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS176008) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="LMS55573"></a>
 
@@ -6829,7 +6849,7 @@ re: section 2(33)
 
 #### 375 Regulation 2 amended (Interpretation)
 
-In [regulation 2](../../../secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md#DLM289908) of the Tax Administration (Binding Rulings) Regulations 1991, insert, in appropriate alphabetical order:
+In [regulation 2](../../../secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md#DLM289908) of the Tax Administration (Binding Rulings) Regulations 1999, insert, in appropriate alphabetical order:
 
 > **short-process ruling** means a ruling of the Commissioner under section 91EK of the Act
 
@@ -7680,9 +7700,8 @@ The provisions listed in column 2 are amended as shown in columns 3 and 4.
 
 (1) Renumber [sections 15C to 15ZB](../1994/166-tax-administration-act-1994.md#DLM2459370) as set out in columns 1 and 2 with the new number set out in column 3 as follows:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
 | **Old** |  | **New** |  |
+| --- | --- | --- | --- |
 |  |  |  |  |
 | [15C](../1994/166-tax-administration-act-1994.md#DLM2459370) | PAYE intermediaries and listed PAYE intermediaries | 124H | PAYE intermediaries and listed PAYE intermediaries |
 | [15D](../1994/166-tax-administration-act-1994.md#DLM2459371) | Application for approval as PAYE intermediary | 124I | Application for approval as PAYE intermediary |
@@ -8030,20 +8049,20 @@ In schedule 1, replace the heading to [clause 15](../2006/40-kiwisaver-act-2006.
 
 In schedule 1, [clause 15](../2006/40-kiwisaver-act-2006.md#DLM379711), replace “contributions holiday” with “savings suspension”.
 
-**Legislative history**
+**Reprints notes**
 
-2018-06-28 Introduction (Bill 72–1)
+### 1 General
 
-2018-07-03 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-01-16 Reported from Finance and Expenditure Committee (Bill 72–2)
+### 2 Legal status
 
-2019-02-19 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-03-05 Committee of the whole House (Bill 72–3)
+### 3 Editorial and format changes
 
-2019-03-12 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-03-18 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 127](33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175817), [128](33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS176008)
