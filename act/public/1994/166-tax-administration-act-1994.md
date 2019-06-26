@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 26 June 2019
 
 **Assent:** 20 December 1994
 
@@ -441,6 +441,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **instalment date**, in [sections 120KB to 120KE](#DLM355312), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**integrity of the tax system** is defined in [section 6(2)](#DLM350134)
+
 **interest concession provisional taxpayer** is defined in [section 120KBB(4)](#DLM7227374) for the purposes of [Part 7](#DLM354985)
 
 **interest instalment date** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -535,6 +537,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 - (a) means to give notice; and
 - (b) for a mode of communication, has the meaning set out in [section 14C](#DLM350165) or [14D](#DLM6866172), as appropriate
+
+**obvious error** is defined in [section 6G](#LMS222066) for the purposes of Part 2, [subpart 2B](#LMS222031)
 
 **officer**, for the purposes of [sections 89C](#DLM353145), [141F](#DLM356485), [141G](#DLM356604), [142C](#DLM356671), and [147](#DLM356923) and the definition of taxpayer in [section 157(10)](#DLM356984), in relation to a corporate body, includes—
 
@@ -1167,6 +1171,7 @@ under the tax law
 - Section 3(1) **instalment portion**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(30)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **instrument**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8 and 8A of the Tax Administration Act 1994), by [section 3(31)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **instrument**, **instrument of conveyance**, and **instrument of nomination of shares**: repealed, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 3(1) **integrity of the tax system**: inserted, on 26 June 2019, by [section 82(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 3(1) **interest concession provisional taxpayer**: inserted, on 1 April 2017, by [section 101(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **interest instalment date**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **interest instalment date**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1205,6 +1210,7 @@ under the tax law
 - Section 3(1) **notice of proposed adjustment**: amended, on 26 November 1998 (applying on and after 1 April 1999), by [section 25(1)](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433490) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 3(1) **notice of proposed adjustment** paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **notify**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **obvious error**: inserted, on 26 June 2019, by [section 82(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 3(1) **officer**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(37)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **offshore payment**: amended, on 18 March 2019, by [section 5(37)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **offshore person**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
@@ -1552,6 +1558,16 @@ the relevant provision is to be read as if it referred with respect to both obje
 
 ## Part 2 Commissioner and department
 
+<a id="LMS222030"></a>
+
+### Subpart 2A Commissioner and department
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A heading: inserted, on 26 June 2019, by [section 83](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190862) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 <a id="DLM350133"></a>
 
 #### 5 Inland Revenue Department
@@ -1560,44 +1576,80 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 1974 No 133 s 3(1)
 
+<a id="LMS222033"></a>
+
+#### 5B Commissioner of Inland Revenue
+
+The person appointed as chief executive of the department under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is designated the Commissioner of Inland Revenue.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 26 June 2019, by [section 84](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204566) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222031"></a>
+
+### Subpart 2B Care and management of tax system
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2B heading: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Responsibilities and duties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 <a id="DLM350134"></a>
 
-#### 6 Responsibility on Ministers and officials to protect integrity of tax system
+#### 6 Responsibility of Ministers and officials to protect integrity of tax system
 
-(1) Every Minister and every officer of any government agency having responsibilities under this Act or any other Act in relation to the collection of taxes and other functions under the Inland Revenue Acts are at all times to use their best endeavours to protect the integrity of the tax system.
+**Best endeavours to protect integrity of tax system**
 
-(2) Without limiting its meaning, **the integrity of the tax system** includes—
+(1) Every Minister and every officer of any government agency having responsibilities under this Act or any other Act in relation to the collection of tax and for the other functions under the Inland Revenue Acts must at all times use their best endeavours to protect the integrity of the tax system.
 
-- (a) taxpayer perceptions of that integrity; and
-- (b) the rights of taxpayers to have their liability determined fairly, impartially, and according to law; and
-- (c) the rights of taxpayers to have their individual affairs kept confidential and treated with no greater or lesser favour than the tax affairs of other taxpayers; and
-- (d) the responsibilities of taxpayers to comply with the law; and
-- (e) the responsibilities of those administering the law to maintain the confidentiality of the affairs of taxpayers; and
+**Meaning of integrity of tax system**
+
+(2) Without limiting its meaning, the **integrity of the tax system** includes—
+
+- (a) the public perception of that integrity; and
+- (b) the rights of persons to have their liability determined fairly, impartially, and according to law; and
+- (c) the rights of persons to have their individual affairs kept confidential and treated with no greater or lesser favour than the tax affairs of other persons; and
+- (d) the responsibilities of persons to comply with the law; and
+- (e) the responsibilities of those administering the law to maintain the confidentiality of the affairs of persons; and
 - (f) the responsibilities of those administering the law to do so fairly, impartially, and according to law.
 
 <details><summary>Amendment history</summary>
 
-- Section 6: replaced, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 6: replaced, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
 <a id="DLM350137"></a>
 
-#### 6A Commissioner of Inland Revenue
+#### 6A Commissioner’s duty of care and management
 
-(1) The person appointed as chief executive of the department under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is designated the Commissioner of Inland Revenue.
+**Care and management**
 
-(2) The Commissioner is charged with the care and management of the taxes covered by the Inland Revenue Acts and with such other functions as may be conferred on the Commissioner.
+(1) The Commissioner is charged with the care and management of the taxes covered by the Inland Revenue Acts and with such other functions as may be conferred on the Commissioner.
 
-(3) In collecting the taxes committed to the Commissioner's charge, and notwithstanding anything in the Inland Revenue Acts, it is the duty of the Commissioner to collect over time the highest net revenue that is practicable within the law having regard to—
+**Highest net revenue practicable within the law**
+
+(2) In collecting the taxes committed to the Commissioner’s charge, and despite anything in the Inland Revenue Acts, it is the duty of the Commissioner to collect over time the highest net revenue that is practicable within the law having regard to—
 
 - (a) the resources available to the Commissioner; and
-- (b) the importance of promoting compliance, especially voluntary compliance, by all taxpayers with the Inland Revenue Acts; and
-- (c) the compliance costs incurred by taxpayers.
+- (b) the importance of promoting compliance, especially voluntary compliance, by all persons with the Inland Revenue Acts; and
+- (c) the compliance costs incurred by persons.
 
 <details><summary>Amendment history</summary>
 
-- Section 6A: inserted, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 6A: replaced, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -1605,20 +1657,251 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 #### 6B Directions to Commissioner
 
-(1) The Governor-General may by Order in Council, and with due regard to [sections 6](#DLM350134) and [6A](#DLM350137) of this Act and the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), issue directions to the Commissioner in relation to the administration of the Inland Revenue Acts.
+**Order for directions**
 
-(2) Subsection (1) does not authorise the giving of directions concerning the tax affairs of individual taxpayers or the interpretation of tax law.
+(1) The Governor-General may, by Order in Council and with due regard to this subpart and the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), issue directions to the Commissioner in relation to the administration of the Inland Revenue Acts.
 
-(3) Every order made under subsection (1) shall as soon as practicable after it is made—
+**Limitations**
 
-- (a) be published in the *Gazette*; and
+(2) Subsection (1) does not authorise the giving of directions concerning the tax affairs of individual persons or the interpretation of tax law.
+
+**Order published**
+
+(3) Every order made under subsection (1) must, as soon as practicable after it is made,—
+
+- (a) be published in a publication chosen by the Commissioner; and
 - (b) be laid before the House of Representatives together with any accompanying statement of the reasons for the order and any advice of the Commissioner in relation to it.
+
+**Binding after 7 days**
 
 (4) An order made under subsection (1) becomes binding on the Commissioner on the 7th day after the date on which it is made.
 
 <details><summary>Amendment history</summary>
 
-- Section 6B: inserted, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 6B: replaced, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Remedial powers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222060"></a>
+
+#### 6C Powers to modify provisions of Inland Revenue Acts
+
+**Nature of remedial powers**
+
+(1) [Sections 6D to 6G](#LMS222062) set out remedial powers that provide for modifications to, and exemptions from, provisions of the Inland Revenue Acts to apply in certain circumstances and for a limited time. The powers are in addition to [sections 6 and 6A](#DLM350134).
+
+**Purpose of remedial powers**
+
+(2) The purpose of [sections 6D to 6G](#LMS222062) is to provide flexibility to temporarily remedy or mitigate the effect of a provision of the Inland Revenue Acts by making a modification or granting an exemption when it is reasonably necessary—
+
+- (a) due to an obvious error in the provision:
+- (b) to give effect to the intended purpose or object of the provision, to resolve ambiguity, or to reconcile inconsistencies.
+
+**General application**
+
+(3) A modification or exemption applies generally unless it is expressly stated that it applies only to a particular class of persons or circumstances.
+
+**Optional application**
+
+(4) Despite subsection (3), a person to whom a modification or exemption is available may choose whether or not to apply the modification or exemption by the means set out in the modification or exemption under [section 6D or 6E](#LMS222062), as applicable.
+
+**Effect of not applying modification or exemption**
+
+(5) If a person chooses not to apply a modification or exemption, the law applies as if the modification or exemption did not exist in relation to the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 6C: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222062"></a>
+
+#### 6D Modifications made by Order in Council
+
+**Orders in Council**
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue, modify the application of the Inland Revenue Acts by providing that a provision of the Inland Revenue Acts does not apply or applies with conditions.
+
+**Content of modifications**
+
+(2) A modification made under subsection (1)—
+
+- (a) must specify a period for which the modification applies; and
+- (b) must, despite [section 6C(3)](#LMS222060), allow a person to whom the modification is available to choose whether or not to apply the modification by means set out in the modification; and
+- (c) may—
+  - (i) be subject to terms and conditions:
+  - (ii) state whether the modification applies generally or is limited to a particular class of persons or circumstances:
+  - (iii) provide for transitional, savings, and related matters; and
+- (d) may be made by—
+  - (i) stating an alternative means of complying with the provision:
+  - (ii) substituting a discretionary power to be exercised by the Commissioner.
+
+**Application periods for modifications**
+
+(3) For the purposes of subsection (2)(a), a period for which a modification applies—
+
+- (a) must end no later than the end of the second income year after the income year corresponding to the tax year in which the modification comes into force; and
+- (b) may include a period before the date on which the modification comes into force, but any period of retrospective application must not extend back more than 5 income years before the income year corresponding to the tax year in which the modification comes into force; and
+- (c) subject to paragraph (b), may include a period before the date on which this section comes into force.
+
+**Opt-out or opt-in modifications permitted**
+
+(4) For the purposes of subsection (2)(b), a modification may provide that it applies to a person to whom it is available—
+
+- (a) unless the person chooses not to apply it; or
+- (b) only if the person chooses to apply it.
+
+**Minister’s recommendations**
+
+(5) Before making a recommendation referred to in subsection (1), the Minister of Revenue must be satisfied that—
+
+- (a) the modification is reasonably necessary to do 1 or more of the following:
+  - (i) to remedy or mitigate the effect of an obvious error in a provision of the Inland Revenue Acts:
+  - (ii) to give effect to the intended purpose or object of a provision of the Inland Revenue Acts, or to resolve ambiguity:
+  - (iii) to reconcile an inconsistency between certain provisions of the Inland Revenue Acts, or between the relevant provision and an administrative practice of the Commissioner; and
+- (b) the modification does not materially affect the intended scope or effect of the provisions to which it applies; and
+- (c) the modification is not inconsistent with the intended purpose or object of the relevant provision; and
+- (d) the modification is the most appropriate way of addressing or resolving the issue at the time; and
+- (e) the extent of the modification is not broader than is reasonably necessary to address or resolve the issue that gave rise to it; and
+- (f) for a modification that applies to a person unless they choose not to apply it, the person has a reasonable opportunity to choose not to apply it; and
+- (g) a consultative process has been undertaken as described in [section 6F](#LMS222064), unless the Minister has dispensed with the consultative process under section 6F(3); and
+- (h) making the modification will not, in substance, have the effect of extending the period for which a modification previously made under this section, or an exemption previously granted under [section 6E](#LMS222063), applies.
+
+**Publication of modifications**
+
+(6) The Minister’s reasons for recommending a modification, and an explanation of the way in which the modification complies with this section, must be published together with the modification.
+
+<details><summary>Amendment history</summary>
+
+- Section 6D: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222063"></a>
+
+#### 6E Exemptions granted by Commissioner
+
+**Exemptions**
+
+(1) Subject to subsection (2), the Commissioner may grant an exemption from a provision of the Inland Revenue Acts if the Commissioner is satisfied that the exemption is reasonably necessary to do 1 or more of the following:
+
+- (a) to remedy or mitigate the effect of an obvious error in a provision of the Inland Revenue Acts:
+- (b) to give effect to the intended purpose or object of a provision of the Inland Revenue Acts, or to resolve ambiguity:
+- (c) to reconcile an inconsistency between certain provisions of the Inland Revenue Acts, or between the relevant provision and an administrative practice of the Commissioner.
+
+**Limitations**
+
+(2) The Commissioner may grant the exemption only if the Commissioner is satisfied that—
+
+- (a) the exemption—
+  - (i) does not materially affect the intended scope or effect of the provisions to which it applies; and
+  - (ii) is not inconsistent with the intended purpose or object of the relevant provision; and
+  - (iii) has no, or has only negligible, fiscal implications for the Crown; and
+  - (iv) is the most appropriate way of addressing or resolving the issue at the time; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address or resolve the issue that gave rise to it; and
+- (c) for an exemption that applies to a person unless they choose not to apply it, the person has a reasonable opportunity to choose not to apply it; and
+- (d) a consultative process has been undertaken as described in section 6F, unless the Commissioner has dispensed with the consultative process under [section 6F(3)](#LMS222064); and
+- (e) granting the exemption will not, in substance, have the effect of extending the period for which a modification previously made under [section 6D](#LMS222062), or an exemption previously granted under this section, applies.
+
+**Content of exemptions**
+
+(3) An exemption made under subsection (1)—
+
+- (a) must specify a period for which the exemption applies; and
+- (b) must, despite [section 6C(3)](#LMS222060), allow a person to whom the exemption is available to choose whether or not to apply the exemption by means set out in the exemption; and
+- (c) may—
+  - (i) include terms and conditions as the Commissioner thinks fit:
+  - (ii) state whether the exemption applies generally or is limited to a particular class of persons or circumstances:
+  - (iii) provide for transitional, savings, and related matters.
+
+**Application periods for exemptions**
+
+(4) For the purposes of subsection (3)(a), a period for which an exemption applies—
+
+- (a) must end no later than the end of the second income year after the income year corresponding to the tax year in which the exemption comes into force; and
+- (b) may include a period before the date on which the exemption comes into force, but any period of retrospective application must not extend back further than the start of the income year corresponding to the tax year in which the exemption comes into force; and
+- (c) subject to paragraph (b), may include a period before the date on which this section comes into force.
+
+**Opt-out or opt-in exemptions permitted**
+
+(5) For the purposes of subsection (3)(b), an exemption may provide that it applies to a person to whom it is available—
+
+- (a) unless the person chooses not to apply it; or
+- (b) only if the person chooses to apply it.
+
+**Publication of exemptions**
+
+(6) The Commissioner’s reasons for granting an exemption, and an explanation of the way in which the exemption complies with this section, must be published together with the exemption.
+
+**Status of exemptions**
+
+(7) An exemption is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6E: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222064"></a>
+
+#### 6F Consultation on proposed modifications and exemptions
+
+**Consultative process**
+
+(1) Before the Minister of Revenue recommends that a modification be made under [section 6D](#LMS222062), or the Commissioner grants an exemption under [section 6E](#LMS222063), a consultative process must be undertaken that includes the distribution, to persons or representatives of persons that it is considered reasonable to consult for the particular purpose, of—
+
+- (a) the proposed modification or exemption, as applicable; and
+- (b) an explanation of the way in which, as applicable,—
+  - (i) the modification would comply with the requirements of [section 6D(5)](#LMS222062):
+  - (ii) the exemption would comply with the requirements of [section 6E(2)](#LMS222063).
+
+**Period of consultation**
+
+(2) The consultative process must provide a period of consultation of at least 6 weeks.
+
+**Cases of urgency**
+
+(3) Despite subsections (1) and (2), the Minister or Commissioner, as applicable, may, if satisfied that a case of urgency exists, either reduce the period of consultation or dispense with the consultative process in relation to a modification or an exemption.
+
+<details><summary>Amendment history</summary>
+
+- Section 6F: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222066"></a>
+
+#### 6G Meaning of obvious error
+
+For the purposes of this subpart, **obvious error** means an error of a type that arises only if—
+
+- (a) the intended purpose or object of the relevant provision is clear; and
+- (b) the intended purpose or object cannot be carried into effect by the relevant provision; and
+- (c) the substance of the provision that Parliament would have made, had the error become known or had the circumstances been allowed for, is clear.
+
+<details><summary>Amendment history</summary>
+
+- Section 6G: inserted, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222032"></a>
+
+### Subpart 2C Functions and powers of Commissioner
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2C heading: inserted, on 26 June 2019, by [section 86](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204581) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -1797,6 +2080,16 @@ There shall continue to be a department of State, to be known as the Inland Reve
 <details><summary>Amendment history</summary>
 
 - Section 13C (former section 15): renumbered, on 18 March 2019, by [section 7](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55265) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
+
+<a id="LMS222034"></a>
+
+### Subpart 2D Modes of communication
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2D heading: inserted, on 26 June 2019, by [section 87](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204582) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -2231,7 +2524,7 @@ The purposes of this subpart are—
 - (a) means revenue information that relates to the affairs of a person or entity—
   - (i) that identifies, or is reasonably capable of being used to identify, the person or entity, whether directly or indirectly; or
   - (ii) that might reasonably be regarded as private, commercially sensitive, or otherwise confidential; or
-  - (iii) the release of which could result in loss, harm, or prejudice to a person to whom or to which it relates:
+  - (iii) the release of which could result in loss, harm, or prejudice to a person to whom, or an entity to which, it relates:
 - (b) does not include aggregate or statistical data that may contain information about the person or entity to the extent to which the information does not meet the requirements of paragraph (a).
 
 **Meaning of revenue officer**
@@ -2254,6 +2547,7 @@ The purposes of this subpart are—
 <details><summary>Amendment history</summary>
 
 - Section 16C: replaced, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 16C(3)(a)(iii): amended (with effect on 18 March 2019), on 26 June 2019, by [section 88](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175540) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -2433,7 +2727,7 @@ The purposes of this subpart are—
 
 **Relationship with Search and Surveillance Act 2012**
 
-(5) For the purposes of this section, and in [section 17(3)](#DLM350197), the provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136801), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of that Act, other than [sections 102](../2012/24-search-and-surveillance-act-2012.md#DLM2136794), [103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136807), [118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355803) apply.
+(5) For the purposes of this section, and of [sections 17](#DLM350197) and [17C(1)(d), (3), (5), and (6)](#LMS181067), the provisions of [subparts 1](../2012/24-search-and-surveillance-act-2012.md#DLM2136771), [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), [4](../2012/24-search-and-surveillance-act-2012.md#DLM2136801), [7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877), [9](../2012/24-search-and-surveillance-act-2012.md#DLM2136888), and [10](../2012/24-search-and-surveillance-act-2012.md#DLM2136896) of Part 4 of that Act, other than [sections 102](../2012/24-search-and-surveillance-act-2012.md#DLM2136794), [103(3)(b)(ii)](../2012/24-search-and-surveillance-act-2012.md#DLM2136795), 103(4)(g), 103(7), [115(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2136807), [118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813), [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815), and [130(4)](../2012/24-search-and-surveillance-act-2012.md#DLM4355803) apply.
 
 **Definition for this section**
 
@@ -2442,6 +2736,7 @@ The purposes of this subpart are—
 <details><summary>Amendment history</summary>
 
 - Section 17D: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17D(5): amended (with effect on 18 March 2019), on 26 June 2019, by [section 90](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184160) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -2460,11 +2755,12 @@ The purposes of this subpart are—
 
 **Large multinational groups**
 
-(2) For the purposes of [sections 17B(1)](#LMS181063), [139AB](#LMS57676), [143(2)](#DLM356684), and [143A(2)](#DLM356691), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
+(2) For the purposes of [sections 17B(1)](#LMS181063) and [139AB](#LMS57676), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
 
 <details><summary>Amendment history</summary>
 
 - Section 17E: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17E(2): amended (with effect on 18 March 2019), on 26 June 2019, by [section 91](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175675) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -3551,7 +3847,7 @@ An information holder who is required to disclose information in relation to a p
 
 <details><summary>Amendment history</summary>
 
-- Subpart 3AC heading: inserted, on 1 April 2019 (replaced 18 March 2019 (with effect from 1 April 2019), by [section 12](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55317) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5)), by [section 270](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175659) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Subpart 3AC heading: inserted, on 1 April 2019 (replaced 18 March 2019 (with effect from 1 April 2019), by [section 12](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55317) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5)), by [section 270](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55600) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -3661,7 +3957,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 (2BA) A taxpayer required by subsection (2) to keep and retain a record must keep and retain the record—
 
-- (a) in English, or in a language in which the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record; and
+- (a) in English or te reo Maori, or in a language in which the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record; and
 - (b) at a place in New Zealand, or at a place outside New Zealand where—
   - (i) the Commissioner authorises the taxpayer under subsection (8) to keep the record or the type of record:
   - (ii) the record is kept by a person authorised by the Commissioner under subsection (8) to keep records for taxpayers that include the taxpayer.
@@ -3705,7 +4001,7 @@ and shall retain all such records for a period of at least 7 years after the end
 (8) The Commissioner may, upon application by the taxpayer or person, authorise for the purposes of subsection (2BA),—
 
 - (a) a taxpayer to keep and retain a record or type of record—
-  - (i) in a language other than English:
+  - (i) in a language other than English or te reo Maori:
   - (ii) at a place outside New Zealand:
 - (b) a person to hold, for taxpayers, records—
   - (i) at places outside New Zealand; and
@@ -3789,6 +4085,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(n): inserted, on 14 May 2016, by [section 77(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA): inserted, on 2 November 2012, by [section 171(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(2BA)(a): amended, on 26 June 2019, by [section 92(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137014) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by [section 211(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(3): replaced, on 1 April 2019, by [section 15(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55320) (and see [section 15(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55320) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -3810,6 +4107,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(7)(e): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(8): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(8): amended, on 2 June 2016, by [section 87](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516133) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 22(8)(a)(i): amended, on 26 June 2019, by [section 92(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137014) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22(9): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -3869,9 +4167,9 @@ and shall retain all such records for a period of at least 7 years after the end
 
 #### 22A Records required under subpart EW of Income Tax Act 2007
 
-(1) A taxpayer who applies [section EW 18](../2007/97-income-tax-act-2007.md#DLM1515272) of the Income Tax Act 2007 and who does not use a market approved by the Commissioner under [section 90AC(1)(c)](#DLM353362) must keep, in English, records sufficient to enable the Commissioner to verify that the market value adopted is reliable.
+(1) A taxpayer who applies [section EW 18](../2007/97-income-tax-act-2007.md#DLM1515272) of the Income Tax Act 2007 and who does not use a market approved by the Commissioner under [section 90AC(1)(c)](#DLM353362) must keep, in English or te reo Maori, records sufficient to enable the Commissioner to verify that the market value adopted is reliable.
 
-(2) A taxpayer who applies [section EW 26(2)](../2007/97-income-tax-act-2007.md#DLM1515288) of the Income Tax Act 2007 must keep, in English, records sufficient to enable the Commissioner to verify that their reason for changing spreading methods was a sound commercial one.
+(2) A taxpayer who applies [section EW 26(2)](../2007/97-income-tax-act-2007.md#DLM1515288) of the Income Tax Act 2007 must keep, in English or te reo Maori, records sufficient to enable the Commissioner to verify that their reason for changing spreading methods was a sound commercial one.
 
 (3) A taxpayer required to retain records must—
 
@@ -3892,8 +4190,10 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22A: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 63(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28933) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 22A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22A heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 22A(1): amended, on 26 June 2019, by [section 93(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137015) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 22A(2): amended, on 26 June 2019, by [section 93(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137015) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -3903,7 +4203,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 #### 22B Further records required
 
-(1) A trustee to whom either [section EW 44](../2007/97-income-tax-act-2007.md#DLM1515339) or [EZ 39](../2007/97-income-tax-act-2007.md#DLM1516123) of the Income Tax Act 2007 applies must keep, in English, records of—
+(1) A trustee to whom either [section EW 44](../2007/97-income-tax-act-2007.md#DLM1515339) or [EZ 39](../2007/97-income-tax-act-2007.md#DLM1516123) of the Income Tax Act 2007 applies must keep, in English or te reo Maori, records of—
 
 - (a) the amounts of debt forgiven by creditors; and
 - (b) amounts distributed to the trust's beneficiaries.
@@ -3917,6 +4217,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 - Section 22B: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 63(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28933) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 22B heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 22B(1): amended, on 26 June 2019, by [section 94](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137016) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 22B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -4365,8 +4666,8 @@ and shall retain all such records for a period of at least 7 years after the end
 
 (4) For the purposes of the delivery of employment income information, a requirement to deliver the information twice-monthly means that, in determining the date on which the information may be delivered, a payment or benefit is treated as being paid or received on a day in or, at the latest, by the last day of—
 
-- (a) the first payment period in a month when the relevant day falls between the 1st and 15th days of the month; or
-- (b) the second payment period in a month when the relevant day falls between the 16th and last day of the month.
+- (a) the first payment period in a month when the relevant day falls in the period that starts on the 1st day of the month and ends on the 15th day of the month; or
+- (b) the second payment period in a month when the relevant day falls in the period that starts on the 16th day of the month and ends on the last day of the month.
 
 <details><summary>Amendment history</summary>
 
@@ -4376,6 +4677,8 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 23C(2) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23C(3) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23C(4) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 23C(4)(a): amended (with effect on 1 April 2019), on 26 June 2019, by [section 95(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175570) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 23C(4)(b): amended (with effect on 1 April 2019), on 26 June 2019, by [section 95(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175570) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -4472,8 +4775,8 @@ and shall retain all such records for a period of at least 7 years after the end
 
 - (a) the day on which the employer makes a PAYE income payment to an employee; or
 - (b) 1 of the following, as applicable:
-  - (i) for an amount paid or benefit provided between the 1st and 15th days of a month, the 15th of the month; and
-  - (ii) for an amount paid or benefit provided between the 16th and last day of the month, the last day of the month.
+  - (i) for an amount paid or benefit provided in the period that starts on the 1st day of a month and ends on the 15th day of the month, the 15th of the month; and
+  - (ii) for an amount paid or benefit provided in the period that starts on the 16th day of the month and ends on the last day of the month, the last day of the month.
 
 **Delivery for twice-monthly option**
 
@@ -4507,6 +4810,8 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 23F(1) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(2) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(3) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 23F(3)(b)(i): amended (with effect on 1 April 2019), on 26 June 2019, by [section 96(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175571) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 23F(3)(b)(ii): amended (with effect on 1 April 2019), on 26 June 2019, by [section 96(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175571) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 23F(4) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(5) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 23F(6) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -5370,7 +5675,7 @@ unless the person is notified by the recipient of the interest that they require
 
 #### 26 Records to be kept for RWT purposes
 
-(1) Every person required, in accordance with the RWT rules, to pay RWT for resident passive income paid to or derived (as applicable) by any other person shall keep in English proper records sufficient to enable the Commissioner to ascertain readily at any time the following information in relation to each amount of resident passive income:
+(1) Every person required, in accordance with the RWT rules, to pay RWT for resident passive income paid to or derived (as applicable) by any other person shall keep in English or te reo Maori proper records sufficient to enable the Commissioner to ascertain readily at any time the following information in relation to each amount of resident passive income:
 
 - (a) the amount of the resident passive income before withholding RWT:
 - (b) the amount of RWT withheld:
@@ -5379,7 +5684,7 @@ unless the person is notified by the recipient of the interest that they require
 - (e) in the case of a payment of interest, any number used by the person to identify the financial arrangement in relation to which the interest was paid:
 - (f) such other information as the Commissioner may require.
 
-(2) Every person liable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to pay RWT for an amount of resident passive income paid to or derived (as applicable) by any other person had that other person not held an RWT exemption certificate given under [section RE 27](../2007/97-income-tax-act-2007.md#DLM1520294) of that Act shall keep in English proper records in relation to such amount sufficient to enable the Commissioner to ascertain readily at any time the following information in relation to each such amount:
+(2) Every person liable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to pay RWT for an amount of resident passive income paid to or derived (as applicable) by any other person had that other person not held an RWT exemption certificate given under [section RE 27](../2007/97-income-tax-act-2007.md#DLM1520294) of that Act shall keep in English or te reo Maori proper records in relation to such amount sufficient to enable the Commissioner to ascertain readily at any time the following information in relation to each such amount:
 
 - (a) the amount and the date upon which the payment of RWT would have been required; and
 - (b) the full name and last known address of the other person; and
@@ -5390,7 +5695,7 @@ unless the person is notified by the recipient of the interest that they require
 - (a) the total amount of interest and dividends treated as interest paid; and
 - (b) details of all other financial arrangements under which interest has been paid by that person to that recipient at any time during that year.
 
-(4) Every person required by [section 52](#DLM351570) or [section 54](#DLM351582) to provide information to the Commissioner shall keep in English proper records to allow verification readily by the Commissioner of such information.
+(4) Every person required by [section 52](#DLM351570) or [section 54](#DLM351582) to provide information to the Commissioner shall keep in English or te reo Maori proper records to allow verification readily by the Commissioner of such information.
 
 (5) Every person required by this section to retain records shall—
 
@@ -5401,7 +5706,7 @@ unless the person is notified by the recipient of the interest that they require
   - (iii) the person is a company which has been liquidated; and
 - (c) where the Commissioner so notifies the person in accordance with subsection (7), retain such of those records as may be specified by the Commissioner for such further period as the Commissioner may specify under that subsection.
 
-(6) The Commissioner may, on application made in that behalf, authorise any person, by notice, to keep such records required by this section as the Commissioner determines in a language other than English.
+(6) The Commissioner may, on application made in that behalf, authorise any person, by notice, to keep such records required by this section as the Commissioner determines in a language other than English or te reo Maori.
 
 (7) The Commissioner may, by notice given before the expiry of the 7-year retention period specified in subsection (5), require a person to retain any records specified by the Commissioner for a further period not exceeding 3 years following the expiry of the 7-year period where—
 
@@ -5414,17 +5719,21 @@ unless the person is notified by the recipient of the interest that they require
 <details><summary>Amendment history</summary>
 
 - Section 26 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(1): amended, on 26 June 2019, by [section 97(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 26(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(1)(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(1)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(1)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(1)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(2): amended, on 26 June 2019, by [section 97(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 26(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(4): amended, on 26 June 2019, by [section 97(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 26(5)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 26(5)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 26(6): amended, on 26 June 2019, by [section 97(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137017) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 26(6): amended, on 2 June 2016, by [section 94](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516142) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 26(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 26(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -7598,7 +7907,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 - (j) the amount of Maori authority credits used to meet the liability for RSCT on the retirement scheme contribution; and
 - (k) the amount of RSCT remaining owing on the retirement scheme contribution after the use of imputation credits and Maori authority credits; and
 - (l) the amount of RSCT on the retirement scheme contribution paid other than by the use of imputation credits and Maori authority credits; and
-- (m) the tax file number, if a rate of less than 39% is used to calculate the RSCT on a retirement scheme contribution; and
+- (m) the tax file number, if a rate of less than 33% is used to calculate the RSCT on a retirement scheme contribution; and
 - (n) the amount of the imputation credits or Maori authority credits attached to the retirement scheme contribution that are not used to meet the liability for RSCT; and
 - (o) the total amount of NRWT payable on retirement scheme contributions; and
 - (p) the amount of each retirement scheme contribution that is non-resident passive income; and
@@ -7627,6 +7936,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 - Section 48B(2)(j): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(k): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(l): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(m): amended (with effect on 1 October 2010), on 26 June 2019, by [section 99](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175541) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 48B(2)(m): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(n): amended, on 1 April 2008, by [section 206(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 48B(2)(o): amended, on 1 April 2008, by [section 206(2)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172171) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -12620,20 +12930,23 @@ In this Part—
 
 (2) The Commissioner may make a binding ruling on whether an item of property is—
 
-- (a) trading stock as that term is defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of that Act:
+- (a) trading stock as that term is defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
 - (b) revenue account property as that term is defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of that Act.
 
 (3) The Commissioner may make a binding ruling as to whether—
 
-- (a) an amount that a person derives from disposing of personal property is income of the person under [section CB 4](../2007/97-income-tax-act-2007.md#DLM1512409) of that Act:
+- (a) an amount that a person derives from disposing of personal property is income of the person under [section CB 4](../2007/97-income-tax-act-2007.md#DLM1512409) of the Income Tax Act 2007:
 - (b) an amount that a person derives from disposing of land is income of the person under [section CB 6](../2007/97-income-tax-act-2007.md#DLM1512414) or [CB 7](../2007/97-income-tax-act-2007.md#DLM1512416) of that Act:
-- (c) despite paragraph (b) of the definition of **proscribed question**, the test of principal purpose of making taxable supplies in [sections 5(13A)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877), [10(3A)](../1985/141-goods-and-services-tax-act-1985.md#DLM82442), [20A(4)](../1985/141-goods-and-services-tax-act-1985.md#DLM83849), and [21HB(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM4008991) of the Goods and Services Tax Act 1985 is met.
+- (c) *\[Repealed\]*
 
 (4) Despite [sections 91E to 91EJ](#DLM353834), and [91F to 91FK](#DLM353898), a binding ruling made under this section does not require a reference to an arrangement in order for the application of the ruling to be effective.
 
 <details><summary>Amendment history</summary>
 
 - Section 91CB: inserted, on 18 March 2019, by [section 55](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55380) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 91CB(2)(a): amended (with effect on 18 March 2019), on 26 June 2019, by [section 100(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182823) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 91CB(3)(a): amended (with effect on 18 March 2019), on 26 June 2019, by [section 100(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182823) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 91CB(3)(c): repealed (with effect on 18 March 2019), on 26 June 2019, by [section 100(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182823) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -12950,6 +13263,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 (2) A private ruling does not apply to a person in relation to a tax type for an arrangement, to the extent to which, in relation to the tax type—
 
 - (a) the arrangement is materially different from the arrangement identified in the ruling; or
+- (ab) the circumstances are materially different from the circumstances described in the ruling; or
 - (b) there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
 - (c) the private ruling states an assumption that the Commissioner made about a future event or other matter, and the assumption subsequently proves to be materially incorrect; or
 - (d) the Commissioner stipulates a condition that is not satisfied.
@@ -12963,6 +13277,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - Section 91EB(1)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91EB(2): amended, on 7 September 2010, by [section 156(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EB(2)(ab): inserted (with effect on 18 March 2019), on 26 June 2019, by [section 101](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182839) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 91EB(2)(c): replaced, on 2 June 2016, by [section 143](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516192) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91EB(2)(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(3): inserted, on 18 March 2019, by [section 59](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55383) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -19991,9 +20306,12 @@ and does so—
 
 #### 143C Offences related to disclosure of sensitive revenue information by revenue officers
 
-(1) A person who knowingly acts in contravention of a provision of [section 18(1)](#DLM350412) or discloses revenue information in the circumstances described in section 18(3) commits an offence against this Act.
+(1) A revenue officer commits an offence against this Act if they—
 
-(2) A person who is convicted of an offence under subsection (1) is liable to—
+- (a) knowingly act in contravention of [section 18(1)](#DLM350412):
+- (b) disclose revenue information knowing that it may adversely affect the integrity of the tax system or prejudice the maintenance of the law.
+
+(2) A revenue officer who is convicted of an offence under subsection (1) is liable to—
 
 - (a) imprisonment for a term not exceeding 6 months; or
 - (b) a fine not exceeding $15,000; or
@@ -20003,7 +20321,8 @@ and does so—
 
 - Section 143C: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143C heading: replaced, on 18 March 2019, by [section 100(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55442) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 143C(1): amended, on 18 March 2019, by [section 100(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55442) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 143C(1): replaced, on 26 June 2019, by [section 103(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204583) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 143C(2): amended, on 26 June 2019, by [section 103(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204583) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -23102,12 +23421,12 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 (1) This section provides for the application of the CRS standard in determining the requirements for a person or entity under the Inland Revenue Acts.
 
-(2) The CRS standard is modified for the purposes of determining the requirements for a person or entity under the Inland Revenue Acts in the ways specified in [Schedule 2](#DLM7333900).
+(2) The CRS standard is modified for the purposes of determining the requirements for a person or entity under the Inland Revenue Acts in the ways specified in Schedule 2, [part 1](#LMS222461).
 
 (3) The CRS standard is treated as applying at a time—
 
 - (a) as modified by subsection (2); and
-- (b) consistently with the Commentary on the CRS standard contained in Part IIIB of the CRS publication, as amended at the time.
+- (b) consistently with the Commentary on the CRS standard contained in Part IIIB of the CRS publication, as amended at the time and as modified and clarified in the ways specified in schedule 2, [part 2](#LMS222487).
 
 (4) In the application of the CRS standard at a time, a term defined in the CRS standard and used in the Inland Revenue Acts has the meaning that it has at the time under the CRS standard, as modified by subsection (2).
 
@@ -23118,6 +23437,8 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 <details><summary>Amendment history</summary>
 
 - Section 185O: inserted, on 1 July 2017 (applying for arrangements affecting the requirements of a person under this Part for a reporting period ending after 31 March 2017), by [section 28(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912475) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 185O(2): amended (with effect on 1 July 2017), on 26 June 2019, by [section 104(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137019) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 185O(3)(b): amended (with effect on 1 July 2017), on 26 June 2019, by [section 104(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137019) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -24382,7 +24703,15 @@ Tax Administration Act 1994
 
 </details>
 
-### Items modifying CRS standard
+<a id="LMS222461"></a>
+
+## Part 1 Items modifying CRS standard
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 heading: inserted (with effect on 1 July 2017), on 26 June 2019, by [section 105(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137022) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 - 1 The terms **reporting period**, **calendar year or other appropriate reporting period**, **calendar year**, and **year** mean a 12-month period ending with 31 March, unless the context requires a different interpretation.
 - 2 Sections I to VII are replaced by the Sections I to VII included in Annex 5 (Wider Approach to the Common Reporting Standard) of the CRS publication, as amended from time to time, modified by items 3 to 12.
@@ -24412,6 +24741,24 @@ Tax Administration Act 1994
 - 23 In Section VIII, subparagraph D(4), the term **Reportable Jurisdiction** means a jurisdiction identified as a reportable jurisdiction by the Governor-General by Order in Council and not subject at the time to a suspension under an Order in Council or a determination of the Commissioner.
 - 24 In Section VIII, subparagraph D(5), the term **Participating Jurisdiction** includes New Zealand in addition to jurisdictions determined by the Commissioner to be participating jurisdictions.
 - 25 In Section VIII, subparagraph E(4), the definition of the term **Related Entity** is the replacement definition given in paragraph 82 of the Commentary on Section VIII.
+
+<a id="LMS222487"></a>
+
+## Part 2 Items modifying and clarifying Commentary on the CRS standard
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: inserted (with effect on 1 July 2017), on 26 June 2019, by [section 105(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137022) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+- 1 In the application of the *Commentary on the CRS standard* (the **Commentary**) to the interpretation of the definitions of Investment Entity and Custodial Institution in the CRS, a reference in a definition to “the Entity’s gross income attributable to \[certain activities of the Entity\]” is treated as being a reference to the total gross income arising for the Entity and other entities that is attributable to the Entity’s performance of the activities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 item 1: inserted (with effect on 1 July 2017), on 26 June 2019, by [section 105(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137022) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="LMS195576"></a>
 
@@ -24912,13 +25259,16 @@ This schedule contains the following parts:
 
 [Section 18](#DLM350412) does not prevent the disclosure of sensitive revenue information—
 
-- (a) for the purpose of carrying into effect a revenue law, or performing or supporting a function lawfully conferred on the Commissioner under a revenue law; and
-- (b) to a person or entity specified in [clauses 3 to 13](#LMS185607) about the matter described in the provision; and
-- (c) subject to any conditions set out in the provision.
+- (a) for the purpose of carrying into effect a revenue law:
+- (b) to a person or entity specified in [clauses 3 to 13](#LMS185607) for the purpose and about the matter described in the provision, subject to any conditions set out in the provision.
+- (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 2: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 7 clause 2(a): replaced (with effect on 18 March 2019), on 26 June 2019, by [section 106(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182073) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 7 clause 2(b): replaced (with effect on 18 March 2019), on 26 June 2019, by [section 106(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182073) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 7 clause 2(c): repealed (with effect on 18 March 2019), on 26 June 2019, by [section 106(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182073) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -25376,11 +25726,12 @@ This schedule contains the following parts:
 
 #### 31 Land Information New Zealand
 
-[Section 18](#DLM350412) does not prevent the Commissioner communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection.
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 86](../2017/30-land-transfer-act-2017.md#DLM6640700) of the Land Transfer Act 2017 any information specified in subsection (1) of that section for the purpose set out in that subsection.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 31: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 31: amended (with effect on 18 March 2019), on 26 June 2019, by [section 106(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS182073) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -26957,6 +27308,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 82–106](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850)
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 23–37](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110330)
 
