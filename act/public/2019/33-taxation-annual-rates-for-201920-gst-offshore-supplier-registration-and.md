@@ -9,7 +9,7 @@ assent: "2019-06-26"
 
 # Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/33/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/33/en/2019-06-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 June 2019
 
@@ -858,7 +858,7 @@ After [section 85B](../1985/141-goods-and-services-tax-act-1985.md#DLM6977092), 
 
 #### 43 Income Tax Act 2007 amended
 
-[Sections 43 to 104](#LMS136929) amend the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+[Sections 44 to 80](#LMS136930) amend the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 2019-06-26
 
@@ -1886,7 +1886,7 @@ The [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) is amend
 
 #### 81 Tax Administration Act 1994 amended
 
-[Sections 82 to 105](#LMS190850) amend the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
+[Sections 82 to 106](#LMS190850) amend the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 2019-06-26
 
