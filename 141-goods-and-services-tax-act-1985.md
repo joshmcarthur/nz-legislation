@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2019-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 March 2019
+**Version as at:** 26 June 2019
 
 **Assent:** 3 December 1985
 
@@ -567,7 +567,7 @@ where—
   - (i) person A is associated with another person (the **relative**) under paragraph (c); and
   - (ii) the relative is associated with the trustee under paragraph (f):
 - (d) a partnership and a partner in the partnership:
-- (e) a partnership and a person if the person is associated with a partner in the partnership:
+- (e) *\[Repealed\]*
 - (f) a trustee of a trust and a person who has benefited or is eligible to benefit under the trust, except if, in relation to a supply of goods and services,—
   - (i) the trustee is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply is made in carrying out these purposes; or
   - (ii) the person is a charitable or non-profit body with wholly or principally charitable, benevolent, philanthropic, or cultural purposes and the supply enables them to carry out these purposes:
@@ -581,8 +581,8 @@ where—
   - (iii) has not benefited from the trust; and
   - (iv) is not eligible to benefit from the trust:
 - (i) a person (person A) and another person (person B) if—
-  - (i) person B is associated with a third person (person C) under any one of paragraphs (a) to (h); and
-  - (ii) person C is associated with person A under any one of paragraphs (a) to (h).
+  - (i) person B is associated with a third person (person C) under any one of paragraphs (a) to (hb); and
+  - (ii) person C is associated with person A under any one of paragraphs (a) to (hb).
 
 (2) For the purpose of subsection (1)(a), **group of persons** has the meaning set out in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
@@ -613,10 +613,13 @@ where—
 - Section 2A(1)(c): substituted, on 26 April 2005, by [section 3(1)](../2005/9-goods-and-services-tax-amendment-act-2005.md#DLM335510) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(1)(c)(iv): repealed, on 18 December 2006, by [section 211(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2A(1)(cb): inserted, on 18 December 2006, by [section 211(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401648) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)(e): repealed, on 26 June 2019, by [section 6(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175648) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2A(1)(f): substituted, on 8 December 2009, by [section 145(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by [section 61(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86462) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 2A(1)(h): substituted, on 8 December 2009, by [section 145(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226670) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(1)(hb): inserted, on 29 March 2018, by [section 398](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175863) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 2A(1)(i)(i): amended, on 26 June 2019, by [section 6(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175648) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 2A(1)(i)(ii): amended, on 26 June 2019, by [section 6(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175648) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 2A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -1995,6 +1998,7 @@ amounts received from residents − prizes paid to residents.
 - (jb) the services are the arranging of underlying services that—
   - (i) are physically performed outside New Zealand; and
   - (ii) are not remote services supplied to a New Zealand resident who is not a registered person; or
+- (jbb) the services are the arranging of underlying services that are supplied directly in connection with moveable personal property, other than choses in action, situated outside New Zealand when the services are performed; or
 - (jc) the services are a supply of services to which [section 60(1C)(a)](#DLM85221) applies, being a supply from an underlying supplier to an operator of a marketplace; or
 - (k) subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
   - (i) supplied directly in connection with land situated in New Zealand, or with an improvement to such land, or are supplied in connection with such land or improvement and are intended to enable or assist a change in the physical condition, or ownership or other legal status, of the land or improvement; or
@@ -2077,6 +2081,7 @@ amounts received from residents − prizes paid to residents.
 - Section 11A(1)(ib): inserted, on 30 March 2017, by [section 353(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(j): replaced (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)(jbb): inserted (with effect on 1 October 2016), on 26 June 2019, by [section 16(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136895) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 11A(1)(jc): inserted (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(k): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(k)(i): replaced, on 1 April 2017, by [section 353(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -2309,7 +2314,7 @@ by reference to the value of the goods as determined under subsection (2).
   - (i) any dwelling; or
   - (ii) the reversionary interest in the fee simple estate of any leasehold land,—
 
-  that has been used by the registered person for a period of 5 years or more before the date of the supply exclusively for the making of any supply or supplies referred to in paragraph (c) or paragraph (ca):
+  that has been used by the registered person for a period of 5 years or more before the date of the supply exclusively for the making of any supply or supplies referred to in paragraph (c), (ca), or (cb):
 
 - (e) the supply of any fine metal, not being a supply which, but for this paragraph, would be charged with tax at the rate of 0% pursuant to [section 11](#DLM82734).
 
@@ -2342,6 +2347,7 @@ by reference to the value of the goods as determined under subsection (2).
 - Section 14(1)(ca): inserted (with effect on 3 December 1985), on 8 August 1986, by section 12(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 14(1)(cb): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 92(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 14(1)(d): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by [section 6(2)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213005) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 14(1)(d): amended, on 26 June 2019, by [section 19](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175647) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 14(1)(e): added (with effect on 3 December 1985), on 8 August 1986, by section 12(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 14(1)(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 92(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 14(1B): inserted, on 3 April 2006 (applying in relation to the insertion of section 14(1B)(b) for supplies of financial services that are made on or after 3 April 2006), by [section 289(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370728) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -3327,8 +3333,8 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 (2) In the formula,—
 
 - (a) **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is—
-  - (i) related solely to the income-earning use of the asset as described in[section DG 7](../2007/97-income-tax-act-2007.md#DLM5494520) of that Act; or
-  - (ii) related solely to the private use of the asset, as that term is defined in [section DG 4](../2007/97-income-tax-act-2007.md#DLM5494511) of that Act:
+  - (i) related solely to the taxable use of the asset; or
+  - (ii) related solely to the non-taxable use of the asset:
 - (b) **total income-earning days** is the total number of days in the period on which the person supplies the asset for use and derives consideration for the supply, whether at, above, or below market value as that term is defined in [section DG 3(5)](../2007/97-income-tax-act-2007.md#DLM5494506) of that Act, including any days on which—
   - (i) the use made of the asset is described in [section DG 4(3) to (5)](../2007/97-income-tax-act-2007.md#DLM5494511) of that Act:
   - (ii) the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
@@ -3354,6 +3360,8 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 <details><summary>Amendment history</summary>
 
 - Section 20G: inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 131](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166130) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20G(2)(a)(i): replaced (with effect on 1 April 2013), on 26 June 2019, by [section 22](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136901) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 20G(2)(a)(ii): replaced (with effect on 1 April 2013), on 26 June 2019, by [section 22](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136901) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -3361,19 +3369,24 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 
 #### 20H Goods and services tax incurred in making financial services for raising funds
 
-(1) A registered person who principally makes taxable supplies and who makes supplies of financial services in the course of an activity of raising funds that are intended for use by the registered person for expenditure in a taxable activity has a deduction under [section 20(3)(hd)](#DLM83479) of input tax for the supplies of financial services, if the financial services—
+(1) A registered person who makes supplies of financial services referred to in paragraph (a), and is, or intends to be, principally making supplies that would be taxable supplies in the absence of the supplying of the financial services, has a deduction under [section 20(3)(hd)](#DLM83479) of input tax for the supplies that are used in making the supplies of the financial services, if—
 
-- (a) are not referred to in [section 11A(1)(q) and (r)](#DLM83012); and
-- (b) do not give rise to a deduction under [section 20(3)](#DLM83479) for the registered person in the absence of this section; and
-- (c) are the issue or allotment of a debt security or equity security, the renewal of a debt security or equity security, the payment of an amount of interest, principal, or dividend for a debt security or equity security, or the provision or variation of a guarantee of the performance of obligations in the issue, allotment, or renewal, of a debt security or equity security; and
-- (d) fail to raise the funds or do raise funds that are used by the registered person for expenditure in the taxable activity.
+- (a) the supplies of the financial services (the **funding support services**) are made in the course of raising funds that are intended to be used in a taxable activity, or to be a replacement for funds used in a taxable activity, of the registered person or of a person (the **group company**) in the same group of companies under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
+- (b) the funding support services are not referred to in [section 11A(1)(q) and (r)](#DLM83012); and
+- (c) the supplies used in making the supplies of funding support services do not give rise to a deduction under [section 20(3)](#DLM83479) for the registered person or the group company in the absence of this section; and
+- (d) the funding support services are the issue or allotment of a debt security or equity security, the renewal of a debt security or equity security, the payment of an amount of interest, principal, or dividend for a debt security or equity security, or the provision or variation of a guarantee of the performance of obligations in the issue, allotment, or renewal of a debt security or equity security; and
+- (e) the funding support services fail to raise the funds or do raise funds that are used, or that replace funds that are used, by the registered person or the group company for expenditure in the taxable activity; and
+- (f) the supplies used in making the supplies of funding support services would give rise to a deduction under [section 20(3)](#DLM83479) if used in the taxable activity in which the funds are intended to be used.
+
+(1B) If a registered person makes supplies of financial services in the course of raising funds that are or would have been used by the registered person or a group company in both a taxable activity and an activity that is not a taxable activity (the **funded activities**), the deduction for input tax under subsection (1) is limited to the input tax from a fraction of the total expenditure incurred in supplying the financial services, where the fraction equals the fraction of the total value of supplies made in the course or furtherance of the funded activities that consists of taxable supplies.
 
 (2) A non-resident person who is registered under [section 54B](#DLM6032729) does not have a deduction of input tax under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 20H: inserted, on 1 April 2017, by [section 357](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 20H(1): amended (with effect on 1 April 2017), on 29 March 2018, by [section 399](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12392) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 20H(1): replaced (with effect on 1 April 2017), on 26 June 2019, by [section 23(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) (and see [section 23(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 20H(1B): inserted (with effect on 1 April 2017), on 26 June 2019, by [section 23(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) (and see [section 23(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136902) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -3763,6 +3776,7 @@ full input tax deduction − actual deduction.
 
 (4) A person may choose that a supply of accommodation in premises not be a taxable supply if the premises—
 
+- (aa) were acquired by the person before 1 April 2011; and
 - (a) met the requirements of the definition of **dwelling** immediately before [section 4(3) and (4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 amended the definitions of **commercial dwelling** and **dwelling**; and
 - (b) do not meet the requirements of the definition of **dwelling** because of the amendments referred to in paragraph (a).
 
@@ -3785,6 +3799,7 @@ full input tax deduction − actual deduction.
 - Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by [section 192(2)(a)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by [section 192(2)(b)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(4): replaced (with effect on 1 April 2011), on 24 February 2016, by [section 278](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569763) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 21HB(4)(aa): inserted (with effect on 1 April 2011), on 26 June 2019, by [section 24](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136903) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 21HB(5): replaced (with effect on 1 April 2011), on 24 February 2016, by [section 278](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569763) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 21HB(6): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by [section 192(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(7): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by [section 192(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736308) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -4122,7 +4137,7 @@ A registered person who receives a supply of services that is treated by [sectio
 
 - (a) that supply of goods and services has been cancelled; or
 - (aa) the nature of that supply of goods and services has been fundamentally varied or altered; or
-- (aab) [section 8(4)](#DLM82299) was incorrectly applied to the treatment of the supply, so that the services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
+- (aab) [section 8(4D)](#DLM82299) was incorrectly applied to the treatment of the supply, so that the services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
   - (i) made by a non-resident supplier of services to which [section 8(3)(c)](#DLM82299) applies; and
   - (ii) for which no election was subsequently made under [section 24(5B)](#DLM83975); or
 - (ab) [section 11(1)(mb)](#DLM82734) was incorrectly applied to the treatment of the supply, so that the supply was either zero-rated when it should not have been, or not zero-rated when it should have been; or
@@ -4216,6 +4231,7 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 
 - Section 25(1)(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(1)(aab): inserted, on 1 October 2016, by [section 64(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656289) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 25(1)(aab): amended (with effect on 1 October 2016), on 26 June 2019, by [section 28(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136909) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 25(1)(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 17(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353305) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 25(1)(abb): inserted, on 1 October 2016, by [section 64(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656289) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 25(2)(a): amended, on 21 June 2005, by [section 157](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356094) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -5916,7 +5932,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 (3BA) A registered person required by subsection (3) to keep and retain a record must keep and retain the record—
 
-- (a) in English, or in a language in which the Commissioner authorises the person under subsection (6) to keep the record or the type of record; and
+- (a) in English or te reo Maori, or in a language in which the Commissioner authorises the person under subsection (6) to keep the record or the type of record; and
 - (b) at a place in New Zealand, or at a place outside New Zealand where—
   - (i) the Commissioner authorises the registered person under subsection (6) to keep the record or the type of record:
   - (ii) the record is kept by a person authorised by the Commissioner under subsection (6) to keep records for persons that include the registered person.
@@ -5936,7 +5952,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 (3F) Subsection (3BA) does not apply to require a non-resident supplier whose only supplies are supplies of remote services to which [section 8(3)(c)](#DLM82299) applies, to keep and retain records—
 
-- (a) in English or in a language authorised by the Commissioner; or
+- (a) in English or te reo Maori or in a language authorised by the Commissioner; or
 - (b) at a place in New Zealand or at a place outside New Zealand authorised by the Commissioner.
 
 (4) This section shall not require the retention of any records—
@@ -5952,7 +5968,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 (6) The Commissioner may, upon application by a registered person or another person, authorise for the purposes of subsection (3BA),—
 
 - (a) a registered person to keep and retain a record or a type of record—
-  - (i) in a language other than English:
+  - (i) in a language other than English or te reo Maori:
   - (ii) at a place outside New Zealand:
 - (b) a person to hold, for a registered person, records—
   - (i) at places outside New Zealand; and
@@ -5966,12 +5982,15 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 - (c) withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
 - (d) give public notice of an action under subsection (6)(b) or this subsection, in a publication chosen by the Commissioner.
 
+(8) A registered person who is required under this section to keep and maintain records that are in a language other than English must comply with the requirements of [sections 24](#DLM83975), [24BA](#DLM1198226), and [25](#DLM83995) relating to English words that must appear on a tax invoice, or a debit note or credit note, provided by the registered person.
+
 <details><summary>Amendment history</summary>
 
 - Section 75(2)(c): amended, on 1 April 1991, by section 5(9) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 75(2)(c): amended, on 28 July 1988, by section 4(2) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
 - Section 75(3): replaced (with effect on 2 November 2012), on 17 July 2013, by [section 144(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166145) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 75(3BA): inserted (with effect on 2 November 2012), on 17 July 2013, by [section 144(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166145) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(3BA)(a): amended, on 26 June 2019, by [section 40(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136925) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(3B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 21(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123477) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 75(3B)(c): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3C): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -5980,13 +5999,16 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 - Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by [section 225(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505231) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(3F): inserted, on 1 October 2016, by [section 73](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656298) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 75(3F)(a): amended, on 26 June 2019, by [section 40(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136925) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(4)(a): amended, on 2 June 2016, by [section 201(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516255) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(4)(b): amended (with effect on 1 July 1994), on 14 September 1994, by [section 9](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333521) of the Goods and Services Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 75(5): amended, on 2 June 2016, by [section 201(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516255) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6): inserted (with effect on 2 November 2012), on 17 July 2013, by [section 144(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166145) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 75(6): amended, on 2 June 2016, by [section 201(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516255) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 75(6)(a)(i): amended, on 26 June 2019, by [section 40(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136925) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 75(7): inserted (with effect on 2 November 2012), on 17 July 2013, by [section 144(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166145) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(8): inserted, on 26 June 2019, by [section 40(5)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136925) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -7717,6 +7739,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [Part 2](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136927)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 295–306](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55644)
 
