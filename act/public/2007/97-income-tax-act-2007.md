@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2019
+**Version as at:** 26 June 2019
 
 **Assent:** 1 November 2007
 
@@ -1376,7 +1376,7 @@ amount, company, consolidated group, income, wholly-owned group of companies
 
 **A definition**
 
-(3) In this section, **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
+(3) In this section and [section EL 9](#LMS223680) (Main home exclusion), **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
 
 beneficiary, bright-line date, dispose, dwelling, land, main home, person, principal settlor, residential land, settlement, settlor, trustee, year
 
@@ -1385,6 +1385,7 @@ beneficiary, bright-line date, dispose, dwelling, land, main home, person, princ
 - Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 8(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567220) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 16A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 7(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21167) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CB 16A(2)(b): amended (with effect on 1 October 2015), on 18 March 2019, by [section 122(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55467) (and see [section 122(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55467) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CB 16A(3): amended (with effect on 1 April 2019), on 26 June 2019, by [section 44](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136930) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -6349,7 +6350,10 @@ amount, deduction, employee, employer, employer’s superannuation contribution,
 
 **Income**
 
-(2) The part of the insurance, indemnity, or compensation attributable to income (the **replaced income**) that the person would have derived if not for the event is income of the person.
+(2) The amount is income of the person to the extent to which it is attributable to income (the **replaced income**) that—
+
+- (a) the person would have derived if not for the event:
+- (b) another person, who assigned the right to receive the amount to the person, would have derived if not for the event.
 
 **Timing of income**
 
@@ -6365,7 +6369,7 @@ amount, business, income, income year
 <details><summary>Amendment history</summary>
 
 - Section CG 5B: inserted (with effect on 4 September 2010), on 29 August 2011, by [section 5](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945700) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section CG 5B(2): amended (with effect on 4 September 2010), on 2 November 2012, by [section 13(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691303) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CG 5B(2): replaced (with effect on 1 April 2011), on 26 June 2019, by [section 45(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136931) (and see [section 45(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136931) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CG 5B(3): replaced (with effect on 4 September 2010), on 2 November 2012, by [section 13(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691303) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -8650,17 +8654,13 @@ Australian financial year, Australian wine producer rebate, Inland Revenue Acts,
 
 #### CV 9 Supplementary dividend holding companies
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies to a supplementary dividend holding company that derives a dividend and related supplementary dividend in an income year when, but for [section LP 8](#DLM1518308) (Relationship with exempt income rules), both dividends would be exempt income under [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group).
+- Section CV 9: repealed, on 26 June 2019, by [section 46](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136932) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
-**Income**
+</details>
 
-(2) The amount calculated under [section LP 8(2)](#DLM1518308) is assessable income of the supplementary dividend holding company.
-
-amount, assessable income, dividend, exempt income, income year, supplementary dividend, supplementary dividend holding company
-
-2004 No 35 s [LE 3(6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1513109"></a>
 
@@ -10680,7 +10680,7 @@ accident insurance contract, exempt income, friendly society, interest, lease, p
 
 **Meaning of reimbursement payment**
 
-(2) For the purposes of this section, [sections CZ 35](#LMS176335), [DF 4](#DLM1513890), and [LB 7](#DLM1777050), **reimbursement payment** means a personal service rehabilitation payment that—
+(2) For the purposes of this section, [sections CZ 36](#LMS223390), [DF 4](#DLM1513890), and [LB 7](#DLM1777050), **reimbursement payment** means a personal service rehabilitation payment that—
 
 - (a) relates to a key aspect of social rehabilitation that is provided to a person in an income year; and
 - (b) is paid to them in an income year that is later than the income year in which they were provided the rehabilitation.
@@ -10698,6 +10698,7 @@ amount, amount of tax, exempt income, income year, pay, personal service rehabil
 - Section CW 35(1)(c): amended (with effect on 1 April 2018), on 18 March 2019, by [section 138(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 35(2) heading: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 138(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CW 35(2): inserted (with effect on 1 April 2018), on 18 March 2019, by [section 138(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CW 35(2): amended (with effect on 1 July 2008), on 26 June 2019, by [section 48](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS184456) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 35 list of defined terms **reimbursement payment**: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 138(6)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145094) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -13264,7 +13265,13 @@ amount, excluded income, money lent, New Zealand, pay
 
 2004 No 35 s [CX 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-### Share-lending arrangements
+### Share-lending arrangements and excepted financial arrangements
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended (with effect on 1 April 2018), on 26 June 2019, by [section 49](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136933) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM1513472"></a>
 
@@ -13275,6 +13282,20 @@ An amount of share-lending collateral derived by a person under a share-lending 
 amount, excluded income, share-lending arrangement, share-lending collateral
 
 2004 No 35 s [CX 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="LMS223365"></a>
+
+#### CX 54B Transfers of emissions units under certain excepted financial arrangements
+
+An amount that relates to the market value of an emissions unit and is derived by a person in a transfer of the emissions unit under an arrangement that is an excepted financial arrangement under [section EW 5(11C)](#DLM1515242) (What is an excepted financial arrangement?) is excluded income of the person.
+
+amount, arrangement, emissions unit, excepted financial arrangement, excluded income
+
+<details><summary>Amendment history</summary>
+
+- Section CX 54B: inserted (with effect on 1 April 2018), on 26 June 2019, by [section 50](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136936) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 ### Portfolio investment income
 
@@ -13556,7 +13577,7 @@ amount, exempt income, income year, non-complying trust, taxable distribution
 
 **Excluded income**
 
-(2) To the extent to which the amount is not an amount referred to in [section FM 8(3)(d)](#DLM1516642), the amount is excluded income of the company.
+(2) The amount, except to the extent to which it is described in [section FM 8(3)](#DLM1516642) (Transactions between group companies: income), is excluded income of the company.
 
 amount, company, consolidated group, excluded income, income
 
@@ -13567,7 +13588,7 @@ amount, company, consolidated group, excluded income, income
 - Section CX 60(1): replaced, on 1 April 2019, by [section 41(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) (and see [section 41(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CX 60(1B) heading: inserted, on 1 April 2019, by [section 146(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) (and see [section 146(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section CX 60(1B): inserted, on 1 April 2019, by [section 146(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) (and see [section 146(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145096) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section CX 60(2): amended, on 1 April 2019, by [section 41(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12288) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CX 60(2): replaced (with effect on 1 April 2019), on 26 June 2019, by [section 52(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136937) (and see [section 52(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136937) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -14771,25 +14792,13 @@ Income arising for a person under [section DZ 23(2)(b)](#DLM7279641) (Aircraft m
 
 #### CZ 35 Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years
 
-**When this section applies**
-
-(1) This section applies for income years from the 2008–09 income year to the 2017–18 income year when—
-
-- (a) a person is paid an amount as a personal service rehabilitation payment; and
-- (b) the person pays an amount to another person for providing them a key aspect of social rehabilitation, referred to in the definition of **personal service rehabilitation payment**, in an income year; and
-- (c) the payment referred to in paragraph (a) that is paid in relation to the service referred to in paragraph (b) is made in an income year that is later than the income year in which the service is provided to the person.
-
-**Treatment of payment**
-
-(2) If the Commissioner is satisfied that the tax obligations relating to the personal service rehabilitation payment have been met, the payment is treated as exempt income for the income year in which the person derives the payment.
-
-amount, Commissioner, exempt income, income year, pay, personal service rehabilitation payment
-
 <details><summary>Amendment history</summary>
 
-- Section CZ 35: inserted (with effect on 1 April 2008), on 18 March 2019, by [section 149](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145103) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section CZ 35: repealed (with effect on 1 April 2008), on 26 June 2019, by [section 53](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS179095) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS173406"></a>
 
@@ -14808,6 +14817,30 @@ beneficiary, exempt income, income, monthtrustee
 <details><summary>Amendment history</summary>
 
 - Section CZ 35: inserted, on 17 March 2019, by [section 65(2)](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136093) of the New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)).
+
+</details>
+
+<a id="LMS223390"></a>
+
+#### CZ 36 Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years
+
+**When this section applies**
+
+(1) This section applies for income years from the 2008–09 income year to the 2017–18 income year when—
+
+- (a) a person is paid an amount as a personal service rehabilitation payment; and
+- (b) the person pays an amount to another person for providing them with a key aspect of social rehabilitation, referred to in the definition of **personal service rehabilitation payment**, in an income year; and
+- (c) the payment referred to in paragraph (a) that is paid in relation to the service referred to in paragraph (b) is made in an income year that is later than the income year in which the service is provided to the person.
+
+**Treatment of payment**
+
+(2) If the Commissioner is satisfied that the tax obligations relating to the personal service rehabilitation payment have been met, the payment is treated as exempt income for the income year in which the person derives the payment.
+
+amount, Commissioner, exempt income, income year, pay, personal service rehabilitation payment
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 36: inserted (with effect on 1 July 2008), on 26 June 2019, by [section 54](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS179096) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -15587,7 +15620,13 @@ associated person, deduction, general permission, loss, security arrangement
 
 2004 No 35 s [DB 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-### Share-lending arrangements
+### Share-lending arrangements **and excepted financial arrangements**
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended (with effect on 1 April 2018), on 26 June 2019, by [section 55](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136938) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM1513609"></a>
 
@@ -15624,6 +15663,20 @@ amount, deduction, imputation credit, pay, replacement payment, share-lending ar
 <details><summary>Amendment history</summary>
 
 - Section DB 17 list of defined terms **portfolio investment-linked life fund**: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+<a id="LMS223594"></a>
+
+#### DB 17B Transfers of emissions units under certain excepted financial arrangements
+
+A person is denied a deduction for an amount of expenditure that relates to the market value of an emissions unit and is incurred by a person in a transfer of the emissions unit under an arrangement that is an excepted financial arrangement under [section EW 5(11C)](#DLM1515242) (What is an excepted financial arrangement?).
+
+amount, arrangement, emissions unit, excepted financial arrangement, excluded income
+
+<details><summary>Amendment history</summary>
+
+- Section DB 17B: inserted (with effect on 1 April 2018), on 26 June 2019, by [section 56](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136941) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -15674,68 +15727,25 @@ amount, business use, Commissioner, deduction, income year
 
 #### DB 18A Ring-fenced allocations: disposal of residential land within 5 years
 
-**When this section applies**
-
-(1) This section applies to an amount of a person’s deductions (**bright-line deductions**) under [section DB 23](#DLM1513625), for an income year, that relate to residential land for which the person derives income solely under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land).
-
-**Basis for allocation of deductions: formula**
-
-(2) The amount of bright-line deductions allocated to an income year, including an amount that has been carried forward and allocated under subsection (4), is no more than the amount calculated by the formula—
-
-bright-line income + land net income.
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **bright-line income** is income derived solely under [section CB 6A](#DLM6662300):
-- (b) **land net income** is the amount of net income for the year that the person would have if the only income they derived was from the disposal of land under [sections CB 6 to CB 14](#DLM1512414) (which relate to income from land).
-
-**Excess allocations: carried forward and reinstated next year**
-
-(4) Any excess deductions not allocated to the income year because of subsection (2) are carried forward and treated as—
-
-- (a) deductions under [section DB 23](#DLM1513625) that relate to residential land for which the person derives income solely under [section CB 6A](#DLM6662300); and
-- (b) allocated to the next income year.
-
-**Restriction on reinstating excess allocations: continuity for companies**
-
-(5) Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if [sections IA 5](#DLM1517695) and [IP 3](#DLM1517785) (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the income year.
-
-deduction, dispose, income, income year, land, loss balance, net income, residential land, tax loss component
-
 <details><summary>Amendment history</summary>
 
-- Section DB 18A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 10(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567225) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section DB 18A heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 45(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21146) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section DB 18A(1): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 45(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21146) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DB 18A: repealed (with effect on 1 April 2019), on 26 June 2019, by [section 57](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS197849) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6663120"></a>
 
 #### DB 18AB Deduction cap: disposal of residential land within 5 years to associated persons
 
-**When this section applies**
-
-(1) This section applies to a person (**person A**) if, for an income year,—
-
-- (a) person A derives income solely under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land) from disposing of residential land to an associated person; and
-- (b) person A has deductions for expenditure or loss in relation to the disposal of the land (**residential land deductions**).
-
-**Deduction cap for person A and transfer to associated person**
-
-(2) The total residential land deductions that person A is allowed are no more than the amount of income they derive under [section CB 6A](#DLM6662300) from the disposal of the land. Deductions not allowed to person A under this section are treated as expenditure that the associated person has in relation to acquiring the land.
-
-associated person, deduction, dispose, income, income year, land, person, residential land
-
 <details><summary>Amendment history</summary>
 
-- Section DB 18AB: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 10(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567225) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section DB 18AB heading: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 46(1)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21168) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section DB 18AB(1)(a): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 46(1)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21168) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DB 18AB: repealed (with effect on 1 April 2019), on 26 June 2019, by [section 58](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS197852) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1513614"></a>
 
@@ -18810,8 +18820,8 @@ business use, motor vehicle
 
 (1) This section applies when—
 
-- (a) a person has not maintained actual records to show the proportion of business use of a motor vehicle; or
-- (b) a period is not a term to which a proportion of business use of a motor vehicle established by a logbook applies; or
+- (a) a person has not maintained actual records to show the proportion of business use of a motor vehicle; and
+- (b) a period is not a term to which a proportion of business use of a motor vehicle established by a logbook applies; and
 - (c) the person has not elected to use the kilometre rate method for the motor vehicle.
 
 **Amount of deduction**
@@ -18827,6 +18837,8 @@ amount, business use, deduction, motor vehicle
 
 <details><summary>Amendment history</summary>
 
+- Section DE 4(1)(a): amended, on 26 June 2019, by [section 59(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136978) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section DE 4(1)(b): amended, on 26 June 2019, by [section 59(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136978) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section DE 4(1)(c): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 76(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912568) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
@@ -23987,7 +23999,7 @@ amount, arrangement, company, consolidated group, deduction, depreciation loss, 
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections OB 73](#DLM1518899) and [OB 78](#DLM1518932) (which relate to imputation credits attached to cash distributions by statutory producer boards and co-operative companies) when a producer board or co-operative company chooses to treat a distribution as a dividend.
+(1) This section applies for the purposes of [sections OB 73](#DLM1518899), [OB 78](#DLM1518932), and [OB 78B](#LMS223638) (which relate to imputation credits attached to cash distributions by statutory producer boards and co-operative companies) when a producer board or co-operative company chooses to treat a distribution as a dividend.
 
 **No deduction**
 
@@ -24000,6 +24012,12 @@ amount, arrangement, company, consolidated group, deduction, depreciation loss, 
 amount, co-operative company, deduction, general permission, imputation credit, statutory producer board
 
 2004 No 35 ss [ME 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DV 18(1): amended, on 26 June 2019, by [section 60](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136979) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM7216679"></a>
 
@@ -31873,7 +31891,7 @@ accrual accounting method, amount, cash accounting method, deduction, generally 
 
 **Two schemes**
 
-(2) The 3 income equalisation schemes are—
+(2) The 2 income equalisation schemes are—
 
 - (a) the **main income equalisation scheme**, described in [sections EH 3 to EH 36](#DLM1514819):
 - (b) *\[Repealed\]*
@@ -31894,6 +31912,7 @@ adverse event income equalisation scheme, Commissioner, corresponding income yea
 <details><summary>Amendment history</summary>
 
 - Section EH 1(2) heading: amended, on 18 March 2019, by [section 166(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section EH 1(2): amended (with effect on 18 March 2019), on 26 June 2019, by [section 61](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS192037) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EH 1(2)(b): repealed, on 18 March 2019, by [section 166(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) (and see [section 166(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EH 1(3): amended, on 18 March 2019, by [section 166(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section EH 1(3)(b): repealed, on 18 March 2019, by [section 166(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) (and see [section 166(5)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55494) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -35912,6 +35931,687 @@ business, Commissioner, environmental restoration account, income tax, income ye
 
 </details>
 
+<a id="LMS223628"></a>
+
+### Subpart EL Allocation of deductions for excess residential land expenditure
+
+<details><summary>Amendment history</summary>
+
+- Subpart EL: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223653"></a>
+
+#### EL 1 Outline of subpart: general
+
+**General outline**
+
+(1) The provisions in this subpart, in general,—
+
+- (a) limit a person’s deductions for expenditure incurred in relation to residential land to income derived from the land; and
+- (b) suspend deductions for the excess expenditure for the income year in which the expenditure is incurred; and
+- (c) provide that the excess amounts are carried forward to later income years in which the person derives residential income; and
+- (d) release the excess amounts on fully-taxed disposals of land.
+
+**Allocation rules**
+
+(2) Separate allocation rules apply for—
+
+- (a) residential rental property, *see the outline in* [section EL 2(1) to (6)](#LMS223655):
+- (b) bright-line disposals of residential land, *see the outline in* [section EL 2(7)](#LMS223655).
+
+amount, deduction, dispose, income, income year, residential land, residential rental property
+
+<details><summary>Amendment history</summary>
+
+- Section EL 1: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223655"></a>
+
+#### EL 2 Outline of subpart: specific provisions
+
+**Residential rental property**
+
+(1) [Sections EL 4 to EL 8](#LMS223669) apply when a person owns a residential rental property and has expenditure or loss that relates to the property for which they are allowed a deduction. For this purpose, the expenditure does not include an amount that is a cost of revenue account property.
+
+**Application by portfolio or on property-by-property basis**
+
+(2) The rules in [sections EL 4 to EL 8](#LMS223669) apply—
+
+- (a) to a person’s residential portfolio:
+- (b) by election, on a property-by-property basis.
+
+**Portfolios plus particular properties**
+
+(3) A person may choose to apply the rules on a property-by-property basis for an income year to 1 or more properties while applying the rules on a portfolio basis in relation to other properties owned by them.
+
+**Use of amounts**
+
+(4) If a person has excess expenditure under [section EL 4](#LMS223669), they may use the amount in later income years in which they derive residential income. In certain cases, the amounts are released from the application of the rules.
+
+**Exclusions**
+
+(5) The following sections set out the properties that are excluded from the definition of **residential rental property**:
+
+- (a) [section EL 9](#LMS223680): the person’s main home:
+- (b) [section EL 10](#LMS223682): property held by the person on revenue account:
+- (c) [section EL 11](#LMS223684): property held by certain persons and entities:
+- (d) [section EL 12](#LMS223686): property to which [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) applies:
+- (e) [section EL 13](#LMS223688): property provided as employee accommodation.
+
+**Rules for certain entities**
+
+(6) The following sections modify the general rules in this subpart:
+
+- (a) [section EL 14](#LMS223691) relating to the continuity rules for companies:
+- (b) [section EL 15](#LMS223693) relating to transfers between companies in wholly-owned groups:
+- (c) [sections EL 16 to EL 19](#LMS223696) relating to deductions for interest expenditure when a person borrows to invest in a residential land-rich entity.
+
+**Bright-line disposals of residential land**
+
+(7) [Section EL 20](#LMS223711) applies when a person sells residential land within the bright-line period and has expenditure that relates to the land for which they are allowed a deduction as a cost of revenue account property. The section also provides for the treatment of the expenditure when the sale is made to an associated person.
+
+amount, associated person, company, deduction, employee, income year, interest, loss, own, residential income, residential land, residential land-rich entity, residential portfolio, residential rental property, revenue account property, wholly-owned group of companies
+
+<details><summary>Amendment history</summary>
+
+- Section EL 2: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223666"></a>
+
+#### EL 3 Definitions for this subpart
+
+In this subpart,—
+
+**land sales provisions** means [sections CB 6A to CB 14](#DLM6662300) (which relate to amounts derived from disposals of land)
+
+**residential income** means the following amounts that a person derives for an income year in relation to residential land:
+
+- (a) rental income which is the amount of income the person derives under [sections CC 1 to CC 2](#DLM1512507) (which relate to amounts derived from the use of land) for the income year in relation to their residential portfolio:
+- (b) depreciation recovery income which is the amount that the person derives under [section CG 1](#DLM1512830) (Amount of depreciation recovery income) for the income year in relation to their residential portfolio:
+- (c) an amount of net income that the person would have for the corresponding tax year if their only income were income under the land sales provisions from a disposal of property in their residential portfolio:
+- (d) an amount of net income that the person would have for the corresponding tax year if their only income were income referred to in paragraphs (a) and (b) in relation to residential land to which [section EL 4](#LMS223669) does not apply because it is held on revenue account and falls within the exclusion set out in [section EL 10](#LMS223682)
+
+**residential land-rich entity** means—
+
+- (a) a close company, partnership, or look-through company if more than 50% of its assets by value are residential land, whether the land is owned directly or indirectly, *see* [section EL 19](#LMS223707):
+- (b) a trustee of a trust whose property includes residential rental property if more than 50% of the trust’s assets by value are residential land, whether the land is owned directly or indirectly, *see* [section EL 19](#LMS223707)
+
+**residential portfolio**—
+
+- (a) means 1 or more residential rental properties that a person holds in a portfolio for an income year; and
+- (b) includes a residential rental property that the person has included in their portfolio, whether or not they retain ownership of the property, in the period that—
+  - (i) starts at the beginning of the income year in which they first acquire a residential rental property that is included in their portfolio; and
+  - (ii) ends on the last day of the income year in which they dispose of the last of the residential rental properties included in their portfolio; and
+- (c) does not include a residential rental property in relation to which a person is applying the rules on a property-by-property basis under [section EL 6](#LMS223673)
+
+**residential rental property**—
+
+- (a) means residential land for which a person who owns the land is allowed a deduction relating to the use or disposal of the land; and
+- (b) includes land that, for a time in an income year, is residential land.
+
+acquire, amount, close company, deduction, depreciation recovery income, dispose, income, income year, land sales provisions, look-through company, net income, own, partnership, residential income, residential land, residential land-rich entity, residential portfolio, residential rental property, tax year, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section EL 3: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Allocation rules for residential rental property
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223669"></a>
+
+#### EL 4 Allocation of deductions for loss-making residential rental properties
+
+**When this section applies**
+
+(1) This section applies for an income year when a person is allowed a deduction for expenditure or loss incurred in relation to 1 or more properties in their residential portfolio, excluding any amount of a deduction under [section DB 23](#DLM1513625) (Cost of revenue account property).
+
+**Limited allocation**
+
+(2) The amount of the deduction that may be allocated to the income year must be no more than the amount of the person’s residential income for the income year.
+
+**Excess amounts carried forward**
+
+(3) To the extent to which the amount of the person’s deduction is more than their residential income, the excess amount is—
+
+- (a) suspended as a deduction for the income year; and
+- (b) carried forward to a later income year in which the person derives residential income; and
+- (c) added to the amount of the deduction for expenditure or loss referred to in subsection (1) for the later income year.
+
+**Relationship with sections EL 5, EL 6, and EL 7**
+
+(4) The application is modified by—
+
+- (a) [section EL 6](#LMS223673) when a person chooses to apply the rules in this subpart on a property-by-property basis:
+- (b) [sections EL 5](#LMS223671) and [EL 7](#LMS223675) when a person disposes of their residential portfolio or residential rental property, as applicable.
+
+amount, deduction, dispose, income year, loss, residential income, residential portfolio, residential rental property
+
+<details><summary>Amendment history</summary>
+
+- Section EL 4: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223671"></a>
+
+#### EL 5 When residential portfolios sold
+
+**When this section applies**
+
+(1) This section applies for an income year (the **current income year**) when a person—
+
+- (a) disposes of the last of the properties in their residential portfolio; and
+- (b) has an unused excess amount under [section EL 4(3)](#LMS223669) relating to their portfolio.
+
+**Disposal of fully-taxed portfolio: excess amounts released**
+
+(2) If the person derives income under the land sales provisions for the current income year or for an earlier income year from the disposal of each of the properties in their residential portfolio, any unused excess amount relating to the portfolio is released from the application of the limited allocation rule in [section EL 4(2)](#LMS223669) for the current income year. However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* [section EL 8](#LMS223677).
+
+**Disposal of incompletely-taxed portfolios: excess amounts carried forward**
+
+(3) If the person does not derive income under the land sales provisions for the current income year or for an earlier income year from the disposal of each of the properties in their residential portfolio, any unused excess amount relating to the portfolio—
+
+- (a) is an amount to which [section EL 4(3)](#LMS223669) continues to apply for income years in which the person derives residential income; and
+- (b) is treated as a deduction referred to in [section EL 4(1)](#LMS223669) that is transferred to another residential rental property for an income year in which the person derives residential income.
+
+**Basis of allocation**
+
+(4) For the purposes of subsection (3)(b), it does not matter whether the allocation of the transferred amount is made on a portfolio basis or on a property-by-property basis.
+
+amount, deduction, dispose, income, income year, land sales provisions, residential income, residential portfolio, residential rental property
+
+<details><summary>Amendment history</summary>
+
+- Section EL 5: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223673"></a>
+
+#### EL 6 Choosing to apply rules on property-by-property basis
+
+**Choosing other basis for calculation**
+
+(1) For the purposes of [section EL 4](#LMS223669), and despite the references there and in the definition of **residential income** in [section EL 3](#LMS223666) to residential portfolios, a person may choose to determine the amount of the deduction that may be allocated for an income year under section EL 4(2) in relation to a single property (**property A**), whether or not—
+
+- (a) they own residential rental properties other than property A:
+- (b) those other properties are included in a residential portfolio.
+
+**Property A: income and expenditure**
+
+(2) For the purposes of [section EL 4(3)](#LMS223669), both the income derived by the person and the expenditure or loss to which the deduction relates must relate solely to property A and to no other property of the person.
+
+**Property A: excess amounts carried forward**
+
+(3) An excess amount arising under [section EL 4(3)](#LMS223669) in relation to property A is—
+
+- (a) suspended as a deduction for the income year; and
+- (b) carried forward to a later income year in which the person derives residential income from property A; and
+- (c) added to the amount of the deduction for expenditure or loss referred to in [section EL 4(1)](#LMS223669) for the later income year.
+
+**Election requirements**
+
+(4) A person makes an election under subsection (1) by taking a tax position on that basis in their return of income for the income year in which the property becomes their residential rental property.
+
+**Effect of changes in tax positions**
+
+(5) The election remains in effect for income years in which the person continues to take the tax position but if the person changes their tax position, property A becomes a property included in a residential portfolio.
+
+**Transitional rule for property acquired before 2019–20 income year**
+
+(6) For the purposes of subsection (4), for residential rental property held at the start of the 2019–20 income year, the person must make the election referred to in subsection (1) in the return of income for that income year.
+
+amount, deduction, income, income year, loss, residential income, residential portfolio, residential rental property, return of income, tax position
+
+<details><summary>Amendment history</summary>
+
+- Section EL 6: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223675"></a>
+
+#### EL 7 When property A sold
+
+**When this section applies**
+
+(1) This section applies for an income year when a person—
+
+- (a) has chosen to apply the rules in this subpart on a property-by-property basis under [section EL 6](#LMS223673) to a particular property (**property A)**; and
+- (b) disposes of property A, whether or not it is residential rental property for the person at the time of the disposal; and
+- (c) has an unused excess amount under [section EL 4(3)](#LMS223669) relating to property A.
+
+**Taxed disposal of property A: excess amounts released**
+
+(2) If the person derives income under the land sales provisions from the disposal of property A, any unused excess amount relating to property A is released from the application of the limited allocation rule in [section EL 4(3)](#LMS223669) for the income year. However, this subsection does not apply in relation to an unused excess amount transferred from another property, *see* [section EL 8](#LMS223677).
+
+**Non-taxed disposal of property A: excess amounts carried forward**
+
+(3) If the person disposes of property A but does not derive income under the land sales provisions from the disposal, any unused excess amount relating to property A—
+
+- (a) is an amount to which [section EL 4(3)](#LMS223669) continues to apply for income years in which the person derives residential income; and
+- (b) is treated as a deduction referred to in [section EL 4(1)](#LMS223669) that is transferred to another residential rental property for an income year in which the person derives residential income.
+
+**Basis of allocation**
+
+(4) For the purposes of subsection (3)(b), it does not matter whether the allocation of the transferred amount is made on a portfolio basis or on a property-by-property basis.
+
+amount, deduction, dispose, income, income year, land sales provisions, residential income, residential rental property
+
+<details><summary>Amendment history</summary>
+
+- Section EL 7: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223677"></a>
+
+#### EL 8 Treatment of previously transferred amounts on fully-taxed disposals
+
+**When this section applies: transfers to portfolio properties**
+
+(1) This section applies when—
+
+- (a) an unused excess amount relating to a residential rental property or residential portfolio is treated as transferred under [section EL 5(3)(b)](#LMS223671) or [EL 7(3)(b)](#LMS223675) to a property that is included in another residential portfolio of a person; and
+- (b) the person disposes of the last of the properties in their portfolio, having derived income from each disposal.
+
+**When this section also applies: transfers to properties**
+
+(2) This section also applies when—
+
+- (a) an unused excess amount relating to a residential rental property or residential portfolio is treated as transferred under [section EL 5(3)(b)](#LMS223671) or [EL 7(3)(b)](#LMS223675) for use in relation to another of a person’s residential rental properties (**property B**) in relation to which the person has chosen under [section EL 6](#LMS223673) to apply the rules on a property-by-property basis; and
+- (b) the person disposes of property B, whether or not it is residential rental property for the person at the time of the disposal, and derives income for the income year from its disposal.
+
+**Treatment of transferred excess amounts**
+
+(3) The amount that would otherwise be released under [section EL 5(2)](#LMS223671) or [EL 7(2)](#LMS223675) is reduced by an amount equal to the total unused excess amount transferred.
+
+amount, dispose, income, income year, residential portfolio, residential rental property
+
+<details><summary>Amendment history</summary>
+
+- Section EL 8: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Exclusions from rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223680"></a>
+
+#### EL 9 Main home exclusion
+
+**General rule**
+
+(1) [Section EL 4](#LMS223669) does not apply to residential land of a person for an income year if more than 50% of the land is used for most of the income year by the person as their main home.
+
+**Beneficiaries**
+
+(2) Subsection (1) applies to trust property when—
+
+- (a) more than 50% of the land is used for most of the income year by a beneficiary of the trust as their main home; and
+- (b) a principal settlor of the trust does not have a separate main home.
+
+income year, principal settlor, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section EL 9: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223682"></a>
+
+#### EL 10 Exclusion for land held on revenue account
+
+**Land acquired for purposes of business relating to land**
+
+(1) [Section EL 4](#LMS223669) does not apply to residential land of a person that, when disposed of, will give rise to income of the person under [section CB 7](#DLM1512416) (Disposal: land acquired for purposes of business relating to land).
+
+**Income under land sales rules**
+
+(2) [Section EL 4](#LMS223669) does not apply to residential land of a person that, when disposed of, will give rise to income of the person under the land sales provisions other than [section CB 7](#DLM1512416), regardless of when the disposal occurs.
+
+**Notification**
+
+(3) In order for land to be excluded under subsection (2), the person must—
+
+- (a) notify the Commissioner that the land is held on revenue account by the date for filing their return of income for the later of—
+  - (i) the income year in which they acquire the land:
+  - (ii) the income year in which the land becomes land that, when disposed of, will give rise to income under the land sales provisions:
+  - (iii) for land that is held at the start of the 2019–20 income year and is land that, when disposed of, will give rise to income under the land sales provisions, the 2019–20 income year:
+- (b) be able to identify separately the deductions relating to the land.
+
+**When separate identification not required**
+
+(4) Subsection (3)(b) does not apply to a person if all of their residential land, other than land excluded under subsection (1) and [sections EL 9](#LMS223680), [EL 12](#LMS223686), and [EL 13](#LMS223688),—
+
+- (a) has given rise to income of the person under the land sales provisions:
+- (b) will give rise to income under the land sales provisions, regardless of when the disposal occurs, and they have notified the Commissioner as described in subsection (3)(a).
+
+acquire, Commissioner, deduction, dispose, income, income year, land sales provisions, notify, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section EL 10: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223684"></a>
+
+#### EL 11 Exclusion for property held by certain persons and entities
+
+[Section EL 4](#LMS223669) does not apply to residential land owned by—
+
+- (a) a company other than a close company:
+- (b) a person or entity listed in [schedule 36](#DLM1523394) (Government enterprises).
+
+close company, company, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section EL 11: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223686"></a>
+
+#### EL 12 Exclusion for mixed-use assets
+
+[Section EL 4](#LMS223669) does not apply to residential land of a person for an income year when the land is an asset referred to in [section DG 3](#DLM5494506) (Meaning of asset for this subpart).
+
+asset, income year, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section EL 12: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223688"></a>
+
+#### EL 13 Exclusion for property provided as employee accommodation
+
+**Accommodation connected with employment or service**
+
+(1) [Section EL 4](#LMS223669) does not apply to residential land of a person that is property that a person provides to their employees or other workers for accommodation in connection with their employment or service.
+
+**Associated employees or workers**
+
+(2) Subsection (1) does not apply if the employees or other workers are associated with the person, unless it is necessary for the person to provide the accommodation because of the nature or remoteness of a business carried on by them.
+
+associated person, business, employee, employment, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section EL 13: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Application of rules by certain entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223691"></a>
+
+#### EL 14 Continuity rules for companies
+
+Despite [sections EL 4](#LMS223669),[EL 5](#LMS223671), [EL 7](#LMS223675), and [EL 16](#LMS223696), a company may not allocate an unused excess amount to a later income year if [sections IA 5](#DLM1517695) and [IP 3](#DLM1517785) (which relate to tax losses carried forward) would apply to restrict the carrying forward of the amount to the later income year, treating the amount as if it were an unused tax loss component.
+
+amount, company, income year, tax loss component
+
+<details><summary>Amendment history</summary>
+
+- Section EL 14: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223693"></a>
+
+#### EL 15 Transfers between companies in wholly-owned groups
+
+**Transferring unused amounts**
+
+(1) If a company (**company A**) that is part of a wholly-owned group of companies has an unused excess amount carried forward under [section EL 4(3)](#LMS223669), [EL 5(3)](#LMS223671), or [EL 7(3)](#LMS223675) for an income year, the company may transfer some or all of the excess amount to another company (**company B**) in the group.
+
+**Company B’s deduction**
+
+(2) The amount transferred is treated as a deduction for expenditure or loss referred to in [section EL 4(1)](#LMS223669) of company B in relation to a residential rental property of company B for an income year in which company B derives residential income.
+
+**When transfers made**
+
+(3) The transfer of an excess amount is treated as made when both company A and company B take tax positions on that basis in their returns of income for the relevant income year.
+
+amount, company, deduction, income year, residential income, residential rental property, return of income, wholly-owned group of companies
+
+<details><summary>Amendment history</summary>
+
+- Section EL 15: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Interposed entities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223696"></a>
+
+#### EL 16 Interests in residential land-rich entities
+
+**When this section applies**
+
+(1) This section applies when a person—
+
+- (a) has borrowed money and used it to acquire an interest in an entity that is, for an income year, a residential land-rich entity; and
+- (b) has interest expenditure for the income year in relation to the amount borrowed for which they are allowed a deduction.
+
+**Excess amounts carried forward**
+
+(2) To the extent to which the portion of the person’s interest expenditure calculated under [section EL 17(1)](#LMS223702) is more than their share of net residential income calculated under section EL 17(3), the excess amount is—
+
+- (a) suspended as a deduction for the income year; and
+- (b) carried forward to a later income year in which the person derives income that is—
+  - (i) residential income:
+  - (ii) a distribution from the entity to the extent to which the distribution relates to residential land; and
+- (c) added to the amount of the interest expenditure referred to in subsection (1)(b) for the later income year.
+
+**Modifications**
+
+(3) The application of this section and [section EL 17](#LMS223702) is modified by [section EL 18](#LMS223704) when the entity is a partnership or a look-through company.
+
+acquire, amount, deduction, income, income year, interest, look-through company, partnership, residential income, residential land, residential land-rich entity
+
+<details><summary>Amendment history</summary>
+
+- Section EL 16: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223702"></a>
+
+#### EL 17 Calculations for section EL 16
+
+**Calculation of interest expenditure**
+
+(1) For the purposes of [section EL 16(2)](#LMS223696), the person’s interest expenditure is calculated using the formula—
+
+applied capital percentage × interest on borrowings.
+
+**Definition of items**
+
+(2) In the formula in subsection (1),—
+
+- (a) **applied capital percentage** is the percentage of the entity’s capital, as at the end of the income year, that it has used to acquire residential rental property:
+- (b) **interest on borrowings** is the amount of expenditure on interest that the person has incurred for the income year in relation to the amount borrowed.
+
+**Calculation of share of net residential income**
+
+(3) For the purposes of [section EL 16(2)](#LMS223696), the person’s share of net residential income is calculated using the formula—
+
+person’s interest × entity’s net residential income.
+
+**Definition of items**
+
+(4) In the formula in subsection (3),—
+
+- (a) **person’s interest** is, as applicable,—
+  - (i) when the entity is a company, the person’s voting interest in the company measured at the end of the income year:
+  - (ii) when the entity is the trustee of a trust, the value of the person’s interest in residential rental property that is trust property as a percentage of the trust’s assets, measured at the end of the income year:
+- (b) **entity’s net residential income** is the amount of the net income for the corresponding tax year that the entity would have in the absence of [section EL 4](#LMS223669), if the only income derived by the entity were residential income.
+
+acquire, amount, company, income, income year, interest, net income, residential income, residential rental property, tax year, trustee, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section EL 17: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223704"></a>
+
+#### EL 18 Modifications when entities transparent
+
+For the purposes of [sections EL 16](#LMS223696) and [EL 17](#LMS223702), if the entity is a partnership or a look-through company,—
+
+- (a) the person’s residential income for the income year is treated as their share of net residential income under [section EL 17(3)](#LMS223702) unless paragraph (b)(ii) applies to modify the calculation of net residential income:
+- (b) when the entity has chosen under [section EL 6](#LMS223673) to apply the rules in this subpart on a property-by-property basis for a particular property (**property A**), the formulas in [section EL 17](#LMS223702) are modified as follows:
+  - (i) the item **applied capital percentage** in [section EL 17(2)(a)](#LMS223702) is read as if the residential rental property were property A; and
+  - (ii) the residential income derived by the person for the income year from property A is treated as their share of net residential income under [section EL 17(3)](#LMS223702).
+
+income year, look-through company, partnership, residential income, residential rental property
+
+<details><summary>Amendment history</summary>
+
+- Section EL 18: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223707"></a>
+
+#### EL 19 Valuation of assets
+
+**Methods of valuation**
+
+(1) For the purposes of [section EL 17](#LMS223702) and the definition of **residential land-rich entity** in [section EL 3](#LMS223666), an asset of a person or entity is valued at the end of an income year using,—
+
+- (a) for land, including an improvement to land, the amount set out in subsection (2):
+- (b) for property with an adjusted tax value, its adjusted tax value:
+- (c) for other property, its market value.
+
+**Valuation of land**
+
+(2) For the purposes of subsection (1)(a), the value of land is the following amount, as applicable:
+
+- (a) the amount established by the later of—
+  - (i) the land’s most recent capital value or annual value as set by a local authority; or
+  - (ii) either the cost of the land on acquisition or, if the transaction involves an associated person, its market value:
+- (b) for a leasehold estate in land, the market value of the land which the person may establish through a valuation made by a registered valuer no more than 3 years before the end of the income year.
+
+adjusted tax value, amount, associated person, income year, land, leasehold estate, local authority, residential land-rich entity
+
+<details><summary>Amendment history</summary>
+
+- Section EL 19: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+### Allocation rules for bright-line disposals of land
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS223711"></a>
+
+#### EL 20 Allocation of deductions related to bright-line disposals of residential land
+
+**When this section applies**
+
+(1) This section applies for an income year when a person—
+
+- (a) derives income under [section CB 6A](#DLM6662300) (Disposal within 5 years: bright-line test for residential land); and
+- (b) is allowed a deduction under [section DB 23](#DLM1513625) (Cost of revenue account property) in relation to the land.
+
+**Limited allocation**
+
+(2) The amount of the deduction that may be allocated to the income year must be no more than the amount calculated using the formula—
+
+bright-line income + net income from land.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **bright-line income** is the amount of income that the person derives for the income year under [section CB 6A](#DLM6662300):
+- (b) **net income from land** is the amount of net income that the person would have for the corresponding tax year if their only income were income under [sections CB 6 to CB 14](#DLM1512414) (which relate to amounts derived from the disposals of land).
+
+**Excess amounts carried forward**
+
+(4) To the extent to which the amount of the person’s deduction is more than the amount calculated under subsection (2), the excess amount is—
+
+- (a) suspended as a deduction for the income year; and
+- (b) carried forward to a later income year in which the person derives—
+  - (i) income referred to in subsection (1)(a):
+  - (ii) income under [sections CB 6 to CB 14](#DLM1512414); and
+- (c) added to the amount of the deduction referred to in subsection (1)(b) for the later income year.
+
+**Disposals to associated persons**
+
+(5) Subsections (6) and (7) apply when a person disposes of land described in subsection (1)(a) to an associated person.
+
+**Limited allocation for associated disposals**
+
+(6) Despite subsection (2), the amount of the person’s deduction for the income year of the disposal must be no more than the amount of the bright-line income referred to in subsection (3)(a) that they derive from the disposal.
+
+**Expenditure of associated persons**
+
+(7) To the extent to which the amount of the person’s deduction under subsection (6) is more than the bright-line income derived by the person, the excess amount is treated as expenditure of the associated person incurred in acquiring the land.
+
+amount, associated person, deduction, dispose, income, income year, net income, residential land, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section EL 20: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 62(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) (and see [section 62(2) and (3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS191971) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 <a id="DLM5502523"></a>
 
 ### Subpart EM Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests
@@ -36440,6 +37140,10 @@ excepted financial arrangement, financial arrangement, legal defeasance
 
 (11B) A look-through interest for a look-through company is an excepted financial arrangement.
 
+**Assignment and return of emissions units as part of loan**
+
+(11C) An arrangement for the assignment of a pre-1990 forest land emissions unit by the holder to a person who is not an associated person (the **lender**) and for the later assignment of the same or another New Zealand emissions unit by the lender to the holder, as part of a financial arrangement that is a loan to the holder by the lender, is an excepted financial arrangement that is subject to [section EW 52B](#LMS223632).
+
 **Share-lending arrangement**
 
 (12) A share-lending arrangement is an excepted financial arrangement.
@@ -36534,6 +37238,8 @@ agreement for the sale and purchase of property or services, arrangement, bloods
 - Section EW 5(8): amended, on 1 July 2010, by [section 132(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(11B) heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 56(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425549) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(11B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 56(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425549) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EW 5(11C) heading: inserted (with effect on 1 April 2018), on 26 June 2019, by [section 63(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136980) (and see [section 63(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136980) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EW 5(11C): inserted (with effect on 1 April 2018), on 26 June 2019, by [section 63(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136980) (and see [section 63(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136980) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EW 5 list of defined terms **emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 132(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms **ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 132(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms **life financial reinsurance**: inserted, on 1 July 2010, by [section 132(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -37108,7 +37814,7 @@ amount, binding ruling, Commissioner, company, derivative instrument, financial 
 
 (3) *\[Repealed\]*
 
-amount, associated person, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, foreign ASAP, group of companies, IFRS, notify, NZIAS 39, return of income
+amount, associated person, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, foreign ASAP, group of companies, IFRS, notify, return of income
 
 2004 No 35 [s EW 15E(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -37126,7 +37832,7 @@ amount, associated person, business, Commissioner, company, derivative instrumen
 - Section EW 15F(3): repealed (with effect on 1 October 2008), on 6 October 2009, by [section 137(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms **associated person**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 137(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400317) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 77(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736061) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EW 15F list of defined terms **NZIAS 39**: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 15F list of defined terms **NZIAS 39**: repealed, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -38984,6 +39690,59 @@ financial arrangement, financial arrangements rules, identical share, original s
 
 2004 No 35 s [EW 52B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS223632"></a>
+
+#### EW 52B Excepted financial arrangements involving pre-1990 forest land emissions units
+
+**When this section applies**
+
+(1) This section applies to an arrangement that is an excepted financial arrangement under [section EW 5(11C)](#DLM1515242) and under which—
+
+- (a) the holder (the **unit holder**) of a pre-1990 forest land emissions unit (the **original unit**) is required to make an assignment of the original unit (the **security assignment**) to a person who is not an associated person (the **lender**); and
+- (b) the lender is required to make a later assignment (the **security return**) of a New Zealand emissions unit (the **returned unit**) to the unit holder.
+
+**Unit holder treated as continuing to hold pre-1990 forest land emissions unit**
+
+(2) The unit holder is treated as continuing to hold a pre-1990 forest land emissions unit for the period beginning with the day on which the arrangement begins and ending with the day given by subsection (3) for the security assignment, subject to subsections (4) and (5).
+
+**Timely security return**
+
+(3) Subsection (4) applies if the security return occurs on or before the day that is the earlier of—
+
+- (a) the day on which the security return is required under the arrangement:
+- (b) the day on which the arrangement comes to an end.
+
+**Effect of timely security return**
+
+(4) If the unit holder receives a returned unit under the arrangement on or before the day given by subsection (3),—
+
+- (a) the returned unit is treated as being the original unit; and
+- (b) the unit holder is treated as continuing to hold the original unit for the period beginning with the day on which the arrangement begins and ending with the day of the security return; and
+- (c) the original unit and the returned unit are treated as having a value for the unit holder equal to the cost of the original unit for the unit holder immediately before the arrangement begins; and
+- (d) the original unit and the returned unit are treated as having a value for the lender of—
+  - (i) the cost of the original unit for the unit holder immediately before the arrangement begins, for the security assignment and the security return:
+  - (ii) zero, for an assignment of the original unit other than the security return.
+
+**Effect of failure to make timely security return**
+
+(5) If the unit holder does not receive a returned unit under the arrangement on or before the day given by subsection (3),—
+
+- (a) the original unit is treated as being assigned to the lender on the day of the security assignment; and
+- (b) the unit holder is treated as ceasing to hold the original unit from the day of the security assignment; and
+- (c) the original unit is treated as having a value for the unit holder and the lender at the time of the security assignment equal to the market value of the original unit for the unit holder immediately before the arrangement begins.
+
+**Relationship with section ED 1**
+
+(6) Subsections (4)(c) and (d) and (5)(c) override [sections EA 1(4)(c)](#DLM1514268) and [ED 1](#DLM1514483) (which relate to the valuation of excepted financial arrangements).
+
+arrangement, associated person, emissions unit, excepted financial arrangement, New Zealand emissions unit, pre-1990 forest land emissions unit
+
+<details><summary>Amendment history</summary>
+
+- Section EW 52B: inserted (with effect on 1 April 2018), on 26 June 2019, by [section 64(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136983) (and see [section 64(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136983) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 ### One kind of avoidance
 
 <a id="DLM1515370"></a>
@@ -40153,7 +40912,7 @@ gross + arrangement − apportioned funding income.
 - (b) a derivative instrument—
   - (i) that is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
   - (ii) that is not entered in the ordinary course of a business of the CFC:
-  - (iii) to the extent to which the income is from a hedging relationship, of a type referred to in NZIAS 39, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
+  - (iii) to the extent to which the income is from a hedging relationship, of a type referred to in IFRS 9, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
 
 **Apportioned funding income**
 
@@ -40311,7 +41070,7 @@ gross + arrangement − apportioned funding income.
 - (a) is not a CFC and is not associated with the CFC; and
 - (b) is not associated with a person who has owned the property while it had a link with New Zealand.
 
-accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, attributable FIF income method, attributed PIE income, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, excluded income, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, group of persons, hire purchase agreement, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, market value circumstance, market value interest, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, taxed CFC connection, telecommunications service, voting interest
+accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, attributable FIF income method, attributed PIE income, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, excluded income, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, group of persons, hire purchase agreement, IFRS 9, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, market value circumstance, market value interest, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, taxed CFC connection, telecommunications service, voting interest
 
 <details><summary>Amendment history</summary>
 
@@ -40326,6 +41085,7 @@ accounting period, agreement for the sale or purchase of property or services, a
 - Section EX 20B(3)(o): added, on 29 August 2011, by [section 36(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819622) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B(3)(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 19(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4)(b)(iii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4B) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(4B): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 86(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047341) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -40355,6 +41115,7 @@ accounting period, agreement for the sale or purchase of property or services, a
 - Section EX 20B list of defined terms **attributed PIE income**: inserted, on 29 August 2011, by [section 36(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819622) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B list of defined terms **excluded income**: inserted, on 29 August 2011, by [section 36(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819622) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B list of defined terms **group of persons**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B list of defined terms **IFRS 9**: inserted, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 20B list of defined terms **market value circumstance**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms **market value interest**: inserted (with effect on 30 June 2009), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms **taxed CFC connection**: inserted (with effect on 1 July 2009), on 7 May 2012, by [section 19(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324028) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -41339,17 +42100,17 @@ accounting period, annual gross income, associated non-attributing active CFC, a
 - (c) income from a royalty:
 - (d) income from rent:
 - (e) income, other than rent or interest, from a finance lease or operating lease:
-- (f) income or loss from a financial asset, other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, in the form of—
+- (f) income or loss from a financial asset, other than a derivative as defined in IFRS 9 or a share that is not revenue account property, in the form of—
   - (i) a change in the reported fair value of the asset:
-  - (ii) a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
+  - (ii) a gain or loss on the derecognition, as defined in IFRS 9, of the asset:
   - (iii) *\[Repealed\]*
 - (fb) a foreign exchange gain or loss on—
-  - (i) a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
-  - (ii) a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
-- (g) income or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
+  - (i) a financial asset other than a derivative as defined in IFRS 9 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+  - (ii) a financial asset or financial liability other than a derivative as defined in IFRS 9 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
+- (g) income or loss from a derivative instrument, as defined in IFRS 9, and included in the CFC's statement of income—
   - (i) if the instrument is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
   - (ii) if the instrument is not entered in the ordinary course of a business of the CFC:
-  - (iii) to the extent to which the income or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the numerator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
+  - (iii) to the extent to which the income or loss is from a hedging relationship, of a type referred to in IFRS 9, with an amount that would change the numerator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
 - (h) income or gains from a business of insurance, including income or gains from property used to back insurance assets.
 
 **Added passive**
@@ -41385,17 +42146,17 @@ accounting period, annual gross income, associated non-attributing active CFC, a
   - (ii) revenue, if subparagraph (i) does not apply:
 - (ab) income from rent:
 - (b) income, other than rent, from a finance lease or operating lease:
-- (c) a gain or loss on a financial asset, other than a derivative as defined in NZIAS 39 or a share not on revenue account, in the form of—
+- (c) a gain or loss on a financial asset, other than a derivative as defined in IFRS 9 or a share not on revenue account, in the form of—
   - (i) a change in the reported fair value of the asset:
-  - (ii) a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
+  - (ii) a gain or loss on the derecognition, as defined in IFRS 9, of the asset:
   - (iii) *\[Repealed\]*
 - (cb) a foreign exchange gain or loss on—
-  - (i) a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
-  - (ii) a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
-- (d) a gain or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
+  - (i) a financial asset other than a derivative as defined in IFRS 9 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+  - (ii) a financial asset or financial liability other than a derivative as defined in IFRS 9 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
+- (d) a gain or loss from a derivative instrument, as defined in IFRS 9, and included in the CFC's statement of income—
   - (i) if the derivative instrument is held in the course of a business of the CFC for the purpose of dealing with the derivative instrument:
   - (ii) if the derivative instrument is not entered in the ordinary course of a business of the CFC:
-  - (iii) to the extent to which the gain or loss is from a hedging relationship, of a type referred to in NZIAS 39, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
+  - (iii) to the extent to which the gain or loss is from a hedging relationship, of a type referred to in IFRS 9, with an amount that would change the denominator of the formula in subsection (5) or with a transaction producing such an amount of income or gain:
 - (e) income or a gain from a business of insurance, including from property used to back insurance assets, if the applicable accounting standard is not former generally accepted accounting practice without IFRS.
 
 **Added revenue**
@@ -41416,7 +42177,7 @@ accounting period, annual gross income, associated non-attributing active CFC, a
 - (c) income from a supply of personal services that is included in the item reported revenue, and in the attributable CFC amount for the accounting period under [section EX 20B(3)(h)](#DLM2547211):
 - (d) income or loss from a share that is not revenue account property under this Act in the form of—
   - (i) a change in the reported fair value of the share:
-  - (ii) income or loss on the derecognition, as defined in NZIAS 39, of the share:
+  - (ii) income or loss on the derecognition, as defined in IFRS 9, of the share:
   - (iii) a foreign exchange gain or loss on the share:
 - (db) income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (2)(b)(ii):
 - (e) income derived from another CFC that—
@@ -41442,7 +42203,7 @@ accounting period, annual gross income, associated non-attributing active CFC, a
   - (ii) preparation of the accounts with an intent to mislead:
   - (iii) incompetence of the auditor.
 
-accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, finance lease, financial arrangement, financial asset, financial liability, fixed establishment, former generally accepted accounting practice without IFRS, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection, wholly-owned group of companies
+accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, finance lease, financial arrangement, financial asset, financial liability, fixed establishment, former generally accepted accounting practice without IFRS, group of companies, IFRS, IFRS 9, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection, wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
@@ -41454,8 +42215,14 @@ accounting period, associated non-attributing active CFC, attributable CFC amoun
 - Section EX 21E(3)(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(4)(g)(ii): amended (with effect on 30 June 2009), by [section 91(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(4)(h): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)(f): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)(f)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(7)(f)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(7)(fb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(7)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)(fb)(i): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)(fb)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)(g): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(7)(g)(iii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(7)(g)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(8)(e): added, on 29 August 2011, by [section 38](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819624) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 21E(9)(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 27(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -41463,10 +42230,17 @@ accounting period, associated non-attributing active CFC, attributable CFC amoun
 - Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)(a)(i): amended, on 1 April 2014, by [section 94(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(10)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 27(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(10)(c): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)(c)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(10)(c)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(9)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(10)(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(10)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(10)(cb)(i): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)(cb)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)(d): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 21E(10)(d)(iii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by [section 28(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516230) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)(e): amended, on 1 April 2014, by [section 94(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)(d)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E(12)(db): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by [section 91(11)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(12)(f): amended, on 1 April 2014, by [section 94(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(12)(g): amended, on 1 April 2014, by [section 94(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -41474,6 +42248,7 @@ accounting period, associated non-attributing active CFC, attributable CFC amoun
 - Section EX 21E list of defined terms **financial liability**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 91(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms **fixed establishment**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 91(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 94(5)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740483) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E list of defined terms **IFRS 9**: inserted, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 21E list of defined terms **taxed CFC connection**: inserted (with effect on 1 July 2009), on 7 May 2012, by [section 27(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324031) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E list of defined terms **wholly-owned group of companies**: inserted (with effect on 30 June 2009), on 30 June 2014, by [section 91(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047352) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -42439,11 +43214,11 @@ amount, FIF income, life insurance policy, New Zealand resident, year
 - (b) a non-participating redeemable share:
 - (c) an interest in a non-resident holding directly or indirectly assets of which 80% or more by value at a time in the income year—
   - (i) consist of fixed-rate foreign equities, or financial arrangements providing funds to a person; and
-  - (ii) are denominated in New Zealand dollars or, under NZIAS 39, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
+  - (ii) are denominated in New Zealand dollars or, under IFRS 9, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 - (cb) an interest in a non-resident if—
   - (i) the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate foreign equities or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
   - (ii) the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring [section HL 10(4)](#DLM1517522) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
-  - (iii) the interest is, under NZIAS 39, a hedged item having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
+  - (iii) the interest is, under IFRS 9, a hedged item having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 - (d) a share that involves an obligation—
   - (i) of another person to provide to the investor, directly or indirectly through an arrangement, an amount that is more than the issue price of the share; and
   - (ii) that is non-contingent or subject to a contingency that is sufficiently remote to be immaterial:
@@ -42466,7 +43241,7 @@ amount, FIF income, life insurance policy, New Zealand resident, year
   - (ii) a trust with a trustee who settles property on the relevant trust, directly or through the trustees of other trusts; and
 - (b) is not the trustee of a trust.
 
-accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, dividend, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, non-resident, pay, PIE, portfolio investment entity, recognised exchange, related, request, returning share transfer, share, share supplier, share user, shareholder, structured arrangement, superannuation scheme, tax, trustee
+accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, dividend, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, IFRS 9, income, income year, loss, market value, non-resident, pay, PIE, portfolio investment entity, recognised exchange, related, request, returning share transfer, share, share supplier, share user, shareholder, structured arrangement, superannuation scheme, tax, trustee
 
 2004 No 35 s [EX 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42498,9 +43273,11 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46(10)(a): amended, on 29 March 2018 (with effect on 30 June 2009), by [section 88(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12305) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 46(10)(c): substituted, on 1 April 2008, by [section 392(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(10)(c)(i): amended (with effect on 1 April 2009), on 7 December 2009, by [section 30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 46(10)(c)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 173(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(cb)(i): amended (with effect on 1 April 2009), on 7 December 2009, by [section 30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 173(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10)(cb)(iii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 46(10)(db): inserted, on 1 July 2018, by [section 15(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) (and see [section 15(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46(11) heading: amended, on 1 April 2008, by [section 392(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(11): amended (with effect on 1 April 2008), on 30 June 2014, by [section 94](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736087) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -42516,6 +43293,7 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46 list of defined terms **foreign PIE**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 173(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **gifting settlor**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 46 list of defined terms **IFRS 9**: inserted, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 46 list of defined terms **non-resident**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46 list of defined terms **pay**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -42648,16 +43426,16 @@ net attributable FIF income or loss × income interest.
 - (d) [section EX 20B(12)(a)](#DLM2547211) required that the financial arrangement or agreement be an agreement by the CFC to lend money to a foreign company meeting the requirements of [section EX 50(4C)](#DLM1515572):
 - (e) [section EX 21C(2)(a)](#DLM2550751) required—
   - (i) the interest holder or other person to have accounts that include the accounts of the CFC, including by proportionate consolidation under NZIAS 31:
-  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the CFC under NZIAS 39, or include amounts recognised under the equity method in NZIAS 28 or NZIAS 31, and the CFC to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
+  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the CFC under IFRS 9, or include amounts recognised under the equity method in NZIAS 28 or NZIAS 31, and the CFC to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
 - (f) [section EX 21C(3)(a)](#DLM2550751) required—
   - (i) the interest holder or other person to have accounts that include the accounts of the members of the test group, including by proportionate consolidation under NZIAS 31:
-  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the members under NZIAS 39, or include amounts recognised under the equity method in NZIAS 28 or NZIAS 31, and the members to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
+  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the members under IFRS 9, or include amounts recognised under the equity method in NZIAS 28 or NZIAS 31, and the members to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
 - (g) [section EX 21C(4)(a)](#DLM2550751) required—
   - (i) the interest holder or other person to have accounts that include the accounts of the CFC, including by proportionate consolidation under the IFRSE corresponding to NZIAS 31:
-  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the CFC under the IFRSE corresponding to NZIAS 39, or include amounts recognised under the equity method in the IFRSE corresponding to NZIAS 28 or NZIAS 31, and the CFC to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
+  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the CFC under the IFRSE corresponding to IFRS 9, or include amounts recognised under the equity method in the IFRSE corresponding to NZIAS 28 or NZIAS 31, and the CFC to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
 - (h) [section EX 21C(5)(a)](#DLM2550751) required—
   - (i) the interest holder or other person to have accounts that include the accounts of the members of the test group, including by proportionate consolidation under the IFRSE corresponding to NZIAS 31:
-  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the members under the IFRSE corresponding to NZIAS 39, or include amounts recognised under the equity method in the IFRSE corresponding to NZIAS 28 or NZIAS 31, and the members to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
+  - (ii) the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the members under the IFRSE corresponding to IFRS 9, or include amounts recognised under the equity method in the IFRSE corresponding to NZIAS 28 or NZIAS 31, and the members to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of [section EX 21C(8)](#DLM2550751) for accounts prepared under those principles in the United States of America:
 - (i) [section EX 21D(1)(a)](#DLM2550753) required that none of the other companies in the test group be a CFC:
 - (j) [section EX 21D(1)(b)](#DLM2550753) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
 - (k) [section EX 21D(3)(b)](#DLM2550753) were omitted:
@@ -42665,12 +43443,12 @@ net attributable FIF income or loss × income interest.
 - (m) [section EX 21E(2)(c)](#DLM2550756) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
 - (n) [section EX 21E(2)(d)](#DLM2550756) were omitted:
 - (o) [section EX 21E(4)(c)](#DLM2550756) were omitted:
-- (p) the references in [section EX 21E(7)(f) and (g)](#DLM2550756) to “NZIAS 39” were to “whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles”:
+- (p) the references in [section EX 21E(7)(f) and (g)](#DLM2550756) to “IFRS 9” were to “whichever is appropriate of IFRS 9, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles”:
 - (q) [section EX 21E(9)(a)](#DLM2550756) required that an amount in the category be a dividend that is—
   - (i) not included in the attributable CFC amount for the accounting period under [section EX 20B(3)(a) to (c)](#DLM2547211); and
   - (ii) paid by a company other than 1 from which the person does not have additional FIF income or loss under subsection (6) because of the application of subsection (7B)(b):
-- (r) the references in [section EX 21E(10)(c) and (d)](#DLM2550756) to “NZIAS 39” were to “whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles”:
-- (s) the references in [section EX 21E(12)(d)](#DLM2550756) to “NZIAS 39” were to “whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles”:
+- (r) the references in [section EX 21E(10)(c) and (d)](#DLM2550756) to “IFRS 9” were to “whichever is appropriate of IFRS 9, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles”:
+- (s) the references in [section EX 21E(12)(d)](#DLM2550756) to “IFRS 9” were to “whichever is appropriate of IFRS 9, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles”:
 - (t) the reference in [section EX 21E(12)(g)](#DLM2550756) to “NZIAS 32” were a reference to “whichever is appropriate of NZIAS 32, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles”.
 
 **Requirements for foreign company making payments to FIF**
@@ -42724,7 +43502,7 @@ interest × FIF’s FIF income or loss.
 - (a) the amounts required to be included in the items are—
   - (i) amounts recognised in profit and loss under the equity method under whichever is appropriate of NZIAS 28, NZIAS 31, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America:
   - (ii) amounts recognised in profit or loss under proportionate consolidation under whichever is appropriate of NZIAS 31, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America:
-  - (iii) dividends and net fair value changes recognised in profit or loss in relation to investments accounted for under whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America; and
+  - (iii) dividends and net fair value changes recognised in profit or loss in relation to investments accounted for under whichever is appropriate of IFRS 9, an equivalent IFRSE, and an equivalent standard or principle in the generally accepted accounting principles in the United States of America; and
 - (b) an interest holder must not use the result of the test applied to the FIF and a foreign company as a member of a grouping of foreign companies if the interest holder uses for the period a result of the test applied to the FIF and a different grouping of foreign companies.
 
 **Application of CFC rules tax credit rules**
@@ -42752,7 +43530,7 @@ interest × FIF’s FIF income or loss.
 
 (12) Subsection (10) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person’s income interest or any other reason.
 
-accounting period, attributable FIF income method, amount, attributed CFC income, attributing interest, CFC, FIF, FIF income, FIF loss, foreign company, income interest, income tax, indirect attributing interest, loss, net attributable CFC income, net attributable FIF income, non-attributing active CFC, non-complying trust, non-resident, NZIAS 28, NZIAS 31, NZIAS 39, quarter, tax, taxable distribution, taxed FIF connection, voting interest
+accounting period, attributable FIF income method, amount, attributed CFC income, attributing interest, CFC, FIF, FIF income, FIF loss, foreign company, IFRS 9, income interest, income tax, indirect attributing interest, loss, net attributable CFC income, net attributable FIF income, non-attributing active CFC, non-complying trust, non-resident, NZIAS 28, NZIAS 31, quarter, tax, taxable distribution, taxed FIF connection, voting interest
 
 2004 No 35 [s EX 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42765,6 +43543,13 @@ accounting period, attributable FIF income method, amount, attributed CFC income
 - Section EX 50(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4B): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50(4B)(e)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 50(4B)(f)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 50(4B)(g)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 50(4B)(h)(ii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 50(4B)(p): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 50(4B)(r): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EX 50(4B)(s): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 50(4C) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4C): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4C)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by [section 52(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256333) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -42780,17 +43565,19 @@ accounting period, attributable FIF income method, amount, attributed CFC income
 - Section EX 50(7B)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 48(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691328) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 50(7C) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 48(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691328) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 50(7C): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 48(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691328) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7C)(a)(iii): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 50(9)(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 35(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms **branch equivalent income**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms **IFRS 9**: inserted, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 50 list of defined terms **indirect attributing interest**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 148(2)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391724) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 50 list of defined terms **net attributable CFC income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms **net attributable FIF income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms **non-attributing active CFC**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms **NZIAS 28**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms **NZIAS 31**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms **NZIAS 39**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms **NZIAS 39**: repealed, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EX 50 list of defined terms **taxed FIF connection**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 148(2)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391724) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 50 list of defined terms **taxed FIF relationship**: repealed (with effect on 1 April 2014), on 24 February 2016, by [section 148(2)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391724) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 50 list of defined terms **voting interest**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 35(8)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324040) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -46148,15 +46935,23 @@ actuarially determined, amount, best estimate assumptions, claim, existing busin
 - (a) for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that—
   - (i) starts on the grandparenting start day; and
   - (ii) finishes on the day that the policy ceases to be in force:
-- (b) for a life insurance policy for which the premium is set for a continuous period beginning before the grandparenting start day and for which the premium does not go up in that period (the **continuous rate period**) ignoring any increase directly linked to the percentage change in the consumer price index if that increase was the subject of agreement before the grandparenting start day, the period that starts on the grandparenting start day and ends on the later of the following:
-  - (i) the day that is the last day of the continuous rate period:
-  - (ii) whichever day described in paragraph (c)(i) and (ii) is earlier:
+- (b) for a life insurance policy for which the premium is set for a continuous period (the **continuous rate period**) beginning before the grandparenting start day, and for which there is no increase in the premium during the continuous rate period other than an increase meeting the requirements of subsection (5BA), the period that—
+  - (i) starts on the grandparenting start day; and
+  - (ii) ends on the later of the day that is the last day of the continuous rate period and whichever day described in paragraph (c)(i) and (ii) is earlier:
 - (c) for a life insurance policy for which the premium may vary each year, the period that starts on the grandparenting start day and ends on the earlier of the following:
   - (i) the day that the policy expires:
   - (ii) the day that is before the 5 years anniversary of the grandparenting start day:
 - (d) for a life insurance policy for which the premium may vary each year, the period that starts on the grandparenting start day and ends on the earlier of the following:
   - (i) the day that the policy expires:
   - (ii) the day that is before the 3 years anniversary of the grandparenting start day.
+
+**Requirements under subsection (5)(b) for premium increase**
+
+(5BA) The requirements referred to in subsection (5)(b) for an increase in the premium under a life insurance policy in a year in the continuous rate period are that—
+
+- (a) the increase is made under an agreement entered into before the grandparenting start day; and
+- (b) the increase arises from a policy benefit that produces an increase, under a formula in the agreement, in the sum assured under the policy; and
+- (c) the increase in the sum assured under the policy during the year does not exceed the greater of 3% and the percentage change in the consumer price index during the period consisting of the last 4 quarters preceding the year.
 
 **When this section does not apply: life insurance cover increase for whole cover review period**
 
@@ -46232,7 +47027,7 @@ premiums − total net reserving amounts − (1.2 × expected death strain).
   - (i) the employer is required to offer an employee who is a member of the relevant class the opportunity to join the life insurance policy; and
   - (ii) the life insurer and the employer have entered an agreement about who pays the premium.
 
-amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy
+amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurance policy, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, premium, quarter, shareholder base allowable deduction, shareholder base income, workplace group policy, year
 
 <details><summary>Amendment history</summary>
 
@@ -46261,9 +47056,11 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30(4)(b): substituted, on 1 July 2010, by [section 38(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4)(c): repealed, on 1 July 2010, by [section 38(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5): amended, on 1 July 2010, by [section 38(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(5)(b): amended (with effect on 1 July 2010), on 7 September 2010, by [section 50(7)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5)(b): replaced (with effect on 1 July 2010), on 26 June 2019, by [section 65(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) (and see [section 65(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5)(c)(ii): amended, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5)(d): added, on 1 July 2010, by [section 38(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5BA) heading: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) (and see [section 65(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30(5BA): inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) (and see [section 65(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5C) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(8)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -46285,9 +47082,13 @@ amount, apply, Commissioner, cover review period, credit card repayment insuranc
 - Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(15)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms **employer sponsored group policy**: repealed, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms **life insurance policy**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms **pay**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(16)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30 list of defined terms **premium**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section EY 30 list of defined terms **quarter**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section EY 30 list of defined terms **workplace group policy**: added, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms **year**: inserted (with effect on 1 July 2010), on 26 June 2019, by [section 65(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136984) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -52377,7 +53178,7 @@ attributable FIF income method, amount, associated person, business, CFC, double
 - (b) is not, at any time in the income year, a reporting bank for a New Zealand banking group, or part of a New Zealand banking group; and
 - (c) is not a natural person
 
-**excess debt outbound company** for an income year is an excess debt entity that meets the requirements of [section FE 2(1)(e) or (f)](#DLM1516400), and none of the requirements of section FE 2(1)(a) to (d)
+**excess debt outbound company** for an income year is an excess debt entity that meets the requirements of [section FE 2(1)(e) or (f)](#DLM1516400), and none of the requirements of section FE 2(1)(a) to (db)
 
 **linked trustee**, for a person, is a trustee to whom the person has provided money under a settlement or arrangement
 
@@ -52399,6 +53200,7 @@ excess debt entity, income year, New Zealand banking group, reporting bank, trus
 - Section FE 4(1) heading: inserted, on 1 April 2015, by [section 108(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736106) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 4(1) **excess debt entity** paragraph (c): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FE 4(1) **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 209(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400538) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 4(1) **excess debt outbound company**: amended (with effect on 1 April 2015), on 26 June 2019, by [section 66](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136985) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section FE 4(1) **linked trustee**: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 108(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736106) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 4(1) **natural person**: replaced, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section FE 4(1) **non-resident owning body**: repealed, on 30 March 2017, by [section 102(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030444) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -68498,14 +69300,17 @@ amount, assessable income, attribution period, deduction, formation loss, income
 
 **Credit impairment provisions**
 
-(4) A multi-rate PIE may take account of a credit impairment provision under this section but only if the provision is counted as a credit impairment provision under NZIAS 39. However, the time limit set out in subsection (2)(b)(i) does not apply in relation to a credit impairment provision.
+(4) A multi-rate PIE may take account of a credit impairment provision under this section but only if the provision is counted as a credit impairment provision under IFRS 9. However, the time limit set out in subsection (2)(b)(i) does not apply in relation to a credit impairment provision.
 
-amount, attribution period, deduction, income, investor interest, multi-rate PIE, NZIAS 39, tax year
+amount, attribution period, deduction, IFRS 9, income, investor interest, multi-rate PIE, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section HM 35B: inserted (with effect on 1 April 2010), on 21 December 2010, by [section 95(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123518) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 35B(1)(b)(i): amended (with effect on 1 April 2010), on 2 November 2012, by [section 100](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985880) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35B(4): amended, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section HM 35B list of defined terms **IFRS 9**: inserted, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section HM 35B list of defined terms **NZIAS 39**: repealed, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -74681,7 +75486,10 @@ amount, dispose, income year, residential land, RLWT, tax credit, tax year
 
 **Tax credit**
 
-(2) The provider has a tax credit for the tax year corresponding to the income year in which the period falls.
+(2) For the tax year corresponding to the income year in which the payment falls,—
+
+- (a) the provider has a tax credit if the payment is not a reimbursement payment referred to in subsection (5):
+- (b) the recipient of the payment has a tax credit if the payment is a reimbursement payment referred to in subsection (5).
 
 **Amount**
 
@@ -74708,6 +75516,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 - Section LB 7: added, on 1 July 2008, by [section 438(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 7(1)(a)(i): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section LB 7(2): replaced (with effect on 1 April 2018), on 26 June 2019, by [section 68](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS179117) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section LB 7(4)(b): replaced, on 1 April 2017, by [section 82](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912581) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section LB 7(5) heading: inserted (with effect on 1 April 2018), on 18 March 2019, by [section 228(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145161) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section LB 7(5): inserted (with effect on 1 April 2018), on 18 March 2019, by [section 228(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145161) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -79369,6 +80178,34 @@ civil union partner, de facto partner, family scheme income, income year, non-re
 <details><summary>Amendment history</summary>
 
 - Section MB 12: added, on 1 April 2011, by [section 112](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425629) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
+<a id="LMS223634"></a>
+
+#### MB 12B Family scheme income from trusts, not being beneficiary income, and where recipient not settlor
+
+**When this section applies**
+
+(1) This section applies for the purpose of determining the amount that represents the family scheme income of a person for an income year when—
+
+- (a) the person receives a payment from a trust in the income year; and
+- (b) the payment is not beneficiary income of the person; and
+- (c) the person is not the settlor of the trust.
+
+**Amounts included in family scheme income**
+
+(2) The amount of the payment is included in the family scheme income of the person for the income year.
+
+**Exclusion**
+
+(3) Despite subsection (2), the Commissioner may determine the circumstances in which a payment from a trust should be excluded for the purposes of calculating family scheme income. If a person receives a payment from a trust in circumstances in which the Commissioner has determined that a payment should be excluded for the purposes of calculating family scheme income, the amount of the payment is not included in the family scheme income of the person for the income year.
+
+amount, beneficiary income, Commissioner, family scheme income, income year, pay, settlor
+
+<details><summary>Amendment history</summary>
+
+- Section MB 12B: inserted, on 26 June 2019, by [section 69](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136989) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -85870,6 +86707,65 @@ amount, association rebate, Commissioner, co-operative company, deduction, divid
 
 </details>
 
+<a id="LMS223638"></a>
+
+#### OB 78B Co-operative companies attaching imputation credits to cash distributions to groups
+
+**Election**
+
+(1) On meeting the requirements of subsection (2), a co-operative company that is an ICA company may choose, for an income year, to attach an imputation credit to a cash distribution paid to the members of a group of the company’s shareholders and be denied a deduction for the payment by [section DV 18](#DLM1514179) (Statutory producer boards and co-operative companies).
+
+**Requirements**
+
+(2) A co-operative company may make an election under subsection (1) if—
+
+- (a) the company is registered under the [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809); and
+- (b) the distribution is made to all the persons who are members of a group of shareholders at a time during the income year; and
+- (c) the company’s constitution permits a distribution to be made to the members of the group; and
+- (d) the amount of the distribution to a member of the group is based on the payments for the income year to or by the member for produce transactions as a proportion of the total amount of payments for the income year to or by the members of the group for all produce transactions; and
+- (e) the company would, in the absence of this section, have a deduction for some or all of the distribution under [subpart HE](#DLM1517458) and [section DV 19](#DLM1514181) (which relate to mutual associations) or another provision of the Act; and
+- (f) no other election for a cash distribution is made in the income year; and
+- (g) the company notifies the Commissioner of the election as required by [section OB 82(3)](#DLM1518958).
+
+**Total credit attached**
+
+(3) The total amount of imputation credit attached to the distribution is calculated using the formula—
+
+total net dividend × tax rate ÷ (1 − tax rate).
+
+**Definition of items in formula**
+
+(4) In the formula in subsection (3),—
+
+- (a) **total net dividend** is the total amount of the distribution excluding the amount of imputation credit:
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+
+**Shareholder’s credit**
+
+(5) The amount of a shareholder’s share of the imputation credit attached as described in subsection (3) is calculated using the formula—
+
+shareholder’s distribution ÷ total distribution × total imputation credit attached.
+
+**Definition of items in formula**
+
+(6) In the formula in subsection (5),—
+
+- (a) **shareholder’s distribution** is the amount that is the shareholder’s share of the distribution, excluding the amount of imputation credit:
+- (b) **total distribution** is the amount of the total distribution paid, excluding the amount of imputation credit:
+- (c) **total imputation credit attached** is the total amount of imputation credit attached to the distribution calculated under subsection (3).
+
+**Relationship with section OZ 15**
+
+(7) [Section OZ 15](#DLM1632289) (Attaching imputation credits and notional distributions: modifying amounts) may apply to modify subsection (3).
+
+amount, Commissioner, co-operative company, deduction, dividend, ICA company, imputation credit, income tax, income year, notify, pay, produce transactions, shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section OB 78B: inserted, on 26 June 2019, by [section 71](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136994) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 <a id="DLM1518943"></a>
 
 #### OB 79 Co-operative companies attaching imputation credits to notional distributions
@@ -85964,7 +86860,7 @@ amount, co-operative company, dividend, imputation credit, income tax, income ye
 
 **One a year**
 
-(1) A co-operative company may make an election under [section OB 78](#DLM1518932) or [OB 79](#DLM1518943) in relation to a distribution for—
+(1) A co-operative company may make an election under [section OB 78](#DLM1518932),[OB 78B](#LMS223638), or [OB 79](#DLM1518943) in relation to a distribution for—
 
 - (a) only 1 cash distribution during the income year:
 - (b) only 1 notional distribution during the income year.
@@ -85978,7 +86874,7 @@ amount, co-operative company, dividend, imputation credit, income tax, income ye
 
 **Notice**
 
-(3) A co-operative company must notify the Commissioner of an election referred to in subsection (1)(a) no later than the time allowed for the company to file a return of income for the tax year corresponding to the income year in relation to which the distribution is made.
+(3) A co-operative company must notify the Commissioner of an election referred to in subsection (1)(a) or (b) no later than the time allowed for the company to file a return of income for the tax year corresponding to the income year in relation to which the distribution is made.
 
 Commissioner, co-operative company, income year, notice, notify, return of income, tax year
 
@@ -85986,7 +86882,8 @@ Commissioner, co-operative company, income year, notice, notify, return of incom
 
 <details><summary>Amendment history</summary>
 
-- Section OB 82(1): amended, on 1 April 2017, by [section 212](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832584) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 82(1): amended, on 26 June 2019, by [section 72(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136995) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section OB 82(3): amended, on 26 June 2019, by [section 72(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136995) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section OB 82 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -92115,7 +93012,7 @@ dividend, exempt income, qualifying company, transitional period
 
 **Co-operative companies' imputation credits**
 
-(4) In the calculation under [section OB 78(3)](#DLM1518932) (Co-operative companies attaching imputation credits to cash distributions), the company may choose to treat item **tax rate** in the formula as 30%. This subsection does not apply to a Maori authority.
+(4) In the calculation under [sections OB 78(3)](#DLM1518932) and [OB 78B(3)](#LMS223638) (which relate to co-operative companies making cash distributions), the company may choose to treat item **tax rate** in the formula as 30%. This subsection does not apply to a Maori authority.
 
 **Co-operative companies' notional distributions**
 
@@ -92128,6 +93025,7 @@ amount, co-operative company, imputation credit account, income, Maori authority
 - Section OZ 15: added, on 1 April 2008, by [section 520](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 15(2): amended, on 1 October 2010, by [section 22(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981040) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 15(3): amended, on 1 October 2010, by [section 22(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981040) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 15(4): amended, on 26 June 2019, by [section 73](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136996) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section OZ 15(4): amended, on 1 October 2010, by [section 22(c)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981040) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 15(5): amended, on 1 October 2010, by [section 22(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981040) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 15 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by [section 119](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123537) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -95219,41 +96117,39 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 
 <a id="DLM7269557"></a>
 
-#### RD 7B Treatment of certain benefits under employee share schemes
+#### RD 7B Treatment of employee share schemes
 
 **When this section applies**
 
-(1) This section applies for an employee or a former employee who receives a benefit under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment) in relation to an employee share scheme.
+(1) This section applies for employees or a former employee in relation to benefits under an employee share scheme, if—
 
-**What this section does not apply to**
+- (a) an employer has irrevocably chosen to withhold and pay tax for a benefit for an employee under the scheme in accordance with subsection (3); or
+- (b) an employer chooses to withhold and pay tax for a benefit for an employee under the scheme in accordance with subsection (4).
 
-(2) *\[Repealed\]*
+**Irrevocable obligation**
 
-**Withholding amounts of tax**
+(2) An employer who has made an irrevocable election described in subsections (1)(a) and (3) must comply with subsection (4)(a) to (c) for—
 
-(3) The employer may choose, in relation to the employee share scheme, to withhold and pay an amount of tax for the benefit. The employer makes the election by—
+- (a) the relevant benefit and employee under the scheme:
+- (b) benefits offered or provided to the employee in replacement of the relevant benefit.
 
-- (a) calculating the amount of tax that must be withheld and paying the amount to the Commissioner as described in [section RD 4(1)](#DLM1519944); and
-- (b) including the value of the benefit in their employment income information under [subpart 3C](../1994/166-tax-administration-act-1994.md#LMS191829) of the Tax Administration Act 1994.
-- (c) *\[Repealed\]*
+**Irrevocable obligation: form**
 
-amount, amount of tax, associated person, Commissioner, employee, employee share scheme, employer, employment income, employment income information, extra pay, pay, share purchase scheme, tax
+(3) For the purposes of subsection (1)(a), an employer has irrevocably chosen to withhold and pay tax for a benefit for an employee, if it is a term of the offer of the benefit, or of the scheme under which the benefit is provided, that the employer must withhold and pay tax under this section.
+
+**Withholding and paying**
+
+(4) For the purposes of subsection (1)(b), an employer chooses to withhold and pay tax for some benefits for some employees by—
+
+- (a) calculating the amounts of tax that must be withheld for the relevant benefits and employees, and paying the amounts to the Commissioner as described in [section RD 4(1)](#DLM1519944); and
+- (b) including the amounts in the employer’s employment income information under [subpart 3C](../1994/166-tax-administration-act-1994.md#LMS191829) of the Tax Administration Act 1994, treating the relevant ESS deferral date as the relevant payday; and
+- (c) making the disclosure referred to in paragraph (b) within the time required under [section RD 6(3)(a)](#DLM1519950).
+
+amount, amount of tax, Commissioner, employee, employee share scheme, employment income information, ESS deferral date, pay, payday, tax
 
 <details><summary>Amendment history</summary>
 
-- Section RD 7B: inserted, on 1 April 2017, by [section 57(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516066) (and see [section 57(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516066)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RD 7B heading: amended, on 29 September 2018, by [section 195(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(1) heading: replaced, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(1): replaced, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(2) heading: repealed, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(2): repealed, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(3): amended, on 29 September 2018, by [section 195(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(3)(b): replaced, on 1 April 2019, by [section 196(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B(3)(c): repealed, on 1 April 2019, by [section 196(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 195(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B list of defined terms **employer monthly schedule**: repealed, on 1 April 2019, by [section 196(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B list of defined terms **employment income information**: inserted, on 1 April 2019, by [section 196(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section RD 7B list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 195(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B: replaced (with effect on 1 April 2019), on 26 June 2019, by [section 74(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136999) (and see [section 74(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136999) for application) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -97435,7 +98331,7 @@ employee, employer, FBT, fringe benefit, pay, quarter, tax year
 
 - (a) [section CX 49](#DLM1513458) (Employer’s superannuation contributions); and
 - (b) [sections RD 65 to RD 71](#DLM1520142); and
-- (c) subparts 3C and 3D, sections 22AA, 47, [124H to 124K](../1994/166-tax-administration-act-1994.md#DLM2459370), [124O to 124Q](../1994/166-tax-administration-act-1994.md#DLM1247638), [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110), and schedules 4 and 5 of the Tax Administration Act 1994.
+- (c) [subparts 3C](../1994/166-tax-administration-act-1994.md#LMS191829) and [3D](../1994/166-tax-administration-act-1994.md#LMS191855), [sections 22AA](../1994/166-tax-administration-act-1994.md#LMS191640), [47](../1994/166-tax-administration-act-1994.md#DLM351529), [124H to 124R](../1994/166-tax-administration-act-1994.md#DLM2459370), [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110), and [schedules 4](../1994/166-tax-administration-act-1994.md#LMS195583) and [5](../1994/166-tax-administration-act-1994.md#LMS195590) of the Tax Administration Act 1994.
 
 **Application**
 
@@ -97447,9 +98343,7 @@ employer, employer's superannuation cash contribution, ESCT rules
 
 <details><summary>Amendment history</summary>
 
-- Section RD 64(1)(c): replaced, on 18 March 2019, by [section 259(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55592) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section RD 64(1)(c): replaced, on 18 March 2019, by [section 259(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55592) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section RD 64(1)(c): amended, on 18 March 2019, by [section 259(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55592) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RD 64(1)(c): replaced (with effect on 1 April 2019), on 26 June 2019, by [section 75(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190520) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section RD 64(2): amended (with effect on 1 April 2008), on 2 November 2012, by [section 139(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985907) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 64 list of defined terms **employer's superannuation contribution**: repealed, on 2 November 2012, by [section 139(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985907) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 64 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 2 November 2012, by [section 139(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985907) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -98721,11 +99615,11 @@ amount of tax, Commissioner, pay, RWT, RWT rules
 
 (1) Subsections (2) to (5) apply for the purposes of [section RA 6(1)](#DLM1519737) (Withholding and payment obligations for passive income) to a person who is required under the RWT rules to withhold RWT for resident passive income consisting of interest.
 
-**Interest of more than $500 in total**
+**RWT of $500 or more in total**
 
-(2) If the person estimates for a tax year that they will be required to withhold more than $500 in total for each month of the tax year, they must pay the amount of tax to the Commissioner on a monthly basis.
+(2) If the person estimates for a tax year that they will be required to withhold $500 or more in total for each month of the tax year, they must pay the amount of tax to the Commissioner on a monthly basis.
 
-**Interest of less than $500 in total**
+**RWT of less than $500 in total**
 
 (3) If the person estimates for a tax year that they will be required to withhold less than $500 in total for each month of the tax year, they must pay the amount of tax to the Commissioner in 2 instalments as described in [section RA 15](#DLM1519761) (Payment dates for interim and other tax payments).
 
@@ -98748,6 +99642,14 @@ amount of tax, Commissioner, pay, RWT, RWT rules
 amount of tax, Commissioner, dividend, interest, pay, replacement payment, resident passive income, RWT, RWT rules, tax year, taxable Maori authority distribution
 
 2004 No 35 s [NF 4(1)–(5), (7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RE 21(2) heading: amended (with effect on 1 April 2008), on 26 June 2019, by [section 76(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137000) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section RE 21(2): amended (with effect on 1 April 2008), on 26 June 2019, by [section 76(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137000) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section RE 21(3) heading: amended (with effect on 1 April 2008), on 26 June 2019, by [section 76(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137000) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
 
 <a id="DLM1520281"></a>
 
@@ -99289,7 +100191,7 @@ amount, amount of tax, arrangement, associated person, company, financial arrang
 - Section RF 2C: inserted, on 30 March 2017, by [section 274](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832663) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 2C(4) formula: amended, on 1 July 2018, by [section 46(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) (and see [section 46(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C(5)(c): inserted, on 1 July 2018, by [section 46(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) (and see [section 46(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
-- Section RF 2C list of defined terms **approved issuer**: repealed, on 18 March 2019, by section 262 of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RF 2C list of defined terms **approved issuer**: repealed, on 18 March 2019, by [section 262](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55595) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RF 2C list of defined terms **arrangement**: inserted, on 1 July 2018, by [section 46(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RF 2C list of defined terms **ring-fenced tax loss**: inserted, on 1 July 2018, by [section 46(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
@@ -100741,7 +101643,7 @@ amount, company, foreign dividend, group investment fund, ICA company, Maori aut
 (1A) The Commissioner must refund an amount of tax that a person has paid if—
 
 - (a) the amount is more than the tax required to be paid by the person under this Part; and
-- (b) the amount has arisen on an original assessment; and
+- (b) the amount has arisen on an original assessment or an amended assessment referred to in subsection (3); and
 - (c) the Commissioner is satisfied, or has received notice, that the person is entitled to the refund.
 
 **Amount more than required**
@@ -100749,7 +101651,7 @@ amount, company, foreign dividend, group investment fund, ICA company, Maori aut
 (1) The Commissioner must refund an amount of tax that a person has paid if—
 
 - (a) the amount is more than the tax required to be paid by the person under this Part; and
-- (ab) the amount has arisen on an amended assessment; and
+- (ab) the amount has arisen on an amended assessment other than an amended assessment referred to in subsection (3); and
 - (b) the Commissioner is satisfied, or receives notice, that the person is entitled to the refund before the end of—
   - (i) for income tax, the 4-year period under [section 108(1)](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 for amendment of an assessment, if subparagraphs (ic) and (ii) do not apply; or
   - (ib) for an ancillary tax or approved issuer levy, the 4-year period under [section 108(1C)](../1994/166-tax-administration-act-1994.md#DLM354691) of that Act for amendment of an assessment, if subparagraphs (ic) and (ii) do not apply; or
@@ -100764,6 +101666,10 @@ amount, company, foreign dividend, group investment fund, ICA company, Maori aut
 
 (2) *\[Repealed\]*
 
+**Amounts arising on treatment of some backdated payments as exempt income**
+
+(3) Subsection (1A) applies for an amended assessment arising from the treatment of a payment as being exempt income under [section CZ 36](#LMS223390) (Treatment of backdated payments for social rehabilitation: 2008–09 to 2017–18 income years).
+
 amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax
 
 2004 No 35 s [MD 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -100772,7 +101678,9 @@ amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax
 
 - Section RM 2(1A) heading: inserted (with effect on 1 April 2008), on 18 March 2019, by [section 263(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145166) (and see [section 263(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145166) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RM 2(1A): inserted (with effect on 1 April 2008), on 18 March 2019, by [section 263(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145166) (and see [section 263(4)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145166) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RM 2(1A)(b): amended (with effect on 1 April 2008), on 26 June 2019, by [section 78(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS178581) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section RM 2(1)(ab): inserted (with effect on 1 April 2008), on 18 March 2019, by [section 263(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145166) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section RM 2(1)(ab): amended (with effect on 1 April 2008), on 26 June 2019, by [section 78(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS178581) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section RM 2(1)(b): replaced (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 87(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 2(1)(b)(i): replaced (with effect on 3 May 2016), on 18 March 2019, by [section 264](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145167) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RM 2(1)(b)(ib): replaced (with effect on 3 May 2016), on 18 March 2019, by [section 264](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145167) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -100782,6 +101690,8 @@ amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax
 - Section RM 2(2) heading: replaced (with effect on 1 April 2008), on 18 March 2019, by [section 263(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145166) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section RM 2(2) heading: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, pursuant to [section 87(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 2(2): repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 87(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 2(3) heading: inserted (with effect on 1 April 2008), on 26 June 2019, by [section 78(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS178581) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section RM 2(3): inserted (with effect on 1 April 2008), on 26 June 2019, by [section 78(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS178581) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section RM 2 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 2 list of defined terms **refundable tax credit**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -104127,7 +105037,7 @@ In this Act, unless the context requires otherwise,—
 
 **dispose**,—
 
-- (a) in [sections CB 6A to CB 16](#DLM6662300), [CB 18](#DLM1512448), [CB 19](#DLM1512452), [CB 21](#DLM1512458), and [CB 22](#DLM1512460) (which relate to the disposal of land), for land, includes—
+- (a) in [sections CB 6A to CB 16](#DLM6662300), [CB 18](#DLM1512448), [CB 19](#DLM1512452), [CB 21](#DLM1512458), [CB 22](#DLM1512460), and [subpart EL](#LMS223628) (which relate to the disposal of land), for land, includes—
   - (i) compulsory acquisition under any Act by the Crown, a local authority, or a public authority:
   - (ii) if there is a mortgage secured on the land, a disposal by or for the mortgagee as a result of the mortgagor’s defaulting under the mortgage:
 - (b) in [sections CB 24](#DLM1512468) (Disposal of timber or right to take timber), [CB 25](#DLM1512470) (Disposal of land with standing timber), [DP 10](#DLM1513997) (Cost of acquiring timber or right to take timber: other cases), [DP 11](#DLM1514001) (Cost of timber), and GC 2 (Disposals of timber rights or standing timber), includes—
@@ -105194,7 +106104,7 @@ In this Act, unless the context requires otherwise,—
 - (c) includes a sale and loan arrangement under which—
   - (i) a person lends money on the security of goods that have been bought or are to be bought at retail if some or all of the purchase price is paid out of the proceeds of the loan; and
   - (ii) the loan is made by the seller or by a third party, arranged by the seller, who is engaged in the business of lending money or who habitually lends money in the course of the third party’s business, in which case the arrangement is a hire purchase agreement made at the time the loan is made; and
-- (d) does not include an agreement under which property in the goods passes absolutely to the person who agrees to purchase them at the time of the agreement or on or at any time before delivery of the goods, unless the agreement is of a kind described in paragraph (a)(i) or (a)(ii); and
+- (d) does not include an agreement of a kind described in paragraph (a)(i) or (ii) under which property in the goods passes absolutely, to the person who agrees to purchase the goods, at the time of the agreement or at the time of delivery of the goods or at any time before delivery of the goods; and
 - (e) does not include an agreement made otherwise than at retail; and
 - (f) does not include an agreement to the extent to which the property that is the subject of the agreement is livestock or bloodstock
 
@@ -105241,6 +106151,8 @@ In this Act, unless the context requires otherwise,—
 **IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and as amended from time to time or an equivalent standard issued in its place
 
 **IFRS 4** means the IFRS, numbered NZ IFRS 4, that relates to insurance contracts
+
+**IFRS 9** means the IFRS, numbered 9, that relates to financial reporting of financial assets and financial liabilities
 
 **IFRS designated FX hedge** means a FX hedge that is designated, under IFRS rules, as a hedge for a foreign ASAP for which [section EW 32(2B)](#DLM1515313) (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease) applies
 
@@ -105580,6 +106492,8 @@ In this Act, unless the context requires otherwise,—
 - (bbab) [section EE 67](#DLM1514741) (Other definitions):
 - (bb) [section EI 4B](#DLM5502507) (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence):
 - (c) [sections FB 3 to FB 5](#DLM1516333) (which relate to the transfer of land on a settlement of relationship property)
+
+**land sales provisions** is defined in [section EL 3](#LMS223666) (Definitions for this subpart) for the purposes of [subpart EL](#LMS223628) (Allocation of deductions for excess residential land expenditure)
 
 **LAQC**
 
@@ -106494,7 +107408,7 @@ In this Act, unless the context requires otherwise,—
 
 **NZIAS 32** means New Zealand Equivalent to International Accounting Standard 32, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) and as amended from time to time, or an equivalent standard issued in its place
+**NZIAS 39**
 
 **NZIAS 41** is defined in [section EB 6(3)](#DLM1514298) (Cost) for the purposes of that section
 
@@ -107045,7 +107959,7 @@ In this Act, unless the context requires otherwise,—
 
 **principal caregiver** is defined in [section MC 10](#DLM1518492) (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
 
-**principal settlor** is defined in [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years) for the purposes of that section
+**principal settlor** is defined in [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 5 years) for the purposes of that section and [section EL 9](#LMS223680) (Main home exclusion)
 
 **private domestic worker** means a person employed by any other person if—
 
@@ -107471,6 +108385,8 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section RE 2(1)](#DLM1520194) (Resident passive income); and
 - (b) unless the context otherwise requires, includes RWT required to be withheld under the RWT rules
 
+**residential income** is defined in [section EL 3](#LMS223666) (Definitions for this subpart) for the purposes of [subpart EL](#LMS223628) (Allocation of deductions for excess residential land expenditure)
+
 **residential land**,—
 
 - (a) means—
@@ -107483,9 +108399,15 @@ In this Act, unless the context requires otherwise,—
 
 **residential land purchase amount** means, in relation to residential land located in New Zealand, an amount paid or payable for the disposal of the land, but excludes a deposit or part payment (the **part-amount**) if deposits and part payments, including the part-amount, total, in aggregate, less than 50% of the purchase price for the land
 
+**residential land-rich entity** is defined in [section EL 3](#LMS223666) (Definitions for this subpart) for the purposes of [sections EL 16 to EL 19](#LMS223696) (which relate to the calculation of interests in interposed entities)
+
 **residential mortgage backed security**
 
+**residential portfolio** is defined in [section EL 3](#LMS223666) (Definitions for this subpart) for the purposes of [subpart EL](#LMS223628) (Allocation of deductions for excess residential land expenditure)
+
 **residential purposes** is defined in [section CB 18(3)](#DLM1512448) (Residential exclusion from [section CB 14](#DLM1512437)) for the purposes of that section
+
+**residential rental property** is defined in [section EL 3](#LMS223666) (Definitions for this subpart) for the purposes of [subpart EL](#LMS223628) (Allocation of deductions for excess residential land expenditure)
 
 **resident’s restricted amalgamation** is defined in [section FO 3(1)](#DLM1516782) (Resident’s restricted amalgamations) for the purposes of the amalgamation rules
 
@@ -108810,6 +109732,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **development investments**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(15)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **direct income interest**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(42)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **dispose** paragraph (a): amended (with effect on 1 April 2019), on 26 June 2019, by [section 79(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **dispose** paragraph (a): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(4)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dispose** paragraph (c): amended, on 1 April 2014, by [section 127(7)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **dispose** paragraph (d): repealed, on 29 September 2018, by [section 243(14)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -109057,7 +109980,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **high-priced livestock** paragraph (a)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **high-priced livestock** paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **hire purchase agreement** paragraph (a)(i): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2008 to the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill, and relating to the application of the Goods and Services Tax Act 1985 to hire purchase agreements, and relying on the provisions of the definition of **hire purchase agreement** as it was before the amendment made by section 144(20) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014), on 30 June 2014, by [section 144(20)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section YA 1 **hire purchase agreement** paragraph (d): amended, on 30 June 2014, by [section 144(21)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **hire purchase agreement** paragraph (d): replaced, on 26 June 2019, by [section 79(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **holding company** paragraph (b): repealed, on 1 April 2014, by [section 127(12)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **home**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -109073,6 +109996,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **IFRS**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **IFRS 9**: inserted, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(22)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **IFRSE**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(94)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -109148,6 +110072,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **land provisions** paragraph (bba): inserted, on 1 April 2015, by [section 144(24)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **land provisions** paragraph (bbab): inserted, on 1 April 2015, by [section 144(24)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **land provisions** paragraph (bb): inserted (with effect on 1 April 2013), on 17 July 2013, by [section 98(22)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **land sales provisions**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **LAQC**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(23)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 117(14)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **large budget film grant** paragraph (bb): inserted, on 18 March 2019, by [section 278(16)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -109350,8 +110275,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **NZIAS 31**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 32**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 32**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section YA 1 **NZIAS 39**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **NZIAS 39**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **NZIAS 39**: repealed, on 26 June 2019, by [section 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137011) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **NZIAS 41**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **OECD transfer pricing guidelines**: inserted, on 1 July 2018, by [section 49(19)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **offered or was offered or entered into**: amended, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(50)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -109508,6 +110432,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **present value (net)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **principal settlor**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(10)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **principal settlor**: amended (with effect on 1 April 2019), on 26 June 2019, by [section 79(5)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **principal settlor**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(59)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **private use**: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(33)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 154(31)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -109609,9 +110534,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **resident group member**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident in Australia**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident mining operator**: repealed, on 1 April 2014, by [section 127(47)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **residential income**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(6)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **residential land**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(11)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **residential land purchase amount**: inserted, on 1 July 2016, by [section 50(9)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 **residential land-rich entity**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(7)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **residential mortgage backed security**: repealed, on 18 March 2019, by [section 278(34)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) (and see [section 278(43)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55630) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section YA 1 **residential portfolio**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(8)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section YA 1 **residential rental property**: inserted (with effect on 1 April 2019), on 26 June 2019, by [section 79(9)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137010) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section YA 1 **residual expenditure** paragraph (b)(i): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(48)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **residual income tax** paragraph (b)(iiib): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **residual income tax** paragraph (b)(iiibb): inserted, on 1 July 2016, by [section 50(10)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -132443,6 +133372,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 43 to 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136929)
 
 [Income Tax (New Zealand Green Investment Finance Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md#LMS200707) (LI 2019/119)
 
