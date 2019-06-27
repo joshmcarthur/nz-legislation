@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2019-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 27 June 2019
 
 **Assent:** 18 December 1991
 
@@ -3585,11 +3585,14 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 
 (1) A liable parent may, by notice in writing to the Commissioner, apply for an exemption from the payment of child support in relation to a particular child if—
 
-- (a) either—
-  - (i) another person has been convicted of a sex offence; or
-  - (ii) another person has been proved to have committed a sex offence before the Youth Court; and
+- (a) any of the following apply:
+  - (i) another person has been convicted of a sex offence:
+  - (ii) another person has been proved before the Youth Court to have committed a sex offence:
+  - (iii) the liable parent believes that another person has committed a sex offence; and
 - (b) the liable parent is the victim of that sex offence; and
 - (c) the liable parent believes that the child was conceived as a result of that sex offence.
+
+(1A) A liable parent may apply under subsection (1)(a)(iii) even if the liable parent is unable to name the other person referred to in that subparagraph.
 
 (2) For the purposes of this subpart,—
 
@@ -3600,7 +3603,8 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 <details><summary>Amendment history</summary>
 
 - Section 89Y: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 89Y(1)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 89Y(1)(a): replaced, on 27 June 2019, by [section 108(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137025) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Y(1A): inserted, on 27 June 2019, by [section 108(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137025) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -3611,53 +3615,60 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 (1) The Commissioner must, as soon as practicable after receiving an application under [section 89Y](#DLM255100) in respect of a liable parent and a particular child, exempt the person from the payment of child support in relation to that child if—
 
 - (a) the application is made in accordance with that section; and
-- (b) the Commissioner is satisfied that the liable parent is a victim of a sex offence; and
-- (c) the Commissioner is satisfied that either—
-  - (i) another person has been convicted of that sex offence; or
-  - (ii) another person has been proved to have committed that sex offence before the Youth Court; and
+- (b) any of the following apply:
+  - (i) the Commissioner is satisfied that another person has been convicted of a sex offence:
+  - (ii) the Commissioner is satisfied that another person has been proved before the Youth Court to have committed a sex offence:
+  - (iii) in the opinion of the Commissioner, it is likely that another person has committed a sex offence; and
+- (c) the Commissioner is satisfied that the liable parent is a victim of that sex offence; and
 - (d) in the opinion of the Commissioner, it is likely that the child was conceived as a result of that sex offence.
+
+(1A) The Commissioner may act under subsection (1)(b)(iii) even if the other person has been acquitted of the sex offence.
 
 (2) If the Commissioner grants an exemption under subsection (1), the period of exemption commences on the day on which the Commissioner received the application for the exemption.
 
-(3) However, the period of exemption commences on the day on which the Commissioner receives a properly completed application for formula assessment under [Part 1](#DLM253513) in relation to the child if—
+(3) However, the period of exemption may commence on a day determined by the Commissioner that is earlier than the day on which the Commissioner received the application for exemption if the Commissioner is satisfied that it is—
 
-- (a) that application for formula assessment was made on or after the day on which the person referred to in subsection (1)(c) was convicted of the sex offence or was proved to have committed the sex offence before the Youth Court; and
-- (b) the liable parent made the application for the exemption under this subpart within 28 days after the date on which notice of the decision under [section 17(1)](#DLM253548) was given by the Commissioner to the liable parent.
+- (a) just and equitable as regards the child, the receiving carer, the liable parent, and any other child, carer, or parent that may be affected by the Commissioner’s decision; and
+- (b) otherwise proper.
 
 (4) The Commissioner may, for the purpose of determining whether a person is eligible for an exemption under this section, obtain information from the Ministry of Justice, the New Zealand Police, or both in accordance with [section 85K](../1994/166-tax-administration-act-1994.md#DLM352885) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
 - Section 89Z: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 89Z(1)(c)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 89Z(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 89Z(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 89Z(1)(b): replaced, on 27 June 2019, by [section 109(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137026) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(1)(c): replaced, on 27 June 2019, by [section 109(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137026) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(1A): inserted, on 27 June 2019, by [section 109(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137026) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89Z(3): replaced, on 27 June 2019, by [section 109(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137026) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
 <a id="DLM255108"></a>
 
-#### 89ZA Exemption is void if conviction quashed or finding is reversed or set aside
+#### 89ZA Exemption is void in certain circumstances
 
 (1) An exemption granted under [section 89Z(1)](#DLM255106) is void from the beginning if,—
 
 - (a) in the case of an application that is based on a conviction for a sex offence, that conviction is quashed on appeal; or
-- (b) in the case of an application that is based on a finding of the Youth Court that a sex offence has been proved to have been committed, that finding is reversed or set aside.
+- (b) in the case of an application that is based on a finding of the Youth Court that a sex offence has been proved to have been committed, that finding is reversed or set aside; or
+- (c) in the case where the Commissioner relies on [section 89Z(1)(b)(iii)](#DLM255106) when granting the exemption, the Commissioner is no longer of the opinion that it is likely that another person has committed the sex offence.
 
-(2) Subsection (1) does not prevent a liable parent from making a new application under [section 89Y](#DLM255100) if, in the case of a conviction that is quashed,—
+(2) Subsection (1) does not prevent a liable parent from making a new application under [section 89Y](#DLM255100).
 
-- (a) a court has directed a retrial in relation to the matter; and
-- (b) a person has subsequently been convicted of the sex offence.
+(3) If, following a new application, an exemption is granted under [section 89Z(1)](#DLM255106), the exemption commences on—
 
-(3) If, following that new application, an exemption is granted under [section 89Z(1)](#DLM255106),—
-
-- (a) the exemption commences on the date of conviction in relation to the retrial if the new application is received within 28 days after the date of conviction in relation to the retrial; or
-- (b) in any other case, the exemption commences on the date the Commissioner received the new application for the exemption.
+- (a) the date on which the Commissioner received the new application for the exemption; or
+- (b) an earlier date under [section 89Z(3)](#DLM255106).
 
 <details><summary>Amendment history</summary>
 
 - Section 89ZA: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89ZA heading: amended, on 27 June 2019, by [section 110(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137027) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89ZA(1)(b): amended, on 27 June 2019, by [section 110(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137027) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 89ZA(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 89ZA(1)(c): inserted, on 27 June 2019, by [section 110(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137027) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89ZA(2): replaced, on 27 June 2019, by [section 110(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137027) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 89ZA(3): replaced, on 27 June 2019, by [section 110(4)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137027) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -3677,7 +3688,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 
 (1) The Commissioner must, as soon as practicable after granting an exemption under this Part, take the action that is necessary to give effect to the exemption (whether by revoking any assessment or otherwise).
 
-(2) The Commissioner must, as soon as practicable after being notified or otherwise becoming aware that an exemption under this Part does not apply for the whole or a part of a period for which the exemption was granted, take the action that is necessary to take that matter into account (whether by issuing or amending any assessment, amending any exemption, or otherwise).
+(2) The Commissioner must, as soon as practicable after being notified or otherwise becoming aware, or deciding, that an exemption under this Part does not apply for the whole or a part of a period for which the exemption was granted, take the action that is necessary to take that matter into account (whether by issuing or amending any assessment, amending any exemption, or otherwise).
 
 (3) Subsection (4) applies if 1 or more of the following applies:
 
@@ -3697,6 +3708,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 <details><summary>Amendment history</summary>
 
 - Section 89ZB: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89ZB(2): amended, on 27 June 2019, by [section 111](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137028) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -7165,7 +7177,7 @@ In any case where—
 (1) The Commissioner must write off the whole of a debt, and may make alterations in the assessment that are necessary for that purpose, if the debt—
 
 - (a) is an amount that is repayable by the payee to the Commissioner under [section 151](#DLM256544) or [151AA](#DLM6803455); and
-- (b) arises solely as a result of the liable person being granted an exemption under [subpart 2](#DLM254738) of Part 5A.
+- (b) arises solely as a result of the liable person being granted an exemption under [subpart 2](#DLM254738) or [4](#DLM254798) of Part 5A.
 
 (2) The Commissioner must, if the debt has been paid in whole or in part, refund to the payee the part of the debt that has been paid.
 
@@ -7175,6 +7187,7 @@ In any case where—
 
 - Section 152A: inserted, on 26 September 2006, by [section 35](../2006/42-child-support-amendment-act-2006.md#DLM381359) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 152A(1)(a): amended, on 1 April 2016, by [section 56](../2013/12-child-support-amendment-act-2013.md#DLM4837664) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 152A(1)(b): amended, on 27 June 2019, by [section 112](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137029) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
 
@@ -10123,6 +10136,35 @@ The amendments made by [sections 43](../2016/1-taxation-annual-rates-for-201516-
 
 </details>
 
+<a id="LMS222322"></a>
+
+## Part 3 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 27 June 2019, by [section 113](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137033) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS222321"></a>
+
+#### 12 Exemption for victim of sex offence may take effect on or after 26 September 2006
+
+(1) An application may be made, and an exemption may be granted, under [subpart 4](#DLM254798) of Part 5A (as in force after commencement) in respect of—
+
+- (a) a sex offence that was committed (or is alleged to have been committed) before or after commencement:
+- (b) periods before or after commencement.
+
+(2) However, a day determined under [section 89Z(3)](#DLM255106) (as in force after commencement) as the date on which the period of exemption commences may only be a date on or after 26 September 2006.
+
+(3) In this clause, **commencement** means the commencement of [section 113](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137033) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 27 June 2019, by [section 113](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137033) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
 <a id="DLM6439599"></a>
 
 ## Schedule 2 Care cost percentage
@@ -10680,6 +10722,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 108–113](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS137025)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 323–326](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55671)
 
