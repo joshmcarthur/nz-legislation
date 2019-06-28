@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2019-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2019-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2019
+**Version as at:** 28 June 2019
 
 **Assent:** 2 May 1996
 
@@ -3078,15 +3078,28 @@ American Pit Bull Terrier
 
 </details>
 
+Assistance Dogs New Zealand
+
 Hearing Dogs for Deaf People New Zealand
+
+K9 Medical Detection New Zealand
 
 Mobility Assistance Dogs Trust
 
 New Zealand Epilepsy Assist Dogs Trust
 
+Perfect Partners Assistance Dogs Trust
+
 Royal New Zealand Foundation of the Blind Incorporated
 
-Top Dog Companion Trust
+<details><summary>Amendment history</summary>
+
+- Schedule 5 **Assistance Dogs New Zealand**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+- Schedule 5 **K9 Medical Detection New Zealand**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+- Schedule 5 **Perfect Partners Assistance Dogs Trust**: inserted, on 28 June 2019, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+- Schedule 5 **Top Dog Companion Trust**: repealed, on 28 June 2019, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210414) of the Dog Control (Schedule 5) Order 2019 (LI 2019/145).
+
+</details>
 
 **Dog Control Amendment Act 2003**
 
@@ -3176,6 +3189,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Dog Control (Schedule 5) Order 2019](../../../secondary-legislation/pco-drafted/2019/145-dog-control-schedule-5-order-2019.md#LMS210409) (LI 2019/145)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 1](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49039)
 
