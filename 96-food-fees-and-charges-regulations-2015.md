@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Food (Fees and Charges) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2019-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 30 June 2019
 
 Jerry Mateparae, Governor-General
 
@@ -65,35 +65,25 @@ These regulations come into force on 1 March 2016.
 
 #### 4 Chief executive may exempt, waive, or refund fees and charges
 
-The chief executive may grant an exemption from, or a waiver or refund of, any fee or charge for services (provided by the Ministry) specified in the [Schedule](#DLM6464408), in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
-
-- (a) the amount of the fee or charge is less than the reasonable cost of recovering the fee or charge:
-- (b) the Ministry has made an administrative error:
-- (c) the chief executive is satisfied that it would be unreasonable or unfair to require payment of the fee or charge:
-- (d) the chief executive considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 4: replaced, on 1 March 2016, by [regulation 5](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646856) of the Food (Fees and Charges) Amendment Regulations 2015 (LI 2015/311).
+- Regulation 4: revoked, on 30 June 2019, by [regulation 6(a)](#DLM6763214).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6763205"></a>
 
 #### 5 Territorial authorities may exempt, waive, or refund fees
 
-A territorial authority may grant an exemption from, or a waiver or refund of, any fee fixed by the territorial authority under [section 205](../../../act/public/2014/32-food-act-2014.md#DLM6087077) of the Food Act 2014, in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
-
-- (a) the amount of the fee is less than the reasonable cost of recovering the fee:
-- (b) the territorial authority has made an administrative error:
-- (c) the territorial authority is satisfied that it would be unreasonable or unfair to require payment of the fee:
-- (d) the territorial authority considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 5: inserted, on 1 March 2016, by [regulation 5](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646856) of the Food (Fees and Charges) Amendment Regulations 2015 (LI 2015/311).
+- Regulation 5: revoked, on 30 June 2019, by [regulation 6(a)](#DLM6763214).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6763214"></a>
 
@@ -111,12 +101,6 @@ A territorial authority may grant an exemption from, or a waiver or refund of, a
 [Food (Fees and Charges) Regulations 2015](#DLM6464400)
 
 Regulations 4 and 5 are revoked on 30 June 2019, if regulations are not made under section 417 of the Food Act 2014 on or before that date see Reg 6(a)
-
-2021-02-28
-
-[Food (Fees and Charges) Regulations 2015](#DLM6464400)
-
-Regulations 4 and 5 are revoked on the earlier of 28 February 2021 or the date specified as the end date of the principal Act’s introductory period in those regulations: see Reg 6(b)
 
 <details><summary>Amendment history</summary>
 
@@ -234,3 +218,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Food (Fees and Charges) Amendment Regulations 2018](../2018/94-food-fees-and-charges-amendment-regulations-2018.md#LMS45271) (LI 2018/94)
 
 [Food (Fees and Charges) Amendment Regulations 2015](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646847) (LI 2015/311)
+
+Food (Fees and Charges) Regulations 2015 (LI 2015/96): [regulation 6](#DLM6763214)
