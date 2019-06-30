@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 30 June 2019
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -9789,23 +9789,6 @@ From the commencement of this Act,—
 
 #### 1 Transitional provision relating to risk adjustment of Work Account levies
 
-(1) This clause applies to any employer or self-employed person if the Work Account levy payable by that person immediately before the commencement of this schedule has been adjusted down in accordance with regulations made for the purposes of [section 175(1)](#DLM102418).
-
-(2) A person to whom this clause applies continues to be eligible to pay a Work Account levy at an adjusted rate until—
-
-- (a) the person gives notice in writing to the Corporation that the person no longer wishes to pay the levy at the adjusted rate; or
-- (b) the person's adjusted levy is cancelled or discontinued in accordance with the regulations; or
-- (c) the period to which the adjustment relates expires.
-
-(3) For the purposes of subclause (2),—
-
-- (a) [section 175](#DLM102418), including the power to make regulations, continues to apply as if it had not been amended by the [Accident Compensation Amendment Act 2015](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564802); and
-- (b) the regulations in force immediately before the commencement of this schedule in accordance with which the person's rate was adjusted, or the person's adjusted rate was continued, continue to apply until—
-  - (i) they are replaced by regulations made under paragraph (a); or
-  - (ii) this clause is repealed.
-
-(4) This clause is repealed on 30 June 2019.
-
 2019-06-30
 
 [Accident Compensation Act 2001](#DLM99493)
@@ -9814,31 +9797,23 @@ Schedule 1AA clauses 1 and 2 are repealed on 30 June 2019.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1: inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Schedule 1AA clause 1: repealed, on 30 June 2019, by Schedule 1AA clause 1(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7211430"></a>
 
 #### 2 Transitional provision relating to Accredited Employers Programme
 
-(1) This clause applies to any employer who—
-
-- (a) is an accredited employer under the accredited employers programme framework established by the Minister under [section 183](#DLM102437); and
-- (b) is entitled to a safety management practices discount set out in regulations made under [section 175](#DLM102418).
-
-(2) For the purposes of calculating the premium payable by a person to whom this clause applies, the regulations made under [section 175](#DLM102418) that were in force immediately before the commencement of this schedule, and any replacement regulations made under [clause 1(3)(a)](#DLM7211415), continue to apply until—
-
-- (a) the accredited employers programme framework is amended or revoked; or
-- (b) this clause is repealed.
-
-(3) This clause is repealed on 30 June 2019.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 2: inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Schedule 1AA clause 2: repealed, on 30 June 2019, by Schedule 1AA clause 2(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS191451"></a>
 
@@ -13943,4 +13918,4 @@ Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 200
 
 New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section 77
 
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [sections 336A–336C](#DLM6605727), [397](#DLM104533)
+Accident Compensation Act 2001 (2001 No 49): [sections 336A–336C](#DLM6605727), [397](#DLM104533), clauses 1(4), 2(3) of [Schedule 1AA](#DLM7211427)
