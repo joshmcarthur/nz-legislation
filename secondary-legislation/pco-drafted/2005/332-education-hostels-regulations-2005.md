@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Education (Hostels) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/332/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 July 2019
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Education.
 
-Pursuant to [sections 144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [144C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 144B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [144C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -828,9 +828,15 @@ The owner of a hostel must ensure that the records required by [regulation 59](#
 (2) The owner of a hostel must ensure that—
 
 - (a) all permanent staff members are adults; and
-- (b) all permanent staff members, and all people (other than boarders and their parents) who have regular access to the hostel or have unsupervised contact with boarders, are the subject of rigorous suitability checks (including Police vetting); and
+- (b) *\[Revoked\]*
 - (c) no staff member has been convicted of a crime involving dishonesty and sentenced for that crime within the preceding 7 years, or has been convicted of any offence involving harm to children or violence, or has been convicted of any sexual offence, or is unfit to be a staff member because of mental illness or serious behavioural problems; and
-- (d) there is substantial supervision of ancillary, contract, temporary, or voluntary staff, and others who visit the hostel occasionally and who have not been the subject of a suitability check; and
+- (d) every person employed or engaged by the owner of the hostel—
+  - (i) as a children’s worker (as defined by [section 23](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014) is safety checked in accordance with [Part 3](../../../act/public/2014/40-vulnerable-children-act-2014.md#DLM6157401) of that Act; and
+  - (ii) who is not covered by subparagraph (i) but who has regular access to the hostel or has unsupervised contact with boarders is the subject of a suitability check (including Police vetting); and
+  - (iii) who is not covered by subparagraph (i) or (ii), but who visits the hostel occasionally, is supervised by a staff member; and
+- (da) every person not employed or engaged by the hostel, and who is not a boarder or a parent of a boarder,—
+  - (i) who has regular access to the hostel or has unsupervised contact with boarders is the subject of a suitability check (including Police vetting); and
+  - (ii) who is not covered by subparagraph (i), but who visits the hostel occasionally, is supervised by a staff member; and
 - (e) staff and boarders are encouraged to maintain positive relationships with each other; and
 - (f) security measures are used to prevent unauthorised access to the hostel’s premises.
 
@@ -852,6 +858,9 @@ The owner of a hostel must ensure that the records required by [regulation 59](#
 
 <details><summary>Amendment history</summary>
 
+- Regulation 61(2)(b): revoked, on 1 July 2019, by [regulation 4(1)](../2018/46-education-hostels-amendment-regulations-2018.md#LMS11301) of the Education (Hostels) Amendment Regulations 2018 (LI 2018/46).
+- Regulation 61(2)(d): replaced, on 1 July 2019, by [regulation 4(2)](../2018/46-education-hostels-amendment-regulations-2018.md#LMS11301) of the Education (Hostels) Amendment Regulations 2018 (LI 2018/46).
+- Regulation 61(2)(da): inserted, on 1 July 2019, by [regulation 4(2)](../2018/46-education-hostels-amendment-regulations-2018.md#LMS11301) of the Education (Hostels) Amendment Regulations 2018 (LI 2018/46).
 - Regulation 61(2A): inserted, on 1 November 2009, by [regulation 8](../2009/262-education-hostels-amendment-regulations-2009.md#DLM2338516) of the Education (Hostels) Amendment Regulations 2009 (SR 2009/262).
 
 </details>
@@ -1125,6 +1134,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Hostels) Amendment Regulations 2018](../2018/46-education-hostels-amendment-regulations-2018.md#LMS11294) (LI 2018/46)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
