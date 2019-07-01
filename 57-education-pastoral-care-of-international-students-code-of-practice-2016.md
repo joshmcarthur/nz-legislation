@@ -10,9 +10,9 @@ gazetted: "2016-03-10"
 
 # Education (Pastoral Care of International Students) Code of Practice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/57/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/57/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 July 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This code is administered by the Ministry of Education.
 
-Pursuant to [section 238F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, the Minister for Tertiary Education, Skills and Employment makes the following code of practice.
+Pursuant to [section 238F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Minister for Tertiary Education, Skills and Employment makes the following code of practice.
 
 <a id="DLM6748150"></a>
 
@@ -40,11 +40,15 @@ This code comes into force on 1 July 2016.
 
 <a id="DLM6748153"></a>
 
-#### 3 Previous version revoked and replaced
+#### 3 Transitional, savings, and related provisions
 
-(1) The Code of Practice for the Pastoral Care of International Students in force immediately before this code comes into force (the **previous version**) is revoked and replaced by this code.
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS224712) have effect according to their terms.
 
-(2) Despite subclause (1), the previous version remains in force (as if it had not been revoked and replaced) in relation to an international student who has enrolled with a provider before 1 July 2016 and applies, to the exclusion of this code, until 31 December 2016.
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 1 July 2019, by [clause 3](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106065) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748155"></a>
 
@@ -89,9 +93,14 @@ The purpose of this code is to support the Government's objectives for internati
 
 **Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-**agent** means a person, body, or organisation acting on behalf of a provider or signatory, and includes a subcontracted agent
+**agent** means a person, body, or organisation acting on behalf of a signatory, and includes a subcontracted agent
 
-**code administrator** means the person or agency appointed under section 238FA(1) of the Act
+**code administrator** means the person or agency appointed under [section 238FA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**contract of enrolment**,—
+
+- (a) in relation to a signatory that is a State school, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (b) in relation to other signatories, means a written contract that is entered into between an international student (or the student’s parent or legal guardian, if the student is under 18 years) and the signatory that entitles the student to receive educational instruction provided by that signatory
 
 **designated caregiver** means a relative or close family friend designated in writing by a parent or legal guardian of an international student under 18 years as the caregiver and accommodation provider for that student
 
@@ -108,8 +117,8 @@ The purpose of this code is to support the Government's objectives for internati
 **educational instruction** includes classes, courses, programmes, or training schemes—
 
 - (a) that are approved or exempted in accordance with [section 4E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
-- (b) that the provider has been granted accreditation to provide (where required under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act); and
-- (c) that the provider has been granted consent to assess against the relevant assessment standards (where required under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act)
+- (b) that the signatory has been granted accreditation to provide (where required under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act); and
+- (c) that the signatory has been granted consent to assess against the relevant assessment standards (where required under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act)
 
 **enrol** means register or admit a person as a student for educational instruction provided by a signatory after the student has accepted an offer of educational instruction from the signatory, and **enrolment** has a corresponding meaning
 
@@ -129,24 +138,41 @@ The purpose of this code is to support the Government's objectives for internati
 
 **provider** has the same meaning as in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
-**repatriation** means the process of returning a person to his or her country of origin or citizenship
+**repatriation** means the process of returning a person to their country of origin or citizenship
 
 **residential caregiver** means—
 
 - (a) a homestay carer; or
 - (b) a licensed hostel manager or other person responsible for the care of international students in a licensed hostel; or
 - (c) a designated caregiver; or
-- (d) in the case of temporary accommodation, a supervisor
+- (d) a manager of accommodation that is—
+  - (i) operated by a signatory that is a tertiary education provider (as defined in [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act); and
+  - (ii) mainly used for the accommodation of students enrolled with that provider; or
+- (e) in the case of temporary accommodation, a supervisor who is responsible for the care of international students
 
-**school hostel** means a licensed hostel owned or administered by a school and approved by the code administrator for international students who are enrolled in year 1 to year 6 of a school, or aged 10 and under and enrolled in any other provider
+**school hostel** means a licensed hostel owned or administered by a school and approved by the code administrator for international students who are enrolled in year 1 to year 6 of a school, or aged 10 and under and enrolled with any other signatory
 
 **signatory** means a provider that is a signatory to this code
 
 **subcontracted agent** means a person, body, or organisation contracted by an agent to act on the agent’s behalf.
 
-(2) In this code, a reference to the age of a person is a reference to the age of the person on his or her last birthday.
+(2) In this code, a reference to the age of a person is a reference to the age of the person on their last birthday.
 
 (3) A term that is used in this code and defined in the Act but not in this code has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(1) **agent**: amended, on 1 July 2019, by [clause 5(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(1) **contract of enrolment**: inserted, on 1 July 2019, by [clause 5(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(1) **educational instruction** paragraph (b): amended, on 1 July 2019, by [clause 5(3)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(1) **educational instruction** paragraph (c): amended, on 1 July 2019, by [clause 5(3)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(1) **repatriation**: amended, on 1 July 2019, by [clause 5(4)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(1) **residential caregiver** paragraph (d): replaced, on 1 July 2019, by [clause 5(5)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(1) **residential caregiver** paragraph (e): inserted, on 1 July 2019, by [clause 5(5)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(1) **school hostel**: amended, on 1 July 2019, by [clause 5(6)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 7(2): amended, on 1 July 2019, by [clause 5(7)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106076) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748307"></a>
 
@@ -218,7 +244,14 @@ Each signatory must—
 Signatories must effectively manage and monitor their agents (that is, those agents that signatories have contracted to represent them) to ensure that those agents—
 
 - (a) provide international students with reliable information and advice about studying, working, and living in New Zealand; and
-- (b) act with integrity and professionalism towards prospective international students.
+- (b) act with integrity and professionalism towards prospective international students; and
+- (c) do not breach the law or jeopardise the signatory’s compliance with this code.
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(c): inserted, on 1 July 2019, by [clause 6](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153468) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748316"></a>
 
@@ -228,30 +261,76 @@ Each signatory must—
 
 - (a) carry out and record reference checks on potential agents to ensure as far as possible that they have not been involved in any conduct that is false, misleading, deceptive, or in breach of the law; and
 - (b) enter into written contracts with each of its agents; and
-- (c) terminate contracts with agents if there is evidence suggesting that those agents or their subcontracted agents—
-  - (i) have been involved in any serious, deliberate, and ongoing conduct that is false, misleading, deceptive, or in breach of the law; or
-  - (ii) have jeopardised the signatory’s compliance with this code; and
+- (ba) during the term of a contract, monitor the activities and performance of its agents in relation to—
+  - (i) their obligations as specified in the contract; and
+  - (ii) whether they provide international students with reliable information and advice about studying, working, and living in New Zealand; and
+  - (iii) whether they act with integrity and professionalism in their dealings with prospective students; and
+  - (iv) whether they have engaged in any activity or conduct that, in the opinion of the signatory, is or may be in breach of the law or that jeopardises the signatory’s compliance with this code; and
+- (bb) manage the agents by—
+  - (i) terminating contracts with an agent if there is evidence suggesting that the agent—
+    - (A) has been involved in any serious, deliberate, or ongoing conduct that is false, misleading, deceptive, or in breach of the law; or
+    - (B) has jeopardised the signatory’s compliance with this code; or
+  - (ii) taking appropriate action to address conduct or an omission by an agent in relation to the other matters described in subclause (ba); and
+- (c) *\[Revoked\]*
 - (d) ensure that its agents have access to, and maintain, up-to-date information relevant to their duties as specified in the contracts with the signatory.
 
-### Offers, enrolment, and contracts
+<details><summary>Amendment history</summary>
+
+- Clause 14(ba): inserted, on 1 July 2019, by [clause 7(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106077) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 14(bb): inserted, on 1 July 2019, by [clause 7(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106077) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 14(c): revoked, on 1 July 2019, by [clause 7(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106077) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+### Offers, enrolment, contracts, and insurance
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2019, by [clause 8](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106079) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748318"></a>
 
-#### 15 Outcome 3: offers, enrolment, and contract
+#### 15 Outcome 3: offer, enrolment, contract, and insurance
 
 Signatories must—
 
 - (a) support international students (or the parents or legal guardians of international students under 18 years) to make well-informed enrolment decisions that are appropriate to the educational outcomes sought; and
 - (b) ensure that international students (or the parents or legal guardians of international students under 18 years) have the information required to understand their interests and obligations before entering into a legally binding contract with a signatory; and
+- (ba) ensure that each contract of enrolment is fair and reasonable; and
+- (bb) ensure that any disciplinary action is taken in accordance with the principles of natural justice; and
+- (bc) ensure that international students have the appropriate insurance coverage, including insurance covering travel costs, medical care, and costs associated with repatriation, expatriation, and funeral expenses; and
 - (c) ensure that proper documentation is kept and, where appropriate, provided to international students (or the parents of legal guardians of international students under 18 years).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15 heading: amended, on 1 July 2019, by [clause 9(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106080) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 15(ba): inserted, on 1 July 2019, by [clause 9(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106080) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 15(bb): inserted, on 1 July 2019, by [clause 9(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106080) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 15(bc): inserted, on 1 July 2019, by [clause 9(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106080) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748319"></a>
 
-#### 16 Process
+#### 16 Process: offer of educational instruction
 
-(1) Each signatory must ensure that international students receive, as a minimum, information about the following:
+Each signatory must ensure that the educational instruction on offer is in accordance with the Act and is appropriate for international students’ expectations, English language proficiency, and academic capability.
 
-- (a) the most recent results of evaluations by quality assurance agencies:
+<details><summary>Amendment history</summary>
+
+- Clause 16: replaced, on 1 July 2019, by [clause 10](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106087) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+<a id="LMS224606"></a>
+
+#### 16A Process: information to be provided before entering contract
+
+(1) Each signatory must ensure that international students receive, as a minimum, information about the following before entering into a contract with the student:
+
+- (a) the most recent results of their evaluations by education quality assurance agencies:
 - (b) compliance notices and conditions imposed under the Act that the code administrator directs must be disclosed to prospective international students:
 - (c) the education provided and its outcome, for example, whether a qualification is granted:
 - (d) refund conditions that comply with the outcome and process in [clauses 29](#DLM6748123) and [30](#DLM6748125):
@@ -261,18 +340,56 @@ Signatories must—
 - (h) this code and the DRS rules:
 - (i) full costs related to an offer of educational instruction.
 
-(2) Each signatory must ensure that the educational instruction on offer is in accordance with the Act and is appropriate for students’ expectations, English language proficiency, and academic capability.
+(2) Each signatory must ensure that, before entering into a contract of enrolment or enrolling with the signatory, each international student (or the student’s parent or legal guardian, if the student is under 18 years) is informed of the student’s rights and obligations in relation to receiving educational instruction from the signatory, including the rights under this code.
 
-(3) Each signatory must ensure that, before entering into a contract with the signatory or enrolling with the signatory, each international student (or the student’s parent or legal guardian, if the student is under 18 years) is informed of the student’s rights and obligations in relation to receiving educational instruction from the signatory, including the rights under this code.
+<details><summary>Amendment history</summary>
 
-(4) Each signatory must ensure that there is a written contract entered into between the signatory and each international student (or the student’s parent or legal guardian, if the student is under 18 years) which includes clear information about the beginning and end dates of enrolment, the conditions for terminating enrolment, and the conditions for terminating the contract.
+- Clause 16A: inserted, on 1 July 2019, by [clause 10](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106087) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
 
-(5) Each signatory must ensure that, as far as practicable, while an international student is enrolled with the signatory for educational instruction of 2 weeks’ duration or longer, the student has appropriate insurance covering—
+</details>
+
+<a id="LMS224607"></a>
+
+#### 16B Process: contract of enrolment
+
+(1) Each signatory must ensure that a contract of enrolment is entered into between the signatory and each international student (or the student’s parent or legal guardian, if the student is under 18 years) that includes the following information and terms:
+
+- (a) clear information about the beginning and end dates of enrolment:
+- (b) the conditions for terminating the contract of enrolment:
+- (c) the circumstances under which the student’s conduct may be in breach of the contract of enrolment (including conduct that occurs while the student is not under the immediate supervision or control of the signatory):
+- (d) the type of disciplinary action that may be taken by the signatory against the student (for example, suspension, exclusion, or the termination of enrolment):
+- (e) the procedure that the signatory must follow when taking disciplinary action against the student.
+
+(2) Each signatory must ensure that the contract of enrolment is fair and reasonable.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16B: inserted, on 1 July 2019, by [clause 10](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106087) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+<a id="LMS224608"></a>
+
+#### 16C Process: disciplinary action
+
+Any disciplinary action process that is taken by a signatory must be in accordance with the principles of natural justice (which include those necessary to ensure the prompt, considered, and fair resolution of the matter that is the subject of the action).
+
+<details><summary>Amendment history</summary>
+
+- Clause 16C: inserted, on 1 July 2019, by [clause 10](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106087) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+<a id="LMS224609"></a>
+
+#### 16D Process: insurance
+
+(1) Each signatory must ensure that, as far as practicable, each international student who is enrolled with the signatory for educational instruction of 2 weeks’ duration or longer has appropriate insurance covering—
 
 - (a) the student’s travel—
   - (i) to and from New Zealand; and
   - (ii) within New Zealand; and
-  - (iii) if the travel is part of the course, outside New Zealand; and
+  - (iii) if the travel is part of the educational instruction, outside New Zealand; and
 - (b) medical care in New Zealand, including diagnosis, prescription, surgery, and hospitalisation; and
 - (c) repatriation or expatriation of the student as a result of serious illness or injury, including cover of travel costs incurred by family members assisting repatriation or expatriation; and
 - (d) death of the student, including cover of—
@@ -280,7 +397,27 @@ Signatories must—
   - (ii) costs of repatriation or expatriation of the body; and
   - (iii) funeral expenses.
 
-(6) Each signatory must ensure that, where appropriate, the signatory obtains the written agreement of the parent or legal guardian of an international student under 18 years to decisions affecting the student.
+(2) Subclause (1)(a)(i) and (ii) includes the student’s travel to and from their country of origin or citizenship before their educational instruction begins and after it ends (which may be outside of the enrolment period).
+
+(3) Subclause (1)(a)(i) does not include the student’s travel to other countries, unless that travel is primarily for the purpose of embarking on connecting flights to and from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16D: inserted, on 1 July 2019, by [clause 10](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106087) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+<a id="LMS224610"></a>
+
+#### 16E Process: decisions requiring written agreement of parent or guardian
+
+Each signatory must ensure that, where appropriate, it obtains the written agreement of the parent or legal guardian of an international student under 18 years with respect to decisions affecting the student.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16E: inserted, on 1 July 2019, by [clause 10](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106087) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 ### Immigration matters
 
@@ -309,7 +446,13 @@ Each signatory must—
 
 #### 19 Outcome 5: orientation
 
-Signatories must ensure that international students have the opportunity to participate in a well-designed and age-appropriate programme that provides the information and advice necessary for a student at the outset of his or her educational instruction.
+Signatories must ensure that international students have the opportunity to participate in a well-designed and age-appropriate programme that provides the information and advice necessary for a student at the outset of their educational instruction.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19: amended, on 1 July 2019, by [clause 11](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106296) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748325"></a>
 
@@ -322,9 +465,16 @@ Signatories must ensure that international students have the opportunity to part
 - (c) provides the names and contact details of designated staff members responsible for international student support; and
 - (d) provides appropriate information relating to health and safety of international students; and
 - (e) provides information about grievance procedures for international students, both internal and external; and
-- (f) provides information about the termination of enrolment.
+- (f) provides information about the termination of enrolment; and
+- (g) provides information about the student’s rights and entitlements, including any entitlement to a fee refund, if the student voluntarily withdraws from the educational instruction.
 
 (2) For an international student under 18 years, a signatory must ensure, where applicable, that any parent, legal guardian, or residential caregiver of the student who is in New Zealand and accompanying the student has access to the orientation information or programme that has been provided to the student.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(g): inserted, on 1 July 2019, by [clause 12](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106088) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 ### Safety and well-being
 
@@ -351,12 +501,13 @@ Each signatory must—
   - (ii) respond to an emergency (for both on campus and off campus activities); and
   - (iii) access health and counselling services; and
   - (iv) engage with relevant government agencies such as the New Zealand Police and the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); and
-- (d) have up-to-date contact details for each international student and his or her next of kin; and
+- (d) have up-to-date contact details for each international student and their next of kin; and
 - (e) ensure that at all times (24 hours a day, 7 days a week) there is at least 1 staff member available to be contacted by an international student in an emergency.
 
 <details><summary>Amendment history</summary>
 
 - Clause 22(c)(iv): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Clause 22(d): amended, on 1 July 2019, by [clause 13](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106089) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
 
 </details>
 
@@ -372,9 +523,20 @@ Each signatory must—
 - (b) have up-to-date contact details for the students’ parents, legal guardians, and residential caregivers; and
 - (c) maintain effective communications with the parents, legal guardians, or residential caregivers of students concerning their well-being and progress in study; and
 - (d) ensure that at least 1 staff member is designated to proactively monitor and address any concerns about international students under 18 years; and
-- (e) ensure that it receives written confirmation from a parent or legal guardian regarding the plan for handing over the care of an international student after the student’s enrolment with the signatory ends.
+- (e) if the student is in the care of a residential caregiver,—
+  - (i) ensure that a plan is in place for the transfer of care of the student from the residential caregiver to the student’s parent or legal guardian, or another person approved by the parent or legal guardian, for—
+    - (A) each transfer that occurs during the period of enrolment; and
+    - (B) the transfer that occurs at the end of enrolment; and
+  - (ii) ensure that the parent or legal guardian is notified of each transfer plan.
 
-(2) This clause applies in addition to the requirements in [clause 22](#DLM6748129).
+(2) The requirements in [clause 22](#DLM6748129) apply, in addition to this clause, to international students who are 10 years or older but under 18 years.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23(1)(e): replaced, on 1 July 2019, by [clause 14(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106090) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 23(2): replaced, on 1 July 2019, by [clause 14(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106090) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748137"></a>
 
@@ -382,7 +544,13 @@ Each signatory must—
 
 (1) Each signatory must ensure that its international students under 10 years live with a parent or legal guardian, unless they are accommodated in a school hostel.
 
-(2) This clause applies in addition to the requirements set out in [clauses 22](#DLM6748129) and [23](#DLM6748132).
+(2) The requirements in [clauses 22](#DLM6748129) and [23](#DLM6748132) apply, in addition to this clause, to international students who are under 10 years.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(2): replaced, on 1 July 2019, by [clause 15](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS136112) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 <a id="DLM6748328"></a>
 
@@ -396,19 +564,23 @@ Each signatory must—
 
 (2) A student is at risk if the signatory has reasonable grounds to believe that there is a serious issue relating to the student’s health, safety, or well-being, including, for example, —
 
-- (a) the student is unable to adequately protect himself or herself against significant harm or exploitation:
-- (b) the student is unable to adequately safeguard his or her personal welfare.
+- (a) the student is unable to adequately protect themselves against significant harm or exploitation:
+- (b) the student is unable to adequately safeguard their personal welfare.
 
 (3) A student with special needs includes a student who—
 
-- (a) experiences a physical, sensory, cognitive, psychosocial, or behavioural difficulty, or a combination of these, and that difficulty or those difficulties affect his or her ability to participate, learn, and achieve; or
-- (b) requires the provision of adapted programmes or learning environments, or specialised equipment or materials to support him or her to access the curriculum, participate, learn, and achieve.
+- (a) experiences a physical, sensory, cognitive, psychosocial, or behavioural difficulty, or a combination of these, and that difficulty or those difficulties affect the student’s ability to participate, learn, and achieve; or
+- (b) requires the provision of adapted programmes or learning environments, or specialised equipment or materials to support the student to access the curriculum, participate, learn, and achieve.
 
 (4) This clause applies in addition to the requirements set out in [clauses 22](#DLM6748129), [23](#DLM6748132) and [24](#DLM6748137).
 
 <details><summary>Amendment history</summary>
 
 - Clause 25(1)(c): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Clause 25(2)(a): amended, on 1 July 2019, by [clause 16(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106092) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 25(2)(b): amended, on 1 July 2019, by [clause 16(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106092) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 25(3)(a): amended, on 1 July 2019, by [clause 16(3)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106092) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 25(3)(b): amended, on 1 July 2019, by [clause 16(4)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106092) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
 
 </details>
 
@@ -419,21 +591,79 @@ Each signatory must—
 (1) In relation to an international student under 18 years who is in the care of a residential caregiver, the signatory must—
 
 - (a) ensure that the student’s accommodation is safe, is in acceptable condition, and meets all regulatory and legislative requirements; and
-- (b) ensure that an appropriate safety check has been completed for a residential caregiver; and
-- (c) maintain effective communication with the student and his or her parent or legal guardian when accommodation issues arise, and must take responsibility for addressing those issues, including reporting them to relevant authorities and moving students to appropriate accommodation; and
+- (b) ensure that the safety check referred to in [clause 26A(1)](#LMS224699) is completed and is up to date; and
+- (ba) ensure that an appropriate check is completed and is up to date for each person who is 18 years or over and who resides at the residential caregiver’s accommodation, for the purpose of ensuring the safety of the student; and
+- (bb) have a written agreement with the residential caregiver that specifies the role and responsibilities of each party in relation to the care of the student; and
+- (c) maintain effective communication with the student and the student’s parent or legal guardian when accommodation issues arise, and must take responsibility for addressing those issues, including reporting them to relevant authorities and moving students to appropriate accommodation; and
 - (d) conduct sufficient student interviews and home visits to monitor and review the quality of residential care, taking into consideration the age of the student, the length of the stay, and other relevant factors; and
-- (e) ensure that the parent or legal guardian of the student has provided written agreement that the designated caregiver will be subject to the signatory’s approval and that the signatory is not responsible for the student’s care when the student is in the custody of the designated caregiver; and
-- (f) ensure that there is appropriate separation of international students from students of different ages in the accommodation; and
+- (e) if the student’s residential caregiver is a designated caregiver, ensure that the parent or legal guardian of the student has provided written agreement that the designated caregiver will be subject to the signatory’s approval and that the signatory is not responsible for the student’s day-to-day care when the student is in the custody of the designated caregiver; and
+- (ea) if the student’s residential caregiver is a supervisor described in [clause 26A(2)](#LMS224699), ensure that the parent or legal guardian of the student has provided written agreement that the signatory is not responsible for the student’s day-to-day care when the student is in the custody of that supervisor; and
+- (f) ensure that there is appropriate separation of international students from others of different ages in the accommodation; and
 - (g) ensure that the student is appropriately supervised in the accommodation.
+
+(1A) For the purposes of subclause (1)(ba), a person who is 18 years or over and who resides at the residential caregiver’s accommodation includes a person of that age who—
+
+- (a) temporarily resides at that accommodation; or
+- (b) is or will be residing at that accommodation for 1 or more periods in any month (whether or not for valuable consideration), each period of which is 5 or more consecutive nights.
 
 (2) In relation to an international student 18 years or over who lives in accommodation provided or arranged by a signatory, the signatory must—
 
 - (a) ensure that the student’s accommodation is safe, is in acceptable condition, and meets all regulatory and legislative requirements; and
 - (b) maintain effective communication with the student when accommodation issues arise, and must take responsibility for addressing those issues, including reporting them to relevant authorities.
 
-(3) In relation to an international student 18 years or over who arranges accommodation for himself or herself, the signatory must ensure that the student is directed to relevant advice and information that will enable the student to understand his or her rights and obligations as a tenant in New Zealand.
+(3) In relation to an international student 18 years or over who arranges accommodation for themselves, the signatory must ensure that the student is directed to relevant advice and information that will enable the student to understand their rights and obligations as a tenant in New Zealand.
+
+(3A) To avoid doubt, if the residential caregiver is a supervisor described in [clause 26A(2)](#LMS224699) or a designated caregiver, the signatory must meet the requirements of this clause and ensure the safety, health, and well-being of the student.
 
 (4) In this clause, **accommodation issues** includes issues of health and well-being arising from a student’s accommodation or connected with it.
+
+<details><summary>Amendment history</summary>
+
+- Clause 26(1)(b): replaced, on 1 July 2019, by [clause 17(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1)(ba): inserted, on 1 July 2019, by [clause 17(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1)(bb): inserted, on 1 July 2019, by [clause 17(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1)(c): amended, on 1 July 2019, by [clause 17(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1)(e): amended, on 1 July 2019, by [clause 17(3)(a)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1)(e): amended, on 1 July 2019, by [clause 17(3)(b)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1)(ea): inserted, on 1 July 2019, by [clause 17(4)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1)(f): amended, on 1 July 2019, by [clause 17(5)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(1A): inserted, on 1 July 2019, by [clause 17(6)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(3): amended, on 1 July 2019, by [clause 17(7)(a)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(3): amended, on 1 July 2019, by [clause 17(7)(b)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+- Clause 26(3A): inserted, on 1 July 2019, by [clause 17(8)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS153437) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+<a id="LMS224699"></a>
+
+#### 26A Process: safety checks and appropriate checks
+
+(1) The safety check for the residential caregiver referred to in [clause 26(1)(b)](#DLM6748329)—
+
+- (a) must include—
+  - (i) a confirmation of identity; and
+  - (ii) a reference check that includes contacting at least 1 of the following persons or bodies for the purpose of obtaining information that the signatory considers relevant to a risk assessment:
+    - (A) the residential caregiver’s current or previous employer, professional body, or registration authority:
+    - (B) the licensing authority that is relevant to the residential caregiver’s business or professional activities:
+    - (C) a person who is not related to the residential caregiver; and
+  - (iii) a police vet, to obtain information that is relevant to a risk assessment; and
+  - (iv) an interview with the residential caregiver, to obtain information that the signatory considers relevant to a risk assessment; and
+  - (v) a risk assessment that takes into account all of the information that was obtained under subparagraphs (i) to (iv), to determine whether the residential caregiver poses a risk to the safety of the student; and
+- (b) is **up to date** if it is completed within 3 years after the date of the latest safety check.
+
+(2) Subclause (1)(a)(ii) to (v) does not apply to a residential caregiver who—
+
+- (a) is a supervisor referred to in paragraph (e) of the definition of residential caregiver in clause 7(1); and
+- (b) is not a resident of New Zealand; and
+- (c) is travelling with, and accompanying, the international student for the purpose of supervising them during the student’s educational instruction.
+
+(3) An appropriate check referred to in [clause 26(1)(ba)](#DLM6748329) is **up to date** if it is completed within 3 years after the date of the latest check.
+
+<details><summary>Amendment history</summary>
+
+- Clause 26A: inserted, on 1 July 2019, by [clause 18](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS163478) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 ### Student support, advice, and services
 
@@ -454,10 +684,17 @@ Each signatory must—
 - (c) provide its international students with information and advice on—
   - (i) how to effectively interact with persons from different cultural backgrounds; and
   - (ii) the cultural and community support available to them; and
+  - (iii) how to adjust to a different cultural environment in New Zealand; and
 - (d) ensure that its international students are provided with information and advice on pathways for further study or career development, where appropriate; and
 - (e) ensure that, where applicable, its international students have access to information and advice on—
   - (i) minimum wages and labour conditions in New Zealand; and
   - (ii) maximum hours of work permitted under visa conditions.
+
+<details><summary>Amendment history</summary>
+
+- Clause 28(c)(iii): inserted, on 1 July 2019, by [clause 19](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS118352) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
 
 ### Managing withdrawal and closure
 
@@ -622,6 +859,45 @@ The code administrator may impose a sanction for breach of this code in accordan
 
 The code administrator may decide that certain conditions imposed and compliance notices issued under [Part 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act must be disclosed to prospective international students.
 
+<a id="LMS224712"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[cl 3](#DLM6748153)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2019, by [clause 20](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106100) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+<a id="LMS224713"></a>
+
+## Part 1 Provision relating to Education (Pastoral Care of International Students) Code of Practice Amendments 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 1 July 2019, by [clause 20](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106100) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
+<a id="LMS224715"></a>
+
+#### 1 Contracts of enrolment executed before commencement
+
+(1) A contract of enrolment that is executed before the commencement of this clause is treated as complying with the amendments made by the [Education (Pastoral Care of International Students) Code of Practice Amendments 2019](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106109) in respect of contracts of enrolment until the earlier of—
+
+- (a) the end or termination of the contract of enrolment; and
+- (b) 31 December 2019.
+
+(2) Despite subclause (1), on the commencement of this clause, a contract of enrolment that is executed before the commencement of this clause must include the information and terms that meet the requirements in paragraphs (c), (d), and (e) of [clause 16B(1)](#LMS224607), as inserted by the [Education (Pastoral Care of International Students) Code of Practice Amendments 2019](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106109) (which relate to student conduct and disciplinary action).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 1 July 2019, by [clause 20](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106100) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
+
+</details>
+
 Dated at Wellington this 2nd day of March 2016.
 
 Hon Steven Joyce,<br>Minister for Tertiary Education, Skills and Employment.
@@ -645,5 +921,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Pastoral Care of International Students) Code of Practice Amendments 2019](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106109) (LI 2019/64)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
