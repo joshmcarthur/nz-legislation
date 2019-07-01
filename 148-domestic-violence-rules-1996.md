@@ -10,9 +10,9 @@ gazetted: "1996-06-13"
 
 # Domestic Violence Rules 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 July 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Justice.
 
-Pursuant to [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
+<details><summary>Amendment history</summary>
+
+- Domestic Violence Rules 1996: revoked, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+Pursuant to [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
 
 **Rules**
 
@@ -1998,7 +2004,7 @@ Respondent: \[*give full name, address, and occupation*\]
 
 ### DV 2 Application for protection order/property orders
 
-[r 15(1)](#DLM212913)
+[r 15(1)](#DLM212926)
 
 [Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), Domestic Violence Act 1995
 
@@ -2195,7 +2201,7 @@ A person may be appointed by the court to make this application on behalf of ano
 
 ### DV 3 Affidavit in support of application for protection order/property orders
 
-[r 21](#DLM212175)
+[r 21](#DLM212933)
 
 [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
@@ -2878,7 +2884,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 ### DV 10 Notice to respondent or associated respondent
 
-[r 30(b)](#DLM213423)
+[r 30(b)](#DLM212946)
 
 [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
@@ -4258,7 +4264,7 @@ The office of the District Court is open from  \_\_\_\_  to  \_\_\_\_  on Monday
 
 [r 9](#DLM212919)
 
-[Section 63,](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) Domestic Violence Act 1995
+[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (General heading—Form DV 1)
 
@@ -5008,6 +5014,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
+
 [Domestic Violence Amendment Rules 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) (LI 2017/188)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
@@ -5016,7 +5024,7 @@ Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 20
 
 [Domestic Violence Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) (LI 2014/215)
 
-[Domestic Violence Amendment Rules 2011 (SR 2011/348)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md)
+[Domestic Violence Amendment Rules 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md) (SR 2011/348)
 
 Domestic Violence Amendment Act 2009 (2009 No 43): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
