@@ -1,5 +1,5 @@
 ---
-title: "Shipping (Charges) Regulations 2014"
+title: "Maritime (Charges) Regulations 2014"
 work: "secondary-legislation/pco-drafted/2014/26"
 number: "LI 2014/26"
 made: "2014-02-24"
@@ -8,11 +8,13 @@ gazetted: "2014-02-27"
 
 <a id="DLM5935100"></a>
 
-# Shipping (Charges) Regulations 2014
+# Maritime (Charges) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/26/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/26/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 July 2019
+
+**Former title:** Shipping (Charges) Regulations 2014
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +30,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 445(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338862) of the Maritime Transport Act 1994, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 445(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338862) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -36,7 +38,13 @@ Pursuant to [section 445(1)](../../../act/public/1994/104-maritime-transport-act
 
 #### 1 Title
 
-These regulations are the Shipping (Charges) Regulations 2014.
+These regulations are the Maritime (Charges) Regulations 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: replaced, on 1 July 2019, by [regulation 4](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202089) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
 
 <a id="DLM5935105"></a>
 
@@ -50,85 +58,155 @@ These regulations come into force on 1 April 2014.
 
 (1) In these regulations, unless the context otherwise requires,—
 
+**audit or inspection** means work or a service specified in Part B of [Schedule 1](#DLM5935140)
+
 **Authority** means Maritime New Zealand
 
 **Director** means the Director of Maritime New Zealand
 
 **GMDSS** means the global maritime distress and safety system
 
-**IPSCI** means initial port state control inspection of a foreign vessel in accordance with the Memorandum of Understanding on Port State Control in the Asia Pacific Region
-
-**MOSS** means the maritime operator safety system established under the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659) and Parts 19 and 44 of the Maritime Rules
-
 **MTOP** means a maritime transport operator plan
-
-**off-site location** means a place to which a contractor or an employee of the Authority is required to travel by land, sea, or air to carry out work or to provide a service
-
-**office-based services** means work and services performed at an office of the Authority, or at a facility or an office from which a contractor or an employee of the Authority operates
-
-**SOLAS** means the International Convention for the Safety of Life at Sea, 1974, and the Protocols relating to that Convention, and the annexes to that Convention and to the Protocols
 
 **STCW** means the International Convention on the Standards of Training, Certification and Watchkeeping for Seafarers, 1978, as amended from time to time
 
 **STCW-F** means the International Convention on Standards of Training, Certification and Watchkeeping for Fishing Vessel Personnel, 1995, as amended from time to time
 
-**work or service** includes the assessment of applications and the issue of certificates, licences, permits, and endorsements.
+**work or service** means any work or service performed by the Authority in providing services for maritime purposes or for the purposes of protecting the marine environment, including—
+
+- (a) work or a service specified in [Schedule 1](#DLM5935140) or [2](#DLM5935142); and
+- (b) the assessment of an application and the grant of a certificate, licence, recognition, or other authorisation relating to work or a service specified in [Schedule 1](#DLM5935140) or [2](#DLM5935142)
 
 (2) The descriptions given in the first column of [Schedules 1](#DLM5935140) and [2](#DLM5935142) are intended only to be an indication of the content of the provisions and rules to which they relate, and are not intended to be used in the interpretation of those provisions or rules.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **audit or inspection**: inserted, on 1 July 2019, by [regulation 5(2)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202100) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 3(1) **IPSCI**: revoked, on 1 July 2019, by [regulation 5(1)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202100) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 3(1) **MOSS**: revoked, on 1 July 2019, by [regulation 5(1)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202100) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 3(1) **off-site location**: revoked, on 1 July 2019, by [regulation 5(1)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202100) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 3(1) **office-based services**: revoked, on 1 July 2019, by [regulation 5(1)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202100) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 3(1) **SOLAS**: revoked, on 1 July 2019, by [regulation 5(1)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202100) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 3(1) **work or service**: replaced, on 1 July 2019, by [regulation 5(3)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202100) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
+
+<a id="LMS228885"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS228891) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2019, by [regulation 6](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202102) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
+
 <a id="DLM5935131"></a>
 
-#### 4 Charges payable for work and services subject to hourly rate
+#### 4 Charges for Schedule 1 work and services payable at hourly rate
 
-**Office-based work and services**
+(1) A person for whom the Authority performs work or a service specified in [Schedule 1](#DLM5935140) must pay to the Authority a charge that is calculated in accordance with the following formula:
 
-(1) The charges payable for the office-based work and services listed in [Schedule 1](#DLM5935140) are the sum of the number of hours (including part-hours) spent by each employee or contractor of the Authority performing the work or service, multiplied by the hourly office-based rate set out in the applicable column of that schedule.
+h× $245 = $c
 
-**Off-site work and services**
+where—
 
-(2) Subclauses (3) and (4) apply if work is to be done, or services are to be provided, by 1 or more employees or contractors of the Authority at an off-site location.
+*h* is the sum of the number of hours (including part-hours) spent by each employee or contractor of the Authority performing the work or service
 
-(3) The charges payable for the first visit to the off-site location in relation to the work or service are the sum of the number of hours (including part-hours) spent by each employee or contractor performing the work or service at that location and carrying out any office-based work or services that directly relate to the first visit, multiplied by the hourly first off-site visit rate set out in the applicable column of [Schedule 1](#DLM5935140).
+*$c* is the charge payable.
 
-(4) The charges payable for a subsequent visit to an off-site location to continue or complete work or service commenced on a first visit are—
+(2) If the work or service is an audit or inspection, subclause (1) applies only in relation to follow-up work performed, including—
 
-- (a) the sum of the number of hours (including part-hours) spent by each employee or contractor performing the work or service multiplied by the hourly office-based rate for the work or service set out in the applicable column of [Schedule 1](#DLM5935140); and
-- (b) an amount calculated at the appropriate office-based hourly rate for every hour or part-hour spent travelling between the off-site location and the facility or office from which the contractor or employee operates; and
-- (c) any actual and reasonable costs incurred by the employee or contractor associated with the visit, including accommodation, airfares, and meals.
+- (a) a further visit to the ship or other site; and
+- (b) monitoring of remedial actions taken by the person in relation to whom the audit or inspection was performed.
 
-(5) For the purposes of subclause (4), work or service that is performed at an off-site location is not the continuation or completion of work or service performed on a first visit if that work or service—
+<details><summary>Amendment history</summary>
 
-- (a) is of a kind that must be repeated from time to time (for example, regular audits), and the subsequent visit is to repeat the work or service; or
-- (b) is work or service of a different kind from that performed on the first visit.
+- Regulation 4: replaced, on 1 July 2019, by [regulation 7](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202105) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
 
 <a id="DLM5935132"></a>
 
-#### 5 Fixed charges for work and services
+#### 5 Fixed charges payable for Schedule 2 work and services
 
-(1) The charges set out in [Schedule 2](#DLM5935142) are payable to the Authority for the matters stated in that schedule.
+(1) A person for whom the Authority performs work or a service specified in column 1 of [Schedule 2](#DLM5935142) must pay to the Authority the charge specified in column 2 of that schedule for that work or service.
 
 (2) The charges referred to in this regulation are payable at the time at which the relevant application is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: replaced, on 1 July 2019, by [regulation 8(1)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202106) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 5(1): replaced, on 1 July 2019, by [regulation 8(2)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202106) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
 
 <a id="DLM5935133"></a>
 
 #### 6 Fixed and variable charges payable
 
-If a fee for the same work or service is prescribed in both [Schedule 1](#DLM5935140) and [Schedule 2](#DLM5935142), the charges payable are—
+If a charge for the same work or service is prescribed in both Part C of [Schedule 1](#DLM5935140) and Part B of [Schedule 2](#DLM5935142), the charges payable are—
 
-- (a) the initial fee prescribed in [Schedule 2](#DLM5935142); and
-- (b) if work or service is required beyond that covered by the initial fee, a charge calculated at the appropriate hourly rate prescribed in [Schedule 1](#DLM5935140) for each hour or part-hour spent by an employee or a contractor performing that additional work or service.
+- (a) the initial fee prescribed in Part B of [Schedule 2](#DLM5935142); and
+- (b) if work or service is required beyond that covered by the initial fee, a charge calculated at the appropriate hourly rate prescribed in Part C of [Schedule 1](#DLM5935140) for each hour or part-hour spent by an employee or a contractor performing that additional work or service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 1 July 2019, by [regulation 9(1)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202107) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 6: amended, on 1 July 2019, by [regulation 9(2)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202107) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 6: amended, on 1 July 2019, by [regulation 9(3)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202107) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 6(a): amended, on 1 July 2019, by [regulation 9(3)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202107) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+- Regulation 6(b): amended, on 1 July 2019, by [regulation 9(2)](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202107) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
+
+<a id="LMS228888"></a>
+
+#### 6A Charges payable to reimburse costs and for travel time
+
+(1) A person for whom the Authority performs work or a service described in subclause (2) must pay to the Authority a charge under this regulation in addition to the charges payable under [regulations 4](#DLM5935131) and [5](#DLM5935132).
+
+(2) Charges are payable under this regulation for work or a service performed—
+
+- (a) at an offshore installation; or
+- (b) outside New Zealand.
+
+(3) Charges are payable in the amount of any actual and reasonable costs (including costs of accommodation, airfares, and meals) incurred by the employee or contractor of the Authority in performing work or a service.
+
+(4) In addition, a charge payable for travel time for the purpose of performing work or a service to which [regulation 4](#DLM5935131) or [5](#DLM5935132) applies must be calculated in accordance with the following formula:
+
+a × $245 = $b
+
+where—
+
+*a* is the sum of the number of hours (including part-hours) spent by each employee or contractor of the Authority travelling to and from the place where the work or service is performed
+
+*$b* is the charge payable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 July 2019, by [regulation 10](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202110) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
 
 <a id="DLM5935134"></a>
 
-#### 7 Charges if work or service not able to be completed or commenced
+#### 7 Charges for work or service not begun or completed
 
-If an employee or a contractor of the Authority, acting in good faith, is for any reason not able to commence or complete any work or service to which these regulations relate, and incurs expenses for that work or service, the person for whom the work or service was being, or would have been, performed must pay to the Authority,—
+(1) This regulation applies if an employee or a contractor of the Authority, acting in good faith, is for any reason not able to begin or complete work or a service specified in [Schedule 1](#DLM5935140).
 
-- (a) in the case of a first visit to an off-site location, a rate calculated in accordance with [regulation 4(3)](#DLM5935131); or
-- (b) in the case of any other work or service,—
-  - (i) a charge calculated at the appropriate hourly office-based rate for every hour or part-hour that the employee or contractor is engaged on the work or service; and
-  - (ii) a charge for the employee's or contractor's travelling time calculated in accordance with [regulation 4(4)(b)](#DLM5935131) (whether or not the work or service commenced or continued following that travel); and
-  - (iii) any actual and reasonable costs incurred by the employee or contractor associated with the visit, including accommodation, airfares, and meals.
+(2) The person for whom the work or service is performed or to be performed must pay to the Authority—
+
+- (a) a charge calculated under [regulation 4(1)](#DLM5935131) in relation to each hour (or part-hour) worked; and
+- (b) applicable charges under [regulation 6A](#LMS228888).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 1 July 2019, by [regulation 11](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202112) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
 
 <a id="DLM5935135"></a>
 
@@ -179,284 +257,172 @@ The [Shipping (Charges) Regulations 2000](https://github.com/joshmcarthur/nz-leg
 
 [Shipping (Charges) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/269-shipping-charges-regulations-2000.md)
 
-<a id="DLM5935140"></a>
+<a id="LMS228891"></a>
 
-## Schedule 1 Charges payable for work and services subject to hourly rate
+## Schedule 1AA Transitional, savings, and related provisions
 
-[rr 4](#DLM5935131), [6](#DLM5935133)
+[r 3A](#LMS228885)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: replaced, on 1 July 2016, by [regulation 5](../2016/104-shipping-charges-amendment-regulations-2016.md#DLM6843509) of the Shipping (Charges) Amendment Regulations 2016 (LI 2016/104).
+- Schedule 1AA: inserted, on 1 July 2019, by [regulation 12](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202113) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
 
 </details>
 
-| **Name** |  | **Component** |  | **Hourly charge ($)**<br>**1/7/2016 to 30/6/2017** |  | **1/7/2017 to 30/6/2018** |  | **1/7/2018 to 30/6/2019** |  | **1/7/2019 onwards** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Recognition of foreign vessels on charter or demise charter |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Vessel detentions and seizure of maritime products |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Passenger ship safety certificate |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Cargo ship safety certificate |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Cargo ship safety radio certificate |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| International load line exemption certificate |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Exemptions from maritime rules |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Appointment of overseas surveyors |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Approval/acceptance of safety equipment |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Assessment of applications under Resource Management Act 1991 affecting navigation |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Other survey/vessel certificates (SOLAS and non-SOLAS) (excluding MOSS) |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| High-speed craft safety certificate |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Permit to operate high-speed craft |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Authorised person certificate |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Muster list approval |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Approval of crew accommodation plans |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Approval/acceptance of maritime products |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Light craft compliance certificate |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Safety case approval |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Maritime safety audits and inspections (excluding MOSS and IPSCI) |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Moderation of examinations by Director |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Recognition of non-New Zealand certification/qualification not otherwise provided for |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Application for approval to issue industry-specific certificates |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Erection or alteration of navigational aids |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Test for commercial jet boat driver licence |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Specified limits permit |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Single voyage permit |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Approval of training course |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Inspection of training provider |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Conduct of examinations and assessments by Director |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
-| Maritime transport operator certificate (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| Audit and inspection of maritime transport operation (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| Audit and inspection of recognised surveyor (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| Certificate of surveyor recognition (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| Extension of scope of certificate of surveyor recognition (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| Renewal of certificate of surveyor recognition (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| Addition of category or activities in MTOP (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| Removal of category or activities in MTOP (MOSS) |  | Office-based |  | 231 |  | 231 |  | 231 |  | 231 |
-|  | Off-site (first visit) |  | 303 |  | 303 |  | 303 |  | 303 |  |
-| *Marine environment protection charges* |  |  |  |  |  |  |  |  |  |  |
-| Exemptions from marine protection rules |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Vessel detentions and seizure of marine protection products |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Approval/acceptance of marine protection product |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Dump permits |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Dispersant approval |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Certificates of insurance |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Shipboard marine oil spill contingency plans |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Oil transfer site marine oil spill contingency plans |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Discharge management plan |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| International oil pollution prevention certificate (IOPPC) |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Marine environment protection audits and inspections |  | Office-based |  | 235 |  | 235 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 313 |  | 313 |  | 313 |  | 313 |  |
-| Other work or services |  | Office-based |  | 201 |  | 218 |  | 235 |  | 235 |
-|  | Off-site (first visit) |  | 268 |  | 291 |  | 313 |  | 313 |  |
+<a id="LMS228890"></a>
+
+## Part 1 Provision relating to Maritime (Charges) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 July 2019, by [regulation 12](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202113) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
+
+<a id="LMS228889"></a>
+
+#### 1 References to Shipping (Charges) Regulations 2014
+
+Unless the context otherwise requires, every reference to the Shipping (Charges) Regulations 2014 in any document is, after the commencement of the [Maritime (Charges) Amendment Regulations 2019](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202081), to be read as a reference to the [Maritime (Charges) Regulations 2014](#DLM5935100).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 July 2019, by [regulation 12](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202113) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
+
+<a id="DLM5935140"></a>
+
+## Schedule 1 Work and services for which charges are payable at hourly rate
+
+[r 4](#DLM5935131)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2019, by [regulation 13](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202114) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
+
+</details>
+
+| **Work or service** |
+| --- |
+| **PART A** |
+| Recognition of foreign vessels on charter or demise charter |
+| Vessel detentions and seizure of maritime products |
+| Passenger ship safety certificate |
+| Cargo ship safety certificate |
+| Cargo ship safety radio certificate |
+| International load line exemption certificate |
+| Exemptions from maritime rules or marine protection rules |
+| Appointment of overseas surveyors |
+| Assessment of applications under [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) affecting navigation |
+| Other survey/vessel certificates |
+| High-speed craft safety certificate |
+| Permit to operate high-speed craft |
+| Authorised person certificate |
+| Muster list approval |
+| Approval of crew accommodation plans |
+| Approval/acceptance of maritime products or marine protection products |
+| Light craft compliance certificate |
+| Safety case approval |
+| Moderation of examinations by Director |
+| Recognition of non-New Zealand certification/qualification not otherwise provided for |
+| Application for approval to issue industry-specific certificates |
+| Erection or alteration of navigational aids |
+| Test for commercial jet boat driver licence |
+| Specified limits permit |
+| Single voyage permit |
+| Approval of training course |
+| Inspection of training provider |
+| Conduct of examinations and assessments by Director |
+| Temporary maritime event approval (speed uplifts and reservations) |
+| International tonnage certificate |
+| International load line certificate |
+| New Zealand load line certificate |
+| New Zealand load line exemption certificate |
+| Continuous synopsis record |
+| Change in person exercising privileges and responsibilities under MTOP |
+| Compass adjuster |
+| Extension of scope of certificate of surveyor recognition |
+| Audit and inspection of recognised surveyor |
+| *Marine environment protection charges* |
+| Vessel detentions and seizure of marine protection products |
+| Dump permits |
+| Oil spill control agent approval |
+| Certificates of insurance |
+| Shipboard marine oil spill contingency plans |
+| Oil transfer site marine oil spill contingency plans |
+| Offshore oil spill contingency plan |
+| International oil pollution prevention certificate (IOPPC) |
+| Marine environment protection audits and inspections |
+| *Other work* |
+| Other work performed in relation to, or in the nature of, work or a service specified in this schedule and [Schedule 2](#DLM5935142) |
+| **PART B** |
+| Maritime safety audits and inspections |
+| **PART C** |
+| Maritime transport operator certificate |
+| Certificate of surveyor recognition |
+| Renewal of certificate of surveyor recognition |
+| Addition of category or activities in MTOP |
+| Removal of category or activities in MTOP |
 
 <a id="DLM5935142"></a>
 
-## Schedule 2 Fixed charges for work and services
+## Schedule 2 Work and services for which charges are payable at fixed rate
 
-[rr 5](#DLM5935132), [6](#DLM5935133)
+[r 5](#DLM5935132)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 July 2016, by [regulation 5](../2016/104-shipping-charges-amendment-regulations-2016.md#DLM6843509) of the Shipping (Charges) Amendment Regulations 2016 (LI 2016/104).
+- Schedule 2: inserted, on 1 July 2019, by [regulation 14](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202115) of the Maritime (Charges) Amendment Regulations 2019 (LI 2019/112).
 
 </details>
 
-| **Name** | **Fee ($)**<br>**1/7/2016 to 30/6/2017** | **1/7/2017 to 30/6/2018** | **1/7/2018 to 30/6/2019** | **1/7/2019 onwards** |
-| --- | --- | --- | --- | --- |
-| *National certificates of proficiency* |  |  |  |  |
-| Qualified deck crew | 774 | 774 | 774 | 774 |
-| *National certificates of competency* |  |  |  |  |
-| Skipper restricted limits | 995 | 995 | 995 | 995 |
-| Skipper restricted limits endorsed less than 24m | 995 | 995 | 995 | 995 |
-| Skipper coastal/offshore (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Skipper coastal/offshore (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Master yacht less than 24m (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Master yacht less than 24m (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 6 (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Marine engineer class 6 (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 5 (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Marine engineer class 5 (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 5 steam (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Marine engineer class 5 steam (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 5 motor and steam (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Marine engineer class 5 motor and steam (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 4 (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Marine engineer class 4 (without pre-assessment) | 884 | 884 | 884 | 884 |
-| *National endorsements* |  |  |  |  |
-| Passenger endorsement | 486 | 486 | 486 | 486 |
-| Cook Strait endorsement | 486 | 486 | 486 | 486 |
-| Less than 24m endorsement | 486 | 486 | 486 | 486 |
-| Less than 500 gross tonnage endorsement | 486 | 486 | 486 | 486 |
-| 500–3 000 gross tonnage endorsement | 486 | 486 | 486 | 486 |
-| Square-rigged endorsement | 486 | 486 | 486 | 486 |
-| High-speed vessel endorsement | 486 | 486 | 486 | 486 |
-| Temporary seasonal endorsement | 486 | 486 | 486 | 486 |
-| Steam endorsement | 486 | 486 | 486 | 486 |
-| *STCW certificates of proficiency* |  |  |  |  |
-| Deck watch rating (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Deck watch rating (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Engine room watch rating (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Engine room watch rating (without pre-assesment) | 995 | 995 | 995 | 995 |
-| Able seafarer deck (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Able seafarer deck (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Able seafarer engine (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Able seafarer engine (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Electro-technical rating (with pre-assessment | 625 | 625 | 625 | 625 |
-| Electro-technical rating (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Integrated rating (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Integrated rating (without pre-assessment) | 884 | 884 | 884 | 884 |
-| *STCW certificates of competency* |  |  |  |  |
-| Watchkeeper deck of ships less than 500 gross tonnage in near-coastal area (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Watchkeeper deck of ships less than 500 gross tonnage in near-coastal area (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Watchkeeper deck (STCW 95) (with pre-assessment) | 710 | 710 | 710 | 710 |
-| Watchkeeper deck (STCW 95) (without pre-assessment) | 1,105 | 1,105 | 1,105 | 1,105 |
-| Watchkeeper deck (with pre-assessment) | 710 | 710 | 710 | 710 |
-| Watchkeeper deck (without pre-assessment) | 1,105 | 1,105 | 1,105 | 1,105 |
-| Chief mate on ships less than 3 000 gross tonnage (with pre-assessment) | 467 | 467 | 467 | 467 |
-| Chief mate on ships less than 3 000 gross tonnage (without pre-assessment) | 774 | 774 | 774 | 774 |
-| Chief mate (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Chief mate (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Master on ships less than 500 gross tonnage in near-coastal area (limited to coastal area) (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Master on ships less than 500 gross tonnage in near-coastal area (limited to coastal area) (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Master on ships less than 500 gross tonnage in near-coastal area (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Master on ships less than 500 gross tonnage in near-coastal area (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Master on ships less than 500 gross tonnage (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Master on ships less than 500 gross tonnage (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Master on ships less than 3 000 gross tonnage (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Master on ships less than 3 000 gross tonnage (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Master (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Master (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Chief mate yacht (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Chief mate yacht (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Master yacht less than 500 gross tonnage (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Master yacht less than 500 gross tonnage (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Master yacht (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Master yacht (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Electro-technical officer (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Electro-technical officer (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 3 (STCW 95) (with pre-assessment) | 710 | 710 | 710 | 710 |
-| Marine engineer class 3 (STCW 95) (without pre-assessment) | 1,105 | 1,105 | 1,105 | 1,105 |
-| Marine engineer class 3 (with pre-assessment) | 710 | 710 | 710 | 710 |
-| Marine engineer class 3 (without pre-assessment) | 1,105 | 1,105 | 1,105 | 1,105 |
-| Marine engineer class 2 on ships less than 3 000 KW (with pre-assessment) | 510 | 510 | 510 | 510 |
-| Marine engineer class 2 on ships less than 3 000 KW (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 2 (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Marine engineer class 2 (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Marine engineer class 2 endorsed chief engineer (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Marine engineer class 2 endorsed chief engineer (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Marine engineer class 1 (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Marine engineer class 1 (without pre-assessment) | 995 | 995 | 995 | 995 |
-| GMDSS radio operator | 663 | 663 | 663 | 663 |
-| Radio officer | 663 | 663 | 663 | 663 |
-| *STCW-F certificates of proficiency* |  |  |  |  |
-| Advanced deckhand–fishing (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Advanced deckhand–fishing (without pre-assessment) | 884 | 884 | 884 | 884 |
-| *STCW-F certificates of competency* |  |  |  |  |
-| Mate fishing vessel–limited (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Mate fishing vessel–limited (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Mate fishing vessel–unlimited (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Mate fishing vessel–unlimited (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Skipper fishing vessel–limited (with pre-assessment) | 467 | 467 | 467 | 467 |
-| Skipper fishing vessel–limited (without pre-assessment) | 774 | 774 | 774 | 774 |
-| Skipper fishing vessel–unlimited (with pre-assessment) | 467 | 467 | 467 | 467 |
-| Skipper fishing vessel–unlimited (without pre-assessment) | 774 | 774 | 774 | 774 |
-| *STCW endorsement* |  |  |  |  |
-| Basic tanker endorsement | 486 | 486 | 486 | 486 |
-| Advanced tanker endorsement | 486 | 486 | 486 | 486 |
-| *Other certificates* |  |  |  |  |
-| Compass adjuster (with pre-assessment) | 541 | 541 | 541 | 541 |
-| Compass adjuster (without pre-assessment) | 884 | 884 | 884 | 884 |
-| Commercial jet boat driver licence | 354 | 354 | 354 | 354 |
-| Pilot licence | 663 | 663 | 663 | 663 |
-| Pilotage exemption certificate | 663 | 663 | 663 | 663 |
-| International tonnage certificate | 201 | 218 | 235 | 235 |
-| International load line certificate | 201 | 218 | 235 | 235 |
-| New Zealand load line certificate | 201 | 218 | 235 | 235 |
-| New Zealand load line exemption certificate | 201 | 218 | 235 | 235 |
-| Harbour navigational aid consent | 201 | 218 | 235 | 235 |
-| New Zealand barge safety certificate | 201 | 218 | 235 | 235 |
-| Minimum safe crewing document | 402 | 436 | 470 | 470 |
-| New Zealand ship safety certificate and record of equipment | 201 | 218 | 235 | 235 |
-| Diving compliance certificate | 402 | 436 | 470 | 470 |
-| Fishing compliance certificate | 402 | 436 | 470 | 470 |
-| Commercial jet boat operator certificate | 402 | 436 | 470 | 470 |
-| Commercial rafting compliance certificate | 402 | 436 | 470 | 470 |
-| Approval as medical practitioner or assessor or examiner | 663 | 663 | 663 | 663 |
-| Maritime transport operator certificate (initial fee) (MOSS) | 728 | 728 | 728 | 781 |
-| Certificate of surveyor recognition (initial fee) (MOSS) | 865 | 865 | 865 | 929 |
-| Renewal of certificate of surveyor recognition (initial fee) (MOSS) | 634 | 634 | 634 | 681 |
-| *Other applications* |  |  |  |  |
-| National certificate of competency or certificate of proficiency renewal | 486 | 486 | 486 | 486 |
-| National certificate of competency or certificate of proficiency transition | 372 | 372 | 372 | 372 |
-| National endorsement renewal | 486 | 486 | 486 | 486 |
-| STCW certificate of competency or certificate of proficiency renewal | 774 | 774 | 774 | 774 |
-| GMDSS renewal | 486 | 486 | 486 | 486 |
-| STCW certificate of competency or certificate of proficiency transition | 592 | 592 | 592 | 592 |
-| STCW endorsement renewal | 486 | 486 | 486 | 486 |
-| STCW-F certificate of competency or certificate of proficiency renewal | 486 | 486 | 486 | 486 |
-| Replacement certificates and licences | 486 | 486 | 486 | 486 |
-| Foreign certificate recognition (under MOU) (with pre-assessment) | 467 | 467 | 467 | 467 |
-| Foreign certificate recognition (under MOU) (without pre-assessment) | 774 | 774 | 774 | 774 |
-| Foreign certificate recognition (outside MOU) (with pre-assessment) | 625 | 625 | 625 | 625 |
-| Foreign certificate recognition (outside MOU) (without pre-assessment) | 995 | 995 | 995 | 995 |
-| Pre-assessment services charge (if not otherwise specified) | 398 | 398 | 398 | 398 |
-| Recognition (if not otherwise specified) | 818 | 818 | 818 | 818 |
-| Marine engineer class 3 foreign qualification sea service acceptance | 111 | 111 | 111 | 111 |
-| Non-SOLAS ship international voyage | 402 | 436 | 470 | 470 |
-| Continuous synopsis record | 402 | 436 | 470 | 470 |
-| Change of full name of maritime transport operator (MOSS) | 252 | 252 | 252 | 270 |
-| Charge per person for a change in person exercising privileges and responsibilities under MTOP (MOSS) | 422 | 422 | 422 | 453 |
-| Addition of primary port or harbour from which operation is conducted under MTOP (MOSS) | 342 | 342 | 342 | 367 |
-| Removal of primary port or harbour from which operation is conducted under MTOP (MOSS) | 116 | 116 | 116 | 124 |
-| Addition of category or activities in MTOP (initial fee) (MOSS) | 346 | 346 | 346 | 371 |
-| Removal of category or activities in MTOP (initial fee) (MOSS) | 173 | 173 | 173 | 186 |
-| Extension of scope of certificate of surveyor recognition (initial fee) (MOSS) | 865 | 865 | 865 | 929 |
+| **Column 1**<br>**Work or service** | **Column 2**<br>**Charge ($)** |
+| --- | --- |
+| **PART A** |  |
+| *Certificates of proficiency or competency and all endorsements* |  |
+| All national certificates of proficiency | 368 |
+| All national certificates of competency | 368 |
+| All STCW (including STCW-F) certificates of proficiency | 368 |
+| All STCW (including STCW-F) certificates of competency | 368 |
+| *Endorsements on certificates of proficiency or competency* |  |
+| All national endorsements | 368 |
+| All STCW endorsements | 368 |
+| *Other certificates* |  |
+| Commercial jet boat driver licence | 368 |
+| Pilot licence | 368 |
+| Pilotage exemption certificate | 368 |
+| New Zealand barge safety certificate | 245 |
+| Minimum safe crewing document | 245 |
+| New Zealand ship safety certificate and record of equipment | 245 |
+| Diving compliance certificate | 368 |
+| Fishing compliance certificate | 368 |
+| Commercial jet boat operator certificate | 368 |
+| Commercial rafting compliance certificate | 368 |
+| Approval as medical practitioner or assessor or examiner | 490 |
+| *Other applications* |  |
+| National certificate of competency or certificate of proficiency renewal | 368 |
+| National certificate of competency or certificate of proficiency transition | 368 |
+| National endorsement renewal | 368 |
+| STCW certificate of competency or certificate of proficiency renewal | 368 |
+| GMDSS renewal | 368 |
+| STCW certificate of competency or certificate of proficiency transition | 368 |
+| STCW endorsement renewal | 368 |
+| STCW-F certificate of competency or certificate of proficiency renewal | 368 |
+| Replacement certificates and licences | 368 |
+| Foreign certificate recognition (under MOU) | 368 |
+| Foreign certificate recognition (outside MOU) | 368 |
+| Marine engineer class 3 foreign qualification sea service acceptance | 245 |
+| International voyage certificate | 490 |
+| Change of full name of maritime transport operator | 245 |
+| Addition of primary port or harbour from which operation is conducted under MTOP | 368 |
+| Removal of primary port or harbour from which operation is conducted under MTOP | 368 |
+| **PART B** |  |
+| Maritime transport operator certificate (initial fee) | 814 |
+| Certificate of surveyor recognition (initial fee) | 968 |
+| Renewal of certificate of surveyor recognition (initial fee) | 710 |
+| Addition of category or activities in MTOP (initial fee) | 368 |
+| Removal of category or activities in MTOP (initial fee) | 245 |
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -468,7 +434,7 @@ Date of notification in *Gazette*: 27 February 2014.
 
 ### 1 General
 
-This is a reprint of the Shipping (Charges) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Maritime (Charges) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -479,5 +445,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Maritime (Charges) Amendment Regulations 2019](../2019/112-maritime-charges-amendment-regulations-2019.md#LMS202081) (LI 2019/112)
 
 [Shipping (Charges) Amendment Regulations 2016](../2016/104-shipping-charges-amendment-regulations-2016.md#DLM6843500) (LI 2016/104)
