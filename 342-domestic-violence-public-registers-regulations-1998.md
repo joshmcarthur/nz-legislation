@@ -1,5 +1,5 @@
 ---
-title: "Domestic Violence (Public Registers) Regulations 1998"
+title: "Family Violence (Public Registers) Regulations 1998"
 work: "secondary-legislation/pco-drafted/1998/342"
 number: "SR 1998/342"
 made: "1998-11-09"
@@ -8,11 +8,13 @@ gazetted: "1998-11-12"
 
 <a id="DLM264406"></a>
 
-# Domestic Violence (Public Registers) Regulations 1998
+# Family Violence (Public Registers) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/342/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/342/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 July 2019
+
+**Former title:** Domestic Violence (Public Registers) Regulations 1998
 
 Michael Hardie Boys, Governor-General
 
@@ -28,6 +30,12 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
+<details><summary>Amendment history</summary>
+
+- Family Violence (Public Registers) Regulations 1998: revoked, on 1 July 2019, by [regulation 25(b)](../2019/96-family-violence-regulations-2019.md#LMS194794) of the Family Violence Regulations 2019 (LI 2019/96).
+
+</details>
+
 Pursuant to [sections 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
@@ -40,9 +48,29 @@ Pursuant to [sections 121](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 #### 1 Title and commencement
 
-(1) These regulations may be cited as the Domestic Violence (Public Registers) Regulations 1998.
+(1) These regulations may be cited as the Family Violence (Public Registers) Regulations 1998.
 
 (2) These regulations come into force on 15 December 1998.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1(1): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+<a id="LMS219401"></a>
+
+#### 1A Renaming of these regulations, and references to their previous name
+
+(1) These regulations are the Domestic Violence (Public Registers) Regulations 1998 as renamed by the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300).
+
+(2) After the commencement of this regulation, a reference in an enactment or in a document to the Domestic Violence (Public Registers) Regulations 1998 must, unless the context otherwise requires, be read as a reference to the Family Violence (Public Registers) Regulations 1998.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1A: inserted, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM264412"></a>
 
@@ -50,7 +78,7 @@ Pursuant to [sections 121](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**the Act** means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+**the Act** means the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)
 
 **agency**, in relation to a public register, means the agency responsible for administering the public register
 
@@ -75,6 +103,7 @@ Pursuant to [sections 121](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **the Act**: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Regulation 2(1) **District Land Registrar**: revoked, on 12 November 2018, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/191-domestic-violence-public-registers-amendment-regulations-2018.md) of the Domestic Violence (Public Registers) Amendment Regulations 2018 (LI 2018/191).
 - Regulation 2(1) **Registrar-General**: amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 2(1) **Registrar-General of Land**: inserted, on 12 November 2018, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/191-domestic-violence-public-registers-amendment-regulations-2018.md) of the Domestic Violence (Public Registers) Amendment Regulations 2018 (LI 2018/191).
@@ -350,9 +379,9 @@ The Domestic Violence (Public Registers) Regulations 1996 (SR 1996/149) are revo
 
 [r 8(2)](#DLM264436)
 
-[Section 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 233](../../../act/public/2018/46-family-violence-act-2018.md#LMS113359), Family Violence Act 2018
 
-The direction that has been made in your favour under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies only to information on \[*specify which register(s) the notice relates to*\] that discloses, or is likely to disclose, the whereabouts of \[*specify either the applicant or the child of the applicant's family or both, as the case may require*\].
+The direction that has been made in your favour under [Part 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112997) of the Family Violence Act 2018 applies only to information on \[*specify which register(s) the notice relates to*\] that discloses, or is likely to disclose, the whereabouts of \[*specify either the applicant or the child of the applicant's family or both, as the case may require*\].
 
 - If you think that this kind of information is also held on another public register **and** you do not want that information disclosed, you will need to apply to the agency responsible for administering that register for a direction.
 - This direction does not apply to information entered in the register(s) after this direction is given.
@@ -398,15 +427,22 @@ If a direction expires or is revoked or ceases to be in force, that does not pre
 | --- |
 | \*Delete or omit if inapplicable |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule 2 form 1: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
 <a id="DLM264461"></a>
 
 ### 2 Notice to applicant where application for direction declined
 
 [r 8(4)](#DLM264436)
 
-[Section 110(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 233(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113359), Family Violence Act 2018
 
-Your application for a direction under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 in relation to information on \[*specify which register(s) the notice relates to*\] that discloses, or is likely to disclose, the whereabouts of \[*specify either the applicant or the child of the applicant's family or both, as the case may require*\] has been declined for the following reason(s): \[*state reason(s)*\]
+Your application for a direction under [Part 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112997) of the Family Violence Act 2018 in relation to information on \[*specify which register(s) the notice relates to*\] that discloses, or is likely to disclose, the whereabouts of \[*specify either the applicant or the child of the applicant's family or both, as the case may require*\] has been declined for the following reason(s): \[*state reason(s)*\]
 
 ###### **Important information**
 
@@ -422,6 +458,13 @@ The information in respect of which you sought a direction will not be made publ
 
 If you do make a complaint, the information will not be made publicly available until the Privacy Commissioner has dealt with your complaint.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule 2 form 2: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -432,7 +475,7 @@ Date of notification in *Gazette*: 12 November 1998.
 
 ### 1 General
 
-This is a reprint of the Domestic Violence (Public Registers) Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Family Violence (Public Registers) Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -443,6 +486,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Regulations 2019 (LI 2019/96): [regulation 25(b)](../2019/96-family-violence-regulations-2019.md#LMS194794)
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
 [Domestic Violence (Public Registers) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/191-domestic-violence-public-registers-amendment-regulations-2018.md) (LI 2018/191)
 
