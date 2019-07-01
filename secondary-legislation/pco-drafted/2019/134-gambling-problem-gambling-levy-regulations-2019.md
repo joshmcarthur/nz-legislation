@@ -10,7 +10,9 @@ gazetted: "2019-06-20"
 
 # Gambling (Problem Gambling Levy) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/134/en/2019-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/134/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 17th day of June 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Department of Internal Affairs.
 
 These regulations are made under [section 319](../../../act/public/2003/51-gambling-act-2003.md#DLM210257) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496)—
 
@@ -80,7 +88,13 @@ Regulation 5 effect to be shown in the Gambling Act as a history note (see other
 
 #### 6 Problem gambling levy
 
-The levy rates set out in [Schedule 2](#LMS209169) must be paid to the Commissioner by casino operators, gaming machine operators, the Lotteries Commission, and the New Zealand Racing Board.
+The levy rates set out in [Schedule 2](#LMS209169) must be paid to the Commissioner by casino operators, gaming machine operators, the Lotteries Commission, and the Racing Industry Transition Agency.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+
+</details>
 
 <a id="LMS209158"></a>
 
@@ -119,12 +133,20 @@ A gaming machine operator must, no later than the 20th day of each month,—
 
 <a id="LMS209162"></a>
 
-#### 11 New Zealand Racing Board must provide return and pay levy
+#### 11 Racing Industry Transition Agency must provide return and pay levy
 
-The New Zealand Racing Board must, no later than the 20th day of each month,—
+The Racing Industry Transition Agency must, no later than the 20th day of each month,—
 
-- (a) provide to the Commissioner a return, in the prescribed form, of the levy payable by the New Zealand Racing Board for racing betting and sports betting on events for which results have been declared during the previous month; and
+- (a) provide to the Commissioner a return, in the prescribed form, of the levy payable by the Racing Industry Transition Agency for racing betting and sports betting on events for which results have been declared during the previous month; and
 - (b) pay the levy to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 heading: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 11: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 11(a): amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+
+</details>
 
 <a id="LMS209163"></a>
 
@@ -168,41 +190,34 @@ There are no transitional, savings, or related provisions relating to these regu
 | Casino operator | 0.56 |
 | Gaming machine operator | 0.78 |
 | Lotteries Commission | 0.43 |
-| New Zealand Racing Board | 0.52 |
+| Racing Industry Transition Agency | 0.52 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS209171"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 July 2019,—
-
-- specify the problem gambling levy rates payable by a casino operator, a gaming machine operator, the Lotteries Commission, and the New Zealand Racing Board to the Commissioner of Inland Revenue (the **Commissioner**):
-- specify that the levy rates are payable for the period from 1 July 2019 to 30 June 2022 (both dates inclusive):
-- require casino operators, gaming machine operators, the Lotteries Commission, and the New Zealand Racing Board to provide the Commissioner with a return of the levy payable and to pay the levy:
-- provide that the prescribed levy rates are exclusive of goods and services tax:
-- provide that the levy payable is subject to goods and services tax:
-- revoke the [Gambling (Problem Gambling Levy) Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/120-gambling-problem-gambling-levy-regulations-2016.md).
-
-These regulations follow the same format as the [Gambling (Problem Gambling Levy) Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/120-gambling-problem-gambling-levy-regulations-2016.md).
-
-These regulations are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. They are revoked at 30 June 2020, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-**Regulatory impact assessment**
-
-The Department of Internal Affairs and the Ministry of Health produced a regulatory impact assessment to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.dia.govt.nz/diawebsite.nsf/wpg\_URL/Resource-material-Regulatory-Impact-Statements-Index?OpenDocument#three
-- http://www.health.govt.nz/about-ministry/legislation-and-regulation/regulatory-impact-statements
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 June 2019.
 
-These regulations are administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Gambling (Problem Gambling Levy) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
