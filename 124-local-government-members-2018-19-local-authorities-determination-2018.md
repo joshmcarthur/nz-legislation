@@ -10,13 +10,19 @@ gazetted: "2018-07-26"
 
 # Local Government Members (2018/19) (Local Authorities) Determination 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/124/en/2019-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/124/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 April 2019
+**Version as at:** 1 July 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Members (2018/19) (Local Authorities) Determination 2018: revoked (after expiring on the close of 30 June 2019), on 1 July 2019, by [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) of the Local Government Members (2019/20) Determination 2019 (LI 2019/135).
+
+</details>
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175639) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175640) of that schedule, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -2605,6 +2611,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Members (2019/20) Determination 2019 (LI 2019/135): [clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md)
 
 [Local Government Members (2018/19) (Local Authorities) Amendment Determination 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/80-local-government-members-2018-19-local-authorities-amendment-determination-2019.md) (LI 2019/80)
 
