@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 3 June 2004
 
@@ -2195,7 +2195,7 @@ SR 2000/81 r 56
 
 (1) A prisoner is entitled to receive at least 1 private visitor each week for a minimum duration of 30 minutes.
 
-(2) Subsection (1) is subject to any regulations made under this Act that regulate the visiting of prisoners.
+(2) Subsection (1) is subject to any regulations made under this Act that regulate the visiting of prisoners, and to directions given under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011.
 
 (3) Subsection (1) does not limit visits to a prisoner—
 
@@ -2204,6 +2204,12 @@ SR 2000/81 r 56
 - (c) by any person or class of person authorised by regulations made under this Act to visit the prisoner at more frequent intervals.
 
 SR 2000/81 r 82
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2): amended, on 1 July 2019, by [section 49](../2018/47-family-violence-amendments-act-2018.md#LMS113540) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
 
 <a id="DLM296002"></a>
 
@@ -2242,10 +2248,16 @@ SR 2000/81 r 58
 
 (2) Subsection (1) is subject to—
 
-- (a) [sections 105](#DLM296048) and [108](#DLM296051); and
+- (a) [sections 105](#DLM296048) and [108](#DLM296051) of this Act, and directions given under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011; and
 - (b) any restrictions relating to the manner in which mail is received or sent, the provision of materials for writing letters, and the payment of postage contained in regulations made under this Act.
 
 SR 2000/81 r 97(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(2)(a): amended, on 1 July 2019, by [section 50](../2018/47-family-violence-amendments-act-2018.md#LMS113541) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
 
 ### Telephone calls
 
@@ -2264,11 +2276,19 @@ SR 2000/81 r 97(1)
 - (a) an official agency; or
 - (b) the prisoner's legal adviser.
 
+(4A) The entitlement in subsection (3) is overridden by directions given under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011.
+
 (5) The chief executive (in the case of a corrections prison) or the Commissioner of Police (in the case of a Police jail) may impose conditions on, and maintain records of, the use of telephone facilities by prisoners.
 
 (6) Every prisoner who makes an outgoing telephone call must meet the cost of that call, except where this Act, or any regulations made under this Act, provide otherwise.
 
 SR 2000/81 r 107
+
+<details><summary>Amendment history</summary>
+
+- Section 77(4A): inserted, on 1 July 2019, by [section 51](../2018/47-family-violence-amendments-act-2018.md#LMS113542) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
 
 <a id="DLM296009"></a>
 
@@ -3078,7 +3098,7 @@ SR 2000/81 r 101
   - (iii) pose a threat to the security of the prison; or
   - (iv) promote or encourage the commission of an offence, or involve, or facilitate the commission or possible commission of, an offence; or
   - (v) prejudice the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences, and the right to a fair trial); or
-  - (vi) breach an order or direction of any court or constitute contempt of court.
+  - (vi) breach an order or direction of any court (for example, a direction given under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011) or constitute contempt of court.
 
 (2) If mail or an unauthorised item found in any mail is withheld, the prisoner to or from whom the mail was directed must be informed that the mail or item, as the case may be, has been withheld, unless it is to be forwarded to an enforcement officer.
 
@@ -3092,6 +3112,7 @@ SR 2000/81 r 102
 - Section 108(1)(d)(iv): amended, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)(d)(v): inserted, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 108(1)(d)(vi): inserted, on 3 April 2009, by [section 16(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098335) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 108(1)(d)(vi): amended, on 1 July 2019, by [section 52](../2018/47-family-violence-amendments-act-2018.md#LMS113543) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -3266,6 +3287,7 @@ In this section and in [sections 112 to 122](#DLM296083), unless the context oth
 - (c) prosecute, convict, and punish—
   - (i) prisoners who commit offences, or who help or encourage other people to commit offences; and
   - (ii) people who commit offences for the benefit of, or with the help or encouragement of, prisoners; and
+- (ca) detect and prevent non-compliance with directions given under [section 168A](../2011/81-criminal-procedure-act-2011.md#LMS219219) (no-contact conditions if family violence offence defendant remanded in custody) of the Criminal Procedure Act 2011; and
 - (d) prevent and discourage escapes from prisons.
 
 (2) Monitoring prisoner calls also has the purpose of making it easier to—
@@ -3274,6 +3296,12 @@ In this section and in [sections 112 to 122](#DLM296083), unless the context oth
 - (b) protect the safety of prisoners.
 
 1954 No 51 s 21N
+
+<details><summary>Amendment history</summary>
+
+- Section 112(1)(ca): inserted, on 1 July 2019, by [section 53](../2018/47-family-violence-amendments-act-2018.md#LMS113544) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
 
 <a id="DLM296084"></a>
 
@@ -7126,6 +7154,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [sections 49–53](../2018/47-family-violence-amendments-act-2018.md#LMS113540)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
