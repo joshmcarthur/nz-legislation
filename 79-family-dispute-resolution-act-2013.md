@@ -9,9 +9,9 @@ assent: "2013-09-24"
 
 # Family Dispute Resolution Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/79-family-dispute-resolution-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/79/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/79-family-dispute-resolution-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/79/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 1 July 2019
 
 **Assent:** 24 September 2013
 
@@ -47,7 +47,7 @@ re section 2(2): sections 12 and 13 come into force on 31 March 2014.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 12 and 13 brought into force, on 31 March 2014, by the [Family Dispute Resolution Act Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/93-family-dispute-resolution-act-commencement-order-2014.md#DLM6000405) (LI 2014/93).
+- Section 2(2): sections 12 and 13 brought into force, on 31 March 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/93-family-dispute-resolution-act-commencement-order-2014.md#DLM6000410) of the Family Dispute Resolution Act Commencement Order 2014 (LI 2014/93).
 
 </details>
 
@@ -70,8 +70,6 @@ In this Act,—
 
 **approved dispute resolution organisation** means a dispute resolution organisation that is approved by the Secretary under [section 6](#DLM5616829)
 
-**domestic violence** has the meaning given to it in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
 **family dispute** means a dispute that will require an application described in section 46F(1) of the Care of Children Act 2004 if a party to the dispute wants a court to resolve it
 
 **family dispute resolution** means family dispute resolution provided by a family dispute resolution provider for the purposes of—
@@ -83,7 +81,16 @@ In this Act,—
 
 **family dispute resolution provider** or **FDR provider** means a person who is appointed as a family dispute resolution provider under [section 9](#DLM5616834)
 
+**family violence** has the meaning given to it in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
+
 **Secretary** means the Chief Executive of the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 4 **family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM5616827"></a>
 
@@ -168,7 +175,7 @@ This Act binds the Crown.
 (1) Subsection (2) applies when an FDR provider decides that it is inappropriate to start or continue family dispute resolution for a family dispute because—
 
 - (a) at least 1 of the parties to the family dispute is unable to participate effectively in family dispute resolution; or
-- (b) at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to domestic violence by one of the other parties to the dispute; or
+- (b) at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to family violence by one of the other parties to the dispute; or
 - (c) a situation exists that gives the FDR provider reasonable grounds for deciding that family dispute resolution is inappropriate for the parties to the family dispute.
 
 (2) The FDR provider must give each of the parties to the family dispute a form that states that family dispute resolution is inappropriate for the dispute.
@@ -194,6 +201,12 @@ This Act binds the Crown.
 - (b) the agreement reached in respect of those matters.
 
 (9) An FDR provider cannot be required to attend court to explain the opinion of the FDR provider given under subsection (6)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM5616839"></a>
 
@@ -260,5 +273,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 [Family Dispute Resolution Act Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/93-family-dispute-resolution-act-commencement-order-2014.md#DLM6000405) (LI 2014/93)
