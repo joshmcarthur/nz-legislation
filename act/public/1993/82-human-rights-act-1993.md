@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 10 August 1993
 
@@ -919,7 +919,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
 
 (1) The only provisions of this Part that apply to an act or omission of a person or body described in subsection (2) are—
 
-- (a) [sections 21 to 35](#DLM304475) (which relate to discrimination in employment matters), [61 to 64](#DLM304643) (which relate to racial disharmony, sexual harassment, adverse treatment in employment of people affected by domestic violence, and racial harassment) and [66](#DLM304658) (which relates to victimisation); and
+- (a) [sections 21 to 35](#DLM304475) (which relate to discrimination in employment matters), [61 to 64](#DLM304643) (which relate to racial disharmony, sexual harassment, adverse treatment in employment of people affected by family violence, and racial harassment) and [66](#DLM304658) (which relates to victimisation); and
 - (b) [sections 65](#DLM304657) and [67 to 74](#DLM304660), but only to the extent that those sections relate to conduct that is unlawful under any of the provisions referred to in paragraph (a).
 
 (2) The persons and bodies referred to in subsection (1) are the ones referred to in [section 3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the New Zealand Bill of Rights Act 1990, namely—
@@ -930,6 +930,7 @@ The purpose of this Part is to provide that, in general, an act or omission that
 <details><summary>Amendment history</summary>
 
 - Section 21A: inserted, on 1 January 2002, by [section 7](../2001/96-human-rights-amendment-act-2001.md#DLM121889) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 21A(1)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 21A(1)(a): amended, on 1 April 2019, by [section 38](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50998) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -1771,9 +1772,9 @@ being matter or words likely to excite hostility against or bring into contempt 
 
 <a id="LMS185811"></a>
 
-#### 62A Adverse treatment in employment of people affected by domestic violence
+#### 62A Adverse treatment in employment of people affected by family violence
 
-(1) It is unlawful for a person (in the course of that person’s involvement in any of the areas to which this subsection is applied by subsection (2)) to treat adversely any other person, or to make an implied or overt threat to treat adversely any other person, on the ground that the other person is, or is suspected or assumed or believed to be, a person affected by domestic violence.
+(1) It is unlawful for a person (in the course of that person’s involvement in any of the areas to which this subsection is applied by subsection (2)) to treat adversely any other person, or to make an implied or overt threat to treat adversely any other person, on the ground that the other person is, or is suspected or assumed or believed to be, a person affected by family violence.
 
 (2) The areas to which subsection (1) applies are—
 
@@ -1789,20 +1790,24 @@ being matter or words likely to excite hostility against or bring into contempt 
 
 (4) For the purposes of this section,—
 
-**child** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**child** has the meaning given to it in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018
 
-**domestic violence** has the meaning given to it in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**family violence** has the meaning given to it in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) the Family Violence Act 2018
 
-**person affected by domestic violence** means a person who is 1 or both of the following:
+**person affected by family violence** means a person who is 1 or both of the following:
 
-- (a) a person against whom any other person is inflicting, or has inflicted, domestic violence:
-- (b) a person with whom there ordinarily or periodically resides a child against whom any other person is inflicting, or has inflicted, domestic violence.
+- (a) a person against whom any other person is inflicting, or has inflicted, family violence:
+- (b) a person with whom there ordinarily or periodically resides a child against whom any other person is inflicting, or has inflicted, family violence.
 
-(5) Subsection (1) applies regardless of how long ago the domestic violence occurred or is suspected or assumed or believed to have occurred, and even if the domestic violence occurred or is suspected or assumed or believed to have occurred before the person became an employee.
+(5) Subsection (1) applies regardless of how long ago the family violence occurred or is suspected or assumed or believed to have occurred, and even if the family violence occurred or is suspected or assumed or believed to have occurred before the person became an employee.
 
 <details><summary>Amendment history</summary>
 
 - Section 62A: inserted, on 1 April 2019, by [section 39](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS51008) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 62A heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 62A(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 62A(4): replaced, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 62A(5): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -4927,23 +4932,26 @@ In this Part, **2018 Part** means [Part 3](../2018/21-domestic-violencevictims-p
 
 </details>
 
-### Provisions relating to adverse treatment in employment of people affected by domestic violence
+### Provisions relating to adverse treatment in employment of people affected by family violence
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA heading: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185830"></a>
 
-#### 1B Application to pre-commencement domestic violence
+#### 1B Application to pre-commencement family violence
 
-[Section 62A](#LMS185811) applies even if all or any of the domestic violence occurred before the commencement of the 2018 Part.
+[Section 62A](#LMS185811) applies even if all or any of the family violence occurred before the commencement of the 2018 Part.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1B: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA clause 1B heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule 1AA clause 1B: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -5470,6 +5478,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 7](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374284)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
