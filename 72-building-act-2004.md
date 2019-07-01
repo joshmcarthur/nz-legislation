@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 24 August 2004
 
@@ -12821,6 +12821,18 @@ Building work in connection with the installation of thermal insulation in an ex
 - (a) an external wall of the building; or
 - (b) an internal wall of the building that is a fire separation wall (also known as a firewall).
 
+<a id="LMS229505"></a>
+
+#### 13A Ground moisture barrier
+
+Building work in connection with the installation in an existing building’s subfloor space of a ground moisture barrier.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13A: inserted, on 1 July 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/133-building-exempt-building-work-order-2019.md#LMS199193) of the Building (Exempt Building Work) Order 2019 (LI 2019/133).
+
+</details>
+
 <a id="DLM5770980"></a>
 
 #### 14 Penetrations
@@ -13881,6 +13893,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Exempt Building Work) Order 2019](../../../secondary-legislation/pco-drafted/2019/133-building-exempt-building-work-order-2019.md#LMS199188) (LI 2019/133)
 
 Land Transfer Act 2017 (2017 No 30): [sections 247](../2017/30-land-transfer-act-2017.md#DLM7049100), [250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
