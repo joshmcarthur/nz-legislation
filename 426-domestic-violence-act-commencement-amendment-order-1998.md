@@ -10,9 +10,19 @@ gazetted: "1998-12-03"
 
 # Domestic Violence Act Commencement Amendment Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/426/en/1998-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/426/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Ministry of Justice.
+**Version as at:** 1 July 2019
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This order is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Domestic Violence Act Commencement Amendment Order 1998: revoked, on 1 July 2019, pursuant to [section 258](../../../act/public/2018/46-family-violence-act-2018.md#LMS113398) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 PURSUANT to [section 1(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and section 25(j) of the [Acts Interpretation Act 1924](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1924/11-acts-interpretation-act-1924.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
 
@@ -42,6 +52,20 @@ Clerk of the Executive Council.
 
 This order corrects a wrong section reference in the [Domestic Violence Act Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 3 December 1998.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Domestic Violence Act Commencement Amendment Order 1998 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Family Violence Act 2018 (2018 No 46): [section 258](../../../act/public/2018/46-family-violence-act-2018.md#LMS113398)
