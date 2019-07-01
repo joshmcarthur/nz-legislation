@@ -10,7 +10,9 @@ gazetted: "2016-06-02"
 
 # Maritime Security (Charges) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/105-maritime-security-charges-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/105-maritime-security-charges-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/105-maritime-security-charges-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/105/en/2016-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/105-maritime-security-charges-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/105-maritime-security-charges-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/105-maritime-security-charges-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/105/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 30th day of May 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-These regulations are made under [section 76](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241878) of the Maritime Security Act 2004—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Transport.
+
+These regulations are made under [section 76](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241878) of the [Maritime Security Act 2004](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241098)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Transport.
@@ -51,14 +59,26 @@ In these regulations, unless the context otherwise requires,—
 
 **Director** means the Director of Maritime New Zealand
 
-**off-site location** means a place to which a contractor or an employee of the Authority is required to travel by land, sea, or air to perform work or services
+**offshore installation** has the same meaning as in [section 222(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336955) of the Maritime Transport Act 1994
 
-**office-based**, in relation to work or services, means work or services performed at—
+**work or service** means any security function or security activity performed by the Authority or by an employee or a contractor of the Authority, including the following:
 
-- (a) an office of the Authority; or
-- (b) a facility or an office from which a contractor or an employee of the Authority operates
+- (a) approvals under the Act or regulations made under the Act:
+- (b) audits:
+- (c) inspections:
+- (d) security assessments:
+- (e) security plan testing:
+- (f) ship detentions.
 
-**work or services** means security functions or security activities that the Authority, or a contractor or an employee of the Authority, has performed.
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **office-based**: revoked, on 1 July 2019, by [regulation 4(1)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201615) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+- Regulation 3(1) **offshore installation**: inserted, on 1 July 2019, by [regulation 4(2)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201615) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+- Regulation 3(1) **off-site location**: revoked, on 1 July 2019, by [regulation 4(1)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201615) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+- Regulation 3(1) **work or service**: inserted, on 1 July 2019, by [regulation 4(3)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201615) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+- Regulation 3(1) **work or services**: revoked, on 1 July 2019, by [regulation 4(3)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201615) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+
+</details>
 
 <a id="DLM6843215"></a>
 
@@ -68,67 +88,57 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 <a id="DLM6801508"></a>
 
-#### 5 Charges payable for office-based work or services
+#### 5 Charges payable for work or services
 
-The charges payable to the Authority for office-based work or services listed in [Schedule 2](#DLM6843225) must be calculated in accordance with the following formula:
+(1) A person for whom the Authority has performed work or a service must pay to the Authority a charge calculated in accordance with the following formula:
 
-a × b = c
+a x $245 = $b
 
 where—
 
-*a* is sum of the number of hours (including part-hours) spent by each employee or contractor of the Authority performing the work or services
+*a* is the sum of the number of hours (including part-hours) spent by each employee or contractor of the Authority performing the work or service
 
-*b* is the hourly office-based rate for the work or services set out in [Schedule 2](#DLM6843225)
+*$b* is the charge payable.
 
-*c* is the amount payable.
+(2) In addition, charges are payable in the amount of any actual and reasonable costs (including costs of accommodation, airfares, and meals) incurred by the employee or contractor in performing work or services—
+
+- (a) on an offshore installation; or
+- (b) outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 July 2019, by [regulation 5](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201618) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+
+</details>
 
 <a id="DLM6826300"></a>
 
 #### 6 Charges payable for off-site work or services
 
-(1) This regulation applies if any work or services are to be provided by 1 or more employees or contractors of the Authority at an off-site location.
+<details><summary>Amendment history</summary>
 
-(2) If this regulation applies, the charges payable to the Authority for the first visit to the off-site location in relation to the work or services must be calculated in accordance with the following formula:
+- Regulation 6: revoked, on 1 July 2019, by [regulation 5](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201618) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
 
-a × b = c
+</details>
 
-where—
-
-*a* is the sum of the number of hours (including part-hours) spent by each employee or contractor performing the work or services at that location and carrying out any office-based work or services that directly relate to the first visit
-
-*b* is the hourly first off-site visit rate for the work or services set out in [Schedule 2](#DLM6843225)
-
-*c* is the amount payable.
-
-(3) If this regulation applies, the charges payable to the Authority for a later visit to an off-site location to continue or complete work or services begun on a first visit must be calculated in accordance with the following formula:
-
-(a × b) + (c × b) + d = e
-
-where—
-
-*a* is the sum of the number of hours (including part-hours) spent by each employee or contractor performing the work or services
-
-*b* is the hourly office-based rate for the work or services set out in [Schedule 2](#DLM6843225)
-
-*c* is the sum of the number of hours (including part-hours) spent travelling between the off-site location and the facility or office from which the contractor or employee operates
-
-*d* is any actual and reasonable costs incurred by the employee or contractor associated with the visit, including accommodation, airfares, and meals
-
-*e* is the amount payable.
-
-(4) For the purposes of this regulation, work or services performed at an off-site location are not the continuation or completion of any work or services performed on a first visit if the work or services are—
-
-- (a) of a kind that must be repeated from time to time (for example, regular audits) and the later visit is to repeat the work or services; or
-- (b) of a different kind from that performed on the first visit.
+*\[Revoked\]*
 
 <a id="DLM6843219"></a>
 
 #### 7 Charges if work or services not completed or begun
 
-If an employee or a contractor of the Authority, acting in good faith, is for any reason not able to complete or begin any work or services to which these regulations relate, and incurs expenses for the work or services, the person for whom the work or services were being, or would have been, performed must pay to the Authority,—
+If an employee or a contractor of the Authority, acting in good faith, is for any reason not able to complete or begin any work or services to which these regulations relate, and incurs expenses for the work or services, the person for whom the work or services were being, or would have been, performed must pay to the Authority charges calculated in accordance with [regulation 5](#DLM6801508)
 
-- (a) for a first visit to an off-site location, charges calculated in accordance with [regulation 6(2)](#DLM6826300):
-- (b) for any other work or services, charges calculated in accordance with [regulation 6(3)](#DLM6826300).
+- (a) *\[Revoked\]*
+- (b) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 1 July 2019, by [regulation 6(2)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201619) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+- Regulation 7(a): revoked, on 1 July 2019, by [regulation 6(1)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201619) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+- Regulation 7(b): revoked, on 1 July 2019, by [regulation 6(1)](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201619) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+
+</details>
 
 <a id="DLM6843220"></a>
 
@@ -167,44 +177,32 @@ There are no transitional, savings, or related provisions relating to these regu
 
 [rr 5](#DLM6801508), [6](#DLM6826300)
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **Name** |  | **Component** |  | **Hourly charge ($) 1/7/2016 onwards** |
-|  |  |  |  |  |
-| Approvals under the Act or regulations made under the Act |  | Office-based |  | 235 |
-|  | Off-site (first visit) |  | 313 |  |
-| Audits |  | Office-based |  | 235 |
-|  | Off-site (first visit) |  | 313 |  |
-| Inspections |  | Office-based |  | 235 |
-|  | Off-site (first visit) |  | 313 |  |
-| Security assessments |  | Office-based |  | 235 |
-|  | Off-site (first visit) |  | 313 |  |
-| Security plan testing |  | Office-based |  | 235 |
-|  | Off-site (first visit) |  | 313 |  |
-| Ship detentions |  | Office-based |  | 235 |
-|  | Off-site (first visit) |  | 313 |  |
+<details><summary>Amendment history</summary>
+
+- Schedule 2: revoked, on 1 July 2019, by [regulation 7](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201620) of the Maritime Security (Charges) Amendment Regulations 2019 (LI 2019/110).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6843228"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2016, set out the charges payable for certain work and services that employees and contractors of the Authority carry out under the [Maritime Security Act 2004](../../../act/public/2004/16-maritime-security-act-2004.md#DLM241098).
-
-**Regulatory impact statement**
-
-The Ministry of Transport produced a regulatory impact statement on 10 March 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.transport.govt.nz/assets/Uploads/About/Documents/Regulatory-Impact-Statement-Maritime-NZ-Mid-Point-Funding-Review-2015.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 June 2016.
 
-These regulations are administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Maritime Security (Charges) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Maritime Security (Charges) Amendment Regulations 2019](../2019/110-maritime-security-charges-amendment-regulations-2019.md#LMS201601) (LI 2019/110)
