@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 July 2019
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -2801,6 +2801,20 @@ shall have particular regard to the need to provide a home for any minor or depe
 
 </details>
 
+<a id="LMS224569"></a>
+
+#### 28E Family Violence Act 2018 does not limit or affect powers to make orders
+
+The [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) does not limit or affect the power of a court to make an order (including an order made on an application without notice) under [section 27](#DLM441483) or [section 28](#DLM441495) or [section 28B](#DLM441616) or [section 28C](#DLM441619) or [section 33](#DLM441660) of this Act.
+
+1995 No 86 [s 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28E: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
 ### Hire purchase agreements
 
 <details><summary>Amendment history</summary>
@@ -5128,6 +5142,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
