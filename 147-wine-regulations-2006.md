@@ -10,9 +10,9 @@ gazetted: "2006-06-15"
 
 # Wine Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 1 July 2019
 
 Dame Sian Elias, Administrator of the Government
 
@@ -53,6 +53,18 @@ In these regulations, unless the context otherwise requires,—
 **Act** means the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446)
 
 **vintage**, in relation to wine, means the year in which the commodities used to make the wine were harvested.
+
+<a id="LMS220800"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS221457) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
 
 ### Application, exemptions, and extension of transitional period
 
@@ -236,13 +248,55 @@ The Director-General may specify details of records and returns required to be k
 
 #### 15 Fees, charges, and levies
 
-(1) The fees and charges set out in [Schedule 1](#DLM385344) and the levies set out in [Schedule 2](#DLM6530483) are payable in respect of the matters to which they relate.
+(1) The fees and charges set out in [Schedule 1](#DLM385344) and the levies notified under [regulation 15A(3)](#LMS221084) are payable in respect of the matters to which they relate.
 
 (2) The fees, charges, and levies are exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15: replaced, on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+- Regulation 15(1): amended, on 1 July 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
+
+<a id="LMS221084"></a>
+
+#### 15A Levies
+
+(1) A levy is payable in respect of the matters set out in [Schedule 2](#DLM6530483) by each wine business that exports wine.
+
+(2) However, no levy is payable on the first 200,000 litres of wine exported by a wine business in a financial year.
+
+(3) The Director-General may by notice in the *Gazette* set the rate of the levy on the basis of the following formula (subject to subclause (5)):
+
+a ÷ b
+
+where—
+
+*a* is an estimate of the costs for the forthcoming financial year, as adjusted, under subclause (4)
+
+*b* is an estimate of the total volume of leviable wine that will be exported in the forthcoming financial year by wine businesses that export over 200,000 litres of wine per year.
+
+(4) The estimated costs referred to in subclause (3) may be adjusted to take into account—
+
+- (a) any estimated shortfall in recovery, or any estimated over-recovery, of the costs for any of the preceding 4 financial years; and
+- (b) any actual shortfall in recovery, or any actual over-recovery, of the costs for any of the preceding 4 financial years so far as the shortfall remains to be recovered, or the over-recovery remains to be allowed for.
+
+(5) The Director-General must not set the rate of the levy in excess of $0.011 per litre of wine per exporter.
+
+(6) The rate of the levy notified under subclause (3) applies to the forthcoming financial year and all subsequent years until the notice is revoked or replaced.
+
+(7) In this regulation,—
+
+**costs** means the costs of the matters set out in [Schedule 2](#DLM6530483)
+
+**leviable wine** means the volume of wine exported by a wine business in a financial year other than the first 200,000 litres.
+
+(8) *See* [Schedule 1AA](#LMS221457).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 1 July 2019, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
 
 </details>
 
@@ -250,7 +304,7 @@ The Director-General may specify details of records and returns required to be k
 
 #### 16 When fees, charges, and levies payable
 
-The fees and charges set out in [Schedule 1](#DLM385344) and the levies set out in [Schedule 2](#DLM6530483) are payable—
+The fees and charges set out in [Schedule 1](#DLM385344) and the levies notified under [regulation 15A(3)](#LMS221084) are payable—
 
 - (a) on receipt of the relevant notification, on the making of the relevant application, or on the performance of the relevant service, as the case may require; or
 - (b) in the case of fees payable annually and levies, within 1 month (or within such longer period as the Director-General may allow) after receipt of a written demand for the appropriate amount from the Director-General.
@@ -258,6 +312,7 @@ The fees and charges set out in [Schedule 1](#DLM385344) and the levies set out 
 <details><summary>Amendment history</summary>
 
 - Regulation 16: replaced, on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+- Regulation 16: amended, on 1 July 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
 
 </details>
 
@@ -265,13 +320,14 @@ The fees and charges set out in [Schedule 1](#DLM385344) and the levies set out 
 
 #### 17 Director-General may grant exemption, waiver, or refund
 
-(1) The Director-General may grant an exemption from, or may waive or refund, any fee or charge set out in [Schedule 1](#DLM385344) or levy set out in [Schedule 2](#DLM6530483), in whole or in part, in any particular case or class of case.
+(1) The Director-General may grant an exemption from, or may waive or refund, any fee or charge set out in [Schedule 1](#DLM385344) or levy notified under [regulation 15A(3)](#LMS221084), in whole or in part, in any particular case or class of case.
 
 (2) The power conferred by subclause (1) includes power to grant an exemption, waiver, or refund in any of the circumstances described in [section 82Z(1)(a) to (c)](../../../act/public/2003/114-wine-act-2003.md#DLM4725960) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 17: replaced, on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+- Regulation 17(1): amended, on 1 July 2019, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
 
 </details>
 
@@ -305,6 +361,45 @@ The following provisions saved under [section 129](../../../act/public/2003/114-
 - (a) sections 25 and 26 of the Wine Makers Act 1981:
 - (b) regulations 11 to 17 and forms 12 to 16 of the Schedule of the Wine Makers Regulations 1990.
 
+<a id="LMS221457"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS220800)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2019, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
+
+<a id="LMS221456"></a>
+
+## Part 1 Provision relating to Wine Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 July 2019, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
+
+<a id="LMS221455"></a>
+
+#### 1 Rate of levy
+
+(1) Until the rate of the levy referred to in [regulation 15A](#LMS221084) is notified under regulation 15A(3), the rate of the levy—
+
+- (a) is prescribed at $0.01 per litre of wine exported; and
+- (b) must be treated as being notified under [regulation 15A(3)](#LMS221084).
+
+(2) The rate of the levy prescribed under subclause (1)(a) applies to the 2019 financial year and all subsequent years until a new rate is notified under [regulation 15A(3)](#LMS221084).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 July 2019, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
+
 <a id="DLM385344"></a>
 
 ## Schedule 1 Fees and charges
@@ -317,38 +412,49 @@ The following provisions saved under [section 129](../../../act/public/2003/114-
 
 </details>
 
-<a id="DLM6530427"></a>
+<a id="LMS221461"></a>
 
 ### Part 1 Fees and charges
 
-|  |  |  |  |
-| --- | --- | --- | --- |
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: replaced, on 1 July 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
+
 |  | **Matter for which fee or charge payable** | **Fee or charge\*** | **Fee or charge payable by** |
-| 1 | Notification for an exemption under [regulation 5A](#DLM1756307) from operating under a registered wine standards management plan | $155 per notification<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The notifying winemaker |
-| 2 | Notification of change in operator’s recognised verifying agency under [section 13(f)](../../../act/public/2003/114-wine-act-2003.md#DLM222948) of Act | $77.50 per notification<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The operator of a wine standards management plan |
-| 3 | Application based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
-| 4 | Application not based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
-| 5 | Application for registration of significant amendment to wine standards management plan under [section 22](../../../act/public/2003/114-wine-act-2003.md#DLM222959) of Act | $77.50 per application<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The applicant |
-| 6 | Notification for registration of a minor amendment to wine standards management plan under [section 23](../../../act/public/2003/114-wine-act-2003.md#DLM222960) of Act | $77.50 per notification<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The operator of a wine standards management plan |
-| 7 | Application under [section 48](../../../act/public/2003/114-wine-act-2003.md#DLM222990) of Act for registration as exporter | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
-| 8 | Inspection and other individual-focused compliance activities carried out by wine officer under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of Act | $155 per inspection or activity<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The person who is the subject of the inspection or other compliance activities |
-| 9 | Application for recognition of agency, person, or class of persons under [section 71](../../../act/public/2003/114-wine-act-2003.md#DLM223221), [73](../../../act/public/2003/114-wine-act-2003.md#DLM223223), or [75](../../../act/public/2003/114-wine-act-2003.md#DLM223225) of Act | $155 per application<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The applicant |
-| 10 | Verifications and audits by the Ministry further to its recognition under [section 72(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223222) of Act as a recognised agency | $155 per verification or audit<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The person who is verified or audited |
-| 11 | Ongoing recognition fee under [section 82F](../../../act/public/2003/114-wine-act-2003.md#DLM4725932) of Act | $155, payable annually<br>Plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#DLM6530429) | The agency or person recognised |
-| 12 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $77.50<br>Plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#DLM6530429) | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
+| --- | --- | --- | --- |
+| 1 | Notification for an exemption under [regulation 5A](#DLM1756307) from operating under a registered wine standards management plan | $135 per notification | The notifying winemaker |
+| 2 | Notification of change in operator’s recognised verifying agency under [section 13(f)](../../../act/public/2003/114-wine-act-2003.md#DLM222948) of Act | $67.50 per notification | The operator of a wine standards management plan |
+| 3 | Application based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $135 per application | The applicant |
+| 4 | Application not based solely on template approved by Director-General for registration of wine standards management plan in accordance with [section 18](../../../act/public/2003/114-wine-act-2003.md#DLM222954) of Act | $135 per application | The applicant |
+| 5 | Application for registration of significant amendment to wine standards management plan under [section 22](../../../act/public/2003/114-wine-act-2003.md#DLM222959) of Act | $67.50 per application | The applicant |
+| 6 | Notification for registration of a minor amendment to wine standards management plan under [section 23](../../../act/public/2003/114-wine-act-2003.md#DLM222960) of Act | $67.50 per notification | The operator of a wine standards management plan |
+| 7 | Application for registration as exporter under [section 48](../../../act/public/2003/114-wine-act-2003.md#DLM222990) of Act | $135 per application | The applicant |
+| 8 | Inspection and other individual-focused compliance activities carried out by wine officer under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of Act | $135 per inspection or activity<br>plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#LMS221463) | The person who is the subject of the inspection or other compliance activities |
+| 9 | Application for recognition of agency, person, or class of persons under [section 71](../../../act/public/2003/114-wine-act-2003.md#DLM223221), [73](../../../act/public/2003/114-wine-act-2003.md#DLM223223), or [75](../../../act/public/2003/114-wine-act-2003.md#DLM223225) of Act | $135 per application | The applicant |
+| 10 | Verifications and audits by the Ministry further to its recognition under [section 72(1)](../../../act/public/2003/114-wine-act-2003.md#DLM223222) of Act as a recognised agency | $135 per verification or audit<br>plus assessment charge on hourly basis after the first hour, as specified in [Part 2](#LMS221463) | The person who is verified or audited |
+| 11 | Ongoing recognition fee under [section 82F](../../../act/public/2003/114-wine-act-2003.md#DLM4725932) of Act | $135 payable annually | The agency or person recognised |
+| 12 | Performance or exercise of a function, duty, or power that is—<br>- (a) required to be undertaken under the Act, including under any regulations or notices; and<br>- (b) not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes, as specified in [Part 2](#LMS221463) | The person whose actions resulted in the function, duty, or power being required to be performed or exercised |
 | \*Fee or charge exclusive of any applicable costs payable under [Part 3](#DLM6530431) or [4](#DLM6530435) |  |  |  |
 
-<a id="DLM6530429"></a>
+<a id="LMS221463"></a>
 
 ### Part 2 Assessment charges on hourly basis
 
-Where [Part 1](#DLM6530427) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 30 minutes or the first hour, as the case may be, spent on assessing the matter concerned:
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: replaced, on 1 July 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
+
+Where [Part 1](#LMS221461) specifies an assessment charge on an hourly basis, that charge is to be determined as follows for each hour (or final part-hour) beyond the first 30 minutes or the first hour, as the case may be, spent on assessing the matter concerned:
 
 |  |  |  |
 | --- | --- | --- |
-| **Category** |  | **Fee** |
-| (a) | for each hour (excluding final part-hour) spent by a person (whether or not employed by the Ministry) | $155.00 |
-| (b) | for each 15-minute block in final part-hour spent under paragraph (a) | $38.75 |
+| **Category** |  | **Fee ($)** |
+| (a) | for each hour (excluding final part-hour) spent by a person (whether or not employed by the Ministry) | 135.00 |
+| (b) | for each 15-minute block in final part-hour spent under paragraph (a) | 33.75 |
 
 <a id="DLM6530431"></a>
 
@@ -373,37 +479,41 @@ The costs in [clause 1](#DLM6530432) include, but are not limited to,—
 
 #### 3
 
-For technical staff providing support for the delivery of specialist services in relation to functions, duties, or powers under the Act or any regulations or notices made under the Act, a fee of $155 per hour is payable, in 15-minute increments, by the person whose actions result in the function, duty, or power being required to be performed or exercised.
+For technical staff providing support for the delivery of specialist services in relation to functions, duties, or powers under the Act or any regulations or notices made under the Act, a fee of $135 per hour is payable, in 15-minute increments, by the person whose actions result in the function, duty, or power being required to be performed or exercised.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3 clause 3: amended, on 1 July 2019, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
+
+</details>
 
 <a id="DLM6530435"></a>
 
 ### Part 4 Travel costs
 
-Where travel of a Ministry employee, or a person engaged by the Ministry who is not an employee, is required for any of the matters specified in [Parts 1](#DLM6530427), [2](#DLM6530429), and [3](#DLM6530431), an additional amount of $0.67 per kilometre travelled by the employee or person is payable in addition to the relevant fee or charge.
+Where travel of a Ministry employee, or a person engaged by the Ministry who is not an employee, is required for any of the matters specified in [Parts 1](#LMS221461), [2](#LMS221463), and [3](#DLM6530431), an additional amount of $0.67 per kilometre travelled by the employee or person is payable in addition to the relevant fee or charge.
 
 <a id="DLM6530483"></a>
 
-## Schedule 2 Levies
+## Schedule 2 Matters in respect of which levy payable
 
 [rr 15–17](#DLM385337)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: inserted, on 1 July 2015, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/97-wine-amendment-regulations-2015.md) of the Wine Amendment Regulations 2015 (LI 2015/97).
+- Schedule 2: replaced, on 1 July 2019, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) of the Wine Amendment Regulations 2019 (LI 2019/125).
 
 </details>
 
-<a id="DLM6530468"></a>
+The levy referred to in [regulation 15A](#LMS221084) is payable in respect of the following matters:
 
-###### Preliminary provisions
-
-- (1) The levies set out in this schedule are payable by each wine business that exports wine.
-- (2) However, no levy is payable on the first 200 000 litres of wine exported by a wine business in a financial year.
-
-|  |  |
-| --- | --- |
-| **Matters for which levy payable** | **Levy** |
-| For—<br>- (a) setting standards, specifications, and requirements relating to export eligibility requirements for the purposes of [subparts 2](../../../act/public/2003/114-wine-act-2003.md#DLM222968) and [3](../../../act/public/2003/114-wine-act-2003.md#DLM222975) of Part 2 of the Act; and<br>- (b) notifying or making available access requirements for overseas markets in accordance with [section 41](../../../act/public/2003/114-wine-act-2003.md#DLM222982) of the Act; and<br>- (c) wine export certification, including—<br>- (i) determining, in accordance with export eligibility requirements specified in a notice made under [sections 38](../../../act/public/2003/114-wine-act-2003.md#DLM222978) and [120](../../../act/public/2003/114-wine-act-2003.md#DLM223281) of the Act, whether wine is eligible for export:<br>- (ii) issuing, in accordance with export eligibility requirements specified in a notice made under [sections 38](../../../act/public/2003/114-wine-act-2003.md#DLM222978) and [120](../../../act/public/2003/114-wine-act-2003.md#DLM223281) of the Act, export eligibility approvals:<br>- (iii) issuing official assurance in accordance with [section 42](../../../act/public/2003/114-wine-act-2003.md#DLM222983) of the Act; and<br>- (d) compliance and systems audit activities related to export and carried out under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of the Act | $0.01 per litre |
+- (a) setting standards, specifications, and requirements relating to export eligibility requirements for the purposes of [subparts 2](../../../act/public/2003/114-wine-act-2003.md#DLM222968) and [3](../../../act/public/2003/114-wine-act-2003.md#DLM222975) of Part 2 of the Act; and
+- (b) notifying or making available access requirements for overseas markets in accordance with [section 41](../../../act/public/2003/114-wine-act-2003.md#DLM222982) of the Act; and
+- (c) wine export certification, including—
+  - (i) determining, in accordance with the relevant export eligibility requirements and any supplementary notices referred to in [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of the Act, whether wine is eligible for export:
+  - (ii) issuing, in accordance with the relevant export eligibility requirements and any supplementary notices referred to in [section 38(6)](../../../act/public/2003/114-wine-act-2003.md#DLM222978) of the Act, export eligibility approvals:
+  - (iii) issuing official assurances in accordance with [section 42](../../../act/public/2003/114-wine-act-2003.md#DLM222983) of the Act; and
+- (d) compliance and systems audit activities related to export and carried out under [Part 3](../../../act/public/2003/114-wine-act-2003.md#DLM222997) of the Act.
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -426,6 +536,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Wine Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/125-wine-amendment-regulations-2019.md) (LI 2019/125)
 
 Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90): [Part 11](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838452) (as amended by Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41))
 
