@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 October 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 28 April 1986
 
@@ -3363,17 +3363,31 @@ The time frames specified in [sections 53S](#DLM1685626) and [53T](#DLM1685627) 
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
-- (a) specifying the amount of levies, or method of calculating or ascertaining the amount of levies, on the basis that the estimated costs of performing the Commission's functions, powers, and duties under this Part, and of collecting the levy money, should be met fully out of levies:
+- (a) specifying the amount of levies, or method of calculating or ascertaining the amount of levies, on the basis that the estimated costs for an appropriation period of performing the Commission's functions, powers, and duties under this Part, and of collecting the levy money, should be met fully out of levies:
 - (b) including, or providing for the inclusion, in levies of any shortfall in recovering those actual costs:
 - (c) refunding, or providing for refunds of, any over-recovery of those actual costs:
 - (d) providing different levies for different classes of suppliers or goods or services:
-- (e) specifying the financial year or part financial year to which those levies apply, and applying to that financial year or part financial year and each subsequent financial year until revoked or replaced:
+- (e) specifying the appropriation period or part appropriation period to which those levies apply, and applying to that appropriation period or part appropriation period and each subsequent appropriation period until revoked or replaced:
 - (f) providing for the payment and collection of those levies:
-- (g) for the first financial year to which the levy applies to a supplier or class of suppliers, including in the levy amount or method costs incurred by the Commission in connection with preparing itself to perform, and performing, its functions, powers, and duties under this Part, irrespective of the fact—
-  - (i) that the regulations are made and come into effect after that year; or
+- (g) for the first appropriation period to which the levy applies to a supplier or class of suppliers, including in the levy amount or method costs incurred by the Commission in connection with preparing itself to perform, and performing, its functions, powers, and duties under this Part, irrespective of the fact—
+  - (i) that the regulations are made and come into effect after that period; or
   - (ii) that the goods or services become regulated after the costs were incurred (for example, costs incurred by the Commission in preparing input methodologies):
-- (h) requiring payment of a levy for a financial year or part financial year, irrespective of the fact that the regulations may be made after that financial year has commenced:
+- (h) requiring payment of a levy for an appropriation period or a part appropriation period, irrespective of the fact that the regulations may be made after that appropriation period has commenced:
 - (i) exempting or providing for exemptions from, and providing for waivers of, the whole or any part of the levy for any case or class of cases.
+
+(2A) In subsection (2), **appropriation period**, in relation to any estimated costs, means—
+
+- (a) a financial year; or
+- (b) if the estimated costs will be incurred under the authority of a multi-year appropriation or of a multi-year appropriation proposed in any Estimates, the financial years to which the multi-year appropriation applies.
+
+(2B) In subsection (2A)(b),—
+
+**Estimates**—
+
+- (a) has the meaning given in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989; and
+- (b) includes Supplementary Estimates as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of that Act
+
+**multi-year appropriation** means an appropriation authorised to apply for more than 1 financial year (*see* [section 10](../1989/44-public-finance-act-1989.md#DLM161293) of the Public Finance Act 1989).
 
 (3) The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to the Crown.
 
@@ -3382,6 +3396,14 @@ The time frames specified in [sections 53S](#DLM1685626) and [53T](#DLM1685627) 
 <details><summary>Amendment history</summary>
 
 - Section 53ZE: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53ZE(2)(a): amended, on 1 July 2019, by [section 10(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(2)(e): amended, on 1 July 2019, by [section 10(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(2)(g): amended, on 1 July 2019, by [section 10(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(2)(g)(i): amended, on 1 July 2019, by [section 10(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(2)(h): amended, on 1 July 2019, by [section 10(5)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(2)(h): amended, on 1 July 2019, by [section 10(6)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(2A): inserted, on 1 July 2019, by [section 10(7)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 53ZE(2B): inserted, on 1 July 2019, by [section 10(7)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971641) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -8869,105 +8891,6 @@ Material incorporated by reference in a [Part 4](#DLM88433) determination that e
 - Schedule 6: amended, on 15 September 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/274-commerce-part-4-regulationgas-pipeline-services-order-2011.md#DLM3893405) of the Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2011 (SR 2011/274).
 
 </details>
-
-**Commerce Amendment Act 1990**
-
-29 June 1990
-
-see section 1
-
-<a id="LMS100"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Commerce Amendment Act 1990](../1990/41-commerce-amendment-act-1990.md#DLM210448) and shall be read together with and deemed part of the Commerce Act 1986 (hereinafter referred to as “the principal Act”).
-
-(2) Except as provided in subsection (3), this Act shall come into force on 1 July 1990.
-
-(3) Sections 2(1), (3), (4), (5), and (6), 17, 18, 23, 25, 26 (except subsection (1)(b)), 27, 29, 30, 31, 32, 33, 44, 46, 47, and 48 shall come into force on 1 January 1991.
-
-<a id="LMS101"></a>
-
-#### 48 Transitional provisions in relation to mergers and takeovers
-
-(1) Notwithstanding the repeals and amendments effected by this Act,—
-
-- (a) the provisions of the principal Act that were in force immediately before 1 January 1991 shall apply in relation to every notice given under section 66 or section 67 of that Act as in force immediately before that date and to every clearance given or authorisation granted in relation to the proposal to which the notice relates as if this Act had not been passed:
-- (b) without limiting paragraph (a), every clearance given and every authorisation granted under section 66 or section 67 of the principal Act as in force immediately before 1 January 1991 or as continued in force by virtue of paragraph (a) is deemed to be a clearance or an authorisation to which section 69 of the principal Act (as inserted by section 23) applies.
-
-(2) Nothing in section 27 or section 47 of the principal Act (as enacted by section 18) shall apply in relation to the acquisition of assets or shares if—
-
-- (a) the acquisition results from a proposal that was not a merger or takeover proposal under Part 3 of the Commerce Act 1986 (as in force immediately before the commencement of this Act) by reason of section 47(2) of that Act (as so in force); and
-- (b) the acquisition gives effect to a written agreement made before the commencement of this Act whether or not the parties to the acquisition and the agreement are the same persons.
-
-<details><summary>Amendment history</summary>
-
-- Section 48(2): added, on 1 August 1990, by section 2 of the Commerce Amendment Act (No 2) 1990 (1990 No 84).
-
-</details>
-
-**Commerce (Clearance Validation) Amendment Act 2001**
-
-2001-11-06
-
-see section 2
-
-<a id="LMS102"></a>
-
-#### 1 Title
-
-(1) This Act is the [Commerce (Clearance Validation) Amendment Act 2001](../2001/89-commerce-clearance-validation-amendment-act-2001.md#DLM119292).
-
-(2) In this Act, the Commerce Act 1986 is called “the principal Act”.
-
-<a id="LMS103"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="LMS104"></a>
-
-#### 3 Consideration of notices applying for clearance made before 26 May 2001
-
-(1) This section applies to a notice under section 66(1) of the principal Act seeking clearance for the acquisition of the assets of a business, or shares if it—
-
-- (a) was given to the Commission before the commencement of section 11 of the Commerce Amendment Act 2001; and
-- (b) had not been finally disposed of before that commencement.
-
-(2) The principal Act applies to a notice (other than the notice seeking clearance for the proposed acquisition that was the subject of the proceedings *Foodstuffs (Auckland) Limited v Commerce Commission and Progressive Enterprises Limited* (CA 163/01, 19 September 2001)) to which this section applies as if section 11 of the Commerce Amendment Act 2001 had not been enacted.
-
-(3) Every action of the Commission before the commencement of this Act must for all purposes be treated as being as valid and effectual as it would have been if this Act had come into force on the commencement of section 11 of the Commerce Amendment Act 2001.
-
-(4) This section is for the avoidance of doubt.
-
-**Commerce Amendment Act 2004**
-
-2004-04-14
-
-see section 2
-
-<a id="LMS105"></a>
-
-#### 1 Title
-
-(1) This Act is the [Commerce Amendment Act 2004](../2004/23-commerce-amendment-act-2004.md#DLM244109).
-
-(2) In this Act, the Commerce Act 1986 is called “the principal Act”.
-
-<a id="LMS106"></a>
-
-#### 2 Commencement
-
-This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="LMS107"></a>
-
-#### 3 Associate members
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) For the avoidance of doubt, any appointment made before the commencement of this Act under section 11 of the principal Act is valid and effective whether or not it relates to a matter or class of matters under an Act other than the principal Act.
 
 **Reprints notes**
 
