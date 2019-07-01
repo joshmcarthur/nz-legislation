@@ -10,7 +10,9 @@ gazetted: "2010-05-27"
 
 # Domestic Violence (General) Amendment Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/121/en/2010-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/121/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 24th day of May 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Domestic Violence (General) Amendment Regulations 2010: revoked, on 1 July 2019, pursuant to [regulation 25(a)](../2019/96-family-violence-regulations-2019.md#LMS194794) of the Family Violence Regulations 2019 (LI 2019/96).
+
+</details>
+
+Pursuant to [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -696,8 +710,24 @@ These regulations, which come into force on 1 July 2010, amend the [Domestic Vio
 - require a District Court that has issued an order of this kind to send to the Registrar of the Family Court certain information relating to the order:
 - prescribe forms for the purposes of Part 6A of the Act (in relation to Police safety orders).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 May 2010.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Domestic Violence (General) Amendment Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Family Violence Regulations 2019 (LI 2019/96): [regulation 25(a)](../2019/96-family-violence-regulations-2019.md#LMS194794)
