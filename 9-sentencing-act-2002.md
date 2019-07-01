@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 5 May 2002
 
@@ -99,7 +99,7 @@ The purposes of this Act are—
 
 **drug or alcohol condition** means a condition of a sentence of supervision, intensive supervision, or home detention, or a post-detention or post-imprisonment condition,—
 
-- (a) that is imposed under section [52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM136414), or [93(1) or (2)(b)](#DLM136469); and
+- (a) that is imposed under [section 52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM136414), or [93(1) or (2)(b)](#DLM136469); and
 - (b) that prohibits an offender from doing 1 or more of the following:
   - (i) using (as defined in this section) a controlled drug:
   - (ii) using a psychoactive substance:
@@ -384,6 +384,9 @@ In sentencing or otherwise dealing with an offender the court—
 - (a) that the offence involved actual or threatened violence or the actual or threatened use of a weapon:
 - (b) that the offence involved unlawful entry into, or unlawful presence in, a dwelling place:
 - (c) that the offence was committed while the offender was on bail or still subject to a sentence:
+- (ca) that the offence was a family violence offence (as defined in [section 123A](#DLM3051159)) committed—
+  - (i) while the offender was subject to a protection order (as defined in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018, or that was made under [section 123B](#DLM3051172) of this Act); and
+  - (ii) against a person who, in relation to the protection order, was a protected person (as so defined):
 - (d) the extent of any loss, damage, or harm resulting from the offence:
 - (e) particular cruelty in the commission of the offence:
 - (f) that the offender was abusing a position of trust or authority in relation to the victim:
@@ -445,6 +448,7 @@ In sentencing or otherwise dealing with an offender the court—
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(ca): inserted, on 1 July 2019, by [section 62](../2018/47-family-violence-amendments-act-2018.md#LMS113572) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 9(1)(fa): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(1)(fb): inserted, on 18 September 2012, by [section 5(1)](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251043) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 9(1)(ha): inserted, on 31 October 2003, by [section 3](../2003/109-sentencing-amendment-act-2003.md#DLM220309) of the Sentencing Amendment Act 2003 (2003 No 109).
@@ -701,15 +705,17 @@ If a court is lawfully entitled under this or any other enactment to impose a fi
 
 <a id="DLM135558"></a>
 
-#### 15B Limitation on sentence of home detention for person under 17 years
+#### 15B Limitation on sentence of home detention for person under 18 years
 
-(1) No court may impose a sentence of home detention on an offender in respect of a particular offence, other than a category 4 offence, or a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years, if, at the time of the commission of the offence, the offender was under the age of 17 years.
+(1) No court may impose a sentence of home detention on an offender in respect of a particular offence, other than a category 4 offence, or a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years, if, at the time of the commission of the offence, the offender was under the age of 18 years.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 15B: inserted, on 1 October 2007, by [section 10](../2007/27-sentencing-amendment-act-2007.md#DLM410266) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 15B heading: amended, on 1 July 2019, by [section 54(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158742) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 15B(1): amended, on 1 July 2019, by [section 54(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158742) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 15B(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 15B(2): repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
@@ -744,9 +750,9 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 <a id="DLM135561"></a>
 
-#### 18 Limitation on imprisonment of person under 17 years
+#### 18 Limitation on imprisonment of person under 18 years
 
-(1) No court may impose a sentence of imprisonment on an offender in respect of a particular offence, other than a category 4 offence, or a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years, if, at the time of the commission of the offence, the offender was under the age of 17 years.
+(1) No court may impose a sentence of imprisonment on an offender in respect of a particular offence, other than a category 4 offence, or a category 3 offence for which the maximum penalty available is or includes imprisonment for life or for at least 14 years, if, at the time of the commission of the offence, the offender was under the age of 18 years.
 
 (2) *\[Repealed\]*
 
@@ -754,6 +760,8 @@ Nothing in this Part limits the discretion of a court to impose a sentence of im
 
 <details><summary>Amendment history</summary>
 
+- Section 18 heading: amended, on 1 July 2019, by [section 55(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158743) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 18(1): amended, on 1 July 2019, by [section 55(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158743) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 18(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 18(2): repealed, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 
@@ -4443,7 +4451,7 @@ After considering a progress report, the Judge may order that the offender atten
 
 #### 80ZN Imposition, and effect, of drug or alcohol condition
 
-(1) This section applies if a court imposes a drug or alcohol condition on an offender under section [52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM136414), or [93(1) or (2)(b)](#DLM136469).
+(1) This section applies if a court imposes a drug or alcohol condition on an offender under [section 52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM136414), or [93(1) or (2)(b)](#DLM136469).
 
 (2) The court cannot direct, indicate, or require that the offender undergo or submit to drug or alcohol testing or continuous monitoring, but the condition requires the offender to comply with all requirements arising from an authorised person giving the offender notice under [section 80ZO(2)](#DLM7267475).
 
@@ -4554,7 +4562,7 @@ After considering a progress report, the Judge may order that the offender atten
   - (iii) verifying that the offender has not tampered or otherwise interfered with a drug or alcohol monitoring device:
   - (iv) any purpose for which the offender has requested to use the information or consented to its use; and
 - (b) must not, except at the request or with the consent of the offender, be used—
-  - (i) as evidence that the offender committed an offence, other than an offence against any of sections [70 to 70B](#DLM136082), [80S](#DLM136419), [80SA](#DLM7267468), [80U](#DLM136421), [80UA](#DLM7267470), [96](#DLM136481), and [96A](#DLM7267496); or
+  - (i) as evidence that the offender committed an offence, other than an offence against any of [sections 70 to 70B](#DLM136082), [80S](#DLM136419), [80SA](#DLM7267468), [80U](#DLM136421), [80UA](#DLM7267470), [96](#DLM136481), and [96A](#DLM7267496); or
   - (ii) for any other purpose not listed in paragraph (a).
 
 (2) A court may, in the absence of evidence that is available to the court and that is to the contrary effect, presume that any information that an authorised person has certified in writing was obtained from a prescribed testing procedure or a drug or alcohol monitoring device—
@@ -6149,26 +6157,26 @@ If an offender who is subject to a non-association order (whether or not it is c
 
 <a id="DLM3051159"></a>
 
-#### 123A Interpretation of terms used in this section and sections 123B to 123G
+#### 123A Interpretation of terms used in this section and sections 123B to 123H
 
-In this section and [sections 123B to 123G](#DLM3051172), unless the context otherwise requires,—
+In this section and [sections 123B to 123H](#DLM3051172), unless the context otherwise requires,—
 
-**child** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**child** has the meaning given to it by [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018
 
-**domestic relationship** has the meaning given to it by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**family relationship** has the meaning given to it by [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018
 
-**domestic violence offence** means an offence against any enactment (other than the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) involving the use of violence against a person, other than a child, with whom the offender is, or has been, in a domestic relationship
+**family violence offence** means an offence—
 
-**domestic violence proceedings** means proceedings in the Family Court or the District Court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) that relate wholly or partly to an application for a protection order
+- (a) against any enactment (including the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300)); and
+- (b) involving family violence (as defined in [section 9](#DLM135545) of that Act)
 
-**victim of the offence** means the person against whom the offence was committed by the offender
+**family violence proceedings** means proceedings in the Family Court under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) that relate wholly or partly to an application for a protection order
 
-**violence** has the meaning given to it by [section 3(2), (4), and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+**victim of the offence** means the person against whom the offence was committed by the offender.
 
 <details><summary>Amendment history</summary>
 
-- Section 123A: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
-- Section 123A **domestic violence proceedings**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 123A: replaced, on 1 July 2019, by [section 63](../2018/47-family-violence-amendments-act-2018.md#LMS113584) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -6178,8 +6186,8 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 (1) This section applies if—
 
-- (a) an offender is convicted of a domestic violence offence; and
-- (b) there is not currently in force a protection order against the offender made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for the protection of the victim of the offence.
+- (a) an offender is convicted of a family violence offence; and
+- (b) there is not currently in force a protection order against the offender made under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) for the protection of the victim of the offence.
 
 (2) The court may make a protection order against the offender if—
 
@@ -6188,13 +6196,17 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 (3) A protection order may be made under this section in addition to imposing a sentence or making any other order.
 
-(4) An order may be made under subsection (2) even though domestic violence proceedings have been filed by the victim of the offence against the offender, and those proceedings have not yet been determined.
+(4) An order may be made under subsection (2) even though family violence proceedings have been filed by the victim of the offence against the offender, and those proceedings have not yet been determined.
 
-(5) If an order is made under subsection (2) in the circumstances described in subsection (4), the domestic violence proceedings, in so far as they relate to an application for a protection order against the offender, end.
+(5) If an order is made under subsection (2) in the circumstances described in subsection (4), the family violence proceedings, in so far as they relate to an application for a protection order against the offender, end.
 
 <details><summary>Amendment history</summary>
 
 - Section 123B: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+- Section 123B(1)(a): amended, on 1 July 2019, by [section 64(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 123B(1)(b): amended, on 1 July 2019, by [section 64(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 123B(4): amended, on 1 July 2019, by [section 64(3)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 123B(5): amended, on 1 July 2019, by [section 64(4)](../2018/47-family-violence-amendments-act-2018.md#LMS113585) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -6202,21 +6214,88 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 #### 123C Provisions applying to protection order made under section 123B
 
-(1) Subject to the modifications set out in subsection (2), the following provisions apply so far as applicable to a protection order made under [section 123B](#DLM3051172) as if that order were a final protection order made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+(1) A protection order made under [section 123B](#DLM3051172) is subject to the following provisions of the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300), and those provisions apply (so far as applicable, and subject to the modifications in subsection (2)) to that order as if it were a final protection order made under the Family Violence Act 2018:
 
-- (a) [sections 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (3)), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (5)), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsections (2)(a), (4), and (5)), [24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except paragraph (a)), [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (6)), [51D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [51L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995; and
-- (b) [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, except that the court may not impose a condition relating to the matters set out in subsection (2) of that section.
+- (a) [section 86(1)](../2018/46-family-violence-act-2018.md#LMS113143):
+- (b) [sections 90 to 96](../2018/46-family-violence-act-2018.md#LMS113149):
+- (c) [sections 98 to 100](../2018/46-family-violence-act-2018.md#LMS113158) (except [section 99(1)(a)](../2018/46-family-violence-act-2018.md#LMS113159)):
+- (d) [section 103](../2018/46-family-violence-act-2018.md#LMS113164):
+- (e) [section 104](../2018/46-family-violence-act-2018.md#LMS113165) (except for [section 97](../2018/46-family-violence-act-2018.md#LMS113156) as applied by section 104(2)):
+- (f) [section 163(3)](../2018/46-family-violence-act-2018.md#LMS113237):
+- (g) [section 164(1)](../2018/46-family-violence-act-2018.md#LMS113238) (except paragraph (a)):
+- (h) [section 165(1)](../2018/46-family-violence-act-2018.md#LMS113239):
+- (i) [Part 7](../2018/46-family-violence-act-2018.md#LMS112995) of that Act.
 
-(2) The modifications referred to in subsection (1) are as follows:
+(2) The modifications are—
 
-- (a) every reference to protection order or final order must be read as a reference to an order made under [section 123B](#DLM3051172):
+- (a) every reference to a protection order or a final order must be read as a reference to an order made under [section 123B](#DLM3051172):
 - (b) every reference to the respondent must be read as a reference to the offender:
-- (c) every reference to the applicant or protected person must be read as a reference to the victim of the offence.
+- (c) every reference to the applicant or protected person must be read as a reference to the victim of the offence:
+- (d) the court cannot impose a condition relating to the matters set out in [section 103(2)](../2018/46-family-violence-act-2018.md#LMS113164) of the Family Violence Act 2018.
 
 <details><summary>Amendment history</summary>
 
-- Section 123C: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
-- Section 123C(1)(a): amended, on 17 December 2016, by [section 102](../2016/104-statutes-amendment-act-2016.md#DLM6623896) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 123C: replaced, on 1 July 2019, by [section 65](../2018/47-family-violence-amendments-act-2018.md#LMS113590) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+<a id="LMS220416"></a>
+
+#### 123CA Disclosure of documents to assessor and service provider
+
+(1) This section applies to a court that makes—
+
+- (a) a protection order under [section 123B](#DLM3051172); and
+- (b) a direction under [section 188](../2018/46-family-violence-act-2018.md#LMS113294) (directions for assessments, non-violence programme, and prescribed standard services) or [198](../2018/46-family-violence-act-2018.md#LMS113304) (about a direction to engage with a prescribed non-standard service) of the Family Violence Act 2018 (as applied by [section 123C(1)(i)](#DLM3051173)).
+
+(2) The court, when it makes the order or direction, must consider making under this section a direction requiring disclosure or sharing—
+
+- (a) of specified court documents relating to the offender, every protected person for the order, or both (*see* [section 123CB](#LMS220442)); and
+- (b) to or with relevant assessors and service providers (*see* [section 123CC](#LMS220443)); and
+- (c) to help those assessors and service providers perform all or any of their functions under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300).
+
+<details><summary>Amendment history</summary>
+
+- Section 123CA: inserted, on 1 July 2019, by [section 65](../2018/47-family-violence-amendments-act-2018.md#LMS113590) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+<a id="LMS220442"></a>
+
+#### 123CB Court documents for section 123CA
+
+(1) For the purposes of [section 123CA](#LMS220416), the specified court documents relating to the offender may be or include copies of the following:
+
+- (a) the relevant charging document:
+- (b) the offender’s contact details:
+- (c) the offender’s criminal conviction history:
+- (d) the court’s decision to make the protection order under [section 123B](#DLM3051172):
+- (e) a copy of that order:
+- (f) any current notice of bail or bail bond document.
+
+(2) For the purposes of [section 123CA](#LMS220416), the specified court documents relating to every protected person for the order may be or include copies of the documents specified in subsection (1), except for the offender’s contact details.
+
+<details><summary>Amendment history</summary>
+
+- Section 123CB: inserted, on 1 July 2019, by [section 65](../2018/47-family-violence-amendments-act-2018.md#LMS113590) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+<a id="LMS220443"></a>
+
+#### 123CC Assessors and service providers for section 123CA
+
+For the purposes of [section 123CA](#LMS220416), the relevant assessors and service providers include any undertaking or providing all or any of the following assessments, programmes, or services:
+
+- (a) a safety programme to a protected person (under [section 187](../2018/46-family-violence-act-2018.md#LMS113292) of the Family Violence Act 2018, as applied by [section 123C(1)(i)](#DLM3051173)):
+- (b) an assessment undertaken of the offender (under a direction made under [section 188(1)(a) or (3)(a)](../2018/46-family-violence-act-2018.md#LMS113294) of the Family Violence Act 2018):
+- (c) a non-violence programme to the offender (under a direction made under [section 188(1)(b)](../2018/46-family-violence-act-2018.md#LMS113294) of the Family Violence Act 2018):
+- (d) a prescribed standard service to the offender (under a direction made under [section 188(3)(b)](../2018/46-family-violence-act-2018.md#LMS113294) of the Family Violence Act 2018, as so applied):
+- (e) a prescribed non-standard service to the offender (under a direction made under [section 198](../2018/46-family-violence-act-2018.md#LMS113304) of the Family Violence Act 2018, as so applied).
+
+<details><summary>Amendment history</summary>
+
+- Section 123CC: inserted, on 1 July 2019, by [section 65](../2018/47-family-violence-amendments-act-2018.md#LMS113590) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -6228,10 +6307,10 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 - (a) the effect of—
   - (i) the order; and
-  - (ii) any direction to attend a programme made under [section 51D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (as applied by [section 123C(1)(a)](#DLM3051173)); and
+  - (ii) any direction to attend a programme or engage with prescribed services made under [section 188(1)(b) or (3)(b)](../2018/46-family-violence-act-2018.md#LMS113294) of the Family Violence Act 2018 (as applied by [section 123C(1)(i)](#DLM3051173)); and
 - (b) the consequences that may follow if the offender fails to—
   - (i) comply with the terms of the order; or
-  - (ii) attend any session of a programme that he or she has been directed to attend; and
+  - (ii) attend any session of a programme that he or she has been directed to attend or engage with any prescribed services that he or she has been directed to engage with; and
 - (c) the means by which the order can be varied or discharged.
 
 (2) Failure to give the explanation required by subsection (1) does not affect the validity of the order made.
@@ -6239,7 +6318,8 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 <details><summary>Amendment history</summary>
 
 - Section 123D: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
-- Section 123D(1)(a)(ii): amended, on 17 December 2016, by [section 103](../2016/104-statutes-amendment-act-2016.md#DLM6623897) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 123D(1)(a)(ii): amended, on 1 July 2019, by [section 66(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113591) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 123D(1)(b)(ii): amended, on 1 July 2019, by [section 66(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113591) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -6278,15 +6358,57 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 #### 123G Protection order treated as if made by Family Court
 
-As soon as an order has been entered in the records of the Family Court under [section 123F(2)](#DLM3051176),—
+(1) This section applies to an order entered, as soon as it has been entered, in the records of the Family Court under [section 123F(2)](#DLM3051176).
 
-- (a) the order is to be treated as if it were a final protection order made by that court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and
-- (b) [sections 22(2)(b) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51L to 51T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [88 to 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 apply to the order accordingly.
+(2) The order is to be treated as if it were a final protection order made by that court under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) (except that an appeal against the order is, under [section 123H](#LMS220566) of this Act, an appeal against a sentence).
+
+(3) The order is, accordingly, subject to the following provisions of the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) (*see also* [section 123H(7) and (8)](#LMS220566)):
+
+- (a) [section 107(2)](../2018/46-family-violence-act-2018.md#LMS113170):
+- (b) [section 108(1)](../2018/46-family-violence-act-2018.md#LMS113171):
+- (c) [section 109(1)](../2018/46-family-violence-act-2018.md#LMS113172):
+- (d) [sections 111](../2018/46-family-violence-act-2018.md#LMS113174), [112](../2018/46-family-violence-act-2018.md#LMS113176), and [113](../2018/46-family-violence-act-2018.md#LMS113177):
+- (e) [section 157](../2018/46-family-violence-act-2018.md#LMS113231):
+- (f) [sections 160(1)(b)](../2018/46-family-violence-act-2018.md#LMS113234) and [162](../2018/46-family-violence-act-2018.md#LMS113236):
+- (g) [section 169](../2018/46-family-violence-act-2018.md#LMS113244):
+- (h) [section 174](../2018/46-family-violence-act-2018.md#LMS113249):
+- (i) [section 175](../2018/46-family-violence-act-2018.md#LMS113252):
+- (j) [section 176](../2018/46-family-violence-act-2018.md#LMS113253):
+- (k) [sections 177 to 181](../2018/46-family-violence-act-2018.md#LMS113255):
+- (l) [Part 7](../2018/46-family-violence-act-2018.md#LMS112995).
 
 <details><summary>Amendment history</summary>
 
-- Section 123G: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
-- Section 123G(b): replaced, on 17 December 2016, by [section 104](../2016/104-statutes-amendment-act-2016.md#DLM6623898) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 123G: replaced, on 1 July 2019, by [section 67](../2018/47-family-violence-amendments-act-2018.md#LMS113594) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+<a id="LMS220566"></a>
+
+#### 123H Appeal against decision to make or refuse to make protection order under section 123B is appeal against sentence
+
+(1) An appeal against a decision to make or refuse to make a protection order under [section 123B](#DLM3051172) is an appeal under [subpart 4](../2011/81-criminal-procedure-act-2011.md#DLM3360417) of Part 6 of the Criminal Procedure Act 2011 against the sentence imposed for an offence (and the decision cannot be appealed against under [sections 177 to 181](../2018/46-family-violence-act-2018.md#LMS113255) of the Family Violence Act 2018).
+
+(2) If a notice of appeal or notice of an application for leave to appeal under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 is filed in a court in respect of a protection order made under [section 123B](#DLM3051172), the court must send a copy to the Family Court nearest to where the victim of the offence resides.
+
+(3) No protection order made under [section 123B](#DLM3051172) is suspended just because a person files a notice of appeal or notice of an application for leave to appeal under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, unless the appeal court expressly directs that the protection order be suspended (*see* [section 343](../2011/81-criminal-procedure-act-2011.md#DLM3360548) of that Act).
+
+(4) If, on an appeal under [subpart 4](../2011/81-criminal-procedure-act-2011.md#DLM3360417) of Part 6 of the Criminal Procedure Act 2011, a court suspends, varies, or discharges, or makes, a protection order made under [section 123B](#DLM3051172) (or the appeal is withdrawn or otherwise finally determined), the court must send a copy of the order (or a notice of the withdrawal or other final determination of the appeal) to the Family Court nearest to where the victim of the offence resides.
+
+(5) Subsection (4) does not prevent the appeal court (whether the appeal is a first, or a further, appeal) remitting the sentence to the court that imposed it, and directing that court to take any action, under [section 251(2)(c) and (3)](../2011/81-criminal-procedure-act-2011.md#DLM3360426), [257(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360433), or [259(5)(b)](../2011/81-criminal-procedure-act-2011.md#DLM3360435) of the Criminal Procedure Act 2011.
+
+(6) On receipt of a copy of an order or a notice under subsection (4), the Registrar of the Family Court must enter the order or notice in the records of the Family Court.
+
+(7) This section does not prevent a protection order made under [section 123B](#DLM3051172) from being varied, discharged, or enforced under any of [sections 108(1)](../2018/46-family-violence-act-2018.md#LMS113171), [109(1)](../2018/46-family-violence-act-2018.md#LMS113172), [111](../2018/46-family-violence-act-2018.md#LMS113174), [112](../2018/46-family-violence-act-2018.md#LMS113176), and [113](../2018/46-family-violence-act-2018.md#LMS113177) of the Family Violence Act 2018 (as applied by [section 123G(3)](#DLM3051177) of this Act), or a decision made under any of those sections (as so applied) from being appealed against under [sections 177 to 181](#DLM137244) of that Act (as so applied).
+
+(8) However, a court that varies or discharges under subsection (7) a protection order made under [section 123B](#DLM3051172) must copy the variation or discharge to the appeal court under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) if—
+
+- (a) the Family Court has been sent under this section a notice of appeal or notice of an application for leave to appeal under [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 in respect of the order; and
+- (b) the records of the Family Court contain no entry under this section of a notice of the withdrawal or final determination of the appeal under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) against the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 123H: inserted, on 1 July 2019, by [section 67](../2018/47-family-violence-amendments-act-2018.md#LMS113594) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -8390,6 +8512,70 @@ In this Part,—
 - (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a court on or after the commencement date; and
 - (b) as if the court had complied with [section 80ZN(3)](#DLM7267474) in respect of the condition.
 
+<a id="LMS220341"></a>
+
+## Part 3 Provisions relating to Oranga Tamariki Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 1 July 2019, by [section 56](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158744) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS220338"></a>
+
+#### 10 Interpretation
+
+In this Part,—
+
+**2019 Act** means the [Oranga Tamariki Legislation Act 2019](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158643)
+
+**commencement date** means the date on which [sections 54](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158742) and [55](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158743) of the 2019 Act come into force
+
+**proceeding**—
+
+- (a) means a proceeding that has been commenced by—
+  - (i) the filing of a charging document; or
+  - (ii) the filing of a notice of hearing under, or in accordance with, [section 21(8)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (b) includes an appeal against conviction or sentence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 1 July 2019, by [section 56](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158744) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS220339"></a>
+
+#### 11 Proceeding under way on commencement date against defendant aged 17 years
+
+(1) This clause applies to any defendant aged 17 years in a proceeding that is under way in the District Court or the High Court on the commencement date.
+
+(2) The defendant must be dealt with by the court under this Act as if [sections 54](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158742) and [55](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158743) of the 2019 Act had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 1 July 2019, by [section 56](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158744) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS220340"></a>
+
+#### 12 Proceeding commenced on or after commencement date for offence committed before commencement date
+
+(1) This clause applies to any defendant aged 17 years in a proceeding that—
+
+- (a) is commenced on or after the commencement date; and
+- (b) is for an offence, or an alleged offence, that was committed before the commencement date when the defendant was 17 years of age.
+
+(2) The defendant must be dealt with by the court under this Act as amended by [sections 54](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158742) and [55](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158743) of the 2019 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 1 July 2019, by [section 56](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158744) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
 <a id="DLM137269"></a>
 
 ## Schedule 1 Amendments to other enactments
@@ -8907,9 +9093,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 8](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158745)
+
 Children's Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640)
 
 Courts Matters Act 2018 (2018 No 50): [section 99](../2018/50-courts-matters-act-2018.md#LMS25357), Part 4 [subpart 12](../2018/50-courts-matters-act-2018.md#DLM7371884)
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [Part 6](../2018/47-family-violence-amendments-act-2018.md#LMS113595)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
