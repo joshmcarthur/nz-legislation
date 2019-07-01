@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 4 December 2006
 
@@ -232,13 +232,13 @@ This Act binds the Crown.
 
 (2) A hearing commences for the purposes of this Act when, at the substantive hearing of the issues that are the subject of proceedings, the party having the right to begin commences to state that party’s case or, having waived the right to make an opening address, calls that party’s first witness.
 
-(3) A reference in subsection (1) to the whole or a provision of the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) is, until 1 July 2019, a reference to the whole or the corresponding provision of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+(3) *\[Repealed\]*
 
 2019-07-01
 
 [Evidence Act 2006](#DLM393462)
 
-This amends note was missed in the amending Act section 55(4). I am including here seeing I am doing the Q/A for this (Doreen 7/12/18).
+This amends note was missed in the amending Act section 55(4). I am including here seeing I am doing the Q/A for this (Doreen 7/12/18). — Amending Act is Family Violence (Amendments) Act 2018 (2018 No 47) —SB 12/07/19
 
 <details><summary>Amendment history</summary>
 
@@ -253,7 +253,7 @@ This amends note was missed in the amending Act section 55(4). I am including he
 - Section 4(1) **Police employee**: inserted, on 3 December 2018, by [section 55(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 4(1) **veracity**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **violent case**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
-- Section 4(3): inserted, on 3 December 2018, by [section 55(3)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 4(3): repealed, on 1 July 2019, by [section 55(4)](../2018/47-family-violence-amendments-act-2018.md#LMS113557) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
