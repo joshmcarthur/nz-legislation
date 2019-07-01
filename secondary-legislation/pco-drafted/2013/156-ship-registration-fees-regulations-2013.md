@@ -10,7 +10,9 @@ gazetted: "2013-05-23"
 
 # Ship Registration (Fees) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/156/en/2013-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/156/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 87](../../../act/public/1992/89-ship-registration-act-1992.md#DLM276673) of the Ship Registration Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Transport.
+
+Pursuant to [section 87](../../../act/public/1992/89-ship-registration-act-1992.md#DLM276673) of the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -44,18 +52,31 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)
 
+**Authority** means Maritime New Zealand, established under the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659)
+
 **Director** means the Director of Maritime New Zealand, and includes the Director's deputy
 
 **year** means the 12-month period beginning on 1 July in any year.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Authority**: inserted, on 1 July 2019, by [regulation 4](../2019/111-ship-registration-fees-amendment-regulations-2019.md#LMS201563) of the Ship Registration (Fees) Amendment Regulations 2019 (LI 2019/111).
+
+</details>
+
 <a id="DLM5201406"></a>
 
-#### 4 Fees
+#### 4 Fees for ship registration activities in Schedule
 
-The fees for the ship registration activities specified in the first column of the [Schedule](#DLM5201402) are payable—
+(1) A person for whom the Director performs a ship registration activity specified in column 1 of the [Schedule](#DLM5201402) must pay to the Director the fee specified for that activity in column 2 of the Schedule.
 
-- (a) at the rate specified in the second to seventh columns of the [Schedule](#DLM5201402), based on the year during which the relevant application is made; and
-- (b) at the time at which the relevant application is made.
+(2) A fee is payable when the relevant application is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: replaced, on 1 July 2019, by [regulation 5](../2019/111-ship-registration-fees-amendment-regulations-2019.md#LMS201565) of the Ship Registration (Fees) Amendment Regulations 2019 (LI 2019/111).
+
+</details>
 
 <a id="DLM5201424"></a>
 
@@ -63,11 +84,17 @@ The fees for the ship registration activities specified in the first column of t
 
 The Director may authorise the refund or waiver of any fee, in whole or in part, if—
 
-- (a) the ship for which the charge is payable—
+- (a) the ship for which the fee is payable—
   - (i) is operated principally for training purposes on a national basis by an incorporated society or a charitable trust; or
   - (ii) is operated principally for search and rescue purposes:
 - (b) previous decisions on an application of the same kind mean that the amount of work and the costs involved in deciding the application are reduced:
 - (c) the applicant withdraws the application before work on deciding the application has commenced, or when it is at an early stage.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(a): amended, on 1 July 2019, by [regulation 6](../2019/111-ship-registration-fees-amendment-regulations-2019.md#LMS201566) of the Ship Registration (Fees) Amendment Regulations 2019 (LI 2019/111).
+
+</details>
 
 <a id="DLM5201425"></a>
 
@@ -87,69 +114,81 @@ The [Ship Registration (Fees) Regulations 1992](https://github.com/joshmcarthur/
 
 <a id="DLM5201402"></a>
 
-## Schedule Ship registration fees
+## Schedule Fees for ship registration activities
 
 [r 4](#DLM5201406)
 
-| **Type of registration** | **Fees ($) (including GST) for applicable year**<br>**2013/**<br>**2014** | **2014/**<br>**2015** | **2015/**<br>**2016** | **2016/**<br>**2017** | **2017/**<br>**2018** | **2018** |
-| --- | --- | --- | --- | --- | --- | --- |
-| *Ship registration—Part A of Register* |  |  |  |  |  |  |
-| Initial registry—new build ship exceeding 24 m | 2,592 | 2,988 | 3,312 | 3,618 | 3,924 | 4,230 |
-| Initial registry—new build ship not exceeding 24 m | 2,160 | 2,490 | 2,760 | 3,015 | 3,270 | 3,525 |
-| Initial registry or re-registry—existing ship exceeding 24 m | 3,312 | 3,818 | 4,232 | 4,623 | 5,014 | 5,405 |
-| Initial registry or re-registry—existing ship not exceeding 24 m | 3,024 | 3,486 | 3,864 | 4,221 | 4,578 | 4,935 |
-| Initial registry—demise charter ship | 3,312 | 3,818 | 4,232 | 4,623 | 5,014 | 5,405 |
-| Provisional certificate of registry | 1,440 | 1,660 | 1,840 | 2,010 | 2,180 | 2,350 |
-| Exemption from Part A registration (s 6(3) of Act) | 1,440 | 1,660 | 1,840 | 2,010 | 2,180 | 2,350 |
-| Temporary pass | 1,008 | 1,162 | 1,288 | 1,407 | 1,526 | 1,645 |
-| Transfer of ship or shares in ship | 864 | 996 | 1,104 | 1,206 | 1,308 | 1,410 |
-| Transmission of ship or share in ship by operation of law | 864 | 996 | 1,104 | 1,206 | 1,308 | 1,410 |
-| Replacement certificate of registry | 288 | 332 | 368 | 402 | 436 | 470 |
-| Caveat | 432 | 498 | 552 | 603 | 654 | 705 |
-| Change of ship's name or port of registry | 288 | 332 | 368 | 402 | 436 | 470 |
-| Change of ship’s name and port of registry | 432 | 498 | 552 | 603 | 654 | 705 |
-| Alterations to ship | 432 | 498 | 552 | 603 | 654 | 705 |
-| Appointment or change of representative person | 144 | 166 | 184 | 201 | 218 | 235 |
-| Change of name or nationality of owner, mortgagee, charterer, or representative person | 216 | 249 | 276 | 301.50 | 327 | 353 |
-| Endorsement of master's details on certificate of registry | 144 | 166 | 184 | 201 | 218 | 235 |
-| Registration of mortgage | 288 | 332 | 368 | 402 | 436 | 470 |
-| Alteration of terms of mortgage by endorsement | 288 | 332 | 368 | 402 | 436 | 470 |
-| Variation of priority of mortgages | 288 | 332 | 368 | 402 | 436 | 470 |
-| Transfer of mortgage | 288 | 332 | 368 | 402 | 436 | 470 |
-| Transmission of mortgage by operation of law | 288 | 332 | 368 | 402 | 436 | 470 |
-| Discharge of mortgage | 180 | 208 | 230 | 251 | 273 | 294 |
-| Certified transcript of registry | 144 | 166 | 184 | 201 | 218 | 235 |
-| Certified copy of document | 144 | 166 | 184 | 201 | 218 | 235 |
-| Computer printout of registry details | 144 | 166 | 184 | 201 | 218 | 235 |
-| Inspection of Register | 72 | 83 | 92 | 101 | 109 | 118 |
-| Copy of list of ships over 100 gross tons or 24 metres in length | 144 | 166 | 184 | 201 | 218 | 235 |
-| *Ship registration—Part B of Register* |  |  |  |  |  |  |
-| Initial registration | 720 | 830 | 920 | 1005 | 1090 | 1175 |
-| Provisional certificate of registration | 576 | 664 | 736 | 804 | 872 | 940 |
-| Renewal of registration (within 6 months before expiry) | 576 | 664 | 736 | 804 | 872 | 940 |
-| Re-registration (within 6 months after expiry) | 720 | 830 | 920 | 1005 | 1090 | 1175 |
-| Replacement certificate of registration | 288 | 332 | 368 | 402 | 436 | 470 |
-| Change of ship's name | 288 | 332 | 368 | 402 | 436 | 470 |
-| Change of registered owner's name | 216 | 249 | 276 | 302 | 327 | 353 |
-| Certified transcript of registration | 144 | 166 | 184 | 201 | 218 | 235 |
-| Certified copy of document | 144 | 166 | 184 | 201 | 218 | 235 |
-| Computer printout of registration details | 144 | 166 | 184 | 201 | 218 | 235 |
-| Inspection of register | 72 | 83 | 92 | 101 | 109 | 118 |
+<details><summary>Amendment history</summary>
+
+- Schedule: replaced, on 1 July 2019, by [regulation 7](../2019/111-ship-registration-fees-amendment-regulations-2019.md#LMS201567) of the Ship Registration (Fees) Amendment Regulations 2019 (LI 2019/111).
+
+</details>
+
+| **Column 1**<br>**Ship registration activity** | **Column 2**<br>**Fee ($)** |
+| --- | --- |
+| *Part A of Register* |  |
+| Initial registry—new build ship exceeding 24 m | 2,450 |
+| Initial registry—new build ship not exceeding 24 m | 1,715 |
+| Initial registry or re-registry—existing ship exceeding 24 m | 2,940 |
+| Initial registry or re-registry—existing ship not exceeding 24 m | 2,205 |
+| Initial registry—demise charter ship | 3,340 |
+| Provisional certificate of registry | 490 |
+| Exemption from Part A registration ([section 6(3)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275942) of Act) | 1,470 |
+| Temporary pass | 245 |
+| Transfer of ship or share in ship | 613 |
+| Transmission of ship or share in ship | 613 |
+| Replacement certificate of registry | 245 |
+| Caveat | 980 |
+| Change of ship’s name or port of registry | 245 |
+| Change of ship’s name and port of registry | 368 |
+| Alterations to ship | 613 |
+| Appointment or change of representative person | 245 |
+| Change of name or nationality of owner, mortgagee, charterer, or representative person | 490 |
+| Endorsement of master’s details on certificate of registry | 245 |
+| Registration of mortgage | 490 |
+| Alteration of terms of mortgage by endorsement | 368 |
+| Variation of priority of mortgages | 368 |
+| Transfer of mortgage | 368 |
+| Transmission of mortgage by operation of law | 368 |
+| Discharge of mortgage | 245 |
+| Certified transcript of registry | 245 |
+| Certified copy of document | 245 |
+| Computer printout of registry details | 245 |
+| Inspection of Register | 245 |
+| Copy of list of ships over 100 gross tons or 24 m in length | 245 |
+| *Part B of Register* |  |
+| Initial registration | 368 |
+| Provisional certificate of registration | 368 |
+| Renewal of registration (within 6 months before expiry) | 245 |
+| Re-registration (within 6 months after expiry) | 245 |
+| Replacement certificate of registration | 245 |
+| Change of ship’s name | 245 |
+| Change of registered owner’s name | 368 |
+| Certified transcript of registration | 245 |
+| Certified copy of document | 245 |
+| Computer printout of registration details | 245 |
+| Inspection of register | 245 |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5201429"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2013, set out the fees payable in respect of types of ship registration activities specified in the first column of the *[Schedule](#DLM5201402)*. The fees are inclusive of goods and services tax. *Clause 5* enables the Director of Maritime New Zealand to refund or waive any fee, in whole or in part, if any of the circumstances set out in that clause apply.
-
-The [Ship Registration (Fees) Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/298-ship-registration-fees-regulations-1992.md) (SR 1992/298) are revoked.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 May 2013.
 
-These regulations are administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Ship Registration (Fees) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Ship Registration (Fees) Amendment Regulations 2019](../2019/111-ship-registration-fees-amendment-regulations-2019.md#LMS201554) (LI 2019/111)
