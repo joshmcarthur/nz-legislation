@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 16 October 2009
 
@@ -472,7 +472,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (ii) a designated non-financial business or profession:
   - (iii) a financial institution:
   - (iv) a high-value dealer:
-  - (v) the New Zealand Racing Board; and
+  - (v) the Racing Industry Transition Agency; and
 - (b) includes—
   - (i) a person or class of persons declared by regulations to be a reporting entity for the purposes of this Act; and
   - (ii) any other person that is required by any enactment to comply with this Act as if it were a reporting entity; but
@@ -590,6 +590,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **real estate agent**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **regulator**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **reporting entity** paragraph (a): replaced, on 11 August 2017, by [section 5(8)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **reporting entity** paragraph (a)(v): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Section 5(1) **search warrant**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **security**: repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) **superannuation scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -618,14 +619,14 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - (a) does not apply to a law firm, a conveyancing practitioner, or an incorporated conveyancing firm until 1 July 2018 or an earlier date set by the Governor-General by Order in Council:
 - (b) does not apply to an accounting practice until 1 October 2018 or an earlier date set by the Governor-General by Order in Council:
 - (c) does not apply to a real estate agent until 1 January 2019 or an earlier date set by the Governor-General by Order in Council:
-- (d) does not apply to the New Zealand Racing Board or a high-value dealer until 1 August 2019 or an earlier date set by the Governor-General by Order in Council:
+- (d) does not apply to the Racing Industry Transition Agency or a high-value dealer until 1 August 2019 or an earlier date set by the Governor-General by Order in Council:
 - (e) in the case of a trust and company service provider that immediately before the commencement of this section was a reporting entity under [regulation 17](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845869) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011, applies on and after the date on which this section comes into force:
 - (f) in the case of a trust or company service provider to which paragraph (e) does not apply, applies on 1 July 2018 or an earlier date set by the Governor-General by Order in Council.
 
 (4) This Act applies to a reporting entity only to the extent that,—
 
 - (a) in the case of a reporting entity that is a financial institution, the financial activities undertaken by that entity fall within the activities described in the definition of financial institution in [section 5(1)](#DLM2140727):
-- (b) in the case of the New Zealand Racing Board, it carries out the following:
+- (b) in the case of the Racing Industry Transition Agency, it carries out the following:
   - (i) the conduct of betting under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003:
   - (ii) the operation of accounts or provision of vouchers:
 - (c) in the case of a law firm, conveyancer, incorporated conveyancing firm, accounting practice, real estate agent, or other designated non-financial business or profession, the activities carried out by that reporting entity are activities described in the definition of designated non-financial business or profession in [section 5(1)](#DLM2140727):
@@ -646,6 +647,8 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 <details><summary>Amendment history</summary>
 
 - Section 6: replaced, on 11 August 2017, by [section 6](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161276) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 6(3)(d): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 6(4)(b): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 
 </details>
 
@@ -3231,7 +3234,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) for registered banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
 - (b) for persons referred to in subsection (1A) (other than banks, life insurers, and non-bank deposit takers), the Financial Markets Authority is the relevant AML/CFT supervisor:
 - (c) for designated non-financial businesses or professions and high-value dealers, the Department of Internal Affairs, or another AML/CFT supervisor prescribed for the purpose, is the relevant AML/CFT supervisor:
-- (d) for the New Zealand Racing Board, casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraphs (a) to (c), the Department of Internal Affairs is the relevant AML/CFT supervisor.
+- (d) for the Racing Industry Transition Agency, casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraphs (a) to (c), the Department of Internal Affairs is the relevant AML/CFT supervisor.
 
 (1A) For the purposes of subsection (1)(b), the persons are any of the following:
 
@@ -3260,6 +3263,7 @@ In this subpart, unless the context otherwise requires,—
 - Section 130(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 130(1)(c): replaced, on 11 August 2017, by [section 46](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161327) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 130(1)(d): inserted, on 11 August 2017, by [section 46](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161327) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 130(1)(d): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Section 130(1A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -4376,6 +4380,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 2](../2018/27-statutes-amendment-act-2018.md#LMS11629)
 
