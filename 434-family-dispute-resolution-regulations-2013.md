@@ -10,7 +10,9 @@ gazetted: "2013-10-24"
 
 # Family Dispute Resolution Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/434-family-dispute-resolution-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/434-family-dispute-resolution-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/434-family-dispute-resolution-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/434/en/2013-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/434-family-dispute-resolution-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/434-family-dispute-resolution-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/434-family-dispute-resolution-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/434/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of October 2013
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [section 15](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616842) of the Family Dispute Resolution Act 2013, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 15](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616842) of the [Family Dispute Resolution Act 2013](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616800), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -118,8 +126,14 @@ The following qualification and competency requirements must be applied in decid
 - (i) the person must be culturally aware, in particular of Māori values and concepts:
 - (j) the person must be able to address diversity in parties to mediation:
 - (k) the person must be able to—
-  - (i) assess parties to mediation, and their circumstances and history, for factors (in particular, in relation to possible domestic violence) indicating risks that may arise during, or in the context of, mediation sessions; and
+  - (i) assess parties to mediation, and their circumstances and history, for factors (in particular, in relation to possible family violence) indicating risks that may arise during, or in the context of, mediation sessions; and
   - (ii) manage any risks likely to arise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(k)(i): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM5679721"></a>
 
@@ -143,22 +157,24 @@ The following are grounds on which the Secretary may suspend or cancel the appoi
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5679738"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force the day after notification in the *Gazette*, prescribe—
-
-- criteria that the Secretary for Justice must apply in deciding whether to approve organisations as approved dispute resolution organisations under [section 6](../../../act/public/2013/79-family-dispute-resolution-act-2013.md#DLM5616829) of the Family Dispute Resolution Act 2013:
-- grounds on which the Secretary can suspend or cancel the approval of an organisation as an approved dispute resolution organisation:
-- qualification and competency requirements that the Secretary and approved dispute resolution organisations must apply in deciding whether people are qualified and competent to provide dispute resolution services under the Act (and can thus be appointed as family dispute resolution providers):
-- matters that disqualify people from appointment as family dispute resolution providers:
-- grounds on which the Secretary may suspend or cancel the appointment of a provider appointed by him or her.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 October 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Family Dispute Resolution Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
