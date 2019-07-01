@@ -9,11 +9,19 @@ assent: "2017-07-13"
 
 # Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/31/en/2017-07-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/31/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 **Assent:** 13 July 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by Oranga Tamariki—Ministry for Children.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -827,7 +835,7 @@ Replace [section 66](../1989/24-children-young-persons-and-their-families-act-19
 >
 > #### 66K Consultation to be undertaken when information is requested or proposed to be disclosed under section 66C or 66H
 >
-> If an authorised child welfare and protection agency or an authorised independent person proposes to disclose information under section 66C or 66H, the agency or person must, if it is practicable and appropriate to do so,—
+> If a child welfare and protection agency or an independent person proposes to disclose information under section 66C, or an authorised child welfare and protection agency or an authorised independent person proposes to disclose information under section 66H, the agency or person must, if it is practicable and appropriate to do so,—
 >
 > - (a) inform the child or young person concerned, or their representative, about the proposed disclosure, including the purposes and likely recipients of any disclosure; and
 > - (b) provide the child or young person or their representative any reasonable assistance necessary to—
@@ -915,6 +923,12 @@ Replace [section 66](../1989/24-children-young-persons-and-their-families-act-19
 >
 > (5) Despite section 344(2) of the Education Act 1989, the chief executive of the Ministry of Education may use national student numbers to gather information for any of the purposes set out in section 66A(1), and the information so gathered may be used for any of those purposes.
 
+<details><summary>Amendment history</summary>
+
+- Section 41: amended, on 1 July 2019, by [section 29](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158699) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
 <a id="DLM7064615"></a>
 
 #### 42 Section 67 repealed (Grounds for declaration that child or young person is in need of care or protection)
@@ -997,7 +1011,7 @@ In [section 74(1)](../1989/24-children-young-persons-and-their-families-act-1989
 
 (3) After [section 78(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), insert:
 
-> (1A) Even if there are no other proceedings under this Part in relation to a child or a young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**) or a lawyer representing the child or young person, or on its own motion, if it is satisfied that subsection (1B) applies, make an interim custody order in relation to the child or young person.
+> (1A) Even if there are no other proceedings under this Part in relation to a child or a young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**), if it is satisfied that subsection (1B) applies, make an interim custody order in relation to the child or young person.
 >
 > (1B) This subsection applies if—
 >
@@ -1014,8 +1028,15 @@ In [section 74(1)](../1989/24-children-young-persons-and-their-families-act-1989
 
 > (4) An order under subsection (1A) remains in force—
 >
-> - (a) for the period specified in the order (not exceeding 28 days) unless it is earlier cancelled by the court on application by the applicant or a lawyer representing the child or young person or on its own motion under subsection (1A); or
+> - (a) for the period specified in the order (not exceeding 28 days) unless it is earlier discharged by the court on application under section 125; or
 > - (b) until a later date (specified by the court in the order) that the court considers allows sufficient time for a family group conference to be held and, if necessary, an application for another care or protection order to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(3): amended, on 1 July 2019, by [section 30(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158700) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 50(6): amended, on 1 July 2019, by [section 30(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158700) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7064624"></a>
 
@@ -1072,7 +1093,13 @@ In [section 86A](../1989/24-children-young-persons-and-their-families-act-1989.m
 
 #### 56 Section 87 amended (Restraining orders)
 
-In [section 87(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150095), replace “Where the court makes a declaration under section 67 in relation to a child or young person” with “If, on an application under section 68, the court is satisfied that a child or young person is in need of care or protection”.
+In [section 87(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150095), replace “Where the court makes a declaration under section 67 in relation to a child or young person, it may, on or at any time after making that declaration,” with “If, on an application under section 68, the court is satisfied that a child or young person is in need of care or protection, it may”.
+
+<details><summary>Amendment history</summary>
+
+- Section 56: replaced, on 1 July 2019, by [section 31](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158702) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7064631"></a>
 
@@ -1082,14 +1109,21 @@ In [section 87(1)](../1989/24-children-young-persons-and-their-families-act-1989
 
 (2) In [section 88](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150097), insert as subsections (2) to (4):
 
-> (2) Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**) or a lawyer representing the child or young person, or on its own motion, if it is satisfied that subsection (3) applies, make any order that it is empowered to make under section 87.
+> (2) Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**), if it is satisfied that subsection (3) applies, make any order that it is empowered to make under section 87.
 >
 > (3) This subsection applies if it is in the best interests of the child or young person that an interim restraining order be granted as a matter of urgency.
 >
 > (4) An order under subsection (2) remains in force—
 >
-> - (a) for the period specified in the order (not exceeding 28 days), unless it is earlier cancelled by the court, on application by the applicant or a lawyer representing the child or young person or on its own motion under subsection (2); or
+> - (a) for the period specified in the order (not exceeding 28 days), unless it is earlier discharged by the court on application under section 125; or
 > - (b) until a later date (specified by the court in the order) that the court considers allows sufficient time for a family group conference to be held and, if necessary, an application for another care or protection order to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(2): amended, on 1 July 2019, by [section 32(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158703) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 57(2): amended, on 1 July 2019, by [section 32(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158703) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7064632"></a>
 
@@ -1109,7 +1143,7 @@ In [section 92](../1989/24-children-young-persons-and-their-families-act-1989.md
 
 #### 60 Section 95 amended (Conditions of support order or interim support order)
 
-In [section 95(1)(d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150405), replace “in respect of whom a declaration is made” with “who the court is satisfied is in need of care or protection”.
+In [section 95(1)(d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150411), replace “in respect of whom a declaration is made” with “who the court is satisfied is in need of care or protection”.
 
 <a id="DLM7064635"></a>
 
@@ -1158,14 +1192,21 @@ After [section 110](../1989/24-children-young-persons-and-their-families-act-198
 > - (c) make any other order referred to in section 83(1) or 84(1) that the court considers appropriate; or
 > - (d) dismiss the application.
 >
-> (5) Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**) or a lawyer representing the child or young person, or on its own motion, if it is satisfied that subsection (6) applies, make an interim guardianship order.
+> (5) Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under section 68 (the **applicant**), if it is satisfied that subsection (6) applies, make an interim guardianship order.
 >
 > (6) This subsection applies if it is in the best interests of the child or young person that an interim guardianship order be made as a matter of urgency.
 >
 > (7) An order under subsection (5) remains in force—
 >
-> - (a) for the period specified in the order (not exceeding 28 days) unless it is earlier cancelled by the court, on application by the applicant or a lawyer representing the child or young person or on its own motion under subsection (5); or
+> - (a) for the period specified in the order (not exceeding 28 days) unless it is earlier discharged by the court on application under section 125; or
 > - (b) until a later date (specified by the court in the order) that the court considers allows sufficient time for a family group conference to be held and, if necessary, an application for another care or protection order to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 65: amended, on 1 July 2019, by [section 33(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158704) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 65: amended, on 1 July 2019, by [section 33(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158704) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7287351"></a>
 
@@ -1287,9 +1328,16 @@ In [section 143](../1989/24-children-young-persons-and-their-families-act-1989.m
 
 (5) In [section 145(1)(d)(iii)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151043), replace “sections 4, 5, 6, and 13” with “sections 4, 4A(1), 5, and 13”.
 
-(6) In [section 145(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151043), delete “or section 141 or section 142”.
+(6) In [section 145(2)(a), (b), and (c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151043), delete “, 141(2), or 142(2)”.
 
-(7) Repeal [section 145(2)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151043).
+(7) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 79(6): replaced, on 1 July 2019, by [section 34(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158705) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 79(7): repealed, on 1 July 2019, by [section 34(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158705) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7064650"></a>
 
@@ -2238,14 +2286,21 @@ See section 2(3). This amends note affects provs not brought into force earlier 
 
 (1) After [section 175(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360304), insert:
 
-> (1A) Despite section 15 of the Bail Act 2000, if the person is aged 17 years, the court may remand that person in custody, and if the court does so,—
+> (1A) Despite section 15 of the Bail Act 2000, if the person is aged 17 years and is charged with, or convicted of, any offence in the District Court or the High Court, the court may remand that person in custody, and if the court does so,—
 >
 > - (a) the person must be remanded in the custody of the chief executive of the department responsible for the administration of the Oranga Tamariki Act 1989, unless that chief executive and the chief executive of the Department of Corrections agree on the matter in subsection (1B):
 > - (b) if the 2 chief executives agree on the matter in subsection (1B), the person may instead be remanded in custody in a youth unit of a prison.
 >
 > (1B) The matter that must be agreed by the 2 chief executives is that detention in a youth unit of a prison is necessary to ensure the safety of a young person (as defined in section 2(1)) who is in the custody of the chief executive.
 
-(2) In [section 175(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360304), replace “Despite section 15 of the Bail Act 2000,”, with “If the person is aged 18 to 20 years,”.
+(2) In [section 175(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360304), replace “Despite section 15 of the Bail Act 2000,” with “Despite section 15 of the Bail Act 2000, if the person appears to the court to be aged 18 or 19 years,”.
+
+<details><summary>Amendment history</summary>
+
+- Section 143(1): amended, on 1 July 2019, by [section 35(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158706) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 143(2): replaced, on 1 July 2019, by [section 35(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158706) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7287397"></a>
 
@@ -2702,7 +2757,7 @@ In each place in the specified provisions of the Acts listed in the following ta
 | [Courts Security Act 1999](../1999/115-courts-security-act-1999.md#DLM43063) (1999 No 115) | [Section 25](../1999/115-courts-security-act-1999.md#DLM43435) |
 | [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43) | [Section 131A](../1961/43-crimes-act-1961.md#DLM329088) |
 | [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817) (1989 No 106) | [Section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871) |
-| [Criminal Disclosure Act 2008](../1989/106-crimes-of-torture-act-1989.md#DLM192817) (2008 No 38) | [Sections 6](../2008/38-criminal-disclosure-act-2008.md#DLM1378813), [12](../2008/38-criminal-disclosure-act-2008.md#DLM1378863), [13](../2008/38-criminal-disclosure-act-2008.md#DLM1378865) |
+| [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802) (2008 No 38) | [Sections 6](../2008/38-criminal-disclosure-act-2008.md#DLM1378813), [12](../2008/38-criminal-disclosure-act-2008.md#DLM1378863), [13](../2008/38-criminal-disclosure-act-2008.md#DLM1378865) |
 | [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55) | [Sections 4A](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369024), [8](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369050), [18](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369087), [21](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369096), [23](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369098), [24C](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369228), [24D](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369231), [24E](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369233), [24F](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369235), [26](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369247), [26A](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219862), [26B](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219865), [41B](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369504), [41C](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369506), [46](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369538), [57](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369588), [61A](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369804), [75](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369842) |
 | [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (2011 No 81) | [Sections 7](../2011/81-criminal-procedure-act-2011.md#DLM3360048), [165](../2011/81-criminal-procedure-act-2011.md#DLM3360284), [173](../2011/81-criminal-procedure-act-2011.md#DLM3360302), [174](../2011/81-criminal-procedure-act-2011.md#DLM3360303), [175](../2011/81-criminal-procedure-act-2011.md#DLM3360304), [380](../2011/81-criminal-procedure-act-2011.md#DLM3360597) |
 | [Criminal Records (Clean Slate) Act 2004](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280839) (2004 No 36) | [Section 19](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293515) |
@@ -2783,19 +2838,19 @@ In each place in the specified provisions of the legislative instruments listed 
 
 <a id="DLM7287417"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 In [section 283(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103406), replace “Department of Child, Youth and Family Services” with “department responsible for administering the Oranga Tamariki Act 1989”.
 
 <a id="DLM7287418"></a>
 
-#### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+#### Corrections Act 2004 (2004 No 50)
 
 In [section 182C(b)](../2004/50-corrections-act-2004.md#DLM296584), replace “Department of Child, Youth and Family Services” with “department responsible for administering the Oranga Tamariki Act 1989”.
 
 <a id="DLM7287419"></a>
 
-#### [Education (2016 School Staffing) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) (LI 2015/190)
+#### Education (2016 School Staffing) Order 2015 (LI 2015/190)
 
 In the heading to [clause 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md), replace “**Child, Youth and Family students**” with “**Ministry for Vulnerable Children, Oranga Tamariki students**”.
 
@@ -2805,7 +2860,7 @@ In the [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM7287420"></a>
 
-#### [Education (2017 School Staffing) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/179-education-2017-school-staffing-order-2016.md) (LI 2016/179)
+#### Education (2017 School Staffing) Order 2016 (LI 2016/179)
 
 In the heading to [clause 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/179-education-2017-school-staffing-order-2016.md), replace “**Child, Youth and Family students**” with “**Ministry for Vulnerable Children, Oranga Tamariki students**”.
 
@@ -2815,7 +2870,7 @@ In the [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM7287421"></a>
 
-#### [Education (Hostels) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md#DLM362024) (SR 2005/332)
+#### Education (Hostels) Regulations 2005 (SR 2005/332)
 
 In [regulation 58(4)](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md#DLM362435), replace “Department of Child, Youth and Family Services” with “department responsible for administering the Oranga Tamariki Act 1989”.
 
@@ -2823,7 +2878,7 @@ In [regulation 70(2)](../../../secondary-legislation/pco-drafted/2005/332-educat
 
 <a id="DLM7287422"></a>
 
-#### [Education (Pastoral Care of International Students) Code of Practice 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) (LI 2016/57)
+#### Education (Pastoral Care of International Students) Code of Practice 2016 (LI 2016/57)
 
 In [clause 22(c)(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md), replace “Child, Youth, and Family” with “the department responsible for administering the Oranga Tamariki Act 1989”.
 
@@ -2831,26 +2886,28 @@ In [clause 25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM7287423"></a>
 
-#### [Social Security (Contracts and Information Sharing with Service Providers) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) (SR 2012/210)
+#### Social Security (Contracts and Information Sharing with Service Providers) Regulations 2012 (SR 2012/210)
 
 In [regulation 8(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md), replace “Child, Youth and Family” with “the department responsible for administering the Oranga Tamariki Act 1989”.
 
 In [regulation 11(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md), replace “Child, Youth and Family” with “the department responsible for administering the Oranga Tamariki Act 1989”.
 
-**Legislative history**
+**Reprints notes**
 
-2016-12-08 Introduction (Bill 224–1)
+### 1 General
 
-2016-12-13 First reading and referral to Social Services Committee
+This is a reprint of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-06-13 Reported from Social Services Committee (Bill 224–2)
+### 2 Legal status
 
-2017-06-29 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-07-05 Committee of the whole House (Divided from Bill 224–2 as Bill 224–3)
+### 3 Editorial and format changes
 
-2017-07-06 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-07-13 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry for Vulnerable Children, Oranga Tamariki.
+Oranga Tamariki Legislation Act 2019 (2019 No 30): [sections 29–35](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158699)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
