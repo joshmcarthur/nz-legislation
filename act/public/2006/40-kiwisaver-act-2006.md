@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 6 September 2006
 
@@ -653,14 +653,21 @@ The automatic rules apply to an employee who—
 (2) The employee must continue to be a member of a KiwiSaver scheme until the earliest of—
 
 - (a) an opt-out notice taking effect; or
-- (b) the KiwiSaver end payment date referred to in [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds); or
-- (c) the provider terminating the employee’s membership of a KiwiSaver scheme under [clause 4(5)](#DLM379491) of the KiwiSaver scheme rules (which relates to zero account balances); or
+- (b) the date the employee may withdraw an amount from the scheme under [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds); or
+- (c) the provider terminating the employee’s membership of a KiwiSaver scheme under [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules (which relates to zero account balances); or
 - (d) the date of withdrawal or transfer to a foreign scheme in the case of permanent emigration under [clause 14](#DLM379709) of the KiwiSaver scheme rules.
 
 (3) The employee continues to be liable for automatic deduction of contributions in accordance with subsection (1)(a) in respect of salary or wages until the earliest of—
 
 - (a) the dates referred to in subsection (2); or
 - (b) the date on which [section 62](#DLM379034) otherwise applies to that payment of salary or wages.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(b): amended, on 1 July 2019, by [section 309(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145206) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 15(2)(c): amended, on 1 July 2019, by [section 309(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145206) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM378847"></a>
 
@@ -950,9 +957,15 @@ For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE inter
 
 A person may opt in at any time provided—
 
-- (a) the person is less than the New Zealand superannuation qualification age; and
+- (a) *\[Repealed\]*
 - (b) the person is not already a member of a KiwiSaver scheme; and
 - (c) the person is not subject to the automatic enrolment rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(a): repealed, on 1 July 2019, by [section 310](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55655) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+
+</details>
 
 <a id="DLM378873"></a>
 
@@ -1051,8 +1064,8 @@ A person may opt in at any time provided—
 
 (2) The employee must continue to be a member of a KiwiSaver scheme until the earliest of—
 
-- (a) the KiwiSaver end payment date referred to in [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds); or
-- (b) the provider terminating the employee’s membership of a KiwiSaver scheme under [clause 4(5)](#DLM379491) of the KiwiSaver scheme rules (which relates to zero account balances); or
+- (a) the date the employee may withdraw an amount from the scheme under [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds); or
+- (b) the provider terminating the employee’s membership of a KiwiSaver scheme under [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules (which relates to zero account balances); or
 - (c) the date of withdrawal or transfer to a foreign scheme in the case of permanent emigration under [clause 14](#DLM379709) of the KiwiSaver scheme rules.
 
 (3) The employee continues to be liable for automatic deduction of contributions in accordance with subsection (1)(a) in respect of salary or wages until the earliest of—
@@ -1067,6 +1080,8 @@ A person may opt in at any time provided—
 - Section 36(1)(a): amended, on 19 December 2007, by [section 39(b)(ii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107227) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 36(1)(a)(i): amended, on 19 December 2007, by [section 39(b)(iii)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107227) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 36(1B): inserted, on 19 December 2007, by [section 39(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107227) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(2)(a): amended, on 1 July 2019, by [section 311(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145207) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 36(2)(b): amended, on 1 July 2019, by [section 311(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145207) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -1586,7 +1601,7 @@ This subpart applies when, because of a mistake,—
 - (b) the automatic enrolment rules have been applied to a person who, at the time, does not meet the requirements of—
   - (i) 1 or more of [section 10(a), (b), and (c)(ii)](#DLM378830):
   - (ii) [section 10(c)(i)](#DLM378830):
-- (c) the rule in [section 33](#DLM378872) allowing opt-in has been applied to a person who, at the time, does not meet the requirements of section 33(a):
+- (c) *\[Repealed\]*
 - (d) the rule in [section 34](#DLM378873) allowing opt-in has been applied to a person who, at the time, does not meet the requirements of [section 10(c)(i)](#DLM378830).
 
 <details><summary>Amendment history</summary>
@@ -1594,7 +1609,7 @@ This subpart applies when, because of a mistake,—
 - Section 59A: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 59A(a): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59A(b): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 59A(c): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59A(c): repealed, on 1 July 2019, by [section 312](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55656) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5 ).
 - Section 59A(d): inserted, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -1605,10 +1620,10 @@ This subpart applies when, because of a mistake,—
 
 (1) As soon as practicable after anyone discovers the mistake, they must notify the Commissioner or the relevant KiwiSaver scheme provider.
 
-(2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, the age requirement for the application of the opt-in rule in [section 34](#DLM378873), or the requirement of [section 33(a)](#DLM378872), for a period—
+(2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, or the age requirement for the application of the opt-in rule in [section 34](#DLM378873), for a period—
 
 - (a) starting on the earliest day on which this Act applies, the automatic enrolment rules, or the rule allowing opt-in were applied to the person because of the mistake described in [section 59A](#DLM1144698); and
-- (b) for a person referred to in [section 59A(a), (b)(i), (c), and (d)](#DLM1144698), ending on the earlier of—
+- (b) for a person referred to in [section 59A(a), (b)(i), and (d)](#DLM1144698), ending on the earlier of—
   - (i) 3 months after the mistake is discovered by the person’s KiwiSaver scheme provider:
   - (ii) 3 months after the mistake is notified to the provider by the Commissioner or another person:
   - (iii) the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner; and
@@ -1619,7 +1634,8 @@ This subpart applies when, because of a mistake,—
 <details><summary>Amendment history</summary>
 
 - Section 59B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 59B(2): amended, on 2 June 2016, by [section 213(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59B(2): amended, on 1 July 2019, by [section 313(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55657) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 59B(2)(b): amended, on 1 July 2019, by [section 313(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55657) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 59B(2)(b): amended, on 2 June 2016, by [section 213(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59B(2)(b)(iii): amended, on 2 June 2016, by [section 213(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59B(2)(b)(iii): amended, on 1 July 2013, by [section 183](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546438) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -2647,12 +2663,13 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 
 - (a) is paid salary or wages from which the employer deducts or is required to deduct an amount for the employee’s KiwiSaver scheme or complying superannuation fund; and
 - (b) is aged 18 or over; and
-- (c) is not entitled to withdraw an amount from a fund or scheme under [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds) or a rule the same as that clause; and
+- (c) is not entitled to withdraw an amount from a fund or scheme under [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds) or a rule the same as that clause; and
 - (d) is not a defined benefit scheme member.
 
 <details><summary>Amendment history</summary>
 
 - Section 101C: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101C(c): amended, on 1 July 2019, by [section 315](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145208) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -2802,15 +2819,17 @@ For a payment of gross salary or wages to an employee, an employer does not have
 
 (2) The contribution vests in the member immediately after it is paid to the provider, despite any provision to the contrary.
 
-(3) If a member of a KiwiSaver scheme will be entitled within 2 months to withdraw an amount from the fund or scheme under [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds), the provider must send a notice to the Commissioner stating the date on which the member will be entitled to withdraw. The Commissioner may notify the member’s employer of the date, for the purposes of the employer applying this subpart.
+(3) If a member of a KiwiSaver scheme will be entitled within 2 months to withdraw an amount from the fund or scheme under [clause 4](#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds), the provider must send a notice to the Commissioner stating the date on which the member will be entitled to withdraw. The Commissioner may notify the member’s employer of the date, for the purposes of the employer applying this subpart.
 
-(4) If a member of a complying superannuation fund will be entitled within 2 months to withdraw an amount from the fund under a rule the same as [clause 4(3)](#DLM379491) of the KiwiSaver scheme rules, the provider must send a notice to the member's employer stating the date on which the member will be entitled to withdraw.
+(4) If a member of a complying superannuation fund will be entitled within 2 months to withdraw an amount from the fund under a rule the same as [clause 4](#DLM379491) of the KiwiSaver scheme rules, the provider must send a notice to the member's employer stating the date on which the member will be entitled to withdraw.
 
 <details><summary>Amendment history</summary>
 
 - Section 101G: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101G(3): amended, on 1 July 2019, by [section 316(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145209) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 101G(3): amended, on 6 October 2009, by [section 728(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401735) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 101G(3): amended, on 6 October 2009, by [section 728(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401735) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101G(4): amended, on 1 July 2019, by [section 316(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145209) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 101G(4): added, on 6 October 2009, by [section 728(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401735) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -3128,7 +3147,7 @@ The Commissioner must give notice to each affected employer known to the Commiss
 
 #### 112B Non-deduction notices
 
-(1) A person who has passed the KiwiSaver end payment date described in [Schedule 1](#DLM379487), clause 4(2) may give to their employer a notice (a **non-deduction notice**) stating that the employer must stop making deductions of contributions from the person's salary or wages under [subpart 1](#DLM379030).
+(1) A person who may withdraw an amount from a fund or scheme under [clause 4](#DLM379491) of the KiwiSaver rules or a rule the same as that clause may give to their employer a notice (a **non-deduction notice**) stating that the employer must stop making deductions of contributions from the person's salary or wages under [subpart 1](#DLM379030).
 
 (2) The non-deduction notice is valid, for the purposes of [section 62(bb)](#DLM379034), for the first payment of salary or wages after the non-deduction notice is given to the person's employer. It is valid for subsequent payments of salary or wages, until the person revokes that non-deduction notice by giving to the employer another notice (a **revocation notice**), in accordance with subsection (3), stating that the employer must start making deductions of contributions from the person's salary or wages under [subpart 1](#DLM379030).
 
@@ -3137,6 +3156,7 @@ The Commissioner must give notice to each affected employer known to the Commiss
 <details><summary>Amendment history</summary>
 
 - Section 112B: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 235](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505237) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 112B(1): amended, on 1 July 2019, by [section 318](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145210) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
@@ -6272,40 +6292,43 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 <a id="DLM379491"></a>
 
-#### 4 Lock-in of funds to KiwiSaver end payment date
+#### 4 Withdrawal age
 
-(1) Subject to other permitted withdrawals, a member may not make a withdrawal from the KiwiSaver scheme until the KiwiSaver end payment date or a date after that date.
+(1) Subject to other permitted withdrawals, a member is not permitted to withdraw amounts from their KiwiSaver scheme before the date on which the member reaches the New Zealand superannuation qualification age.
 
-(2) For the purposes of subclause (1), the KiwiSaver end payment date is the later of—
+(2) Subject to subclauses (4) to (6), a member is permitted to withdraw amounts, not totalling more than the member’s accumulation, from their KiwiSaver scheme on and after the date on which the member reaches the New Zealand superannuation qualification age.
 
-- (a) the date on which the member reaches the New Zealand superannuation qualification age; or
-- (b) the 5 year qualification date.
-- (c) *\[Repealed\]*
-
-(3) A member is entitled to withdraw an amount not more than the member’s accumulation on the later date referred to in subclause (2).
-
-(4) Nothing in this clause requires a member to withdraw from the KiwiSaver scheme on the date specified in subclause (2).
-
-(5) A person ceases, at the option of the provider of the KiwiSaver scheme, to be a member of the KiwiSaver scheme if—
+(3) A person ceases, at the option of the provider of the KiwiSaver scheme, to be a member of the KiwiSaver scheme if—
 
 - (a) the balance in all of the member’s accounts reaches zero; and
 - (b) the provider gives notice to the member that the person’s membership is terminated.
 
-(6) For the purposes of these rules, **5 year qualification date** means the earliest of—
+(4) Despite subclause (2) and subject to other permitted withdrawals (other than under subclause (2)), a person is not permitted to make a withdrawal from their KiwiSaver scheme before the grandparented end payment date, if the person is a grandparented member.
+
+(5) On and after the date on which a grandparented member reaches the grandparented end payment date, the member is permitted to withdraw amounts from their KiwiSaver scheme, not totalling more than the member’s accumulation.
+
+(6) For the purposes of these rules,—
+
+**5-year grandparenting date** means the earliest of—
 
 - (a) the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
 - (b) the date that is 5 years after the day, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member; or
-- (c) the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
+- (c) the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund
+
+**grandparented end payment date** means the later of—
+
+- (a) the date on which the member reaches the New Zealand superannuation qualification age:
+- (b) the 5-year grandparenting date
+
+**grandparented member** means a member for whom 1 of the following dates is before 1 July 2019:
+
+- (a) the date on which the member first became a member of a KiwiSaver scheme:
+- (b) the date, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member:
+- (c) the date on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4(2)(b): replaced (with effect on 1 July 2012), on 2 November 2012, by [section 238(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505239) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Schedule 1 clause 4(2)(c): repealed, on 14 September 2013, by [section 105(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561489) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 4(3): amended, on 19 December 2007, by [section 102(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107341) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Schedule 1 clause 4(6): inserted (with effect on 1 July 2012), on 2 November 2012, by [section 238(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505239) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Schedule 1 clause 4(6): amended, on 14 September 2013, by [section 105(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561489) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 4(6)(b): amended, on 14 September 2013, by [section 105(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561489) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 1 clause 4(6)(c): inserted, on 14 September 2013, by [section 105(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561489) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 4: replaced, on 1 July 2019, by [section 320(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55667) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
 
