@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2019-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 May 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 11 May 2017
 
@@ -4266,6 +4266,12 @@ This subpart—
 
 **2017/18 financial year** means the period beginning on 1 July 2017 and ending on 30 June 2018
 
+**archive** has the meaning given in [clause 25A(2)](#LMS216209)
+
+**cultural heritage body** has the meaning given in [clause 25A(2)](#LMS216209)
+
+**cultural heritage items** has the meaning given in [clause 25A(2)](#LMS216209)
+
 **personal property** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993
 
 **residential building** has the meaning given in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993
@@ -4277,11 +4283,64 @@ This subpart—
 - (a) any word or expression used in this subpart but not defined in this subpart has the meaning set out in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or [47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; and
 - (b) any word or expression used in this subpart but not defined in this subpart or in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) or [47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 has the meaning (if any) given to it in [section 6](#DLM6678613) of this Act.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 24(1) **archive**: inserted, on 1 July 2019, by [section 8(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116995) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Schedule 1 clause 24(1) **cultural heritage body**: inserted, on 1 July 2019, by [section 8(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116995) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+- Schedule 1 clause 24(1) **cultural heritage items**: inserted, on 1 July 2019, by [section 8(1)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116995) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+
+</details>
+
 <a id="DLM6888530"></a>
 
 #### 25 Levy for transitional period payable in respect of property insured against fire
 
 Every insurance company with which any property is insured against fire under any contract of fire insurance made in New Zealand must pay a levy to FENZ in accordance with this subpart.
+
+<a id="LMS216209"></a>
+
+#### 25A Art and items in collections exempt from levy
+
+(1) Despite [clause 25](#DLM6888530), a levy is not payable for art or items that—
+
+- (a) are insured against fire under any contract of fire insurance made in New Zealand; and
+- (b) are in a collection of a cultural heritage body (whether or not the art or items are currently present in or on that body’s premises).
+
+(2) In this clause,—
+
+**archive—**
+
+- (a) includes Archives New Zealand (Te Rua Mahara o te Kāwanatanga) and the National Library of New Zealand Te Puna Mātauranga o Aotearoa; and
+- (b) includes specialist archival units (for example, an archival unit within a general university library such as the Hocken Collections—Uare Taoka o Hākena); but
+- (c) does not include a library
+
+**cultural heritage body** means a museum/whare taonga, archive, or art gallery that—
+
+- (a) is a permanent non-profit-making body whose primary purpose is to exhibit or conserve cultural heritage items in perpetuity to enable public education, public enjoyment, or the preservation of those cultural heritage items; and
+- (b) exhibits or conserves its collection or collections in or on premises that are not a private residence and that are usually open to the public or a class of the public
+
+**cultural heritage items** means property (tangible or intangible) that is significant from a scientific, historical, artistic, or cultural perspective.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25A: inserted, on 1 July 2019, by [section 8(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116995) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+
+</details>
+
+<a id="LMS216228"></a>
+
+#### 25B New Zealand Defence Force property exempt from levy
+
+Despite [clause 25](#DLM6888530), a levy is not payable for property that is insured—
+
+- (a) against fire under any contract of fire insurance made in New Zealand; and
+- (b) by, and for the purposes of, the New Zealand Defence Force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25B: inserted, on 1 July 2019, by [section 8(2)](../2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md#LMS116995) of the Fire and Emergency New Zealand (Levy) Amendment Act 2019 (2019 No 16).
+
+</details>
 
 <a id="DLM6888531"></a>
 
