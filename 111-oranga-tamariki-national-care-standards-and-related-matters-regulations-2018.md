@@ -10,7 +10,9 @@ gazetted: "2018-07-05"
 
 # Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/111/en/2018-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/111/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 2nd day of July 2018
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by Oranga Tamariki—Ministry for Children.
 
 These regulations are made under [section 447](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155080) of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) on the advice and with the consent of the Executive Council.
 
@@ -34,7 +42,19 @@ These regulations are the Oranga Tamariki (National Care Standards and Related M
 
 #### 2 Commencement
 
-These regulations come into force on 1 July 2019.
+(1) The following regulations come into force on 31 December 2020:
+
+- (a) [regulations 79 to 81](#LMS56182):
+- (b) [regulation 83](#LMS56186):
+- (c) [regulation 84(1)(a)](#LMS56187).
+
+(2) The rest of these regulations come into force on 1 July 2019.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: replaced, on 1 July 2019, by [regulation 4](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200758) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+
+</details>
 
 <a id="LMS56034"></a>
 
@@ -45,7 +65,7 @@ These regulations come into force on 1 July 2019.
 - (a) in the case of a person aged under 18 years to whom [section 386A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483) of the Act applies, [regulations 75](#LMS56175) and [76](#LMS56176) apply:
 - (b) in the case of a child or young person not yet in custody but for whom the chief executive decides to seek a custody order,—
   - (i) [regulations 7](#LMS56071) and [17](#LMS56085) apply; and
-  - (ii) if a prospective caregiver for the child or young person has been identified, regulation 59 applies.
+  - (ii) if a prospective caregiver for the child or young person has been identified, [regulation 59](#LMS56151) applies.
 
 (2) The obligations imposed by [Parts 1 to 5](#LMS56101) (other than in [regulations 44 to 56](#LMS56128)) apply only to the extent that it is reasonably practicable to comply with them.
 
@@ -148,7 +168,7 @@ These regulations come into force on 1 July 2019.
 
 #### 6 Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in Schedule 1 have effect according to their terms.
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS56201) have effect according to their terms.
 
 <a id="LMS56101"></a>
 
@@ -291,7 +311,7 @@ The chief executive—
 The purpose of preparing and implementing a plan for a child or young person who enters custody or care is—
 
 - (a) to ensure that their needs (as described in their needs assessment) are met; and
-- (b) to give effect to the purposes of the Act, in particular those set out in section 4(1)(a), (e), (g), and (h) (as provided in [section 9](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064549) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017).
+- (b) to give effect to the purposes of the Act, in particular those set out in [section 4(1)(a), (e), (g), and (h)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438) (as provided in [section 9](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064549) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017).
 
 <a id="LMS56085"></a>
 
@@ -378,7 +398,7 @@ The person undertaking a review under [regulation 22](#LMS56091) must take accou
 
 - (a) the findings of any reassessment of needs:
 - (b) information obtained from, or provided by, the child or young person:
-- (c) any relevant information provided by persons required to be contacted under regulation 29.
+- (c) any relevant information provided by persons required to be contacted under [regulation 29](#LMS56100).
 
 <a id="LMS56093"></a>
 
@@ -388,7 +408,7 @@ The person undertaking a review under [regulation 22](#LMS56091) must take accou
 
 (2) The information in a plan (including any plan that is updated after a review) that is relevant to the care of the child or young person must be given to the child’s or young person’s caregiver, or the manager of the residence where the child or young person lives (as the case requires).
 
-(3) The information in a plan must be given to those members of the child’s or young person’s family, whānau, hapū, iwi, and family group identified in accordance with regulation 12 as important to or for the child, in a manner and to the extent that the chief executive considers appropriate, taking into account—
+(3) The information in a plan must be given to those members of the child’s or young person’s family, whānau, hapū, iwi, and family group identified in accordance with [regulation 12](#LMS56078) as important to or for the child, in a manner and to the extent that the chief executive considers appropriate, taking into account—
 
 - (a) the principles in [section 5(1)(c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) of the Act (as provided for in [section 11](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287325) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017); and
 - (b) the views of the child or young person; and
@@ -402,10 +422,16 @@ The person undertaking a review under [regulation 22](#LMS56091) must take accou
 (1) A plan for a child or young person must not be inconsistent with—
 
 - (a) any plan agreed to at a family group conference or by a court; or
-- (b) any protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); or
+- (b) any protection order under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300); or
 - (c) any order under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232).
 
 (2) However, a plan may incorporate, in whole or in part, any document referred to in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1)(b): amended, on 1 July 2019, by [regulation 4](../2019/97-oranga-tamariki-national-care-standards-and-related-matters-family-violence.md#LMS193883) of the Oranga Tamariki (National Care Standards and Related Matters) (Family Violence) Amendment Regulations 2019 (LI 2019/97).
+
+</details>
 
 ### Visits
 
@@ -416,7 +442,7 @@ The person undertaking a review under [regulation 22](#LMS56091) must take accou
 The purpose of visits by a visitor to a child or young person in care or custody is to—
 
 - (a) monitor their ongoing safety and well-being; and
-- (b) help ensure compliance with the principles in section 4A of the Act (as provided for in [section 10](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064552) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017); and
+- (b) help ensure compliance with the principles in [section 4A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216298) of the Act (as provided for in [section 10](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064552) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017); and
 - (c) ensure that the needs assessment and plan for the child or young person are up to date and that the plan is being implemented.
 
 <a id="LMS56097"></a>
@@ -1252,7 +1278,7 @@ As soon as practicable after the chief executive decides, or is notified, that a
 
 #### 76 Advice and assistance under section 386B(1)(a) of Act
 
-The chief executive must ensure that the advice and assistance to be provided under section 386B(1)(a) of the Act to a person aged under 18 years for the purposes of [section 386A(2)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483) of the Act includes—
+The chief executive must ensure that the advice and assistance to be provided under [section 386B(1)(a)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Act to a person aged under 18 years for the purposes of [section 386A(2)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483) of the Act includes—
 
 - (a) a copy of the record relating to important events and achievements in their life when they leave care, and information about where they can access that record in the future; and
 - (b) assistance to develop any life skills that the person may need to help them become independent; and
@@ -1273,9 +1299,19 @@ The chief executive must ensure that the advice and assistance to be provided un
 
 <a id="LMS56180"></a>
 
-#### 77 Independent monitor must establish assessment framework
+#### 77 Independent monitor must develop and establish assessment framework
 
-The independent monitor appointed under section 447A of the Act must establish an assessment framework (to use in its monitoring and reporting on compliance by relevant persons or bodies with the regulations).
+(1) The independent monitor appointed under [section 447A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223902) of the Act must develop and establish an assessment framework (to use in its monitoring and reporting on compliance by relevant persons or bodies with the regulations).
+
+(2) The assessment framework must be established no later than 31 December 2020.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77 heading: amended, on 1 July 2019, by [regulation 5(1)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200759) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+- Regulation 77(1): amended, on 1 July 2019, by [regulation 5(2)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200759) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+- Regulation 77(2): inserted, on 1 July 2019, by [regulation 5(3)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200759) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+
+</details>
 
 <a id="LMS56181"></a>
 
@@ -1292,7 +1328,7 @@ The independent monitor appointed under section 447A of the Act must establish a
 - (a) in consultation with the chief executive and any approved organisation with children or young persons in their care or custody; and
 - (b) having regard to the consistency of the framework with—
   - (i) the systems for continuous improvement developed under [regulation 86(1)(a)](#LMS56190); and
-  - (ii) the systems of self-monitoring developed under regulation 86(1)(b).
+  - (ii) the systems of self-monitoring developed under [regulation 86(1)(b)](#LMS56190).
 
 (3) The assessment framework may identify particular priorities based on areas of focus for performance improvement, which may be—
 
@@ -1361,9 +1397,23 @@ An assessment of compliance with these regulations prepared by the independent m
 
 #### 83 Urgent reports of non-compliance where child or young person is at risk
 
-(1) The independent monitor must report to the chief executive or an approved organisation as a matter of urgency on any non-compliance with the regulations that places a child or young person in care or custody at immediate risk.
+(1) If, in the course of performing its functions as an independent monitor, the independent monitor becomes aware of any non-compliance with the regulations that places a child or young person in care or custody at immediate risk of suffering, or being likely to suffer, serious harm, the independent monitor must report the non-compliance to the chief executive or an approved organisation as a matter of urgency.
 
 (2) The chief executive or approved organisation must report promptly to the Minister and the independent monitor on the outcome of actions taken by the chief executive or approved organisation in response to a report under subclause (1).
+
+(3) For the purposes of this regulation,—
+
+- (a) a child or young person suffers, or is likely to suffer, serious harm—
+  - (i) in the circumstances described in [section 14AA(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216359) of the Act; or
+  - (ii) having regard to the circumstances in [section 14AA(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216359) of the Act; and
+- (b) [section 14AA](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216359) of the Act applies with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 83(1): replaced, on 1 July 2019, by [regulation 6(1)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200760) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+- Regulation 83(3): inserted, on 1 July 2019, by [regulation 6(2)](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200760) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019 (LI 2019/118).
+
+</details>
 
 <a id="LMS56187"></a>
 
@@ -1511,7 +1561,7 @@ When we say **family and whānau**, it means all the people in your family. This
 | **Statement of rights** | **Where you can find this** |
 | --- | --- |
 | **When you come into care** |  |
-| If you are in care because you can’t live at home at the moment, your support worker’s job is to do the things that will be best for you.<br>If you are in care because you may have broken the law, your support worker’s job is to think about what is best for you. They also need to think about other people’s safety and about anyone who may have been hurt. If you broke the law, your support worker will work with you to help you put things right. | Section 4A, OTA |
+| If you are in care because you can’t live at home at the moment, your support worker’s job is to do the things that will be best for you.<br>If you are in care because you may have broken the law, your support worker’s job is to think about what is best for you. They also need to think about other people’s safety and about anyone who may have been hurt. If you broke the law, your support worker will work with you to help you put things right. | [Section 4A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216298), OTA |
 | When important decisions are being made about you, your support worker must—<br>- make sure you have a chance to say what you want to say:<br>- listen to what you have to say:<br>- help you if you find it hard to tell people how you feel or what you are thinking:<br>- let you know what decisions have been made about you and why. | [Sections 5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), [11](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149450), OTA |
 | When you come into care, your support worker will talk to you about why you are in care. They will also tell you—<br>- the way things should happen while you are in care:<br>- how you should be treated by your caregiver:<br>- how often your support worker will come and see you:<br>- who you can talk to if you have any questions or are worried about anything.<br>Your support worker will also give you lots of helpful information about other things. This will include things like when you can talk to and see your family and whānau, and when and how important decisions about you will be made.<br>They will give you the information in the best way to help you understand it. | [Regulations 66](#LMS56161), [67,](#LMS56162) and [68](#LMS56163) |
 | To work out what you need, you and your support worker will work together to understand—<br>- what you think and how you feel about things:<br>- how you would like your life to be:<br>- what you are good at and what you need to do better at:<br>- what you need to—<br>- feel happy and do well:<br>- feel good about the things that are going on in your life:<br>- stay close to family (including your siblings) and whānau:<br>- know who you are and feel proud of who you are and where you come from.<br>You and your support worker will also work together to understand—<br>- what will help you—<br>- have fun and get to spend time with people you already know:<br>- feel safe:<br>- be healthy:<br>- learn.<br>Your support worker will make notes, which means they will write down some of the things you talk to them about. They will also share what they write down with you. | [Section 5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), OTA<br>[Regulations 7 to 14](#LMS56071) |
@@ -1528,40 +1578,31 @@ When we say **family and whānau**, it means all the people in your family. This
 | Your support worker will make sure you have a record of important events and achievements in your life that you can keep. This will include things like photos of your birthdays and of people that are important to you, your art work, and your school reports. | [Regulation 70](#LMS56165) |
 | **If you have to move while you are in care or if you are leaving care soon** |  |
 | Your support worker has to take extra care of you if you need to live somewhere else, need to move home, or are leaving care. To do this, they will—<br>- tell you what will happen and why:<br>- make a plan and support you while things are changing:<br>- give you as much information about the move as they can, like what the new place will be like and what the people there are like:<br>- help you meet the people before you move, if that is possible:<br>- make sure the caregiver or person you are leaving gets the information they need to help you feel good about moving:<br>- make sure the caregiver or person you are going to live with gets the information they need to help you settle in and feel good about moving:<br>- make sure you can take your things with you, like your toys and photos:<br>- help you keep in contact with the caregiver you are leaving if that is best for you. | [Regulations 71 to 74](#LMS56167) |
-| If you are leaving care soon because you are almost 18, your support worker will help you. They will work with you to understand how ready you are to leave care and what you need to know or learn before you leave.<br>Your support worker will provide you with advice and assistance before you leave care. To do this, they will—<br>- help you get a copy of your records of important events and achievements:<br>- help you learn things that you need to know how to do for yourself, like how to manage money and get health care when you need it:<br>- help you get official documents you might need, like photo identification and your birth certificate. | [Regulation 75](#LMS56175)<br>[Regulation 76](#LMS56176)<br>[Sections 386A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483), 386B, OTA |
-| If you are leaving care because you are over 18 but you would rather stay with a caregiver after you turn 18, you have the right to live with a caregiver until you turn 21.<br>Whether you stay with a caregiver or not, your support worker will stay in contact with you until you are 21. Your support worker can also provide you with advice and assistance until you turn 25, if you want it. | [Sections 5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), 386A, 386AAC, 386AAD, 386B, 386C, OTA |
+| If you are leaving care soon because you are almost 18, your support worker will help you. They will work with you to understand how ready you are to leave care and what you need to know or learn before you leave.<br>Your support worker will provide you with advice and assistance before you leave care. To do this, they will—<br>- help you get a copy of your records of important events and achievements:<br>- help you learn things that you need to know how to do for yourself, like how to manage money and get health care when you need it:<br>- help you get official documents you might need, like photo identification and your birth certificate. | [Regulation 75](#LMS56175)<br>[Regulation 76](#LMS56176)<br>[Sections 386A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483), [386B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757), OTA |
+| If you are leaving care because you are over 18 but you would rather stay with a caregiver after you turn 18, you have the right to live with a caregiver until you turn 21.<br>Whether you stay with a caregiver or not, your support worker will stay in contact with you until you are 21. Your support worker can also provide you with advice and assistance until you turn 25, if you want it. | [Sections 5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), [386A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892483), [386AAC](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223416), [386AAD](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223417), [386B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757), [386C](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223819), OTA |
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS56212"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations come into force on 1 July 2019. They set out national care standards for children and young persons in the care or custody of the Chief Executive of the Oranga Tamariki—Ministry for Children and other organisations approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Oranga Tamariki Act 1989 with the care or custody of children or young persons.
-
-Some requirements of particular importance to children and young persons and their caregivers include the following:
-
-- a requirement for an immediate and long-term needs assessment when a child or young person enters care or custody (*see [regulations 7 to 15](#LMS56071)*):
-- a requirement to develop, implement, and regularly review a plan for each child or young person who enters care or custody that responds to those needs (*see [regulations 16 to 25](#LMS56084)*):
-- a requirement that a child or young person in care or custody is regularly visited for a number of purposes, including to monitor their safety and well-being (*see [regulations 26 to 28](#LMS56096)*):
-- a requirement for the Chief Executive of the Oranga Tamariki—Ministry for Children or an approved organisation with care or custody of a child or young person is to provide support for the child’s or young person’s assessed needs (*see [regulations 31 to 42](#LMS56106)*), and in particular to meet the following:
-  - the need to establish, maintain, and improve whānau connections:
-  - the cultural and identity needs of the child or young person:
-  - the need of the child or young person to engage in play, recreation, and community activities:
-  - the health needs of the child or young person:
-  - the education needs of the child or young person:
-- a requirement to provide children and young persons with sufficient support to make a complaint, provide feedback, or raise issues of concern (*see [regulation 43](#LMS56125)*):
-- a requirement to assess caregivers (including suitability checking) before placing a child or young person with them and to provide caregivers with support and a support plan (*see [regulations 44 to 65](#LMS56128)*):
-- requirements for children and young persons to be supported to express their views and contribute to their care experience (*see [regulations 66 to 70](#LMS56161)*):
-- requirements relating to the support of children and young persons in care or custody when their placement changes (care transition) (*see [regulations 71 to 74](#LMS56167)*):
-- requirements to support children and young persons moving, or preparing to move, to independence (*see [regulations 75 and 76](#LMS56175)*):
-- requirements for the monitoring of, and reporting to an independent monitor on, compliance with these regulations (*see [regulations 77 to 87](#LMS56180)*):
-- a statement of rights, which must be given to each child or young person in care or custody in the form set out in *[Schedule 2](#LMS56211)* or in a form that is appropriate for that child or young person (*see [regulation 66](#LMS56161)* and *[Schedule 2](#LMS56211)*).
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 July 2018.
 
-These regulations are administered by the Oranga Tamariki—Ministry for Children.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200750) (LI 2019/118)
+
+[Oranga Tamariki (National Care Standards and Related Matters) (Family Violence) Amendment Regulations 2019](../2019/97-oranga-tamariki-national-care-standards-and-related-matters-family-violence.md#LMS193876) (LI 2019/97)
