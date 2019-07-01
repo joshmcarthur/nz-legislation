@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 June 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 11 April 2011
 
@@ -78,7 +78,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 **civil proceedings** includes—
 
-- (a) proceedings under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467), the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), the [Canterbury Earthquakes Insurance Tribunal Act 2019](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35662), or [subparts 5](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403994), [7](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404133), [8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404150), and [9](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404170) of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
+- (a) proceedings under the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027), the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660), the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467), the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300), the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), the [Canterbury Earthquakes Insurance Tribunal Act 2019](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35662), or [subparts 5](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403994), [7](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404133), [8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404150), and [9](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404170) of Part 1 of the Weathertight Homes Resolution Services Act 2006; and
 - (b) proceedings under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), other than proceedings in respect of an offence; and
 - (c) despite paragraph (b), proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989 on the ground specified in [section 14(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of that Act
 
@@ -188,7 +188,7 @@ The purpose of this Act is to promote access to justice by establishing a system
   - (ii) a hearing of the New Zealand Parole Board (other than one in a proceeding specified in [section 6(c)(i)](#DLM3142816)) that concerns an offender and is a hearing at which the victim may appear as of right or with the Board’s leave; or
   - (iii) any victims' claims proceedings; or
 - (f) to enable—
-  - (i) a person to apply for a protection order under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, or an order relating to property under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act; or
+  - (i) a person to apply for a protection order under [Part 4](../2018/46-family-violence-act-2018.md#LMS112848) of the Family Violence Act 2018, or an order relating to property under [Part 5](../2018/46-family-violence-act-2018.md#LMS112849) of that Act; or
   - (ii) a person who has applied for an order described in subparagraph (i) to appeal, or respond to an appeal, against the determination of the person's application; or
 - (g) in respect of a proceeding under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [3A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151673) of the Oranga Tamariki Act 1989; or
 - (h) in respect of a proceeding that is specified in [section 7(1)(j) to (n)](#DLM3142817) and that involves, or is connected with, the recognition of a person as a refugee or protected person
@@ -224,6 +224,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **civil proceedings** paragraph (a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) **civil proceedings** paragraph (a): amended, on 10 June 2019, by [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775) of the Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21).
 - Section 4(1) **civil proceedings** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **civil proceedings** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -232,6 +233,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 - Section 4(1) **prescribed repayment amount**: amended, on 2 September 2013, by [section 4(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application** paragraph (ca): inserted, on 12 December 2014, by [section 142(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 4(1) **specified application** paragraph (f)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(1) **specified application** paragraph (g): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 4(1) **user charge**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 
@@ -468,7 +470,7 @@ Legal aid may be granted in respect of the following criminal matters:
 (6) In determining under subsection (5) whether a grant of legal aid is not justified, the Commissioner must have regard to—
 
 - (a) any previous proceedings in the matter to which the application relates; and
-- (b) any personal protection issues such as (without limitation) any orders relating to domestic violence, protection of personal property rights, compulsory treatment, or compulsory care; and
+- (b) any personal protection issues such as (without limitation) any orders relating to family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018), protection of personal property rights, compulsory treatment, or compulsory care; and
 - (c) *\[Repealed\]*
 - (d) whether there are any complex factual, legal, or evidential matters that require the determination of a court; and
 - (e) whether it is in the public interest that legal aid be granted.
@@ -478,6 +480,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - Section 10(2): replaced, on 2 September 2013, by [section 6(1)](../2013/43-legal-services-amendment-act-2013.md#DLM4841664) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 10(2A): inserted, on 2 September 2013, by [section 6(1)](../2013/43-legal-services-amendment-act-2013.md#DLM4841664) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 10(3A): inserted, on 2 September 2013, by [section 6(2)](../2013/43-legal-services-amendment-act-2013.md#DLM4841664) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 10(6)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 10(6)(c): repealed, on 2 September 2013, by [section 6(3)](../2013/43-legal-services-amendment-act-2013.md#DLM4841664) of the Legal Services Amendment Act 2013 (2013 No 43).
 
 </details>
@@ -741,15 +744,15 @@ If the Commissioner has declined an application for legal aid under this Act, th
 
 <a id="DLM3142833"></a>
 
-#### 19 Special provisions about conditions on grants to persons involved in proceedings under Domestic Violence Act 1995
+#### 19 Special provisions about conditions on grants to persons involved in proceedings under Family Violence Act 2018
 
-(1) In this section, **person A** means a person who is a party to proceedings (which includes appeals) that in any way relate to, or arise out of, an application by or on behalf of, or a grant in favour of, the person for a protection order under [Part 2,](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or an order relating to property under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), of the Domestic Violence Act 1995.
+(1) In this section, **person A** means a person who is a party to proceedings (which includes appeals) that in any way relate to, or arise out of, an application by or on behalf of, or a grant in favour of, the person for a protection order under [Part 4](../2018/46-family-violence-act-2018.md#LMS112848), or an order relating to property under [Part 5](../2018/46-family-violence-act-2018.md#LMS112849), of the Family Violence Act 2018.
 
 (2) A grant of legal aid made to person A is not subject, and may not be made subject, to any of the conditions referred to in subsection (1), (2), or (3) of [section 18](#DLM3142832), unless subsection (3) or (4) of this section applies.
 
 (3) The Commissioner may impose any of the conditions in subsection (1), (2), or (3) of [section 18](#DLM3142832) on a grant of legal aid made to person A if the Commissioner considers there are exceptional circumstances that justify the imposition of 1 or more of those conditions.
 
-(4) If a grant of legal aid to person A is in respect of proceedings that involve matters in addition to proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), then the Commissioner may impose conditions on the part of the grant that relates to those additional matters.
+(4) If a grant of legal aid to person A is in respect of proceedings that involve matters in addition to proceedings under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300), then the Commissioner may impose conditions on the part of the grant that relates to those additional matters.
 
 (5) If the Commissioner proposes to impose conditions under subsection (4), he or she must—
 
@@ -758,6 +761,14 @@ If the Commissioner has declined an application for legal aid under this Act, th
 - (c) advise person A of the Commissioner's decision, and explain how he or she decided what proportion of the grant should be subject to conditions.
 
 2000 No 42 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 19(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 19(4): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM3142835"></a>
 
@@ -3183,7 +3194,7 @@ Despite the repeal of the former Act, a provider or former listed provider may, 
 
 (2) For the purpose of any proceedings that must be determined in accordance with this subsection,—
 
-- (a) the provisions of the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and the [Legal Services Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) continue to apply to the matter that is the subject of the proceeding as if those enactments had not been repealed or revoked:
+- (a) the provisions of the former Act and the [Legal Services Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) continue to apply to the matter that is the subject of the proceeding as if those enactments had not been repealed or revoked:
 - (b) the provisions of this Act and the regulations apply only to the manner in which the proceeding must be conducted or processed (for example, matters relating to procedure).
 
 ### Legal aid granted and repayments made under former Act
@@ -3214,7 +3225,7 @@ Despite the repeal of the former Act, a provider or former listed provider may, 
 - (b) with taking steps preliminary or incidental to any proceeding:
 - (c) in arriving at or giving effect to any out-of-court settlement that avoids or brings to an end any proceedings.
 
-(2) Until the close of the expiry day, every application or grant to which this section applies must be dealt with by the Commissioner as if the applicable provisions of the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) and the [Legal Services Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) had not been repealed or revoked.
+(2) Until the close of the expiry day, every application or grant to which this section applies must be dealt with by the Commissioner as if the applicable provisions of the former Act and the [Legal Services Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) had not been repealed or revoked.
 
 (3) Despite [section 132](#DLM3142994), the Commissioner must on the close of the expiry day cease funding any grant to which this section applies, or any grant arising out of an application to which this section applies.
 
@@ -3493,10 +3504,16 @@ In this schedule, unless the context otherwise requires,—
 
 (6) Without limiting the ways in which persons may have a contrary interest in a matter, person A and person B have a **contrary interest** in a matter if—
 
-- (a) person A applies for or is granted legal aid in connection with proceedings against person B under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and
+- (a) person A applies for or is granted legal aid in connection with proceedings against person B under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300); and
 - (b) either—
   - (i) person A is a minor and person B is person A's parent; or
   - (ii) person A is the spouse or partner of person B.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(6)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM3143032"></a>
 
@@ -3541,9 +3558,9 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
-[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
 [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (other than [Parts 6 to 8](../1980/94-family-proceedings-act-1980.md#DLM40476))
+
+[Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300)
 
 [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
 
@@ -3557,6 +3574,7 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule 2: amended, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
 - Schedule 2: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -4021,6 +4039,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21): [section 69](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35775)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 11](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374377)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
