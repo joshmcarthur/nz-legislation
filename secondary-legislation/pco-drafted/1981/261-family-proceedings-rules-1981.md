@@ -10,9 +10,9 @@ gazetted: "1981-09-22"
 
 # Family Proceedings Rules 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 July 2019
 
 David Beattie, Governor-General
 
@@ -2053,7 +2053,7 @@ In the District Court at \[*place of court*\]
 
 ### FP 7 Information sheet to accompany certain applications (including certain *ex parte* applications)
 
-[rr 14(3)(b)](#DLM76049), [15(1)(b)](#DLM76051), 15(5)(b), [18(1)](#DLM76076), [23(2)(e), (5)(b)](#DLM76090), [24(2)(a)(ii)](#DLM76092)
+[rr 14(3)(b)](#DLM76049), [15(1)(b)](#DLM76051), 15(5)(b), [18(1)](#DLM76076)
 
 FP No:
 
@@ -2085,7 +2085,7 @@ Languages spoken:
 | --- |
 | \*The applicant may delete these items from the copies to be served. |
 
-Full name of other party (*or* other applicant \[*in the case of a joint application*\] and any associated respondent \[*in the case of an application under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)*\]):
+Full name of other party (*or* other applicant \[*in the case of a joint application*\] and any associated respondent \[*in the case of an application under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)*\]):
 
 Relationship, if any, to applicant or other applicant:
 
@@ -2130,6 +2130,8 @@ Date stamp:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form FP 7 heading: amended, on 1 July 2019, by [rule 4(a)](../2019/95-family-proceedings-family-violence-amendment-rules-2019.md#LMS193907) of the Family Proceedings (Family Violence) Amendment Rules 2019 (LI 2019/95).
+- Schedule 1 form FP 7: amended, on 1 July 2019, by [rule 4(b)](../2019/95-family-proceedings-family-violence-amendment-rules-2019.md#LMS193907) of the Family Proceedings (Family Violence) Amendment Rules 2019 (LI 2019/95).
 - Schedule 1 form FP 7: amended, on 1 July 1996, by rule 3(a) of the Family Proceedings Rules 1981, Amendment No 2 (SR 1996/151).
 - Schedule 1 form FP 7: amended, on 1 July 1996, by rule 3(b) of the Family Proceedings Rules 1981, Amendment No 2 (SR 1996/151).
 - Schedule 1 form FP 7: amended, on 1 July 1996, by rule 3(c) of the Family Proceedings Rules 1981, Amendment No 2 (SR 1996/151).
@@ -4310,6 +4312,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Proceedings (Family Violence) Amendment Rules 2019](../2019/95-family-proceedings-family-violence-amendment-rules-2019.md#LMS193900) (LI 2019/95)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
