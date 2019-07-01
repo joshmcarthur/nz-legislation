@@ -10,9 +10,9 @@ gazetted: "2016-06-09"
 
 # Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2016
+**Version as at:** 1 July 2019
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [sections 138A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866584) and [138B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866586) of the Residential Tenancies Act 1986 on the advice and with the consent of the Executive Council.
+These regulations are made under [sections 138A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866584) and [138B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866586) of the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -279,6 +279,51 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 <a id="DLM6856250"></a>
 
 ## Part 2 Insulation
+
+<a id="LMS220733"></a>
+
+### Subpart 1AA Application of Part 2
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1AA: inserted, on 1 July 2019, by [regulation 42](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168843) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
+
+<a id="LMS220732"></a>
+
+#### 10A Part 2 ceases to apply when healthy homes standards apply
+
+(1) Part 2 does not apply in relation to a tenancy of a type listed in the following table on and after the disapplication day specified in the table for that type of tenancy.
+
+| **Type of tenancy** |  |  | **Disapplication day\*** |
+| --- | --- | --- | --- |
+| Boarding house tenancy (but not HNZ housing tenancy or community housing tenancy) |  |  | 1 July 2021 |
+| HNZ housing tenancy |  |  | 1 July 2023 |
+| Community housing tenancy |  |  | 1 July 2023 |
+| General tenancy |  |  |  |
+| (a) | if DCT before 1 July 2021 |  |  |
+|  | (i) | if renewed on or after 1 July 2021 but before 2 April 2024 | 90th day after first renewal date after 1 July 2021 |
+|  | (ii) | otherwise | 1 July 2024 |
+| (b) | if DCT on or after 1 July 2021 but before 2 April 2024 |  | 90th day after DCT |
+| (c) | if DCT on or after 2 April 2024 |  | 1 July 2024 |
+| \*The disapplication day for each type of tenancy is the same as the HH start day for that type of tenancy under [clause 2](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS147100) of Schedule 1 of the Residential Tenancies (Healthy Homes Standards) Regulations 2019. |  |  |  |
+
+(2) In this regulation,—
+
+**community housing tenancy** means a residential tenancy of premises that are community housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992
+
+**DCT** means the date of commencement of the tenancy
+
+**general tenancy** means a residential tenancy that is not a boarding house tenancy, HNZ housing tenancy, or community housing tenancy
+
+**HNZ housing tenancy** means a residential tenancy of premises that are HNZ housing as defined in [section 2(1)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 July 2019, by [regulation 42](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168843) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
 
 <a id="DLM6856251"></a>
 
@@ -558,12 +603,19 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 
 (1) This regulation applies if—
 
-- (a) a person (the **former owner**) disposes of the person’s interest in any premises to another person (the **new owner**) by way of a sale; and
-- (b) the new owner grants the former owner a tenancy in respect of the premises that commences immediately after the disposal.
+- (a) a person (the **new owner**) acquires another person’s (the **former owner**) interest in any premises; and
+- (b) the new owner grants the former owner a tenancy in respect of the premises that commences immediately after the acquisition.
 
 (2) The new owner, as the landlord, is excepted from the requirements set out in [regulations 11(3)](#DLM6856253) and [14(3)](#DLM6856261).
 
 (3) The exception given by subclause (2) expires at the close of the period of 12 months beginning with the date of commencement of the tenancy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1)(a): replaced, on 1 July 2019, by [regulation 43(1)](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS179407) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+- Regulation 21(1)(b): amended, on 1 July 2019, by [regulation 43(2)](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS179407) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
 
 <a id="DLM6856289"></a>
 
@@ -573,13 +625,14 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 
 #### 22 Insulation work during tenancy to be carried out in accordance with NZS 4246:2016
 
-(1) The requirement set out in subclause (2) is imposed on all landlords for the purposes of [sections 45(1)(bb) and (bc)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) and [66I(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM3283910) of the Act.
+(1) The requirement set out in subclause (2) is imposed on all landlords for the purposes of [sections 45(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) and [66I(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM3283910) of the Act.
 
 (2) Any work in respect of insulation that is carried out during the tenancy in connection with any ceilings or suspended floors that are at the premises must be carried out in accordance with NZS 4246:2016 (so far as that standard is relevant to the work).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22 heading: amended, on 1 October 2016, by [regulation 7(1)](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965813) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+- Regulation 22(1): amended, on 1 July 2019, by [regulation 25](#DLM6856295).
 - Regulation 22(2): amended, on 1 October 2016, by [regulation 7(2)](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965813) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
 
 </details>
@@ -591,7 +644,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 (1) The requirements set out in subclauses (3) and (6) are imposed on landlords as follows:
 
 - (a) for the purposes of [section 45(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) of the Act, on the landlord in relation to an income-related rent tenancy that commences on or after 1 July 2016 but before 1 July 2019, until the 90th day after the date of commencement of the tenancy:
-- (b) for the purposes of [sections 45(1)(bc)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) and [66I(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM3283910) of the Act, on all landlords.
+- (b) *\[Revoked\]*
 
 (2) Subclause (3) applies where, during the tenancy, any ceiling insulation is originally installed in connection with any ceiling that is at the premises.
 
@@ -625,17 +678,29 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 
 (11) In subclause (10), **premises** includes a building in which the premises are located, if the premises do not include the whole building.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1)(b): revoked, on 1 July 2019, by [regulation 26](#DLM6856296).
+
+</details>
+
 <a id="DLM6856293"></a>
 
 #### 24 Prohibition of electrically conductive insulation
 
-(1) The requirement set out in subclause (2) is imposed on all landlords for the purposes of [sections 45(1)(bb) and (bc)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) and [66I(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM3283910) of the Act.
+(1) The requirement set out in subclause (2) is imposed on all landlords for the purposes of [sections 45(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) and [66I(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM3283910) of the Act.
 
 (2) Electrically conductive insulation is prohibited as follows.
 
 (3) Electrically conductive insulation must not be installed in connection with any ceiling or suspended floor that is at the premises.
 
 (4) The prohibition does not apply to electrically conductive insulation that is originally installed before the commencement of the tenancy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1): amended, on 1 July 2019, by [regulation 28](#DLM6856298).
+
+</details>
 
 <a id="DLM6856294"></a>
 
@@ -686,6 +751,92 @@ This subpart is revoked at the beginning of 2 October 2019.
 2019-10-02
 
 [Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](#DLM6856200)
+
+<a id="LMS220759"></a>
+
+### Subpart 4 Amendments relating to Residential Tenancies (Healthy Homes Standards) Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
+
+<a id="LMS220745"></a>
+
+#### 30 Effective date
+
+(1) [Regulations 31](#LMS220746), [32](#LMS220754), and [34](#LMS220758) take effect on 2 July 2024.
+
+(2) [Regulation 33](#LMS220755) takes effect immediately after [regulation 32](#LMS220754).
+
+2024-07-02
+
+[Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016](#DLM6856200)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
+
+<a id="LMS220746"></a>
+
+#### 31 Regulation 1 amended (Title)
+
+In [regulation 1](#DLM6856204), delete “and Insulation”.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
+
+<a id="LMS220754"></a>
+
+#### 32 Regulation 3 amended (Interpretation)
+
+(1) In [regulation 3(1)](#DLM6856206), revoke the definitions of **income-related rent tenancy**, **NZS 4246:2016**, **R-value**, **reasonable condition**, and **zone 1**, **zone 2**, and **zone 3**.
+
+(2) Revoke [regulation 3(2)](#DLM6856206).
+
+(3) In [regulation 3(3)](#DLM6856206), delete “or insulation” in each place.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
+
+<a id="LMS220755"></a>
+
+#### 33 Part 2 revoked
+
+Revoke [Part 2](#DLM6856250).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
+
+<a id="LMS220758"></a>
+
+#### 34 Schedule 1 amended
+
+In Schedule 1, after [clause 10](#DLM6976916), insert:
+
+> ## Part 3 Provision relating to Residential Tenancies (Healthy Homes Standards) Regulations 2019
+>
+> #### 11 References to previous Title
+>
+> On and after 2 July 2024, every reference in any enactment and in any other document to the Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016 must, unless the context otherwise provides, be read as a reference to the Residential Tenancies (Smoke Alarms) Regulations 2016.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34: inserted, on 1 July 2019, by [regulation 44](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168986) of the Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88).
+
+</details>
 
 <a id="DLM6856300"></a>
 
@@ -818,4 +969,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Residential Tenancies (Healthy Homes Standards) Regulations 2019 (LI 2019/88): [Part 4](../2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md#LMS168787)
+
 [Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965799) (LI 2016/219)
+
+Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016 (LI 2016/128): Part 2 [subpart 3](#DLM6856294)
