@@ -9,9 +9,9 @@ assent: "1971-10-28"
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 June 2016
+**Version as at:** 1 July 2019
 
 **Assent:** 29 October 1971
 
@@ -63,7 +63,7 @@ An Act to consolidate and amend the law relating to totalisator duty and lottery
 
 In this Act, unless the context otherwise requires,—
 
-**Board** means the New Zealand Racing Board established by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003
+**Agency** has the same meaning as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
@@ -95,8 +95,9 @@ Terms defined in [sections 12B](#DLM399031) and [12M](#DLM399201) have the meani
 <details><summary>Amendment history</summary>
 
 - Section 3: amended, on 20 December 1991, by section 2 of the Gaming Duties Amendment Act 1991 (1991 No 148).
+- Section 3 **Agency**: inserted, on 1 July 2019, by [section 27(1)](../2019/32-racing-reform-act-2019.md#LMS201286) of the Racing Reform Act 2019 (2019 No 32).
 - Section 3 **betting profits**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
-- Section 3 **Board**: inserted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
+- Section 3 **Board**: repealed, on 1 July 2019, by [section 27(1)](../2019/32-racing-reform-act-2019.md#LMS201286) of the Racing Reform Act 2019 (2019 No 32).
 - Section 3 **Commissioner**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 3 **fixed-odds race betting losses**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3 **fixed-odds race betting profits**: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
@@ -130,7 +131,7 @@ Terms defined in [sections 12B](#DLM399031) and [12M](#DLM399201) have the meani
 
 #### 4 Totalisator duty
 
-(1) A totalisator duty is payable to the Crown at the rate of 4% of betting profits.
+(1) A totalisator duty is payable to the Crown at the rate of 2.67% of betting profits.
 
 (2) Betting profits for totalisator racing betting, sports betting, and fixed-odds racing betting is calculated in accordance with the formula:
 
@@ -138,7 +139,7 @@ amounts − refunds − winning dividends
 
 where—
 
-*amounts* is the total of all amounts received by the Board or its agents (including the net return from bets laid off) for— - (a) totalisator racing betting:<br>- (b) sports betting:<br>- (c) fixed-odds racing betting
+*amounts* is the total of all amounts received by the Agency or its agents (including the net return from bets laid off) for— - (a) totalisator racing betting:<br>- (b) sports betting:<br>- (c) fixed-odds racing betting
 
 *refunds* is the amount of refunds paid
 
@@ -147,6 +148,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 4: replaced, on 1 August 2006 (applying for all racing betting and sports betting on events for which results have been declared on and after 1 August 2006, treating an event held over 2 or more days as having been held in the month in which the last day occurs), by [section 302(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370753) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 4(1): amended, on 1 July 2019, by [section 28(1)](../2019/32-racing-reform-act-2019.md#LMS201288) of the Racing Reform Act 2019 (2019 No 32).
+- Section 4(2) formula item: amended, on 1 July 2019, by [section 28(4)](../2019/32-racing-reform-act-2019.md#LMS201288) of the Racing Reform Act 2019 (2019 No 32).
 
 </details>
 
@@ -739,7 +742,7 @@ Every casino operator shall, not later than the last day allowed under [section 
 
 #### 13 Refund of duty or interest paid in error or in excess
 
-(1) Where, at any time within 8 years after the date of payment, or if application for the refund is made in writing within that period, the Commissioner is satisfied that any duty or interest payable under this Act or any previous Act imposing totalisator duty or lottery duty has been paid in error or excess, he may refund the amount paid in error or the excess to the person entitled.
+(1) Where, at any time within 8 years after the date of payment, or if application for the refund is made in writing within that period, the Commissioner is satisfied that any duty or interest payable under this Act or any previous Act imposing totalisator duty or lottery duty has been paid in error or excess, the Commissioner may refund the amount paid in error or the excess to the person entitled.
 
 (2) All money payable under this section by way of refund of duty or interest shall be paid out of a Crown Bank Account without further appropriation than this Act.
 
@@ -749,6 +752,7 @@ Every casino operator shall, not later than the last day allowed under [section 
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 1 July 2019, by [section 29](../2019/32-racing-reform-act-2019.md#LMS201289) of the Racing Reform Act 2019 (2019 No 32).
 - Section 13(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 13(3): inserted, on 7 October 1998 (applying to duty or interest paid in excess on and after 1 April 2000), by [section 79(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM433073) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
@@ -871,7 +875,7 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 
 ## Schedule 2 Enactments relating to lottery duty repealed (from 1 April 1971)
 
-[s17(1)](#DLM399276)
+[s 17(1)](#DLM399276)
 
 <a id="DLM3122405"></a>
 
@@ -909,11 +913,15 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 
 see section 1(2)
 
+<a id="LMS79451"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Gaming Duties Amendment Act 1976, and shall be read together with and deemed part of the Gaming Duties Act 1971 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 September 1976.
+
+<a id="LMS79452"></a>
 
 #### 2 Application
 
@@ -935,6 +943,8 @@ see section 1(2)
 
 see section 1(3)
 
+<a id="LMS79455"></a>
+
 #### 1 Short Title, application, and commencement
 
 (1) This Act may be cited as the Gaming Duties Amendment Act 1996, and shall be read together with and deemed part of the Gaming Duties Act 1971 (in this Act referred to as “the principal Act”).
@@ -953,6 +963,8 @@ see section 1(3)
 
 the relevant provision shall, for all purposes in regard to the other provision, have the same application date as the other provision.
 
+<a id="LMS79456"></a>
+
 #### 9 Objections to assessments
 
 (1) Section 12I of the principal Act (as inserted by section 3 of the Gaming Duties Amendment Act 1991) is repealed.
@@ -966,6 +978,8 @@ the relevant provision shall, for all purposes in regard to the other provision,
 
 - (a) issued before 1 October 1996, is to be treated as if it had been issued after that date (in which case the provisions of Parts 4A and 8A of the Tax Administration Act 1994 are to apply to the notice):
 - (b) issued on or after 1 October 1996, is to be treated as if it had been issued before that date (in which case the provisions of sections 12I and 12J of the principal Act continue to apply to the notice).
+
+<a id="LMS79457"></a>
 
 #### 10 Commissioner may amend assessment, or objection may be submitted to Taxation Review Authority
 
@@ -992,6 +1006,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Racing Reform Act 2019 (2019 No 32): Part 2 [subpart 1](../2019/32-racing-reform-act-2019.md#LMS201291)
+
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [section 226](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516293)
 
 Gambling Amendment Act 2015 (2015 No 3): [section 129](../2015/3-gambling-amendment-act-2015.md#DLM1170772)
@@ -1010,7 +1026,7 @@ Taxation (Simplification and Other Remedial Matters Act 1998 (1998 No 101): [sec
 
 Taxation (Remedial Provisions) Act 1997 (1997 No 74): [section 120](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412967)
 
-Gaming Duties Amendment Act 1996 (1996 No 61)
+[Gaming Duties Amendment Act 1996](../1996/61-gaming-duties-amendment-act-1996.md#DLM393282) (1996 No 61)
 
 Income Tax Act 1994 (1994 No 164): section YB 1
 
@@ -1024,4 +1040,4 @@ Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-
 
 Gaming Duties Amendment Act 1986 (1986 No 47)
 
-Gaming Duties Amendment Act 1976 (1976 No 16)
+[Gaming Duties Amendment Act 1976](../1976/16-gaming-duties-amendment-act-1976.md#DLM438741) (1976 No 16)
