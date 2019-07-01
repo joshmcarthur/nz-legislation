@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 1 July 2019
 
 **Assent:** 17 October 2002
 
@@ -55,11 +55,11 @@ In this Act, unless the context otherwise requires,—
 
 **address**, in relation to a victim or representative, means the address to which notices may be sent by post or electronic means (including by fax or email) and received by the victim or representative
 
-**child** means a boy or girl under the age of 14 years
-
-**domestic violence** has the meaning given in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**child** means a person under the age of 14 years
 
 **facility** has the same meaning as in [section 9](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225181) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and includes a secure facility within the meaning of that section
+
+**family violence** has the meaning given in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **hospital** has the same meaning as in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
@@ -126,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 - (b) for the purposes only of [sections 7](#DLM157859) and [8](#DLM157860), includes—
   - (i) a person who, through, or by means of, an offence committed by another person, suffers any form of emotional harm; and
   - (ii) a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
-  - (iii) a person who has experienced domestic violence; and
+  - (iii) a person who has experienced family violence; and
   - (iv) a child or young person residing with a person who falls within subparagraph (iii); and
 - (c) despite paragraphs (a) and (b), if an offence is committed by a person, does not include another person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of, or convicted or found guilty of, or who pleads guilty to,—
   - (i) that offence; or
@@ -134,15 +134,17 @@ In this Act, unless the context otherwise requires,—
 
 **victim of a specified offence** means a victim of an offence that the Commissioner of Police determines, under [section 29A](#DLM6361327), is a specified offence
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
+**young person** means a person of or over the age of 14 years but under 18 years.
 
 1987 No 173 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 4 **address**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 4 **domestic violence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **child**: amended, on 1 July 2019, by [section 60(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158760) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 4 **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the  Family Violence Act 2018 (2018 No 46).
 - Section 4 **facility**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 4 **family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 **immediate family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 4 **offender** paragraph (b): replaced, on 6 December 2014, by [section 4(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
@@ -155,9 +157,10 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **support person** paragraph (c)(ii): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 4 **support person** paragraph (c)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **victim** paragraph (b)(iii): inserted, on 6 December 2014, by [section 4(4)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 **victim** paragraph (b)(iii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 **victim** paragraph (b)(iv): inserted, on 6 December 2014, by [section 4(4)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **victim of a specified offence**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
-- Section 4 **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 **young person**: replaced, on 1 July 2019, by [section 60(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158760) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -1723,6 +1726,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 10](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158761)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 11](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7151414)
 
