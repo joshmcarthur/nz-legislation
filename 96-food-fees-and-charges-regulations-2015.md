@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Food (Fees and Charges) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2019-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2019
+**Version as at:** 1 July 2019
 
 Jerry Mateparae, Governor-General
 
@@ -61,6 +61,31 @@ These regulations come into force on 1 March 2016.
 
 </details>
 
+<a id="LMS229229"></a>
+
+#### 4 Chief executive may exempt, waive, or refund fees and charges
+
+(1) The chief executive may grant an exemption from, or a waiver or refund of, any fee or charge for services (provided by the Ministry) specified in the Schedule, in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
+
+- (a) the amount of the fee or charge is less than the reasonable cost of recovering the fee or charge:
+- (b) the Ministry has made an administrative error:
+- (c) the chief executive is satisfied that it would be unreasonable or unfair to require payment of the fee or charge:
+- (d) the chief executive considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
+
+(2) This regulation is revoked on 30 June 2024.
+
+2024-06-30
+
+[Food (Fees and Charges) Regulations 2015](#DLM6464400)
+
+this regulation 4 self revocation
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: inserted, on 1 July 2019, by [regulation 4](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203299) of the Food (Fees and Charges) Amendment Regulations 2019 (LI 2019/126).
+
+</details>
+
 <a id="DLM6464407"></a>
 
 #### 4 Chief executive may exempt, waive, or refund fees and charges
@@ -72,6 +97,31 @@ These regulations come into force on 1 March 2016.
 </details>
 
 *\[Revoked\]*
+
+<a id="LMS229231"></a>
+
+#### 5 Territorial authorities may exempt, waive, or refund fees
+
+(1) A territorial authority may grant an exemption from, or a waiver or refund of, any fee fixed by the territorial authority under [section 205](../../../act/public/2014/32-food-act-2014.md#DLM6087077) of the Food Act 2014, in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
+
+- (a) the amount of the fee is less than the reasonable cost of recovering the fee:
+- (b) the territorial authority has made an administrative error:
+- (c) the territorial authority is satisfied that it would be unreasonable or unfair to require payment of the fee:
+- (d) the territorial authority considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
+
+(2) This regulation is revoked on 30 June 2024.
+
+2024-06-30
+
+[Food (Fees and Charges) Regulations 2015](#DLM6464400)
+
+this regulation 5 self revocation
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: inserted, on 1 July 2019, by [regulation 4](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203299) of the Food (Fees and Charges) Amendment Regulations 2019 (LI 2019/126).
+
+</details>
 
 <a id="DLM6763205"></a>
 
@@ -89,24 +139,13 @@ These regulations come into force on 1 March 2016.
 
 #### 6 Revocation of regulations 4 and 5
 
-[Regulations 4](#DLM6464407) and [5](#DLM6763205) are revoked—
-
-- (a) on 30 June 2019, if regulations are not made under [section 417](../../../act/public/2014/32-food-act-2014.md#DLM2996580) of the Food Act 2014 on or before that date; or
-- (b) on the earlier of the following dates, if regulations are made under [section 417](../../../act/public/2014/32-food-act-2014.md#DLM2996580) of the Food Act 2014 on or before 30 June 2019:
-  - (i) the date specified as the end date of that Act’s introductory period in those regulations:
-  - (ii) 28 February 2021.
-
-2019-06-30
-
-[Food (Fees and Charges) Regulations 2015](#DLM6464400)
-
-Regulations 4 and 5 are revoked on 30 June 2019, if regulations are not made under section 417 of the Food Act 2014 on or before that date see Reg 6(a)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6: inserted, on 1 March 2016, by [regulation 5](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646856) of the Food (Fees and Charges) Amendment Regulations 2015 (LI 2015/311).
+- Regulation 6: revoked, on 1 July 2019, by [regulation 5](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203300) of the Food (Fees and Charges) Amendment Regulations 2019 (LI 2019/126).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6464408"></a>
 
@@ -130,62 +169,68 @@ In this schedule, **custom food control plan** means a food control plan that is
 
 ### Part 2 Fixed and hourly fees and charges
 
-| **Service area** | **Fee or charge** | **When fee or charge payable and by whom** |
-| --- | --- | --- |
-| *Registration* |  |  |
-| Application for, assessment of, and registration of custom food control plans | $348.50 per application plus $155.00 per hour spent processing the application after the first 2 hours and 15 minutes | $348.50 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for renewal of registration of custom food control plans | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for registration of an amended custom food control plan due to a significant amendment | $310.00 per application plus $155.00 per hour spent processing the application after the first 2 hours | $310.00 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
-| Not-significant amendment of custom food control plans | $77.50 per notification of amendment plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Amendment to custom food control plans for a significant change in circumstances | $155.00 per notification of amendment plus $155.00 per hour spent processing the notification after the first hour | $155.00 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Voluntary suspension of registered custom food control plans | $77.50 per notification of suspension plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for registration of food control plans based on an approved template or model | $193.75 per application plus $155.00 per hour spent processing the application after the first 1 hour and 15 minutes | $193.75 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
-| Application for registration of food control plans based on a template or model issued by the chief executive | $193.75 per application plus $155.00 per hour spent processing the application after the first 1 hour and 15 minutes | $193.75 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
-| Application for renewal of registration of food control plans based on an approved template or model | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for renewal of registration of food control plans based on a template or model issued by the chief executive | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for registration of an amended food control plan based on an approved template or model due to a significant amendment | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for registration of an amended food control plan based on a template or model issued by the chief executive due to a significant amendment | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
-| Not-significant amendment of food control plans based on an approved template or model | $77.50 per notification of amendment plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Not-significant amendment of food control plans based on a template or model issued by the chief executive | $77.50 per notification of amendment plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Amendment to food control plans based on an approved template for a significant change in circumstances | $77.50 per notification of amendment plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Amendment to food control plans based on a template or model issued by the chief executive for a significant change in circumstances | $77.50 per notification of amendment plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Voluntary suspension of a registered food control plan based on an approved template or model | $77.50 per notification of suspension plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
-| Voluntary suspension of a registered food control plan based on a template or model issued by the chief executive | $77.50 per notification of suspension plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for, assessment of, and registration of a business subject to a national programme | $116.25 per application plus $155.00 per hour spent processing the application after the first 45 minutes | $116.25 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
-| Application for renewal of registration of a business subject to a national programme | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Amendment to registration of a business subject to a national programme because of a significant change in circumstances | $77.50 per notification of amendment plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Voluntary suspension of registration of a business subject to a national programme | $77.50 per notification of suspension plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for, evaluation of, and registration as an importer of food | $116.25 per application plus $155.00 per hour spent processing the application after the first 45 minutes | $116.25 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
-| Application for renewal of registration as an importer of food | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Amendment to registration of an importer of food because of a significant change in circumstances | $77.50 per notification of amendment plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
-| Voluntary suspension of registration as an importer of food | $77.50 per notification of suspension plus $155.00 per hour spent processing the notification after the first 30 minutes | $77.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for, assessment of, and granting of an exemption | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for exemption and any remainder payable within 20 working days of the granting of or refusal to grant exemption |
-| *Approvals* |  |  |
-| Application for approval of laboratories | $193.75 per application plus $155.00 per hour spent processing the application after the first 1 hour and 15 minutes | $193.75 payable by the applicant on application for approval and any remainder payable within 20 working days of the granting of or refusal to grant approval |
-| Application for renewal of a laboratory approval | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application to amend the details of a laboratory approval (between renewals) | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for approval and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for, assessment of, and approval of a template or model under [section 40](../../../act/public/2014/32-food-act-2014.md#DLM2996128) of the Act | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for approval and any further amounts payable within 20 working days of receipt of written demand for payment |
-| Application for renewal of approval of a template or model under [section 40](../../../act/public/2014/32-food-act-2014.md#DLM2996128) of the Act | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for renewal and any further amounts payable within 20 working days of receipt of written demand for payment |
-| Application for approval of an amended template or model under [section 40](../../../act/public/2014/32-food-act-2014.md#DLM2996128) of the Act | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for approval and any further amounts payable within 20 working days of receipt of written demand for payment |
-| Application for approval under [section 291](../../../act/public/2014/32-food-act-2014.md#DLM2996422) of the Act to meet a requirement of the Act (except a requirement for a laboratory approval) | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for approval and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for renewal of an approval under [section 291](../../../act/public/2014/32-food-act-2014.md#DLM2996422) of the Act | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application to amend the details of an approval under [section 291](../../../act/public/2014/32-food-act-2014.md#DLM2996422) of the Act (between renewals) | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for approval and any remainder payable within 20 working days of receipt of written demand for payment |
-| *Recognition* |  |  |
-| Application for, assessment of, and recognition of an agency, a person, or a class of persons as a recognised agency, recognised person, or recognised class of persons | $193.75 per application plus $155.00 per hour spent processing the application after the first 1 hour and 15 minutes | $193.75 payable by the applicant on application for recognition and any remainder payable within 20 working days of the granting of or refusal to grant recognition |
-| Application for renewal of recognition of an agency, a person, or a class of persons | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application to amend the details of recognition of an agency, a person, or a class of persons (between renewals) | $77.50 per application plus $155.00 per hour spent processing the application after the first 30 minutes | $77.50 payable by the applicant on application to amend and any remainder payable within 20 working days of receipt of written demand for payment |
-| *Verification* |  |  |
-| Verification, inspection, and audit | $155.00 per hour | Payable by the operator of the business subject to verification, inspection, or audit within 20 working days of receipt of written demand for payment |
-| *Compliance* |  |  |
-| Issue of improvement notice, including development of the notice, by a food safety officer | $155.00 per notice plus $155.00 per hour spent developing and issuing the notice after the first hour | Payable by the operator of the business subject to improvement notice within 20 working days of receipt of written demand for payment |
-| Application for review of issue of improvement notice | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for review and any remainder payable within 20 working days of receipt of written demand for payment |
-| Application for, compilation of, and issue of statement of compliance | $155.00 per application plus $155.00 per hour spent processing the application after the first hour | $155.00 payable by the applicant on application for statement of compliance and any remainder payable within 20 working days of receipt of written demand for payment |
-| Issue of food recall direction by chief executive | $155.00 per direction plus $155.00 per hour spent developing and issuing the direction after the first hour | Payable by the operator of the business subject to food recall direction within 20 working days of receipt of written demand for payment |
-| *Imported food* |  |  |
-| Clearance of imported food | $60.00 per clearance plus $120.00 per hour spent processing the clearance after the first 30 minutes | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
-| Administration of imported food categorised in regulations made under the Act as being of increased regulatory interest | $120.00 per hour spent on administration activity for each consignment of imported food | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
-| *Waivers* |  |  |
-| Application under [section 53(3)(b)](../../../act/public/2014/32-food-act-2014.md#DLM2996150) of the Act for a waiver of the requirement for a custom food control plan to be evaluated | $348.75 per application plus $155.00 per hour spent processing the application after the first 2 hours and 15 minutes | $348.75 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: replaced, on 1 July 2019, by [regulation 6](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203301) of the Food (Fees and Charges) Amendment Regulations 2019 (LI 2019/126).
+
+</details>
+
+|  | **Service area** | **Fee or charge** | **When fee or charge payable and by whom** |
+| --- | --- | --- | --- |
+|  | *Registration* |  |  |
+| 1 | Application for, assessment of, and registration of custom food control plans | $303.75 per application <br>plus $135.00 per hour spent processing the application after the first 2 hours and 15 minutes | $303.75 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
+| 2 | Application for renewal of registration of custom food control plans | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 3 | Application for registration of an amended custom food control plan due to a significant amendment | $270.00 per application <br>plus $135.00 per hour spent processing the application after the first 2 hours | $270.00 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
+| 4 | Not-significant amendment of custom food control plans | $67.50 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 5 | Amendment to custom food control plans for a significant change in circumstances | $135.00 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first hour | $135.00 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 6 | Voluntary suspension of registered custom food control plans | $67.50 per notification of suspension <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
+| 7 | Application for registration of food control plans based on an approved template or model | $168.75 per application <br>plus $135.00 per hour spent processing the application after the first 1 hour and 15 minutes | $168.75 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
+| 8 | Application for registration of food control plans based on a template or model issued by the chief executive | $168.75 per application <br>plus $135.00 per hour spent processing the application after the first 1 hour and 15 minutes | $168.75 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
+| 9 | Application for renewal of registration of food control plans based on an approved template or model | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 10 | Application for renewal of registration of food control plans based on a template or model issued by the chief executive | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 11 | Application for registration of an amended food control plan based on an approved template or model due to a significant amendment | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
+| 12 | Application for registration of an amended food control plan based on a template or model issued by the chief executive due to a significant amendment | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
+| 13 | Not-significant amendment of food control plans based on an approved template or model | $67.50 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 14 | Not-significant amendment of food control plans based on a template or model issued by the chief executive | $67.50 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 15 | Amendment to food control plans based on an approved template for a significant change in circumstances | $67.50 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 16 | Amendment to food control plans based on a template or model issued by the chief executive for a significant change in circumstances | $67.50 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 17 | Voluntary suspension of a registered food control plan based on an approved template or model | $67.50 per notification of suspension <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
+| 18 | Voluntary suspension of a registered food control plan based on a template or model issued by the chief executive | $67.50 per notification of suspension <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
+| 19 | Application for, assessment of, and registration of a business subject to a national programme | $101.25 per application <br>plus $135.00 per hour spent processing the application after the first 45 minutes | $101.25 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
+| 20 | Application for renewal of registration of a business subject to a national programme | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 21 | Amendment to registration of a business subject to a national programme because of a significant change in circumstances | $67.50 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 22 | Voluntary suspension of registration of a business subject to a national programme | $67.50 per notification of suspension <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
+| 23 | Application for, evaluation of, and registration as an importer of food | $101.25 per application <br>plus $135.00 per hour spent processing the application after the first 45 minutes | $101.25 payable by the applicant on application for registration and any remainder payable within 20 working days of the granting of or refusal to grant registration |
+| 24 | Application for renewal of registration as an importer of food | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 25 | Amendment to registration of an importer of food because of a significant change in circumstances | $67.50 per notification of amendment <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of amendment and any remainder payable within 20 working days of receipt of written demand for payment |
+| 26 | Voluntary suspension of registration as an importer of food | $67.50 per notification of suspension <br>plus $135.00 per hour spent processing the notification after the first 30 minutes | $67.50 payable by the applicant on notification of suspension and any remainder payable within 20 working days of receipt of written demand for payment |
+| 27 | Application for, assessment of, and granting of an exemption | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for exemption and any remainder payable within 20 working days of the granting of or refusal to grant exemption |
+|  | *Approvals* |  |  |
+| 28 | Application for approval of laboratories | $168.75 per application <br>plus $135.00 per hour spent processing the application after the first 1 hour and 15 minutes | $168.75 payable by the applicant on application for approval and any remainder payable within 20 working days of the granting of or refusal to grant approval |
+| 29 | Application for renewal of a laboratory approval | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 30 | Application to amend the details of a laboratory approval (between renewals) | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for approval and any remainder payable within 20 working days of receipt of written demand for payment |
+| 31 | Application for, assessment of, and approval of a template or model under [section 40](../../../act/public/2014/32-food-act-2014.md#DLM2996128) of the Act | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for approval and any further amounts payable within 20 working days of receipt of written demand for payment |
+| 32 | Application for renewal of approval of a template or model under [section 40](../../../act/public/2014/32-food-act-2014.md#DLM2996128) of the Act | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for renewal and any further amounts payable within 20 working days of receipt of written demand for payment |
+| 33 | Application for approval of an amended template or model under [section 40](../../../act/public/2014/32-food-act-2014.md#DLM2996128) of the Act | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for approval and any further amounts payable within 20 working days of receipt of written demand for payment |
+| 34 | Application for approval under [section 291](../../../act/public/2014/32-food-act-2014.md#DLM2996422) of the Act to meet a requirement of the Act (except a requirement for a laboratory approval) | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for approval and any remainder payable within 20 working days of receipt of written demand for payment |
+| 35 | Application for renewal of an approval under [section 291](../../../act/public/2014/32-food-act-2014.md#DLM2996422) of the Act | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 36 | Application to amend the details of an approval under [section 291](../../../act/public/2014/32-food-act-2014.md#DLM2996422) of the Act (between renewals) | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for approval and any remainder payable within 20 working days of receipt of written demand for payment |
+|  | *Recognition* |  |  |
+| 37 | Application for, assessment of, and recognition of an agency, a person, or a class of persons as a recognised agency, recognised person, or recognised class of persons | $168.75 per application <br>plus $135.00 per hour spent processing the application after the first 1 hour and 15 minutes | $168.75 payable by the applicant on application for recognition and any remainder payable within 20 working days of the granting of or refusal to grant recognition |
+| 38 | Application for renewal of recognition of an agency, a person, or a class of persons | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application for renewal and any remainder payable within 20 working days of receipt of written demand for payment |
+| 39 | Application to amend the details of recognition of an agency, a person, or a class of persons (between renewals) | $67.50 per application <br>plus $135.00 per hour spent processing the application after the first 30 minutes | $67.50 payable by the applicant on application to amend and any remainder payable within 20 working days of receipt of written demand for payment |
+|  | *Verification* |  |  |
+| 40 | Verification, inspection, and audit | $135.00 per hour | Payable by the operator of the business subject to verification, inspection, or audit within 20 working days of receipt of written demand for payment |
+|  | *Compliance* |  |  |
+| 41 | Issue of improvement notice, including development of the notice, by a food safety officer | $135.00 per notice <br>plus $135.00 per hour spent developing and issuing the notice after the first hour | Payable by the operator of the business subject to improvement notice within 20 working days of receipt of written demand for payment |
+| 42 | Application for review of issue of improvement notice | $135.00 per application plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for review and any remainder payable within 20 working days of receipt of written demand for payment |
+| 43 | Application for, compilation of, and issue of statement of compliance | $135.00 per application <br>plus $135.00 per hour spent processing the application after the first hour | $135.00 payable by the applicant on application for statement of compliance and any remainder payable within 20 working days of receipt of written demand for payment |
+| 44 | Issue of food recall direction by chief executive | $135.00 per direction <br>plus $135.00 per hour spent developing and issuing the direction after the first hour | Payable by the operator of the business subject to food recall direction within 20 working days of receipt of written demand for payment |
+|  | *Imported food* |  |  |
+| 45 | Clearance of imported food | $60.00 per clearance <br>plus $120.00 per hour spent processing the clearance after the first 30 minutes | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
+| 46 | Administration of imported food categorised in regulations made under the Act as being of increased regulatory interest | $120.00 per hour spent on administration activity for each consignment of imported food | Payable by the operator of the business responsible for the imported food within 20 working days of receipt of written demand for payment |
+|  | *Waivers* |  |  |
+| 47 | Application under [section 53(3)(b)](../../../act/public/2014/32-food-act-2014.md#DLM2996150) of the Act for a waiver of the requirement for a custom food control plan to be evaluated | $303.75 per application <br>plus $135.00 per hour spent processing the application after the first 2 hours and 15 minutes | $303.75 payable by the applicant on application for registration and any remainder payable within 20 working days of receipt of written demand for payment |
 
 <a id="LMS61563"></a>
 
@@ -214,6 +259,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Food (Fees and Charges) Amendment Regulations 2019](../2019/126-food-fees-and-charges-amendment-regulations-2019.md#LMS203290) (LI 2019/126)
 
 [Food (Fees and Charges) Amendment Regulations 2018](../2018/94-food-fees-and-charges-amendment-regulations-2018.md#LMS45271) (LI 2018/94)
 
