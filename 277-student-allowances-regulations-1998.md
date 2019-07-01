@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 1 July 2019
 
 Michael Hardie Boys, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 21st day of September 1998
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) have been made in this official reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -491,7 +491,7 @@ SR 1991/295 r 15
 
 #### 5 Reassessment of parental income
 
-(1) The chief executive may reassess the annual parental income of any student exceeding $55,027.96 if, in any year during that student's course of study, that income decreases by not less than 25%.
+(1) The chief executive may reassess the annual parental income of any student exceeding the amount specified in [clause 3(3)](#DLM260868) of Schedule 2 multiplied by 52 if, in any year during that student's course of study, that income decreases by not less than 25%.
 
 (2) A decrease in the parental income of any student may not be taken into account unless it is of a percentage to which subclause (1) applies.
 
@@ -504,7 +504,7 @@ SR 1991/295 r 16
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1): substituted, on 1 September 2007 (applying in relation to the assessment and payment of allowances to students for weeks starting on or after 1 January 2008), by [regulation 5(1)](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972188) of the Student Allowances Amendment Regulations (No 2) 2007 (SR 2007/253).
-- Regulation 5(1): amended, on 1 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/18-student-allowances-amendment-regulations-2011.md) of the Student Allowances Amendment Regulations 2011 (SR 2011/18).
+- Regulation 5(1): amended, on 1 July 2019, by [regulation 4](../2019/117-student-allowances-amendment-regulations-no-2-2019.md#LMS200733) of the Student Allowances Amendment Regulations (No 2) 2019 (LI 2019/117).
 - Regulation 5(2): amended, on 1 September 2007 (applying in relation to the assessment and payment of allowances to students for weeks starting on or after 1 January 2008), by [regulation 5(2)](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972188) of the Student Allowances Amendment Regulations (No 2) 2007 (SR 2007/253).
 
 </details>
@@ -2155,6 +2155,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Student Allowances Amendment Regulations (No 2) 2019](../2019/117-student-allowances-amendment-regulations-no-2-2019.md#LMS200726) (LI 2019/117)
 
 [Student Allowances Amendment Regulations 2019](../2019/30-student-allowances-amendment-regulations-2019.md#LMS157359) (LI 2019/30)
 
