@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 1 November 2007
 
@@ -10602,7 +10602,7 @@ exempt income, pay
   - (iii) a funeral grant:
   - (iv) a survivor’s grant:
   - (v) a childcare payment:
-- (ba) a payment under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
+- (ba) a payment under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316), [386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421), or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989:
 - (c) a participation allowance under regulations made under [section 429](../2018/32-social-security-act-2018.md#DLM6784000) of the Social Security Act 2018:
 - (d) a disabled workshop payment:
 - (e) an amount derived by a trustee of a trust created for the benefit of persons harmed by thalidomide, or a distribution to a beneficiary from the trust:
@@ -10620,7 +10620,7 @@ amount, disabled workshop payment, exempt income, income, income-tested benefit,
 
 - Section CW 33(1)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section CW 33(1)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CW 33(1)(ba): inserted, on 14 July 2017, by [section 146](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064736) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section CW 33(1)(ba): replaced, on 1 July 2019, by [section 47](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175794) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section CW 33(1)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -11287,7 +11287,7 @@ amount, associated person, beneficiary, exempt income, income, trustee
 
 (1) An amount of income derived by any of the following bodies is exempt income:
 
-- (a) the New Zealand Racing Board:
+- (a) the Racing Industry Transition Agency:
 - (b) New Zealand Thoroughbred Racing:
 - (c) Harness Racing New Zealand:
 - (d) the New Zealand Greyhound Racing Association (Incorporated).
@@ -11299,6 +11299,12 @@ amount, associated person, beneficiary, exempt income, income, trustee
 amount, associated person, exempt income, income
 
 2004 No 35 s [CW 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CW 47(1)(a): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+
+</details>
 
 <a id="DLM1513283"></a>
 
@@ -65482,7 +65488,7 @@ amount, beneficiary income, excluded income, group investment fund, income year,
 - (b) a person who is a relative, guardian, or a person associated with a relative or guardian, if—
   - (i) the settlor is acting as agent of the minor and has received the property from a person other than a relative, guardian, or their associate:
   - (ii) the settlor is required by a court order to pay damages or compensation to the minor:
-  - (iii) the minor is a protected person, as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, in relation to a protection order, and the settlement, whether made jointly with another person or not, is made before the protection order is made or during the time the order is in force.
+  - (iii) the minor is a protected person, as defined in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018, in relation to a protection order, and the settlement, whether made jointly with another person or not, is made before the protection order is made or during the time the order is in force.
 
 **When some settlements do not meet requirements**
 
@@ -65526,6 +65532,7 @@ agent, amount, associated person, beneficiary income, financial assistance, guar
 <details><summary>Amendment history</summary>
 
 - Section HC 36(1): amended, on 18 March 2019, by [section 213](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55530) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section HC 36(1)(b)(iii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section HC 36(5) **associated person** or **person associated**: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 36(5) **guardian** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section HC 36(5) **relative**: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 267(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -78940,8 +78947,8 @@ amount, approved research and development cap, approved research provider, eligi
 
 (1) For the purposes of this subpart, **eligible research and development expenditure**—
 
-- (a) means expenditure or loss, described in schedule 21B, [part A](#LMS199575), to the extent to which the expenditure or loss is incurred on a research and development activity for the income year; but
-- (b) does not include expenditure or loss, to the extent to which the expenditure or loss is described in schedule 21B, [part B](#LMS199576):
+- (a) means expenditure or loss, described in schedule 21B, [part A](#LMS199578), to the extent to which the expenditure or loss is incurred on a research and development activity for the income year; but
+- (b) does not include expenditure or loss, to the extent to which the expenditure or loss is described in schedule 21B, [part B](#LMS199579):
 - (c) does not include expenditure or loss that would have been incurred in the absence of the research and development activity, if—
   - (i) the research and development activity is performed in the course of commercial production; and
   - (ii) the expenditure or loss is not in relation to an employee’s contribution to a research and development activity.
@@ -80246,6 +80253,7 @@ amount, beneficiary income, Commissioner, family scheme income, income year, pay
 - (j) compensation for a loss other than a loss of income:
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
+- (kc) a payment under [section 386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989:
 - (l) a monetary benefit under the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) that is exempt income:
 - (m) a pension or allowance under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) that is exempt income:
 - (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
@@ -80274,6 +80282,7 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(g): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)(kb): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section MB 13(2)(kc): inserted, on 1 July 2019, by [section 70](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175805) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section MB 13(2)(l): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section MB 13(2)(m): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MB 13(2)(o): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -82343,7 +82352,7 @@ amount, complying superannuation fund, employee, employer, employer contribution
 
 - (a) they must be 18 years or older; and
 - (b) they must have a creditable membership of a complying superannuation fund or a KiwiSaver scheme; and
-- (c) they must not be entitled under schedule 1, [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
+- (c) they must not be entitled under schedule 1, [clause 4](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 - (d) they must reside mainly in New Zealand, or otherwise they must—
   - (i) be an employee of the State services under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) serving outside New Zealand; or
   - (ii) work overseas as a volunteer or for token payment for a charity (within the meaning of [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) and the work meets 1 or more of the requirements in schedule 1, [clause 2(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3180453) of that Act.
@@ -82362,6 +82371,7 @@ amount, complying superannuation fund, creditable membership, employee, KiwiSave
 - Section MK 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 367](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400906) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MK 2(1): amended, on 1 April 2008, by [section 127(1)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2(1)(b): substituted, on 1 April 2008, by [section 127(2)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2(1)(c): amended, on 1 July 2019, by [section 242](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145165) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section MK 2(1)(d)(ii): replaced, on 14 May 2016, by [section 45](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656230) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section MK 2 list of defined terms **creditable membership**: inserted, on 1 April 2008, by [section 127(3)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -116007,7 +116017,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 - (1) The first requirement is that the rules are the same, though modified as necessary, as the rules for KiwiSaver schemes set out in—
   - (a) [sections 101G](../2006/40-kiwisaver-act-2006.md#DLM1233489) and [127](../2006/40-kiwisaver-act-2006.md#DLM379139) of the KiwiSaver Act 2006; and
-  - (b) schedule 1, [clauses 2](../2006/40-kiwisaver-act-2006.md#DLM379489), [4(1) to (4)](../2006/40-kiwisaver-act-2006.md#DLM379491), [4(6)](../2006/40-kiwisaver-act-2006.md#DLM378380), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM379700), and [17](../2006/40-kiwisaver-act-2006.md#DLM379713) of that Act.
+  - (b) schedule 1, [clauses 2](../2006/40-kiwisaver-act-2006.md#DLM379489), [4(1), (2), (4), (5), and (6)](../2006/40-kiwisaver-act-2006.md#DLM378380), [7](../2006/40-kiwisaver-act-2006.md#DLM379496), [9](../2006/40-kiwisaver-act-2006.md#DLM379700), and [17](../2006/40-kiwisaver-act-2006.md#DLM379713) of that Act.
 
 **Withdrawals**
 
@@ -116043,7 +116053,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 **Age restriction**
 
-- (6) The fifth requirement is that the rules prevent a person over the qualification age for New Zealand superannuation from joining.
+- (6) *\[Repealed\]*
 
 **Minimum contributions**
 
@@ -116059,6 +116069,8 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 28: amended, on 1 July 2019, by [section 289(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55633) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 28: amended, on 1 July 2019, by [section 289(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55633) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Schedule 28: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 28: amended, on 1 April 2013 (applying for the payments of salary or wages for pay periods beginning on or after that date), by [section 166(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985958) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Schedule 28: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -133375,6 +133387,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 43 to 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136929)
 
+Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
+
 [Income Tax (New Zealand Green Investment Finance Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md#LMS200707) (LI 2019/119)
 
 Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15): [sections 4–22](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110242)
@@ -133384,6 +133398,8 @@ Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedi
 New Plymouth District Council (Waitara Lands) Act 2018 (2018 No 2 (L)): [section 65](../../local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md#LMS136093)
 
 [Income Tax (Minimum Family Tax Credit) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/239-income-tax-minimum-family-tax-credit-order-2018.md) (LI 2018/239): clause 3
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
