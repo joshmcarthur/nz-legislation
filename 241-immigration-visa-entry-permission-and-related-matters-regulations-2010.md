@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2018-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 November 2018
+**Version as at:** 1 July 2019
 
 Anand Satyanand, Governor-General
 
@@ -68,9 +68,15 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **Armed Forces** has the meaning given in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
+**cargo ship** means a ship that is a commercial craft and that is carrying primarily cargo between any foreign port and New Zealand
+
 **Civil Staff** has the meaning given in [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
 **civilian component** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004
+
+**crew ETA** means an electronic travel authority that is required to be held by a person under regulation 23C
+
+**cruise ship** means a ship that is a commercial craft and that is carrying primarily passengers between any foreign port and New Zealand
 
 **dependent child**—
 
@@ -79,12 +85,16 @@ These regulations come into force at 2 am on 29 November 2010.
   - (i) is 17 years of age or younger; or
   - (ii) is of or over the age of 18 years but under 21 years and has no children
 
+**ETA** means an electronic travel authority that is required to be held by a person under Part 4A
+
 **identity document** means a document that—
 
 - (a) confirms a person's identity; and
 - (b) includes the person's full name and date of birth, and a photograph of the person's head and shoulders
 
 **immigration levy** means the levy imposed under [regulation 4B](#DLM6682143)
+
+**IVL** means the international visitor conservation and tourism levy imposed under [regulation 26AAD](#LMS226706)
 
 **member of a visiting force** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004
 
@@ -97,9 +107,24 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **person who previously held a resident visa** means a person whose resident visa has expired because he or she has travelled in a way that does not meet the travel conditions of the visa
 
+**positioning aircraft crew** means a person who is travelling to New Zealand as a passenger (other than a transit passenger) on a commercial aircraft for the purpose of leaving New Zealand as aircraft crew in the course of a scheduled international service
+
+**positioning crew** means positioning aircraft crew or positioning cruise ship crew
+
+**positioning cruise ship crew** means a person who is travelling to New Zealand as a passenger (other than a transit passenger) on a commercial aircraft for the purpose of—
+
+- (a) leaving New Zealand as cruise ship crew in the ordinary course of business of the ship; or
+- (b) staying in New Zealand as cruise ship crew in the ordinary course of business of the ship, and then leaving New Zealand as a passenger on a commercial aircraft
+
 **prescribed fee**, in relation to any matter, means the appropriate fee for the matter ascertained under [regulation 4A](#DLM3463810)
 
 **scheduled international service** has the meaning given in [section 96(4)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act
+
+**temporary entry class visa waiver** has the meaning given in [regulation 26AAD(3)](#LMS226706)
+
+**transit ETA** means an electronic travel authority that is required to be held by a transit passenger under regulation 23B
+
+**traveller ETA** means an electronic travel authority that is required to be held by a person under regulation 23D
 
 **visiting force** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004.
 
@@ -109,14 +134,25 @@ These regulations come into force at 2 am on 29 November 2010.
 
 - Regulation 4(1) **approved form**: amended, at 2 am on 29 November 2010, by [regulation 5(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **Armed Forces**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **cargo ship**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **Civil Staff**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **crew ETA**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 4(1) **cruise ship**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **dependent child**: replaced, on 2 July 2012, by [regulation 4](../2012/107-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487656) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2012 (SR 2012/107).
 - Regulation 4(1) **dependent child** paragraph (b): replaced, on 18 April 2014, by [regulation 4](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975237) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 4(1) **ETA**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **immigration levy**: inserted, on 7 December 2015, by [regulation 5](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651135) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 4(1) **IVL**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **military craft**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **person who previously held a resident visa**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 4(1) **positioning aircraft crew**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 4(1) **positioning crew**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 4(1) **positioning cruise ship crew**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **prescribed fee**: replaced, on 19 September 2014, by [regulation 4](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233609) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 - Regulation 4(1) **scheduled international service**: inserted, on 8 May 2017, by [regulation 4](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177408) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
+- Regulation 4(1) **temporary entry class visa waiver**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 4(1) **transit ETA**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 4(1) **traveller ETA**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -226,7 +262,7 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 - (e) applying for a resident visa on the basis of his or her relationship with a refugee or protected person; or
 - (f) applying for a visa under—
   - (i) the Special Category for Victims of People Trafficking immigration instructions; or
-  - (ii) the Special Category for Victims of Domestic Violence immigration instructions; or
+  - (ii) *\[Revoked\]*
   - (iii) the Skilled Migrant Category Job Search immigration instructions; or
 - (g) a citizen of Samoa applying for a resident visa.
 
@@ -234,6 +270,7 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 
 - Regulation 4C: inserted, on 7 December 2015, by [regulation 6](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651138) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 4C(d): revoked, on 5 November 2018, by [regulation 4](../2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md#LMS87223) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2018 (LI 2018/180).
+- Regulation 4C(f)(ii): revoked, on 1 July 2019, by [regulation 22](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210071) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -248,7 +285,7 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 (1) This regulation applies to all applications for a residence class visa except the following:
 
 - (a) certain residence class visa applications where the applicant already holds or has previously held a resident visa, in which case, depending on where the application is made, [regulation 6](#DLM3148124) or [7](#DLM3148126) applies:
-- (b) an application for a resident visa made at an immigration control area by a citizen of Australia or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia, in which case [regulation 8](#DLM3148128) applies:
+- (b) an application for a resident visa made at an immigration control area or at a port by a citizen of Australia or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia, in which case [regulation 8](#DLM3148128) applies:
 - (c) an application for a residence class visa that is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115), in which case regulation 23AA or 23A applies (as the case may be).
 
 (2) An application must be—
@@ -277,6 +314,7 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1)(b): amended, on 1 July 2019, by [regulation 23](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210072) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 5(1)(c): replaced, on 7 December 2015, by [regulation 7(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 5(2)(a): amended, at 2 am on 29 November 2010, by [regulation 7(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317321) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 5(2)(d)(i): amended, on 8 May 2017, by [regulation 5(1)](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177411) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
@@ -365,9 +403,9 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 
 <a id="DLM3148128"></a>
 
-#### 8 Applications at immigration control area by Australian citizens and permanent residents for resident visa
+#### 8 Applications at immigration control area or port by Australian citizens and permanent residents for resident visa
 
-(1) A citizen of Australia or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia may apply for a residence class visa at an immigration control area.
+(1) A citizen of Australia or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia may apply for a residence class visa at an immigration control area or at a port.
 
 (2) An application must—
 
@@ -392,6 +430,8 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
 
 <details><summary>Amendment history</summary>
 
+- Regulation 8 heading: amended, on 1 July 2019, by [regulation 24(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210073) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 8(1): amended, on 1 July 2019, by [regulation 24(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210073) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 8(2)(a): amended, at 2 am on 29 November 2010, by [regulation 10(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 8(2)(e): substituted, at 2 am on 29 November 2010, by [regulation 10(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 8(3): amended, at 2 am on 29 November 2010, by [regulation 10(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317323) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
@@ -442,7 +482,10 @@ A person must notify his or her interest in obtaining an invitation to apply for
   - (iv) any other information, evidence, or submissions that the applicant considers shows that he or she is eligible to be granted a visa in terms of the relevant immigration instructions; and
 - (f) be accompanied by—
   - (i) the prescribed fee; and
-  - (ii) the immigration levy payable by the applicant (if any).
+  - (ii) the immigration levy payable by the applicant (if any); and
+  - (iii) the IVL payable by the applicant (if any).
+
+(2A) The requirements of subclause (2)(e)(ii), (iii), and (iv) and (f) do not apply to an applicant who arrives in New Zealand as a cruise ship passenger.
 
 (3) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
 
@@ -460,6 +503,8 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - Regulation 10(2)(e)(iia): revoked, on 7 December 2015, by [regulation 10(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651145) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 10(2)(e)(iv): amended, on 7 December 2015, by [regulation 10(3)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651145) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 10(2)(f): inserted, on 7 December 2015, by [regulation 10(4)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651145) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 10(2)(f)(iii): inserted, on 1 July 2019, by [regulation 16](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210063) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 10(2A): inserted, on 1 July 2019, by [regulation 25](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210074) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -812,6 +857,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (b) agreeing that, if his or her circumstances change before any visa is granted, he or she will notify an immigration officer of the change in circumstances; and
 - (ba) paying the prescribed fee or arranging for its payment in a manner acceptable to the immigration officer processing the application (unless the application is made at an immigration control area, in which case no fee is payable); and
 - (bb) paying the immigration levy that is payable by the applicant (if any), or arranging for its payment in a manner acceptable to the immigration officer processing the application (unless the application is made at an immigration control area, in which case no immigration levy is payable); and
+- (bc) paying the IVL that is payable by the applicant (if any), or arranging for its payment in a manner acceptable to the immigration officer processing the application; and
 - (c) signing the application (except if the application is made in an electronic format).
 
 (4) If the applicant is less than 18 years old, subclause (3)(c) does not apply. Instead, the application must be signed by his or her parent or guardian, except if the application is made in an electronic format or at an immigration control area (in which case the form must be signed by the parent or guardian only if the applicant is accompanied by that person).
@@ -851,6 +897,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - Regulation 21(1)(b): amended, at 2 am on 29 November 2010, by [regulation 20(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 21(3)(ba): inserted, at 2 am on 29 November 2010, by [regulation 20(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 21(3)(bb): inserted, on 7 December 2015, by [regulation 14(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651149) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 21(3)(bc): inserted, on 1 July 2019, by [regulation 17](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210064) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 21(7)(c): substituted, at 2 am on 29 November 2010, by [regulation 20(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 21(7)(c)(ii): replaced, on 7 December 2015, by [regulation 14(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651149) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
@@ -867,7 +914,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (a) the application made under [regulation 21](#DLM3148144) must be treated as not having been made; and
 - (b) the applicant must apply for the visa in the normal way in accordance with the other provisions of these regulations and using the approved form; and
 - (c) any prescribed fee paid in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b); and
-- (d) any immigration levy paid by the applicant in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b).
+- (d) any immigration levy paid by the applicant in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b); and
+- (e) any IVL paid by the applicant in relation to the application under regulation 21 must be refunded or applied towards any application made in accordance with paragraph (b).
 
 <details><summary>Amendment history</summary>
 
@@ -877,6 +925,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - Regulation 22(2)(c): added, at 2 am on 29 November 2010, by [regulation 21(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 22(2)(c): amended, on 7 December 2015, by [regulation 15(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651150) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 22(2)(d): inserted, on 7 December 2015, by [regulation 15(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651150) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 22(2)(e): inserted, on 1 July 2019, by [regulation 18](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210065) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -916,7 +965,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (c) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge; and
 - (d) agree that, if the applicant’s circumstances change before any visa is granted, the applicant will notify an immigration officer of the change in circumstances; and
 - (e) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
-- (f) pay the immigration levy that is payable (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
+- (f) pay the immigration levy that is payable (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
+- (g) pay the IVL that is payable (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
 
 (6) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
 
@@ -929,6 +979,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 <details><summary>Amendment history</summary>
 
 - Regulation 23AA: inserted, on 7 December 2015, by [regulation 16](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651151) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 23AA(5)(g): inserted, on 1 July 2019, by [regulation 19](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210066) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -960,7 +1011,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (g) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
 - (h) agree that, if his or her circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
 - (i) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
-- (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
+- (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
+- (k) pay the IVL that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
 
 (5) The immigration officer processing the application may require the applicant to do 1 or more of the following before the immigration officer determines the application:
 
@@ -975,6 +1027,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - Regulation 23A: inserted, on 18 April 2014, by [regulation 11](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975256) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Regulation 23A(4)(i): amended, on 7 December 2015, by [regulation 17(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651153) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 23A(4)(j): inserted, on 7 December 2015, by [regulation 17(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651153) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 23A(4)(k): inserted, on 1 July 2019, by [regulation 20](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210067) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -1117,27 +1170,111 @@ A prescribed fee is imposed for the following matters:
 
 </details>
 
-<a id="DLM3463814"></a>
+<a id="LMS226754"></a>
 
-#### 26AAC Cash payments of prescribed fees
+#### 26AAC No cash payment of prescribed fees
 
-A prescribed fee may be paid in cash only at the offices of the Department situated in Beijing, Dubai, Jakarta, Moscow, and Shanghai. However, the Minister may, by special direction, accept payment of a prescribed fee in cash at any other office.
+No prescribed fee may be paid in cash unless accepted by special direction.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 26AAC: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26AAC: inserted, on 1 July 2019, by [regulation 26](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210076) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS226706"></a>
+
+#### 26AAD International visitor conservation and tourism levy (IVL)
+
+(1) An international visitor conservation and tourism levy of $35 is imposed on a person who—
+
+- (a) applies for a temporary entry class visa, other than at an immigration control area or a port; or
+- (b) requests a traveller ETA as a condition of a temporary entry class visa waiver.
+
+(2) The IVL is in addition to all other amounts payable in respect of the visa application or ETA request.
+
+(3) In this regulation, **temporary entry class visa waiver** means a waiver, under [section 69](../../../act/public/2009/51-immigration-act-2009.md#DLM1440682) of the Act, of the requirement to hold a temporary entry class visa permitting travel to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 26AAD: inserted, on 1 July 2019, by [regulation 15](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210061) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS226776"></a>
+
+#### 26AAE Exemptions from IVL
+
+(1) A person is exempt from paying the IVL if—
+
+- (a) the person is exempt from paying the prescribed fee for the visa application or ETA request referred to in [regulation 26AAD(1)](#LMS226706); and
+- (b) the exemption from paying the prescribed fee is provided for by—
+  - (i) a special direction under [section 395(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441226) of the Act; or
+  - (ii) [regulation 26AAB(1)(b) or (c) or (3)](#DLM3463813); or
+  - (iii) any other regulation, except [regulation 26AAB(1)(a)](#DLM3463813), that is made under [section 400(f)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441233) of the Act for a matter provided for in [section 395](../../../act/public/2009/51-immigration-act-2009.md#DLM1441226) of the Act.
+
+(2) A person is exempt from paying the IVL if 1 or more of the following apply:
+
+- (a) the person is a citizen of a country or territory listed in [regulation 4A(3)(b)](#DLM3463810):
+- (b) the person holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia:
+- (c) the person is travelling on a United Nations laissez-passer that was issued by the Secretariat of the United Nations under the—
+  - (i) United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946; or
+  - (ii) United Nations Convention on the Privileges and Immunities of the Specialized Agencies of the United Nations, done at New York on 21 November 1947:
+- (d) the person is a domestic staff member of a person described in any of items 1 to 7 of [Schedule 5](#DLM3463820):
+- (e) the person is a member of, or a person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies:
+- (f) the person is a member of a visiting force (including a member of the civilian component of the visiting force) who is travelling to and arriving in New Zealand in the ordinary course of the person’s duty or employment:
+- (g) the person is a crew member of a military craft who, in the ordinary course of the person’s duty or employment, is transporting members of a visiting force (including members of the civilian component of the visiting force) to New Zealand:
+- (h) the person is positioning crew.
+
+(3) A person is exempt from paying the IVL under [regulation 26AAD(1)(a)](#LMS226706) if the visa application is made on the basis that the person is a spouse, partner, or dependent child of, or a child travelling to New Zealand for the purpose of being adopted by,—
+
+- (a) a New Zealand citizen; or
+- (b) a person who holds a visa; or
+- (c) an applicant for a visa.
+
+(4) For the purposes of subclause (3)(c), a visa application is not regarded as made on the basis that a person (**A**) is a spouse, partner, or dependent child of another person (**B**) by reason only of the fact that, instead of making a separate application, A is included in the same application as B under [regulation 20(1)](#DLM3148143) or [21(6)](#DLM3148144).
+
+(5) A person is exempt from paying the IVL under [regulation 26AAD(1)(a)](#LMS226706) if the visa application is for—
+
+- (a) a visa to travel to New Zealand for the purpose of—
+  - (i) medical consultation or treatment; or
+  - (ii) escorting a person who is visiting New Zealand for the purpose of medical consultation or treatment; or
+- (b) a business visitor visa under immigration instructions; or
+- (c) a student visa under immigration instructions if the person is supported by a scholarship administered by the Ministry of Foreign Affairs and Trade; or
+- (d) a Pathway Student Visas Pilot visa under immigration instructions; or
+- (e) any of the following work or limited visas under immigration instructions:
+  - (i) a work visa on the basis of which its holder may subsequently apply for a residence class visa:
+  - (ii) China Special Work:
+  - (iii) China Skilled Worker:
+  - (iv) Philippines Special Work:
+  - (v) Vietnam Special Work:
+  - (vi) Indonesia Special Work:
+  - (vii) Interpreter from Japan:
+  - (viii) Thai Chef:
+  - (ix) Essential Skills:
+  - (x) Supplementary Seasonal Employer:
+  - (xi) Recognised Seasonal Employer:
+  - (xii) Silver Fern Practical Experience:
+  - (xiii) Post Study:
+  - (xiv) Foreign Crew of Fishing Vessel.
+
+<details><summary>Amendment history</summary>
+
+- Section 26AAE: inserted, on 1 July 2019, by [regulation 15](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210061) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
 <a id="DLM3148151"></a>
 
-#### 26 Prescribed fees and immigration levy inclusive of GST
+#### 26 Prescribed fees, immigration levy, and IVL inclusive of GST
 
-The prescribed fees and immigration levy imposed by these regulations are inclusive of goods and services tax.
+The prescribed fees, immigration levy, and IVL imposed by these regulations are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26: replaced, on 7 December 2015, by [regulation 19](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651155) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 26 heading: amended, on 1 July 2019, by [regulation 21(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210068) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 26: amended, on 1 July 2019, by [regulation 21(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210068) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -1453,6 +1590,43 @@ In [clause 2](#DLM6682311),—
 #### 2 Transitional provision
 
 Regulations 26 to 28, as in force immediately before the commencement of the amendment regulations, continue to apply in respect of a relevant person who under [section 399(8)(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441231) of the Act would have been liable to pay the migrant levy.
+
+<a id="LMS226693"></a>
+
+## Part 2 Provisions relating to Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 July 2019, by [regulation 10](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210048) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS226697"></a>
+
+#### 3 Interpretation
+
+In [clause 4](#LMS226777), **amendment regulations** means the [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS209992).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 July 2019, by [regulation 10](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210048) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
+<a id="LMS226777"></a>
+
+#### 4 Application of certain provisions respecting ETAs as of 1 July 2019
+
+A person who is required to hold an ETA on or after 1 October 2019 under regulations 23B to 23D, as inserted by [regulation 5](#DLM3148123) of the amendment regulations, may, beginning on 1 July 2019, request an ETA and, in that case,—
+
+- (a) these regulations apply in relation to the request and the issued ETA; and
+- (b) the period of validity of the ETA begins on the date on which it is issued.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 July 2019, by [regulation 10](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210048) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
 
 <a id="DLM3148160"></a>
 
@@ -1770,14 +1944,15 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <a id="DLM3463820"></a>
 
-## Schedule 5 People exempt from paying prescribed fees and immigration levy
+## Schedule 5 People exempt from paying prescribed fees, immigration levy, and IVL
 
-[rr 4C,](#DLM6682145)[26AAB(1)(b)](#DLM3463813)
+[rr 4C](#DLM6682145), [26AAB(1)(b)](#DLM3463813)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5: added, at 2 am on 29 November 2010, by [regulation 36](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317356) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Schedule 5 heading: replaced, on 7 December 2015, by [regulation 24](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651159) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Schedule 5 heading: amended, on 1 July 2019, by [regulation 27(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210077) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 
 </details>
 
@@ -1845,6 +2020,18 @@ A person who is—
 
 </details>
 
+<a id="LMS226757"></a>
+
+#### 9
+
+A person who is applying for a visa under the Special Category for Victims of Domestic Violence immigration instructions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 9: inserted, on 1 July 2019, by [regulation 27(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210077) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+
+</details>
+
 <a id="DLM6682402"></a>
 
 ## Schedule 6 Immigration levy
@@ -1900,6 +2087,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS209992) (LI 2019/132)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2018](../2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md#LMS87216) (LI 2018/180)
 
