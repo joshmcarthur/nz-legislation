@@ -10,7 +10,9 @@ gazetted: "2013-10-24"
 
 # Care of Children (Counselling) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/432-care-of-children-counselling-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/432-care-of-children-counselling-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/432-care-of-children-counselling-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/432/en/2013-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/432-care-of-children-counselling-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/432-care-of-children-counselling-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/432-care-of-children-counselling-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/432/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 21st day of October 2013
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [section 147(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317981) of the Care of Children Act 2004, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 147(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317981) of the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -51,7 +59,7 @@ In these regulations, the **Act** means the [Care of Children Act 2004](../../..
 In deciding whether to approve an organisation under [section 46H(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM5649002) of the Act as an approved counselling organisation, the Secretary must be satisfied that—
 
 - (a) there is (in the Secretary's opinion) a need for an organisation of the organisation's size and other characteristics (including its location) to be available as an approved counselling organisation; and
-- (b) the organisation will nominate under section 46J(a) of the Act only counsellors who satisfy the requirements of [regulation 6](#DLM5679506) and are not disqualified under [regulation 8](#DLM5679503).
+- (b) the organisation will nominate under [section 46J(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027383) of the Act only counsellors who satisfy the requirements of [regulation 6](#DLM5679506) and are not disqualified under [regulation 8](#DLM5679503).
 
 <a id="DLM5679523"></a>
 
@@ -65,7 +73,7 @@ The following are grounds on which the Secretary may suspend or cancel the appro
 - (d) that the organisation has asked for its approval to be suspended or cancelled:
 - (e) that the organisation has been wound up or dissolved, or has otherwise ceased to exist:
 - (f) that the organisation has ceased to provide counsellors:
-- (g) that the organisation does not nominate under section 46J(a) of the Act only counsellors who satisfy the requirements of [regulation 6](#DLM5679506) and are not disqualified under [regulation 8](#DLM5679503):
+- (g) that the organisation does not nominate under [section 46J(a)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027383) of the Act only counsellors who satisfy the requirements of [regulation 6](#DLM5679506) and are not disqualified under [regulation 8](#DLM5679503):
 - (h) that the organisation has failed to comply with a term of a contract with the Ministry of Justice.
 
 ### Counsellors
@@ -74,7 +82,7 @@ The following are grounds on which the Secretary may suspend or cancel the appro
 
 #### 6 Qualification and competency requirements
 
-The following qualification and competency requirements must be applied by the Secretary in deciding whether a person meets the criteria in section 46K(1) of the Act:
+The following qualification and competency requirements must be applied by the Secretary in deciding whether a person meets the criteria in [section 46K(1)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM5649006) of the Act:
 
 - (a) the person must be a member of or affiliated to an appropriate professional body:
 - (b) the person must hold a counselling qualification at level 6 or higher in the New Zealand qualifications framework:
@@ -82,8 +90,14 @@ The following qualification and competency requirements must be applied by the S
 - (d) the person must be culturally aware, in particular of Māori values and concepts:
 - (e) the person must be able to address diversity in people being counselled:
 - (f) the person must be able to—
-  - (i) assess people being counselled, and their circumstances and history, for factors (in particular, in relation to possible domestic violence) indicating risks that may arise during, or in the context of, counselling sessions; and
+  - (i) assess people being counselled, and their circumstances and history, for factors (in particular, in relation to possible family violence) indicating risks that may arise during, or in the context of, counselling sessions; and
   - (ii) manage any risks likely to arise.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(f)(i): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM5679525"></a>
 
@@ -107,22 +121,24 @@ The following are matters disqualifying a person from appointment as a Family Co
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5679527"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force the day after notification in the *Gazette*, prescribe—
-
-- criteria that the Secretary for Justice must apply in deciding whether to approve organisations as approved counselling organisations under section 46K of the Care of Children Act 2004 (the **Act**):
-- grounds on which the Secretary can suspend or cancel the approval of an organisation as an approved counselling organisation:
-- qualification and competency requirements that the Secretary and approved counselling organisations must apply in deciding whether people are qualified and competent to provide counselling services under the Act (and can thus be appointed as counsellors):
-- temporary qualification and competency requirements (already being a counsellor under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), and having no adverse information held by the Secretary) so that for 9 months after the commencement of the regulations existing counsellors can easily be reappointed:
-- matters that disqualify people from appointment as counsellors.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 October 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Care of Children (Counselling) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
