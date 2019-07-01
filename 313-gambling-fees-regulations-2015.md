@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Gambling (Fees) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2017-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/313/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2017
+**Version as at:** 1 July 2019
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [section 370](../../../act/public/2003/51-gambling-act-2003.md#DLM210731) of the Gambling Act 2003, Her Excellency the Administrator of the Government makes the following regulations, acting—
+Pursuant to [section 370](../../../act/public/2003/51-gambling-act-2003.md#DLM210731) of the [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md#DLM207496), Her Excellency the Administrator of the Government makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the advice of the Minister of Internal Affairs after consultation in accordance with [section 372](../../../act/public/2003/51-gambling-act-2003.md#DLM210733) of that Act.
@@ -62,7 +62,7 @@ These regulations come into force on 1 February 2016.
 - (a) a club that the Secretary is satisfied intends to operate gambling equipment at a non-commercial class 4 venue that—
   - (i) it owns or leases; and
   - (ii) is mainly for the use of club members:
-- (b) the New Zealand Racing Board:
+- (b) the Racing Industry Transition Agency:
 - (c) a racing club
 
 **category B application** means, in relation to an application for a class 4 operator's licence or a class 4 venue licence, an application that is not a category A application
@@ -82,12 +82,13 @@ These regulations come into force on 1 February 2016.
 
 **adjustment fee** means the adjustment fee for an application to renew a casino venue licence that is payable under [regulation 19C](#DLM7444913) at the amount determined under regulation 19C(3)
 
-**initial application fee** means the initial fee for an application to renew a casino venue licence set out in [Part 3A](#DLM6673448) of Schedule 2.
+**initial application fee** means the initial fee for an application to renew a casino venue licence set out in [Part 3A](#DLM7444931) of Schedule 2.
 
 (2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **category A application** paragraph (b): amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Regulation 3(1A): inserted, on 8 September 2017, by [regulation 4](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427132) of the Gambling (Fees) Amendment Regulations 2017 (LI 2017/264).
 
 </details>
@@ -716,5 +717,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
 
 [Gambling (Fees) Amendment Regulations 2017](../2017/264-gambling-fees-amendment-regulations-2017.md#DLM7427124) (LI 2017/264)
