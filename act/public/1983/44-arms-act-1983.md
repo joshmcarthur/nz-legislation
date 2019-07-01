@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 29 November 1983
 
@@ -928,16 +928,22 @@ the commissioned officer of Police may, by notice in writing under his hand, rev
 
 <a id="DLM72929"></a>
 
-#### 27A Domestic violence and firearms licences
+#### 27A Family violence and firearms licences
 
-Without limiting the generality of [sections 24](#DLM72923) and [27](#DLM72928), it is hereby declared that a commissioned officer of Police may, under either or both of those sections, decide that a person is not a fit and proper person to be in possession of a firearm or airgun if that commissioned officer of Police is satisfied—
+(1) A commissioned officer of Police may, under either or both of [sections 24](#DLM72923) and [27](#DLM72928), decide that a person is not a fit and proper person to be in possession of a firearm or airgun if that commissioned officer of Police is satisfied—
 
-- (a) that there are grounds under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for the making against that person of an application for a protection order; or
+- (a) that there are grounds under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) for the making against that person of an application for a protection order; or
 - (b) that such an order is in force under that Act in respect of that person.
+
+(2) Subsection (1) declares the effect of, and does not limit, [sections 24](#DLM72923) and [27](#DLM72928).
 
 <details><summary>Amendment history</summary>
 
 - Section 27A: substituted, on 1 July 1996, by [section 130(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (1995 No 86).
+- Section 27A heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 27A(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 27A(1)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 27A(2): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -2712,17 +2718,23 @@ The explanatory note of an Order in Council made under [section 74A](#DLM5829962
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2020-07-01
+2021-01-01
 
-[Arms (Prohibited Ammunition) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/137-arms-prohibited-ammunition-order-2019.md)
+[Arms (Prohibited Ammunition) Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/248-arms-prohibited-ammunition-amendment-order-2019.md)
 
-This order is revoked at the close of 30 June 2020 unless earlier confirmed by an Act of Parliament
+This order is revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
 
 2020-07-01
 
 [Arms (Military Style Semi-automatic Firearms) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/55-arms-military-style-semi-automatic-firearms-order-2019.md)
 
 This order is revoked at the close of 30 June 2020 unless earlier confirmed by an Act of Parliament
+
+2021-01-01
+
+[Arms (Prohibited Magazine) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/289-arms-prohibited-magazine-order-2019.md)
+
+This order is revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament.
 
 <details><summary>Amendment history</summary>
 
@@ -3098,6 +3110,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
