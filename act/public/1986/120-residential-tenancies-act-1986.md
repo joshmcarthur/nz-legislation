@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2018-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 17 December 1986
 
@@ -108,10 +108,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 **guarantor**, in relation to a tenancy, means a person who guarantees the performance of the tenant’s obligations, or who indemnifies the landlord against loss that he or she may incur in respect of the tenancy, or who assumes liability for the performance of the obligations of the tenant, and **guarantee** has a corresponding meaning
 
-**income-related rent tenancy** means a tenancy, other than a boarding house tenancy,—
-
-- (a) that commences before 1 July 2016 and in relation to which [section 72(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Housing Restructuring and Tenancy Matters Act 1992 applies at the beginning of 1 July 2016; or
-- (b) that commences on or after 1 July 2016 and in relation to which [section 72(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Housing Restructuring and Tenancy Matters Act 1992 applies at its commencement
+**healthy homes standards** means the standards provided for in regulations under [section 138B(1)](#DLM6866586)
 
 **key money** means any sum of money demanded by way of fine, premium, foregift, reimbursement of expenses, administration charges, or otherwise as consideration for the grant, continuance, extension, variation, or renewal of a tenancy agreement, or for consent to the surrender or disposition of the tenant's interest under a tenancy agreement or to a subletting by the tenant; but does not include any sum payable or paid by way of rent or bond
 
@@ -145,8 +142,6 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **minor** means any person who is not an adult
-
-**New Zealand Standard** has the meaning given in [section 4(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015
 
 **officer of the Tribunal** means an officer of the department or the Ministry of Justice who is for the time being acting in the service of the Tribunal; and includes a Tenancy Mediator
 
@@ -205,7 +200,9 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 **work order**—
 
 - (a) means an order by the Tribunal to carry out any repairs to any premises or to any chattels, or to rectify any deficiency in the performance of any services, by doing such work or attending to such matters (including the replacement of chattels) as may be specified in the order; and
-- (b) includes (without limiting the generality of paragraph (a)), an order by the Tribunal requiring a party to carry out any work, as specified in the order, for the purpose of complying with any requirement in respect of smoke alarms or insulation imposed on the party by regulations made under [section 138A](#DLM6866584) or [138B](#DLM6866586)
+- (b) includes (without limiting paragraph (a)) an order by the Tribunal requiring—
+  - (i) a party to carry out any work, or to attend to any matters, as specified in the order for the purpose of complying with any requirement in respect of smoke alarms imposed on the party by regulations made under [section 138A](#DLM6866584); or
+  - (ii) the landlord to carry out any work, or to attend to any matters, as specified in the order for the purpose of complying with the healthy homes standards
 
 **working day** means any day other than—
 
@@ -242,7 +239,8 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **facilities**: amended, on 1 October 2010, by [section 4(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **fixed-term tenancy**: amended, on 1 October 2010, by [section 4(7)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **guarantor**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 2(1) **income-related rent tenancy**: inserted, on 1 July 2016, by [section 4(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681417) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 2(1) **healthy homes standards**: inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 2(1) **income-related rent tenancy**: repealed, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 2(1) **key money**: amended, on 1 May 1996, by [section 2(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **letting agent**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **letting fee**: inserted, on 12 December 2018, by [section 4](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24561) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
@@ -250,7 +248,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **member of the landlord’s or owner’s family**: inserted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Minister**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Ministry**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 2(1) **New Zealand Standard**: inserted, on 1 July 2016, by [section 4(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681417) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 2(1) **New Zealand Standard**: repealed, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 2(1) **officer of the Tribunal**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **possession order**: amended, on 1 October 2010, by [section 4(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **premises**: amended, on 1 October 2010, by [section 4(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -260,6 +258,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **Tenancy Mediator**: amended, on 1 May 1996, by [section 2(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **Tenancy Officer**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **work order**: replaced, on 1 July 2016, by [section 4(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681417) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 2(1) **work order** paragraph (b): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 2(1) **working day** paragraph (a): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **working day** paragraph (b): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
@@ -630,7 +629,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 
 - (a) whether or not there is, as at the date of the tenancy agreement, any insulation installed in connection with any ceilings, floors, or walls that are at the premises:
 - (b) details of the location, type, and condition of all insulation that is, as at the date of the tenancy agreement, installed in connection with any ceilings, floors, or walls that are at the premises:
-- (c) if the tenancy is, or will be, an income-related rent tenancy and requirements in respect of insulation are imposed on the landlord as referred to in [section 45(1)(bb)](#DLM95099), an explanation of how the landlord will comply with those requirements.
+- (c) *\[Repealed\]*
 
 (1B) Subsection (1C) applies if, despite making all reasonable efforts to do so, the landlord has not been able to obtain some or all of the information required by subsection (1A)(a) or (b) in respect of a particular location (for example, above a ceiling, under a floor, or in a wall).
 
@@ -640,14 +639,26 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - (b) explains why the landlord has not been able to obtain that information; and
 - (c) confirms that the landlord has made all reasonable efforts to obtain that information.
 
-(1D) The requirement that the landlord’s statement under subsection (1A) be signed by the landlord is in addition to the requirement under [section 13(1)](#DLM95022) that the landlord sign the tenancy agreement.
+(1CA) The landlord must also include in the tenancy agreement a statement, made and signed by the landlord,—
 
-(1E) The landlord’s statement under subsection (1A) does not affect the landlord’s duties in respect of insulation under [section 45(1)](#DLM95099) or [66I(1)](#DLM3283910) or otherwise.
+- (a) that, on and after the commencement of the tenancy, the landlord will comply with the healthy homes standards as required by [section 45(1)(bb)](#DLM95099) or [66I(1)(bb)](#DLM3283910) (as the case may be); and
+- (b) including the information (if any) prescribed by regulations under [section 138B(5)](#DLM6866586).
+
+(1CB) If there is a written variation or renewal of the tenancy agreement in accordance with [section 13B(1)](#DLM95026), the landlord must include in the written variation or renewal a statement, made and signed by the landlord,—
+
+- (a) that, on and after the time when the variation or renewal takes effect, the landlord will comply with the healthy homes standards as required by [section 45(1)(bb)](#DLM95099) or [66I(1)(bb)](#DLM3283910) (as the case may be); and
+- (b) including the information (if any) prescribed by regulations under [section 138B(5)](#DLM6866586).
+
+(1D) The requirement that the landlord’s statement under subsection (1A) or (1CA) be signed by the landlord is in addition to the requirement under [section 13(1)](#DLM95022) that the landlord sign the tenancy agreement.
+
+(1DA) The requirement that the landlord’s statement under subsection (1CB) be signed by the landlord is in addition to the requirement under [section 13B(1)](#DLM95026) that the landlord sign the variation or renewal.
+
+(1E) The landlord’s statement under subsection (1A), (1CA), or (1CB) does not affect the landlord’s duties in respect of insulation or the healthy homes standards under [section 45(1)](#DLM95099) or [66I(1)](#DLM3283910) or otherwise.
 
 (1F) The landlord commits an unlawful act if—
 
-- (a) the landlord fails to comply with subsection (1A); or
-- (b) the landlord’s statement under subsection (1A) includes anything that the landlord knows to be false or misleading.
+- (a) the landlord fails to comply with subsection (1A), (1CA), or (1CB); or
+- (b) the landlord’s statement under subsection (1A), (1CA), or (1CB) includes anything that the landlord knows to be false or misleading.
 
 (2) *\[Repealed\]*
 
@@ -661,11 +672,18 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - Section 13A(1)(m): repealed, on 12 December 2018, by [section 5](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24562) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 - Section 13A(1)(n): repealed, on 1 October 2010, by [section 9(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 13A(1A): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1A)(c): repealed, on 1 July 2019, by [section 4(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 13A(1B): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1C): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1CA): inserted, on 1 July 2019, by [section 4(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 13A(1CB): inserted, on 1 July 2019, by [section 4(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 13A(1D): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 13A(1E): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1D): amended, on 1 July 2019, by [section 4(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 13A(1DA): inserted, on 1 July 2019, by [section 4(4)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 13A(1E): replaced, on 1 July 2019, by [section 4(5)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 13A(1F): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1F)(a): amended, on 1 July 2019, by [section 4(6)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 13A(1F)(b): amended, on 1 July 2019, by [section 4(6)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 13A(2): repealed, on 1 October 2010, by [section 9(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -1766,11 +1784,8 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 - (a) provide the premises in a reasonable state of cleanliness; and
 - (b) provide and maintain the premises in a reasonable state of repair having regard to the age and character of the premises and the period during which the premises are likely to remain habitable and available for residential purposes; and
 - (ba) comply with all requirements in respect of smoke alarms imposed on the landlord by regulations made under [section 138A](#DLM6866584); and
-- (bb) if the tenancy is an income-related rent tenancy, comply with all requirements in respect of insulation imposed on the landlord by regulations made under [section 138B](#DLM6866586); and
-- (bc) if the tenancy is not an income-related rent tenancy, comply with any requirement imposed on the landlord by regulations made under [section 138B](#DLM6866586) that provides (generally or in specified circumstances)—
-  - (i) for the prohibition of any insulation (or any material or other item related to insulation) of a specified description; or
-  - (ii) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
-  - (iii) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
+- (bb) comply with the healthy homes standards; and
+- (bc) *\[Repealed\]*
 - (c) comply with all requirements in respect of buildings, health, and safety under any enactment so far as they apply to the premises; and
 - (ca) if the premises do not have a reticulated water supply, provide adequate means for the collection and storage of water; and
 - (d) compensate the tenant for any reasonable expenses incurred by the tenant in repairing the premises where—
@@ -1780,13 +1795,9 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 (1A) Failure by the landlord to comply with any of paragraphs (a) to (ca) of subsection (1) is declared to be an unlawful act.
 
-(1B) The landlord in relation to an income-related rent tenancy that commences on or after 1 July 2016 but before 1 July 2019 is not required to comply with the requirements imposed on the landlord as referred to in subsection (1)(bb) until the 90th day after the date of commencement of the tenancy.
+(1B) *\[Repealed\]*
 
-(1C) Subsection (1B) does not apply to a requirement that provides (generally or in specified circumstances)—
-
-- (a) for the prohibition of any insulation (or any material or other item related to insulation) of a specified description; or
-- (b) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
-- (c) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy.
+(1C) *\[Repealed\]*
 
 (2) The landlord shall not interfere with the supply of gas, electricity, water, telephone services, or other services to the premises, except where the interference is necessary to avoid danger to any person or to enable maintenance or repairs to be carried out.
 
@@ -1803,13 +1814,13 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 45(1)(ba): inserted, on 1 July 2016, by [section 14(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 45(1)(bb): inserted, on 1 July 2016, by [section 14(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 45(1)(bc): inserted, on 1 July 2016, by [section 14(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 45(1)(bb): replaced, on 1 July 2019, by [section 5(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 45(1)(bc): repealed, on 1 July 2019, by [section 5(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 45(1)(ca): inserted, on 1 October 2010, by [section 29(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(1)(d)(ii): replaced, on 1 October 2010, by [section 29(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(1A): inserted, on 1 October 2010, by [section 29(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 45(1B): inserted, on 1 July 2016, by [section 14(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 45(1C): inserted, on 1 July 2016, by [section 14(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 45(1B): repealed, on 1 July 2019, by [section 5(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 45(1C): repealed, on 1 July 2019, by [section 5(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 45(2A): inserted, on 1 October 2010, by [section 29(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -1859,7 +1870,8 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 
   at any time between 8 o'clock in the morning and 7 o'clock in the evening on any day (after the expiry of the period allowed for the work) specified in a notice given to the tenant not less than 48 hours nor more than 14 days before the intended entry; or
 
-- (ca) for the purpose of complying, or preparing to comply, with any requirements in respect of smoke alarms or insulation imposed, or prospectively imposed, on landlords by regulations made under [section 138A](#DLM6866584) or [138B](#DLM6866586), at any time between 8 o’clock in the morning and 7 o’clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
+- (ca) for the purpose of complying, or preparing to comply, with any requirements in respect of smoke alarms imposed, or prospectively imposed, on landlords by regulations made under [section 138A](#DLM6866584), at any time between 8 o’clock in the morning and 7 o’clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
+- (cb) for the purpose of complying, or preparing to comply, with the healthy homes standards (including any prospective requirements of those standards), at any time between 8 o’clock in the morning and 7 o’clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (d) for the purpose of carrying out necessary repairs to or necessary maintenance of, the premises, at any time between 8 o'clock in the morning and 7 o'clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (da) for the purpose of providing services agreed to under the tenancy agreement, but only if the entry complies with any conditions specified in the tenancy agreement; or
 - (e) pursuant to an order of the Tribunal.
@@ -1905,7 +1917,8 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 - Section 48(1)(a): amended, on 1 October 2010, by [section 30(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(1)(b): amended, on 1 July 2016, by [section 15(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 48(2)(c): replaced, on 1 May 1996, by [section 21(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 48(2)(ca): inserted, on 3 June 2016, by [section 15(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 48(2)(ca): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 48(2)(cb): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 48(2)(d): amended, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(da): inserted, on 1 October 2010, by [section 30(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(2)(e): inserted, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -2853,10 +2866,7 @@ Residential Tenancies Act 1997 s 109 (Vic)
 - (a) ensure that the facilities of the premises are in a reasonable state of cleanliness; and
 - (b) ensure that the premises are in a reasonable state of repair, having regard to the age and character of the premises and the period during which the premises are likely to remain habitable and available for residential purposes; and
 - (ba) comply with all requirements in respect of smoke alarms imposed on the landlord by regulations made under [section 138A](#DLM6866584); and
-- (bb) comply with any requirement imposed on the landlord by regulations made under [section 138B](#DLM6866586) that provides (generally or in specified circumstances)—
-  - (i) for the prohibition of any insulation (or any material or other item related to insulation) of a specified description; or
-  - (ii) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
-  - (iii) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
+- (bb) comply with the healthy homes standards; and
 - (c) comply with all requirements in respect of buildings, health, and safety under any enactment so far as they apply to the premises; and
 - (d) ensure that there are sufficient locks or similar devices to ensure that the premises are reasonably secure; and
 - (e) ensure that the tenant has access at all times to his or her room and to toilet and bathroom facilities in the premises; and
@@ -2876,7 +2886,7 @@ Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 
 - Section 66I: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 66I(1)(ba): inserted, on 1 July 2016, by [section 18(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681436) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Section 66I(1)(bb): inserted, on 1 July 2016, by [section 18(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681436) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 66I(1)(bb): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 
 </details>
 
@@ -3109,7 +3119,8 @@ Residential Tenancies Act 1997 ss 136, 138 (Vic)
 - (a) to show the room to a prospective tenant:
 - (b) to show the room to a prospective buyer or lender, or to a registered valuer, real estate agent, or an expert engaged in appraising or evaluating the boarding house, if the boarding house is to be sold or used as security:
 - (c) where entry to the room is necessary to enable the landlord to fulfil his or her obligations under this Act:
-- (ca) without limiting paragraph (c), to comply, or to prepare to comply, with any requirements in respect of smoke alarms or insulation imposed, or prospectively imposed, on landlords by regulations made under [section 138A](#DLM6866584) or [138B](#DLM6866586):
+- (ca) without limiting paragraph (c), to comply, or to prepare to comply, with any requirements in respect of smoke alarms imposed, or prospectively imposed, on landlords by regulations made under [section 138A](#DLM6866584):
+- (cb) without limiting paragraph (c), to comply, or to prepare to comply, with the healthy homes standards (including any prospective requirements of those standards):
 - (d) where the landlord has reasonable grounds to believe that a tenant of the room has failed to comply with his or her obligations as a tenant under this Act:
 - (e) the landlord wishes to confirm whether or not a tenant of the room has abandoned the tenancy:
 - (f) the landlord wishes to inspect the room and no entry for that purpose has been made within the last 4 weeks:
@@ -3134,7 +3145,8 @@ Residential Tenancies Act 1997 ss 137, 139 (Vic)
 <details><summary>Amendment history</summary>
 
 - Section 66S: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 66S(1)(ca): inserted, on 3 June 2016, by [section 20](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809503) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 66S(1)(ca): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 66S(1)(cb): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 
 </details>
 
@@ -3711,7 +3723,7 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 (2AA) Subsection (2) does not apply if the work order, or any part of the work order, relates to any of the following:
 
 - (a) smoke alarms:
-- (b) insulation:
+- (b) a failure to comply with the healthy homes standards:
 - (c) a failure to comply with a standard of fitness or other requirement applying by virtue of [section 120C](../1956/65-health-act-1956.md#DLM308431) of the Health Act 1956:
 - (d) a failure to comply with any other requirement relating to health or safety under any enactment.
 
@@ -3770,6 +3782,7 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 - Section 78(1A): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 78(1B): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 78(2AA): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 78(2AA)(b): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 78(2AAB): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 78(2AAC): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 78(2AAD): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -5122,6 +5135,7 @@ The chief executive is responsible for the general administration of this Act.
 - (a) the investigation of, and the conduct of research into, any matters generally affecting or that may affect the interests of parties to tenancy agreements, or any such matters arising in any particular case:
 - (b) the publication of reports, the dissemination of information, and the taking of such steps as the chief executive thinks proper for informing members of the public of the rights and obligations of parties to tenancy agreements and of the general operation of this Act:
 - (c) the giving of opinions and advice to persons on any provisions of this Act or of any other enactment or rule of law relating to tenancy agreements:
+- (ca) the monitoring and assessment of compliance by landlords with the healthy homes standards:
 - (d) the investigation, whether on the complaint of a party or not, of any alleged breach of this Act, or of any tenancy agreement, and the taking of such action, whether involving prosecution or other proceedings, negotiation, or arbitration, as the chief executive thinks proper:
 - (da) to supervise the operations of the office of the Tribunal and to work in close co-operation with the Registrar to ensure that disputes arising within the jurisdiction of the Tribunal are dealt with efficiently and expeditiously:
 - (db) the publication of comments about particular persons who are, or have been, landlords:
@@ -5136,6 +5150,7 @@ Residential Tenancies Act 1978–1981 s 11(1) (SA)
 - Section 123(1) heading: amended, on 18 August 1992, pursuant to [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 123(1): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 123(1)(b): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 123(1)(ca): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 123(1)(d): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 123(1)(da): inserted, on 1 October 2010, by [section 80](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991449) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 123(1)(db): inserted, on 1 July 2016, by [section 38](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681454) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -5153,6 +5168,7 @@ Residential Tenancies Act 1978–1981 s 11(1) (SA)
 - (a) the tenancy agreement and any variations or renewals of it (or copies):
 - (b) any reports of inspections of the premises carried out by or for the landlord during the tenancy (or copies):
 - (c) records of any maintenance or repair work carried out at the premises by or for the landlord during the tenancy (or copies):
+- (ca) the records or other documents that relate to the landlord’s compliance with the healthy homes standards and that are prescribed by regulations under [section 138B(5)](#DLM6866586):
 - (d) any notices or letters, emails, or other forms of correspondence between the landlord (or a person acting on the landlord’s behalf) and the tenant (or a person acting on the tenant’s behalf) in relation to the tenancy (or copies).
 
 (2) The chief executive may by notice in writing require a landlord to produce to the chief executive any specified documents, or any documents of a specified class, that the landlord is required to retain under subsection (1)(b) to (d).
@@ -5168,6 +5184,7 @@ Residential Tenancies Act 1978–1981 s 11(1) (SA)
 <details><summary>Amendment history</summary>
 
 - Section 123A: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 123A(1)(ca): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 
 </details>
 
@@ -5204,6 +5221,18 @@ If a document is produced to the chief executive under [section 123A](#DLM689525
 <details><summary>Amendment history</summary>
 
 - Section 123C: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="LMS215528"></a>
+
+#### 123CA Programmes of inspections to monitor and assess compliance with healthy homes standards
+
+The chief executive may, for the purposes of the chief executive’s function under [section 123(1)(ca)](#DLM95965), prepare and implement programmes for inspecting premises (including fixtures, fittings, and chattels in them) or facilities.
+
+<details><summary>Amendment history</summary>
+
+- Section 123CA: inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 
 </details>
 
@@ -5273,11 +5302,18 @@ If a document is produced to the chief executive under [section 123A](#DLM689525
 - (a) that there has been a breach of the tenancy agreement or a breach of this Act in relation to the tenancy; and
 - (b) that the inspection is reasonably necessary for the purposes of the chief executive’s functions or powers under this Act in relation to the breach.
 
-(3) The Tribunal’s authorisation may be given subject to conditions, which must be set out in the order.
+(2A) The chief executive may, for the purpose of implementing a programme of inspections prepared under [section 123CA](#LMS215528), apply to the Tribunal for an order authorising an inspection under [section 123D](#DLM6895267).
+
+(2B) The Tribunal may make an order authorising the inspection if it is satisfied that the chief executive has reasonable grounds for believing that the order is reasonably necessary for the purpose of implementing the programme.
+
+(3) The Tribunal’s authorisation under subsection (2) or (2B) may be given subject to conditions, which must be set out in the order.
 
 <details><summary>Amendment history</summary>
 
 - Section 123E: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 123E(2A): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 123E(2B): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 123E(3): amended, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 
 </details>
 
@@ -5750,25 +5786,61 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 <a id="DLM6866586"></a>
 
-#### 138B Regulations in respect of insulation
+#### 138B Healthy homes standards
 
-(1) The Governor-General may, by Order in Council, make regulations imposing on landlords requirements in respect of insulation for the purposes of [section 45(1)(bb) or (bc)](#DLM95099) or [66I(1)(bb)](#DLM3283910).
+(1) The Governor-General may, by Order in Council, make regulations that provide for, in accordance with this section, standards (the **healthy homes standards**) with which landlords must comply for the purposes of [section 45(1)(bb)](#DLM95099) or [66I(1)(bb)](#DLM3283910).
 
-(2) Regulations under this section may do the following:
+(2) The healthy homes standards may include any of the following:
 
-- (a) impose different requirements for different descriptions of landlords, premises, areas in New Zealand, or other circumstances:
-- (b) impose requirements on all landlords or requirements that apply only for particular descriptions of landlords, premises, areas in New Zealand, or other circumstances:
-- (c) impose requirements that are subject to exceptions.
+- (a) standards about the indoor temperatures that must be capable of being achieved in the premises:
+- (b) standards about other outcomes (for example, levels of moisture or humidity) that must be capable of being achieved in the premises and that may be affected by any of the things referred to in paragraph (c)(i) to (vii):
+- (c) standards imposing requirements in relation to any of the following:
+  - (i) heating:
+  - (ii) insulation:
+  - (iii) ventilation:
+  - (iv) moisture ingress:
+  - (v) draught stopping:
+  - (vi) drainage:
+  - (vii) any material or other thing relating to a thing referred to in subparagraphs (i) to (vi).
 
-(3) The requirements that may be imposed by regulations under this section include the following (for example):
+(3) The requirements that may be imposed by standards under subsection (2)(c) include the following (for example):
 
-- (a) requirements that insulation (or any material or other item related to insulation) be installed in connection with ceilings, floors, or walls that are at premises:
-- (b) requirements about the inspection, maintenance, or replacement of insulation (or any material or other item related to insulation) that is installed in connection with ceilings, floors, or walls that are at premises:
-- (c) requirements about the quantities, locations, condition, types, or technical specifications of insulation (or any material or other item related to insulation) that is installed in connection with ceilings, floors, or walls that are at premises and requirements about methods of installation.
+- (a) requirements that things be installed or provided at the premises:
+- (b) requirements about the inspection, maintenance, or replacement of things that are installed or provided at the premises:
+- (c) requirements about the quantities, locations, condition, types, or technical specifications of things that are installed or provided at the premises and requirements about methods of installing or providing things at the premises.
+
+(4) Regulations under subsection (1) may—
+
+- (a) specify methods for determining whether standards have been complied with (including any assumptions that may be made for the purpose):
+- (b) include exceptions to standards.
+
+(5) The Governor-General may, by Order in Council, make regulations—
+
+- (a) prescribing information relating to the healthy homes standards that must be included in a landlord’s statement for the purposes of [section 13A(1CA)(b) or (1CB)(b)](#DLM95024):
+- (b) prescribing the records or other documents that must be retained by a landlord for the purposes of [section 123A(1)(ca)](#DLM6895256) (which may include records or other documents relating to work or other things done before the commencement of the tenancy).
+
+(6) Regulations under this section may—
+
+- (a) make different provisions for different descriptions of landlords, premises, areas in New Zealand, or other circumstances:
+- (b) make provisions applying to all landlords or provisions that apply only to particular descriptions of landlords, premises, areas in New Zealand, or other circumstances.
+
+(7) In this section, **premises**, in relation to a tenancy that is not a boarding house tenancy, includes facilities.
 
 <details><summary>Amendment history</summary>
 
-- Section 138B: inserted, on 3 June 2016, by [section 44(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681470) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 138B: replaced, on 1 July 2019, by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+
+</details>
+
+<a id="LMS215508"></a>
+
+#### 138C Powers to make regulations under sections 138A and 138B not limited by other enactments
+
+To avoid doubt, nothing in the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or in any other enactment relating to buildings, health, or safety, limits the provision that may be made by regulations under [section 138A](#DLM6866584) or [138B](#DLM6866586).
+
+<details><summary>Amendment history</summary>
+
+- Section 138C: inserted, on 1 July 2019, by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 
 </details>
 
@@ -6114,7 +6186,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | **Section** |  | **Amount**<br> **($)** |
 | --- | --- | --- |
 | [12](#DLM95015) | (Unlawful discrimination) | 4,000 |
-| [13A(1F)](#DLM95024) | (Non-compliance with section 13A(1A), etc) | 500 |
+| [13A(1F)](#DLM95024) | (Non-compliance with section [13A(1A), (1CA), or (1CB)](#DLM95024), etc) | 500 |
 | [16A(6)](#DLM3295054) | (Landlord failing to appoint agent when outside New Zealand for longer than 21 consecutive days) | 1,000 |
 | [17](#DLM95040) | (Requiring key money) | 1,000 |
 | [Section 17A](#LMS148340) | (Requiring letting fee) | 1,000 |
@@ -6133,7 +6205,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [40(3A)(d)](#DLM95088) | (Harassment of tenant or neighbour) | 2,000 |
 | [40(3A)(e)](#DLM95088) | (Tenant failing to ensure number of residents does not exceed maximum allowed) | 1,000 |
 | [44(2A)](#DLM95097) | (Assigning or subletting a tenancy when prohibited to do so or without the landlord’s written consent) | 1,000 |
-| [45(1A)](#DLM95099) | (Landlord’s failure to meet obligations in respect of cleanliness, maintenance, smoke alarms, insulation, or building, or health and safety requirements) | 4,000 |
+| [45(1A)](#DLM95099) | (Landlord’s failure to meet obligations in respect of cleanliness, maintenance, smoke alarms, the healthy homes standards, or buildings, health, and safety requirements) | 4,000 |
 | [45(2A)](#DLM95099) | (Landlord interfering with supply of services to premises) | 1,000 |
 | [46(3)](#DLM95501) | (Altering locks without consent of other party) | 1,000 |
 | [48(4)(a)](#DLM95504) | (Unlawful entry by landlord) | 1,000 |
@@ -6141,7 +6213,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [54(3)](#DLM95517) | (Retaliatory notice of termination) | 4,000 |
 | [61(5)](#DLM95530) | (Abandonment of premises without reasonable excuse) | 1,000 |
 | [66G(4)](#DLM3283908) | (Harassment of tenant in boarding house) | 2,000 |
-| [66I(4)](#DLM3283910) | (Landlord of boarding house failing to meet obligations in respect of cleanliness, maintenance, smoke alarms, insulation, or building, or health and safety requirements) | 4,000 |
+| [66I(4)](#DLM3283910) | (Landlord of boarding house failing to meet obligations in respect of cleanliness, maintenance, smoke alarms, the healthy homes standards, or buildings, health, and safety requirements) | 4,000 |
 | [66J(4)](#DLM3283911) | (Landlord of boarding house interfering with services or failing to advise that premises on the market) | 1,000 |
 | [66K(2)(b)](#DLM3283912) | (Interference, etc, with means of escape from fire) | 3,000 |
 | [66K(4)(b)](#DLM3283912) | (Using or permitting premises to be used for unlawful purposes) | 1,000 |
@@ -6155,10 +6227,11 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 1 July 2019, by [section 7(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512915) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Schedule 1A: amended, on 1 July 2019, by [section 7(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512915) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Schedule 1A: amended, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Schedule 1A: amended, on 12 December 2018, by [section 10](../2018/44-residential-tenancies-prohibiting-letting-fees-amendment-act-2018.md#LMS24569) of the Residential Tenancies (Prohibiting Letting Fees) Amendment Act 2018 (2018 No 44).
 - Schedule 1A: amended, on 1 July 2016, by [section 46(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Schedule 1A: amended, on 1 July 2016, by [section 46(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
-- Schedule 1A: amended, on 1 July 2016, by [section 46(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Schedule 1A: amended, on 1 July 2016, by [section 46(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Schedule 1A: amended, on 1 July 2016, by [section 46(5)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Schedule 1A: amended, on 1 July 2016, by [section 46(6)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
