@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Victims' Orders Against Violent Offenders Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 30 June 2014
 
@@ -58,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 **associate** means a person against whom a final non-contact order applies pursuant to a direction made under [section 12](#DLM5956614)
 
-**child** means a boy or girl under the age of 14 years
+**child** means a person under the age of 14 years
 
 **court** means the District Court, and includes a District Court Judge
 
@@ -105,11 +105,13 @@ In this Act, unless the context otherwise requires,—
 
 **violent offender** or **offender** has the meaning given to it by [section 5](#DLM5228084)
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years, but does not include a person who is or has been married or is in a civil union.
+**young person** means a person of or over the age of 14 years but under 18 years.
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **child**: amended, on 1 July 2019, by [section 58(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158752) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 4 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **young person**: replaced, on 1 July 2019, by [section 58(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158752) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -147,7 +149,7 @@ This Act binds the Crown.
 
 (2) However, a victim may not make an application under subsection (1) if—
 
-- (a) there is in force a protection order against the offender made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and the victim is a protected person under that order; or
+- (a) there is in force a protection order against the offender made under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) and the victim is a protected person under that order; or
 - (b) there is in force a restraining order against the offender made under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) for the protection of the victim.
 
 (3) An application under subsection (1) may be made—
@@ -155,7 +157,14 @@ This Act binds the Crown.
 - (a) without notice, if the court is satisfied that the delay that would be caused by proceeding on notice would or might entail undue hardship for the victim; or
 - (b) on notice.
 
-(4) For the purposes of subsection (2), **protected person** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+(4) For the purposes of subsection (2), **protected person** has the meaning given to it by [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 7(4): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM5228092"></a>
 
@@ -628,6 +637,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 9](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158753)
+
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 13](../2018/50-courts-matters-act-2018.md#DLM7371889)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
