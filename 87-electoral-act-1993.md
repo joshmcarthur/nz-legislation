@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2019-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 April 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 17 August 1993
 
@@ -52,7 +52,7 @@ This Act may be cited as the Electoral Act 1993.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101) and 5, [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834) brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
+- Section 2(2): [section 3](#DLM307525), [Parts 1–3](#DLM308101) and [5](#DLM308817), [sections 267](#DLM310486), [269](#DLM310497), and [270](#DLM310498), and [Schedule 1](#DLM310834) brought into force, on 17 December 1993, by declaration in the *Gazette* 1993, p 3753.
 
 </details>
 
@@ -217,7 +217,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **public notice** or **public notification** means a notice printed in some newspaper circulating in the district intended to be affected by the notice
 
-**public place** has the same meaning as in section 2 of the Summary Offences Act 1981
+**public place** has the same meaning as in [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981
 
 **public servant**—
 
@@ -4964,7 +4964,7 @@ If the Electoral Commission is required in accordance with this Act to supply in
 
 (2) Without limiting the discretion conferred on the Electoral Commission by subsection (1), the Electoral Commission may on the production of—
 
-- (a) a protection order that is in force under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) in respect of any person; or
+- (a) a protection order that is in force under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) in respect of any person; or
 - (aa) a restraining order that is in force under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) in respect of any person; or
 - (b) a statutory declaration from a constable to the effect that he or she believes that the personal safety of a person or of a person’s family could be prejudiced by the publication of that person’s name,—
 
@@ -4978,6 +4978,7 @@ exercise in respect of that person’s name, and without further evidence or inq
 - Section 115(2): amended, on 1 July 2012, by [section 52(13)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 115(2): amended, on 1 July 2012, by [section 52(18)(f)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 115(2)(a): substituted, on 1 July 1996, by [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (1995 No 86).
+- Section 115(2)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 115(2)(aa): inserted, on 1 January 1998, by [section 45](../1997/92-harassment-act-1997.md#DLM417799) of the Harassment Act 1997 (1997 No 92).
 - Section 115(2)(b): substituted, on 17 August 2011, by [section 15](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367629) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
@@ -8658,7 +8659,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $13,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $13,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
@@ -8669,7 +8670,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
+- Section 204B(1)(d): amended, on 1 July 2019, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
 
 </details>
 
@@ -9199,8 +9200,8 @@ Every person is guilty of—
 
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-- (a) $27,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $54,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (a) $27,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $54,900 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -9209,8 +9210,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
-- Section 205C(1)(b): amended, on 1 July 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
+- Section 205C(1)(a): amended, on 1 July 2019, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
+- Section 205C(1)(b): amended, on 1 July 2019, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
 
 </details>
 
@@ -9632,10 +9633,10 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,152,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $27,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) $1,169,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $27,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $27,100 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $27,500 for each electoral district contested by a candidate for the party.
 
 (3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
@@ -9644,9 +9645,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2018, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
-- Section 206C(1)(b): amended, on 1 July 2018, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
-- Section 206C(2): amended, on 1 July 2018, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
+- Section 206C(1)(a): amended, on 1 July 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
+- Section 206C(1)(b): amended, on 1 July 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
+- Section 206C(2): amended, on 1 July 2019, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
 
 </details>
 
@@ -10161,14 +10162,14 @@ Every person is guilty of—
 
 #### 206V Maximum amount of registered promoter's total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $325,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $330,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
 
 (2) The amount in subsection (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2018, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
+- Section 206V(1): amended, on 1 July 2019, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) of the Electoral (Expenditure Limit) Order 2019 (LI 2019/114).
 
 </details>
 
@@ -13857,7 +13858,7 @@ Vote by putting a tick in the circle immediately before the name of the candidat
 
 ### 16 Return of election expenses and election donations
 
-[s 210](#DLM1868345)
+s 210
 
 <details><summary>Amendment history</summary>
 
@@ -13869,7 +13870,7 @@ Vote by putting a tick in the circle immediately before the name of the candidat
 
 ### 17 Return of electorate donations
 
-[s 214H(1)(b)](#DLM6013353)
+s 214H(1)(b)
 
 <details><summary>Amendment history</summary>
 
@@ -14628,15 +14629,17 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Electoral (Expenditure Limit) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/114-electoral-expenditure-limit-order-2019.md) (LI 2019/114)
+
 Local Electoral Matters Act 2019 (2019 No 7): [Part 2](../2019/7-local-electoral-matters-act-2019.md#LMS31191)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 [Electoral (Integrity) Amendment Act 2018](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7514001) (2018 No 39)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 40](../2018/27-statutes-amendment-act-2018.md#DLM7227104)
-
-[Electoral (Expenditure Limit) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) (LI 2018/77)
 
 [Electoral Amendment Act 2017](../2017/9-electoral-amendment-act-2017.md#DLM6963338) (2017 No 9)
 
