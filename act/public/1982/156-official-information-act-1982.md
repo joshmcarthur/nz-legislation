@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 17 December 1982
 
@@ -1591,8 +1591,6 @@ New Zealand Pork Industry Board
 
 New Zealand Post Limited
 
-New Zealand Racing Board
-
 New Zealand Security Intelligence Service
 
 New Zealand Standards Approval Board
@@ -1610,6 +1608,8 @@ Public Advisory Committee on Disarmament and Arms Control
 Public Trust
 
 Queen Elizabeth the Second National Trust
+
+Racing Industry Transition Agency
 
 Radiation Safety Advisory Council
 
@@ -1750,7 +1750,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 New Zealand Potato Board: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 New Zealand Poultry Board: repealed, on 1 April 1989, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/4-poultry-board-act-repeal-act-1989.md) of the Poultry Board Act Repeal Act 1989 (1989 No 4).
 - Schedule 1 New Zealand Racing Authority: repealed, on 1 August 1992, by section 41 of the Racing Amendment Act 1992 (1992 No 41).
-- Schedule 1 New Zealand Racing Board: inserted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
+- Schedule 1 New Zealand Racing Board: repealed, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Schedule 1 New Zealand Racing Industry Board: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Schedule 1 New Zealand Standards Approval Board: inserted, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: inserted, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
@@ -1774,9 +1774,9 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Public Advisory Committee on Disarmament and Arms Control: inserted, on 8 June 1987, by [section 27](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115176) of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987 (1987 No 86).
 - Schedule 1 Public Trust: inserted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 Public Trust Office Investment Board: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Schedule 1 Racing Industry Transition Agency: inserted, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Schedule 1 Radiation Protection Advisory Council: repealed: on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule 1 Radiation Safety Advisory Council: inserted: on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
-- Schedule 1 The Radio Company Limited: repealed, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Schedule 1 Radio New Zealand Limited: replaced, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
 - Schedule 1 Raspberry Marketing Council: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Raspberry Marketing Export Authority: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
@@ -1799,6 +1799,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Television New Zealand Limited: inserted, on 29 November 1988, by section 9 of the State-Owned Enterprises Amendment Act (No 4) 1988 (1988 No 162).
 - Schedule 1 Temporary Safeguard Authorities appointed under the Temporary Safeguard Authorities Act 1987: repealed, on 12 November 2014, by [section 30](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587490) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Schedule 1 Testing Laboratory Registration Council: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Schedule 1 The Radio Company Limited: repealed, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Schedule 1 Timberlands West Coast Limited: repealed, on 1 December 2015, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Totalisator Agency Board: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Schedule 1 Tourist Hotel Corporation of New Zealand: repealed, on 23 March 1990, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
@@ -1900,6 +1901,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
