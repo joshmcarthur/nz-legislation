@@ -9,9 +9,9 @@ assent: "2015-11-18"
 
 # Returning Offenders (Management and Information) Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 18 November 2015
 
@@ -629,6 +629,45 @@ In this Part,—
 
 </details>
 
+<a id="LMS229719"></a>
+
+## Part 3 Provisions relating to Oranga Tamariki Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 July 2019, by [section 52](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158738) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS229717"></a>
+
+#### 4 Commencement
+
+This Part comes into force on the date on which [section 39](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS161834) of the Oranga Tamariki Legislation Act 2019 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 July 2019, by [section 52](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158738) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS229718"></a>
+
+#### 5 Application of Part 1 of Schedule 1AA of Criminal Investigations (Bodily Samples) Act 1995 to certain returning offenders
+
+(1) For the purpose stated in [section 14(1)](#DLM6660071) of this Act, [Part 1](../1995/55-criminal-investigations-blood-samples-act-1995.md#LMS217693) of Schedule 1AA of the 1995 Act applies to a person aged 17 years—
+
+- (a) with all necessary modifications; and
+- (b) subject to the exclusions in subclause (2).
+
+(2) [Clauses 4(1)(a) and (b)](../1995/55-criminal-investigations-blood-samples-act-1995.md#LMS217678), [7](../1995/55-criminal-investigations-blood-samples-act-1995.md#LMS217682), [8](../1995/55-criminal-investigations-blood-samples-act-1995.md#LMS217684), [10](../1995/55-criminal-investigations-blood-samples-act-1995.md#LMS217687), [11](../1995/55-criminal-investigations-blood-samples-act-1995.md#LMS217690), and [12](../1995/55-criminal-investigations-blood-samples-act-1995.md#LMS217692) of Schedule 1AA of the 1995 Act are excluded from the application of subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 1 July 2019, by [section 52](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158738) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
 **Reprints notes**
 
 ### 1 General
@@ -644,6 +683,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 7](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158739)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
