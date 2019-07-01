@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 June 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 7 August 2014
 
@@ -1219,41 +1219,29 @@ Schedule [1](#DLM5546582) contains transitional provisions relating to veterans 
 
 <a id="DLM5537967"></a>
 
-#### 65 Relationship between weekly income compensation and New Zealand superannuation or veteran's pension
+#### 65 Relationship between weekly income compensation and New Zealand superannuation or veteran’s pension
 
 (1) Subsection (2) applies to a veteran who—
 
 - (a) first becomes entitled to weekly income compensation before reaching New Zealand superannuation qualification age; and
 - (b) has been entitled to it for 24 months or longer before reaching that age.
 
-(2) Such a veteran loses his or her entitlement to weekly income compensation on reaching that age.
+(2) The veteran loses entitlement to weekly income compensation on reaching that age.
 
-(3) Subsections (4) and (5) apply to a veteran who first becomes entitled to weekly income compensation 12 months or more, but less than 24 months, before reaching New Zealand superannuation qualification age.
+(3) Subsection (4) applies to a veteran who first becomes entitled to weekly income compensation—
 
-(4) Such a veteran is entitled to weekly income compensation for 24 months from the date of entitlement to the compensation.
-
-(5) However, the veteran's entitlement to the compensation is dependent on his or her making an election to be entitled, after reaching New Zealand superannuation qualification age, to the compensation, rather than to New Zealand superannuation or a veteran's pension under Part [6](#DLM5537987).
-
-(6) Subsections (7) and (8) apply to a veteran who first becomes entitled to weekly income compensation—
-
-- (a) within 12 months before reaching New Zealand superannuation qualification age; or
+- (a) less than 24 months before reaching New Zealand superannuation qualification age; or
 - (b) on or after reaching New Zealand superannuation qualification age.
 
-(7) Such a veteran is entitled to the weekly income compensation for a period of 12 months following the later of—
+(4) The veteran is entitled to weekly income compensation for 24 months from the date of entitlement to the compensation.
 
-- (a) the date of reaching New Zealand superannuation qualification age; or
-- (b) the date of entitlement to weekly income compensation.
+(5) Nothing in this section entitles a veteran to weekly income compensation if the veteran is not otherwise entitled to it under this Act.
 
-(8) The veteran is then entitled to the weekly income compensation for the next 12 months, if he or she makes an election to be entitled, during those 12 months, to the compensation, rather than to New Zealand superannuation or the veteran's pension under Part [6](#DLM5537987).
+<details><summary>Amendment history</summary>
 
-(9) Nothing in this section entitles a veteran to weekly income compensation if he or she is not otherwise entitled to it under this Act.
+- Section 65: replaced, on 1 July 2019, by [section 13](../2019/10-accident-compensation-amendment-act-2019.md#LMS31115) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
-(10) A veteran must make an election under subsection (5) or (8) within the period that is the later of the following:
-
-- (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the veteran has been notified of the amount of the weekly income compensation by VANZ, the review officer, or the appeal board, whichever is applicable in the veteran's case.
-
-(11) VANZ may allow a veteran to exercise or revoke an election under subsection (5) or (8) after the period specified in subsection (10) has ended, but only if VANZ is satisfied that the veteran's circumstances have changed significantly since the end of the period.
+</details>
 
 <a id="DLM5537973"></a>
 
@@ -1750,41 +1738,29 @@ Schedule [4](#DLM5546590) contains a consequential amendment to the Income Tax A
 
 <a id="DLM5602259"></a>
 
-#### 104 Relationship between weekly compensation and New Zealand superannuation or veteran's pension
+#### 104 Relationship between weekly compensation and New Zealand superannuation or veteran’s pension
 
 (1) Subsection (2) applies to a veteran who—
 
-- (a) first becomes entitled to weekly compensation before reaching the New Zealand superannuation qualification age; and
+- (a) first becomes entitled to weekly compensation before reaching New Zealand superannuation qualification age; and
 - (b) has been entitled to it for 24 months or longer before reaching that age.
 
-(2) Such a veteran loses his or her entitlement to weekly compensation on reaching that age.
+(2) The veteran loses entitlement to weekly compensation on reaching that age.
 
-(3) Subsections (4) and (5) apply to a veteran who first becomes entitled to weekly compensation 12 months or more, but less than 24 months, before reaching New Zealand superannuation qualification age.
+(3) Subsection (4) applies to a veteran who first becomes entitled to weekly compensation—
 
-(4) Such a veteran is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
-
-(5) However, the veteran's entitlement to the compensation is dependent on his or her making an election to be entitled, after reaching New Zealand superannuation qualification age, to the compensation, rather than to New Zealand superannuation or a veteran's pension under Part [6](#DLM5537987).
-
-(6) Subsections (7) and (8) apply to a veteran who first becomes entitled to weekly compensation—
-
-- (a) within 12 months before reaching New Zealand superannuation qualification age; or
+- (a) less than 24 months before reaching New Zealand superannuation qualification age; or
 - (b) on or after reaching New Zealand superannuation qualification age.
 
-(7) Such a veteran is entitled to the weekly compensation for a period of 12 months following the later of—
+(4) The veteran is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
 
-- (a) the date of reaching New Zealand superannuation qualification age; or
-- (b) the date of entitlement to weekly compensation.
+(5) Nothing in this section entitles a veteran to weekly compensation if the veteran is not otherwise entitled to it under this Act.
 
-(8) The veteran is then entitled to the weekly compensation for the next 12 months, if he or she makes an election to be entitled, during those 12 months, to the compensation, rather than to New Zealand superannuation or a veteran's pension under Part [6](#DLM5537987).
+<details><summary>Amendment history</summary>
 
-(9) Nothing in this section entitles a veteran to weekly compensation if he or she is not otherwise entitled to it under this Act.
+- Section 104: replaced, on 1 July 2019, by [section 14](../2019/10-accident-compensation-amendment-act-2019.md#LMS31117) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
-(10) A veteran must make an election under subsection (5) or (8) within the period that is the later of the following:
-
-- (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the veteran has been notified of the amount of the weekly compensation by VANZ, the review officer, or the appeal board, whichever is applicable in the veteran's case.
-
-(11) VANZ may allow a veteran to exercise or revoke an election under subsection (5) or (8) after the period specified in subsection (10) has ended, but only if VANZ is satisfied that the veteran's circumstances have changed significantly since the end of the period.
+</details>
 
 <a id="DLM5618914"></a>
 
@@ -5160,6 +5136,73 @@ In this Part,—
 
 (4) In determining for the purposes of [section 191(4)(c)](#DLM5537707) whether a person has met the residential qualification for New Zealand superannuation under [section 8(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113989) of the 2001 Act, the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
+<a id="LMS226767"></a>
+
+## Part 3 Provisions relating to Accident Compensation Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 1 July 2019, by [section 15](../2019/10-accident-compensation-amendment-act-2019.md#LMS31118) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS226762"></a>
+
+#### 18 Certain veterans may elect rules of former scheme: weekly income compensation
+
+(1) In this clause, **former provisions** means subsections (6) to (11) of [section 65](#DLM5537967) of this Act as they read immediately before the commencement of this clause.
+
+(2) This clause applies to a veteran who first became entitled to weekly income compensation—
+
+- (a) under the former provisions; and
+- (b) while the veteran was 64 years of age or older but not yet 65 years of age.
+
+(3) The veteran may make an election under subsection (8) of the former provisions in accordance with subsection (10) of the former provisions, and, if the veteran does so, the former provisions continue to apply to the veteran.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: inserted, on 1 July 2019, by [section 15](../2019/10-accident-compensation-amendment-act-2019.md#LMS31118) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS226764"></a>
+
+#### 19 Certain veterans may elect rules of former scheme: weekly compensation
+
+(1) In this clause, **former provisions** means subsections (6) to (11) of [section 104](#DLM5602259) of this Act as they read immediately before the commencement of this clause.
+
+(2) This clause applies to a veteran who first became entitled to weekly compensation—
+
+- (a) under the former provisions; and
+- (b) while the veteran was 64 years of age or older but not yet 65 years of age.
+
+(3) The veteran may make an election under subsection (8) of the former provisions in accordance with subsection (10) of the former provisions, and, if the veteran does so, the former provisions continue to apply to the veteran.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19: inserted, on 1 July 2019, by [section 15](../2019/10-accident-compensation-amendment-act-2019.md#LMS31118) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
+<a id="LMS226766"></a>
+
+#### 20 Certain other dependants may elect rules of former scheme
+
+(1) In this clause, **former provisions** means [clauses 60(6) to (9)](#DLM5602418) and [61](#DLM5602419) of Schedule 2 as they read immediately before the commencement of this clause.
+
+(2) This clause applies to any other dependant who first became entitled to weekly compensation—
+
+- (a) under the former provisions; and
+- (b) while the other dependant was 64 years of age or older but not yet 65 years of age.
+
+(3) The other dependant may make an election under [clause 60(8)](#DLM5602418) of the former provisions in accordance with [clause 61](#DLM5602419) of the former provisions, and, if the other dependant does so, the former provisions continue to apply to the other dependant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20: inserted, on 1 July 2019, by [section 15](../2019/10-accident-compensation-amendment-act-2019.md#LMS31118) of the Accident Compensation Amendment Act 2019 (2019 No 10).
+
+</details>
+
 <a id="LMS209703"></a>
 
 ## Part 4 Provision relating to Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019
@@ -6516,42 +6559,25 @@ For the purposes of this Part, any child of a veteran who is born within 12 mont
 
 #### 56 Relationship between surviving spouse's or partner's weekly compensation and New Zealand superannuation
 
-(1) Subclause (2) applies to a surviving spouse or partner who—
+<details><summary>Amendment history</summary>
 
-- (a) is entitled to weekly compensation immediately before reaching the New Zealand superannuation qualification age; and
-- (b) has been entitled to it for 12 months or longer before reaching that age.
+- Schedule 2 clause 56: repealed, on 1 July 2019, by [section 16(1)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31120) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
-(2) Such a surviving spouse or partner is entitled to the weekly compensation if he or she makes an election to be entitled to it, rather than to New Zealand superannuation.
+</details>
 
-(3) Subclauses (4) and (5) apply to a surviving spouse or partner who becomes entitled to weekly compensation—
-
-- (a) within 12 months before reaching New Zealand superannuation qualification age; or
-- (b) on or after reaching the New Zealand superannuation qualification age.
-
-(4) Such a surviving spouse or partner is entitled to the weekly compensation for a period of 12 months following the later of—
-
-- (a) the date of reaching the New Zealand superannuation qualification age; or
-- (b) the date of entitlement to weekly compensation.
-
-(5) The surviving spouse or partner then continues to be entitled to the weekly compensation if he or she makes an election to be entitled to it, rather than to New Zealand superannuation.
-
-(6) Nothing in this clause entitles a surviving spouse or partner to weekly compensation if he or she is not otherwise entitled to it under this schedule.
-
-2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 68
+*\[Repealed\]*
 
 <a id="DLM5602415"></a>
 
 #### 57 Election for purposes of clause 56
 
-(1) A surviving spouse or partner must make an election under clause [56](#DLM5602414)(2) or (5) within the period that is the latest of the following:
+<details><summary>Amendment history</summary>
 
-- (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the surviving spouse or partner has been notified of the amount of the weekly compensation by VANZ, the reviewer, or the Appeal Board, whichever is applicable in the surviving spouse's or partner's case; or
-- (c) before 1 month before the surviving spouse or partner reaches the New Zealand superannuation qualification age.
+- Schedule 2 clause 57: repealed, on 1 July 2019, by [section 16(1)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31120) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
-(2) VANZ may allow a surviving spouse or partner to exercise or revoke an election under clause [56](#DLM5602414)(2) or (5) after the period specified in subclause (1) has ended, but only if VANZ is satisfied that the surviving spouse's or partner's circumstances have changed significantly since the end of the period.
+</details>
 
-2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 69
+*\[Repealed\]*
 
 <a id="DLM5602416"></a>
 
@@ -6600,50 +6626,41 @@ For the purposes of this Part, any child of a veteran who is born within 12 mont
 
 <a id="DLM5602418"></a>
 
-#### 60 Relationship between other dependant's weekly compensation and New Zealand superannuation
+#### 60 Relationship between other dependant’s weekly compensation and New Zealand superannuation
 
 (1) Subclause (2) applies to any other dependant who—
 
-- (a) is entitled to weekly compensation immediately before reaching the New Zealand superannuation qualification age; and
+- (a) is entitled to weekly compensation immediately before reaching New Zealand superannuation qualification age; and
 - (b) has been entitled to it for 24 months or longer before reaching that age.
 
-(2) Such a dependant loses his or her entitlement to weekly compensation on reaching that age.
+(2) The dependant loses entitlement to weekly compensation on reaching that age.
 
-(3) Subclauses (4) and (5) apply to any other dependant who becomes entitled to weekly compensation 12 months or more, but less than 24 months, before reaching the New Zealand superannuation qualification age.
+(3) Subclause (4) applies to any other dependant who first becomes entitled to weekly compensation—
 
-(4) Such a dependant is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
+- (a) less than 24 months before reaching New Zealand superannuation qualification age; or
+- (b) on or after reaching New Zealand superannuation qualification age.
 
-(5) However, the other dependant's entitlement to the compensation is dependent on his or her making an election to be entitled to the compensation, rather than to New Zealand superannuation, after reaching the New Zealand superannuation qualification age.
+(4) The dependant is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
 
-(6) Subclauses (7) and (8) apply to any other dependant who becomes entitled to weekly compensation—
+(5) Nothing in this clause entitles any other dependant to weekly compensation if the dependant is not otherwise entitled to it under this Act.
 
-- (a) within 12 months before reaching the New Zealand superannuation qualification age; or
-- (b) on or after reaching the New Zealand superannuation qualification age.
+<details><summary>Amendment history</summary>
 
-(7) Such a dependant is entitled to the weekly compensation for a period of 12 months following the later of—
+- Schedule 2 clause 60: replaced, on 1 July 2019, by [section 16(2)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31120) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
-- (a) the date of reaching the New Zealand superannuation qualification age; or
-- (b) the date of entitlement to weekly compensation.
-
-(8) The other dependant is then entitled to the weekly compensation for the next 12 months, if he or she makes an election to be entitled to the compensation, rather than to New Zealand superannuation, for those next 12 months.
-
-(9) Nothing in this clause entitles any other dependant to weekly compensation if he or she is not otherwise entitled to it under this schedule.
-
-2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 72
+</details>
 
 <a id="DLM5602419"></a>
 
 #### 61 Election for purposes of clause 60
 
-(1) The other dependant must make an election under clause [60](#DLM5602418)(5) or (8) within the period that is the latest of the following:
+<details><summary>Amendment history</summary>
 
-- (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the other dependant has been notified of the amount of the weekly compensation by VANZ, the reviewer, or the Appeal Board, whichever is applicable in the other dependant's case; or
-- (c) before 1 month before the other dependant reaches New Zealand superannuation qualification age.
+- Schedule 2 clause 61: repealed, on 1 July 2019, by [section 16(2)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31120) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
-(2) VANZ may allow any other dependant to exercise or revoke an election under clause [60](#DLM5602418)(5) or (8) after the period specified in subclause (1) has ended, but only if VANZ is satisfied that the other dependant's circumstances have changed significantly since the end of the period.
+</details>
 
-2001 No 49 [Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541) cl 73
+*\[Repealed\]*
 
 <a id="DLM5602420"></a>
 
@@ -7351,6 +7368,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23): Part 2 [subpart 2](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206334)
 
 Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
+
+Accident Compensation Amendment Act 2019 (2019 No 10): Part 2 [subpart 2](../2019/10-accident-compensation-amendment-act-2019.md#LMS31121)
 
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45): [Part 2](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26085)
 
