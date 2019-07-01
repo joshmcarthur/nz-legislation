@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 1 July 2019
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -69,6 +69,22 @@ Title
 
 **care and protection resource panel** means a care and protection resource panel established pursuant to [section 428](#DLM155036)
 
+**care or protection order** means 1 or more of the following:
+
+- (a) an interim custody order described in [section 78(1) or (1A)](#DLM150069):
+- (b) an order described in [section 83(1)(a)](#DLM150083):
+- (c) an order described in [section 83(1)(b)](#DLM150083):
+- (d) an order described in [section 83(1)(c)](#DLM150083):
+- (e) a services order under [section 86](#DLM150089):
+- (f) an interim services order under [section 86A](#DLM150092):
+- (g) a restraining order under [section 87](#DLM150095):
+- (h) an interim restraining order under [section 88](#DLM150097):
+- (i) a support order under [section 91](#DLM150402):
+- (j) an interim support order under [section 92](#DLM150405):
+- (k) a custody order under [section 101](#DLM150420):
+- (l) an order under [section 110](#DLM150441) appointing a guardian of a child or young person:
+- (m) an interim guardianship order under [section 110AA](#LMS220814)
+
 **chief executive** means, subject to any enactment, the person holding office as the chief executive of the department
 
 **child** means a person under the age of 14 years
@@ -76,6 +92,23 @@ Title
 **child abuse** means the harming (whether physically, emotionally, or sexually), ill-treatment, abuse, neglect, or deprivation of any child or young person
 
 **child and family support service** means any organisation or body approved by the chief executive as a child and family support service pursuant to [section 396(3)](#DLM154552)
+
+**child welfare and protection agency** means—
+
+- (a) the department:
+- (b) the Department of Corrections:
+- (c) the Ministry of Health:
+- (d) the Ministry of Social Development:
+- (e) the Ministry of Education:
+- (f) the Ministry of Justice:
+- (g) the New Zealand Police:
+- (h) Housing New Zealand Corporation:
+- (i) every registered community housing provider (as defined in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992):
+- (j) every DHB:
+- (k) every school board (as defined in [section 15(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501651) of the Children’s Act 2014):
+- (l) every early childhood service (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (m) any person, body, or organisation that provides regulated services (as specified in [Schedule 1](../2014/40-vulnerable-children-act-2014.md#DLM6006325) of the Children’s Act 2014):
+- (n) any organisation or class of organisation designated as a child welfare and protection agency by regulations made under [section 447(1)(ga)(i)](#DLM155080)
 
 **Commissioner** means the Children's Commissioner continued under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003
 
@@ -89,7 +122,11 @@ Title
 
 **custody** means the right to possession and care of a child or young person
 
+**delegate** includes a subdelegate
+
 **department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
+
+**DHB** means an organisation established as a DHB (that is to say, as a district health board) by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
 **document** means a document in any form; and includes—
 
@@ -140,17 +177,34 @@ Title
 
 **health practitioner** has the same meaning as in [section 5](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
+**held**, in relation to information, includes—
+
+- (a) deemed, for the purposes of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), to be held (*see* [section 2(4) and (5)](../1982/156-official-information-act-1982.md#DLM64790) of that Act):
+- (b) held by officers or employees or members of organisations or entities that are not subject to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
+
 **hospital** has the same meaning as in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+
+**independent person** means—
+
+- (a) a practitioner registered under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) who provides health or disability support services:
+- (b) a children’s worker (as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Children’s Act 2014):
+- (c) a person or class of persons designated as an independent person by regulations made under [section 447(1)(ga)(ii)](#DLM155080)
+
+**iwi authority** means the authority that represents an iwi and that is recognised by the iwi as having authority to do so
 
 **iwi social service** means any incorporated body approved by the chief executive as an iwi social service pursuant to [section 396(1)](#DLM154552)
 
 **lay advocate** does not include any person who is a barrister or solicitor
+
+**mana tamaiti (tamariki)** means the intrinsic value and inherent dignity derived from a child’s or young person’s whakapapa (genealogy) and their belonging to a whānau, hapū, iwi, or family group, in accordance with tikanga Māori or its equivalent in the culture of the child or young person
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
 **near relative** means a grandparent, aunt, uncle, brother, or sister; and includes a brother or sister of the half-blood as well as of the full-blood
+
+**non-Schedule 1A offence** means an offence that is not specified in [Schedule 1A](#LMS224218) and that is within the jurisdiction of the Youth Court
 
 **parent**, in relation to a child, includes a step-parent of the child, but only if the step-parent shares responsibility for the day-to-day care of the child with a parent of the child
 
@@ -163,6 +217,8 @@ Title
 
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
+**related charge** means a charge for a non-Schedule 1A offence that the Youth Court has determined under [section 276AA(4)](#LMS225706) to be related to a charge for a Schedule 1A offence
+
 **residence**—
 
 - (a) means any residential centre, family home, group home, foster home, family resource centre, or other premises or place, approved or recognised for the time being by the chief executive as a place of care or treatment for the purposes of this Act; and
@@ -173,6 +229,8 @@ Title
   - (iii) *\[Repealed\]*
   - (iv) a children's health camp operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development
 
+**Schedule 1A offence** means an offence specified in [Schedule 1A](#LMS224218)
+
 **secure care**, in relation to a child or young person in a residence established under [section 364](#DLM154320), means containment in that residence within a locked room or enclosure with visible physical barriers
 
 **social worker** means a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department as a social worker
@@ -181,12 +239,26 @@ Title
 
 **subsequent child** means a child, born or unborn, who has a parent who is a person described in [section 18B](#DLM6889619)
 
+**tikanga Māori** means Māori customary law and practices
+
 **traffic offence** means—
 
 - (a) any offence against the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) or against any regulation, rule, or bylaw made under any of those Acts:
 - (b) any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
+**UNCROC** means the United Nations Convention on the Rights of the Child
+
 **victim** has the meaning given in [section 2B](#DLM6361801)
+
+**well-being**, in relation to a child or young person, includes the welfare of that person
+
+**whakapapa**, in relation to a person, means the multi-generational kinship relationships that help to describe who the person is in terms of their mātua (parents), and tūpuna (ancestors), from whom they descend
+
+**whanaungatanga**, in relation to a person, means—
+
+- (a) the purposeful carrying out of responsibilities based on obligations to whakapapa:
+- (b) the kinship that provides the foundations for reciprocal obligations and responsibilities to be met:
+- (c) the wider kinship ties that need to be protected and maintained to ensure the maintenance and protection of their sense of belonging, identity, and connection
 
 **working day** means a day of the week other than—
 
@@ -197,22 +269,13 @@ Title
   - (i) the day observed as the anniversary of the province in which the court is situated; and
   - (ii) any other day that is observed by the court as a court holiday
 
-**young person**,—
+**young person** means a person of or over the age of 14 years but under 18 years and also has an extended meaning that includes some young adults for certain purposes under [section 386AAA](#LMS223404)
 
-- (a) in [Parts 2 to 3A](#DLM149452), means a person of or over the age of 14 years but under the age of 18 years:
-- (b) in [Parts 4](#DLM152191) and [5](#DLM154027), means a person of or over the age of 14 years but under the age of 17 years:
-- (c) in every other provision in this Act, means a person to whom the provision applies because he or she is or was a young person within the meaning of either paragraph (a) or (b):
-- (d) in any provision in any other enactment that defines the term young person by reference to this section or the meaning in this Act,—
-  - (i) has the meaning given in paragraph (b) if the provision relates to—
-    - (A) a criminal investigation, the commission of an offence, or criminal proceedings; or
-    - (B) any process associated with a criminal investigation, the commission of an offence, or criminal proceedings; or
-    - (C) [Parts 4](#DLM152191) and [5](#DLM154027) of this Act; or
-  - (ii) in any other case, has the meaning given in paragraph (a)
-- (e) *\[Repealed\]*
+**youth advocate** means a barrister or solicitor appointed under [section 248A](#LMS222642) or [323](#DLM154035) to represent a child or young person
 
-**youth advocate** means a barrister or solicitor appointed pursuant to [section 323](#DLM154035) to represent a child or young person
+**youth justice co-ordinator** means a youth justice co-ordinator appointed by the chief executive pursuant to [section 425](#DLM155030)
 
-**youth justice co-ordinator** means a youth justice co-ordinator appointed by the chief executive pursuant to [section 425](#DLM155030).
+**youth justice residence** has the same meaning as in [section 365(4)](#DLM154326).
 
 (1A) In this Act, any reference to the chief executive includes a person who is a delegate of the chief executive or a subdelegate of that delegate irrespective of whether the provision in which the chief executive is referred to contains a reference to a delegate of the chief executive.
 
@@ -223,8 +286,8 @@ Title
 
 but nothing in this subsection shall—
 
-- (c) require or authorise any family group conference in respect of the alleged offence before or at any stage of the proceedings if, at the time the conference would otherwise be required, that person has attained the age of 18 years; or
-- (d) require any proceedings to be taken in the Youth Court if, at the time the charging document is filed, that person has attained the age of 18 years; or
+- (c) require or authorise any family group conference in respect of the alleged offence before or at any stage of the proceedings if, at the time the conference would otherwise be required, that person has attained the age of 19 years; or
+- (d) require any proceedings to be taken in the Youth Court if, at the time the charging document is filed, that person has attained the age of 19 years; or
 - (e) derogate from the provisions of [section 6](../2002/9-sentencing-act-2002.md#DLM135540) of the Sentencing Act 2002 (which shall apply in respect of proceedings under [Part 4](#DLM152191) as if the proving of a charge was a conviction).
 
 (3) Where any charging document is filed in the District Court pursuant to subsection (2)(d), [section 322](#DLM154033) shall apply, with all necessary modifications, to the proceedings.
@@ -236,10 +299,12 @@ but nothing in this subsection shall—
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **care and protection co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **care or protection order**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **child**: replaced, on 14 July 2017, by [section 7(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **child abuse**: inserted, on 8 January 1995, by [section 2(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **child and family support service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **child welfare and protection agency**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **Commissioner**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **community service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **convene**: inserted, on 8 January 1995, by [section 2(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -248,7 +313,9 @@ but nothing in this subsection shall—
 - Section 2(1) **Cultural Authority**: repealed, on 8 January 1995, by [section 2(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **cultural social service**: inserted, on 8 January 1995, by [section 2(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **cultural social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **delegate**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **department**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **DHB**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)of the Land Transport Act 1998 (1998 No 110).
@@ -257,19 +324,24 @@ but nothing in this subsection shall—
 - Section 2(1) **guardianship**: amended, on 1 July 2014, by [section 6(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 2(1) **guardianship**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 2(1) **health practitioner**: inserted, on 31 January 2018, by [section 4(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 2(1) **held**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **hospital**: inserted, on 31 January 2018, by [section 4(1)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
+- Section 2(1) **independent person**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
-- Section 2(1) **Iwi Authority**: repealed, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(1) **iwi authority**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **iwi social service**: inserted, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **iwi social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **mana tamaiti (tamariki)**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Minister**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **near relative**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **non-Schedule 1A offence**: inserted, on 1 July 2019, by [section 4](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS201475) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) **parent**: replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **permanent caregiver**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 2(1) **psychiatric hospital**: repealed, on 31 January 2018, by [section 4(2)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **purely indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 2(1) **related charge**: inserted, on 1 July 2019, by [section 4](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS201475) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 2010, by [section 5](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581865) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 2(1) **residence** paragraph (a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(i): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -277,22 +349,31 @@ but nothing in this subsection shall—
 - Section 2(1) **residence** paragraph (c)(ii): amended, on 31 January 2018, by [section 4(3)](../2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md#DLM6983908) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2016 (2016 No 75).
 - Section 2(1) **residence** paragraph (c)(iii): repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(iv): amended, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Section 2(1) **Schedule 1A offence**: inserted, on 1 July 2019, by [section 4](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS201475) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **social worker**: replaced, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **special guardian**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 2(1) **subsequent child**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 2(1) **summary offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 2(1) **tikanga Māori**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **traffic offence**: replaced, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 2(1) **traffic offence** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 2(1) **UNCROC**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **victim**: replaced, on 6 December 2014, by [section 4](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054007) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
+- Section 2(1) **well-being**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **whakapapa**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **whanaungatanga**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **working day**: replaced, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(1) **young person**: replaced, on 1 April 2017, by [section 4(1)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856711) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Section 2(1) **young person** paragraph (e): repealed, on 14 July 2017, by [section 7(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **young person**: replaced, on 1 July 2019, by [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **youth advocate**: replaced, on 1 July 2019, by [section 7(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **youth justice residence**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1A): inserted, on 1 April 2017, by [section 4(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856711) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 2(2): replaced, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(2)(c): amended, on 1 July 2019, by [section 7(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(2)(d): amended, on 1 July 2019, by [section 7(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(2)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(2)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(2)(e): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
@@ -363,59 +444,133 @@ This Act binds the Crown.
 
 <a id="DLM149436"></a>
 
-## Part 1 General objects, principles, and duties
+## Part 1 Purposes, principles, and duties
 
-### General objects
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: amended, on 1 July 2019, by [section 8](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064548) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+### Purposes
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2019, by [section 9](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064549) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM149438"></a>
 
-#### 4 Objects
+#### 4 Purposes
 
-The object of this Act is to promote the well-being of children, young persons, and their families and family groups by—
+(1) The purposes of this Act are to promote the well-being of children, young persons, and their families, whānau, hapū, iwi, and family groups by—
 
-- (a) establishing and promoting, and assisting in the establishment and promotion, of services and facilities within the community that will advance the well-being of children, young persons, and their families and family groups and that are—
-  - (i) appropriate having regard to the needs, values, and beliefs of particular cultural and ethnic groups; and
-  - (ii) accessible to and understood by children and young persons and their families and family groups; and
-  - (iii) provided by persons and organisations sensitive to the cultural perspectives and aspirations of different racial groups in the community:
-- (b) assisting parents, families, whanau, hapu, iwi, and family groups to discharge their responsibilities to prevent their children and young persons suffering harm, ill-treatment, abuse, neglect, or deprivation:
-- (c) assisting children and young persons and their parents, family, whanau, hapu, iwi, and family group where the relationship between a child or young person and his or her parents, family, whanau, hapu, iwi, or family group is disrupted:
-- (d) assisting children and young persons in order to prevent them from suffering harm, ill-treatment, abuse, neglect, and deprivation:
-- (e) providing for the protection of children and young persons from harm, ill-treatment, abuse, neglect, and deprivation:
-- (f) ensuring that where children or young persons commit offences,—
-  - (i) they are held accountable, and encouraged to accept responsibility, for their behaviour; and
-  - (ii) they are dealt with in a way that acknowledges their needs and that will give them the opportunity to develop in responsible, beneficial, and socially acceptable ways:
-- (g) encouraging and promoting co-operation between organisations engaged in providing services for the benefit of children and young persons and their families and family groups.
+- (a) establishing, promoting, or co-ordinating services that—
+  - (i) are designed to affirm mana tamaiti (tamariki), are centred on children’s and young persons’ rights, promote their best interests, advance their well-being, address their needs, and provide for their participation in decision making that affects them:
+  - (ii) advance positive long-term health, educational, social, economic, or other outcomes for children and young persons:
+  - (iii) are culturally appropriate and competently provided:
+- (b) supporting and protecting children and young persons to—
+  - (i) prevent them from suffering harm (including harm to their development and well-being), abuse, neglect, ill treatment, or deprivation or by responding to those things; or
+  - (ii) prevent offending or reoffending or respond to offending or reoffending:
+- (c) assisting families, whānau, hapū, iwi, and family groups to—
+  - (i) prevent their children and young persons from suffering harm, abuse, neglect, ill treatment, or deprivation or by responding to those things; or
+  - (ii) prevent their children or young persons from offending or reoffending or respond to offending or reoffending:
+- (d) assisting families and whānau, hapū, iwi, and family groups, at the earliest opportunity, to fulfil their responsibility to meet the needs of their children and young persons (including their developmental needs, and the need for a safe, stable, and loving home):
+- (e) ensuring that, where children and young persons require care under the Act, they have—
+  - (i) a safe, stable, and loving home from the earliest opportunity; and
+  - (ii) support to address their needs:
+- (f) providing a practical commitment to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (te Tiriti o Waitangi) in the way described in this Act:
+- (g) recognising mana tamaiti (tamariki), whakapapa, and the practice of whanaungatanga for children and young persons who come to the attention of the department:
+- (h) maintaining and strengthening the relationship between children and young persons who come to the attention of the department and their—
+  - (i) family, whānau, hapū, iwi, and family group; and
+  - (ii) siblings:
+- (i) responding to alleged offending and offending by children and young persons in a way that—
+  - (i) promotes their rights and best interests and acknowledges their needs; and
+  - (ii) prevents or reduces offending or future offending; and
+  - (iii) recognises the rights and interests of victims; and
+  - (iv) holds the children and young persons accountable and encourages them to accept responsibility for their behaviour:
+- (j) assisting young persons who are or have been in care or custody under the Act to successfully transition to adulthood in the ways provided in the Act.
+
+(2) In subsection (1)(c) and (d), **assisting**, in relation to any person or groups of persons, includes developing the capability of those persons or groups to themselves do the things for which assistance is being provided.
 
 1974 No 72 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 4: replaced, on 1 July 2019, by [section 9](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064549) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS216298"></a>
+
+#### 4A Well-being and best interests of child or young person
+
+(1) In all matters relating to the administration or application of this Act (other than [Parts 4](#DLM152191) and [5](#DLM154027) and [sections 351 to 360](#DLM154093)), the well-being and best interests of the child or young person are the first and paramount consideration, having regard to the principles set out in [sections 5](#DLM149440) and [13](#DLM149454).
+
+(2) In all matters relating to the administration or application of [Parts 4](#DLM152191) and [5](#DLM154027) and [sections 351 to 360](#DLM154093), the 4 primary considerations, having regard to the principles set out in [sections 5](#DLM149440) and [208](#DLM152193), are—
+
+- (a) the well-being and best interests of the child or young person; and
+- (b) the public interest (which includes public safety); and
+- (c) the interests of any victim; and
+- (d) the accountability of the child or young person for their behaviour.
+
+1989 No 24 [s 6](#DLM149441)
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 July 2019, by [section 10](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064552) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### General principles
 
 <a id="DLM149440"></a>
 
-#### 5 Principles to be applied in exercise of powers conferred by this Act
+#### 5 Principles to be applied in exercise of powers under this Act
 
-Subject to [section 6](#DLM149441), any court which, or person who, exercises any power conferred by or under this Act shall be guided by the following principles:
+(1) Any court that, or person who, exercises any power under this Act must be guided by the following principles:
 
-- (a) the principle that, wherever possible, a child's or young person's family, whanau, hapu, iwi, and family group should participate in the making of decisions affecting that child or young person, and accordingly that, wherever possible, regard should be had to the views of that family, whanau, hapu, iwi, and family group:
-- (b) the principle that, wherever possible, the relationship between a child or young person and his or her family, whanau, hapu, iwi, and family group should be maintained and strengthened:
-- (c) the principle that consideration must always be given to how a decision affecting a child or young person will affect—
-  - (i) the welfare of that child or young person; and
-  - (ii) the stability of that child's or young person's family, whanau, hapu, iwi, and family group:
-- (d) the principle that consideration should be given to the wishes of the child or young person, so far as those wishes can reasonably be ascertained, and that those wishes should be given such weight as is appropriate in the circumstances, having regard to the age, maturity, and culture of the child or young person:
-- (e) the principle that endeavours should be made to obtain the support of—
-  - (i) the parents or guardians or other persons having the care of a child or young person; and
-  - (ii) the child or young person himself or herself—
+- (a) a child or young person must be encouraged and assisted, wherever practicable, to participate in and express their views about any proceeding, process, or decision affecting them, and their views should be taken into account:
+- (b) the well-being of a child or young person must be at the centre of decision making that affects that child or young person, and, in particular,—
+  - (i) the child’s or young person’s rights (including those rights set out in UNCROC and the United Nations Convention on the Rights of Persons with Disabilities) must be respected and upheld, and the child or young person must be—
+    - (A) treated with dignity and respect at all times:
+    - (B) protected from harm:
+  - (ii) the impact of harm on the child or young person and the steps to be taken to enable their recovery should be addressed:
+  - (iii) the child’s or young person’s need for a safe, stable, and loving home should be addressed:
+  - (iv) mana tamaiti (tamariki) and the child’s or young person’s well-being should be protected by recognising their whakapapa and the whanaungatanga responsibilities of their family, whānau, hapū, iwi, and family group:
+  - (v) decisions should be made and implemented promptly and in a time frame appropriate to the age and development of the child or young person:
+  - (vi) a holistic approach should be taken that sees the child or young person as a whole person which includes, but is not limited to, the child’s or young person’s—
+    - (A) developmental potential; and
+    - (B) educational and health needs; and
+    - (C) whakapapa; and
+    - (D) cultural identity; and
+    - (E) gender identity; and
+    - (F) sexual orientation; and
+    - (G) disability (if any); and
+    - (H) age:
+  - (vii) endeavours should be made to obtain, to the extent consistent with the age and development of the child or young person, the support of that child or young person for the exercise or proposed exercise, in relation to that child or young person, of any power conferred by or under this Act:
+  - (viii) decisions about a child or young person with a disability—
+    - (A) should be made having particular regard to the child’s or young person’s experience of disability and any difficulties or discrimination that may be encountered by the child or young person because of that disability; and
+    - (B) should support the child’s or young person’s full and effective participation in society:
+- (c) the child’s or young person’s place within their family, whānau, hapū, iwi, and family group should be recognised, and, in particular, it should be recognised that—
+  - (i) the primary responsibility for caring for and nurturing the well-being and development of the child or young person lies with their family, whānau, hapū, iwi, and family group:
+  - (ii) the effect of any decision on the child’s or young person’s relationship with their family, whānau, hapū, iwi, and family group and their links to whakapapa should be considered:
+  - (iii) the child’s or young person’s sense of belonging, whakapapa, and the whanaungatanga responsibilities of their family, whānau, hapū, iwi, and family group should be recognised and respected:
+  - (iv) wherever possible, the relationship between the child or young person and their family, whānau, hapū, iwi, and family group should be maintained and strengthened:
+  - (v) wherever possible, a child’s or young person’s family, whānau, hapū, iwi, and family group should participate in decisions, and regard should be had to their views:
+  - (vi) endeavours should be made to obtain the support of the parents, guardians, or other persons having the care of the child or young person for the exercise or proposed exercise, in relation to that child or young person, of any power conferred by or under this Act:
+- (d) the child’s or young person’s place within their community should be recognised, and, in particular,—
+  - (i) how a decision affects the stability of a child or young person (including the stability of their education and the stability of their connections to community and other contacts), and the impact of disruption on this stability should be considered:
+  - (ii) networks of, and supports for, the child or young person and their family, whānau, hapū, iwi, and family group that are in place before the power is to be exercised should be acknowledged and, where practicable, utilised.
 
-  to the exercise or proposed exercise, in relation to that child or young person, of any power conferred by or under this Act:
-
-- (f) the principle that decisions affecting a child or young person should, wherever practicable, be made and implemented within a time-frame appropriate to the child's or young person's sense of time:
-- (g) the principle that decisions affecting a child or young person should be made by adopting a holistic approach that takes into consideration, without limitation, the child's or young person's age, identity, cultural connections, education, and health.
+(2) Subsection (1) is subject to [section 4A](#LMS216298).
 
 1974 No 72 ss 4A–4C; 1983 No 129 s 3
 
 <details><summary>Amendment history</summary>
 
-- Section 5(g): inserted, on 1 July 2014, by [section 5](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110520) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 5: replaced, on 1 July 2019, by [section 11](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287325) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -423,13 +578,13 @@ Subject to [section 6](#DLM149441), any court which, or person who, exercises an
 
 #### 6 Welfare and interests of child or young person paramount
 
-In all matters relating to the administration or application of this Act (other than [Parts 4](#DLM152191) and [5](#DLM154027) and [sections 351 to 360](#DLM154093)), the welfare and interests of the child or young person shall be the first and paramount consideration, having regard to the principles set out in [sections 5](#DLM149440) and [13](#DLM149454).
-
 <details><summary>Amendment history</summary>
 
-- Section 6: replaced, on 8 January 1995, by [section 3](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343895) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 6: repealed, on 1 July 2019, by [section 12](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064557) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 ### General duties
 
@@ -439,18 +594,35 @@ In all matters relating to the administration or application of this Act (other 
 
 (1) It is the duty of the chief executive to take such positive and prompt action and steps as will in the chief executive's opinion best ensure—
 
-- (a) that the objects of this Act are attained; and
-- (b) that those objects are attained in a manner that is consistent with the principles set out in [sections 5](#DLM149440) and [6](#DLM149441).
+- (a) that the purposes of this Act are attained; and
+- (b) that those purposes are attained in a manner that is consistent with the principles set out in [sections 4A](#LMS216298) and [5](#DLM149440).
 
 (2) In carrying out the duty imposed by subsection (1), the chief executive must—
 
 - (a) monitor, and advise the Minister on, the effect of social policies and social issues on children, young persons, families, whanau, hapu, iwi, and family groups:
 - (b) promote—
-  - (i) the establishment of services (including social work services, family support services, and community-based services designed to advance the welfare of children and young persons in the community or the home); and
+  - (i) the establishment of services (including social work services, family support services, and community-based services) designed to improve the well-being of and long-term outcomes for children and young persons; and
   - (ii) the adoption of policies (including the provision of financial support to parents, families, and family groups)—
 
   that are designed to provide assistance to children and young persons who lack adequate parental care, or require protection from harm, or need accommodation or social or recreational activities:
 
+- (bab) ensure, where practicable, that any services funded by the department to reduce the impact of early risk factors for future involvement in the care, protection, or youth justice systems under this Act are co-ordinated with other government-funded activities for improving outcomes for children, young persons, and families, or reducing the impact of those early risk factors so that those services and activities—
+  - (i) are unified under a shared strategy and set of outcomes with respect to children and young persons with those early risk factors; and
+  - (ii) adopt a common approach to evaluating the set of outcomes sought and, where possible, determining the return on investment by the Government in those services and activities; and
+  - (iii) are available to meet the needs of children and young persons of different ages and at different developmental stages, and include processes to support children and young persons to move between services and activities as they get older and develop:
+- (bac) comply with regulations (relating to standards of care) made under [section 447(1)(fa)](#DLM155080):
+- (bad) establish, amend, or replace, after consulting the State Services Commissioner, 1 or more complaints mechanisms to enable children and young persons, their parents, whānau, families, and caregivers—
+  - (i) to complain about actions or omissions under this Act or regulations made under this Act in relation to those children and young persons by the chief executive, the chief executive’s delegates, and employees of the department; and
+  - (ii) to receive responses to those complaints that are—
+    - (A) timely and fair; and
+    - (B) centred on the child or young person:
+- (bae) ensure that the policies and services provided by the department are informed by the outcomes of cases considered by the complaints process and the reviews of those outcomes undertaken in accordance with regulations made under [section 447(1)(fb)](#DLM155080):
+- (baf) develop and publish policies and practice standards in relation to the chief executive’s role in—
+  - (i) managing, and participating in, family group conferences; and
+  - (ii) giving effect to the conferences’ outcomes:
+- (bag) publish information, in any form or medium that the chief executive considers will be accessible to children and young persons in the care or custody of the chief executive and their parents, whānau, families, and caregivers, summarising—
+  - (i) the rights of children and young persons in the care or custody of the chief executive; and
+  - (ii) the standard of care they should expect from the department under this Act or regulations made under this Act:
 - (ba) in relation to child abuse,—
   - (i) promote, by education and publicity, among members of the public (including children and young persons) and members of professional and occupational groups, awareness of child abuse, the unacceptability of child abuse, the ways in which child abuse may be prevented, the need to report cases of child abuse, and the ways in which child abuse may be reported; and
   - (ii) develop and implement protocols for agencies (both governmental and non-governmental) and professional and occupational groups in relation to the reporting of child abuse, and monitor the effectiveness of such protocols:
@@ -473,8 +645,16 @@ In all matters relating to the administration or application of this Act (other 
 (4) In this section, **in care** means—
 
 - (a) placed or detained in the custody or care of the chief executive, a person, a body, or an organisation under this Act; or
-- (b) remanded in the custody of the chief executive under [section 173](../2011/81-criminal-procedure-act-2011.md#DLM3360302) or [174](../2011/81-criminal-procedure-act-2011.md#DLM3360303) of the Criminal Procedure Act 2011; or
+- (b) remanded in the custody of the chief executive under [section 173](../2011/81-criminal-procedure-act-2011.md#DLM3360302), [174](../2011/81-criminal-procedure-act-2011.md#DLM3360303), or [175(1A)(a)](../2011/81-criminal-procedure-act-2011.md#DLM3360304) of the Criminal Procedure Act 2011; or
 - (c) detained in a residence under [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004.
+
+(5) To avoid doubt, a summary of rights published under subsection (2)(bag) cannot create new rights or detract from existing rights.
+
+(6) In section 7(2)(bad) and (bb),—
+
+**caregiver** includes a caregiver within the meaning given in [section 386AAA](#LMS223404)
+
+**young person** includes a young person within the meaning given in [section 386AAA](#LMS223404).
 
 1974 No 72 ss 5, 6
 
@@ -482,13 +662,58 @@ In all matters relating to the administration or application of this Act (other 
 
 - Section 7 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 7(1)(a): amended, on 1 July 2019, by [section 13(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(1)(b): amended, on 1 July 2019, by [section 13(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(1)(b): amended, on 1 July 2019, by [section 13(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2): amended, on 1 April 2017, by [section 6(1)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 7(2)(b)(i): replaced, on 1 July 2019, by [section 13(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(bab): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(bac): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(bad): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(bae): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(baf): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(bag): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(ba): inserted, on 1 July 1995, by [section 4(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343896) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 7(2)(bb): inserted, on 1 April 2017, by [section 6(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(2)(c)(iia): inserted, on 1 April 2017, by [section 6(3)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(3): inserted, on 1 April 2017, by [section 6(4)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(4): inserted, on 1 April 2017, by [section 6(4)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7(4)(b): amended, on 1 July 2019, by [section 13(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(5): inserted, on 1 July 2019, by [section 13(7)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(6): inserted, on 1 July 2019, by [section 13(7)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS216331"></a>
+
+#### 7AA Duties of chief executive in relation to Treaty of Waitangi (Tiriti o Waitangi)
+
+(1) The duties of the chief executive set out in subsection (2) are imposed in order to recognise and provide a practical commitment to the principles of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) (te Tiriti o Waitangi).
+
+(2) The chief executive must ensure that—
+
+- (a) the policies and practices of the department that impact on the well-being of children and young persons have the objective of reducing disparities by setting measurable outcomes for Māori children and young persons who come to the attention of the department:
+- (b) the policies, practices, and services of the department have regard to mana tamaiti (tamariki) and the whakapapa of Māori children and young persons and the whanaungatanga responsibilities of their whānau, hapū, and iwi:
+- (c) the department seeks to develop strategic partnerships with iwi and Māori organisations, including iwi authorities, in order to—
+  - (i) provide opportunities to, and invite innovative proposals from, those organisations to improve outcomes for Māori children, young persons, and their whānau who come to the attention of the department:
+  - (ii) set expectations and targets to improve outcomes for Māori children and young persons who come to the attention of the department:
+  - (iii) enable the robust, regular, and genuine exchange of information between the department and those organisations:
+  - (iv) provide opportunities for the chief executive to delegate functions under this Act or regulations made under this Act to appropriately qualified people within those organisations:
+  - (v) provide, and regularly review, guidance to persons discharging functions under this Act to support cultural competency as a best-practice feature of the department’s workforce:
+  - (vi) agree on any action both or all parties consider is appropriate.
+
+(3) One or more iwi or Māori organisations may invite the chief executive to enter into a strategic partnership.
+
+(4) The chief executive must consider and respond to any invitation.
+
+(5) The chief executive must report to the public at least once a year on the measures taken by the chief executive to carry out the duties in subsections (2) and (4), including the impact of those measures in improving outcomes for Māori children and young persons who come to the attention of the department under this Act and the steps to be taken in the immediate future.
+
+(6) A copy of each report under subsection (5) must be published on an Internet site maintained by the department.
+
+<details><summary>Amendment history</summary>
+
+- Section 7AA: inserted, on 1 July 2019, by [section 14](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064559) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -710,9 +935,12 @@ it is the duty of that court or, as the case requires, that person to ensure tha
 (2) In proceedings or a process to which this section applies,—
 
 - (a) the child or young person must be encouraged and assisted to participate in the proceedings or process to the degree appropriate for their age and level of maturity unless, in the view of a person specified in subsection (3), that participation is not appropriate, having regard to the matters to be heard or considered; and
+- (aa) except where [section 10](#DLM149449) (relating to proceedings) applies, the child or young person must be given reasonable assistance to understand the reasons for the proceedings or process, the options available to the decision-maker, and how these options could affect them; and
 - (b) the child or young person must be given reasonable opportunities to freely express their views on matters affecting them; and
 - (c) if a child or young person has difficulties in expressing their views or being understood (for example, because of their age or language, or because of a disability), support must be provided to assist them to express their views and to be understood; and
-- (d) any views that the child or young person expresses (either directly or through a representative) must be taken into account.
+- (d) any views that the child or young person expresses (either directly or through a representative) must be taken into account; and
+- (e) any written decision must set out the child’s or young person’s views and, if those views were not followed, include the reasons for not doing so; and
+- (f) the decision, the reasons for it, and how it will affect them must be explained to the child or young person.
 
 (3) The following persons must either perform the duties imposed by subsection (2)(a) to (c) or be satisfied, before undertaking any proceeding or process involving the child or young person, that those duties have been performed by another person:
 
@@ -721,21 +949,36 @@ it is the duty of that court or, as the case requires, that person to ensure tha
 - (c) for a planning process, the person directed by the court to prepare or review the plan:
 - (d) for any other process, the person responsible for taking the action or making the decision.
 
+(3A) In any proceeding or process,—
+
+- (a) the persons listed in subsection (3)(a) to (d) must perform the duty imposed by subsection (2)(d); and
+- (b) decision-makers must perform the duty imposed by subsection (2)(e); and
+- (c) decision-makers must perform the duty imposed by subsection (2)(f) or, within a reasonable period following the making of a decision, satisfy themselves that the duty has been performed by another person.
+
 (4) Despite anything to the contrary in this Act and subject to subsection (5), a person providing support to a child or young person under subsection (2)(c) is entitled to be present at a proceeding or a meeting relating to a process referred to in subsection (1) at which the child or young person is present, to continue to provide that support to them but for no other purpose.
 
 (5) If the person responsible for a proceeding or process referred to in subsection (1) considers it is impracticable or inappropriate for the person providing support to be present at the proceeding or meeting, that person may not be present.
 
-(6) This section is not limited by [section 5(d)](#DLM149440) (which sets out a principle relating to ascertaining, considering, and giving weight to the wishes of the child or young person).
+(6) This section is not limited by [section 5(1)(a)](#DLM149440) (which sets out a principle relating to ascertaining, considering, and giving weight to the wishes of the child or young person).
 
 (7) In this section, **support** includes support from a member of the child’s or young person’s family group or other person supporting the child or young person, a specialist service provider, or any other service under this Act.
+
+(8) A person who complies with [section 66K](#LMS220142) must be treated as having complied with this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 1 April 2017, by [section 8](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856725) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 11(2)(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(2)(aa): inserted, on 1 July 2019, by [section 15(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287331) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11(2)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11(2)(c): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(2)(d): replaced, on 1 July 2019, by [section 15(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287331) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(2)(e): inserted, on 1 July 2019, by [section 15(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287331) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(2)(f): inserted, on 1 July 2019, by [section 15(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287331) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(3A): inserted, on 1 July 2019, by [section 15(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287331) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11(4): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(6): amended, on 1 July 2019, by [section 15(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287331) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 11(8): inserted, on 1 July 2019, by [section 15(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287331) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -762,36 +1005,61 @@ Every health practitioner who carries out a medical examination of any child or 
 
 #### 13 Principles
 
-(1) Every court or person exercising powers conferred by or under this Part, [Part 3](#DLM151052) or [3A](#DLM151673), or [sections 341 to 350](#DLM154066), must adopt, as the first and paramount consideration, the welfare and interests of the relevant child or young person (as required by [section 6](#DLM149441)).
+(1) Every court or person exercising powers conferred by or under this Part, [Part 3](#DLM151052) or [3A](#DLM151673), or [sections 341 to 350](#DLM154066), must adopt, as the first and paramount consideration, the well-being and best interests of the relevant child or young person (as required by [section 4A(1)](#LMS216298)).
 
-(2) In determining the welfare and interests of a child or young person, the court or person must be guided by the principle that children and young people must be protected from harm and have their rights upheld, and also the principles in [section 5](#DLM149440) as well as the following principles:
+(2) In determining the well-being and best interests of the child or young person, the court or person must be guided by, in addition to the principles in [section 5](#DLM149440), the following principles:
 
-- (a) *\[Repealed\]*
-- (b) the principle that the primary role in caring for and protecting a child or young person lies with the child's or young person's family, whanau, hapu, iwi, and family group, and that accordingly—
-  - (i) a child's or young person's family, whanau, hapu, iwi, and family group should be supported, assisted, and protected as much as possible; and
-  - (ii) intervention into family life should be the minimum necessary to ensure a child's or young person's safety and protection:
-- (c) the principle that it is desirable that a child or young person live in association with his or her family, whanau, hapu, iwi, and family group, and that his or her education, training, or employment be allowed to continue without interruption or disturbance:
-- (d) where a child or young person is considered to be in need of care or protection, the principle that, wherever practicable, the necessary assistance and support should be provided to enable the child or young person to be cared for and protected within his or her own family, whanau, hapu, iwi, and family group:
-- (e) the principle that a child or young person should be removed from his or her family, whanau, hapu, iwi, and family group only if there is a serious risk of harm to the child or young person:
-- (f) where a child or young person is removed from his or her family, whanau, hapu, iwi, and family group, the principles that,—
-  - (i) wherever practicable, the child or young person should be returned to, and protected from harm within, that family, whanau, hapu, iwi, and family group; and
-  - (ii) where the child or young person cannot immediately be returned to, and protected from harm within, his or her family, whanau, hapu, iwi, and family group, until the child or young person can be so returned and protected he or she should, wherever practicable, live in an appropriate family-like setting—
-    - (A) that, where appropriate, is in the same locality as that in which the child or young person was living; and
-    - (B) in which the child's or young person's links with his or her family, whanau, hapu, iwi, and family group are maintained and strengthened; and
-  - (iii) where the child or young person cannot be returned to, and protected from harm within, his or her family, whanau, hapu, iwi, and family group, the child or young person should live in a new family group, or (in the case of a young person) in an appropriate family-like setting, in which he or she can develop a sense of belonging, and in which his or her sense of continuity and his or her personal and cultural identity are maintained:
-- (g) where a child or young person cannot remain with, or be returned to, his or her family, whanau, hapu, iwi, and family group, the principle that, in determining the person in whose care the child or young person should be placed, priority should, where practicable, be given to a person—
-  - (i) who is a member of the child's or young person's hapu or iwi (with preference being given to hapu members), or, if that is not possible, who has the same tribal, racial, ethnic, or cultural background as the child or young person; and
-  - (ii) who lives in the same locality as the child or young person:
-- (h) where a child or young person cannot remain with, or be returned to, his or her family, whanau, hapu, iwi, and family group, the principle that the child or young person should be given an opportunity to develop a significant psychological attachment to the person in whose care the child or young person is placed:
-- (i) where a child is considered to be in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), the principle set out in [section 208(g)](#DLM152193).
+- (a) it is desirable to provide early support and services to—
+  - (i) improve the safety and well-being of a child or young person at risk of harm:
+  - (ii) reduce the risk of future harm to that child or young person, including the risk of offending or reoffending:
+  - (iii) reduce the risk that a parent may be unable or unwilling to care for the child or young person:
+- (b) as a consequence of applying the principle in paragraph (a), any support or services provided under this Act in relation to the child or young person—
+  - (i) should strengthen and support the child’s or young person’s family, whānau, hapū, iwi, and family group to enable them to—
+    - (A) care for the child or young person or any other or future child or young person of that family or whānau; and
+    - (B) nurture the well-being and development of that child or young person; and
+    - (C) reduce the likelihood of future harm to that child or young person or offending or reoffending by them:
+  - (ii) should recognise and promote mana tamaiti (tamariki) and the whakapapa of the child or young person and relevant whanaungatanga rights and responsibilities of their family, whānau, hapū, iwi, and family group:
+  - (iii) should, wherever possible, be undertaken on a consensual basis and in collaboration with those involved, including the child or young person:
+- (c) if a child or young person is considered to be in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), the principle in [section 208(2)(g)](#DLM152193):
+- (d) a power under this Part that can be exercised without the consent of the persons concerned is to be exercised only to the extent necessary to protect a child or young person from harm or likely harm:
+- (e) assistance and support should be provided, unless it is impracticable or unreasonable to do so, to assist families, whānau, hapū, iwi, and family groups where—
+  - (i) there is a risk that a child or young person may be removed from their care; and
+  - (ii) in the other circumstances where the child or young person is, or is likely to be, in need of care and protection (for example, where a family group conference plan provides for assistance to be given to a child or parent to address a behavioural issue that may lead, or has led, to the child’s removal from the family):
+- (f) if a child or young person is identified by the department as being at risk of removal from the care of the members of their family, whānau, hapū, iwi, or family group who are the child’s or young person’s usual caregivers, planning for the child’s or young person’s long-term stability and continuity of living arrangements should—
+  - (i) commence early; and
+  - (ii) include steps to make an alternative care arrangement for the child or young person, should it be required:
+- (g) a child or young person should be removed from the care of the member or members of the child’s or young person’s family, whānau, hapū, iwi, or family group who are the child’s or young person’s usual caregivers only if there is a serious risk of harm to the child or young person:
+- (h) if a child or young person is removed in circumstances described in paragraph (g), the child or young person should, wherever that is possible and consistent with the child’s or young person’s best interests, be returned to those members of the child’s or young person’s family, whānau, hapū, iwi, or family group who are the child’s or young person’s usual caregivers:
+- (i) if a child or young person is removed in circumstances described in paragraph (g), decisions about placement should—
+  - (i) be consistent with the principles set out in [sections 4A(1)](#LMS216298) and [5](#DLM149440):
+  - (ii) address the needs of the child or young person:
+  - (iii) be guided by the following:
+    - (A) preference should be given to placing the child or young person with a member of the child’s or young person’s wider family, whānau, hapū, iwi, or family group who is able to meet their needs, including for a safe, stable, and loving home:
+    - (B) it is desirable for a child or young person to live with a family, or if that is not possible, in a family-like setting:
+    - (C) the importance of mana tamaiti (tamariki), whakapapa, and whanaungatanga should be recognised and promoted:
+    - (D) where practicable, a child or young person should be placed with the child’s or young person’s siblings:
+    - (E) a child or young person should be placed where the child or young person can develop a sense of belonging and attachment:
+- (j) a child or young person who is in the care or custody of the chief executive or a body or an organisation approved under [section 396](#DLM154552) should receive special protection and assistance designed to—
+  - (i) address their particular needs, including—
+    - (A) needs for physical and health care; and
+    - (B) emotional care that contributes to their positive self-regard; and
+    - (C) identity needs; and
+    - (D) material needs relating to education, recreation, and general living:
+  - (ii) preserve the child’s or young person’s connections with the child’s or young person’s—
+    - (A) siblings, family, whānau, hapū, iwi, and family group; and
+    - (B) wider contacts:
+  - (iii) respect and honour, on an ongoing basis, the importance of the child’s or young person’s whakapapa and the whanaungatanga responsibilities of the child’s or young person’s family, whānau, hapū, iwi, and family group:
+  - (iv) support the child or young person to achieve their aspirations and developmental potential:
+- (k) if a child or young person is placed with a caregiver under [section 362](#DLM154313), the chief executive, or, if applicable, a body or an organisation approved under [section 396](#DLM154552), should support the caregiver in order to enable the provision of the protection and assistance described in paragraph (j).
 
 1974 No 72 s 4
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1): inserted, on 1 July 2014, by [section 6(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110521) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 13(2): amended, on 1 July 2014, by [section 6(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110521) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 13(2)(a): repealed, on 1 July 2014, by [section 6(3)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110521) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 13(1): amended, on 1 July 2019, by [section 16(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064561) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 13(1): amended, on 1 July 2019, by [section 16(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064561) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 13(2): replaced, on 1 July 2019, by [section 16(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064561) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -801,38 +1069,54 @@ Every health practitioner who carries out a medical examination of any child or 
 
 #### 14 Definition of child or young person in need of care or protection
 
-(1) A child or young person is in need of care or protection within the meaning of this Part if—
+(1) A child or young person is **in need of care or protection** if—
 
-- (a) the child or young person is being, or is likely to be, harmed (whether physically or emotionally or sexually), ill-treated, abused, or seriously deprived; or
-- (b) the child's or young person's development or physical or mental or emotional well-being is being, or is likely to be, impaired or neglected, and that impairment or neglect is, or is likely to be, serious and avoidable; or
-- (ba) the child is a subsequent child of a parent to whom [section 18A](#DLM6889643) applies, and the parent has not demonstrated to the satisfaction of the chief executive (under section 18A) or the court (under [section 18C](#DLM6889625)) that he or she meets the requirements of section 18A(3); or
-- (c) serious differences exist between the child or young person and the parents or guardians or other persons having the care of the child or young person to such an extent that the physical or mental or emotional well-being of the child or young person is being seriously impaired; or
+- (a) the child or young person is suffering, or is likely to suffer, serious harm—
+  - (i) in the circumstances described in [section 14AA(1)](#LMS216359); or
+  - (ii) having regard to the circumstances described in [section 14AA(2)](#LMS216359); or
+- (b) the parents or guardians or the persons who have the care of the child or young person are unable to care for the child or young person; or
+- (c) the child is a subsequent child of a parent to whom [section 18A](#DLM6889643) applies and the parent has not demonstrated to the satisfaction of the chief executive (under section 18A) or the court (under section 18A(4)(a) or [18C](#DLM6889625)) that the parent meets the requirements of section 18A(3); or
 - (d) the child or young person has behaved, or is behaving, in a manner that—
-  - (i) is, or is likely to be, harmful to the physical or mental or emotional well-being of the child or young person or to others; and
-  - (ii) the child's or young person's parents or guardians, or the persons having the care of the child or young person, are unable or unwilling to control; or
-- (e) in the case of a child of or over the age of 10 years and under 14 years, the child has committed an offence or offences the number, nature, or magnitude of which is such as to give serious concern for the well-being of the child; or
-- (f) the parents or guardians or other persons having the care of the child or young person are unwilling or unable to care for the child or young person; or
-- (g) the parents or guardians or other persons having the care of the child or young person have abandoned the child or young person; or
-- (h) serious differences exist between a parent, guardian, or other person having the care of the child or young person and any other parent, guardian, or other person having the care of the child or young person to such an extent that the physical or mental or emotional well-being of the child or young person is being seriously impaired; or
-- (i) the ability of the child or young person to form a significant psychological attachment to the person or persons having the care of the child or young person is being, or is likely to be, seriously impaired because of the number of occasions on which the child or young person has been in the care or charge of a person (not being a person specified in subsection (2)) for the purposes of maintaining the child or young person apart from the child's or young person's parents or guardians.
+  - (i) is or is likely to be harmful to the physical or mental or emotional well-being of the child or young person or to others; and
+  - (ii) the child’s or young person’s parents, or the persons having the care of the child or young person, are unable or unwilling to control; or
+- (e) in the case of a child of or over the age of 10 years and under the age of 14 years, the child has committed an offence or offences of sufficient number, nature, or magnitude to cause serious concern for the well-being of the child.
 
-(2) The persons referred to in subsection (1)(i) are as follows:
-
-- (a) any person who has custody of the child or young person pursuant to the order of any court, whether or not that court is a court within the meaning of this Act:
-- (b) any person who has the child or young person in that person's care—
-  - (i) pursuant to an agreement under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035); or
-  - (ii) for the purpose of adoption, and the requirements of [section 6](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955 are being complied with:
-- (c) any person who is caring for the child or young person in—
-  - (i) any residential accommodation provided for children or young persons attending a registered school within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
-  - (ii) a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001.
+(2) Subsection (1)(a) must be applied in conjunction with [section 14AA](#LMS216359) (which describes the circumstances in which a child or young person is suffering, or is likely to suffer, serious harm).
 
 1974 No 72 s 27(2); 1977 No 126 s 7(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(ba): inserted, on 30 June 2016, by [section 7](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110523) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 14(1)(ba): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Section 14(2)(c): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 14: replaced, on 1 July 2019, by [section 17](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064562) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS216359"></a>
+
+#### 14AA Circumstances in which child or young person is suffering, or is likely to suffer, serious harm
+
+(1) For the purposes of [section 14(1)(a)(i)](#DLM149457), a child or young person is suffering, or is likely to suffer, **serious harm** if—
+
+- (a) the child or young person is being, or is likely to be, abused (whether physically, emotionally, or sexually), deprived, ill-treated, or neglected; or
+- (b) the parents or guardians or other persons who have the care of the child or young person are unwilling to care for, or have abandoned, them.
+
+(2) For the purposes of [section 14(1)(a)(ii)](#DLM149457), other circumstances that may constitute **serious harm**, or establish the likelihood of **serious harm**, include—
+
+- (a) a child’s or young person’s development or physical or mental or emotional well-being is being, or is likely to be, impaired or neglected, and that impairment or neglect is, or is likely to be, avoidable:
+- (b) the child or young person has been exposed to family violence (within the meaning of [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018)):
+- (c) serious differences exist between the child or young person and the parents or guardians or other persons who have the care of them:
+- (d) serious differences exist between a parent, guardian, or other person who has the care of the child or young person and any other parent, guardian, or other person who has the care of them.
+
+(3) For the purposes of applying [section 14(1)(a)](#DLM149457) and subsections (1) and (2), **serious harm** may occur (without limitation) as a result of—
+
+- (a) an incident; or
+- (b) 2 or more incidents that taken on their own would not be serious enough to constitute serious harm, but the cumulative effect of which is serious enough to cause serious harm; or
+- (c) the co-existence of different circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 14AA: inserted, on 1 July 2019, by [section 17](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064562) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 14AA(2)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -852,25 +1136,26 @@ For the purposes of this Act, it does not matter whether the conduct constitutin
 
 <a id="DLM149467"></a>
 
-#### 15 Reporting of ill-treatment or neglect of child or young person
+#### 15 Reporting of concerns to chief executive or constable
 
-Any person who believes that any child or young person has been, or is likely to be, harmed (whether physically, emotionally, or sexually), ill-treated, abused, neglected, or deprived may report the matter to the chief executive or a constable.
+Any person who believes that a child or young person has been, or is likely to be, harmed, ill-treated, abused, (whether physically, emotionally, or sexually), neglected, or deprived, or who has concerns about the well-being of a child or young person, may report the matter to the chief executive or a constable.
 
 <details><summary>Amendment history</summary>
 
-- Section 15: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Section 15: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 15: replaced, on 1 July 2019, by [section 18](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064566) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM149468"></a>
 
-#### 16 Protection of person reporting ill-treatment or neglect of child or young person
+#### 16 Providing information about safety or well-being of child or young person
 
-No civil, criminal, or disciplinary proceedings shall lie against any person in respect of the disclosure or supply, or the manner of the disclosure or supply, by that person pursuant to [section 15](#DLM149467) of information concerning a child or young person (whether or not that information also concerns any other person), unless the information was disclosed or supplied in bad faith.
+No civil, criminal, or disciplinary proceedings shall lie against any person in respect of the disclosure or supply, or the manner of the disclosure or supply, by that person under this Part, of information concerning a child or young person (whether or not that information also concerns any other person), unless the information was disclosed or supplied in bad faith.
 
 <details><summary>Amendment history</summary>
 
+- Section 16 heading: replaced, on 1 July 2019, by [section 19(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064568) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16: amended, on 1 July 2019, by [section 19(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064568) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 16: amended, on 8 January 1995, by [section 5](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343897) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
@@ -889,11 +1174,30 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 
 (2) If, after an investigation, the chief executive or constable reasonably believes that the child or young person is in need of care or protection, they must, as soon as practicable, notify a care and protection co-ordinator in accordance with [section 18](#DLM149472).
 
+(2A) If, after an investigation under subsection (1), a care and protection co-ordinator is not notified under subsection (2), the chief executive may, nevertheless,—
+
+- (a) undertake a further assessment or provide services to the child or young person, their family, or other persons having the care of the child or young person; or
+- (b) refer the child or young person, their family, or other persons having the care of the child or young person to other services provided by agencies or in the community; or
+- (c) take no further action, if the investigation under subsection (1) discloses no identifiable risk of harm that could be dealt with under this Act or if appropriate action has already been taken.
+
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 17(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 17(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 17(2A): inserted, on 1 July 2019, by [section 20](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064569) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS216375"></a>
+
+#### 18AAA Chief executive may make family group conference available in certain circumstances
+
+If the chief executive is not satisfied that a child or young person is in need of care or protection but believes that holding a family group conference would best assist in formulating a plan to help the child or young person, the chief executive may refer the case to a care and protection co-ordinator, who must convene a family group conference under [section 20](#DLM149478).
+
+<details><summary>Amendment history</summary>
+
+- Section 18AAA: inserted, on 1 July 2019, by [section 21](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064570) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -901,18 +1205,20 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 
 #### 18 Referral of care or protection cases to care and protection co-ordinator or youth justice co-ordinator
 
-(1) If the chief executive or a constable believes, after inquiry, that any child or young person is in need of care or protection (otherwise than on the ground specified in [section 14(1)(ba) or (e)](#DLM149457)), they must immediately report the matter to a care and protection co-ordinator, who must convene a family group conference under [section 20](#DLM149478).
+(1) If the chief executive or a constable believes, after inquiry, that any child or young person is in need of care or protection (otherwise than on the ground specified in [section 14(1)(c) or (e)](#DLM149457)), they must immediately report the matter to a care and protection co-ordinator, who must convene a family group conference under [section 20](#DLM149478).
 
 (2) If the chief executive suspects that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), the chief executive may refer the matter to the appropriate enforcement agency.
 
-(3) Where any enforcement officer believes, after inquiry, that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that enforcement officer shall forthwith report the matter to a youth justice co-ordinator, who after consulting with that enforcement officer, and if that enforcement officer believes that the making of an application for a declaration under [section 67](#DLM150051) in respect of that child is required in the public interest, shall convene a family group conference in accordance with [section 247](#DLM152971).
+(3) Where any enforcement officer believes, after inquiry, that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that enforcement officer shall forthwith report the matter to a youth justice co-ordinator, who after consulting with that enforcement officer, and if that enforcement officer believes that the making of an application for a care or protection order in respect of that child is required in the public interest, shall convene a family group conference in accordance with [section 247](#DLM152971).
 
 <details><summary>Amendment history</summary>
 
 - Section 18 heading: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 18(1): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18(1): amended, on 1 July 2019, by [section 22(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064572) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18(2): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18(3): amended, on 1 July 2019, by [section 22(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064572) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -936,18 +1242,18 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 
 (4) Following the assessment,—
 
-- (a) if subsection (5) applies, the chief executive must apply for a declaration under [section 67](#DLM150051) that the subsequent child is in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457); or
-- (b) in any other case, the chief executive must decide not to apply as described in paragraph (a), and must instead apply under [section 18C](#DLM6889625) for confirmation of the decision not to apply under [section 67](#DLM150051).
+- (a) if subsection (5) applies, the chief executive must apply for a care or protection order because the subsequent child is in need of care or protection on the ground in [section 14(1)(c)](#DLM149457); or
+- (b) in any other case, the chief executive must decide not to apply as described in paragraph (a), and must instead apply under [section 18C](#DLM6889625) for confirmation of the decision not to apply for a care or protection order.
 
 (5) The chief executive must apply as described in subsection (4)(a) if the chief executive is not satisfied that the person, following assessment under this section, has demonstrated that the person meets the requirements of subsection (3).
 
-(6) No family group conference need be held before any application referred to in subsection (4) is made to the court, and nothing in [section 70](#DLM150054) applies.
+(6) No family group conference need be held before any application referred to in subsection (4) is made to the court, and nothing in [section 70](#DLM150054) applies, but a family group conference must be held before a care or protection order (other than an interim order) is made.
 
 (7) This subsection applies to the parent of a subsequent child if, since the parent last became a person described in [section 18B](#DLM6889619),—
 
 - (a) the parent has been assessed under this section in relation to a subsequent child and, following that assessment,—
   - (i) the court has confirmed, under [section 18C](#DLM6889625), a decision made under subsection (4)(b); or
-  - (ii) the chief executive applied for a declaration under [section 67](#DLM150051) that the child was in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457), but the application was refused on the ground that the court was satisfied that the parent had demonstrated that the parent met the requirements of subsection (3); or
+  - (ii) the chief executive applied for a care or protection order because the child was in need of care or protection on the ground in [section 14(1)(c)](#DLM149457), but the application was refused on the ground that the court was satisfied that the parent had demonstrated that the parent met the requirements of subsection (3); or
 - (b) the parent was, before this section came into force, subject to an investigation carried out by a social worker under [section 17](#DLM149470) in relation to a child who would, at that time, have fallen within the definition of a subsequent child, and—
   - (i) the social worker did not at that time form the belief that the child was in need of care or protection on a ground in [section 14(1)(a) or (b)](#DLM149457) (as in force at that time); or
   - (ii) a family group conference was held, the parent addressed the concerns raised to the satisfaction of the chief executive, and the parent subsequently maintained care of the child.
@@ -958,12 +1264,16 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 - Section 18A(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 18A(3)(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 18A(4)(a): amended, on 1 July 2019, by [section 23(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064573) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(4)(b): amended, on 1 July 2019, by [section 23(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064573) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(4)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 18A(5): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(5): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(6): amended, on 1 July 2019, by [section 23(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064573) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(7): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(7)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(7)(a)(ii): amended, on 1 July 2019, by [section 23(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064573) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(7)(a)(ii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18A(7)(a)(ii): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 18A(7)(b): replaced, on 14 July 2017, by [section 23(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064573) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -981,37 +1291,46 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 
 (2) Subsection (1)(b) applies, in relation to a child or young person removed from the care of a person, if—
 
-- (a) the court has declared under [section 67](#DLM150051), or a family group conference has agreed, that the child or young person is in need of care or protection on a ground in [section 14(1)(a) or (b)](#DLM149457); and
+- (a) the court has declared under [section 67](#DLM150051) (as it read before the commencement of [section 42](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064615) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017) or decided on an application made under [section 68](#DLM150052), or a family group conference has agreed, that the child is in need of care or protection on a specified ground; and
 - (b) the court has made an order under [section 101](#DLM150420) (not being an order to which [section 102](#DLM150423) applies) or [110](#DLM150441) of this Act, or under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004; and
 - (c) the court has determined (whether at the time of the order referred to in paragraph (b) or subsequently), or, as the case requires, the family group conference has agreed, that there is no realistic possibility that the child or young person will be returned to the person’s care.
 
 (3) If a person is a person described in this section on more than 1 of the grounds listed in subsection (1), the references in [section 18A(3)](#DLM6889643) to the kind of harm that led a person to being a person described in this section is taken to be a reference to any or all of those kinds of harm.
+
+(4) In subsection (2)(a), **specified ground** means—
+
+- (a) the ground set out in [section 14(1)(a) and (b)](#DLM149457), as they read before the commencement of [section 17](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064562) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017; or
+- (b) in the case of a decision made on or after the commencement of [section 17](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064562) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017,—
+  - (i) the ground set out in [section 14(1)(a)](#DLM149457), in the circumstances set out in [section 14AA(1)(a) and (2)(a)](#LMS216359):
+  - (ii) the ground set out in [section 14(1)(b)](#DLM149457), in the circumstances set out in [section 14AA(2)(a)](#LMS216359).
 
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 18B(1)(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18B(1)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 18B(2)(a): replaced, on 1 July 2019, by [section 24(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064574) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18B(2)(c): amended, on 14 July 2017, by [section 24(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064574) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 18B(4): inserted, on 1 July 2019, by [section 24(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064574) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM6889625"></a>
 
-#### 18C Confirmation of decision not to apply for declaration under section 67
+#### 18C Confirmation of decision not to apply for care or protection order
 
 (1) An application under this section for confirmation of a decision under [section 18A(4)(b)](#DLM6889643) relating to the parent of a subsequent child must include—
 
 - (a) information showing that the person is a person to whom [section 18A](#DLM6889643) applies; and
 - (b) an affidavit by the person making the application setting out the circumstances of the application and the reasons for the person’s belief that the parent meets the requirements of [section 18A(3)](#DLM6889643).
 
-(2) The application must be served in accordance with [section 152(1)](#DLM151060) as if it were an application for a declaration under [section 67](#DLM150051).
+(2) The application must be served in accordance with [section 152(1)](#DLM151060) as if it were an application for a care or protection order.
 
 (3) When considering the application, the court may (but need not) give any person an opportunity to be heard on the application and, if it does, may appoint a barrister or solicitor (under [section 159](#DLM151084)) to represent the subsequent child.
 
 (4) After considering the application, the court may,—
 
-- (a) if subsection (5) applies, confirm the chief executive’s decision under [section 18A(4)(b)](#DLM6889643) not to apply for a declaration under [section 67](#DLM150051); or
+- (a) if subsection (5) applies, confirm the chief executive’s decision under [section 18A(4)(b)](#DLM6889643) not to apply for a care or protection order; or
 - (b) decline to confirm the chief executive’s decision under [section 18A(4)(b)](#DLM6889643), in which case [section 18D](#DLM6889654) applies; or
 - (c) dismiss the application on the ground that it does not relate to a person to whom [section 18A](#DLM6889643) applies; or
 - (d) adjourn the hearing and require the chief executive to—
@@ -1025,7 +1344,10 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 <details><summary>Amendment history</summary>
 
 - Section 18C: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 18C heading: amended, on 1 July 2019, by [section 25(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064575) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18C(1)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18C(2): amended, on 1 July 2019, by [section 25(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064575) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 18C(4)(a): amended, on 1 July 2019, by [section 25(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064575) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18C(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 18C(4)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 18C(4)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
@@ -1040,14 +1362,14 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 
 If, under [section 18C(4)(b)](#DLM6889625), the court declines to confirm the chief executive’s decision under [section 18A(4)(b)](#DLM6889643), the court must give written reasons for its decision, and the application for confirmation—
 
-- (a) must be treated as an application for a declaration under [section 67](#DLM150051) on the ground in [section 14(1)(ba)](#DLM149457); and
+- (a) must be treated as an application for a care or protection order made by the chief executive on the ground in [section 14(1)(c)](#DLM149457); and
 - (b) must be served and heard in accordance with [Part 3](#DLM151052) and the rules of court, except that, although [section 70](#DLM150054) does not apply, if a family group conference is convened pursuant to [section 72(3)](#DLM150060), the chief executive (or the chief executive’s representative) is entitled to attend the conference as if the chief executive were entitled to do so under [section 22(1)(a) to (h)](#DLM149480).
 
 <details><summary>Amendment history</summary>
 
 - Section 18D: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 18D: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Section 18D(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18D(a): amended, on 1 July 2019, by [section 26](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064576) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 18D(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -1058,10 +1380,10 @@ If, under [section 18C(4)(b)](#DLM6889625), the court declines to confirm the ch
 
 (1) Where—
 
-- (a) after inquiry, any body or organisation (including a government department or other agency of the Crown, or a local authority) concerned with the welfare of children and young persons; or
+- (a) after inquiry, any body or organisation (including a government department or other agency of the Crown, or a local authority) concerned with the well-being of children and young persons; or
 - (b) in any proceedings, any court—
 
-believes that any child or young person is in need of care or protection on 1 or more of the grounds specified in [section 14(1)](#DLM149457) (other than on the ground specified in section 14(1)(ba)), that body, organisation, or court may refer the matter to a care and protection co-ordinator.
+believes that any child or young person is in need of care or protection on 1 or more of the grounds specified in [section 14(1)](#DLM149457) (other than on the ground specified in section 14(1)(c)), that body, organisation, or court may refer the matter to a care and protection co-ordinator.
 
 (1A) Every referral pursuant to subsection (1) shall be accompanied by—
 
@@ -1093,8 +1415,10 @@ believes that any child or young person is in need of care or protection on 1 or
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 1 July 2019, by [section 27(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064577) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 19(1): amended, on 30 June 2016, by [section 10](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110530) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 19(1): amended, on 8 January 1995, by [section 7(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 19(1)(a): amended, on 1 July 2019, by [section 27(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064577) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 19(1A): inserted, on 8 January 1995, by [section 7(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 19(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 19(4): inserted, on 8 January 1995, by [section 7(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -1113,7 +1437,7 @@ Where, pursuant to this Part, a care and protection co-ordinator is authorised o
 
 #### 21 Care and protection co-ordinator to consult family, whanau, or family group on convening of family group conference
 
-Every care and protection co-ordinator shall, before convening any family group conference pursuant to this Part in respect of any child or young person,—
+(1) Every care and protection co-ordinator shall, before convening any family group conference pursuant to this Part in respect of any child or young person,—
 
 - (a) consult with a care and protection resource panel; and
 - (b) make all reasonable endeavours to consult with the child's or young person's family, whanau, or family group in relation to—
@@ -1122,6 +1446,14 @@ Every care and protection co-ordinator shall, before convening any family group 
   - (iii) the procedure to be adopted at the conference,—
 
   and, subject to [section 22](#DLM149480), shall, so far as it is practicable and consistent with the principles of this Act, give effect to the wishes of the child's or young person's family, whanau, or family group in relation to those matters.
+
+(2) Subsection (1)(a) does not apply if the family group conference is convened under [section 18AAA](#LMS216375).
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): inserted, on 1 July 2019, by [section 28](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064578) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM149480"></a>
 
@@ -1215,7 +1547,13 @@ Every care and protection co-ordinator shall, before convening any family group 
 
 (1) Subject to this Part, a family group conference may regulate its procedure in such manner as it thinks fit.
 
-(2) Subject to [section 5(f)](#DLM149440), a family group conference may from time to time be adjourned to a time and place determined by the conference.
+(2) Subject to [section 5(1)(b)(v)](#DLM149440), a family group conference may from time to time be adjourned to a time and place determined by the conference.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2): amended, on 1 July 2019, by [section 30](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064580) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM149487"></a>
 
@@ -1229,21 +1567,36 @@ The department shall provide such administrative services as may be necessary to
 
 The functions of a family group conference convened under this Part are as follows:
 
-- (a) to consider, in relation to the child or young person in respect of whom the conference was convened, such matters relating to the care or protection of that child or young person as the conference thinks fit:
-- (b) where the conference considers that the child or young person in respect of whom it was convened is in need of care or protection, to make such decisions or recommendations, and to formulate such plans, in relation to that child or young person as the conference considers necessary or desirable, having regard to the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454):
+- (a) to consider, in relation to the child or young person in respect of whom the conference was convened, such matters relating to the care or protection or well-being of that child or young person as the conference thinks fit:
+- (b) where the conference considers that the child or young person in respect of whom it was convened is in need of care or protection, or is in need of assistance to make such decisions or recommendations, and to formulate such plans, in relation to that child or young person as the conference considers necessary or desirable for the child’s or young person’s care, protection, needs, or well-being, having regard to the principles set out in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454):
 - (c) to review from time to time—
   - (i) the decisions and recommendations made, and the plans formulated, by that conference:
   - (ii) the implementation of any such decisions, recommendations, and plans.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(a): amended, on 1 July 2019, by [section 31(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064581) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 28(b): amended, on 1 July 2019, by [section 31(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064581) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 28(b): amended, on 1 July 2019, by [section 31(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064581) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM149489"></a>
 
 #### 29 Family group conference may make decisions and recommendations and formulate plans
 
-(1) A family group conference convened under this Part may make such decisions and recommendations and formulate such plans as it considers necessary or desirable in relation to the care or protection of the child or young person in respect of whom the conference was convened.
+(1) A family group conference convened under this Part may make such decisions and recommendations and formulate such plans as it considers necessary or desirable in relation to the care or protection or well-being of the child or young person in respect of whom the conference was convened.
 
-(2) In making such decisions and recommendations and formulating such plans, the conference shall have regard to the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
+(2) In making such decisions and recommendations and formulating such plans, the conference shall have regard to the principles set out in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454).
 
 (3) Every care and protection co-ordinator who convenes a family group conference shall cause to be made a written record of the details of the decisions and recommendations made, and the plans formulated, by that conference pursuant to this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 1 July 2019, by [section 32(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064582) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 29(2): amended, on 1 July 2019, by [section 32(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064582) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6891609"></a>
 
@@ -1271,6 +1624,9 @@ The functions of a family group conference convened under this Part are as follo
 
 (1) Where a family group conference makes any decision or recommendation, or formulates any plan, pursuant to [section 29(1)](#DLM149489) or subsection (4) of this section, the care and protection co-ordinator who convened that conference shall,—
 
+- (aaa) if the conference was convened under [section 18AAA](#LMS216375),—
+  - (i) communicate that decision, recommendation, or plan to the chief executive and to every person who will be directly involved in its implementation; and
+  - (ii) seek the agreement of the chief executive, and every other person, organisation, or body to whom that decision, recommendation, or plan is communicated under subparagraph (i), to that decision, recommendation, or plan.
 - (a) if the conference was convened on the basis of a report under [section 18(1)](#DLM149472),—
   - (i) communicate that decision, recommendation, or plan to—
     - (A) the person who made the report (**A**); or
@@ -1292,6 +1648,7 @@ The functions of a family group conference convened under this Part are as follo
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1)(aaa): inserted, on 1 July 2019, by [section 33](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064583) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 30(1)(a): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 30(1)(a)(i)(C): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -1370,13 +1727,14 @@ the care and protection co-ordinator who convened the conference—
 
 #### 34 Chief executive to give effect to decisions, recommendations, and plans of family group conference
 
-(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan for which agreement of a delegate of the chief executive is not secured under [section 30](#DLM149490)), and, unless the chief executive considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
+(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan for which agreement of a delegate of the chief executive is not secured under [section 30](#DLM149490)), and, unless the chief executive considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
 
 (2) The chief executive may, from time to time, make such grants or provide such financial assistance as may be necessary to give effect to any decision, recommendation, or plan made or formulated by a family group conference pursuant to this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 34 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 34(1): amended, on 1 July 2019, by [section 34](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064584) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 34(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 34(1): amended, on 30 June 2016, by [section 14](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110536) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 34(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -1394,10 +1752,11 @@ Where—
 - (b) agreement to that decision, recommendation, or plan has been secured under [section 30](#DLM149490); and
 - (c) the implementation of that decision, recommendation, or plan involves any action on the part of the Police,—
 
-unless the Police consider that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454) to do so, it is the duty of the Police to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
+unless the Police consider that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454) to do so, it is the duty of the Police to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
 
 <details><summary>Amendment history</summary>
 
+- Section 35: amended, on 1 July 2019, by [section 35](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064585) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 35: amended, on 30 June 2016, by [section 15](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110537) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
@@ -1513,7 +1872,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 #### 40 Warrant to remove child or young person
 
-(1) Where an application for a declaration under [section 67](#DLM150051) has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, where there are reasonable grounds for believing that the child or young person is—
+(1) Where an application for a care or protection order has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, where there are reasonable grounds for believing that the child or young person is—
 
 - (a) suffering, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm; or
 - (b) so seriously disturbed as to be likely—
@@ -1541,6 +1900,7 @@ issue a warrant authorising any constable, either by name or generally, or the c
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 1 July 2019, by [section 36](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064586) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 40(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 40(1): amended, on 1 October 2012, by [section 207(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 40(1A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
@@ -1660,12 +2020,13 @@ Where an application is made to the court under [section 44](#DLM150014), or a c
 - (a) make an order—
   - (i) directing that the child or young person be released from custody; and
   - (ii) subject to any order in force under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) and relating to who has the role of providing day-to-day care for the child or young person, directing that the role of providing day-to-day care for the child or young person be exercised by any person the court thinks fit:
-- (b) if an application for a declaration under [section 67](#DLM150051) has been made in respect of the child or young person, make an order under [section 78](#DLM150069) relating to the custody of the child or young person pending the determination of the application:
+- (b) if an application for a care or protection order has been made in respect of the child or young person, make an order under [section 78](#DLM150069) relating to the custody of the child or young person pending the determination of the application:
 - (c) make any order that it is empowered to make under [section 121](#DLM150478).
 
 <details><summary>Amendment history</summary>
 
 - Section 46(a)(ii): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 46(b): amended, on 1 July 2019, by [section 37](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064587) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -1719,7 +2080,7 @@ place the child or young person in the custody of the the chief executive (actin
 (2) Placement of a child or young person in the custody of the chief executive shall be sufficient authority for the detention of the child or young person by the delegate or in a residence under this Act until—
 
 - (a) the child or young person agrees to being returned to a parent or guardian or other person usually having the care of the child or young person who is willing to have the care of the child or young person; or
-- (b) an application is made to the court for a declaration under [section 67](#DLM150051) and the child or young person is brought before the court for the purpose of determining whether the child or young person is to be held in custody pending the disposal of the application; or
+- (b) an application is made to the court for a care or protection order and the child or young person is brought before the court for the purpose of determining whether the child or young person is to be held in custody pending the disposal of the application; or
 - (c) where the circumstances of the case indicate that the child or young person is, or may be, in need of care or protection, the expiry of 5 days after the day on which the child or young person was placed in custody, or in any other case, 3 days after that date—
 
 whichever first occurs.
@@ -1736,6 +2097,7 @@ whichever first occurs.
 - Section 48(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 48(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 48(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 48(2)(b): amended, on 1 July 2019, by [section 38](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064588) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 48(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
@@ -1911,11 +2273,11 @@ Where any person prepares a report pursuant to [section 52](#DLM150031) or [sect
 
 <a id="DLM150042"></a>
 
-#### 59 Application for production of documents relevant to investigation of whether child or young person in need of care or protection
+#### 59 Application for production of documents relevant to investigation of whether child or young person in need of care or protection or assistance under section 17(2A)
 
 (1) Subject to subsection (4), the chief executive or a constable may apply to the court for an order requiring a person to produce a document for inspection by the chief executive or that constable if—
 
-- (a) they believe on reasonable grounds that any person has, in that person’s possession, custody, or power, any document that contains, or they think is likely to contain, information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (otherwise than on the ground specified in [section 14(1)(e)](#DLM149457)); and
+- (a) they believe on reasonable grounds that any person has, in that person’s possession, custody, or power, any document that contains, or they think is likely to contain, information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (otherwise than on the ground specified in [section 14(1)(e)](#DLM149457)) or is in need of assistance under [section 17(2A)](#DLM149470); and
 - (b) that person has refused to allow that document to be inspected.
 
 (2) Subject to [section 60](#DLM150043), notice of an application under subsection (1) for an order for the production of a document shall be given by the applicant to the person in respect of whom the order is sought and to such other person or persons as the court directs.
@@ -1926,7 +2288,9 @@ Where any person prepares a report pursuant to [section 52](#DLM150031) or [sect
 
 <details><summary>Amendment history</summary>
 
+- Section 59 heading: amended, on 1 July 2019, by [section 39(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064589) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 59(1): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 59(1)(a): amended, on 1 July 2019, by [section 39(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064589) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 59(1)(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -1943,7 +2307,7 @@ Where any person prepares a report pursuant to [section 52](#DLM150031) or [sect
 
 #### 61 Court may order document to be produced
 
-(1) Where an application is made under [section 59](#DLM150042) for the production of any document, and the court is satisfied that the document contains information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)), the court may, subject to [section 59(4)](#DLM150042), order the person named in the application as the person who has the document in that person's possession, custody, or power to produce that document for inspection by the applicant.
+(1) Where an application is made under [section 59](#DLM150042) for the production of any document, and the court is satisfied that the document contains information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)) or is in need of assistance under [section 17(2A)](#DLM149470), the court may, subject to [section 59(4)](#DLM150042), order the person named in the application as the person who has the document in that person's possession, custody, or power to produce that document for inspection by the applicant.
 
 (2) The court may inspect any document for the purpose of determining whether to make an order under this section for the production of that document, and for that purpose may order that document to be produced to the court.
 
@@ -1951,6 +2315,7 @@ Where any person prepares a report pursuant to [section 52](#DLM150031) or [sect
 
 <details><summary>Amendment history</summary>
 
+- Section 61(1): amended, on 1 July 2019, by [section 40](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064590) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 61(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -2013,26 +2378,379 @@ A person to whom a document is produced for inspection under [section 61](#DLM15
 
 </details>
 
-<a id="DLM150049"></a>
-
-#### 66 Government departments may be required to supply information
-
-(1) Every government department, agent, or instrument of the Crown and every statutory body shall, when required, supply to a care and protection co-ordinator, the chief executive, or a constable such information as it has in its possession relating to any child or young person where that information is required—
-
-- (a) for the purposes of determining whether that child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)); or
-- (b) for the purposes of any proceedings under this Part.
-
-(2) No information obtained pursuant to subsection (1)—
-
-- (a) shall be used for the purposes of investigating any offence:
-- (b) shall be admissible as evidence in any proceedings other than proceedings under this Part.
-
-(3) Nothing in subsection (1) limits or affects the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+### Information sharing
 
 <details><summary>Amendment history</summary>
 
-- Section 66(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
-- Section 66(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Heading: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220124"></a>
+
+#### 65A Purpose of information sharing and principle for information sharing decisions
+
+(1) The purpose of [sections 66 to 66Q](#DLM150049) is to facilitate the gathering and sharing of information to achieve the purposes in [section 4(1)(a) to (j)](#DLM149438).
+
+(2) Persons carrying out functions under [sections 66 to 66Q](#DLM150049) must have regard to the principle that (because the well-being and best interests of a child or young person are the first and paramount consideration) the well-being and best interests of any child or young person, in general, take precedence over any duty of confidentiality owed by any person in relation to—
+
+- (a) the child or young person; or
+- (b) any person who is a family member of that child or young person or in a family relationship with that child or young person (within the meaning of [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 65A(2)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+<a id="DLM150049"></a>
+
+#### 66 Agencies to supply information
+
+(1) Every agency (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, which includes a person) must, on request, supply to the chief executive, a care and protection co-ordinator, or a constable any information held by the agency that may relate to or affect the safety or well-being of a child or young person, if the information is—
+
+- (a) required to determine whether a child or young person is in need of care or protection or assistance under [section 17(2) and (2A)](#DLM149470); or
+- (b) required for the purposes of any proceedings under this Part (including a family group conference).
+
+(2) Despite subsection (1), an agency may refuse to disclose any information that may be withheld on the grounds of legal professional privilege.
+
+(3) Information obtained under subsection (1)—
+
+- (a) must not be used for the purposes of investigating any offence; and
+- (b) is not admissible in any proceedings other than proceedings under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 66: replaced, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS219573"></a>
+
+#### 66A Disclosure of information obtained under section 66
+
+(1) The chief executive or a constable may disclose any information relating to a child or young person obtained under [section 66](#DLM150049) to a child welfare and protection agency or an independent person if the chief executive or constable reasonably believes that providing the information will fulfil any of the following purposes:
+
+- (a) preventing or reducing the risk of a child or young person being subject to harm, ill-treatment, abuse, neglect, or deprivation:
+- (b) making or contributing to an assessment of risk or need in relation to a child or young person, or a class of children or young persons:
+- (c) making, contributing to, or monitoring any support plan for a child or young person where the plan relates to the activities and functions of the department:
+- (d) preparing, implementing, or reviewing any prevention plan or strategy issued by the department:
+- (e) arranging, providing, or reviewing services facilitated by the department for a child or young person, or their family or whānau:
+- (f) carrying out any function in relation to family group conferences, children or young persons in care, or other functions relating to care or protection under this Part.
+
+(2) [Section 66(3)](#DLM150049) applies in respect of any information disclosed under this section as if it were disclosed under section 66(1).
+
+(3) In this section, **in care** has the same meaning as in [section 7(4)(b)](#DLM149444).
+
+<details><summary>Amendment history</summary>
+
+- Section 66A: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220125"></a>
+
+#### 66B Restrictions on disclosure of information under section 66A
+
+The chief executive or a constable may not disclose information to a child welfare and protection agency or an independent person under [section 66A](#LMS219573) if—
+
+- (a) the information was disclosed to the chief executive or constable in circumstances that would otherwise have put the person who disclosed the information in breach of the person’s duty of confidence under the rules of the profession in which they practise; and
+- (b) the chief executive or constable is aware, after making reasonable inquiries, that the disclosure would otherwise involve a breach of a duty of confidence of the kind referred to in paragraph (a) (whether as a result of being advised by the person disclosing the information or otherwise); and
+- (c) the person to whom the information relates or their representative has not consented to the disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Section 66B: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220126"></a>
+
+#### 66C Use and disclosure of personal information relating to child or young person or classes of children or young persons
+
+A child welfare and protection agency or an independent person that holds information relating to a child or young person or any class of children or young persons (including information contained in a dataset) may, irrespective of the purpose for which that information was collected,—
+
+- (a) use that information for the purposes of—
+  - (i) preventing or reducing the risk of a child or young person being subject to harm, ill-treatment, abuse, neglect, or deprivation; or
+  - (ii) making or contributing to an assessment of risk or need in relation to a child or young person, or any class of children or young persons; or
+  - (iii) making, contributing to, or monitoring any support plan for a child or young person, where the plan relates to the activities and functions of the department; or
+  - (iv) preparing, implementing, or reviewing any prevention plan or strategy issued by the department; or
+  - (v) arranging, providing, or reviewing services facilitated by the department for a child or young person and their family or whānau; or
+  - (vi) carrying out any function in relation to family group conferences, children or young persons in care, or other functions relating to care or protection under this Part; or
+- (b) disclose (whether on request or on the agency’s or independent person’s own initiative) that information to another child welfare and protection agency or an independent person if the agency or independent person disclosing the information reasonably believes that disclosing the information will assist the agency or independent person receiving the information to carry out any of the purposes described in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 66C: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220127"></a>
+
+#### 66D Public notification of information about combined datasets
+
+(1) To avoid doubt, a child welfare and protection agency may use information relating to a child or young person to produce, link, or analyse datasets of information and produce combined datasets.
+
+(2) If a child welfare and protection agency links or analyses datasets or produces combined datasets from more than 1 source, it must notify, at least once a year, on an Internet site maintained by the agency, an independent person, or a class of independent persons,—
+
+- (a) the types of information used in the combined datasets:
+- (b) the sources of those types of information:
+- (c) the purpose or purposes served by creating or analysing the combined datasets:
+- (d) the privacy safeguards relating to the use of the combined datasets.
+
+<details><summary>Amendment history</summary>
+
+- Section 66D: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220128"></a>
+
+#### 66E Application of sections 66F to 66J
+
+[Sections 66F to 66J](#LMS220135) do not apply until a Code for information sharing approved by the Minister under [section 66N(1)](#LMS220147) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 66E: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220135"></a>
+
+#### 66F Definitions
+
+In [sections 66G to 66J](#LMS220138),—
+
+**authorised child welfare and protection agency**, in relation to any of those provisions, means a child welfare and protection agency or a class of child welfare and protection agencies, authorised by the Code of information sharing to exercise powers or perform functions under the particular provision
+
+**authorised independent person** means, in relation to any of those provisions, an independent person or a class of independent persons, authorised by the Code of information sharing to exercise powers or perform functions under the particular provision
+
+**information relevant to the safety or well-being of a child or young person** includes information about—
+
+- (a) a member of the family of that child or young person; or
+- (b) any other person in a family relationship (within the meaning of [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018) with that child or young person; or
+- (c) any person who is likely to reside with the child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 66F: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 66F **information relevant to the safety or well-being of a child or young person** paragraph (b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+<a id="LMS220138"></a>
+
+#### 66G Requests for information by authorised child welfare and protection agencies or authorised independent persons from other authorised child welfare and protection agencies or authorised independent persons
+
+An authorised child welfare and protection agency or an authorised independent person (the **requestor**) may request another authorised child welfare and protection agency or an authorised independent person (the **provider**) to disclose to the requestor any information that the provider holds that is information relevant to the safety or well-being of—
+
+- (a) a particular child or young person and their family; or
+- (b) a class of children or young persons and their families.
+
+<details><summary>Amendment history</summary>
+
+- Section 66G: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220139"></a>
+
+#### 66H Duty of child welfare and protection agency or independent person receiving request under section 66G
+
+An authorised child welfare and protection agency or an authorised independent person—
+
+- (a) must comply with a request under [section 66G](#LMS220138) if, after receiving sufficient information from the requestor to make a decision, the provider reasonably believes that the information will assist the requestor to fulfil any of the purposes set out in [section 66A(1)](#LMS219573); but
+- (b) may decline the request if [section 66I](#LMS220140) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 66H: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220140"></a>
+
+#### 66I When request under section 66G may be declined
+
+An authorised child welfare and protection agency or an authorised independent person may decline a request under [section 66G](#LMS220138) if that agency or person—
+
+- (a) is not satisfied that disclosure of the information will help to fulfil any of the purposes in [section 66A(1)](#LMS219573); or
+- (b) reasonably believes that—
+  - (i) disclosure is likely to increase the risk of the child or young person being subject to harm, ill-treatment, abuse, neglect, or deprivation, and that risk outweighs the benefits of disclosure; or
+  - (ii) disclosure will prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial, and that prejudice is likely to outweigh the benefits of disclosure; or
+  - (iii) disclosure will prejudice the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or
+  - (iv) disclosure will breach legal professional privilege; or
+  - (v) disclosure will be contrary to the express wishes of the child or young person (expressed either directly or through their representative) and disclosure is not in the best interests of the child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 66I: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220141"></a>
+
+#### 66J Reasons for declining request
+
+An authorised child welfare and protection agency or an authorised independent person who declines a request under [section 66G](#LMS220138) must give the requestor notice of the decision to decline the request and the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 66J: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220142"></a>
+
+#### 66K Consultation to be undertaken when information is requested or proposed to be disclosed under section 66C or 66H
+
+If a child welfare and protection agency or an independent person proposes to disclose information under [section 66C](#LMS220126), or an authorised child welfare and protection agency or an authorised independent person proposes to disclose information under [section 66H](#LMS220139), the agency or person must, if it is practicable and appropriate to do so,—
+
+- (a) inform the child or young person concerned, or their representative, about the proposed disclosure, including the purposes and likely recipients of any disclosure; and
+- (b) provide the child or young person or their representative any reasonable assistance necessary to—
+  - (i) understand the nature of the proposed disclosure; and
+  - (ii) express their views about the proposed disclosure; and
+  - (iii) understand the consequences of the decision that is taken in relation to the disclosure; and
+- (c) take into account any view expressed about the proposed disclosure before deciding whether to disclose the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 66K: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+### Code of practice for information sharing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220145"></a>
+
+#### 66L Purpose of Code for information sharing
+
+(1) The purpose of a Code of Practice for Information Sharing (a **Code**) is to provide both guidance and direction to child welfare and protection agencies and independent persons about the application of the information sharing provisions in [sections 66 to 66K](#DLM150049) and how disputes about the interpretation and application of those provisions should be resolved.
+
+(2) Without limiting subsection (1), a Code may—
+
+- (a) authorise a child welfare and protection agency or a class of child welfare and protection agencies or an independent person or a class of independent persons to exercise 1 or more of the powers or carry out 1 or more of the functions set out in [sections 66G to 66J](#LMS220138):
+- (b) contain binding rules about the circumstances in which—
+  - (i) the powers conferred by 1 or more of those sections can be exercised; and
+  - (ii) the duties imposed by 1 or more of those sections must or may be carried out; and
+- (c) specify the conditions to which the exercise of those powers and carrying out of those functions is subject; and
+- (d) specify how disputes about the interpretation and application of those provisions are to be resolved.
+
+<details><summary>Amendment history</summary>
+
+- Section 66L: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220146"></a>
+
+#### 66M Consultation on draft Code by Minister
+
+(1) As soon as practicable after the commencement of this section but before the Minister issues a draft Code, the Minister must consult the following persons about the content and form of the Code:
+
+- (a) the Privacy Commissioner:
+- (b) the Children’s Commissioner:
+- (c) any organisations or individuals who the Minister is satisfied represent the interests of—
+  - (i) child welfare and protection agencies; and
+  - (ii) independent persons; and
+  - (iii) different classes of child welfare and protection agencies and independent persons.
+
+(2) The Minister must, as soon as practicable after undertaking the consultation required by subsection (1), make decisions on the form and content of the draft Code and arrange for it to be—
+
+- (a) notified in the *Gazette*; and
+- (b) published on an Internet site maintained by the Government.
+
+(3) The notification of the draft Code must state—
+
+- (a) that written submissions on the draft Code are invited from members of the public and interested organisations; and
+- (b) where copies of the draft Code may be obtained; and
+- (c) the closing date for submissions; and
+- (d) the address to which submissions are to be sent.
+
+<details><summary>Amendment history</summary>
+
+- Section 66M: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220147"></a>
+
+#### 66N Approval of draft Code by Minister
+
+(1) After considering a summary of issues and concerns raised by submitters and making any amendments to the draft Code, the Minister must approve the Code.
+
+(2) The Code comes into force—
+
+- (a) on the date specified for that purpose in the Code, being a date after the date on which the Code is approved; or
+- (b) if no such date is specified, the day after the date on which the Code is approved.
+
+<details><summary>Amendment history</summary>
+
+- Section 66N: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220148"></a>
+
+#### 66O Application of Legislation Act 2012 to Code
+
+The Code is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 66O: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220149"></a>
+
+#### 66P Amendments to Code
+
+(1) The Code may be amended by the Minister approving 1 or more amendments to the Code.
+
+(2) [Sections 66M to 66O](#LMS220146) apply, with all necessary modifications, in relation to an amendment to the Code as if the amendment were a draft Code.
+
+(3) However, [section 66M](#LMS220146) does not apply to an amendment and it is unnecessary for the Minister to consider a summary of issues and concerns if—
+
+- (a) the amendment is a minor or technical amendment; and
+- (b) the Minister considers that compliance with [section 66M](#LMS220146) is unnecessary.
+
+<details><summary>Amendment history</summary>
+
+- Section 66P: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220150"></a>
+
+#### 66Q Relationship with other enactments
+
+(1) [Sections 66 to 66P](#DLM150049) do not—
+
+- (a) affect the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); or
+- (b) limit or prevent the collection, use, or disclosure of information that is—
+  - (i) authorised or required under any other enactment; or
+  - (ii) permitted under any other enactment.
+
+(2) The collection, storage, and use of information under [sections 66 to 66J](#DLM150049) of this Act must comply with principles 1, 4, 5, 6, 7, 8, 9, and 12 of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+(3) [Sections 66 to 66P](#DLM150049) do not limit principle 11 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (which permits certain disclosures in addition to those authorised under those sections).
+
+(4) However, if there is any other inconsistency between [sections 66 to 66P](#DLM150049) of this Act and any provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), sections 66 to 66P prevail.
+
+(5) Despite [section 344(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, the chief executive of the Ministry of Education may use national student numbers to gather information for any of the purposes set out in [section 66A(1)](#LMS219573), and the information so gathered may be used for any of those purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 66Q: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2042,23 +2760,19 @@ A person to whom a document is produced for inspection under [section 61](#DLM15
 
 #### 67 Grounds for declaration that child or young person is in need of care or protection
 
-(1) A court may, on application, where it is satisfied on any of the grounds specified in [section 14(1)](#DLM149457) that a child or young person is in need of care or protection, make a declaration that the child or young person is in need of care or protection.
-
-(2) However, on an application under [section 18A(4)(a)](#DLM6889643) or [18D](#DLM6889654) in relation to a person to whom section 18A applies, if the court is satisfied that the subsequent child is in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457), it must make the declaration unless it is satisfied that the parent has demonstrated that he or she meets the requirements of section 18A(3).
-
-1974 No 72 s 27(2); 1977 No 126 s 7(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 67(2): inserted, on 30 June 2016, by [section 17](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110540) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 67: repealed, on 1 July 2019, by [section 42](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064615) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM150052"></a>
 
-#### 68 Application for declaration that child or young person is in need of care or protection
+#### 68 Application for care or protection order
 
-An application for a declaration that a child or young person is in need of care or protection may be made by—
+An application for a care or protection order (as defined in [section 2](#DLM147094)) may be made by—
 
 - (a) the chief executive; or
 - (b) a constable; or
@@ -2068,6 +2782,8 @@ An application for a declaration that a child or young person is in need of care
 
 <details><summary>Amendment history</summary>
 
+- Section 68 heading: amended, on 1 July 2019, by [section 43(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064616) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 68: amended, on 1 July 2019, by [section 43(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064616) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 68(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 68(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -2077,32 +2793,33 @@ An application for a declaration that a child or young person is in need of care
 
 #### 69 Joint applications
 
-An application for a declaration that a child or young person is in need of care or protection may be made jointly by the chief executive or a constable and a parent or guardian or other person having the care of the child or young person.
+An application for a care or protection order may be made jointly by the chief executive or a constable and a parent or guardian or other person having the care of the child or young person.
 
 <details><summary>Amendment history</summary>
 
+- Section 69: amended, on 1 July 2019, by [section 44](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064617) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 69: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
 <a id="DLM150054"></a>
 
-#### 70 No application to be made unless family group conference has been held
+#### 70 No application for care or protection order to be made unless family group conference has been held
 
-(1) Subject to subsection (2), no application for a declaration that a child or young person is in need of care or protection may be made unless a family group conference has been held under this Part (or, in the case of an application on the ground specified in [section 14(1)(e)](#DLM149457), under [Part 4](#DLM152191)) in relation to the matter that forms the ground on which the application is made.
+(1) Subject to subsection (2), no application for a care or protection order (other than an interim order) may be made unless a family group conference has been held under this Part (or, in the case of an application on the ground specified in [section 14(1)(e)](#DLM149457), under [Part 4](#DLM152191)) in relation to the matter that forms the ground on which the application is made.
 
 (2) Subsection (1) does not apply where—
 
 - (a) the child or young person in respect of whom the application is made has been placed in the custody of the chief executive under [section 39](#DLM150002) or [section 42](#DLM150010); or
-- (b) the applicant believes that the interests of the child or young person in respect of whom the application is made require that an interim restraining order be granted as a matter of urgency, and an application for such an order is made at the same time as the application; or
+- (b) the applicant believes that the interests of the child or young person in respect of whom the application is made require that an interim restraining order or an interim guardianship order be granted as a matter of urgency, and an application for such an order is made at the same time as the application; or
 - (ba) an application for a custody order under [section 78](#DLM150069) is made at the same time as the application, and the applicant believes,—
   - (i) where the application is made on the ground specified in [section 14(1)(e)](#DLM149457),—
     - (A) that it is not possible to make suitable alternative arrangements for the custody of the child in respect of whom the application is made pending the determination of the application; or
     - (B) that it is in the public interest that the child be held in custody pending the determination of the application:
   - (ii) in any other case, that the interests of the child or young person in respect of whom the application is made require that such a custody order be granted as a matter of urgency; or
-- (c) the application is made on the ground specified in [section 14(1)(g)](#DLM149457) and, after reasonable enquiries, it is not possible to ascertain the whereabouts of any member of the family, whanau, or family group of the child or young person to whom the application relates.
+- (c) the application is made on the ground specified in [section 14(1)(a)(i)](#DLM149457) (in the circumstances referred to in [section 14AA(1)(b)](#LMS216359)) and, after reasonable enquiries, it is not possible to ascertain the whereabouts of any member of the family, whanau, or family group of the child or young person to whom the application relates.
 
-(3) Where, pursuant to any of paragraphs (a) to (ba) of subsection (2), an application for a declaration under [section 67](#DLM150051) is made without a family group conference having been held, the Registrar shall forthwith refer the application to,—
+(3) Where, pursuant to any of paragraphs (a) to (ba) of subsection (2), an application for a care or protection order (other than an interim order) is made without a family group conference having been held, the Registrar shall forthwith refer the application to,—
 
 - (a) in the case of an application made on the ground specified in [section 14(1)(e)](#DLM149457), a youth justice co-ordinator; or
 - (b) in any other case, a care and protection co-ordinator—
@@ -2111,47 +2828,77 @@ for the purposes of convening a family group conference.
 
 <details><summary>Amendment history</summary>
 
+- Section 70 heading: amended, on 1 July 2019, by [section 45(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064618) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 70(1): amended, on 1 July 2019, by [section 45(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064618) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 70(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 70(2)(a): amended, on 1 November 1989, by section 6(1)(a) of the Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70).
 - Section 70(2)(b): replaced, on 8 January 1995, by [section 9(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 70(2)(b): amended, on 1 July 2019, by [section 45(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064618) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 70(2)(ba): inserted, on 8 January 1995, by [section 9(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 70(2)(c): amended, on 1 July 2019, by [section 45(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064618) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 70(3): replaced, on 8 January 1995, by [section 9(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344601) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 70(3): amended, on 1 July 2019, by [section 45(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064618) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM150059"></a>
 
-#### 71 Court may make declaration in absence of proof of responsibility for neglect or ill-treatment of child or young person
+#### 71 Court may make care or protection order in absence of proof of responsibility for neglect or ill-treatment of child or young person
 
 Where—
 
-- (a) an application for a declaration that a child or young person is in need of care or protection is made on any of the grounds specified in paragraph (a) or paragraph (b) of [section 14(1)](#DLM149457); and
-- (b) the court is satisfied that, but for the failure of the evidence to establish that a parent or guardian of the child or young person or a person having the care of the child or young person is culpable in relation to the harm suffered by the child or young person, the grounds for making the declaration are made out,—
+- (a) an application for a care or protection order is made on any of the grounds specified in paragraph (a) or paragraph (b) of [section 14(1)](#DLM149457); and
+- (b) the court is satisfied that, but for the failure of the evidence to establish that a parent or guardian of the child or young person or a person having the care of the child or young person is culpable in relation to the harm suffered by the child or young person, the grounds specified in [section 14(1)(a)(i) or (ii)](#DLM149457) (in the circumstances referred to in [section 14AA(1)(a) or (2)(a)](#LMS216359)) are made out,—
 
 the court may find those grounds made out.
 
 1974 No 72 s 29A; 1983 No 129 s 6(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 71 heading: amended, on 1 July 2019, by [section 46(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064619) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 71(a): amended, on 1 July 2019, by [section 46(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064619) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 71(b): amended, on 1 July 2019, by [section 46(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064619) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM150060"></a>
 
-#### 72 Court not to make declaration unless family group conference held
+#### 72 Court not to make care or protection order unless family group conference held
 
-(1) Subject to subsection (2), the court shall not make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection unless a family group conference has been held under this Part (or, in the case of an application on the ground specified in [section 14(1)(e)](#DLM149457), under [Part 4](#DLM152191)) in relation to the matter that forms the ground of the application.
+(1) Subject to subsection (2), the court shall not make a care or protection order (other than an interim order) unless a family group conference has been held under this Part (or, in the case of an application on the ground specified in [section 14(1)(e)](#DLM149457), under [Part 4](#DLM152191)) in relation to the matter that forms the ground of the application.
 
 (2) Nothing in subsection (1) applies in respect of any application to which [section 70(2)(c)](#DLM150054) applies.
 
-(3) Where an application is made to the court for a declaration under [section 67](#DLM150051), the court may, at any stage of the hearing of that application, on the application of any party to the proceedings or of its own motion, direct a care and protection co-ordinator to convene a family group conference in relation to the matter that forms the ground of the application.
+(3) Where an application is made to the court for a care or protection order (other than an interim order), the court may, at any stage of the hearing of that application, on the application of any party to the proceedings or of its own motion, direct a care and protection co-ordinator to convene a family group conference in relation to the matter that forms the ground of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 72 heading: amended, on 1 July 2019, by [section 47(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064620) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 72(1): amended, on 1 July 2019, by [section 47(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064620) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 72(3): amended, on 1 July 2019, by [section 47(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064620) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM150061"></a>
 
-#### 73 Court not to make declaration unless satisfied that child's or young person's need for care or protection cannot be met by other means
+#### 73 Court not to make care or protection order unless satisfied that child's or young person's need for care or protection cannot be met by other means
 
-(1) The court shall not make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection unless it is satisfied that it is not practicable or appropriate to provide care or protection for the child or young person by any other means, including the implementation of any decision, recommendation, or plan made or formulated by a family group conference convened in relation to that child or young person.
+(1) The court shall not make a care or protection order (other than an interim order) unless it is satisfied that it is not practicable or appropriate to provide care or protection for the child or young person by any other means, including the implementation of any decision, recommendation, or plan made or formulated by a family group conference convened in relation to that child or young person.
 
-(2) In deciding whether or not to make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection on any of the grounds specified in paragraph (a) or paragraph (b) of [section 14(1)](#DLM149457), the court shall take into account, among other things, any evidence before the court—
+(2) In deciding whether or not to make a care or protection order (other than an interim order) on the basis of any of the grounds specified in [section 14(1)(a)(i) or (ii)](#DLM149457) (in the circumstances referred to in [section 14AA(1)(a) or (2)(a)](#LMS216359)), the court shall take into account, among other things, any evidence before the court—
 
 - (a) that the kind of harm suffered by the child or young person will neither continue nor be repeated:
 - (b) that a parent or guardian or other person having the care of the child or young person will be capable of ensuring that the kind of harm suffered by the child or young person will be neither continued nor repeated.
+
+<details><summary>Amendment history</summary>
+
+- Section 73 heading: amended, on 1 July 2019, by [section 48(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064621) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 73(1): amended, on 1 July 2019, by [section 48(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064621) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 73(2): amended, on 1 July 2019, by [section 48(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064621) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 73(2): amended, on 1 July 2019, by [section 48(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064621) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 ### Counselling
 
@@ -2159,7 +2906,7 @@ the court may find those grounds made out.
 
 #### 74 Court may require parties to undergo counselling
 
-(1) Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may direct all or any of the following persons to participate in counselling of a nature specified by the court:
+(1) Where an application is made to the court for a care or protection order in relation to a child or young person, the court may direct all or any of the following persons to participate in counselling of a nature specified by the court:
 
 - (a) the child or young person in respect of whom the application is made:
 - (b) any parent or guardian of the child or young person or any person having the care of the child or young person:
@@ -2170,6 +2917,12 @@ the court may find those grounds made out.
 (3) In determining, for the purposes of any direction made under subsection (1), the nature of the counselling and the person who is to carry out the counselling, the court or Registrar, as the case may be, shall have regard to the views of the person or persons in respect of whom that direction is given.
 
 1980 No 94 [s 10](../1980/94-family-proceedings-act-1980.md#DLM40089)
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1): amended, on 1 July 2019, by [section 49](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064622) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM150064"></a>
 
@@ -2224,27 +2977,46 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 <a id="DLM150069"></a>
 
-#### 78 Custody of child or young person pending determination of proceedings
+#### 78 Custody of child or young person pending determination of proceedings or in urgent cases
 
-(1) In any proceedings in a court under [Part 2](#DLM149452) in relation to a child or young person, the court may, on the application of any party to the proceedings, or a barrister or solicitor representing the child or young person, or of its own motion, make an order relating to the custody of the child or young person pending the determination of the proceedings.
+(1) In any proceedings in a court under [Part 2](#DLM149452) in relation to a child or young person, the court may, on the application of any party to the proceedings, or a barrister or solicitor representing the child or young person, or of its own motion, make an interim order relating to the custody of the child or young person pending the determination of the proceedings.
+
+(1A) Even if there are no other proceedings under this Part in relation to a child or a young person, the court may, on application by a person entitled to make an application under [section 68](#DLM150052) (the **applicant**), if it is satisfied that subsection (1B) applies, make an interim custody order in relation to the child or young person.
+
+(1B) This subsection applies if—
+
+- (a) it is in the best interests of the child or young person that an interim custody order be made as a matter of urgency; or
+- (b) it is in the public interest that an interim custody order be made in respect of a child or young person and the grounds on which the order is sought relate to offending or alleged offending by the child or young person.
 
 (2) Without limiting the generality of subsection (1), the court may make an order under that subsection in relation to a child or young person in the following cases:
 
 - (a) where the child or young person has been placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010) and is brought before the court pursuant to [section 45](#DLM150016):
 - (b) where the court is satisfied that the child or young person is in need of care or protection for the period of the order:
-- (c) in the case of an application for a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457), where—
+- (c) in the case of an application for a care or protection order on the ground specified in [section 14(1)(e)](#DLM149457), where—
   - (i) it is not possible to make suitable alternative arrangements for the custody of the child pending the determination of the application; or
   - (ii) it is in the public interest that the child be held in custody pending the determination of the application:
-- (d) where the court has made a declaration under [section 67](#DLM150051) and has adjourned the proceedings pending their disposition:
+- (d) if an application has been made for a care or protection order and the court has adjourned the proceedings pending their disposition:
 - (e) where an application for a variation or discharge of any order (or the variation or discharge of any condition of any order) is made to the court under [section 125](#DLM150486), at any time before such application is finally disposed of:
 - (f) where a report is furnished to the court pursuant to [section 135](#DLM151015), at any time before the court has completed its consideration of the report and accompanying revised plan under [section 137](#DLM151019).
 
 (3) An order under subsection (1) may be made on such terms and conditions as the court thinks fit.
 
+(4) An order under subsection (1A) remains in force—
+
+- (a) for the period specified in the order (not exceeding 28 days) unless it is earlier discharged by the court on application under [section 125](#DLM150486); or
+- (b) until a later date (specified by the court in the order) that the court considers allows sufficient time for a family group conference to be held and, if necessary, an application for another care or protection order to be made.
+
 <details><summary>Amendment history</summary>
 
 - Section 78: replaced, on 8 January 1995, by [section 10](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344602) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 78 heading: amended, on 1 July 2019, by [section 50(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064623) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 78(1): amended, on 1 July 2019, by [section 50(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064623) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 78(1A): inserted, on 1 July 2019, by [section 50(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064623) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 78(1B): inserted, on 1 July 2019, by [section 50(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064623) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 78(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 78(2)(c): amended, on 1 July 2019, by [section 50(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064623) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 78(2)(d): replaced, on 1 July 2019, by [section 50(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064623) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 78(4): inserted, on 1 July 2019, by [section 50(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064623) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2339,13 +3111,19 @@ without first consulting with the barrister or solicitor representing that child
 
 </details>
 
-### Orders under this Part
+### Care or protection orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2019, by [section 51](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064624) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM150083"></a>
 
-#### 83 Orders of court on making of declaration
+#### 83 Care or protection orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) relating to a child or young person, it may do 1 or more of the following things:
+(1) If the court, on application made under [section 68](#DLM150052), is satisfied that a child or young person is in need of care or protection, the court may do 1 or more of the following things (irrespective of whether the thing or things were sought in the application):
 
 - (a) discharge the child or young person, or any parent or guardian or other person having the care of the child or young person, or both, from the proceedings without further order:
 - (b) order that the child or young person, or any parent or guardian or other person having the care of the child or young person, or both, come before the court, if called upon within 2 years of the making of the order, so that the court may take further action under this section:
@@ -2358,6 +3136,8 @@ without first consulting with the barrister or solicitor representing that child
 - (f) make a support order under [section 91](#DLM150402):
 - (g) make a custody order under [section 101](#DLM150420):
 - (h) make an order under [section 110](#DLM150441) appointing a guardian of the child or young person.
+
+(1A) However, on an application under [section 18A(4)(a)](#DLM6889643) or [18D](#DLM6889654) in relation to a person to whom section 18A applies, if the court is satisfied that the subsequent child is in need of care or protection on the ground in [section 14(1)(c)](#DLM149457), the court must make a care or protection order referred to in subsection (1), unless it is satisfied that the person has demonstrated that they meet the requirements of section 18A(3).
 
 (2) Where the court makes an order under subsection (1)(c), [sections 74 to 77](#DLM150063) shall apply, with all necessary modifications, with respect to that order as if it were a direction made under [section 74(1)](#DLM150063).
 
@@ -2372,6 +3152,9 @@ without first consulting with the barrister or solicitor representing that child
 
 <details><summary>Amendment history</summary>
 
+- Section 83 heading: replaced, on 1 July 2019, by [section 52(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064626) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 83(1): amended, on 1 July 2019, by [section 52(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064626) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 83(1A): inserted, on 1 July 2019, by [section 52(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064626) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 83(2A): inserted, on 14 July 2017, by [section 52(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064626) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 83(2B): inserted, on 14 July 2017, by [section 52(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064626) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -2379,9 +3162,9 @@ without first consulting with the barrister or solicitor representing that child
 
 <a id="DLM150084"></a>
 
-#### 84 Power to make other orders where declaration made on ground of child's offending
+#### 84 Power to make other orders on ground of child’s offending
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child, and the declaration is made on the ground specified in [section 14(1)(e)](#DLM149457), the court may, in addition to or instead of making any order referred to in [section 83(1)](#DLM150083), make any 1 or more of the following orders:
+(1) If, on an application under [section 68](#DLM150052), a court is satisfied that a child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), the court may, in addition to or instead of making any order referred to in [section 83(1)](#DLM150083), make any 1 or more of the following orders:
 
 - (a) an order admonishing the child:
 - (b) where the court is satisfied that any person (other than the child) suffered—
@@ -2403,6 +3186,8 @@ without first consulting with the barrister or solicitor representing that child
 
 <details><summary>Amendment history</summary>
 
+- Section 84 heading: amended, on 1 July 2019, by [section 53(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064627) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 84(1): amended, on 1 July 2019, by [section 53(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064627) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 84(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 84(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -2441,7 +3226,7 @@ the issue to the person in respect of whom the order was made of a summons, in a
 
 #### 86 Services orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may—
+(1) If, on an application under [section 68](#DLM150052), the court is satisfied that a child or young person is in need of care or protection, it may—
 
 - (a) make an order directing the chief executive or any other person or organisation named in the order to provide such services and assistance as may be specified in the order for such period and on such terms and conditions as may be specified to a parent or guardian or other person having the care of the child or young person:
 - (b) make an order directing the chief executive or any other person or organisation named in the order to provide such services and assistance as may be specified in the order for such period and on such terms and conditions as may be specified to the child or young person.
@@ -2455,16 +3240,18 @@ the issue to the person in respect of whom the order was made of a summons, in a
 (3) An order directing the chief executive to provide services and assistance may be made under this section without the consent of the chief executive, but only if the court, after having regard to any reasons advanced on behalf of the chief executive as to why the order should not be made, is satisfied—
 
 - (a) that requiring the chief executive to provide those services and assistance is not clearly impracticable; and
-- (b) that the child or young person in respect of whom the court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
+- (b) that the child or young person in respect of whom the court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454).
 
 <details><summary>Amendment history</summary>
 
 - Section 86: replaced, on 8 January 1995, by [section 12](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344604) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 86(1): amended, on 1 July 2019, by [section 54(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064628) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 86(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 86(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 86(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 86(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 86(3)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 86(3)(b): amended, on 1 July 2019, by [section 54(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064628) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2472,11 +3259,12 @@ the issue to the person in respect of whom the order was made of a summons, in a
 
 #### 86A Interim services orders
 
-Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 86](#DLM150089) pending the determination of the application.
+Where an application is made to the court for a care or protection order in respect of a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 86](#DLM150089) pending the determination of the application.
 
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 8 January 1995, by [section 12](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344604) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 86A: amended, on 1 July 2019, by [section 55](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064629) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2506,17 +3294,18 @@ Where an application is made to the court for a declaration under [section 67](#
 
 #### 87 Restraining orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may, on or at any time after making that declaration, make an order restraining any person named in the order from doing all or any of the following things:
+(1) If, on an application under [section 68](#DLM150052), the court is satisfied that a child or young person is in need of care or protection, it may make an order restraining any person named in the order from doing all or any of the following things:
 
 - (a) residing with the child or young person:
 - (b) using or threatening violence or causing or threatening to cause physical harm to the child or young person:
-- (c) molesting the child or young person by watching or besetting the child's or young person's place of residence, work, or education, or by following or waylaying the child or young person in any public place within the meaning of section 2 of the Summary Offences Act 1981, or by contacting the child or young person in any way:
+- (c) molesting the child or young person by watching or besetting the child's or young person's place of residence, work, or education, or by following or waylaying the child or young person in any public place within the meaning of [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981, or by contacting the child or young person in any way:
 - (d) molesting any person with whom the child or young person is residing by watching or besetting that person's place of residence, work, or education, or by following or waylaying that person in any public place within the meaning of [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981, or by contacting that person in any way.
 
 (2) Subject to any rules of court empowering the court to make an order under this section on an *ex parte* application, the court shall not make an order under this section restraining the conduct of any person unless that person has been informed by the court of the proposal to make the order and has been given an opportunity to make representations to the court.
 
 <details><summary>Amendment history</summary>
 
+- Section 87(1): amended, on 1 July 2019, by [section 56](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064630) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 87(2): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
@@ -2525,7 +3314,25 @@ Where an application is made to the court for a declaration under [section 67](#
 
 #### 88 Interim restraining orders
 
-Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 87](#DLM150095) pending the determination of the application.
+(1) Where an application is made to the court for a care or protection order in respect of a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 87](#DLM150095) pending the determination of the application.
+
+(2) Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under [section 68](#DLM150052) (the **applicant**), if it is satisfied that subsection (3) applies, make any order that it is empowered to make under [section 87](#DLM150095).
+
+(3) This subsection applies if it is in the best interests of the child or young person that an interim restraining order be granted as a matter of urgency.
+
+(4) An order under subsection (2) remains in force—
+
+- (a) for the period specified in the order (not exceeding 28 days), unless it is earlier discharged by the court on application under [section 125](#DLM150486); or
+- (b) until a later date (specified by the court in the order) that the court considers allows sufficient time for a family group conference to be held and, if necessary, an application for another care or protection order to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1): amended, on 1 July 2019, by [section 57(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064631) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 88(2): inserted, on 1 July 2019, by [section 57(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064631) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 88(3): inserted, on 1 July 2019, by [section 57(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064631) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 88(4): inserted, on 1 July 2019, by [section 57(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064631) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM150098"></a>
 
@@ -2557,7 +3364,7 @@ Where the court makes an order under [section 87](#DLM150095) or [section 88](#D
 
 #### 91 Support orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may make an order directing the chief executive or any other person or organisation named in the order to provide support to that child or young person for such period (not exceeding 12 months) as is specified in the order.
+(1) If, on an application under [section 68](#DLM150052), the court is satisfied that a child or young person is in need of care or protection, it may make an order directing the chief executive or any other person or organisation named in the order to provide support to that child or young person for such period (not exceeding 12 months) as is specified in the order.
 
 (2) The court shall not make an order under subsection (1) unless the chief executive (where the order is to be directed to the chief executive) or the person or organisation that would be required to provide support pursuant to the order (in any other case)—
 
@@ -2568,15 +3375,17 @@ Where the court makes an order under [section 87](#DLM150095) or [section 88](#D
 (3) An order directing the chief executive to provide support may be made under this section without the consent of the chief executive, but only if the court, after having regard to any reasons advanced on behalf of the chief executive as to why the order should not be made, is satisfied—
 
 - (a) that requiring the chief executive to provide those services and assistance is not clearly impracticable; and
-- (b) that the child or young person in respect of whom the court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
+- (b) that the child or young person in respect of whom the court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454).
 
 <details><summary>Amendment history</summary>
 
 - Section 91: replaced, on 8 January 1995, by [section 13](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344605) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 91(1): amended, on 1 July 2019, by [section 58(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064632) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 91(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 91(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 91(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 91(3)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 91(3)(b): amended, on 1 July 2019, by [section 58(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064632) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2584,7 +3393,13 @@ Where the court makes an order under [section 87](#DLM150095) or [section 88](#D
 
 #### 92 Interim support orders
 
-Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 91](#DLM150402) pending the determination of the application.
+Where an application is made to the court for a care or protection order in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 91](#DLM150402) pending the determination of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 92: amended, on 1 July 2019, by [section 59](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064633) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM6892447"></a>
 
@@ -2659,16 +3474,23 @@ Where an order is made under [section 91](#DLM150402) or [section 92](#DLM150405
 
 (1) The court, in making an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing a person or organisation to provide support to a child or young person, may, in its discretion, impose any or all of the following conditions:
 
-- (a) in the case of a child or young person in respect of whom a declaration is made on the ground specified in [section 14(1)(d)](#DLM149457) or (e),—
+- (a) in the case of a child or young person who the court is satisfied, on an application made under [section 68](#DLM150052), is in need of care or protection on the ground specified in [section 14(1)(d) or (e)](#DLM149457),—
   - (i) that the child or young person shall not associate with any specified person or with persons of any specified class:
   - (ii) that the child or young person attend and remain at, for such weekday, evening, and weekend hours each week and for such number of months as the court thinks fit, any specified centre that is approved by the department and that conducts educational, recreational, instructional, cultural, or work programmes, or sporting activity, and take part in such activity as may be required by the person in charge of the centre:
-  - (iii) in the case of a child in respect of whom a declaration is made on the ground specified in [section 14(1)(e)](#DLM149457), such other conditions as the court thinks fit to reduce the likelihood of further offending by the child:
+  - (iii) in the case of a child who the court is satisfied, on an application made under [section 68](#DLM150052), is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), such other conditions as the court thinks fit to reduce the likelihood of further offending by the child:
 - (b) that the child or young person shall undergo any specified medical examination and treatment or any specified psychological or psychiatric examination, counselling, and therapy:
 - (c) such conditions relating to the child's or young person's place of residence as the court thinks fit.
 
 (2) The court shall not impose a condition under subsection (1)(a)(ii) without the consent of the child or young person.
 
 1974 No 72 s 47(1)(d), (e), (g), (i); 1983 No 129 s 12(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 96(1)(a): amended, on 1 July 2019, by [section 61(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064635) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 96(1)(a)(iii): amended, on 1 July 2019, by [section 61(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064635) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM150413"></a>
 
@@ -2754,7 +3576,7 @@ If, under [section 91](#DLM150402), the chief executive or any other person or o
 
 #### 101 Custody orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may make an order placing that child or young person in the custody of any of the following persons for such period as may be specified in the order:
+(1) If a court, on application under [section 68](#DLM150052), is satisfied that a child or young person is in need of care or protection, it may make an order placing that child or young person in the custody of any of the following persons for such period as may be specified in the order:
 
 - (a) the chief executive:
 - (b) an iwi social service:
@@ -2768,6 +3590,7 @@ If, under [section 91](#DLM150402), the chief executive or any other person or o
 
 <details><summary>Amendment history</summary>
 
+- Section 101(1): amended, on 1 July 2019, by [section 62](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064636) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 101(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 101(1)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 101(1)(c): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -2779,7 +3602,7 @@ If, under [section 91](#DLM150402), the chief executive or any other person or o
 
 #### 102 Interim custody orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051), it may, instead of making a final order under [section 101](#DLM150420), make an interim custody order under that section.
+(1) Where the court is satisfied that a child or young person is in need of care or protection, it may, instead of making a final order under [section 101](#DLM150420), make an interim custody order under that section.
 
 (2) No interim custody order made pursuant to this section shall continue in force for more than 6 months after the date on which it is made.
 
@@ -2789,6 +3612,12 @@ If, under [section 91](#DLM150402), the chief executive or any other person or o
 - (b) make a final order under that section; or
 - (c) make such other order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084) as the court thinks fit; or
 - (d) dismiss the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): amended, on 1 July 2019, by [section 63](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064637) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM150424"></a>
 
@@ -2950,7 +3779,7 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 
 #### 110 Guardianship orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to any child or young person, or on an application referred to in [section 110A](#DLM6892419), it may make an order appointing any of the following persons to be a guardian of the child or young person:
+(1) Where the court is satisfied that a child or young person is in need of care or protection, or on an application referred to in [section 110A](#DLM6892419), it may make an order appointing any of the following persons to be a guardian of the child or young person:
 
 - (a) the chief executive:
 - (b) an iwi social service:
@@ -2970,6 +3799,39 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 <details><summary>Amendment history</summary>
 
 - Section 110: replaced, on 30 June 2016, by [section 21](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110548) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 110(1): amended, on 1 July 2019, by [section 64](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064638) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS220814"></a>
+
+#### 110AA Interim guardianship orders
+
+(1) In any proceedings in a court under this Part in relation to a child or young person, the court may, on the application of any party to the proceedings, or on its own motion, make an order that it is empowered to make under [section 110](#DLM150441) on an interim basis pending the determination of the proceedings.
+
+(2) An interim guardianship order may be made only if the immediate needs of the child or young person cannot be met without making the order.
+
+(3) An interim guardianship order must not continue in force for more than 6 months after the date on which it is made.
+
+(4) If an interim guardianship order is made, the court may, on application by any person who was the applicant in the proceedings in which the order was made, or any person on whom the application in those proceedings was served in accordance with [section 152](#DLM151060), or the person in whose custody the child or young person was placed,—
+
+- (a) make 1, but only 1, further interim guardianship order under this section; or
+- (b) make a final order under [section 110](#DLM150441); or
+- (c) make any other order referred to in [section 83(1)](#DLM150083) or [84(1)](#DLM150084) that the court considers appropriate; or
+- (d) dismiss the application.
+
+(5) Even if there are no other proceedings under this Part in relation to a child or young person, the court may, on application by a person entitled to make an application under [section 68](#DLM150052) (the **applicant**), if it is satisfied that subsection (6) applies, make an interim guardianship order.
+
+(6) This subsection applies if it is in the best interests of the child or young person that an interim guardianship order be made as a matter of urgency.
+
+(7) An order under subsection (5) remains in force—
+
+- (a) for the period specified in the order (not exceeding 28 days) unless it is earlier discharged by the court on application under [section 125](#DLM150486); or
+- (b) until a later date (specified by the court in the order) that the court considers allows sufficient time for a family group conference to be held and, if necessary, an application for another care or protection order to be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 110AA: inserted, on 1 July 2019, by [section 65](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064639) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2991,13 +3853,14 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 - (a) the court is satisfied that—
   - (i) the person has been unable to effectively exercise their guardianship responsibilities or responsibilities to provide day-to-day care to the child or young person under the orders made under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232); and
   - (ii) that inability is due to the conduct of the parents or other guardians of the child or young person, and that conduct forms a pattern of behaviour; and
-  - (iii) the child's or young person's welfare is being threatened or seriously disturbed as a result; and
+  - (iii) the child's or young person's well-being is being threatened or seriously disturbed as a result; and
 - (b) following an application under [section 29A](../2004/90-care-of-children-act-2004.md#DLM6889800) of the Care of Children Act 2004, the court will at the same time revoke both the person's appointment as a guardian under that Act and any associated parenting orders under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 110A: inserted, on 30 June 2016, by [section 21](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110548) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 110A(4)(a)(i): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 110A(4)(a)(iii): amended, on 1 July 2019, by [section 66](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287351) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3274,9 +4137,10 @@ On the death of any person (being a person referred to in subsection (1)(e) of [
 
 (2) Where the court—
 
-- (a) makes an order under [section 78](#DLM150069) relating to the custody of a child or young person pending the determination of any proceedings; or
+- (a) makes an order under [section 78](#DLM150069) relating to the custody of a child or young person; or
 - (b) makes a custody order or an interim custody order under [section 101](#DLM150420) in relation to a child or young person; or
-- (c) makes an order under [section 110](#DLM150441) appointing the chief executive or any other person the sole guardian of a child or young person,—
+- (c) makes an order under [section 110](#DLM150441) appointing the chief executive or any other person the sole guardian of a child or young person; or
+- (ca) makes an interim guardianship order under [section 110AA](#LMS220814),—
 
 it may, on making the order, or at any time after making the order, on application made by any parent of the child or young person or any other person, make an order—
 
@@ -3287,8 +4151,10 @@ it may, on making the order, or at any time after making the order, on applicati
 
 <details><summary>Amendment history</summary>
 
-- Section 121(2)(a): amended, on 8 January 1995, by [section 15](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344607) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 121(2)(a): amended, on 1 July 2019, by [section 67(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064641) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 121(2)(c): amended, on 1 July 2019, by [section 67(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064641) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 121(2)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 121(2)(ca): inserted, on 1 July 2019, by [section 67(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064641) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3350,13 +4216,13 @@ For the purpose of executing any warrant issued under [section 122](#DLM150481),
 
 (1) Any 1 or more of the persons specified in [section 126](#DLM150489) may, subject to that section, apply to the court for the variation or discharge of any of the following orders, or for the variation or cancellation of any condition of any such order:
 
-- (a) an order made under [section 78](#DLM150069) relating to the custody of a child or young person pending the determination of any proceedings:
+- (a) an order made under [section 78](#DLM150069) relating to the custody of a child or young person:
 - (b) an order made under [section 83(1)(c)](#DLM150083) requiring any person to receive counselling:
 - (c) an order made under [section 84(1)(b)](#DLM150084) directing the payment of reparation for any emotional harm or the loss of or damage to property:
 - (d) any services order or interim services order made under [section 86](#DLM150089) or [section 86A](#DLM150092):
 - (e) any restraining order or interim restraining order made under [section 87](#DLM150095) or [section 88](#DLM150097):
 - (f) any custody order or interim custody order made under [section 101](#DLM150420):
-- (g) any guardianship order made under [section 110](#DLM150441):
+- (g) any guardianship order made under [section 110](#DLM150441) or an interim guardianship order made under [section 110AA](#LMS220814):
 - (ga) any special guardianship order made under [section 113A](#DLM6890569) (but only with leave, as required by subsection (1A)):
 - (h) any order made under [section 121](#DLM150478) granting access to, or conferring rights in respect of, any child or young person.
 
@@ -3376,8 +4242,9 @@ For the purpose of executing any warrant issued under [section 122](#DLM150481),
 
 <details><summary>Amendment history</summary>
 
-- Section 125(1)(a): amended, on 8 January 1995, by [section 16(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 125(1)(a): amended, on 1 July 2019, by [section 68(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064642) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 125(1)(d): replaced, on 8 January 1995, by [section 16(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 125(1)(g): amended, on 1 July 2019, by [section 68(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064642) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 125(1)(ga): inserted, on 30 June 2016, by [section 23(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 125(1A): inserted, on 30 June 2016, by [section 23(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 125(1A)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
@@ -3458,6 +4325,8 @@ The following persons may make an application under [section 125](#DLM150486) in
 - (h) discharge any condition of the order and substitute any condition that could have been imposed when the order was first made:
 - (i) impose a further condition of the order.
 
+(2A) Despite subsections (1) and (2), the court may not, under either of those subsections, vary an interim order to make it a final order unless the court decides that the child or young person is in need of care or protection.
+
 (3) Where the court makes any order under this section, the court may, where it considers it necessary or desirable to do so, make such order under [section 134](#DLM151012) as it thinks fit with respect to any plan or revised plan in force concerning the child or young person.
 
 1974 No 72 s 64
@@ -3466,6 +4335,7 @@ The following persons may make an application under [section 125](#DLM150486) in
 
 - Section 127(1)(ca): inserted, on 8 January 1995, by [section 19(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344611) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 127(2)(da): inserted, on 8 January 1995, by [section 19(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344611) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 127(2A): inserted, on 1 July 2019, by [section 69](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287352) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 127(3): replaced, on 8 January 1995, by [section 19(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344611) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
@@ -3486,7 +4356,11 @@ The following persons may make an application under [section 125](#DLM150486) in
 - (d) an order under [section 110](#DLM150441) appointing any person as the sole guardian of a child or young person:
 - (e) a special guardianship order under [section 113A](#DLM6890569).
 
+(2A) An applicant for an order may prepare a plan, that the court is required to obtain to make the order, and file it in accordance with subsection (3A) without a direction from the court.
+
 (3) Where, pursuant to subsection (1), the court is required to obtain a plan in relation to a child or young person, that plan shall be prepared notwithstanding that a plan prepared pursuant to this section is already in force in relation to that child or young person, and on the preparation of that plan any plan already in force in relation to the child or young person shall cease to be in force.
+
+(3A) A plan prepared under subsection (1) or (2A) must be filed with the court not later than 10 working days before the date set for the hearing to determine whether an order specified in subsection (2) should be made.
 
 (4) Notwithstanding anything in subsection (1), where—
 
@@ -3504,6 +4378,8 @@ the court may treat that plan as a plan obtained by the court pursuant to subsec
 
 - Section 128(2)(a): amended, on 8 January 1995, by [section 20(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 128(2)(e): inserted, on 30 June 2016, by [section 24](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110557) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 128(2A): inserted, on 1 July 2019, by [section 70(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287353) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 128(3A): inserted, on 1 July 2019, by [section 70(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287353) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 128(4): inserted, on 8 January 1995, by [section 20(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 128(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 128(4)(e)(i): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
@@ -3516,11 +4392,11 @@ the court may treat that plan as a plan obtained by the court pursuant to subsec
 
 #### 129 Court to direct who is to prepare plan
 
-(1) Where, pursuant to [section 128](#DLM151000), the court is required to obtain a plan in respect of any order, the plan shall be prepared by such person as the court directs.
+(1) Where, pursuant to [section 128](#DLM151000), the court is required to obtain a plan in respect of any order, the plan must be prepared by the applicant for the order, or any other person that the court directs.
 
 (1A) Where—
 
-- (a) a person is directed, pursuant to subsection (1), to prepare a plan; and
+- (a) a person prepares a plan; and
 - (b) that person is not the chief executive (acting through the chief executive’s delegate); and
 - (c) that plan has any implications for the chief executive,—
 
@@ -3545,9 +4421,11 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 
 <details><summary>Amendment history</summary>
 
+- Section 129(1): amended, on 1 July 2019, by [section 71(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287354) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 129(1A): inserted, on 8 January 1995, by [section 21](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344613) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 129(1A): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 129(1A): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 129(1A)(a): replaced, on 1 July 2019, by [section 71(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287354) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 129(1A)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 129(1A)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 129(1A)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -3578,7 +4456,7 @@ the plan shall be of no effect unless it has been prepared in consultation with 
   - (ii) the steps that each such parent, guardian, or other person must take, or the behavioural changes each must make, before the child or young person can be returned to that person’s care:
   - (iii) the time frames within which those steps or changes must be taken or made:
   - (iv) the time within which a decision will be made about whether to return the child or young person to the care of any parent, guardian, or other person:
-- (f) contain such other matters relating to the education, employment, recreation, and welfare of the child or young person as are relevant.
+- (f) contain such other matters relating to the education, employment, recreation, and well-being of the child or young person as are relevant.
 
 (2) A plan need not contain the matters set out in subsection (1)(ea) if the plan is prepared on the basis that there is no realistic possibility that the child or young person will be returned to the care of a parent, guardian, or other person referred to in subsection (1)(ea)(i), or if the plan relates only to a services order under [section 86](#DLM150089) or a support order under [section 91](#DLM150402).
 
@@ -3591,6 +4469,7 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 - Section 130(1)(ea): inserted, on 30 June 2016, by [section 25(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 130(1)(ea)(i): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 130(1)(ea)(ii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 130(1)(f): amended, on 1 July 2019, by [section 72](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287355) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 130(2): inserted, on 30 June 2016, by [section 25(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 130(3): inserted, on 30 June 2016, by [section 25(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
@@ -3602,7 +4481,13 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 
 (1) Any adjournment for the purposes of obtaining a plan pursuant to [section 128](#DLM151000) shall not exceed 28 days unless the court in any special case otherwise determines, but may otherwise be on such conditions as the court thinks fit.
 
-(2) Where any proceedings are adjourned for the purposes of obtaining any plan pursuant to [section 128](#DLM151000), the person responsible for preparing that plan shall make all reasonable endeavours to ensure that the plan is filed with the court at least 2 working days before the date set for the hearing of those proceedings to resume.
+(2) If any proceedings are adjourned for the purposes of obtaining any plan under [section 128](#DLM151000), the person responsible for preparing the plan must make all reasonable endeavours to ensure that the plan is filed with the court at least 10 working days before the date set for the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 131(2): replaced, on 1 July 2019, by [section 73](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064643) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151009"></a>
 
@@ -3615,11 +4500,12 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 - (c) to the chief executive:
 - (d) to any other person whom the court considers has a proper interest in receiving a copy of the plan.
 
-(2) Every such copy shall, wherever possible, be supplied not later than 1 working day before the sitting of the court.
+(2) Every such copy shall, wherever possible, be supplied not later than 5 working days before the sitting of the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 132(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 132(2): amended, on 1 July 2019, by [section 74](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064644) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -3807,62 +4693,25 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 #### 141 Agreements for extended care of severely disabled children and young persons
 
-(1) This section applies to any child or young person who is so mentally or physically disabled that suitable care for that child or young person can be provided only if that child or young person is placed in the care of an organisation or body approved under [section 396](#DLM154552) to provide care for such a child or young person.
-
-(2) Subject to this section and to [sections 143 to 145](#DLM151041) and [section 147](#DLM151045), where every person who is a parent or guardian or person having the care of a child or young person to whom this section applies agrees to do so, those persons may,—
-
-- (a) with the agreement of an iwi social service or a cultural social service, place the child or young person in the care of that social service; or
-- (b) with the agreement of a director of a child and family support service, place the child or young person in the care of the director.
-
-(3) No agreement may be made under subsection (2) providing for the placement of any child or young person in the care of any person for any period that exceeds 1 year, but any such agreement may from time to time be extended for such period (not exceeding 1 year in each instance) as a family group conference may approve.
-
-(3A) On and after the date on which [section 28](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110562) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 comes into force, the time periods referred to in subsection (3) apply only to an agreement, or an extension to an agreement, that is entered into or agreed to on or after that date.
-
-(4) No agreement may be made under subsection (2) providing for the placement of any child or young person in the care of any person (in this subsection referred to as the proposed caregiver) unless a person or organisation authorised pursuant to subsection (5) (not being a person employed by the proposed caregiver) certifies,—
-
-- (a) that the proposed caregiver has appropriate facilities and adequate staffing to care for the child or young person; or
-- (b) where, pursuant to [section 362](#DLM154313), the proposed caregiver intends to place the child or young person in the charge of some other person or organisation, that the proposed caregiver has appropriate facilities and adequate staffing to supervise the placement and to ensure that adequate and appropriate care is provided to the child or young person.
-
-(5) The Director-General of Health may from time to time, on application made to the Director-General, authorise any suitable person or organisation to issue certificates for the purposes of subsection (4).
-
-(6) The Director-General of Health may grant an authority under subsection (5) subject to such conditions as the Director-General of Health thinks fit, and may at any time revoke any such authority, or revoke, vary, or add to any condition imposed under this subsection.
-
-(7) The Director-General of Health may from time to time, under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, delegate to any district health board (within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)) the powers conferred on the Director-General of Health by subsections (5) and (6) and, for that purpose and for that purpose only, [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply as if every district health board were an employee of the Ministry of Health.
-
 <details><summary>Amendment history</summary>
 
-- Section 141(1): amended, on 8 January 1995, by [section 25(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(2)(a): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(3): amended, on 1 July 2014, by [section 28(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110562) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 141(3A): inserted, on 1 July 2014, by [section 28(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110562) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 141(4): replaced, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(5): inserted, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(6): inserted, on 8 January 1995, by [section 25(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344617) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 141(7): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 141: repealed, on 1 July 2019, by [section 76](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064646) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM151035"></a>
 
 #### 142 Agreements with persons providing residential disability care
 
-(1) This section applies to any child or young person who is a disabled person within the meaning of the [Disabled Persons Community Welfare Act 1975](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789).
-
-(2) Subject to this section, [sections 143 to 145](#DLM151041), and [section 147](#DLM151045), where every person who is a parent or guardian or person having the care of a child or young person to whom this section applies agrees to do so, those persons may, with the agreement of an operator, place the child or young person in the operator's care.
-
-(3) No agreement may be made under subsection (2) providing for the placement of any child or young person in the care of any operator for any period that exceeds 1 year; but any such agreement may from time to time be extended for any period (not exceeding 1 year in each instance) a family group conference approves.
-
-(4) Where, pursuant to an agreement made under subsection (2), a child or young person is placed in the care of an operator, that operator may place the child or young person in the charge of any person whom the operator considers suitable to provide for the care, control, and upbringing of the child or young person.
-
-(5) [Section 363](#DLM154316) applies, with all necessary modifications, in respect of any placement made under subsection (4) as if it were a placement made under [section 362](#DLM154313).
-
-(6) In this section, **operator** means a residential disability care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001.
-
 <details><summary>Amendment history</summary>
 
-- Section 142: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 142: repealed, on 1 July 2019, by [section 76](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064646) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM151041"></a>
 
@@ -3874,44 +4723,58 @@ Where a parent or guardian or person having the care of a child or young person�
 - (b) cannot after reasonable enquiries be found; or
 - (c) is incapable of entering into the agreement,—
 
-an agreement may be made under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) with respect to the child or young person without that parent or guardian or person being a party to the agreement.
+an agreement may be made under [section 140](#DLM151026) with respect to the child or young person without that parent or guardian or person being a party to the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 143: amended, on 1 July 2019, by [section 77](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064647) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151042"></a>
 
 #### 144 Agreement not to be made without consent of child or young person
 
-(1) Subject to subsection (2), no agreement shall be made under [section 140](#DLM151026) or [section 142](#DLM151035) with respect to—
+(1) Subject to subsection (2), no agreement shall be made under [section 140](#DLM151026) with respect to—
 
 - (a) a child of or over the age of 12 years; or
 - (b) a young person—
 
 unless that child or young person consents in writing to the making of the agreement.
 
-(2) The consent of a child or young person to whom [section 142](#DLM151035) applies is not required under subsection (1) of this section if the child or young person is unable, by reason of that child's or young person's disability, to understand the nature of the agreement.
+(2) *\[Repealed\]*
 
-(3) Before an agreement is entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035), the wishes of the child or young person shall, where practicable, be ascertained and given due consideration in concluding the terms of the agreement.
+(3) Before an agreement is entered into under [section 140](#DLM151026), the wishes of the child or young person shall, where practicable, be ascertained and given due consideration in concluding the terms of the agreement.
 
 1974 No 72 s 11(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 144(1): amended, on 1 July 2019, by [section 78(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064648) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 144(2): repealed, on 1 July 2019, by [section 78(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064648) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 144(3): amended, on 1 July 2019, by [section 78(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064648) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151043"></a>
 
 #### 145 Agreement not to be made, extended, or terminated without approval of family group conference
 
-(1) No agreement may be made under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) unless, before the agreement is made,—
+(1) No agreement may be made under [section 140](#DLM151026) unless, before the agreement is made,—
 
 - (a) a family group conference is held to consider whether such an agreement should be made; and
-- (b) in the case of a proposed agreement under [section 141](#DLM151029) or [142](#DLM151035), the family group conference has thoroughly explored what services and supports, such as those provided or funded by the Ministry of Health, are available to, or in respect of, the child or young person in his or her home environment; and
+- (b) *\[Repealed\]*
 - (c) the family group conference approves the making of the agreement; and
 - (d) a care and protection co-ordinator (or if [section 261](#DLM153402) applies, a youth justice co-ordinator) issues a certificate to the effect,—
   - (i) in all cases, that the requirements of paragraphs (a) and (c) have been complied with; and
-  - (ii) in the case of a proposed agreement under [section 141](#DLM151029) or [142](#DLM151035), that the family group conference has thoroughly explored the matters referred to in paragraph (b); and
-  - (iii) in all cases, that the co-ordinator is satisfied that, having regard to the objects, considerations, and principles in [sections 4](#DLM149438), [5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), the agreement is an appropriate care option for the child or young person.
+  - (ii) *\[Repealed\]*
+  - (iii) in all cases, that the co-ordinator is satisfied that, having regard to the purposes, considerations, and principles in [sections 4](#DLM149438), [4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454), the agreement is an appropriate care option for the child or young person.
 
 (2) A care and protection co-ordinator must convene or reconvene a family group conference if it is proposed that—
 
-- (a) an agreement be entered into under [section 140(1)](#DLM151026), [141(2)](#DLM151029), or [142(2)](#DLM151035); or
-- (b) an agreement entered into under [section 140(1)(d)](#DLM151026), [141(2)](#DLM151029), or [142(2)](#DLM151035) be extended; or
-- (c) an agreement entered into under [section 140(1)(d)](#DLM151026), [141(2)](#DLM151029), or [142(2)](#DLM151035) be terminated other than in the manner specified in the agreement in accordance with [section 146(1)(c)](#DLM151044).
+- (a) an agreement be entered into under [section 140(1)](#DLM151026); or
+- (b) an agreement entered into under [section 140(1)(d)](#DLM151026) be extended; or
+- (c) an agreement entered into under [section 140(1)(d)](#DLM151026) be terminated other than in the manner specified in the agreement in accordance with [section 146(1)(c)](#DLM151044).
 
 (3) If a family group conference has been convened or reconvened other than under subsection (2) in relation to a child or young person, the conference may consider a proposal referred to in subsection (2) concerning the child or young person as if the conference had been convened or reconvened under that subsection.
 
@@ -3920,11 +4783,18 @@ unless that child or young person consents in writing to the making of the agree
 <details><summary>Amendment history</summary>
 
 - Section 145 heading: amended, on 17 December 2016, by [section 15(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 145(1)(b): replaced, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 145(1): amended, on 1 July 2019, by [section 79(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 145(1)(b): repealed, on 1 July 2019, by [section 79(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 145(1)(c): replaced, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 145(1)(d): inserted, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 145(1)(d): amended, on 14 July 2017, by [section 79(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 145(1)(d)(ii): repealed, on 1 July 2019, by [section 79(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 145(1)(d)(iii): amended, on 1 July 2019, by [section 79(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 145(1)(d)(iii): amended, on 1 July 2019, by [section 79(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 145(2): replaced, on 17 December 2016, by [section 15(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 145(2)(a): amended, on 1 July 2019, by [section 79(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 145(2)(b): amended, on 1 July 2019, by [section 79(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 145(2)(c): amended, on 1 July 2019, by [section 79(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064649) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 145(3): replaced, on 17 December 2016, by [section 15(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 145(4): inserted, on 17 December 2016, by [section 15(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
 
@@ -3934,7 +4804,7 @@ unless that child or young person consents in writing to the making of the agree
 
 #### 146 Form and terms of agreements
 
-(1) Every agreement entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) shall—
+(1) Every agreement entered into under [section 140](#DLM151026) shall—
 
 - (a) be in writing:
 - (b) specify the term of the agreement:
@@ -3945,7 +4815,14 @@ unless that child or young person consents in writing to the making of the agree
   - (iii) the rights and obligations of the parents or guardians towards the child or young person:
   - (iv) access to the child or young person by the parents or guardians or any other person.
 
-(2) Notwithstanding anything in subsection (1)(c), an agreement entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) shall be terminated if a family group conference decides that the agreement should be terminated.
+(2) Notwithstanding anything in subsection (1)(c), an agreement entered into under [section 140](#DLM151026) shall be terminated if a family group conference decides that the agreement should be terminated.
+
+<details><summary>Amendment history</summary>
+
+- Section 146(1): amended, on 1 July 2019, by [section 80(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064650) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 146(2): amended, on 1 July 2019, by [section 80(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064650) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151045"></a>
 
@@ -3953,13 +4830,14 @@ unless that child or young person consents in writing to the making of the agree
 
 (1) No agreement relating to a child or young person shall be entered into under [section 140(1)(a) to (c)](#DLM151026) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service) in any case where that person is not satisfied that a parent or guardian of the child or young person, or a person usually having the care of the child or young person, will resume the care of the child or young person on the termination of the agreement.
 
-(2) No agreement relating to a child or young person shall be entered into under [section 140(1)(a) to (c)](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service or a residential disability care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability (Safety) Act 2001) in any case where no parent or guardian, or a person usually having the care of the child or young person, or a member of the child's or young person's family, whanau, or family group, is willing to maintain contact with the child or young person during the term of the agreement.
+(2) No agreement relating to a child or young person shall be entered into under [section 140(1)(a) to (c)](#DLM151026) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service or a residential disability care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability (Safety) Act 2001) in any case where no parent or guardian, or a person usually having the care of the child or young person, or a member of the child's or young person's family, whanau, or family group, is willing to maintain contact with the child or young person during the term of the agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 147(1): amended, on 30 June 2016, by [section 30(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110564) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 147(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 147(1): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 147(2): amended, on 1 July 2019, by [section 81](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064651) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 147(2): amended, on 30 June 2016, by [section 30(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110564) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 147(2): amended, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 147(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -3971,18 +4849,25 @@ unless that child or young person consents in writing to the making of the agree
 
 #### 148 Effect of agreements
 
-Where a child or young person is placed in the care of any person pursuant to an agreement under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035), that person shall have, in respect of that child or young person, the same powers and responsibilities in all respects as if that child or young person had been placed in the custody of that person pursuant to an order under [section 101](#DLM150420).
+Where a child or young person is placed in the care of any person pursuant to an agreement under [section 139](#DLM151023) or [section 140](#DLM151026), that person shall have, in respect of that child or young person, the same powers and responsibilities in all respects as if that child or young person had been placed in the custody of that person pursuant to an order under [section 101](#DLM150420).
 
 1974 No 72 s 11(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 148: amended, on 1 July 2019, by [section 82](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064652) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151050"></a>
 
 #### 149 Agreement may provide for consent to medical treatment
 
-Any agreement entered into under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) may authorise the person in whose care a child or young person is placed pursuant to that agreement to consent to the carrying out, on that child or young person, of any medical, surgical, or dental procedure (including a blood transfusion), and where any person is so authorised that person shall be deemed to be a guardian of the child or young person for the purposes of [section 36(3)](../2004/90-care-of-children-act-2004.md#DLM317463) of the Care of Children Act 2004.
+Any agreement entered into under [section 139](#DLM151023) or [section 140](#DLM151026) may authorise the person in whose care a child or young person is placed pursuant to that agreement to consent to the carrying out, on that child or young person, of any medical, surgical, or dental procedure (including a blood transfusion), and where any person is so authorised that person shall be deemed to be a guardian of the child or young person for the purposes of [section 36(3)](../2004/90-care-of-children-act-2004.md#DLM317463) of the Care of Children Act 2004.
 
 <details><summary>Amendment history</summary>
 
+- Section 149: amended, on 1 July 2019, by [section 83](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064653) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 149: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
@@ -4043,9 +4928,9 @@ The following proceedings may be heard and determined in the District Court in a
 
 <a id="DLM151060"></a>
 
-#### 152 Service of application for declaration
+#### 152 Service of application for care or protection order
 
-(1) Subject to [section 155](#DLM151069), every application for a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection shall be served, in accordance with rules of court, on the following persons:
+(1) Subject to [section 155](#DLM151069), every application for a care or protection order shall be served, in accordance with rules of court, on the following persons:
 
 - (a) each parent or guardian of the child or young person:
 - (b) if the child or young person is not residing with any of their parents or guardians, any person with whom the child or young person is living and who has had the care of the child or young person for a period of not less than 6 months immediately before the application was made:
@@ -4060,6 +4945,8 @@ The following proceedings may be heard and determined in the District Court in a
 
 <details><summary>Amendment history</summary>
 
+- Section 152 heading: amended, on 1 July 2019, by [section 84(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064654) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 152(1): amended, on 1 July 2019, by [section 84(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064654) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 152(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 152(1)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 152(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -4069,9 +4956,16 @@ The following proceedings may be heard and determined in the District Court in a
 
 <a id="DLM151065"></a>
 
-#### 153 Notice of application for declaration to be given to child or young person
+#### 153 Notice of application for care or protection order to be given to child or young person
 
-Where an application is made for a declaration under [section 67](#DLM150051) in respect of any child of or over the age of 12 years or any young person, the Registrar of the court in which that application is filed shall ensure that a copy of the application is given to that child or young person.
+Where an application is made for a care or protection order in respect of any child of or over the age of 12 years or any young person, the Registrar of the court in which that application is filed shall ensure that a copy of the application is given to that child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 153 heading: amended, on 1 July 2019, by [section 85(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064655) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 153: amended, on 1 July 2019, by [section 85(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064655) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151066"></a>
 
@@ -4079,8 +4973,8 @@ Where an application is made for a declaration under [section 67](#DLM150051) in
 
 (1) Subject to [section 155](#DLM151069), every application under [section 125](#DLM150486) shall be served, in accordance with rules of court, on the following persons:
 
-- (a) every person who would have been entitled, under [section 126(b)](#DLM150489), (c), (j), (k), (l), (m), or (n), to make an application under [section 125](#DLM150486) in respect of the order to which the application relates:
-- (b) the applicant for the declaration under [section 67](#DLM150051) in respect of which the order was made:
+- (a) every person who would have been entitled, under [section 126(b), (c), (j), (k), (l), (m), or (n)](#DLM150489), to make an application under [section 125](#DLM150486) in respect of the order to which the application relates:
+- (b) the applicant for a care or protection order in respect of which the order was made:
 - (c) the chief executive:
 - (d) any other person specified by the court.
 
@@ -4089,6 +4983,7 @@ Where an application is made for a declaration under [section 67](#DLM150051) in
 <details><summary>Amendment history</summary>
 
 - Section 154(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 154(1)(b): replaced, on 1 July 2019, by [section 86](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064656) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 154(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -4156,7 +5051,7 @@ Where any person cannot be served with an application in accordance with [sectio
 
 #### 158 Applications may be heard together
 
-(1) The court may hear and determine an application for a declaration under [section 67](#DLM150051) or an application under [section 125](#DLM150486) (which relates to the variation, suspension, and discharge of orders made under [Part 2](#DLM149452)) or an application under [Part 3A](#DLM151673) in conjunction with any application under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) in any case where all the applications relate to the same child or young person (whether or not any or all of those applications also relate to any other person).
+(1) The court may hear and determine an application for a care or protection order or an application under [section 125](#DLM150486) (which relates to the variation, suspension, and discharge of orders made under [Part 2](#DLM149452)) or an application under [Part 3A](#DLM151673) in conjunction with any application under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) in any case where all the applications relate to the same child or young person (whether or not any or all of those applications also relate to any other person).
 
 (2) If the court, on hearing an application under [section 125](#DLM150486) for discharge of a care or protection order, together with an application for an order under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004, makes an order under section 48 of that Act, the court may determine that there is no realistic possibility that the child or young person will be returned to the parent or guardian or other person having the care of the child or young person before the order was made.
 
@@ -4169,9 +5064,10 @@ Where any person cannot be served with an application in accordance with [sectio
 
 <details><summary>Amendment history</summary>
 
+- Section 158(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 158(1): amended, on 1 July 2019, by [section 87(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064657) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 158(1): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 158(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
-- Section 158(1): amended, on 1 July 1996, by [section 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (1995 No 86).
 - Section 158(2): inserted, on 14 July 2017, by [section 87(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064657) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 158(3): inserted, on 14 July 2017, by [section 87(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064657) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -4454,7 +5350,7 @@ Nothing in [section 166(2)](#DLM151095) or [section 167](#DLM151098) limits any 
 
 #### 170 Calling of mediation conference
 
-(1) Where an application is made to the court for a declaration under [section 67](#DLM150051) (other than on the ground specified in [section 14(1)(e)](#DLM149457)), or for the exercise of the court's jurisdiction under any other provision of [Part 2](#DLM149452) or [Part 3A](#DLM151673), a Family Court Judge or any of the following persons may ask the Registrar of the court to arrange for a mediation conference to be convened:
+(1) Where an application is made to the court for a care or protection order (other than on the ground specified in [section 14(1)(e)](#DLM149457)), or for the exercise of the court's jurisdiction under any other provision of [Part 2](#DLM149452) or [Part 3A](#DLM151673), a Family Court Judge or any of the following persons may ask the Registrar of the court to arrange for a mediation conference to be convened:
 
 - (a) the applicant:
 - (b) the child or young person to whom the application relates:
@@ -4470,6 +5366,7 @@ Nothing in [section 166(2)](#DLM151095) or [section 167](#DLM151098) limits any 
 
 <details><summary>Amendment history</summary>
 
+- Section 170(1): amended, on 1 July 2019, by [section 88](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064658) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 170(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 
 </details>
@@ -4721,11 +5618,12 @@ Where the court makes an order under subsection (1) or subsection (2) of [sectio
 
 #### 185 Sections to have effect in place of sections 38 to 44 of Criminal Procedure (Mentally Impaired Persons) Act 2003
 
-In respect of any person to whom an application for a declaration under [section 67](#DLM150051) relates, the provisions of [sections 178 to 183](#DLM151614) have effect in the place of the provisions of [sections 38 to 44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+In respect of any person to whom an application for a care or protection order relates, the provisions of [sections 178 to 183](#DLM151614) have effect in the place of the provisions of [sections 38 to 44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 <details><summary>Amendment history</summary>
 
 - Section 185: replaced, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 185: amended, on 1 July 2019, by [section 89](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064659) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -4733,7 +5631,7 @@ In respect of any person to whom an application for a declaration under [section
 
 #### 186 Report by social worker
 
-(1) Where the court makes a declaration under [section 67](#DLM150051), the court—
+(1) If the court makes a care or protection order, the court—
 
 - (a) must obtain and consider a report from a social worker before making—
   - (i) a custody order under [section 101](#DLM150420) (other than an interim custody order) placing the child or young person in the custody of any person listed in section 101(1); or
@@ -4741,12 +5639,12 @@ In respect of any person to whom an application for a declaration under [section
   - (iii) a special guardianship order under [section 113A](#DLM6890569); and
 - (b) may obtain and consider a report from a social worker before making any other order referred to in [section 83(1)](#DLM150083) or [84(1)](#DLM150084).
 
-(2) In the course of preparing a report for the purposes of subsection (1)(a), the social worker must consider whether there is a realistic possibility that the child or young person to whom the report relates will be returned to the care of the parent, guardian, or other person who had the care of the child or young person before the declaration under [section 67](#DLM150051) was made.
+(2) In the course of preparing a report for the purposes of subsection (1)(a), the social worker must consider whether there is a realistic possibility that the child or young person to whom the report relates will be returned to the care of the parent, guardian, or other person who had the care of the child or young person before the care or protection order was made.
 
-(2A) Every report provided to the court pursuant to subsection (1)(a) must (without limiting subsection (3)) make a recommendation, with reasons, on whether there is a realistic possibility that the child or young person to whom the report relates can be returned to the care of the parent, guardian, or other person who had the care of the child or young person before the declaration under [section 67](#DLM150051) was made, and—
+(2A) Every report provided to the court pursuant to subsection (1)(a) must (without limiting subsection (3)) make a recommendation, with reasons, on whether there is a realistic possibility that the child or young person to whom the report relates can be returned to the care of the parent, guardian, or other person who had the care of the child or young person before the care or protection order was made, and—
 
 - (a) if there is such a realistic possibility, must—
-  - (i) set out the steps that the parent, guardian, or other person must take, or the behavioural changes that he or she must make, before the child or young person can be returned to his or her care; and
+  - (i) set out the steps that the parent, guardian, or the other person must take, or the behavioural changes that the parent, guardian, or the other person must make, before the child or young person can be returned to the care of the parent, guardian, or the other person; and
   - (ii) recommend a time when, or a period within which, the option of returning the child or young person to the care of the parent, guardian, or other person will be pursued, having particular regard to the age of the child or young person; or
 - (b) if there is no such realistic possibility, set out—
   - (i) the child's or young person's likely long-term needs, and proposals for how those needs will be met; and
@@ -4767,8 +5665,12 @@ In respect of any person to whom an application for a declaration under [section
 <details><summary>Amendment history</summary>
 
 - Section 186(1): replaced, on 30 June 2016, by [section 31](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110566) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 186(1): amended, on 1 July 2019, by [section 90(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064660) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 186(2): replaced, on 30 June 2016, by [section 31](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110566) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 186(2): amended, on 1 July 2019, by [section 90(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064660) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 186(2A): inserted, on 30 June 2016, by [section 31](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110566) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 186(2A): amended, on 1 July 2019, by [section 90(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064660) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 186(2A)(a)(i): replaced, on 1 July 2019, by [section 90(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064660) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 186(3)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 186(5): inserted, on 8 January 1995, by [section 28](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344620) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
@@ -4778,11 +5680,11 @@ In respect of any person to whom an application for a declaration under [section
 
 #### 187 Cultural and community reports
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection, the court may, before making any order referred to in [section 83(1)](#DLM150083), of its own motion, or at the request of any of the persons specified in subsection (2), require any person to report to the court on—
+(1) Where the court makes a care or protection order that a child or young person is in need of care or protection, the court may, before making any order referred to in [section 83(1)](#DLM150083), of its own motion, or at the request of any of the persons specified in subsection (2), require any person to report to the court on—
 
 - (a) the heritage and the ethnic, cultural, or community ties and values of the child or young person or the child's or young person's family, whanau, or family group:
 - (b) the availability of any resources within the community that would, or would be likely to, assist the child or young person or the child's or young person's family, whanau, or family group:
-- (c) where the declaration was made on the ground specified in [section 14(1)(a)](#DLM149457) or (b), the availability of any option—
+- (c) where the declaration was made on the ground specified in [section 14(1)(a) or (b)](#DLM149457), the availability of any option—
   - (i) that would be an alternative to an order under [Part 2](#DLM149452) relating to the custody or guardianship of the child or young person; and
   - (ii) that would, or would be likely to, ensure that the kind of harm suffered by the child or young person will neither continue nor be repeated.
 
@@ -4803,6 +5705,7 @@ In respect of any person to whom an application for a declaration under [section
 
 <details><summary>Amendment history</summary>
 
+- Section 187(1): amended, on 1 July 2019, by [section 91](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064661) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 187(2)(f): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
@@ -4923,9 +5826,9 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 <a id="DLM151653"></a>
 
-#### 198 Special provisions applying to applications for declaration on ground of child's offending
+#### 198 Special provisions applying to applications for care or protection order on ground of child's offending
 
-(1) The court shall not make a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457) unless—
+(1) The court shall not make a care or protection order on the ground specified in [section 14(1)(e)](#DLM149457) unless—
 
 - (a) it would have found the child guilty of an offence if the proceedings had been pursuant to a charging document filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) charging the child with the offence; and
 - (b) the court is satisfied that the child knew either that the act or omission constituting the offence was wrong or that it was contrary to law.
@@ -4936,6 +5839,8 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 <details><summary>Amendment history</summary>
 
+- Section 198 heading: amended, on 1 July 2019, by [section 92(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064662) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 198(1): amended, on 1 July 2019, by [section 92(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064662) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 198(1)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -4944,7 +5849,7 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 #### 199 Power of court to call witnesses
 
-(1) In any proceedings in a court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) (not being proceedings for a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457)) the court may, of its own motion, call as a witness any person whose evidence may, in its opinion, be of assistance to the court.
+(1) In any proceedings in a court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) (not being proceedings for a care or protection order on the ground specified in [section 14(1)(e)](#DLM149457)) the court may, of its own motion, call as a witness any person whose evidence may, in its opinion, be of assistance to the court.
 
 (2) The power conferred by subsection (1) shall include power to call as a witness any parent or guardian or other person having the care of the child or young person to whom the proceedings relate, or any person with whom any parent or guardian or other person is cohabiting, or any near relative of the child or young person.
 
@@ -4960,6 +5865,7 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 <details><summary>Amendment history</summary>
 
+- Section 199(1): amended, on 1 July 2019, by [section 93](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064663) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 199(1): amended, on 1 October 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 199(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 199(6): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
@@ -4968,9 +5874,16 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 <a id="DLM151656"></a>
 
-#### 200 Court to ensure that application for declaration that child or young person in need of care or protection dealt with promptly
+#### 200 Court to ensure that application for care or protection order dealt with promptly
 
-Where an application is made to the court for a declaration under [section 67](#DLM150051), the court shall, so far as it is practicable, give priority to the proceedings in order to ensure that, unless there are special reasons why a longer period is required, the hearing of the application commences not later than 60 days after the application is filed in the court.
+Where an application is made to the court for a care or protection order, the court shall, so far as it is practicable, give priority to the proceedings in order to ensure that, unless there are special reasons why a longer period is required, the hearing of the application commences not later than 60 days after the application is filed in the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 200 heading: replaced, on 1 July 2019, by [section 94(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064664) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 200: amended, on 1 July 2019, by [section 94(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064664) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM151657"></a>
 
@@ -5052,7 +5965,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 (1) This section applies where—
 
-- (a) an application is made to the court for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in relation to a child or young person; and
+- (a) an application is made to the court for a care or protection order, or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in relation to a child or young person; and
 - (b) any District Court Judge or, if no District Court Judge is available, any Registrar (not being a constable) is satisfied that there are reasonable grounds for believing that any person is about to take that child or young person out of New Zealand.
 
 (2) Where this section applies, the District Court Judge or Registrar—
@@ -5072,6 +5985,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 <details><summary>Amendment history</summary>
 
+- Section 205(1)(a): amended, on 1 July 2019, by [section 95](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064665) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 205(1)(a): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 205(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 205(2)(b): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
@@ -5085,7 +5999,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 #### 206 Offence to take child or young person out of New Zealand where proceedings pending
 
-(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who, without the leave of the court, takes or attempts to take any child or young person out of New Zealand knowing that an application for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in respect of that child or young person is about to be made or that a determination of any such application is pending.
+(1) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who, without the leave of the court, takes or attempts to take any child or young person out of New Zealand knowing that an application for a care or protection order, or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in respect of that child or young person is about to be made or that a determination of any such application is pending.
 
 (2) No proceedings for contempt of court shall be taken against any person in respect of any act to which this section applies.
 
@@ -5093,6 +6007,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 <details><summary>Amendment history</summary>
 
+- Section 206(1): amended, on 1 July 2019, by [section 96](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064666) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 206(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 206(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 
@@ -5146,12 +6061,13 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 The court may dismiss proceedings before it under [Part 2](#DLM149452) if it is satisfied—
 
-- (a) that the proceedings relate to a specified child and that the continuation of the proceedings is, in the particular circumstances, clearly contrary to the welfare and best interests of the child; or
+- (a) that the proceedings relate to a specified child and that the continuation of the proceedings is, in the particular circumstances, clearly contrary to the well-being and best interests of the child; or
 - (b) that the proceedings are frivolous or vexatious or an abuse of the procedure of the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 206B: inserted, on 31 March 2014, by [section 8](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616414) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+- Section 206B(a): amended, on 1 July 2019, by [section 97](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287356) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -5337,7 +6253,7 @@ In this Part, unless the context otherwise requires,—
 
 In deciding whether to transfer a protection order, the chief executive must have regard to—
 
-- (a) the principles referred to in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454); and
+- (a) the principles referred to in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454); and
 - (b) the matters that [section 130](#DLM151007) requires a plan prepared under [section 128](#DLM151000) to specify, contain, or state; and
 - (c) whether an interstate officer is in a better position to exercise powers and responsibilities under a protection order relating to the child or young person than the person exercising those powers and responsibilities under the protection order; and
 - (d) the desirability of a protection order being an order under the child welfare law of the place where the child or young person resides.
@@ -5345,6 +6261,7 @@ In deciding whether to transfer a protection order, the chief executive must hav
 <details><summary>Amendment history</summary>
 
 - Section 207E: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 207E(a): amended, on 1 July 2019, by [section 98](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064667) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -5515,13 +6432,14 @@ Any review proceedings in respect of a decision to transfer a protection order�
 
 In considering an application under [section 207K](#DLM152124), the court must have regard to—
 
-- (a) the principles referred to in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454); and
+- (a) the principles referred to in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454); and
 - (b) whether an interstate officer is in a better position to exercise powers and responsibilities under a protection order relating to the child or young person than the person exercising those powers and responsibilities under the protection order; and
 - (c) the desirability of a protection order being an order under the child welfare law of the place where the child or young person resides.
 
 <details><summary>Amendment history</summary>
 
 - Section 207M: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 207M(a): amended, on 1 July 2019, by [section 99](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064668) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -5655,7 +6573,7 @@ In considering an application under [section 207Q](#DLM152138), the court must h
 - (a) whether any other proceedings relating to the child or young person are pending, or have previously been heard and determined, under the child welfare law in the participating State; and
 - (b) the place or places where any of the matters giving rise to the proceedings in the court occurred; and
 - (c) the place of residence, or likely place of residence, of the child or young person, their parents, and of any other people who are significant to the child or young person; and
-- (d) the principles referred to in sections [5](#DLM149440), [6](#DLM149441), and [13](#DLM149454); and
+- (d) the principles referred to in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454); and
 - (e) whether the chief executive or an interstate officer is in the better position to exercise powers and responsibilities under a protection order relating to the child or young person; and
 - (f) the desirability of a protection order being an order under the child welfare law of the place where the child or young person resides.
 
@@ -5663,6 +6581,7 @@ In considering an application under [section 207Q](#DLM152138), the court must h
 
 - Section 207S: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 207S(c): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 207S(d): amended, on 1 July 2019, by [section 100](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064669) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -6102,32 +7021,70 @@ A document that purports to be the written consent of an interstate officer (or 
 
 #### 208 Principles
 
-Subject to [section 5](#DLM149440), any court which, or person who, exercises any powers conferred by or under this Part or [Part 5](#DLM154027) or [sections 351 to 360](#DLM154093) shall be guided by the following principles:
+(1) A court or person exercising powers under this Part, [Part 5](#DLM154027), or [sections 351 to 360](#DLM154093) must weigh the 4 primary considerations described in [section 4A(2)](#LMS216298).
 
-- (a) the principle that, unless the public interest requires otherwise, criminal proceedings should not be instituted against a child or young person if there is an alternative means of dealing with the matter:
-- (b) the principle that criminal proceedings should not be instituted against a child or young person solely in order to provide any assistance or services needed to advance the welfare of the child or young person, or their family, whanau, or family group:
-- (c) the principle that any measures for dealing with offending by children or young persons should be designed—
+(2) When weighing those 4 primary considerations, the court or person must be guided by, in addition to the principles in [section 5](#DLM149440), the following principles:
+
+- (a) that, unless the public interest requires otherwise, criminal proceedings should not be instituted against a child or young person if there is an alternative means of dealing with the matter:
+- (b) that criminal proceedings should not be instituted against a child or young person in order to provide any assistance or services needed to advance the well-being of the child or young person, or their family, whānau, hapū, or family group:
+- (c) that any measures for dealing with offending by children or young persons should be designed—
   - (i) to strengthen the family, whanau, hapu, iwi, and family group of the child or young person concerned; and
   - (ii) to foster the ability of families, whanau, hapu, iwi, and family groups to develop their own means of dealing with offending by their children and young persons:
-- (d) the principle that a child or young person who commits an offence should be kept in the community so far as that is practicable and consonant with the need to ensure the safety of the public:
-- (e) the principle that a child's or young person's age is a mitigating factor in determining—
+- (d) that a child or young person who commits an offence or is alleged to have committed an offence should be kept in the community so far as that is practicable and consonant with the need to ensure the safety of the public:
+- (e) that a child's or young person's age is a mitigating factor in determining—
   - (i) whether or not to impose sanctions in respect of offending by a child or young person; and
   - (ii) the nature of any such sanctions:
-- (f) the principle that any sanctions imposed on a child or young person who commits an offence should—
+- (f) that any sanctions imposed on a child or young person who commits an offence should—
   - (i) take the form most likely to maintain and promote the development of the child or young person within their family, whanau, hapu, and family group; and
   - (ii) take the least restrictive form that is appropriate in the circumstances:
-- (fa) the principle that any measures for dealing with offending by a child or young person should so far as it is practicable to do so address the causes underlying the child's or young person's offending:
-- (g) the principle that—
+- (fa) that any measures for dealing with offending by a child or young person should so far as it is practicable to do so address the causes underlying the child's or young person's offending:
+- (g) that—
   - (i) in the determination of measures for dealing with offending by children or young persons, consideration should be given to the interests and views of any victims of the offending (for example, by encouraging the victims to participate in the processes under this Part for dealing with offending); and
   - (ii) any measures should have proper regard for the interests of any victims of the offending and the impact of the offending on them:
-- (h) the principle that the vulnerability of children and young persons entitles a child or young person to special protection during any investigation relating to the commission or possible commission of an offence by that child or young person.
+- (h) that the vulnerability of children and young persons entitles a child or young person to special protection during any investigation relating to the commission or possible commission of an offence by that child or young person.
+
+(3) If a court or person is exercising a power for the purpose of resolving alleged offending or offending by a child or young person, the court or person must be guided by, in addition to the principles listed in subsection (2) and [section 5](#DLM149440), the following principles:
+
+- (a) the principle that reasonable and practical measures or assistance should be taken or provided to support the child or young person to prevent or reduce offending or reoffending; and
+- (b) the principle that the child or young person should be referred to care, protection, or well-being services under this Act, if those services would be of benefit to them.
+
+(4) Subsection (3) does not apply to a Police employee unless the employee is employed as a specialist in resolving offending by children and young persons.
 
 <details><summary>Amendment history</summary>
 
-- Section 208(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 208(f)(i): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 208(fa): inserted, on 1 October 2010, by [section 6(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837938) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 208(g): replaced, on 1 October 2010, by [section 6(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837938) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 208(1): inserted, on 1 July 2019, by [section 101(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2): amended, on 1 July 2019, by [section 101(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(a): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(b): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(b): amended, on 1 July 2019, by [section 101(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(b): amended, on 1 July 2019, by [section 101(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(b): amended, on 1 July 2019, by [section 101(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(c): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(d): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(d): amended, on 1 July 2019, by [section 101(7)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(e): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(f): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(f)(i): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(fa): inserted, on 1 October 2010, by [section 6(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837938) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 208(2)(fa): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(g): replaced, on 1 October 2010, by [section 6(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837938) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 208(2)(g): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(2)(h): amended, on 1 July 2019, by [section 101(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(3): inserted, on 1 July 2019, by [section 101(8)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 208(4): inserted, on 1 July 2019, by [section 101(8)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS222549"></a>
+
+#### 208A Child or young person subject to youth justice jurisdiction only until allegations of offending dealt with
+
+Nothing in [section 4A(2)](#LMS216298), [5](#DLM149440), or [208](#DLM152193) requires or allows a court or person to make or keep a child or young person subject to any process under this Part, [Part 5](#DLM154027), or [sections 351 to 360](#DLM154093), unless the court or person is considering how allegations of offending are to be dealt with or is disposing of criminal proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 208A: inserted, on 1 July 2019, by [section 102](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287357) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -6242,6 +7199,40 @@ A constable may arrest a child or young person without a warrant if—
 <details><summary>Amendment history</summary>
 
 - Section 214A: inserted, on 4 September 2013, by [section 41(3)](../2013/66-bail-amendment-act-2013.md#DLM4454301) of the Bail Amendment Act 2013 (2013 No 66).
+
+</details>
+
+<a id="LMS225645"></a>
+
+#### 214B Arrest of person aged 17 years released on bail by District Court or High Court
+
+(1) This section applies to a person aged 17 years if—
+
+- (a) the person is a defendant who—
+  - (i) has been charged with, or convicted of, any offence (except a drug dealing offence) in the District Court or the High Court; and
+  - (ii) has been released on bail for the offence, or the alleged offence, by a court, a Registrar, or a Police employee; and
+- (b) any of the circumstances set out in [section 35(1)](../2000/38-bail-act-2000.md#DLM68957) of the Bail Act 2000 apply to the person so as to empower the arrest without warrant of the person.
+
+(2) This section also applies to a person aged 17 years if—
+
+- (a) the person is a defendant who—
+  - (i) has been charged with, or convicted of, a drug dealing offence in the District Court or the High Court; and
+  - (ii) has been released on bail for the offence, or the alleged offence, by a District Court Judge or a High Court Judge; and
+- (b) any of the circumstances set out in [section 36(1)](../2000/38-bail-act-2000.md#DLM68958) of the Bail Act 2000 apply to the person so as to empower the arrest without warrant of the person.
+
+(3) Nothing in [section 214](#DLM152901) or [214A](#DLM5594702) applies to the arrest of the person aged 17 years without warrant under [section 35(1)](../2000/38-bail-act-2000.md#DLM68957) or [36(1)](../2000/38-bail-act-2000.md#DLM68958) of the Bail Act 2000.
+
+(4) For the purposes of this section, unless the context otherwise requires,—
+
+**court** has the same meaning as in [section 3](../2000/38-bail-act-2000.md#DLM68385) of the Bail Act 2000
+
+**drug dealing offence** has the same meaning as in [section 3](../2000/38-bail-act-2000.md#DLM68385) of the Bail Act 2000
+
+**Registrar** has the same meaning as in [section 3](../2000/38-bail-act-2000.md#DLM68385) of the Bail Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 214B: inserted, on 1 July 2019, by [section 5](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158681) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -6701,13 +7692,14 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 #### 238 Custody of child or young person pending hearing
 
-(1) Where a child or young person appears before the Youth Court, the court shall—
+(1) Where a child or young person (who for the purpose of paragraph (f) is limited to a young person who is aged 17 years) appears before the Youth Court, the court shall—
 
 - (a) release the child or young person; or
 - (b) release the child or young person on bail; or
 - (c) order that the child or young person be delivered into the custody of the parents or guardians or other persons having the care of the child or young person or any person approved by the chief executive for the purpose; or
 - (d) subject to [section 239(1)](#DLM152953), order that the child or young person be detained in the custody of the chief executive, an iwi social service, or a cultural social service; or
-- (e) subject to [section 239(2)](#DLM152953), order that the young person (but cannot under this paragraph order that the child) be detained in Police custody.
+- (e) subject to [section 239(2)](#DLM152953), order that the young person (but cannot under this paragraph order that the child) be detained in Police custody; or
+- (f) subject to [section 239(2A)](#DLM152953), order that the young person (aged 17 years) be detained in a youth unit of a prison.
 
 (1A) *\[Expired\]*
 
@@ -6740,11 +7732,13 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 <details><summary>Amendment history</summary>
 
+- Section 238(1): amended, on 1 July 2019, by [section 103(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064671) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 238(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 238(1)(c): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 238(1)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 238(1)(d): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 238(1)(e): amended, on 1 October 2010, by [section 7(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 238(1)(e): replaced, on 1 July 2019, by [section 103(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064671) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 238(1)(f): inserted, on 1 July 2019, by [section 103(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064671) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 238(1A): expired, on 1 July 2004, by [section 239A](#DLM152958).
 - Section 238(1B): expired, on 1 July 2004, by [section 239A](#DLM152958).
 - Section 238(1C): expired, on 1 July 2004, by [section 239A](#DLM152958).
@@ -6770,6 +7764,12 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - (a) that the young person is likely to abscond or be violent; and
 - (b) that suitable facilities for the detention in safe custody of that young person are not available to the chief executive.
 
+(2A) The court may make an order under [section 238(1)(f)](#DLM152948) for the detention of a young person (aged 17 years) in a prison only if—
+
+- (a) a joint application has been made by the chief executive and the chief executive of the Department of Corrections for the order; and
+- (b) the court is satisfied that the order is necessary to ensure the safety of any young person (as defined in [section 2(1)](#DLM147094)) who is in the custody of the chief executive; and
+- (c) the court is satisfied that a youth unit within a prison is available for the young person to stay in.
+
 (3) *\[Expired\]*
 
 1974 No 72 s 43(6); 1982 No 135 s 10
@@ -6783,6 +7783,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 - Section 239(2)(a): amended, on 1 October 2010, by [section 7(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(2)(b): amended, on 1 October 2010, by [section 7(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 239(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 239(2A): inserted, on 1 July 2019, by [section 104](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064672) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 239(3): expired, on 1 July 2004, by [section 239A](#DLM152958).
 
 </details>
@@ -6818,13 +7819,16 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 #### 241 Review of orders made under section 238
 
-The Youth Court or the High Court may, from time to time, review any order made under [section 238](#DLM152948).
+(1) The Youth Court or the High Court may, from time to time, review any order made under [section 238](#DLM152948).
+
+(2) Despite subsection (1), unless clearly impracticable, an order made under [section 238(1)(e)](#DLM152948) must be reviewed by the Youth Court at least once every 24 hours.
 
 1974 No 72 s 43(7); 1982 No 135 s 10
 
 <details><summary>Amendment history</summary>
 
-- Section 241: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 241(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 241(2): inserted, on 1 July 2019, by [section 105](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064673) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -6839,7 +7843,13 @@ The Youth Court or the High Court may, from time to time, review any order made 
   - (i) that the child or young person is likely to abscond or be violent; and
   - (ii) that suitable facilities for the detention in safe custody of that child or young person are not available to the chief executive.
 
+(1A) The detention of a child or young person in a residence under subsection (1)(a) must be reviewed by the chief executive at least once every 14 days, unless special circumstances apply.
+
 (2) The making of an order under [section 238(1)(e)](#DLM152948) for the detention of a young person in Police custody shall be sufficient authority for the detention of the young person in Police custody.
+
+(2A) The making of an order under [section 238(1)(f)](#DLM152948) for the detention of a young person (aged 17 years) in a youth unit of a prison is sufficient authority for the detention of that young person in a youth unit of a prison.
+
+(2B) The detention of a young person in a youth unit of a prison under subsection (2A) must be reviewed by the chief executive at least once every 14 days, unless special circumstances apply.
 
 (3) Any delegation by the chief executive of a function or power under this section must be made to a senior employee or senior employees of the department.
 
@@ -6853,7 +7863,10 @@ The Youth Court or the High Court may, from time to time, review any order made 
 - Section 242(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 242(1)(b): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 242(1)(b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 242(1A): inserted, on 1 July 2019, by [section 106(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064674) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 242(2): amended, on 1 October 2010, by [section 7(3)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 242(2A): inserted, on 1 July 2019, by [section 106(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064674) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 242(2B): inserted, on 1 July 2019, by [section 106(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064674) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 242(3): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
@@ -6925,7 +7938,7 @@ Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of 
 
 #### 246 Procedure where young person arrested and brought before court
 
-Where a young person is arrested for an offence (other than murder or manslaughter or a traffic offence not punishable by imprisonment) and is brought before the Youth Court to answer the charge, the following provisions shall apply:
+Where a young person is arrested for an offence (other than murder or manslaughter or a traffic offence that is an infringement offence or, in the case of a person aged 17 years, an offence specified in [Schedule 1A](#LMS224218)) and is brought before the Youth Court to answer the charge, the following provisions shall apply:
 
 - (a) if, after consulting with the barrister or solicitor representing the young person or with a youth advocate, the young person denies the charge, then the charge shall be dealt with in accordance with [sections 273 to 276](#DLM153419):
 - (b) in any other case the court shall not enter a plea to the charge but shall—
@@ -6934,6 +7947,7 @@ Where a young person is arrested for an offence (other than murder or manslaught
 
 <details><summary>Amendment history</summary>
 
+- Section 246: amended, on 1 July 2019, by [section 107](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287359) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 246: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -6946,7 +7960,7 @@ Where—
 
 - (a) pursuant to [section 18(3)](#DLM149472), a youth justice co-ordinator is required to convene a family group conference; or
 - (b) after any consultations under [section 245(1)(b)](#DLM152969) in relation to any offence alleged to have been committed by a young person, a youth justice co-ordinator is notified by an enforcement officer that the person intending to commence the proceedings desires that the young person be charged with that offence; or
-- (c) pursuant to [section 246(a)](#DLM152970), a young person denies a charge and the court makes an order under [section 238(1)(d) or (e)](#DLM152948) for the detention of the young person pending the determination of the charge; or
+- (c) pursuant to [section 246(a)](#DLM152970), a young person denies a charge and the court makes an order under [section 238(1)(d), (e), or (f)](#DLM152948) for the detention of the young person pending the determination of the charge; or
 - (d) pursuant to [section 246(b)(i)](#DLM152970), a youth justice co-ordinator is directed by a court to convene a family group conference; or
 - (e) a charge against a young person is proved before the Youth Court, and a family group conference has not had an opportunity to consider ways in which the court might deal with the young person for the offence that forms the basis of that charge,—
 
@@ -6955,7 +7969,45 @@ a youth justice co-ordinator shall, subject to [sections 248 to 250](#DLM152972)
 <details><summary>Amendment history</summary>
 
 - Section 247(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 247(c): amended, on 1 July 2019, by [section 6](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198672) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 247(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="LMS225665"></a>
+
+#### 247A Family group conference not required, suspended, or discontinued when charges include Schedule 1A offence and non-Schedule 1A offence
+
+(1) [Section 245](#DLM152969) does not apply if—
+
+- (a) a young person aged 17 years is charged with a Schedule 1A offence; and
+- (b) an enforcement officer intends to commence criminal proceedings against the young person for a non-Schedule 1A offence; and
+- (c) the prosecutor intends to seek a determination from the Youth Court under [section 276AA(2)](#LMS225706).
+
+(2) If the prosecutor seeks a determination from the Youth Court under [section 276AA(2)](#LMS225706), [section 246(b)](#DLM152970) does not apply unless and until the Youth Court—
+
+- (a) determines under [section 276AA(4)](#LMS225706) that the charge is not a related charge; or
+- (b) orders that the charge remain and be dealt with in the Youth Court under [section 276AC(2)](#LMS225803).
+
+(3) Subsection (4) applies if—
+
+- (a) a young person aged 17 years is charged with a Schedule 1A offence; and
+- (b) a family group conference has been convened under [section 247(b), (c), or (d)](#DLM152971) in respect of a non-Schedule 1A offence that is alleged to have been committed by the young person; and
+- (c) either—
+  - (i) an enforcement officer intends to commence criminal proceedings for the non-Schedule 1A offence; or
+  - (ii) the young person is charged with the non-Schedule 1A offence; and
+- (d) the prosecutor seeks, or intends to seek (in the circumstances of paragraph (c)(i)), a determination from the Youth Court under [section 276AA(2)](#LMS225706).
+
+(4) If this subsection applies, the family group conference must be—
+
+- (a) suspended unless and until the Youth Court—
+  - (i) determines under [section 276AA(4)](#LMS225706) that the charge is not a related charge; or
+  - (ii) orders that the charge remain and be dealt with in the Youth Court under [section 276AC(2)](#LMS225803); and
+- (b) discontinued if the Youth Court transfers the related charge to the District Court or the High Court under [section 276AB(1)](#LMS225802).
+
+<details><summary>Amendment history</summary>
+
+- Section 247A: inserted, on 1 July 2019, by [section 7](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198866) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -7016,6 +8068,24 @@ the family group conference may make in respect of the latter offence any decisi
 
 </details>
 
+<a id="LMS222642"></a>
+
+#### 248A Chief executive to appoint youth advocate to represent child or young person if offence punishable by imprisonment of 10 years or more
+
+(1) This section applies if an offence referred to in [section 245(1)](#DLM152969) is an offence punishable by imprisonment of 10 years or more and a youth justice co-ordinator is required to convene a family group conference because they have received a notification under [section 247(b)](#DLM152971) relating to that offence.
+
+(2) Before the family group conference is convened, the chief executive must appoint a youth advocate to represent the child or young person at the family group conference.
+
+(3) The appointment of (including any eligibility criteria that will apply) and payment of a youth advocate must be made in accordance with any regulations made under [section 447(1)(db)](#DLM155080).
+
+(4) [Section 324(1) and (3)(b)](#DLM154036) applies to a youth advocate appointed under this section with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 248A: inserted, on 1 July 2019, by [section 108](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064675) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM152975"></a>
 
 #### 249 Time limits for convening of family group conferences
@@ -7024,11 +8094,11 @@ the family group conference may make in respect of the latter offence any decisi
 
 (2) Every family group conference to which paragraph (b) of [section 247](#DLM152971) applies shall be convened not later than 21 days after the date on which the notification referred to in that paragraph is received by the youth justice co-ordinator.
 
-(3) Every family group conference to which [section 247(c)](#DLM152971) applies shall be convened not later than 7 days after the date on which the court made the order under [section 238(1)(d)](#DLM152948) or (e) for the detention of the young person pending the determination of the charge.
+(3) Every family group conference to which [section 247(c)](#DLM152971) applies shall be convened not later than 7 days after the date on which the court made the order under [section 238(1)(d), (e), or (f)](#DLM152948) for the detention of the young person pending the determination of the charge.
 
 (4) Every family group conference to which [section 247(d)](#DLM152971) applies shall be convened,—
 
-- (a) where the young person in respect of whom that conference is to be held is detained in custody pursuant to an order under [section 238(1)(d)](#DLM152948) or (e), not later than 7 days after the date of the making of that order; or
+- (a) where the young person in respect of whom that conference is to be held is detained in custody pursuant to an order under [section 238(1)(d), (e), or (f)](#DLM152948), not later than 7 days after the date of the making of that order; or
 - (b) in any other case, not later than 14 days after the date on which the direction requiring that conference to be held was given.
 
 (5) Every family group conference to which [section 247(e)](#DLM152971) applies shall be convened not later than 14 days after the date on which the court finds that the charge against the young person is proved.
@@ -7038,9 +8108,14 @@ the family group conference may make in respect of the latter offence any decisi
 - (a) every family group conference to which subsection (3) or subsection (4) applies shall be completed within 7 days after it is convened:
 - (b) every other family group conference shall be completed within 1 month after it is convened.
 
+(7) Subsection (6) is subject to [section 247A(4)](#LMS225665).
+
 <details><summary>Amendment history</summary>
 
+- Section 249(3): amended, on 1 July 2019, by [section 8(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198890) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 249(4)(a): amended, on 1 July 2019, by [section 8(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198890) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 249(6): replaced, on 8 January 1995, by [section 35](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344627) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 249(7): inserted, on 1 July 2019, by [section 8(3)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198890) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -7060,7 +8135,7 @@ and, subject to subsection (2) and to [sections 249](#DLM152975) and [251](#DLM1
 
 - (a) any victim of the offence or alleged offence to which the conference relates; and
 - (b) either,—
-  - (i) in the case of a conference required to be convened under [section 18(3)](#DLM149472), the applicant or intended applicant for a declaration under [section 67](#DLM150051) in relation to the child to whom the conference relates; or
+  - (i) in the case of a conference required to be convened under [section 18(3)](#DLM149472), the applicant or intended applicant for a care or protection order in relation to the child to whom the conference relates; or
   - (ii) in the case of any other proceedings or proposed proceedings for the offence or alleged offence to which the conference relates, the prosecutor of, or the person intending to commence those proceedings—
 
 in relation to the date on which, and the time and place at which, the conference is to be held, and, in convening the conference, shall take into account, in relation to those matters, the views of the person or persons consulted.
@@ -7068,6 +8143,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 <details><summary>Amendment history</summary>
 
 - Section 250: replaced, on 8 January 1995, by [section 36](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344628) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 250(2)(b)(i): amended, on 1 July 2019, by [section 109](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064677) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 250(2)(b)(ii): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -7200,7 +8276,13 @@ in relation to the date on which, and the time and place at which, the conferenc
 
 (1) Subject to this Part, a family group conference may regulate its procedure in such manner as it thinks fit.
 
-(2) Subject to [sections 5(f)](#DLM149440) and [249(6)](#DLM152975), a family group conference may from time to time be adjourned to a time and place determined by the conference.
+(2) Subject to [sections 5(1)(b)(v)](#DLM149440) and [249(6)](#DLM152975), a family group conference may from time to time be adjourned to a time and place determined by the conference.
+
+<details><summary>Amendment history</summary>
+
+- Section 256(2): amended, on 1 July 2019, by [section 110](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064678) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM152997"></a>
 
@@ -7212,23 +8294,34 @@ The department shall provide such administrative services as may be necessary to
 
 #### 258 Functions of family group conference
 
-A family group conference convened under [section 247](#DLM152971) shall have such of the following functions as are appropriate in the circumstances of the particular case:
+(1) A family group conference convened under [section 247](#DLM152971) shall have such of the following functions as are appropriate in the circumstances of the particular case:
 
 - (a) where the conference is convened under paragraph (a) of that section,—
   - (i) to consider, in relation to the child in respect of whom the conference was convened, such matters relating to the care or protection of that child as the conference thinks fit; and
-  - (ii) where the conference considers that the child is in need of care or protection, to make such decisions or recommendations, and to formulate such plans, in relation to that child as the conference considers necessary or desirable, having regard to the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454):
+  - (ii) where the conference considers that the child is in need of care or protection, to make such decisions or recommendations, and to formulate such plans, in relation to that child as the conference considers necessary or desirable, having regard to the principles set out in [sections 4A(1)](#LMS216298), [5](#DLM149440), and [13](#DLM149454):
 - (b) where the conference is convened in relation to an alleged offence in respect of which proceedings have not been commenced under this Part, to consider whether the young person should be prosecuted for that offence or whether the matter can be dealt with in some other way, and to recommend to the relevant enforcement agency accordingly:
 - (ba) if the conference is convened under [section 247(b) or (d)](#DLM152971) in relation to an offence alleged to have been committed by a child, to consider,—
   - (i) if the conference is convened under [section 247(b)](#DLM152971), whether the public interest requires that criminal proceedings should be instituted against the child in accordance with [section 272(1)(b) or (c)](#DLM153418) or, if the conference is convened under section 247(d), whether the public interest requires that criminal proceedings instituted against the child should be continued in accordance with [Part 4](#DLM152191); and
-  - (ii) whether the child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457) and, if so, whether the public interest requires that instead of criminal proceedings being instituted or continued that the matter should be dealt with under [Part 2](#DLM149452), whether by way of an application for a declaration under [section 67](#DLM150051) on that ground made in respect of that child, or in some other way:
+  - (ii) whether the child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457) and, if so, whether the public interest requires that instead of criminal proceedings being instituted or continued that the matter should be dealt with under [Part 2](#DLM149452), whether by way of an application for a care or protection order on that ground made in respect of that child, or in some other way:
 - (c) where the young person in respect of whom the conference is convened is detained in the custody of the chief executive or the Police pending the determination of a charge, to make a recommendation to the court in relation to the custody of the young person pending that determination:
 - (d) where the conference is convened in relation to an offence in respect of which proceedings have been commenced under this Part, to consider whether the offence alleged to have been committed by that young person should be dealt with by the court or whether the matter can be dealt with in some other way, and to recommend to the court accordingly:
 - (e) where the charge against the young person is admitted or proved, to consider how the young person should be dealt with for that offence, and to recommend to the court accordingly.
 
+(2) If a family group conference is convened under [section 247(a), (b), (d), or (e)](#DLM152971), it must, when considering whether the matter can be dealt with in some other way under subsection (1)(b) or (d), consider what restorative justice actions could be undertaken.
+
+(3) The family group conference must, when carrying out its functions, consider what reasonable and practical measures or assistance could be taken or provided to support the child or young person—
+
+- (a) with the implementation of a plan; or
+- (b) in complying with an order made or that may be made by the Youth Court.
+
 <details><summary>Amendment history</summary>
 
-- Section 258(ba): inserted, on 1 October 2010, by [section 10](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837940) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 258(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 258(1)(a)(ii): amended, on 1 July 2019, by [section 111(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064679) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 258(1)(ba): inserted, on 1 October 2010, by [section 10](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837940) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 258(1)(ba)(ii): amended, on 1 July 2019, by [section 111(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064679) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 258(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 258(2): inserted, on 1 July 2019, by [section 111(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064679) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 258(3): inserted, on 1 July 2019, by [section 111(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064679) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -7270,9 +8363,17 @@ Every family group conference convened under this Part must, in complying with [
 
 - (a) recommend that any proceedings commenced against the child or young person for any offence should proceed or be discontinued:
 - (b) recommend that a formal Police caution should be given to the child or young person:
-- (c) recommend that an application for a declaration under [section 67](#DLM150051) should be made in respect of the child:
+- (ba) recommend that a restorative justice action or actions be undertaken:
+- (c) recommend that an application for a care or protection order should be made in respect of the child:
 - (d) recommend appropriate penalties that might be imposed on the young person:
 - (e) recommend that the child or young person make reparation to any victim of the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 260(3)(ba): inserted, on 1 July 2019, by [section 112(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064680) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 260(3)(c): amended, on 1 July 2019, by [section 112(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064680) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM153402"></a>
 
@@ -7525,10 +8626,10 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 (1A) A child is a previous offender under this subsection for the purposes of subsection (1)(c) if—
 
-- (a) an application is made to the Family Court under [section 67](#DLM150051) for a declaration that the child is in need of care or protection on the ground that the child has committed an offence or offences the number, nature, or magnitude of which is such as to give serious concern for the wellbeing of the child; and
+- (a) an application is made to the Family Court for a care or protection order on the ground that the child has committed an offence or offences the number, nature, or magnitude of which is such as to give serious concern for the well-being of the child; and
 - (b) on that application the Family Court, having found 1 or more of the offences alleged in the application (the **earlier offences**) to be proved in accordance with [section 198(1)(a) and (b)](#DLM151653), either—
   - (i) declares the child to be in need of care or protection on that ground; or
-  - (ii) indicates clearly that, but for [section 73](#DLM150061) (on the child's need for care or protection being able to be met by other means), it would have made a declaration that the child is in need of care or protection on that ground; and
+  - (ii) indicates clearly that, but for [section 73](#DLM150061) (on the child's need for care or protection being able to be met by other means), it would have made a care or protection order on that ground; and
 - (c) for 1 or more of the earlier offences the maximum penalty available is or includes imprisonment for life or for at least 10 years.
 
 (1B) A child is a previous offender under this subsection for the purposes of subsection (1)(c) if—
@@ -7548,21 +8649,29 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 - (a) murder; or
 - (b) manslaughter; or
+- (baa) if the young person is aged 17 years, an offence specified in [Schedule 1A](#LMS224218); or
 - (ba) an infringement offence against the [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900); or
-- (c) a traffic offence not punishable by imprisonment; or
+- (c) a traffic offence that is an infringement offence; or
 - (d) an infringement offence against the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) or the [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347), or section 239A of the Local Government Act 2002.
 
 shall be brought before the Youth Court to be dealt with in accordance with the provisions of this Act.
 
 (4) If a young person is charged with murder or manslaughter, [section 275](#DLM153422) applies.
 
-(5) Notwithstanding subsection (3)(ba) or (c) or (d), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or a traffic offence not punishable by imprisonment or an infringement offence referred to in subsection (3)(d), the Youth Court shall hear and determine that charge if—
+(4A) If a young person aged 17 years is charged with an offence specified in [Schedule 1A](#LMS224218),—
+
+- (a) [sections 275](#DLM153422), [276AA to 276AC](#LMS225706), and [276A](#LMS222717) apply; and
+- (b) [sections 274](#DLM153420) and [276](#DLM153423) do not apply.
+
+(5) Notwithstanding subsection (3)(ba) or (c) or (d), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or a traffic offence that is an infringement offence referred to in subsection (3)(c) or an infringement offence referred to in subsection (3)(d), the Youth Court shall hear and determine that charge if—
 
 - (a) the young person is charged with any other offence, being an offence in respect of which the young person is required to be brought before the Youth Court to be dealt with; and
 - (b) both offences arise out of the same event or series of events; and
 - (c) the court considers—
   - (i) that it is desirable that the charges be heard together; or
   - (ii) that the charges can be conveniently heard together.
+
+(6) Subsection (3)(baa) is subject to [section 277](#DLM153424).
 
 1974 No 72 s 25(2)–(4); 1977 No 126 s 5
 
@@ -7573,10 +8682,13 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - Section 272(1): replaced, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 272(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(1A): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 272(1A)(a): amended, on 1 July 2019, by [section 113(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 272(1A)(a): amended, on 1 July 2019, by [section 113(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(1A)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272(1B): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 272(1B)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272(1B)(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(1A)(b)(ii): amended, on 1 July 2019, by [section 113(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(1B)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272(2): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(2A): inserted, on 1 October 2010, by [section 14(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837944) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -7584,16 +8696,21 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - Section 272(2A)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(3)(baa): inserted, on 1 July 2019, by [section 113(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(3)(ba): inserted, on 18 July 2013, by [section 109(2)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
-- Section 272(3)(c): amended, on 18 December 2013, by [section 416(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 272(3)(c): replaced, on 1 July 2019, by [section 113(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(3)(d): inserted, on 18 December 2013, by [section 416(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 272(4): replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 272(4A): inserted, on 1 July 2019, by [section 113(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 272(4A)(a): amended, on 1 July 2019, by [section 9(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189147) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 272(5): amended, on 1 July 2019, by [section 113(7)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064681) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 272(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 272(5): amended, on 18 December 2013, by [section 416(3)(a)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 272(5): amended, on 18 December 2013, by [section 416(3)(b)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339982) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 272(5): amended, on 18 July 2013, by [section 109(3)](../2013/53-psychoactive-substances-act-2013.md#DLM5043147) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 272(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 272(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 272(6): inserted, on 1 July 2019, by [section 9(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189147) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -7639,13 +8756,13 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 
 #### 273 Manner of dealing with offences (other than murder or manslaughter)
 
-(1) This section applies if a young person is charged with an offence other than murder or manslaughter.
+(1) This section applies if a young person is charged with an offence other than murder or manslaughter, or is aged 17 years and is charged with an offence specified in [Schedule 1A](#LMS224218).
 
 (2) The Youth Court must hear and determine the charge unless—
 
 - (a) the offence is a category 3 or 4 offence and the young person elects trial by jury; or
 - (b) the court discharges the charge under [section 282](#DLM153435); or
-- (c) the charge is removed out of the Youth Court under [section 277](#DLM153424).
+- (c) the charge is removed out of the Youth Court under [section 276AB(1)](#LMS225802) or [277](#DLM153424).
 
 (3) Subsection (2) is subject to [section 272](#DLM153418).
 
@@ -7654,7 +8771,9 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 <details><summary>Amendment history</summary>
 
 - Section 273: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 273(1): amended, on 1 July 2019, by [section 114](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064682) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 273(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 273(2)(c): amended, on 1 July 2019, by [section 10](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198967) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -7674,18 +8793,27 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 
 <a id="DLM153422"></a>
 
-#### 275 Manner of dealing with offence of murder or manslaughter, or where jury trial to be held
+#### 275 Manner of dealing with offence of murder or manslaughter, or Schedule 1A offence, or where jury trial to be held
 
 (1) This section applies if a young person—
 
 - (a) is charged with murder or manslaughter; or
 - (b) is charged with a category 3 or 4 offence, other than murder or manslaughter, and elects to be tried by a jury; or
+- (ba) is aged 17 years and is charged with an offence specified in [Schedule 1A](#LMS224218); or
 - (c) is to have a jury trial and be tried with a person with whom the young person is jointly charged, in accordance with [section 277](#DLM153424).
 
-(2) All applicable pre-trial processes must take place before the Youth Court, up to and including—
+(2) All applicable pre-trial processes must take place before the Youth Court, up to and including,—
 
-- (a) in the case of a charge relating to a category 3 offence or category 4 offence (other than murder or manslaughter), transferring to the trial court after an adjournment for trial callover in accordance with [section 57(3)(b)](../2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Criminal Procedure Act 2011; and
+- (a) subject to paragraphs (aa) and (ab), in the case of a charge relating to a category 3 offence or category 4 offence (other than murder or manslaughter), transferring the proceeding to the trial court after an adjournment for trial callover in accordance with [section 57(3)(b)](../2011/81-criminal-procedure-act-2011.md#DLM3865730) of the Criminal Procedure Act 2011; and
+- (aa) in the case of a young person aged 17 years charged with a category 3 offence specified in [Schedule 1A](#LMS224218), on adjournment of the proceeding after the young person’s first appearance, transferring the proceeding to the District Court to be dealt with in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902); and
+- (ab) in the case of a young person aged 17 years charged with a category 4 offence specified in [Schedule 1A](#LMS224218), transferring the proceeding to the High Court in accordance with [section 36(2)](../2011/81-criminal-procedure-act-2011.md#DLM3865717) of the Criminal Procedure Act 2011; and
 - (b) in the case of a charge of murder or manslaughter, transferring the proceeding to the High Court in accordance with [section 36(2)](../2011/81-criminal-procedure-act-2011.md#DLM3865717) of the Criminal Procedure Act 2011.
+
+(2A) However, if a young person aged 17 years charged with a Schedule 1A offence is jointly charged with a child or young person (other than a young person aged 17 years charged with a Schedule 1A offence), the proceeding must not be transferred to the District Court or the High Court unless—
+
+- (a) 1 or more defendants elect jury trial and the co-defendants are to be tried together, in which case the proceeding must be transferred only after an adjournment for trial callover in accordance with subsection (2)(a); or
+- (b) the defendants are to be tried separately, in which case the proceeding against the young person aged 17 years charged with a Schedule 1A offence must be transferred immediately following the determination that the defendants are to be tried separately, but after that young person’s first appearance, in accordance with subsection (2)(aa) or (ab); or
+- (c) 1 or more co-defendants are charged with murder or manslaughter, in which case subsection (2)(b) applies.
 
 (3) For the purposes of the pre-trial processes referred to in subsection (2),—
 
@@ -7703,8 +8831,16 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 <details><summary>Amendment history</summary>
 
 - Section 275: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 275 heading: amended, on 1 July 2019, by [section 115(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287360) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 275(1)(ba): inserted, on 1 July 2019, by [section 115(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287360) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 275(1)(c): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 275(2): amended, on 1 July 2019, by [section 115(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287360) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 275(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 275(2)(a): amended, on 1 July 2019, by [section 115(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287360) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 275(2)(a): amended, on 1 July 2019, by [section 115(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287360) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 275(2)(aa): inserted, on 1 July 2019, by [section 115(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287360) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 275(2)(ab): inserted, on 1 July 2019, by [section 115(6)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287360) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 275(2A): inserted, on 1 July 2019, by [section 11](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS201553) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 275(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -7735,6 +8871,108 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - Section 276(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 276(5): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 276(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="LMS225706"></a>
+
+#### 276AA Youth Court determination whether charge related to charge for Schedule 1A offence
+
+(1) This section applies to a young person aged 17 years who is charged with a Schedule 1A offence and a non-Schedule 1A offence.
+
+(2) The prosecutor may seek a determination from the Youth Court that the charge for the non-Schedule 1A offence is related to the charge for the Schedule 1A offence.
+
+(3) If the prosecutor intends to seek a determination, the prosecutor must do so as soon as practicable after the later of the charges is filed.
+
+(4) If the prosecutor seeks a determination under subsection (2), the Youth Court must determine the matter.
+
+(5) In making a determination, the court may take into consideration—
+
+- (a) any agreement of the parties:
+- (b) written or oral submissions of the parties.
+
+(6) For the purpose of this section,—
+
+- (a) a charge (**B**) is related to another charge (**A**) where the offending for which charge B is filed arises from the same incident or series of incidents as the offending for which charge A is filed; and
+- (b) a series of incidents is determined by—
+  - (i) the time at which they occurred:
+  - (ii) the overall nature of the alleged offending:
+  - (iii) any other relationship between the alleged offending that the court considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 276AA: inserted, on 1 July 2019, by [section 12](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189197) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS225802"></a>
+
+#### 276AB Transfer of related charge to District Court or High Court
+
+(1) If the Youth Court determines under [section 276AA(4)](#LMS225706) that the charge for the non-Schedule 1A offence is a related charge, the related charge must be transferred to the District Court or the High Court to be dealt with together with the charge for the Schedule 1A offence.
+
+(2) A reference in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) to a charge being heard together with another charge under [section 138](../2011/81-criminal-procedure-act-2011.md#DLM3360228) of that Act includes a related charge that is transferred.
+
+(3) [Section 138(1) to (3)](../2011/81-criminal-procedure-act-2011.md#DLM3360228) of the Criminal Procedure Act 2011 does not apply to the hearing of a charge for a Schedule 1A offence together with a charge for a non-Schedule 1A offence.
+
+(4) Subsection (1) is subject to [sections 276AC](#LMS225803) and [277](#DLM153424).
+
+<details><summary>Amendment history</summary>
+
+- Section 276AB: inserted, on 1 July 2019, by [section 12](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189197) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS225803"></a>
+
+#### 276AC Hearing of related charge when guilty plea to charge for Schedule 1A offence
+
+(1) This section applies to a charge for a non-Schedule 1A offence that the Youth Court has determined under [section 276AA(4)](#LMS225706) to be a related charge.
+
+(2) If the young person aged 17 years pleads guilty to the charge for the Schedule 1A offence, the related charge must be dealt with in the District Court or the High Court unless a court orders that it is in the interests of justice that the related charge be dealt with in the Youth Court.
+
+(3) An order under subsection (2) may be made—
+
+- (a) by the Youth Court before the related charge is transferred to the District Court or the High Court; or
+- (b) by the District Court or the High Court if the related charge has been transferred to either court.
+
+<details><summary>Amendment history</summary>
+
+- Section 276AC: inserted, on 1 July 2019, by [section 12](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189197) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS222717"></a>
+
+#### 276A Transfer of proceeding back to Youth Court
+
+(1) This section applies if a proceeding has been transferred from the Youth Court to the District Court or the High Court under [section 275](#DLM153422) or [276AB(1)](#LMS225802) and—
+
+- (a) the circumstances or reasons for the transfer of the proceeding no longer apply; and
+- (b) the charge or charges are within the jurisdiction of the Youth Court.
+
+(2) The District Court or the High Court must transfer the proceeding back to the Youth Court to be dealt with in that court, unless the interests of justice require the proceeding to remain, and be dealt with, in either of those courts.
+
+(3) The transfer of the proceeding may occur at any time before sentencing.
+
+(4) For the purpose of subsection (1)(a), in relation to a proceeding for a related charge that is joined to a proceeding under [section 276AB(1)](#LMS225802), the reason for the transfer of the proceeding for the related charge may no longer apply if, for example,—
+
+- (a) the young person has been found not guilty of the Schedule 1A offence in the District Court or the High Court; or
+- (b) the charge for the Schedule 1A offence is to be heard separately under [section 138(4)](../2011/81-criminal-procedure-act-2011.md#DLM3360228) of the Criminal Procedure Act 2011, is withdrawn under [section 146](../2011/81-criminal-procedure-act-2011.md#DLM3360236) of that Act, or is dismissed under [section 147](../2011/81-criminal-procedure-act-2011.md#DLM3360237) of that Act; or
+- (c) the District Court or the High Court has made an order under [section 276AC(2)](#LMS225803).
+
+(5) For the purposes of [sections 283](#DLM153436), [293A](#DLM153459), [294](#DLM153468), [297](#DLM153476), [298](#DLM153478), [307](#DLM153497), [308A](#DLM3277606), [311](#DLM154005), and [334](#DLM154055), a proceeding that is transferred back following a guilty plea or finding of guilt is to be treated as if the charge were proved before the Youth Court.
+
+(6) Although subsection (5) does not apply to [section 281](#DLM153430), the Youth Court may direct that a family group conference be convened under [section 281B](#DLM153433).
+
+<details><summary>Amendment history</summary>
+
+- Section 276A: inserted, on 1 July 2019, by [section 116](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287361) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 276A(1): amended, on 1 July 2019, by [section 13(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 276A(3): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 276A(4): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 276A(5): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 276A(6): inserted, on 1 July 2019, by [section 13(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189350) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -7777,6 +9015,12 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 
 (11) This section is subject to [sections 272A](#DLM3274461), [274](#DLM153420), and [275](#DLM153422).
 
+(12) For the purpose of this section,—
+
+**adult** includes a person aged 17 years charged with a Schedule 1A offence
+
+**young person** does not include a person aged 17 years charged with a Schedule 1A offence.
+
 <details><summary>Amendment history</summary>
 
 - Section 277: replaced, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
@@ -7785,6 +9029,7 @@ shall be brought before the Youth Court to be dealt with in accordance with the 
 - Section 277(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 277(9)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 277(9)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 277(12): inserted, on 1 July 2019, by [section 14](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS198331) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -7861,12 +9106,13 @@ Where, in any proceedings under this Part in respect of any charging document fi
 (1) If, at any stage of the hearing of any proceedings under this Part in respect of a young person, it appears to the court that the young person may be in need of care or protection (as defined in [section 14](#DLM149457)), the court may—
 
 - (a) refer the matter to a care and protection co-ordinator under [section 19(1)(b)](#DLM149473); and
-- (b) adjourn the proceedings pending the outcome of that reference, and if an application for a declaration under [section 67](#DLM150051) is made in respect of the young person, may adjourn the proceedings until that application is determined.
+- (b) adjourn the proceedings pending the outcome of that reference, and if an application for a care or protection order is made in respect of the young person, may adjourn the proceedings until that application is determined.
 
 (2) Where any proceedings in respect of any charging document filed against a young person for an offence are adjourned pursuant to subsection (1), the court may, at any time, discharge the charge under [section 282](#DLM153435).
 
 <details><summary>Amendment history</summary>
 
+- Section 280(1)(b): amended, on 1 July 2019, by [section 117](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064685) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 280(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -7878,26 +9124,26 @@ Where, in any proceedings under this Part in respect of any charging document fi
 (1) This section applies to proceedings under this Part in respect of a child aged 12 or 13 years who is charged with an offence of the kind specified in [section 272(1)(b) or (c)](#DLM153418) if, at any stage of the proceedings before an order is made under [section 282](#DLM153435) or [283](#DLM153436), it appears to the court that—
 
 - (a) the child may be in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457); and
-- (b) the making of an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence would serve the public interest better than the continuation of the proceedings under this Part.
+- (b) the making of an application for a care or protection order on that ground in respect of the child and the offence would serve the public interest better than the continuation of the proceedings under this Part.
 
 (2) The court—
 
-- (a) may refer the matter to the person who commenced the proceedings to consider whether to make an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence or to deal with the matter in some other way; and
+- (a) may refer the matter to the person who commenced the proceedings to consider whether to make an application for a care or protection order on that ground in respect of the child and the offence or to deal with the matter in some other way; and
 - (b) must, on making a referral under paragraph (a), adjourn the proceedings pending the outcome of that referral.
 
 (3) If the proceedings are in respect of a charging document filed against the child for an offence, and are adjourned under subsection (2),—
 
 - (a) the court may, at any time, discharge the charge under [section 282](#DLM153435); but
-- (b) if not discharged earlier, the charge is deemed to be discharged if, and when, an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence first comes before a Family Court Judge.
+- (b) if not discharged earlier, the charge is deemed to be discharged if, and when, an application for a care or protection order on that ground in respect of the child and the offence first comes before a Family Court Judge.
 
 (4) A person to whom a matter in respect of a child is referred under subsection (2) must—
 
-- (a) consider whether to make an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and offence or to deal with the matter in some other way; and
+- (a) consider whether to make an application for a care or protection order on that ground in respect of the child and offence or to deal with the matter in some other way; and
 - (b) give effect to the decision under paragraph (a), and ensure the Youth Court is advised promptly of the outcome of the referral.
 
 (5) Before referring a matter to the person who commenced the proceedings under subsection (2), the court may—
 
-- (a) direct a youth justice co-ordinator to convene a family group conference for the purpose of considering whether the making of an application for a declaration under [section 67](#DLM150051) on that ground in respect of the child and the offence would serve the public interest better than the continuation of the proceedings under this Part (in which case [sections 250 to 259](#DLM152977) apply to the conference with all necessary modifications); and
+- (a) direct a youth justice co-ordinator to convene a family group conference for the purpose of considering whether the making of an application for a care or protection order on that ground in respect of the child and the offence would serve the public interest better than the continuation of the proceedings under this Part (in which case [sections 250 to 259](#DLM152977) apply to the conference with all necessary modifications); and
 - (b) adjourn the proceedings until the conference has been held.
 
 (6) Nothing in this section limits or affects the application to a child, in accordance with [section 272(2A)](#DLM153418), of [section 280](#DLM153428), insofar as the child may be in need of care or protection on a ground other than that specified in [section 14(1)(e)](#DLM149457).
@@ -7906,13 +9152,18 @@ Where, in any proceedings under this Part in respect of any charging document fi
 
 - Section 280A: inserted, on 1 October 2010, by [section 20](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837949) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 280A heading: amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(1)(b): amended, on 1 July 2019, by [section 118(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064686) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 280A(2)(a): amended, on 1 July 2019, by [section 118(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064686) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 280A(2)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 280A(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 280A(3)(a): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(3)(b): amended, on 1 July 2019, by [section 118(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064686) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 280A(3)(b): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 280A(4): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(4)(a): amended, on 1 July 2019, by [section 118(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064686) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 280A(4)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 280A(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 280A(5)(a): amended, on 1 July 2019, by [section 118(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064686) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -8090,12 +9341,20 @@ The Youth Court before which a charge against a young person is proved may, subj
 - (h) any decision, recommendation, or plan made or formulated by a family group conference:
 - (i) the causes underlying the young person's offending, and the measures available for addressing those causes, so far as it is practicable to do so.
 
+(1A) If the court is considering whether to transfer a proceeding to another court for sentence or decision under [section 283(o)](#DLM153436), in addition to the factors in subsection (1), the court must consider and give greater weight to all of the following:
+
+- (a) the seriousness of the offending:
+- (b) the criminal history of the young person:
+- (c) the interests of the victim:
+- (d) the risk posed by the young person to other people.
+
 (2) The court shall not make an order under any of paragraphs (k) to (o) of [section 283](#DLM153436) merely because the court considers that the young person is in need of care or protection (as defined in [section 14](#DLM149457)).
 
 <details><summary>Amendment history</summary>
 
 - Section 284(1)(d)(ii): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 284(1)(i): inserted, on 1 October 2010, by [section 24](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837954) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 284(1A): inserted, on 1 July 2019, by [section 119](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064687) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -8420,7 +9679,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 - (j) a custody order under [section 297B(5)](#DLM3276660); or
 - (k) a custody order under [section 307(4)](#DLM153497).
 
-(2) The order expires (if it does not expire sooner) when the young person in respect of whom it is made attains the age of 18 years, if it is—
+(2) The order expires (if it does not expire sooner) when the young person in respect of whom it is made attains the age of 19 years, if it is—
 
 - (a) an order specified in subsection (1)(a) to (i) and made on or after 1 October 2010; or
 - (b) an order specified in subsection (1)(j) or (k) and made after the date on which the [Children, Young Persons, and Their Families Amendment Act 2012](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989452) comes into force.
@@ -8436,6 +9695,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 - Section 296(1)(j): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 296(1)(k): inserted, on 12 December 2012, by [section 4(1)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 296(2): replaced, on 12 December 2012, by [section 4(2)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
+- Section 296(2): amended, on 1 July 2019, by [section 120](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287363) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 296(3): replaced, on 12 December 2012, by [section 4(2)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 - Section 296(4): inserted, on 12 December 2012, by [section 4(2)](../2012/99-children-young-persons-and-their-families-amendment-act-2012.md#DLM4989457) of the Children, Young Persons, and Their Families Amendment Act 2012 (2012 No 99).
 
@@ -9331,11 +10591,13 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 <a id="DLM154016"></a>
 
-#### 316 Court may cancel supervision with residence order if young person absconds
+#### 316 Court may cancel supervision with residence order if young person absconds or fails to comply with order
 
 (1) The Youth Court may, on the application of the chief executive, cancel an order made under [section 311](#DLM154005) placing a young person in the custody of the chief executive if the court is satisfied that the young person has, at any time while that order is in force, absconded from the custody of the chief executive.
 
-(2) Where the court cancels a supervision with residence order under subsection (1),—
+(1A) The Youth Court may, on the application of the chief executive, cancel an order made under [section 311](#DLM154005) placing a young person aged 17 years in the custody of the chief executive, if the court is satisfied that the young person’s behaviour and compliance with any obligations placed on them by the order have been unsatisfactory to a more than minor extent.
+
+(2) Where the court cancels a supervision with residence order under subsection (1) or (1A),—
 
 - (a) the court shall at the same time cancel the order required to be made under [section 311(2A)](#DLM154005) in conjunction with that order:
 - (b) the court may substitute, in relation to the young person in respect of whom the order was made, any other order that it could have made at the time when the order was made.
@@ -9346,8 +10608,11 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 316 heading: amended, on 1 July 2019, by [section 121(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064688) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 316(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 316(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 316(1A): inserted, on 1 July 2019, by [section 121(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064688) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 316(2): amended, on 1 July 2019, by [section 121(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064688) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 316(2)(a): amended, on 1 October 2010, by [section 39(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581884) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 316(4): inserted, on 1 October 2010, by [section 39(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581884) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
@@ -9586,13 +10851,14 @@ the court shall appoint a barrister or solicitor to represent that child or youn
 (3) Where,—
 
 - (a) pursuant to subsection (1), the court is required to appoint a barrister or solicitor to represent a child or young person in any proceedings; and
-- (b) a youth advocate has been appointed to represent the child or young person in any previous proceedings,—
+- (b) a youth advocate has been appointed to represent the child or young person in any previous proceedings or appointed to represent a child or young person at a family group conference under [section 248A](#LMS222642),—
 
 the court shall, where possible, appoint that youth advocate to represent the child or young person in the later proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Section 323(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 323(3)(b): amended, on 1 July 2019, by [section 122](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064689) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -10367,7 +11633,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 [Sections 362](#DLM154313), [364](#DLM154320), [365](#DLM154326), [387](#DLM154519), [390 to 392](#DLM154526), [394](#DLM154539), and [395](#DLM154544) apply to—
 
-- (a) any child or young person who is placed in the care of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an agreement made under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029):
+- (a) any child or young person who is placed in the care of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an agreement made under [section 139](#DLM151023) or [section 140](#DLM151026):
 - (b) any child or young person who is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010):
 - (c) any child or young person who is placed in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an order made under [section 78](#DLM150069) or [section 101](#DLM150420):
 - (d) any child or young person who is placed under the sole guardianship of the chief executive or an iwi social service or a cultural social service pursuant to an order made under [section 110](#DLM150441):
@@ -10380,6 +11646,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 <details><summary>Amendment history</summary>
 
+- Section 361(a): amended, on 1 July 2019, by [section 123](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064690) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 361(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 361(a): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 361(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -10475,6 +11742,8 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 (1) The chief executive, with the approval of the Minister, may from time to time establish and maintain under this Act residences of such number and type as in the opinion of the chief executive may be required for the purpose of providing for the care and control of children and young persons to whom this section applies, and, in particular, shall endeavour to establish a sufficient range of residences to cater effectively for the variety of special needs of such children and young persons.
 
+(1A) When deciding the number, types, and range of residences to be established and maintained, the chief executive must consider establishing a sufficient number, sufficient types, and a sufficient range of community-based residences to be available for children and young persons who are detained in the chief executive’s custody under [section 238(1)(d)](#DLM152948).
+
 (2) In particular, and without limiting the generality of subsection (1), the chief executive may, with the approval of the Minister, establish and maintain residences for any of the following purposes:
 
 - (a) remand, observation, assessment, classification, and short-term training purposes:
@@ -10489,6 +11758,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 <details><summary>Amendment history</summary>
 
 - Section 364(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 364(1A): inserted, on 1 July 2019, by [section 125](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064692) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 364(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 364(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -10524,7 +11794,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 (1) The chief executive may place any child or young person to whom this section applies (being a child or young person who is in the care or custody or under the guardianship of the chief executive) in a residence established under [section 364](#DLM154320).
 
-(2) In exercising the power conferred by subsection (1), the chief executive shall have regard to the objects and principles of this Act (as set out in [sections 4](#DLM149438), [5](#DLM149440), and [6](#DLM149441)) and to the principles set out in [section 13](#DLM149454) or, as the case may require, [section 208](#DLM152193).
+(2) In exercising the power conferred by subsection (1), the chief executive shall have regard to the purposes and principles of this Act (as set out in [sections 4](#DLM149438), [4A](#LMS216298), and [5](#DLM149440)) and to the principles set out in [section 13](#DLM149454) or, as the case may require, [section 208](#DLM152193).
 
 (3) The chief executive must consider all reasonably practicable less restrictive alternative placements that may be available and appropriate for the child before exercising the power conferred by subsection (1) to place in a youth justice residence (as defined in subsection (4)) a child—
 
@@ -10540,6 +11810,8 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 - Section 365 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 365(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 365(2): amended, on 1 July 2019, by [section 126(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064693) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 365(2): amended, on 1 July 2019, by [section 126(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064693) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 365(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 365(3): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 365(4): inserted, on 1 October 2010, by [section 49](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839112) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -10795,12 +12067,13 @@ The hearing of an application under [section 371](#DLM154339) shall, where pract
 
 (4) Subject to subsection (5), an approval granted under subsection (1) shall be valid for a period of 14 days commencing on the day on which it is granted, or such shorter period as the court may specify.
 
-(5) Notwithstanding subsection (4), where an application under [section 371](#DLM154339) relates to a child or young person who is remanded, by the High Court or the District Court, in the custody of the chief executive pursuant to [section 173(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360302), [174(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360303), or [175(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360304) of the Criminal Procedure Act 2011, the court may grant an approval under subsection (1) for such period (being more than 14 days but not more than 28 days) as the court shall specify, in any case where the court is satisfied that, because of the length of time for which the child or young person is likely to be detained in the chief executive's custody, the public interest so requires. Any approval so granted shall be valid for the specified period commencing on the day on which it is granted.
+(5) Notwithstanding subsection (4), where an application under [section 371](#DLM154339) relates to a child or young person who is remanded, by the High Court or the District Court, in the custody of the chief executive pursuant to [section 173(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360302), [174(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360303), or [175(1A) or (2)](../2011/81-criminal-procedure-act-2011.md#DLM3360304) of the Criminal Procedure Act 2011, the court may grant an approval under subsection (1) for such period (being more than 14 days but not more than 28 days) as the court shall specify, in any case where the court is satisfied that, because of the length of time for which the child or young person is likely to be detained in the chief executive's custody, the public interest so requires. Any approval so granted shall be valid for the specified period commencing on the day on which it is granted.
 
 <details><summary>Amendment history</summary>
 
 - Section 376(4): amended, on 8 January 1995, by [section 42(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 376(5): inserted, on 8 January 1995, by [section 42(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 376(5): amended, on 1 July 2019, by [section 15](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS159022) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 376(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 376(5): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 376(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -11283,61 +12556,256 @@ A child or young person who has had their mail inspected under [section 384B](#D
 
 </details>
 
-### Transition from care to independence
+### Moving to independence
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 30 June 2016, by [section 36](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110573) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Heading: replaced, on 1 July 2019, by [section 127](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064694) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223404"></a>
+
+#### 386AAA Interpretation
+
+For the purposes of this section and [sections 386AAB to 386C](#LMS223415),—
+
+**caregiver** means either—
+
+- (a) a person in whose charge a young person aged under 18 years has been placed under [section 362](#DLM154313); or
+- (b) a person with whom a young person who is a young adult (aged 18 years or over but under 21 years) is living under [section 386AAD](#LMS223417)
+
+**young person** means a young person within the meaning given in [section 2(1)](#DLM147094) and,—
+
+- (a) for the purposes of [sections 386AAD](#LMS223417), [386C](#LMS223819), and [447(1)(cb) and (da)](#DLM155080), includes a young adult who is aged 18 years or over but under 21 years:
+- (b) for the purposes of [sections 386A](#DLM6892483) and [447(1)(cc) and (da)](#DLM155080), includes a young adult who is aged 18 years or over but under 25 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 386AAA: inserted, on 1 July 2019, by [section 128](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223415"></a>
+
+#### 386AAB Purposes
+
+The purposes of [sections 386AAC to 386C](#LMS223416) are—
+
+- (a) to prepare young persons to be ready to thrive as independent young adults and for the preparation for moving to independence to begin early:
+- (b) to ensure that young persons have opportunities to have relationships with caregivers and other trusted adults that endure into adulthood:
+- (c) to enable young persons to access the government and community support that they need to manage challenges and to grow and develop as adults.
+
+<details><summary>Amendment history</summary>
+
+- Section 386AAB: inserted, on 1 July 2019, by [section 128](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223416"></a>
+
+#### 386AAC Principles to be applied when assisting young person to move to independence
+
+A person who is performing functions or exercising powers under [sections 386AAD to 386C](#LMS223417) to assist a young person to move to independence must be guided by, in relation to a young person aged under 18 years, the principles in [section 5](#DLM149440), in relation to a young adult aged 18 years or over, the principle in [section 5(1)(a)](#DLM149440) only, and in both cases the following principles:
+
+- (a) the young person is to increasingly lead decisions about matters affecting them and is to be supported by adults to do this:
+- (b) a holistic approach is to be taken and the young person’s strengths and identity are to be built on and nurtured:
+- (c) the relationships between the young person and their family, whānau, hapū, iwi, and family group are, if appropriate, to be maintained and strengthened:
+- (d) family, whānau, hapū, iwi, family groups, and communities are to be supported to help the young person move to independence:
+- (e) the relationships between the young person and a caregiver, other trusted adults, and the wider community are to be established, built on, and maintained:
+- (f) the young person is to be supported, to the extent that is reasonable and practicable, to address the impact of harm and to achieve and meet their aspirations and needs, with priority to be given to supporting the stability of their education:
+- (g) assistance to the young person is to be provided proactively, promptly, and to be sustained regardless of the decisions that the young person makes.
+
+<details><summary>Amendment history</summary>
+
+- Section 386AAC: inserted, on 1 July 2019, by [section 128](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223417"></a>
+
+#### 386AAD Young persons entitled to live with caregiver up to age of 21 years
+
+(1) This section applies to any young person (as defined in [section 386AAA](#LMS223404)) who, after the age of 14 years and 9 months, is or has been, at any time for a continuous period of at least 3 months, in 1 or both of the following types of care or custody:
+
+- (a) the care or custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service under any agreement or order referred to in [section 361(a), (c), or (d)](#DLM154309):
+- (b) the care of the chief executive as the agent of the court under [section 33(1)(c)(ii)](../2004/90-care-of-children-act-2004.md#DLM317458) of the Care of Children Act 2004.
+
+(2) The young person is entitled to be supported to live with a caregiver at any time and for any period from the age of 18 years up to the age of 21 years and may request to do so at any time.
+
+(3) Before the young person leaves care or custody, the chief executive must advise them of the entitlements under subsection (2).
+
+(4) The young person is entitled to be supported by the chief executive to live with or return to living with a particular caregiver with whom they are placed or have previously been placed or lived unless—
+
+- (a) the caregiver does not agree to have the young person live with them or is not otherwise available; or
+- (b) the young person does not agree to live with that caregiver; or
+- (c) after taking into account the expressed wishes of the young person, the chief executive considers that living with that caregiver is likely to be detrimental to the well-being of the young person.
+
+(5) If no caregiver is available under subsection (4), the young person is entitled to be supported by the chief executive to live with another caregiver but only if, in relation to a particular caregiver, subsection (4)(b) or (c) does not apply.
+
+(6) If a young person is living with a caregiver under subsection (4) or (5) or this subsection and at some time during the course of that living arrangement any of the matters in subsection (4)(a) to (c) come to apply, the young person is entitled to be supported by the chief executive to live with another caregiver but only if, in relation to a particular caregiver, subsection (4)(b) or (c) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 386AAD: inserted, on 1 July 2019, by [section 128](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223419"></a>
+
+#### 386AAE Providing support to young persons to negotiate support arrangements and monitoring of support arrangements
+
+(1) If a young person is to live with a caregiver under [section 386AAD](#LMS223417), the chief executive must provide them with support to negotiate and agree the terms on which they will live with that caregiver.
+
+(2) The agreed terms must be recorded in writing (the **support arrangement**).
+
+(3) The support arrangement must—
+
+- (a) be consistent with the purposes in [section 386AAB](#LMS223415); and
+- (b) give effect to the principles in [section 386AAC](#LMS223416); and
+- (c) meet the standards referred to in subsection (4); and
+- (d) be approved by the chief executive.
+
+(4) The chief executive must monitor the operation of all support arrangements against standards set in regulations made under [section 447(1)(cb)](#DLM155080).
+
+<details><summary>Amendment history</summary>
+
+- Section 386AAE: inserted, on 1 July 2019, by [section 128](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223420"></a>
+
+#### 386AAF Role of caregivers under support arrangements
+
+A caregiver is expected to—
+
+- (a) act in accordance with the support arrangement; and
+- (b) assist the young person who is living with them to become increasingly independent.
+
+<details><summary>Amendment history</summary>
+
+- Section 386AAF: inserted, on 1 July 2019, by [section 128](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223421"></a>
+
+#### 386AAG Financial assistance for support arrangements
+
+(1) The chief executive must provide financial assistance to a young person who lives with a caregiver under [section 386AAD](#LMS223417) to meet reasonable costs associated with living with the caregiver, but only if the chief executive has first considered—
+
+- (a) what other financial assistance is available to the young person; and
+- (b) the personal circumstances of the young person.
+
+(2) The financial assistance must be paid directly to the young person unless the chief executive considers it appropriate to pay all or any of it to the young person’s caregiver or other person.
+
+(3) Financial assistance paid under this section must be paid in accordance with any regulations made under [section 447(1)(da)](#DLM155080).
+
+(4) Financial assistance may be withdrawn if,—
+
+- (a) during the course of monitoring a support arrangement, the chief executive considers that the living arrangement is detrimental to the young person’s well-being; and
+- (b) the chief executive has attempted to resolve any concerns; and
+- (c) another living arrangement (with a caregiver under [section 386AAD](#LMS223417)) has been offered to the young person, but it has been refused.
+
+(5) If another living arrangement is offered under subsection (4)(c), [sections 386AAD to 386AAF](#LMS223417) and this section apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 386AAG: inserted, on 1 July 2019, by [section 128](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM6892483"></a>
 
-#### 386A Advice and assistance for people moving from care to independence
+#### 386A Advice and assistance for young persons up to age of 25 years
 
-(1) This section applies to a person who—
+(1) This section applies to any young person (as defined in [section 386AAA](#LMS223404)) who, after the age of 14 years and 9 months, is or has been, at any time for a continuous period of at least 3 months, in 1 or more of the following types of care or custody:
 
-- (a) is of or over the age of 15 years but under 20 years; and
-- (b) has at any time been in the care or custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service—
-  - (i) pursuant to any agreement or order specified in [section 361(a), (c), or (d)](#DLM154309); and
-  - (ii) for a continuous period of at least 3 months after the date that is 3 months before the person's 15th birthday.
+- (a) a residential placement under [section 234(c)(ii) or (iii)](#DLM152939), [235](#DLM152943), [238(1)(d)](#DLM152948), [307(4)](#DLM153497), or [311](#DLM154005) or in Police custody under [section 236](#DLM152945) or 238(1)(e):
+- (b) the care or custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service under any agreement or order referred to in [section 361(a), (c), or (d)](#DLM154309):
+- (c) the care of the chief executive as the agent of the court under [section 33(1)(c)(ii)](../2004/90-care-of-children-act-2004.md#DLM317458) of the Care of Children Act 2004:
+- (d) under remand or a prison sentence in the adult justice system (before turning 18).
 
-(2) If a person to whom this section applies is in the care or custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service, the person or organisation who has the care or custody of the person must—
+(2) A person (including the chief executive), a body, or an organisation that has the care or custody of the young person must, before the young person leaves that care or custody,—
 
-- (a) consider what advice and assistance the person will need to become and remain independent after he or she leaves care or custody; and
-- (b) provide, or arrange for the provision of, that advice and assistance to the person, to the extent that it reasonably relates to the period before the person leaves care or custody.
+- (a) assess what support by way of advice and assistance the young person will need to become and remain independent after they are no longer in that care or custody; and
+- (b) provide or arrange for the provision of that support to that young person to the extent that the support reasonably relates to the period before the young person leaves the care or custody; and
+- (c) advise the young person of their entitlements under subsection (4) and [section 386B](#LMS223757).
 
-(3) If a person to whom this section applies requests advice or assistance after he or she leaves the care or custody of an iwi social service, a cultural social service, or the director of a child and family support service, the agency that receives the request must refer the request to the chief executive.
+(3) A person (excluding the chief executive), a body, or an organisation that has the care or custody of the young person must, before the young person leaves that care or custody, provide a copy of the assessment made under subsection (2)(a) to the chief executive and advise the chief executive of the date on which the young person will leave that care or custody.
 
-(4) If a person to whom this section applies has left the care or custody referred to in subsection (1), the chief executive—
+(4) The young person is entitled to support by way of advice or assistance from the chief executive (*see* [section 386B](#LMS223757)) at any time from when they leave care or custody up to the age of 25 years and may request this support at any time.
 
-- (a) must provide, or arrange the provision of, such advice and non-financial assistance as the chief executive in the chief executive’s discretion considers necessary to enable the person to achieve independence; and
-- (b) may provide, or arrange the provision of, such financial assistance as the chief executive in the chief executive’s discretion considers necessary to enable the person to achieve independence, but only if the chief executive has first considered what other financial assistance is available to the person.
+(5) The young person is entitled to this support whether or not they—
 
-(5) Without limiting subsection (4), the assistance provided may include any of the following:
+- (a) have received any support under subsection (2)(b); or
+- (b) are living with a caregiver under [section 386AAD](#LMS223417).
 
-- (a) giving information:
-- (b) assisting the person to obtain accommodation, enrol in education or training, or obtain employment:
-- (c) legal advice:
-- (d) counselling:
-- (e) contributing to the expenses incurred by the person in living near the place where he or she is or will be—
-  - (i) employed or seeking employment; or
-  - (ii) receiving education or training:
-- (f) making a grant to assist the person to meet expenses connected with their education or training.
+(6) If a young person who has left the care or custody of a person, a body, or an organisation (that is not the care or custody of the chief executive) requests any support or further support, the person, body, or organisation receiving the request must refer it to the chief executive.
 
-(6) Financial assistance provided to a person under subsection (4)(b) must be paid directly to the person unless the chief executive considers it appropriate to pay all or any of it to the person who is caring for the person in respect of whom the financial assistance is provided.
+(7) If a request is made or referred to the chief executive, the chief executive must consider the entitlements of the young person under [section 386B](#LMS223757).
 
-(7) If the chief executive is providing financial assistance to a person that includes making a contribution or grant with respect to a course of education or training, the chief executive may—
-
-- (a) continue to do so even though the person reaches the age of 20 years before completing the course; and
-- (b) disregard any interruption in the person's attendance at the course if the person resumes it as soon as practicable.
+(8) When an assessment is provided to the chief executive under subsection (3), the chief executive must consider the entitlements of the young person under [section 386B](#LMS223757) taking into account that assessment.
 
 <details><summary>Amendment history</summary>
 
-- Section 386A: inserted, on 30 June 2016, by [section 36](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110573) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 386A(4)(a): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 386A(4)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section 386A(5)(f): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 386A: replaced, on 1 July 2019, by [section 129](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064709) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223757"></a>
+
+#### 386B Provision of advice and assistance by chief executive
+
+(1) Under [section 386A](#DLM6892483), the chief executive, in accordance with regulations made under [section 447(1)(cc) and (da)](#DLM155080),—
+
+- (a) must provide, or arrange the provision of, support by way of advice and non-financial assistance that the chief executive considers the young person will need to achieve independence; and
+- (b) may provide, or arrange the provision of, support by way of financial assistance that the chief executive considers the young person will need to achieve independence, but only if the chief executive has first considered what other financial assistance is available to the young person.
+
+(2) Advice and assistance may include—
+
+- (a) giving information:
+- (b) assisting the young person to obtain accommodation, enrol in education or training, or obtain employment:
+- (c) legal advice:
+- (d) counselling:
+- (e) contributing to the expenses incurred by the young person in living near the place where they are or will be—
+  - (i) employed or seeking employment; or
+  - (ii) receiving education or training:
+- (f) making a grant to assist the young person to meet expenses connected with their education or training.
+
+(3) When deciding whether to provide financial assistance in any case, the chief executive must give particular consideration to whether the young person has high or complex needs.
+
+(4) Financial assistance must be paid directly to the young person unless the chief executive considers it appropriate to pay all or any of it to the young person’s caregiver or other person.
+
+(5) If the chief executive is providing financial assistance to a young person that includes making a contribution or grant for a course of education or training or any other financial assistance the young person needs in order to complete the course, the chief executive may—
+
+- (a) continue to do so even if the young person reaches the age of 25 years before completing the course; and
+- (b) disregard any interruption in the young person’s attendance at the course if they resume it as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 386B: inserted, on 1 July 2019, by [section 129](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064709) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223819"></a>
+
+#### 386C Chief executive to maintain contact with young persons up to age of 21 years
+
+(1) This section applies to any young person (as defined in [section 386AAA](#LMS223404)) who has been in any of the circumstances listed in [section 386A(1)](#DLM6892483).
+
+(2) Irrespective of whether the young person is living with a caregiver under [section 386AAD](#LMS223417) or is being provided with any advice or assistance under [section 386A](#DLM6892483), the chief executive must take reasonable steps to maintain contact with the young person.
+
+(3) The following factors must be taken into account when a decision is made about the extent to which contact is maintained with the young person:
+
+- (a) whether the young person wishes contact to be made with them:
+- (b) the young person’s particular needs:
+- (c) the young person’s age, maturity, and the desirability of them being independent when they are able to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 386C: inserted, on 1 July 2019, by [section 130](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064712) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -11820,12 +13288,13 @@ Where, pursuant to any provision of this Act, a child or young person is placed 
 
 (2) The chief executive may grant an approval under this section subject to such conditions as the chief executive thinks fit.
 
-(3) The chief executive shall not approve any service to be a community service unless the chief executive is satisfied that the service will provide services designed to further all or any of the objects of this Act (as set out in [section 4](#DLM149438)).
+(3) The chief executive shall not approve any service to be a community service unless the chief executive is satisfied that the service will provide services designed to further all or any of the purposes of this Act (as set out in [section 4](#DLM149438)).
 
 <details><summary>Amendment history</summary>
 
 - Section 403(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 403(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 403(3): amended, on 1 July 2019, by [section 131](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287364) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 403(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -11852,7 +13321,7 @@ The chief executive shall not decline an application for an approval under [sect
 
 #### 405 Revocation of approval
 
-(1) Subject to this section, where the chief executive is satisfied, in relation to any community service, that the service is no longer providing services designed to further the objects of this Act, or is not providing services of an adequate standard, the chief executive may exercise either or both of the following powers:
+(1) Subject to this section, where the chief executive is satisfied, in relation to any community service, that the service is no longer providing services designed to further the purposes of this Act, or is not providing services of an adequate standard, the chief executive may exercise either or both of the following powers:
 
 - (a) if the chief executive considers that suspension of the approval of the community service is desirable in the public interest, the chief executive may suspend the approval of the service:
 - (b) after giving the service not less than 60 days' notice of the date on which the chief executive will consider the matter, the chief executive may revoke the approval of the service.
@@ -11866,6 +13335,7 @@ The chief executive shall not decline an application for an approval under [sect
 
 <details><summary>Amendment history</summary>
 
+- Section 405(1): amended, on 1 July 2019, by [section 132](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287365) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 405(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 405(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 405(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -12745,6 +14215,63 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 
 </details>
 
+### Limit on proceedings and Crown liability
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2019, by [section 133](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064714) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223841"></a>
+
+#### 445E Limit on proceedings
+
+(1) No proceedings may be brought in any court—
+
+- (a) in relation to any act or omission that occurred on or after the commencement of this section by the chief executive, the chief executive’s delegate, or an employee of the department that could have been the subject of a complaint under the 1 or more complaints mechanisms established, amended, or replaced by the chief executive and a review of the outcome of that complaint under the review mechanism provided for in regulations made under [section 447(1)(fb)](#DLM155080), unless—
+  - (i) a complaint has been made under that mechanism and determined; and
+  - (ii) the opportunity for review established under regulations made under [section 447(1)(fb)](#DLM155080) has been exercised by the complainant and the review completed:
+- (b) in relation to any purported breach of duty owed to the child or young person under this Act or any regulations made under this Act by the chief executive or the chief executive’s delegate, or an employee or contractor of the department, or an organisation or other person having the care or custody of a child or young person (including an organisation or person with whom a child or young person is placed by the chief executive under [section 362](#DLM154313)), except by a child or young person to whom the duty is allegedly owed.
+
+(2) In this section and [section 445F](#LMS223842), **young person** includes a young person as defined in [section 386AAA](#LMS223404).
+
+<details><summary>Amendment history</summary>
+
+- Section 445E: inserted, on 1 July 2019, by [section 133](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064714) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223842"></a>
+
+#### 445F Limitation on liability
+
+(1) The Crown, the department, the chief executive, the chief executive’s delegate, any employee or contractor of the department, and any organisation or person with whom a child or young person is placed by the chief executive are not liable in respect of the matters set out in subsection (2).
+
+(2) The matters are anything suffered by a child or young person in the care or custody of the chief executive as a consequence of an act or omission that occurs on or after the commencement of this section by a person who is not—
+
+- (a) the Crown:
+- (b) the department:
+- (c) the chief executive:
+- (d) the chief executive’s delegate:
+- (e) an employee or a contractor of the department:
+- (f) an organisation or person in whose charge the child or young person has been placed by the chief executive.
+
+(3) An organisation or person specified in subsection (4)(a) to (d) (other than a person or organisation referred to in subsection (1)) is not liable in respect of the matters referred to in subsection (4).
+
+(4) The matters are anything suffered by a child or young person in the care or custody of a person or organisation referred to in subsection (3), as a consequence of an act or omission that occurs on or after the commencement of this section by an organisation or a person who is not—
+
+- (a) the organisation or person with care or custody of the child or young person:
+- (b) the organisation’s or person’s delegate:
+- (c) an employee or contractor of that organisation or person:
+- (d) another organisation or person in whose charge the child or young person has been placed by the organisation or person referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 445F: inserted, on 1 July 2019, by [section 133](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064714) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 ### Offences
 
 <a id="DLM155073"></a>
@@ -12845,16 +14372,16 @@ Any warrant issued under any provision of this Act may be issued or executed at 
   - (iii) providing for the seizure, disposal, safe keeping, or return of any article, drug, or substance found during a search or inspection:
   - (iv) prescribing conditions on the disposal of any seized article, drug, or substance:
   - (v) prescribing procedures by which a child or young person may lay a complaint in relation to an inspection of mail or a search, and how the complaint is to be dealt with:
-- (cb) prescribing, in relation to a young person’s entitlement to remain living with a caregiver under sections 386AAD and 386AAE, requirements and standards for support arrangements:
-- (cc) prescribing, in relation to providing advice and assistance to young persons under [sections 386A](#DLM6892483) and 386B,—
+- (cb) prescribing, in relation to a young person’s entitlement to remain living with a caregiver under [sections 386AAD](#LMS223417) and [386AAE](#LMS223419), requirements and standards for support arrangements:
+- (cc) prescribing, in relation to providing advice and assistance to young persons under [sections 386A](#DLM6892483) and [386B](#LMS223757),—
   - (i) processes and criteria for needs assessments:
   - (ii) the types of advice, assistance, and services to be available for young persons:
   - (iii) the manner or means of providing advice, assistance, and services to young persons:
 - (d) providing for the administration, management, and control of any centre that is established to provide for the part-time care, training, or occupation of children or young persons:
-- (da) prescribing the circumstances in which amounts are payable and the amounts payable under [section 363](#DLM154316) or to or on behalf of a young person as financial assistance under section 386AAG or 386B, including—
+- (da) prescribing the circumstances in which amounts are payable and the amounts payable under [section 363](#DLM154316) or to or on behalf of a young person as financial assistance under [section 386AAG](#LMS223421) or [386B](#LMS223757), including—
   - (i) advances or reimbursements of reasonable costs:
   - (ii) allowances, which may vary in accordance with different criteria:
-- (db) prescribing, in relation to a youth advocate appointed under section 248A, the following:
+- (db) prescribing, in relation to a youth advocate appointed under [section 248A](#LMS222642), the following:
   - (i) eligibility criteria for appointment:
   - (ii) the process for appointment by the chief executive:
   - (iii) the amounts payable for preparation for and attendance at a family group conference referred to in [section 245](#DLM152969):
@@ -12863,15 +14390,15 @@ Any warrant issued under any provision of this Act may be issued or executed at 
   - (ii) any lay advocate appointed under [section 163](#DLM151090) or [section 326](#DLM154039):
   - (iii) any youth advocate appointed under [section 323](#DLM154035):
 - (f) prescribing forms of applications, licences, notices, or other documents for the purposes of this Act, or authorising the chief executive to prescribe or approve forms, and requiring the use of such forms:
-- (fa) prescribing the actions or steps that must be taken by the chief executive or the chief executive’s delegates, or bodies or organisations approved under [section 396](#DLM154552), to help ensure that children and young persons in care or custody under [Part 2](#DLM149452) or [4](#DLM152191) of this Act receive an appropriate standard of care that is consistent with the application of the principles in sections 4A, [5](#DLM149440), [13](#DLM149454), and [208](#DLM152193), including actions and steps relating to—
+- (fa) prescribing the actions or steps that must be taken by the chief executive or the chief executive’s delegates, or bodies or organisations approved under [section 396](#DLM154552), to help ensure that children and young persons in care or custody under [Part 2](#DLM149452) or [4](#DLM152191) of this Act receive an appropriate standard of care that is consistent with the application of the principles in [sections 4A](#LMS216298), [5](#DLM149440), [13](#DLM149454), and [208](#DLM152193), including actions and steps relating to—
   - (i) the provision of care, services, and support to address the rights and needs of children and young persons in care:
   - (ii) the assessment and monitoring of care arrangements and residences, including youth justice residences:
   - (iii) the assessment, training, and support of caregivers and care providers:
   - (iv) the creation and maintenance of records for a child or young person recording important matters in their life (including significant life events and significant achievements) occurring while they are in care, and the provision of access to those records for the child or young person:
-  - (v) the manner in which care standards are monitored or reported on, within the department, by the organisations approved under [section 396](#DLM154552), and by the agency or body referred to in section 447A:
+  - (v) the manner in which care standards are monitored or reported on, within the department, by the organisations approved under [section 396](#DLM154552), and by the agency or body referred to in [section 447A](#LMS223902):
 - (fb) providing for the appointment by the Minister of a person or an organisation (independent of the department) to review the outcomes produced by the 1 or more complaints mechanisms established, amended, or replaced by the chief executive under [section 7(2)(bad)](#DLM149444), and establishing a review mechanism—
-  - (i) that is intended to be—
-    - (A) accessible and timely:
+  - (i) that is intended to—
+    - (A) be accessible and timely:
     - (B) have the necessary capability (including required cultural competence to ensure that reviews of outcomes are undertaken effectively); and
   - (ii) for which 1 or more of the following are specified:
     - (A) the types of complaints whose outcomes under a complaint process may be the subject of a review:
@@ -12916,6 +14443,21 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 447(1)(ga): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(1)(gb): inserted, on 14 July 2017, by [section 134(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 447(2): inserted, on 14 July 2017, by [section 134(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064718) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS223902"></a>
+
+#### 447A Minister to appoint independent persons to monitor compliance with prescribed standard of care
+
+The Minister must appoint an agency or a body (independent of the department) to—
+
+- (a) monitor compliance by the chief executive, the chief executive’s delegates, or bodies or organisations approved under [section 396](#DLM154552) with regulations made under [section 447(1)(fa)](#DLM155080):
+- (b) report on compliance with those regulations to the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 447A: inserted, on 1 July 2019, by [section 135](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064719) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -13391,9 +14933,28 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 #### 4 New definition of young person not to apply to criminal proceedings underway at commencement date
 
-(1) For the purpose of this clause, **commencement date** means the date on which [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 comes into force.
+(1) For the purpose of this clause,—
+
+**commencement date** means the date on which [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 comes into force
+
+**criminal proceedings**—
+
+- (a) means a proceeding that has been commenced by—
+  - (i) the filing of a charging document; or
+  - (ii) the filing of a notice of hearing under, or in accordance with, [section 21(8)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (b) includes an appeal against conviction or sentence.
 
 (2) Any defendant aged 17 years in criminal proceedings that are underway in the District Court or High Court on the commencement date must be dealt with by that court as if [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of this Act had not come into force.
+
+(3) This clause is subject to [clause 23](#LMS225771).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1AA clause 4(1): replaced, on 1 July 2019, by [section 16(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule 1AA clause 4(3): inserted, on 1 July 2019, by [section 16(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7359459"></a>
 
@@ -13401,13 +14962,26 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 (1) For the purpose of this clause, **commencement date** means the date on which [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 comes into force.
 
-(2) [Sections 215 to 232](#DLM152905) of this Act apply to investigations of alleged offending by persons aged 17 years only if the offending occurred or is alleged to have occurred on or after the commencement date.
+(2) [Sections 215 to 232](#DLM152905) of this Act apply to investigations of alleged offending by persons aged 17 years if the offending occurred or is alleged to have occurred before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1AA clause 5(2): amended, on 1 July 2019, by [section 16(3)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM7359461"></a>
 
 #### 6 Application of complaints mechanism
 
 A complaints mechanism established under [section 7(2)(bad)](#DLM149444) of this Act applies to any act or omission that occurred on or after 1 January 2008.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7359462"></a>
 
@@ -13417,13 +14991,25 @@ A complaints mechanism established under [section 7(2)(bad)](#DLM149444) of this
 
 (2) [Section 14](#DLM149457) of this Act (as it read before the commencement date) continues to apply to any proceeding that, immediately before the commencement date, had been brought but not determined.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM7359464"></a>
 
 #### 8 Application of sections 17(2A), 18AAA, 21(2), and 30(1)(aaa)
 
 (1) For the purpose of this clause, commencement date means the date on which [sections 20](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064569), [21](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064570), [28](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064578), and [33](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064583) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 come into force.
 
-(2) [Sections 17(2A)](#DLM149470), 18AAA, [21(2)](#DLM149479), and [30(1)(aaa)](#DLM149490) of this Act apply to any investigation still underway or commenced on or after the commencement date.
+(2) [Sections 17(2A)](#DLM149470), [18AAA](#LMS216375), [21(2)](#DLM149479), and [30(1)(aaa)](#DLM149490) of this Act apply to any investigation still underway or commenced on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7359465"></a>
 
@@ -13431,13 +15017,25 @@ A complaints mechanism established under [section 7(2)(bad)](#DLM149444) of this
 
 A determination made under [section 18B(2)(c)](#DLM6889619) before the commencement of [section 24](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064574) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 that there is no realistic prospect that a child or young person will be returned to a person’s care, is to be treated, on and after the commencement of section 24 of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017, as a determination that there is no realistic possibility that a child or young person will be returned to a person’s care.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM7359466"></a>
 
 #### 10 Information sharing
 
 (1) For the purpose of this clause, **commencement date** means the date on which [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 comes into force.
 
-(2) Sections 65A to 66Q of this Act apply to any information whether it existed or was created before, on, or after the commencement date.
+(2) [Sections 65A to 66Q](#LMS220124) of this Act apply to any information whether it existed or was created before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7359468"></a>
 
@@ -13447,6 +15045,12 @@ A determination made under [section 18B(2)(c)](#DLM6889619) before the commencem
 
 (2) An application for a declaration made under [section 68](#DLM150052) of this Act before the commencement date must be determined under section 68 and any related provisions as those provisions read before the commencement date.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 11: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM7359470"></a>
 
 #### 12 When custody order ceases to have effect
@@ -13454,6 +15058,12 @@ A determination made under [section 18B(2)(c)](#DLM6889619) before the commencem
 (1) For the purpose of this clause, **commencement date** means the day after the date on which the [Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064502) receives the Royal assent.
 
 (2) [Section 108(c)](#DLM150437) of this Act applies to any custody order made before or after 1 April 2017 and that expires after the commencement date, even if the order or any other document relating to the order contains words to the effect that the order ceases to have effect when the young person attains the age of 17 years.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 12: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7359472"></a>
 
@@ -13463,13 +15073,25 @@ A determination made under [section 18B(2)(c)](#DLM6889619) before the commencem
 
 (2) Any agreement made under [section 141](#DLM151029) or [142](#DLM151035) of this Act before the commencement date continues to have effect until it is terminated or expires and this Act continues to apply to those agreements as if the [Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064502) had not been enacted.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 13: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM7359474"></a>
 
 #### 14 Youth justice principles
 
 (1) For the purpose of this clause, **commencement date** means the date on which [section 101(8)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 comes into force.
 
-(2) [Section 208(3)](#DLM152193) and (4) of this Act applies only if offending occurred or is alleged to have occurred on or after the commencement date.
+(2) [Section 208(3) and (4)](#DLM152193) of this Act applies only if offending occurred or is alleged to have occurred on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7359476"></a>
 
@@ -13483,13 +15105,25 @@ A determination made under [section 18B(2)(c)](#DLM6889619) before the commencem
 
 (4) [Section 242(1A)](#DLM152963) of this Act applies to any child or young person detained in a residence on or after the commencement date, whether the order for detention of that child or young person was made before or after the commencement date.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM7359479"></a>
 
 #### 16 Consideration of restorative justice actions by Family Group Conferences
 
 (1) For the purpose of this clause, **commencement date** means the date on which [section 111(3)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064679) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 comes into force.
 
-(2) [Section 258(2)](#DLM152998) and (3) of this Act applies to any Family Group Conference that takes place on or after the commencement date, including a conference that has been adjourned from an earlier date.
+(2) [Section 258(2) and (3)](#DLM152998) of this Act applies to any Family Group Conference that takes place on or after the commencement date, including a conference that has been adjourned from an earlier date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7359481"></a>
 
@@ -13499,23 +15133,164 @@ A determination made under [section 18B(2)(c)](#DLM6889619) before the commencem
 
 (2) [Section 284(1A)](#DLM153441) of this Act applies only if the offending occurred on or after the commencement date.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
 <a id="DLM7359483"></a>
 
 #### 18 Moving to independence
 
 (1) For the purpose of this clause, **commencement date** means the date on which [sections 128 to 130](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064696) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 come into force.
 
-(2) Section 386AAD of this Act applies only to persons who are aged under 18 years on the commencement date.
+(2) [Section 386AAD](#LMS223417) of this Act applies only to persons who are aged under 18 years on the commencement date.
 
 (3) Any young person receiving advice and assistance under [section 386A](#DLM6892483) of this Act immediately before the commencement date is to be treated as receiving advice and assistance under new section 386A on or after the commencement date.
 
-(4) Section 386C of this Act applies only to persons who are subject to any process or proceeding under this Act on or after the commencement date.
+(4) [Section 386C](#LMS223819) of this Act applies only to persons who are subject to any process or proceeding under this Act on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
 
 <a id="DLM7359485"></a>
 
 #### 19 References to Children, Young Persons, and Their Families Act 1989
 
 Unless the context otherwise requires, every reference to the Children, Young Persons, and Their Families Act 1989 in any document is, after the commencement of [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017, to be read as a reference to the Oranga Tamariki Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 14 July 2017, by [section 138](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064724) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+<a id="LMS225772"></a>
+
+## Part 4 Provisions relating to Oranga Tamariki Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 1 July 2019, by [section 16(4)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS225755"></a>
+
+#### 20 Proceeding commenced on or after commencement date for offence committed before commencement date
+
+(1) For the purpose of this clause, **commencement date** means the date on which [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (the **2017 Act**) comes into force.
+
+(2) This clause applies to any person in a proceeding that—
+
+- (a) is commenced on or after the commencement date against that person; and
+- (b) is for an offence, or an alleged offence, that was committed before the commencement date when that person was 17 years of age.
+
+(3) The proceeding against the person must be commenced and dealt with under this Act—
+
+- (a) as amended by the 2017 Act; and
+- (b) as further amended by [Part 1](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158683) of the Oranga Tamariki Legislation Act 2019.
+
+(4) [Section 2(2)](#DLM147094), as amended by the 2017 Act, applies to this clause, except for the requirement that the person be a young person at the date of the alleged offence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 1 July 2019, by [section 16(4)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS225757"></a>
+
+#### 21 Proceeding for charge related to criminal proceeding underway in District Court or High Court on commencement date
+
+(1) For the purpose of this clause, **commencement date** means the date on which [section 12](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS189197) of the Oranga Tamariki Legislation Act 2019 comes into force.
+
+(2) This clause applies to a person to whom [clause 4](#DLM7359457) applies and either—
+
+- (a) [clause 20](#LMS225755) applies, if the date of the alleged offending that is the subject of the new proceeding occurred before the commencement date; or
+- (b) [clause 20](#DLM149478) does not apply, if the date of the alleged offending that is the subject of the new proceeding occurred on or after the commencement date.
+
+(3) If a new proceeding is commenced against the person on or after the commencement date by the filing of a charge for a non-Schedule 1A offence, the provisions referred to in subclause (4) are modified as set out in subclause (5) to enable the Youth Court to determine whether the charge for the non-Schedule 1A offence is related to and may be joined with the criminal proceedings that are underway in the District Court or the High Court.
+
+(4) The provisions are as follows:
+
+- (a) [section 247A](#LMS225665); and
+- (b) [sections 276AA to 276AC](#LMS225706); and
+- (c) [section 276A](#LMS222717).
+
+(5) A reference to a charge for a Schedule 1A offence includes a reference to a charge for any offence (whether specified in [Schedule 1A](#LMS224218) or not) for which the person is in criminal proceedings that are underway in the District Court or the High Court on the commencement date.
+
+(6) A reference to a charge for a non-Schedule 1A offence continues to exclude a reference to a charge of murder or manslaughter or another offence over which the Youth Court does not have jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 1 July 2019, by [section 16(4)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS225760"></a>
+
+#### 22 Subsequent proceedings not invalidated
+
+(1) For the purpose of this clause, **commencement date** means the date on which [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (the **2017 Act**) comes into force.
+
+(2) This clause applies to actions taken by a constable before the commencement date during an investigation of a person aged 17 years for an offence or an alleged offence.
+
+(3) No proceedings are invalidated and no evidential material is deemed inadmissible because the actions are inconsistent with—
+
+- (a) the definition of young person in [section 2(1)](#DLM147094), as replaced by [section 7(4)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the 2017 Act; and
+- (b) this Act as amended by the 2017 Act and the [Oranga Tamariki Legislation Act 2019](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158643).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 1 July 2019, by [section 16(4)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS225771"></a>
+
+#### 23 Arrest of person aged 17 years without warrant under section 35(1) or 36(1) of Bail Act 2000
+
+(1) For the purpose of this clause, unless the context otherwise requires,—
+
+**commencement date** means the date on which [section 5](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158681) of the Oranga Tamariki Legislation Act 2019 comes into force
+
+**court** has the same meaning as in [section 3](../2000/38-bail-act-2000.md#DLM68385) of the Bail Act 2000
+
+**criminal proceedings**—
+
+- (a) means a proceeding that has been commenced by—
+  - (i) the filing of a charging document; or
+  - (ii) the filing of a notice of hearing under, or in accordance with, [section 21(8)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (b) includes an appeal against conviction or sentence
+
+**drug dealing offence** has the same meaning as in [section 3](../2000/38-bail-act-2000.md#DLM68385) of the Bail Act 2000
+
+**Registrar** has the same meaning as in [section 3](../2000/38-bail-act-2000.md#DLM68385) of the Bail Act 2000.
+
+(2) [Section 214B](#LMS225645) applies to a person aged 17 years if—
+
+- (a) the person—
+  - (i) is a defendant in criminal proceedings for any offence (except a drug dealing offence), or any alleged offence, that are underway in the District Court or the High Court on the commencement date; and
+  - (ii) is released on bail (before, on, or after the commencement date) for the offence, or the alleged offence, by a court, a Registrar, or a Police employee; and
+- (b) any of the circumstances set out in [section 35(1)](../2000/38-bail-act-2000.md#DLM68957) of the Bail Act 2000 apply to the person so as to empower the arrest without warrant of the person on or after the commencement date.
+
+(3) [Section 214B](#LMS225645) applies to a person aged 17 years if—
+
+- (a) the person—
+  - (i) is a defendant in criminal proceedings for a drug dealing offence, or an alleged drug dealing offence, that are underway in the District Court or the High Court on the commencement date; and
+  - (ii) is released on bail (before, on, or after the commencement date) for the offence, or the alleged offence, by a District Court Judge or a High Court Judge; and
+- (b) any of the circumstances set out in [section 36(1)](../2000/38-bail-act-2000.md#DLM68958) of the Bail Act 2000 apply to the person so as to empower the arrest without warrant of the person on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 1 July 2019, by [section 16(4)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158682) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM155340"></a>
 
@@ -13602,7 +15377,7 @@ The [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812),
   - (ii) a parent or guardian of a child or young person who is a victim within the meaning of subparagraph (i), unless that parent or guardian is—
     - (A) the child or young person charged with the commission of the offence concerned:
     - (B) the child or young person against whom a charge in respect of the offence has been proved before the Youth Court; and
-  - (iii) a person who has experienced domestic violence; and
+  - (iii) a person who has experienced family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018); and
   - (iv) a child or young person residing with a person who falls within subparagraph (iii), not being the child or young person who committed the offence or alleged offence:
 - (b) [section 10](../2002/39-victims-rights-act-2002.md#DLM157862):
 - (c) [section 11](../2002/39-victims-rights-act-2002.md#DLM157864) (except the definition of **services** in subsection (2) does not apply):
@@ -13629,6 +15404,7 @@ The [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812),
 
 - Schedule clause 3A: inserted, on 6 December 2014, by [section 12](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054033) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Schedule 1 clause 3A(a)(ii)(B): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 1 clause 3A(a)(iii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule 1 clause 3A(g)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Schedule 1 clause 3A(g)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Schedule 1 clause 3A(j): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -13640,6 +15416,85 @@ The [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812),
 #### 4
 
 The [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802).
+
+<a id="LMS224218"></a>
+
+## Schedule 1A Specified offences for young persons aged 17 years
+
+[ss 272](#DLM153418), [273](#DLM153419), [275](#DLM153422)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 1 July 2019, by [section 140](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064726) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+
+</details>
+
+| **Offence description** | **Legislative provision** |
+| --- | --- |
+| Hijacking an aircraft | Aviation Crimes Act 1972, [section 3](../1972/137-aviation-crimes-act-1972.md#DLM409172) |
+| Crimes in connection with hijacking (if the crime is one listed in this schedule) | Aviation Crimes Act 1972, [section 4](../1972/137-aviation-crimes-act-1972.md#DLM409173) |
+| Crimes relating to aircraft | Aviation Crimes Act 1972, [section 5](../1972/137-aviation-crimes-act-1972.md#DLM409174) |
+| Crimes relating to international airports | Aviation Crimes Act 1972, [section 5A](../1972/137-aviation-crimes-act-1972.md#DLM409176) |
+| Offences relating to chemical weapons | Chemical Weapons (Prohibition) Act 1996, [section 6](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386883) |
+| Using riot control agents as a method of warfare | Chemical Weapons (Prohibition) Act 1996, [section 8](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386885) |
+| Treason | Crimes Act 1961, [section 74](../1961/43-crimes-act-1961.md#DLM328521) |
+| Espionage | Crimes Act 1961, [section 78](../1961/43-crimes-act-1961.md#DLM328526) |
+| Piracy | Crimes Act 1961, [section 92](../1961/43-crimes-act-1961.md#DLM328572) |
+| Dealing in slaves | Crimes Act 1961, [section 98](../1961/43-crimes-act-1961.md#DLM328579) |
+| Dealing in people under 18 for sexual exploitation, removal of body parts, or engagement in forced labour | Crimes Act 1961, [section 98AA](../1961/43-crimes-act-1961.md#DLM328588) |
+| Smuggling migrants | Crimes Act 1961, [section 98C](../1961/43-crimes-act-1961.md#DLM328720) |
+| Trafficking in persons | Crimes Act 1961, [section 98D](../1961/43-crimes-act-1961.md#DLM328722) |
+| Judicial corruption | Crimes Act 1961, [section 100(1)](../1961/43-crimes-act-1961.md#DLM328743) |
+| Corruption and bribery of Minister of the Crown | Crimes Act 1961, [section 102(1)](../1961/43-crimes-act-1961.md#DLM328746) |
+| Perjury in order to procure conviction | Crimes Act 1961, [section 109(2)](../1961/43-crimes-act-1961.md#DLM328796) |
+| Sexual violation | Crimes Act 1961, [section 128B](../1961/43-crimes-act-1961.md#DLM329064) |
+| Sexual connection with consent induced by threat | Crimes Act 1961, [section 129A(1)](../1961/43-crimes-act-1961.md#DLM329075) |
+| Sexual connection with child under 12 | Crimes Act 1961, [section 132(1)](../1961/43-crimes-act-1961.md#DLM329203) |
+| Compelling indecent act with animal | Crimes Act 1961, [section 142A](../1961/43-crimes-act-1961.md#DLM329256) |
+| Sexual connection with a child under 12 outside New Zealand | Crimes Act 1961, [section 144A(1)(a)](../1961/43-crimes-act-1961.md#DLM329264) |
+| Attempted murder | Crimes Act 1961, [section 173](../1961/43-crimes-act-1961.md#DLM329322) |
+| Aiding and abetting suicide | Crimes Act 1961, [section 179(1)](../1961/43-crimes-act-1961.md#DLM329347) |
+| Wounding with intent to cause grievous bodily harm | Crimes Act 1961, [section 188(1)](../1961/43-crimes-act-1961.md#DLM329371) |
+| Aggravated wounding | Crimes Act 1961, [section 191(1)](../1961/43-crimes-act-1961.md#DLM329378) |
+| Discharging firearm or doing dangerous act with intent to cause grievous bodily harm | Crimes Act 1961, [section 198(1)](../1961/43-crimes-act-1961.md#DLM329389) |
+| Using firearm against law enforcement officer, etc | Crimes Act 1961, [section 198A(1)](../1961/43-crimes-act-1961.md#DLM329392) |
+| Acid throwing | Crimes Act 1961, [section 199](../1961/43-crimes-act-1961.md#DLM329398) |
+| Poisoning with intent to cause grievous bodily harm | Crimes Act 1961, [section 200(1)](../1961/43-crimes-act-1961.md#DLM329701) |
+| Infecting with disease | Crimes Act 1961, [section 201](../1961/43-crimes-act-1961.md#DLM329704) |
+| Abduction for purposes of marriage or sexual connection | Crimes Act 1961, [section 208](../1961/43-crimes-act-1961.md#DLM329771) |
+| Kidnapping | Crimes Act 1961, [section 209](../1961/43-crimes-act-1961.md#DLM329775) |
+| Aggravated burglary | Crimes Act 1961, [section 232(1)](../1961/43-crimes-act-1961.md#DLM330245) |
+| Aggravated robbery | Crimes Act 1961, [section 235](../1961/43-crimes-act-1961.md#DLM330254) |
+| Assault with intent to rob | Crimes Act 1961, [section 236(1)](../1961/43-crimes-act-1961.md#DLM330259) |
+| Blackmail | Crimes Act 1961, [section 237](../1961/43-crimes-act-1961.md#DLM330263) |
+| Compelling execution, etc, of documents | Crimes Act 1961, [section 239(1)](../1961/43-crimes-act-1961.md#DLM330270) |
+| Arson | Crimes Act 1961, [section 267(1)](../1961/43-crimes-act-1961.md#DLM330497) |
+| Crimes against persons protected by a convention (if the crime is one listed in this schedule and [Schedule 1](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36764) of the Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980) | Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980, [section 3](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36721) |
+| Hostage-taking | Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980, [section 8](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36736) |
+| Act of torture | Crimes of Torture Act 1989, [section 3(1)](106-crimes-of-torture-act-1989.md#DLM192846) |
+| Grave breach of Geneva Conventions or First Protocol or Third Protocol | Geneva Conventions Act 1958, [section 3](../1958/19-geneva-conventions-act-1958.md#DLM318045) |
+| Genocide | International Crimes and International Criminal Court Act 2000, [section 9](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64147) |
+| Crimes against humanity | International Crimes and International Criminal Court Act 2000, [section 10](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64149) |
+| War crimes | International Crimes and International Criminal Court Act 2000, [section 11](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64151) |
+| Crimes relating to ships | Maritime Crimes Act 1999, [section 4](../1999/56-maritime-crimes-act-1999.md#DLM28233) |
+| Crimes relating to fixed platforms | Maritime Crimes Act 1999, [section 5](../1999/56-maritime-crimes-act-1999.md#DLM28234) |
+| Recruiting person to be mercenary | Mercenary Activities (Prohibition) Act 2004, [section 7](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304845) |
+| Using mercenary | Mercenary Activities (Prohibition) Act 2004, [section 8](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304846) |
+| Financing mercenary | Mercenary Activities (Prohibition) Act 2004, [section 9](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304847) |
+| Training prospective mercenary | Mercenary Activities (Prohibition) Act 2004, [section 10](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304849) |
+| Training mercenary | Mercenary Activities (Prohibition) Act 2004, [section 11](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304850) |
+| Mercenary taking part in hostilities or concerted act of violence | Mercenary Activities (Prohibition) Act 2004, [section 12](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304852) |
+| Importing into or exporting from New Zealand any Class A or Class B controlled drug | Misuse of Drugs Act 1975, [section 6(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |
+| Producing or manufacturing any Class A or Class B controlled drug | Misuse of Drugs Act 1975, [section 6(1)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |
+| Supplying or administering, or offering to supply or administer, any Class A or Class B controlled drug to any other person, or otherwise dealing in any such controlled drug | Misuse of Drugs Act 1975, [section 6(1)(c)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |
+| Possession of any Class A or Class B controlled drug for the purpose of supplying or administering, or offering to supply or administer, to any other person, or otherwise dealing in any such controlled drug | Misuse of Drugs Act 1975, [section 6(1)(f)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |
+| Conspiring to commit an offence specified in [sections 6(1)(a), (b), (c), or (f)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug | Misuse of Drugs Act 1975, [section 6(2A)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) |
+| Inducing or compelling persons to provide commercial sexual services or earnings from prostitution | Prostitution Reform Act 2003, [section 16](../2003/28-prostitution-reform-act-2003.md#DLM197866) |
+| Engaging in a terrorist act | Terrorism Suppression Act 2002, [section 6A](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) |
+| Terrorist bombing | Terrorism Suppression Act 2002, [section 7](../2002/34-terrorism-suppression-act-2002.md#DLM152707) |
+| Financing of terrorism | Terrorism Suppression Act 2002, [section 8](../2002/34-terrorism-suppression-act-2002.md#DLM152710) |
+| Recruiting members of terrorist group | Terrorism Suppression Act 2002, [section 12](../2002/34-terrorism-suppression-act-2002.md#DLM152721) |
+| Participating in terrorist group | Terrorism Suppression Act 2002, [section 13](../2002/34-terrorism-suppression-act-2002.md#DLM152723) |
 
 <a id="DLM155349"></a>
 
@@ -13857,11 +15712,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Oranga Tamariki Legislation Act 2019 (2019 No 30): [Part 1](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158683)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
+
 Statutes Amendment Act 2018 (2018 No 27): [Part 21](../2018/27-statutes-amendment-act-2018.md#LMS9316)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 36](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25416)
 
-[Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064502) (2017 No 31)
+[Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064502) (2017 No 31): (as amended by [Oranga Tamariki Legislation Act 2019](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158643) (2019 No 30))
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 4](../2016/104-statutes-amendment-act-2016.md#DLM6623753)
 
@@ -13963,8 +15822,6 @@ Accident Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-
 
 [Children, Young Persons, and Their Families Amendment Act 2001](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85908) (2001 No 3)
 
-New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
-
 Family Courts Amendment Act 2000 (2000 No 65): [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831)
 
 Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643)
@@ -13986,8 +15843,6 @@ Guardianship Amendment Act 1998 (1998 No 48): section 8
 Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112)
 
 Medical Practitioners Act 1995 (1995 No 95): section 143(1)
-
-Domestic Violence Act 1995 (1995 No 86): [section 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 [Children, Young Persons, and Their Families Amendment Act 1994](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343888) (1994 No 121)
 
