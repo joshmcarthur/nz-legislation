@@ -10,9 +10,9 @@ gazetted: "1993-10-22"
 
 # Earthquake Commission Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2019-04-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/345/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 April 2019
+**Version as at:** 1 July 2019
 
 Catherine A Tizard, Governor-General
 
@@ -66,17 +66,14 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM74
 
 #### 3 Premiums
 
-(1) The premium payable in respect of the insurance of any residential building or personal property under the Act is,—
+(1) The premium payable in respect of the insurance of any residential building under the Act is,—
 
 - (a) where the period of insurance is 1 year, 20 cents (plus goods and services tax) for every $100 of the relevant amount:
 - (b) in the case of any other period of insurance, a pro rata proportion (on a daily basis) of the amount calculated in accordance with paragraph (a), rounded to the nearest 5 cents.
 
 (1A) *\[Revoked\]*
 
-(2) In subclause (1), the term **relevant amount** means—
-
-- (a) in the case of insurance of a residential building, the amount to which the property is insured under [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act:
-- (b) in the case of insurance of personal property, the amount to which the property is insured under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act.
+(2) In subclause (1), **relevant amount** means the amount to which the property is insured under [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act.
 
 (3) No premium is payable in respect of the insurance of any residential land under the Act.
 
@@ -85,8 +82,10 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM74
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1): substituted, on 1 December 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) of the Earthquake Commission Amendment Regulations 2011 (SR 2011/379).
+- Regulation 3(1): amended, on 1 July 2019, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
 - Regulation 3(1)(a): amended, on 7 September 2017, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) of the Earthquake Commission Amendment Regulations 2017 (LI 2017/170).
 - Regulation 3(1A): revoked, on 7 September 2017, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) of the Earthquake Commission Amendment Regulations 2017 (LI 2017/170).
+- Regulation 3(2): replaced, on 1 July 2019, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
 
 </details>
 
@@ -94,15 +93,23 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM74
 
 #### 4 Excess
 
-(1) For the purposes of [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of Schedule 3 of the Act, and subject to subclause (2) of this regulation, the excess is—
+(1) For the purposes of [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of Schedule 3 of the Act, the excess is—
 
 - (a) residential building—$200 multiplied by the number of dwellings in the building, or 1% of the amount payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act, whichever is greater:
-- (b) residential land—$500 multiplied by the number of dwellings in the residential building which is situated on the land, or 10% of the amount payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act, whichever is greater, to a maximum of $5,000:
-- (c) personal property—$200.
+- (b) residential land—$500 multiplied by the number of dwellings in the residential building which is situated on the land, or 10% of the amount payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act, whichever is greater, to a maximum of $5,000.
+- (c) *\[Revoked\]*
 
-(2) Where a claim is made by the same person in respect of damage to a residential building and damage to personal property located in or on that building caused by the same natural disaster damage, the excess applicable to the claim is $200 multiplied by the number of dwellings in the building, or 1% of the amount payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act, whichever is greater.
+(2) *\[Revoked\]*
 
 (3) For the purposes of this regulation, the number of dwellings in a residential building is the number determined in accordance with [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 1 July 2019, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
+- Regulation 4(1)(c): revoked, on 1 July 2019, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
+- Regulation 4(2): revoked, on 1 July 2019, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
+
+</details>
 
 <a id="DLM183246"></a>
 
@@ -162,6 +169,30 @@ where—
 (2) [Regulation 3(1)(a)](#DLM183243), as in force immediately before the amendment made by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) of the Earthquake Commission Amendment Regulations 2017, continues to apply in respect of the premium payable.
 
 (3) The Commission’s power under [regulation 3(4)](#DLM183243) is subject to this clause.
+
+<a id="LMS228302"></a>
+
+## Part 2 Provisions relating to Earthquake Commission Amendment Regulations 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 July 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
+
+</details>
+
+<a id="LMS228301"></a>
+
+#### 2 Personal property
+
+(1) [Regulations 3](#DLM183243) and [4](#DLM183245), as in force before the commencement date, continue to apply as part of the old regime, in relation to any contract to which the old regime applies under [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of Schedule 1AA of the Act.
+
+(2) In this clause, **commencement date**, **contract**, and **old regime** have the same meanings as in [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of Schedule 1AA of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 July 2019, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) of the Earthquake Commission Amendment Regulations 2019 (LI 2019/50).
+
+</details>
 
 Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
