@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 3 June 2005
 
@@ -82,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 **action** means any proceeding in a court or tribunal other than a criminal proceeding
 
-**child** means a boy or girl under the age of 14 years
+**child** means a person under the age of 14 years
 
 **civil custody** has the same meaning as in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069) of the Armed Forces Discipline Act 1971
 
@@ -218,10 +218,11 @@ In this Act, unless the context otherwise requires,—
 
 **victim’s claim** has the meaning given to it in [section 9](#DLM351421)
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
+**young person** means a person of or over the age of 14 years but under 18 years.
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **child**: amended, on 1 July 2019, by [section 50(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158734) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 4 **Court Martial**: inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 4 **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 **parent**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -229,6 +230,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **person under control or supervision** paragraph (h): inserted, on 1 July 2013, by [section 6](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913022) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 - Section 4 **service detainee** paragraph (a): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 4 **service prisoner** paragraph (a): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 4 **young person**: replaced, on 1 July 2019, by [section 50(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158734) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -1727,6 +1729,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 6](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158735)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 14](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374450)
 
