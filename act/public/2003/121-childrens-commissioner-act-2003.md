@@ -9,9 +9,9 @@ assent: "2003-11-25"
 
 # Children's Commissioner Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 July 2019
 
 **Assent:** 25 November 2003
 
@@ -194,10 +194,11 @@ In performing or exercising the Commissioner's functions or powers under this Ac
 - (a) the Convention:
 - (b) the principle that the Commissioner should give serious consideration to the views of children and take those views into account:
 - (c) the principle that the Commissioner should recognise the diversity of children in New Zealand:
-- (d) the principles stated in [sections 5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) and [6](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149441) of the Oranga Tamariki Act 1989, so far as they are applicable and with all necessary modifications.
+- (d) the principles stated in [sections 4A](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS216298) and [5](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) of the Oranga Tamariki Act 1989, so far as they are applicable and with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
+- Section 11(d): amended, on 1 July 2019, by [section 37](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158710) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 11(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -1489,7 +1490,7 @@ IN WITNESS THEREOF the undersigned plenipotentiaries, being duly authorised ther
 
 #### Health and Disability Commissioner Act 1994 (1994 No 88)
 
-*Amendment(s) incorporated in the [Act(s)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333915).*
+*Amendment(s) incorporated in the [Act(s)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583).*
 
 <a id="DLM1959564"></a>
 
@@ -1524,6 +1525,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 3](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158711)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
