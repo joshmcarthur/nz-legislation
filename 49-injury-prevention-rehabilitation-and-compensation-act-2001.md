@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2019
+**Version as at:** 1 July 2019
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -11510,35 +11510,20 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - (a) first becomes entitled to weekly compensation before reaching New Zealand superannuation qualification age; and
 - (b) has been entitled to it for 24 months or longer before reaching that age.
 
-(2) Such a claimant loses his or her entitlement to weekly compensation on reaching that age.
+(2) The claimant loses entitlement to weekly compensation on reaching that age.
 
-(3) Subclauses (4) and (5) apply to a claimant who first becomes entitled to weekly compensation 12 months or more, but less than 24 months, before reaching New Zealand superannuation qualification age.
+(3) Subclause (4) applies to a claimant who first becomes entitled to weekly compensation—
 
-(4) Such a claimant is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
-
-(5) However, the claimant's entitlement to the compensation is dependent on his or her making an election to be entitled, after reaching New Zealand superannuation qualification age, to the compensation, rather than to New Zealand superannuation.
-
-(6) Subclauses (7) and (8) apply to a claimant who first becomes entitled to weekly compensation—
-
-- (a) within 12 months before reaching New Zealand superannuation qualification age; or
+- (a) less than 24 months before reaching New Zealand superannuation qualification age; or
 - (b) on or after reaching New Zealand superannuation qualification age.
 
-(7) Such a claimant is entitled to the weekly compensation for a period of 12 months following the later of—
+(4) The claimant is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
 
-- (a) the date of reaching New Zealand superannuation qualification age; or
-- (b) the date of entitlement to weekly compensation.
-
-(8) The claimant is then entitled to the weekly compensation for the next 12 months, if he or she makes an election to be entitled, during those 12 months, to the compensation, rather than to New Zealand superannuation.
-
-(9) Nothing in this clause entitles a claimant to weekly compensation if he or she is not otherwise entitled to it under this schedule.
-
-1998 No 114 Schedule 1 cl 25
+(5) Nothing in this clause entitles a claimant to weekly compensation if the claimant is not otherwise entitled to it under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 52(1)(a): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 52(3): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Schedule 1 clause 52(6): amended, on 1 July 2005, by [section 60(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347253) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Schedule 1 clause 52: replaced, on 1 July 2019, by [section 10(1)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
 
@@ -11546,20 +11531,13 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 #### 53 Election for purposes of clause 52
 
-(1) A claimant must make an election under [clause 52(5) or (8)](#DLM105404) within the period that is the later of the following:
-
-- (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the claimant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or the District Court, whichever is applicable in the claimant's case.
-
-(2) The Corporation may allow a claimant to exercise or revoke an election under [clause 52(5) or (8)](#DLM105404) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the claimant's circumstances have changed significantly since the end of the period.
-
-1998 No 114 Schedule 1 cl 26
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 53(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 1 clause 53: repealed, on 1 July 2019, by [section 10(1)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2508268"></a>
 
@@ -11981,66 +11959,25 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 #### 68 Relationship between surviving spouse's or partner's weekly compensation and New Zealand superannuation
 
-(1) Subclause (2) applies to a surviving spouse or partner who—
-
-- (a) is entitled to weekly compensation immediately before reaching New Zealand superannuation qualification age; and
-- (b) has been entitled to it for 12 months or longer before reaching that age.
-
-(2) Such a surviving spouse or partner is entitled to the weekly compensation if he or she makes an election to be entitled to it, rather than to New Zealand superannuation.
-
-(3) Subclauses (4) and (5) apply to a surviving spouse or partner who becomes entitled to weekly compensation—
-
-- (a) within 12 months before reaching New Zealand superannuation qualification age; or
-- (b) on or after reaching New Zealand superannuation qualification age.
-
-(4) Such a surviving spouse or partner is entitled to the weekly compensation for a period of 12 months following the later of—
-
-- (a) the date of reaching New Zealand superannuation qualification age; or
-- (b) the date of entitlement to weekly compensation.
-
-(5) The surviving spouse or partner then continues to be entitled to the weekly compensation if he or she makes an election to be entitled to it, rather than to New Zealand superannuation.
-
-(6) Nothing in this clause entitles a surviving spouse or partner to weekly compensation if he or she is not otherwise entitled to it under this schedule.
-
-1998 No 114 Schedule 1 cl 68
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 68 heading: amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 68(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 68(2): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 68(3): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 68(4): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 68(5): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 68(6): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 68: repealed, on 1 July 2019, by [section 10(2)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM105443"></a>
 
 #### 69 Election for purposes of clause 68
 
-(1) A surviving spouse or partner must make an election under [clause 68(2) or (5)](#DLM105440) within the period that is the latest of the following:
-
-- (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the surviving spouse or partner has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or the District Court, whichever is applicable in the surviving spouse's or partner's case; or
-- (c) before 1 month before the surviving spouse or partner reaches New Zealand superannuation qualification age.
-
-(2) The Corporation may allow a surviving spouse or partner to exercise or revoke an election under [clause 68(2) or (5)](#DLM105440) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the surviving spouse's or partner's circumstances have changed significantly since the end of the period.
-
-1998 No 114 Schedule 1 cl 69
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 69(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 69(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Schedule 1 clause 69(1)(b): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 69(1)(b): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 69(1)(c): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 69(2): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
-- Schedule 1 clause 69(2): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 69: repealed, on 1 July 2019, by [section 10(2)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM105446"></a>
 
@@ -12090,56 +12027,41 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 
 <a id="DLM105448"></a>
 
-#### 72 Relationship between other dependant's weekly compensation and New Zealand superannuation
+#### 72 Relationship between other dependant’s weekly compensation and New Zealand superannuation
 
 (1) Subclause (2) applies to any other dependant who—
 
 - (a) is entitled to weekly compensation immediately before reaching New Zealand superannuation qualification age; and
 - (b) has been entitled to it for 24 months or longer before reaching that age.
 
-(2) Such a dependant loses his or her entitlement to weekly compensation on reaching that age.
+(2) The dependant loses entitlement to weekly compensation on reaching that age.
 
-(3) Subclauses (4) and (5) apply to any other dependant who becomes entitled to weekly compensation 12 months or more, but less than 24 months, before reaching New Zealand superannuation qualification age.
+(3) Subclause (4) applies to any other dependant who first becomes entitled to weekly compensation—
 
-(4) Such a dependant is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
-
-(5) However, the other dependant's entitlement to the compensation is dependent on his or her making an election to be entitled to the compensation, rather than to New Zealand superannuation, after reaching New Zealand superannuation qualification age.
-
-(6) Subclauses (7) and (8) apply to any other dependant who becomes entitled to weekly compensation—
-
-- (a) within 12 months before reaching New Zealand superannuation qualification age; or
+- (a) less than 24 months before reaching New Zealand superannuation qualification age; or
 - (b) on or after reaching New Zealand superannuation qualification age.
 
-(7) Such a dependant is entitled to the weekly compensation for a period of 12 months following the later of—
+(4) The dependant is entitled to weekly compensation for 24 months from the date of entitlement to the compensation.
 
-- (a) the date of reaching New Zealand superannuation qualification age; or
-- (b) the date of entitlement to weekly compensation.
+(5) Nothing in this clause entitles any other dependant to weekly compensation if the dependant is not otherwise entitled to it under this Act.
 
-(8) The other dependant is then entitled to the weekly compensation for the next 12 months, if he or she makes an election to be entitled to the compensation, rather than to New Zealand superannuation, for those next 12 months.
+<details><summary>Amendment history</summary>
 
-(9) Nothing in this clause entitles any other dependant to weekly compensation if he or she is not otherwise entitled to it under this schedule.
+- Schedule 1 clause 72: replaced, on 1 July 2019, by [section 10(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
-1998 No 114 Schedule 1 cl 72
+</details>
 
 <a id="DLM105449"></a>
 
 #### 73 Election for purposes of clause 72
 
-(1) The other dependant must make an election under [clause 72(5) or (8)](#DLM105448) within the period that is the latest of the following:
-
-- (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the other dependant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or the District Court, whichever is applicable in the other dependant's case; or
-- (c) before 1 month before the other dependant reaches New Zealand superannuation qualification age.
-
-(2) The Corporation may allow any other dependant to exercise or revoke an election under [clause 72(5) or (8)](#DLM105448) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the other dependant's circumstances have changed significantly since the end of the period.
-
-1998 No 114 Schedule 1 cl 73
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 73(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 1 clause 73: repealed, on 1 July 2019, by [section 10(3)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31109) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM105450"></a>
 
