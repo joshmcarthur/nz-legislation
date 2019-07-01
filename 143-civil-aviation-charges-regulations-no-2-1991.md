@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 July 2019
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), and [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -400,96 +400,37 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20 International passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, an international operator must, upon an invoice, in respect of an air operation departing from New Zealand, pay to the Authority the appropriate international passenger security charge specified in the following table for each international civil air passenger departing from New Zealand on an aircraft operated by that operator:
-
-| **Date of departure** | **International passenger security charge** |
-| --- | --- |
-| On or after 1 April 2014 but before 1 April 2016 | $11.98 |
-| On or after 1 April 2016 but before 6 December 2016 | $10.58 |
-| On or after 6 December 2016 | $10.01 |
-
-(2) The charge imposed by subclause (1) shall not be payable in respect of the following:
-
-- (a) any member of the crew of any aircraft departing New Zealand:
-- (b) any member of the crew of any aircraft being carried on an aircraft departing from New Zealand solely for the purposes of positioning that crew to carry out their duties as employees of an international operator:
-- (c) any child under the age of 2 years:
-- (d) any passenger travelling on an aircraft used for the purposes of the New Zealand Defence Force:
-- (e) any passenger travelling on any aircraft being used specifically for the military, diplomatic, or ceremonial purposes of any Government:
-- (f) any passenger in transit through New Zealand who—
-  - (i) does not leave the transit/arrival/departure areas of the airport; or
-  - (ii) leaves the transit/arrival/departure areas only because of an interruption to a flight caused by unserviceability of an aircraft or other essential facility or caused by any other delay beyond the control of the passenger or the international operator concerned:
-- (fa) any passenger on an aircraft departing from an international airport to which [section 7](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186548) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies:
-- (g) such other persons or classes of persons as the Minister may from time to time specify by notice in the *Gazette*.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 20(1): replaced, on 1 April 2014, by [regulation 5](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935810) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
-- Regulation 20(1) table: amended, on 6 December 2016, by [regulation 4](../2016/290-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-no-2-2016.md#DLM6977914) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations (No 2) 2016 (LI 2016/290).
-- Regulation 20(1) table: amended, on 1 April 2016, by [regulation 4(1)](../2016/26-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2016.md#DLM6729908) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2016 (LI 2016/26).
-- Regulation 20(2)(fa): inserted, on 15 February 2014, by [section 21(2)](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
+- Regulation 20: revoked, on 1 July 2019, by [regulation 4](../2019/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2019.md#LMS200665) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2019 (LI 2019/107).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148618"></a>
 
 #### 20A Domestic passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority the appropriate domestic passenger security charge specified in the following table for each passenger carried on each domestic sector of the operation:
-
-| **Date of carriage of passenger** | **Domestic passenger security charge** |
-| --- | --- |
-| On or after 1 April 2014 but before 1 April 2015 | $3.82 |
-| On or after 1 April 2015 but before 1 April 2016 | $3.71 |
-| On or after 1 April 2016 but before 6 December 2016 | $3.65 |
-| On or after 6 December 2016 | $5.81 |
-
-(1A) The persons are—
-
-- (a) a holder of an air operator certificate:
-- (b) a holder of an Australian AOC with ANZA privileges.
-
-(2) However, the charge imposed by subclause (1) is not payable in respect of the following:
-
-- (a) any member of the crew of that aircraft:
-- (b) any member of the crew of an aircraft who is being carried on that aircraft solely for the purposes of positioning that crew member to carry out his or her duties as an employee of the operator:
-- (c) any child under the age of 2 years:
-- (d) any person who is carried from an aerodrome outside New Zealand to an aerodrome in New Zealand and who is then carried in the same aircraft to another aerodrome within New Zealand:
-- (e) any person who is carried from an aerodrome within New Zealand to another aerodrome in New Zealand and who is then carried in the same aircraft to an aerodrome outside New Zealand:
-- (f) any other persons or classes of persons that the Minister may specify by notice in the *Gazette*.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 20A: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
-- Regulation 20A(1): replaced, on 1 April 2014, by [regulation 6](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935812) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
-- Regulation 20A(1) table: amended, on 6 December 2016, by [regulation 5](../2016/290-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-no-2-2016.md#DLM6977916) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations (No 2) 2016 (LI 2016/290).
-- Regulation 20A(1A): inserted, on 10 June 2009, by [regulation 4(2)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
+- Regulation 20A: revoked, on 1 July 2019, by [regulation 4](../2019/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2019.md#LMS200665) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2019 (LI 2019/107).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148621"></a>
 
 #### 20B Returns and payment arrangements for domestic passenger security charges
 
-(1) On the 20th day of each month, an operator who is liable to pay domestic passenger security charges under [regulation 20A](#DLM148618) must—
-
-- (a) submit precise details to the Authority of the number of domestic sectors flown, and the domestic passenger security charges payable, by that operator for the preceding month; and
-- (b) pay the amount (if any) equal to the difference between the domestic passenger security charges payable by the operator for the preceding month and the amount paid by the operator under subclause (2) for that month.
-
-(2) On the first day of each month, an operator who is liable to pay domestic passenger security charges under [regulation 20A](#DLM148618) must make a lump sum payment to the Authority of an amount agreed between that operator and the Authority that reflects that operator’s best estimate of the domestic passenger security charges payable under regulation 20A for the preceding month.
-
-(3) If the amount paid by the operator under subclause (2) for the preceding month exceeds the domestic passenger security charges payable by the operator for that month, the operator must deduct from the next amount to be paid by the operator under that subclause the amount that has been overpaid.
-
-(4) An operator who is liable to pay domestic passenger security charges under [regulation 20A](#DLM148618) must maintain, and make available to the Authority on request, records of the domestic air passenger operations conducted by that operator that show, separately,—
-
-- (a) the number of passengers carried on domestic sectors flown by the operator; and
-- (b) the number of passengers in each of the categories specified in [regulation 20A(2)](#DLM148618) for whom domestic passenger security charges are not payable; and
-- (c) the number of passengers for whom domestic passenger security charges are payable.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 20B: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
+- Regulation 20B: revoked, on 1 July 2019, by [regulation 4](../2019/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2019.md#LMS200665) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2019 (LI 2019/107).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM148623"></a>
 
@@ -1007,13 +948,19 @@ Pursuant to sections 38 and 100 of the Civil Aviation Act 1990, His Excellency t
 
 **Regulations**
 
+<a id="LMS208894"></a>
+
 #### 1 Title
 
 These regulations are the [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200).
 
+<a id="LMS208895"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 1 November 2012.
+
+<a id="LMS208896"></a>
 
 #### 22 Transitional fee for maintenance of Register
 
@@ -1046,19 +993,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2019](../2019/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2019.md#LMS200658) (LI 2019/107)
+
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2017](../2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md#DLM7265100) (LI 2017/107)
-
-[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations (No 2) 2016](../2016/290-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-no-2-2016.md#DLM6977906) (LI 2016/290)
-
-[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2016](../2016/26-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2016.md#DLM6729900) (LI 2016/26)
 
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935800) (LI 2014/25)
 
-Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(2)](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564)
-
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2012](../2012/305-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2012.md#DLM4771200) (SR 2012/305)
-
-[Civil Aviation Charges Amendment Regulations 2009](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003400) (SR 2009/132)
 
 [Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626600) (SR 2008/322)
 
