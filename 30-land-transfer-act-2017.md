@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 10 July 2017
 
@@ -788,10 +788,16 @@ A paper instrument that creates, transfers, or otherwise affects an estate or in
 
 (5) This section is subject to—
 
-- (a) [section 41](#DLM6731159), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, and any other enactment under which information may be withheld; and
+- (a) [section 41](#DLM6731159), [Part 9](../2018/46-family-violence-act-2018.md#LMS112997) of the Family Violence Act 2018, and any other enactment under which information may be withheld; and
 - (b) the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
 
 1952 No 52 [ss 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [45A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); 2002 No 11 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(5)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM6731159"></a>
 
@@ -1618,9 +1624,15 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 - (b) the form in which the information must be supplied; and
 - (c) the method by which the information must be supplied.
 
-(3) Subsection (1) applies despite anything in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+(3) Subsection (1) applies despite anything in the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300).
 
 1952 No 52 [s 156F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 82(3): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM6635227"></a>
 
@@ -9662,5 +9674,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 [Land Transfer Act 2017 Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/192-land-transfer-act-2017-commencement-order-2018.md#LMS89266) (LI 2018/192)
