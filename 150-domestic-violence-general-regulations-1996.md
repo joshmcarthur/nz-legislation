@@ -1,5 +1,5 @@
 ---
-title: "Domestic Violence (General) Regulations 1996"
+title: "Family Violence (General) Regulations 1996"
 work: "secondary-legislation/pco-drafted/1996/150"
 number: "SR 1996/150"
 made: "1996-06-10"
@@ -8,11 +8,13 @@ gazetted: "1996-06-13"
 
 <a id="DLM213780"></a>
 
-# Domestic Violence (General) Regulations 1996
+# Family Violence (General) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/150/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/150/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 July 2019
+
+**Former title:** Domestic Violence (General) Regulations 1996
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +30,14 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Family Violence (General) Regulations 1996: revoked, on 1 July 2019, by [regulation 25(a)](../2019/96-family-violence-regulations-2019.md#LMS194794) of the Family Violence Regulations 2019 (LI 2019/96).
+- Regulations name: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+Pursuant to [section 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -36,9 +45,29 @@ Pursuant to [section 127](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 1 Title and commencement
 
-(1) These regulations may be cited as the Domestic Violence (General) Regulations 1996.
+(1) These regulations may be cited as the Family Violence (General) Regulations 1996.
 
 (2) These regulations shall come into force on 1 July 1996.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1(1): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+<a id="LMS219329"></a>
+
+#### 1A Renaming of these regulations, and references to their previous name
+
+(1) These regulations are the Domestic Violence (General) Regulations 1996 as renamed by the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300).
+
+(2) After the commencement of this regulation, a reference in an enactment or in a document to the Domestic Violence (General) Regulations 1996 must, unless the context otherwise requires, be read as a reference to the Family Violence (General) Regulations 1996.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1A: inserted, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM213785"></a>
 
@@ -46,8 +75,14 @@ Pursuant to [section 127](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 In these regulations, unless the context otherwise requires,—
 
-- (a) the term **the Act** means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+- (a) the term **the Act** means the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
 - (b) expressions defined in the Act have the meanings so defined.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(a): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM213787"></a>
 
@@ -161,7 +196,7 @@ The forms set out in the [Schedule](#DLM3072017) are prescribed for the followin
 
 [r 6(a)](#DLM3072003)
 
-[Sections 124A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [124B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Sections 27](../../../act/public/2018/46-family-violence-act-2018.md#LMS113056), [28](../../../act/public/2018/46-family-violence-act-2018.md#LMS113060), Family Violence Act 2018
 
 **To** \[*full name, address, date of birth of person against whom the Police safety order is issued*\]
 
@@ -234,7 +269,7 @@ This Police safety order is issued against you.
 - An application may then be made to bring you before a District Court.
 - A District Court may—
   - (a) direct that another Police safety order be issued against you:
-  - (b) issue under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 a temporary protection order against you.
+  - (b) issue under [section 79](../../../act/public/2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018 a temporary protection order against you.
 
 Date:
 
@@ -243,6 +278,8 @@ Issued by:
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 1 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule form 1: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -252,7 +289,7 @@ Issued by:
 
 [r 6(b)](#DLM3072003)
 
-[Section 124O(1)(a) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 51(1)(a) and (2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113090), Family Violence Act 2018
 
 **To** every constable/\[*full name*\], constable\*
 
@@ -296,6 +333,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 2: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 2 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule form 2: amended, on 25 February 2012, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
@@ -306,7 +344,7 @@ Signature:
 
 [r 6(c)](#DLM3072003)
 
-[Section 124L(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 43(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113080), Family Violence Act 2018
 
 I, \[*full name, address*\], constable, say on oath that—
 
@@ -317,7 +355,7 @@ I, \[*full name, address*\], constable, say on oath that—
   | --- |
   | \*Select one. |
 
-- (3) The jurisdiction of the District Court is sought to make a direction or order under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+- (3) The jurisdiction of the District Court is sought to make a direction or order under [section 46](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085) of the Family Violence Act 2018.
 
 Signature of constable:
 
@@ -334,6 +372,8 @@ Before me: \[*name, signature*\]
 <details><summary>Amendment history</summary>
 
 - Schedule form 3: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 3 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule form 3: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -343,7 +383,7 @@ Before me: \[*name, signature*\]
 
 [r 6(d)](#DLM3072003)
 
-[Section 124M(1)(b) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 44(1)(b) and (2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113081), Family Violence Act 2018
 
 **To** \[*full name, address, date of birth*\]
 
@@ -368,6 +408,7 @@ Signature of constable:
 <details><summary>Amendment history</summary>
 
 - Schedule form 4: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 4 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -377,7 +418,7 @@ Signature of constable:
 
 [r 6(e)](#DLM3072003)
 
-[Section 124M(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 44(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113081), Family Violence Act 2018
 
 **To** every constable/\[*full name*\], constable\*
 
@@ -391,7 +432,7 @@ Signature of constable:
   | --- |
   | \*Select one. |
 
-- (2) On \[*date*\], a summons was served on \[*full name*\] under [section 124M(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 to appear personally before the District Court at \[*place, date, time*\] to answer the complaint.
+- (2) On \[*date*\], a summons was served on \[*full name*\] under [section 44(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113081) of the Family Violence Act 2018 to appear personally before the District Court at \[*place, date, time*\] to answer the complaint.
 - (3) \[*Full name*\] did not attend personally at the District Court at the place, date, and time specified in the summons.
 - (4) I/We\* direct you to arrest \[*full name*\] and bring him/her\* before a District Court as soon as possible.
 
@@ -416,6 +457,8 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 5: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 5 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule form 5: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule form 5: amended, on 25 February 2012, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
@@ -426,7 +469,7 @@ Signature:
 
 [r 6(f)](#DLM3072003)
 
-[Section 124O(1)(b) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 51(1)(b) and (2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113090), Family Violence Act 2018
 
 **To** every constable/\[*full name*\], constable\*
 
@@ -460,6 +503,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule form 6: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 6 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule form 6: amended, on 25 February 2012, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
@@ -470,7 +514,7 @@ Signature:
 
 [r 6(g)](#DLM3072003)
 
-[Section 124N(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 46(2)(b)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085), Family Violence Act 2018
 
 In the District Court at \[*place*\]
 
@@ -500,7 +544,7 @@ This order protects the following person(s):
 
 \*The court also directs that the order applies for the benefit of the following person(s):
 
-\[*Full name of each person in respect of whom the court makes a direction under [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\]
+\[*Full name of each person in respect of whom the court makes a direction under [section 87(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113144) of the Family Violence Act 2018*\]
 
 |  |
 | --- |
@@ -508,7 +552,7 @@ This order protects the following person(s):
 
 ###### Conditions of order
 
-###### 1 Standard conditions prohibiting domestic violence and contact
+###### 1 Standard conditions prohibiting family violence and contact
 
 - It is a condition of this order that—
   - (a) the respondent must not—
@@ -547,7 +591,7 @@ This order protects the following person(s):
     - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
     - (iv) any firearms licence held by him or her.
 
-  **Note**: The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+  **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
 
 ###### Omit paragraph 3 if it does not apply.
 
@@ -664,7 +708,7 @@ If, following an assessment, or at any time during your attendance at a non-viol
 
 You or a protected person may apply to a Family Court at any time—
 
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further family violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
 - (c) *\[Revoked\]*
 - (d) for this order to be discharged.
@@ -757,7 +801,7 @@ If you wish to request a referral for yourself or for 1 or more children of your
 
 You or the respondent may apply to a Family Court at any time—
 
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further family violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
 - (c) *\[Revoked\]*
 - (d) for this order to be discharged.
@@ -800,6 +844,8 @@ The office of a Family Court is open from 9 am to 5 pm on Mondays to Fridays inc
 <details><summary>Amendment history</summary>
 
 - Schedule form 7: added, on 1 July 2010, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) of the Domestic Violence (General) Amendment Regulations 2010 (SR 2010/121).
+- Schedule form 7 heading: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule form 7: amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule form 7: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule form 7: amended, on 1 October 2014, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
 - Schedule form 7: amended, on 1 October 2014, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) of the Domestic Violence (General) Amendment Regulations 2014 (LI 2014/216).
@@ -840,6 +886,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Regulations 2019 (LI 2019/96): [regulation 25(a)](../2019/96-family-violence-regulations-2019.md#LMS194794)
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
