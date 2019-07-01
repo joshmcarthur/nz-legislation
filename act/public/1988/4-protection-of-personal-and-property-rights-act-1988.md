@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 12 March 1988
 
@@ -196,7 +196,7 @@ The primary objectives of a court on an application for the exercise of its juri
 
 #### 10 Kinds of order
 
-(1) On an application for the exercise of a court's jurisdiction under this Part in respect of any person, the court may, subject to subsection (2), make any 1 or more of the following orders:
+(1) On an application for the exercise of a court's jurisdiction under this Part in respect of any person, the court may make any 1 or more of the following orders:
 
 - (a) *\[Repealed\]*
 - (b) an order that any parent of the person make suitable arrangements for the personal care of the person after the parent's death:
@@ -206,11 +206,17 @@ The primary objectives of a court on an application for the exercise of its juri
 - (f) an order that the person be provided with medical advice or treatment of a kind specified in the order:
 - (g) an order that the person be provided with educational, rehabilitative, therapeutic, or other services of a kind specified in the order:
 - (h) an order that the person shall not leave New Zealand without the permission of the court, or shall leave New Zealand only on conditions specified in the order:
-- (i) an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in the District Court:
+- (i) an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in the District Court or the Family Court:
 - (j) an order under [section 11](#DLM126585) that a person named in the order administer any item of property specified in the order:
 - (k) an order under [section 12](#DLM126587) appointing a welfare guardian for the person.
 
+(1A) Subsection (1) is subject to subsections (2) and (2B).
+
 (2) No person (other than the person in respect of whom the application is made) shall be bound by a personal order unless that person is a party to the proceedings in which the order is made.
+
+(2A) No order under section 10(1)(i) may be applied for by any person, or made by the court, solely for the purpose of the commencement of proceedings under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300).
+
+(2B) Subsection (2A) overrides any contrary provisions of this Act.
 
 (3) In any order made under any of paragraphs (a) to (i) of subsection (1), the court may specify a date by which the order is to be reviewed by the court; and, if it does so, the court shall also specify in the order the person or persons who is or are to be responsible for applying to the court for a review of the order before the specified date.
 
@@ -218,8 +224,13 @@ The primary objectives of a court on an application for the exercise of its juri
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 10(1)(a): repealed, on 28 March 2007, by [section 11](../2007/11-disabled-persons-employment-promotion-repeal-act-2007.md#DLM406418) of the Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11).
+- Section 10(1)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 10(1)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(1A): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 10(2A): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 10(2B): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -3448,6 +3459,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 10](../2018/50-courts-matters-act-2018.md#DLM7371871)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 25](../2018/27-statutes-amendment-act-2018.md#DLM7227166)
 
