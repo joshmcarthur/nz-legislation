@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 June 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 19 August 2000
 
@@ -2695,7 +2695,7 @@ An employee is entitled to refuse to perform work in addition to any guaranteed 
 
 The object of this Part is to—
 
-- (a) provide employees with a statutory right to make, or to have made on their behalf, a request for a variation of their working arrangements (other than a variation covered by [Part 6AB](#LMS186667) (flexible working short-term for people affected by domestic violence)); and
+- (a) provide employees with a statutory right to make, or to have made on their behalf, a request for a variation of their working arrangements (other than a variation covered by [Part 6AB](#LMS186667) (flexible working short-term for people affected by family violence)); and
 - (b) require an employer to deal with a request as soon as possible but not later than 1 month after receiving it; and
 - (c) provide that an employer may refuse a request only if it cannot be accommodated on certain grounds; and
 - (d) if an employer does not deal with a request in accordance with the process specified in this Part, provide for reference of the matter to a Labour Inspector, then to mediation, and then to the Authority.
@@ -2704,6 +2704,7 @@ The object of this Part is to—
 
 - Section 69AA: inserted, on 1 July 2008, by [section 5](../2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md#DLM1034663) of the Employment Relations (Flexible Working Arrangements) Amendment Act 2007 (2007 No 105).
 - Section 69AA(a): replaced, on 1 April 2019, by [section 4](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50902) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AA(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 69AA(b): amended, on 6 March 2015, by [section 22(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160239) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
 </details>
@@ -2721,23 +2722,23 @@ In this Part, unless the context otherwise requires,—
 - (c) the extent of the contact details that the employee must provide to the employer:
 - (d) any other term of the employee’s employment—
   - (i) that is not a term covered by paragraphs (a) to (c) of this definition or by paragraphs (a) to (c) of the definition in this section of working arrangements; and
-  - (ii) that, in the employee's view, needs variation to enable the employee to deal with the effects of being a person affected by domestic violence
+  - (ii) that, in the employee's view, needs variation to enable the employee to deal with the effects of being a person affected by family violence
 
-**child** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**child** has the meaning given to it in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018
 
-**domestic violence** has the meaning given to it in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**family violence** has the meaning given to it in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **mediation** means mediation provided under [section 144](#DLM60909)
 
-**person affected by domestic violence** means a person who is 1 or both of the following:
+**person affected by family violence** means a person who is 1 or both of the following:
 
-- (a) a person against whom any other person inflicts, or has inflicted, domestic violence:
-- (b) a person with whom there ordinarily or periodically resides a child against whom any other person inflicts, or has inflicted, domestic violence
+- (a) a person against whom any other person inflicts, or has inflicted, family violence:
+- (b) a person with whom there ordinarily or periodically resides a child against whom any other person inflicts, or has inflicted, family violence
 
 **request** means a request made under this Part that—
 
 - (a) is written; and
-- (b) requests an employer to vary an employee's terms and conditions of employment relating to the employee's working arrangements (other than by making a variation that the employee can request under [Part 6AB](#LMS186667) (flexible working short-term for people affected by domestic violence)); and
+- (b) requests an employer to vary an employee's terms and conditions of employment relating to the employee's working arrangements (other than by making a variation that the employee can request under [Part 6AB](#LMS186667) (flexible working short-term for people affected by family violence)); and
 - (c) is made by the employee or on the employee's behalf
 
 **working arrangements**, in relation to an employee, means 1 or more of the following:
@@ -2745,18 +2746,24 @@ In this Part, unless the context otherwise requires,—
 - (a) hours of work:
 - (b) days of work:
 - (c) place of work (for example, at home or at the employee's place of work):
-- (d) if the employee is a person affected by domestic violence, additional terms that need variation.
+- (d) if the employee is a person affected by family violence, additional terms that need variation.
 
 <details><summary>Amendment history</summary>
 
 - Section 69AAA: inserted, on 1 July 2008, by [section 5](../2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md#DLM1034663) of the Employment Relations (Flexible Working Arrangements) Amendment Act 2007 (2007 No 105).
 - Section 69AAA **additional terms that need variation**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **additional terms that need variation** paragraph (d)(ii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 69AAA **child**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
-- Section 69AAA **domestic violence**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **child**: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69AAA **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69AAA **family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 69AAA **non-compliance with section 69AAE**: repealed, on 6 March 2015, by [section 23](../2014/61-employment-relations-amendment-act-2014.md#DLM6288403) of the Employment Relations Amendment Act 2014 (2014 No 61).
-- Section 69AAA **person affected by domestic violence**: inserted, on 1 April 2019, by [section 5(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **person affected by domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69AAA **person affected by family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 69AAA **request**: replaced, on 1 April 2019, by [section 5(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **request** paragraph (b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 69AAA **working arrangements** paragraph (d): inserted, on 1 April 2019, by [section 5(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50915) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AAA **working arrangements** paragraph (d): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -2990,11 +2997,12 @@ An employee may not challenge his or her employer's refusal of a request, or fai
 
 <a id="LMS186667"></a>
 
-## Part 6AB Flexible working short-term for people affected by domestic violence
+## Part 6AB Flexible working short-term for people affected by family violence
 
 <details><summary>Amendment history</summary>
 
 - Part 6AB: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Part 6AB heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -3004,14 +3012,16 @@ An employee may not challenge his or her employer's refusal of a request, or fai
 
 The object of this Part is to—
 
-- (a) provide employees who are people affected by domestic violence with a statutory right to make, or to have made on their behalf, a request for a short-term (2-month or shorter) variation of their working arrangements (including any additional terms that need variation), for the purpose of assisting the employees to deal with the effects on the employees of being people affected by domestic violence; and
+- (a) provide employees who are people affected by family violence with a statutory right to make, or to have made on their behalf, a request for a short-term (2-month or shorter) variation of their working arrangements (including any additional terms that need variation), for the purpose of assisting the employees to deal with the effects on the employees of being people affected by family violence; and
 - (b) require an employer to deal with a request as soon as possible but not later than 10 working days after receiving it; and
-- (c) provide that an employer may refuse a request only if proof of domestic violence is required and not produced, or the request cannot be accommodated reasonably on certain non-accommodation grounds; and
+- (c) provide that an employer may refuse a request only if proof of family violence is required and not produced, or the request cannot be accommodated reasonably on certain non-accommodation grounds; and
 - (d) if an employer does not deal with a request in accordance with this Part, provide for reference of the matter to a Labour Inspector, mediation, or the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 69AB: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69AB(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69AB(c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -3028,20 +3038,20 @@ In this Part, unless the context otherwise requires,—
 - (c) the extent of the contact details that the employee must provide to the employer:
 - (d) any other term of the employee’s employment—
   - (i) that is not a term covered by paragraphs (a) to (c) of this definition or by paragraphs (a) to (c) of the definition in this section of working arrangements; and
-  - (ii) that, in the employee's view, needs variation to enable the employee to deal with the effects of being a person affected by domestic violence
+  - (ii) that, in the employee's view, needs variation to enable the employee to deal with the effects of being a person affected by family violence
 
-**child** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**child** has the meaning given to it in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018
 
-**domestic violence** has the meaning given to it in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**family violence** has the meaning given to it in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **mediation** means mediation provided under [section 144](#DLM60909)
 
 **non-compliance with section 69ABE** includes, without limitation, making a wrong determination under 1 or both of [section 69ABF(1)(a) and (b)](#LMS186659)
 
-**person affected by domestic violence** means a person who is 1 or both of the following:
+**person affected by family violence** means a person who is 1 or both of the following:
 
-- (a) a person against whom any other person inflicts, or has inflicted, domestic violence:
-- (b) a person with whom there ordinarily or periodically resides a child against whom any other person inflicts, or has inflicted, domestic violence
+- (a) a person against whom any other person inflicts, or has inflicted, family violence:
+- (b) a person with whom there ordinarily or periodically resides a child against whom any other person inflicts, or has inflicted, family violence
 
 **request** means a request made under this Part that—
 
@@ -3059,6 +3069,12 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 69ABA: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69ABA **additional terms that need variation** paragraph (d)(ii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABA **child**: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABA **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABA **family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABA **person affected by domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABA **person affected by family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -3074,18 +3090,21 @@ In this Part, unless the context otherwise requires,—
 
 #### 69ABB When and why employee may make request
 
-(1) An employee who is a person affected by domestic violence may make a request—
+(1) An employee who is a person affected by family violence may make a request—
 
 - (a) at any time; and
-- (b) for the purpose of assisting the employee to deal with the effects on the employee of being a person affected by domestic violence.
+- (b) for the purpose of assisting the employee to deal with the effects on the employee of being a person affected by family violence.
 
-(2) Subsection (1) applies regardless of how long ago the domestic violence occurred, and even if the domestic violence occurred before the person became an employee.
+(2) Subsection (1) applies regardless of how long ago the family violence occurred, and even if the family violence occurred before the person became an employee.
 
 (3) A request made under this Part for a short-term (2-month or shorter) variation of the employee’s working arrangements (as defined in [section 69ABA](#LMS186652)) does not prevent a request also being made under [Part 6AA](#DLM1398200) by or on behalf of the employee for a permanent, or fixed-period longer than 2 months, variation under that Part of the employee’s working arrangements (as defined in [section 69AAA](#DLM1398202)).
 
 <details><summary>Amendment history</summary>
 
 - Section 69ABB: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69ABB(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABB(1)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABB(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -3101,12 +3120,13 @@ A request must be in writing and—
   - (iii) that the request is made under this Part; and
 - (b) specify the variation of the working arrangements requested and the period of time (which must be no longer than 2 months) for which the variation is requested; and
 - (c) specify the date on which the employee proposes that the variation take effect and the date on which it is proposed that the variation end; and
-- (d) specify how, in the employee's view, the variation will assist the employee to deal with the effects of being a person affected by domestic violence; and
+- (d) specify how, in the employee's view, the variation will assist the employee to deal with the effects of being a person affected by family violence; and
 - (e) explain, in the employee’s view, what changes, if any, the employer may need to make to the employer's arrangements if the employee's request is approved.
 
 <details><summary>Amendment history</summary>
 
 - Section 69ABC: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69ABC(d): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -3124,7 +3144,7 @@ A request must be in writing and—
 
 (1) An employer must deal with a request as soon as possible, but not later than 10 working days after receiving it, and must notify the employee in writing of whether his or her request has been approved or refused.
 
-(2) In or before giving the notification under subsection (1), the employer must provide the employee with information about appropriate specialist domestic violence support services.
+(2) In or before giving the notification under subsection (1), the employer must provide the employee with information about appropriate specialist family violence support services.
 
 (3) If the employer refuses an employee’s request, the notification given under subsection (1) must—
 
@@ -3135,14 +3155,15 @@ A request must be in writing and—
 <details><summary>Amendment history</summary>
 
 - Section 69ABE: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69ABE(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS186658"></a>
 
-#### 69ABEA Proof of domestic violence
+#### 69ABEA Proof of family violence
 
-(1) An employer may require proof that an employee is a person affected by domestic violence to be produced—
+(1) An employer may require proof that an employee is a person affected by family violence to be produced—
 
 - (a) to the employer; and
 - (b) by or on behalf of an employee; and
@@ -3160,6 +3181,8 @@ A request must be in writing and—
 <details><summary>Amendment history</summary>
 
 - Section 69ABEA: inserted, on 1 April 2019, by [section 6](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054328) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 69ABEA heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 69ABEA(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -3839,7 +3862,7 @@ The cleaner may elect to transfer and become an employee of the second independe
 (2) To avoid doubt, and without limiting subsection (1),—
 
 - (a) in relation to an employee's entitlements under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386),—
-  - (i) the period of employment of an employee with the employer that ends with the transfer must be treated as a period of employment with the new employer for the purpose of determining the employee's entitlement to annual holidays, sick leave, bereavement leave, and domestic violence leave; and
+  - (i) the period of employment of an employee with the employer that ends with the transfer must be treated as a period of employment with the new employer for the purpose of determining the employee's entitlement to annual holidays, sick leave, bereavement leave, and family violence leave; and
   - (ii) the employer must not pay the employee for annual holidays not taken before the date of transfer; and
   - (iii) the new employer must recognise the employee's entitlement to—
     - (A) any sick leave, including any sick leave carried over under [section 66](../2003/129-holidays-act-2003.md#DLM237163) of that Act, not taken before the date of transfer; and
@@ -3852,6 +3875,7 @@ The cleaner may elect to transfer and become an employee of the second independe
 <details><summary>Amendment history</summary>
 
 - Section 69J: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
+- Section 69J(2)(a)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 69J(2)(a)(i): amended, on 1 April 2019, by [section 7](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS49107) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -6094,7 +6118,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (b) that the employee's employment, or 1 or more conditions of the employee's employment (including any condition that survives termination of the employment), is or are or was (during employment that has since been terminated) affected to the employee's disadvantage by some unjustifiable action by the employer; or
 - (c) that the employee has been discriminated against in the employee's employment; or
 - (d) that the employee has been sexually harassed in the employee's employment; or
-- (da) that the employee has been treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence; or
+- (da) that the employee has been treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by family violence; or
 - (e) that the employee has been racially harassed in the employee's employment; or
 - (f) that the employee has been subject to duress in the employee's employment in relation to membership or non-membership of a union or employees organisation; or
 - (g) that the employee's employer has failed to comply with a requirement of [Part 6A](#DLM59172); or
@@ -6118,6 +6142,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 <details><summary>Amendment history</summary>
 
 - Section 103(1)(da): inserted, on 1 April 2019, by [section 8](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50948) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 103(1)(da): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 103(1)(f): amended, on 14 September 2006, by [section 7(1)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 103(1)(g): added, on 14 September 2006, by [section 7(2)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 103(1)(g): amended, on 10 September 2008, by [section 7(1)](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574602) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
@@ -6306,20 +6331,23 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 <a id="LMS186703"></a>
 
-#### 108A Adverse treatment in employment of people affected by domestic violence
+#### 108A Adverse treatment in employment of people affected by family violence
 
-(1) For the purposes of [sections 103(1)(da)](#DLM60322) and [123(1)(d)](#DLM60364), an employee is **treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence** if, on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence (as that term is defined in [section 69ABA](#LMS186652)), that employee’s employer or a representative of that employer—
+(1) For the purposes of [sections 103(1)(da)](#DLM60322) and [123(1)(d)](#DLM60364), an employee is **treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by family violence** if, on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by family violence (as that term is defined in [section 69ABA](#LMS186652)), that employee’s employer or a representative of that employer—
 
 - (a) dismisses that employee, in circumstances in which other employees employed by that employer on work of that description are not or would not be dismissed; or
 - (b) refuses or omits to offer or afford to that employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available for other employees of the same or substantially the same qualifications, experience, or skills employed in the same or substantially similar circumstances; or
 - (c) subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be subjected to such detriment; or
 - (d) retires that employee, or requires or causes that employee to retire or resign.
 
-(2) Subsection (1) applies regardless of how long ago the domestic violence occurred or is suspected or assumed or believed to have occurred, and even if the domestic violence occurred or is suspected or assumed or believed to have occurred before the person became an employee.
+(2) Subsection (1) applies regardless of how long ago the family violence occurred or is suspected or assumed or believed to have occurred, and even if the family violence occurred or is suspected or assumed or believed to have occurred before the person became an employee.
 
 <details><summary>Amendment history</summary>
 
 - Section 108A: inserted, on 1 April 2019, by [section 9](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS49110) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 108A heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 108A(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 108A(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -6394,12 +6422,13 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 #### 111 Definitions relating to personal grievances
 
-Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **adverse treatment in employment of people affected by domestic violence**, **racial harassment**, **duress**, and **adverse conduct for prohibited health and safety reason** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [108A](#LMS186703), [109](#DLM60341), [110](#DLM60342), and [110A](#DLM1602758) unless the employment agreement gives an extended meaning to the term.
+Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **adverse treatment in employment of people affected by family violence**, **racial harassment**, **duress**, and **adverse conduct for prohibited health and safety reason** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [108A](#LMS186703), [109](#DLM60341), [110](#DLM60342), and [110A](#DLM1602758) unless the employment agreement gives an extended meaning to the term.
 
 1991 No 22 s 31
 
 <details><summary>Amendment history</summary>
 
+- Section 111: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 111: amended, on 1 April 2019, by [section 10(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50951) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 111: amended, on 1 April 2019, by [section 10(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50951) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 111: amended, on 4 April 2016, by [section 9](../2015/73-employment-relations-amendment-act-2015.md#DLM6565316) of the Employment Relations Amendment Act 2015 (2015 No 73).
@@ -6573,7 +6602,7 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
   - (i) humiliation, loss of dignity, and injury to the feelings of the employee; and
   - (ii) loss of any benefit, whether or not of a monetary kind, which the employee might reasonably have been expected to obtain if the personal grievance had not arisen:
 - (ca) if the Authority or the court finds that any workplace conduct or practices are a significant factor in the personal grievance, recommendations to the employer concerning the action the employer should take to prevent similar employment relationship problems occurring:
-- (d) if the Authority or the court finds an employee to have been sexually or racially harassed in the employee’s employment, or treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by domestic violence, recommendations to the employer—
+- (d) if the Authority or the court finds an employee to have been sexually or racially harassed in the employee’s employment, or treated adversely in the employee’s employment on the ground that the employee is, or is suspected or assumed or believed to be, a person affected by family violence, recommendations to the employer—
   - (i) concerning the action the employer should take in respect of the person who made the request referred to in [section 108(1)(a)](#DLM60340) or was guilty of the harassing behaviour or of the adverse treatment on that ground, which action may include the transfer of that person, the taking of disciplinary action against that person, or the taking of rehabilitative action in respect of that person:
   - (ii) about any other action that it is necessary for the employer to take to prevent further harassment, or adverse treatment on that ground, of the employee concerned or any other employee.
 
@@ -6585,6 +6614,7 @@ Nothing in this Part or in any employment agreement prevents a finding that a pe
 
 - Section 123(1)(ca): inserted, on 1 December 2004, by [section 42(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316439) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 123(1)(d): replaced, on 1 April 2019, by [section 11](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50952) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 123(1)(d): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 123(2): added, on 1 December 2004, by [section 42(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316439) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -11310,43 +11340,49 @@ In this Part, **2018 Part** means [Part 1](#LMS148640) of the Domestic Violence�
 
 </details>
 
-### Provisions relating to flexible working short-term for people affected by domestic violence
+### Provisions relating to flexible working short-term for people affected by family violence
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA heading: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS186708"></a>
 
-#### 4B Application to pre-commencement domestic violence
+#### 4B Application to pre-commencement family violence
 
-[Part 6AB](#LMS186667) applies even if all or any of the domestic violence occurred before the commencement of the 2018 Part.
+[Part 6AB](#LMS186667) applies even if all or any of the family violence occurred before the commencement of the 2018 Part.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4B: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA clause 4B heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule 1AA clause 4B: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
-### Provisions relating to adverse treatment in employment of people affected by domestic violence
+### Provisions relating to adverse treatment in employment of people affected by family violence
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA heading: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS186710"></a>
 
-#### 4C Application to pre-commencement domestic violence
+#### 4C Application to pre-commencement family violence
 
-[Sections 103(1)(da)](#DLM60322), [108A](#LMS186703), [111](#DLM60344), and [123(1)(d)](#DLM60364) apply even if all or any of the domestic violence occurred before the commencement of the 2018 Part.
+[Sections 103(1)(da)](#DLM60322), [108A](#LMS186703), [111](#DLM60344), and [123(1)(d)](#DLM60364) apply even if all or any of the family violence occurred before the commencement of the 2018 Part.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4C: inserted, on 1 April 2019, by [section 16(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50958) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA clause 4C heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule 1AA clause 4C: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -13653,6 +13689,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Employment Relations Amendment Act 2018](../2018/53-employment-relations-amendment-act-2018.md#LMS8110) (2018 No 53)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Domestic Violence—Victims' Protection Act 2018 (2018 No 21): [Part 1](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054326)
 
