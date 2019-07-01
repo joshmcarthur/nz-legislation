@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 21 November 2004
 
@@ -96,7 +96,7 @@ This Act comes into force on 1 July 2005.
 
 The principles relating to a child's welfare and best interests are that—
 
-- (a) a child's safety must be protected and, in particular, a child must be protected from all forms of violence (as defined in [section 3(2) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995) from all persons, including members of the child's family, family group, whānau, hapū, and iwi:
+- (a) a child's safety must be protected and, in particular, a child must be protected from all forms of violence (as defined in [sections 9(2)](../2018/46-family-violence-act-2018.md#LMS112966), [10](../2018/46-family-violence-act-2018.md#LMS112967), and [11](../2018/46-family-violence-act-2018.md#LMS112968) of the Family Violence Act 2018) from all persons, including members of the child's family, family group, whānau, hapū, and iwi:
 - (b) a child's care, development, and upbringing should be primarily the responsibility of his or her parents and guardians:
 - (c) a child's care, development, and upbringing should be facilitated by ongoing consultation and co-operation between his or her parents, guardians, and any other person having a role in his or her care under a parenting or guardianship order:
 - (d) a child should have continuity in his or her care, development, and upbringing:
@@ -106,31 +106,44 @@ The principles relating to a child's welfare and best interests are that—
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 31 March 2014, by [section 4](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896287) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 5(a): amended, on 1 July 2019, by [section 14](../2018/47-family-violence-amendments-act-2018.md#LMS113462) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
 <a id="DLM6027309"></a>
 
-#### 5A Domestic violence to be taken into account
+#### 5A Family violence to be taken into account
 
 (1) This section applies if—
 
 - (a) an application is made to the court for—
   - (i) a guardianship order under [section 19](#DLM317422) or [27](#DLM317444); or
   - (ii) a direction under [section 46R](#DLM6027395) in relation to a guardianship dispute; or
-  - (iii) a parenting order under [section 48](#DLM317610); or
-  - (iv) a variation of a parenting order under [section 56](#DLM317622); and
-- (b) a final protection order made under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 is, or at any time has been, in force against 1 or more parties to the application.
+  - (iii) a parenting order under [section 48](#DLM317610) (whether an interim parenting order or a final parenting order); or
+  - (iv) a variation of a parenting order, under [section 56](#DLM317622); and
+- (b) 1 or both of the following kinds of orders made under [section 79](../2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018 is or are, or at any time has or have been, in force against 1 or more parties to the application:
+  - (i) a temporary protection order:
+  - (ii) a final protection order.
 
 (2) In taking into account the principle in [section 5(a)](#DLM317241), the court must have regard in particular to the following matters:
 
-- (a) whether the protection order is still in force:
-- (b) the circumstances in which the protection order was made:
-- (c) any written reasons given by the Judge who made the protection order for his or her decision.
+- (a) whether a temporary protection order, or final protection order, is still in force:
+- (b) the circumstances in which that order was made:
+- (c) any written reasons, given by the Judge who made that order, for that Judge’s decision to make that order.
+
+(3) In taking into account the principle in [section 5(a)](#DLM317241), the court must, if practicable, have regard in particular to—
+
+- (a) all relevant convictions (if any), of 1 or more parties to the application, for an offence against [section 112](../2018/46-family-violence-act-2018.md#LMS113176) of the Family Violence Act 2018 (breaching a protection order or related property order), or for any other family violence offence:
+- (b) all relevant safety concerns (if any) that an assessor or a service provider has notified or advised under [section 185](../2018/46-family-violence-act-2018.md#LMS113289) or [204](../2018/46-family-violence-act-2018.md#LMS113310) of the Family Violence Act 2018.
+
+(4) In this section, **family violence offence** means an offence—
+
+- (a) against any enactment (including the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300)); and
+- (b) involving family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of that Act).
 
 <details><summary>Amendment history</summary>
 
-- Section 5A: inserted, on 31 March 2014, by [section 4](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896287) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 5A: replaced, on 1 July 2019, by [section 15](../2018/47-family-violence-amendments-act-2018.md#LMS113465) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -586,14 +599,14 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 - (a) has a testamentary guardian appointed by the court under [section 26(3)](#DLM317443); or
 - (b) has a court-appointed guardian because of an appointment under [section 27](#DLM317444); or
 - (c) is or has been involved in proceedings under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
-- (d) is or has been an applicant for, or the subject of, a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+- (d) is or has been an applicant for, or the subject of, a protection order under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300).
 
 (2) No appointment of an additional guardian of a child may be made under [section 23](#DLM317431) if a parent authorised by [section 21](#DLM317427) to make the appointment—
 
 - (a) has already appointed an additional guardian for the child under [section 23](#DLM317431); or
 - (b) has been deprived of his or her guardianship by an order under [section 29](#DLM317448); or
 - (c) is or has been involved in proceedings concerning a child under this Act, a former Act corresponding to this Act, or [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
-- (d) is or has been a respondent or associated respondent in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+- (d) is or has been a respondent or associated respondent in proceedings under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300).
 
 (3) No appointment of an additional guardian of a child may be made under [section 23](#DLM317431) unless the child, or a parent of the child, is either a New Zealand citizen or a person who is ordinarily resident in New Zealand.
 
@@ -604,7 +617,9 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 <details><summary>Amendment history</summary>
 
 - Section 22(1)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 22(1)(d): amended, on 1 July 2019, by [section 16](../2018/47-family-violence-amendments-act-2018.md#LMS113466) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 22(2)(c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 22(2)(d): amended, on 1 July 2019, by [section 16](../2018/47-family-violence-amendments-act-2018.md#LMS113466) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -622,9 +637,9 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 
 - (a) shares responsibility for the child’s day-to-day care, and has done so for not less than 1 year; and
 - (b) is not, and has never been, involved in proceedings concerning a child under this Act, a former Act corresponding to this Act, or [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; and
-- (c) is not, and has never been, either a respondent or an associated respondent in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and
+- (c) is not, and has never been, either a respondent or an associated respondent in proceedings under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300); and
 - (d) has never been convicted of an offence involving harm to a child, including (without limitation),—
-  - (i) an offence involving violence (that is, physical abuse or sexual abuse), ill-treatment, abuse, neglect, or deprivation in relation to a child; or
+  - (i) an offence involving family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018), ill-treatment, abuse, neglect, or deprivation in relation to a child; or
   - (ii) an offence against the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) involving a child pornography publication.
 
 (3) **Child pornography publication** means a publication that is objectionable (as those terms are defined in [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993)—
@@ -654,6 +669,8 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 - Section 23(1): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 23(2): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 23(2)(b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 23(2)(c): amended, on 1 July 2019, by [section 17(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113467) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 23(2)(d)(i): amended, on 1 July 2019, by [section 17(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113467) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 23(5): amended, on 31 March 2014, by [section 7](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574201) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
@@ -1334,7 +1351,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 - (e) relates to a child who is the subject of proceedings already begun under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; or
 - (f) is accompanied by an affidavit that provides evidence of either of the following matters:
   - (i) that at least 1 of the parties to the family dispute is unable to participate effectively in family dispute resolution:
-  - (ii) that at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to domestic violence by one of the other parties to the dispute.
+  - (ii) that at least 1 of the parties to the family dispute, or a child of one of the parties, has been subject to family violence by one of the other parties to the dispute.
 
 (5) A Registrar may refuse to accept for filing an application that is accompanied by an affidavit of the kind referred to in subsection (4)(f) if the affidavit does not provide sufficient evidence of either of the matters set out in subparagraphs (i) and (ii) of that paragraph.
 
@@ -1345,6 +1362,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 - Section 46E: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 46E(4)(d): repealed, on 14 November 2018, by [section 103](../2018/50-courts-matters-act-2018.md#DLM7371811) of the Courts Matters Act 2018 (2018 No 50).
 - Section 46E(4)(e): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 46E(4)(f)(ii): amended, on 1 July 2019, by [section 18](../2018/47-family-violence-amendments-act-2018.md#LMS113468) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -1826,7 +1844,7 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 (1) This section applies to a parenting order when—
 
 - (a) the order provides for a person (**person A**) to have contact with a child; and
-- (b) the court is satisfied that person A has physically or sexually abused the child or a person (**person B**) who has the role of providing day-to-day care for the child.
+- (b) the court is satisfied that person A has inflicted family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018) against the child or a person (**person B**) who has the role of providing day-to-day care for the child.
 
 (2) The court must consider whether the order should be subject to conditions imposed for the purpose of protecting the safety of person B while person A’s contact with the child takes place (including while the child is being collected from, or returned to, person B).
 
@@ -1836,7 +1854,7 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 
 <details><summary>Amendment history</summary>
 
-- Section 51(1)(b): amended, on 16 November 2011, by [section 6](../2011/59-care-of-children-amendment-act-2011.md#DLM3315009) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 51(1)(b): amended, on 1 July 2019, by [section 19](../2018/47-family-violence-amendments-act-2018.md#LMS113469) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 - Section 51(3): repealed, on 31 March 2014, by [section 14](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897326) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 
 </details>
@@ -1964,6 +1982,39 @@ If a court proposes to make a parenting order that does not give a parent the ro
 <details><summary>Amendment history</summary>
 
 - Section 57: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+
+</details>
+
+### Incidental temporary protection orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2019, by [section 20](../2018/47-family-violence-amendments-act-2018.md#LMS113472) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+
+</details>
+
+<a id="LMS220002"></a>
+
+#### 57A Power to make incidental temporary protection order
+
+(1) This section applies if—
+
+- (a) an application has been made to the court for any of the following in respect of a child:
+  - (i) a guardianship order under [section 19](#DLM317422) or [27](#DLM317444):
+  - (ii) a direction under [section 46R](#DLM6027395) in relation to a guardianship dispute:
+  - (iii) a parenting order under [section 48](#DLM317610) (whether an interim parenting order or a final parenting order):
+  - (iv) a variation of a parenting order, under [section 56](#DLM317622); and
+- (b) no application has been made to the court for, but the court is satisfied that had an application been made to it for the purpose the court would have made, a protection order (whether a temporary protection order or a final protection order) made under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) in respect of all or any of—
+  - (i) the child, or a parent or any other person who has the role of providing day-to-day care for, or who may have contact with, the child; and
+  - (ii) a party to the application (in paragraph (a)) for the order or direction under this Act.
+
+(2) The court may make a temporary protection order under [section 79](../2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018 if satisfied that any orders or directions made under this Act will not, by themselves, provide enough protection for all or any of the people specified in subsection (1)(b).
+
+(3) [Sections 76 to 78](../2018/46-family-violence-act-2018.md#LMS113131) of the Family Violence Act 2018 apply to a temporary protection order made under this section as if the order were one made on an application without notice, and with all other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 1 July 2019, by [section 20](../2018/47-family-violence-amendments-act-2018.md#LMS113472) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
@@ -3122,7 +3173,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 (2) The Authority must, if the circumstances so require, appoint a lawyer to act for the applicant for the purposes of the application, including (in the case of an application under [section 103](#DLM317926) or [section 105](#DLM317928)) any proceedings under section 105.
 
-(3) [Sections 7(4)](#DLM317243), [131](#DLM317961), [137(1)(c)](#DLM317968), and [147(2)(c)](#DLM317981) apply, so far as applicable and with all necessary modifications, to a lawyer appointed under subsection (2) as if the lawyer were appointed under section 7(1).
+(3) [Sections 131](#DLM317961) and [137(1)(c)](#DLM317968) of this Act and [sections 9B(4)](../1980/161-family-courts-act-1980.md#DLM6025503) and [16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 apply, so far as applicable and with all necessary modifications, to a lawyer appointed under subsection (2) as if the lawyer were appointed under [section 7](#DLM317243).
 
 1991 No 19 s 23
 
@@ -4996,6 +5047,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 2](../2018/50-courts-matters-act-2018.md#DLM7371808)
+
+Family Violence (Amendments) Act 2018 (2018 No 47): [Part 2](../2018/47-family-violence-amendments-act-2018.md#LMS113473)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 4](../2018/27-statutes-amendment-act-2018.md#DLM7227061)
 
