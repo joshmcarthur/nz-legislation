@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 1 July 2019
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -236,7 +236,10 @@ This Act binds the Crown.
 
 (1) Every person is entitled to receive New Zealand superannuation who attains the age of 65 years.
 
-(2) However, a person is not entitled to receive New Zealand superannuation in respect of any period for which he or she has made an election under any of [clause 52](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105404) or [clause 68](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105440) or [clause 72](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105448) of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 to be entitled to weekly compensation under that Act rather than to New Zealand superannuation.
+(2) However, a person is not entitled to receive New Zealand superannuation in respect of the period for which the person has made an election, as contemplated by any of the following provisions, to be entitled to weekly compensation rather than to New Zealand superannuation:
+
+- (a) [clauses 5(4)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#LMS191446) and [6(4)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#LMS191448) of Schedule 1AA of the Accident Compensation Act 2001:
+- (b) [clause 16(3)](../2014/56-veterans-support-act-2014.md#LMS153596) or [17(3)](../2014/56-veterans-support-act-2014.md#LMS153597) of Schedule 1 of the Veterans’ Support Act 2014.
 
 (3) Subsection (1) applies subject to the provisions of this Part and of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
 
@@ -244,7 +247,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(2): amended, on 11 May 2005, by [section 63(1)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 7(2): replaced, on 1 July 2019, by [section 11(2)](../2019/10-accident-compensation-amendment-act-2019.md#LMS31111) of the Accident Compensation Amendment Act 2019 (2019 No 10).
 - Section 7(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -3199,6 +3202,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Accident Compensation Amendment Act 2019 (2019 No 10): Part 2 [subpart 1](../2019/10-accident-compensation-amendment-act-2019.md#LMS31112)
 
 Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md), [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
 
