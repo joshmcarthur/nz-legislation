@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Earthquake Commission Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2019-02-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 February 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 10 August 1993
 
@@ -82,20 +82,14 @@ An Act to make provision with respect to the insurance of residential property a
 
 **person** includes any individual person, a corporation sole, a corporate aggregate, an unincorporated body of persons, and any association or combination of individual persons or corporate or unincorporate bodies
 
-**personal property** means property that is located in or on a residential building; and includes property that is usually so located but is temporarily removed from the building for any reason; but does not include any property used solely or principally for commercial purposes
-
 **physical loss or damage**, in relation to property, includes any physical loss or damage to the property that (in the opinion of the Commission) is imminent as the direct result of a natural disaster which has occurred
 
-**replacement value** means—
+**replacement value**, in relation to a residential building, means any costs which would be reasonably incurred in respect of—
 
-- (a) in relation to a residential building, any costs which would be reasonably incurred in respect of—
-  - (i) demolition and removal of debris, to the extent that is essential to enable the building to be replaced or reinstated; and
-  - (ii) replacing or reinstating the building to a condition substantially the same as but not better or more extensive than its condition when new, modified as necessary to comply with any applicable laws; and
-  - (iii) complying with any applicable laws in relation to the replacement or reinstatement of the building; and
-  - (iv) other fees or costs payable in the course of replacing or reinstating the building, including architects' fees, surveyors' fees, and fees payable to local authorities; and
-- (b) in relation to any personal property, the lesser of—
-  - (i) the cost of replacing the property with similar property, in a condition equal to but not better or more extensive than its condition when new:
-  - (ii) the cost of reinstating the property to a condition substantially the same as but not better or more extensive than its condition when new
+- (a) demolition and removal of debris, to the extent that is essential to enable the building to be replaced or reinstated; and
+- (b) replacing or reinstating the building to a condition substantially the same as but not better or more extensive than its condition when new, modified as necessary to comply with any applicable laws; and
+- (c) complying with any applicable laws in relation to the replacement or reinstatement of the building; and
+- (d) other fees or costs payable in the course of replacing or reinstating the building, including architects' fees, surveyors' fees, and fees payable to local authorities
 
 **residential building** means—
 
@@ -122,6 +116,8 @@ An Act to make provision with respect to the insurance of residential property a
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **board**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **personal property**: repealed, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 2(1) **replacement value**: replaced, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
 
 </details>
 
@@ -417,11 +413,19 @@ There shall be payable by the Commission to the Crown each year, on such date as
 
 - (a) if the contract of fire insurance specifies a replacement sum insured for which the building is insured against fire under that contract, the amount of that sum insured:
 - (b) if the contract of fire insurance does not specify such a replacement sum insured but does specify an amount to which the building is to be insured under this Act, that amount:
-- (c) the amount arrived at by multiplying the number of dwellings in the building (being the number determined in accordance with subsection (3)) by $100,000 or such higher amount as may be fixed from time to time for the purposes of this paragraph by regulations made under this Act.
+- (c) the amount arrived at by multiplying the number of dwellings in the building (being the number determined in accordance with subsection (3)) by $150,000 or such higher amount as may be fixed from time to time for the purposes of this paragraph by regulations made under this Act.
 
-(2) An amount specified for the purposes of subsection (1)(b) shall not be less than the amount calculated by multiplying a sum of not less than $1,000, or such higher sum as is fixed from time to time for the purposes of this subsection by regulations made under this Act, by the area in square metres of the residential building. Where a contract specifies a lesser amount, the amount specified is deemed to be $1,000 or such higher sum as is fixed from time to time for the purposes of this subsection by regulations made under this Act, by the area in square metres of the residential building.
+(2) An amount specified for the purposes of subsection (1)(b) shall not be less than the amount calculated by multiplying $2,500, or such higher sum as is fixed from time to time for the purposes of this subsection by regulations made under this Act, by the area in square metres of the residential building. Where a contract specifies a lesser amount, the amount specified is deemed to be the amount calculated by multiplying $2,500, or such higher sum as is fixed from time to time for the purposes of this subsection by regulations made under this Act, by the area in square metres of the residential building.
 
 (3) For the purposes of subsection (1)(c), a residential building is deemed to comprise 1 dwelling unless the existence of a higher number of dwellings in the building is disclosed to the insurance company at the time that the contract of fire insurance is entered into.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(c): amended, on 1 July 2019, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 18(2): amended, on 1 July 2019, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 18(2): amended, on 1 July 2019, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306762"></a>
 
@@ -442,16 +446,19 @@ Subject to any regulations made under this Act and to [Schedule 3](#DLM307146), 
 
 #### 20 Personal property
 
-Subject to any regulations made under this Act and to [Schedule 3](#DLM307146), where a person enters into a contract of fire insurance with an insurance company in respect of any personal property situated in New Zealand, the property shall, while that contract is in force, be deemed to be insured under this Act against natural disaster damage for its replacement value (or, if it is insured against fire on any less favourable basis, that basis) to the amount (exclusive of goods and services tax) which is the lesser of—
+<details><summary>Amendment history</summary>
 
-- (a) if the contract of fire insurance specifies a maximum amount to which property is insured against fire under the contract, that amount:
-- (b) the sum of $20,000 or such greater amount as may be fixed from time to time for the purposes of this section by regulations made under this Act.
+- Section 20: repealed, on 1 July 2019, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM306764"></a>
 
 #### 21 Property not insured under this Act
 
-(1) [Sections 18 to 20](#DLM306761) shall not apply to—
+(1) [Sections 18](#DLM306761) and [19](#DLM306762) shall not apply to—
 
 - (a) any property of a kind specified in [Schedule 2](#DLM307128); or
 - (b) any property of a kind specified for the purposes of this section in regulations made under this Act.
@@ -461,18 +468,33 @@ Subject to any regulations made under this Act and to [Schedule 3](#DLM307146), 
 - (a) either of paragraphs (c) and (d) of the definition of the term residential building in [section 2(1)](#DLM305973); or
 - (b) either of paragraphs (d) and (e) of the definition of the term residential land in [section 2(1)](#DLM305973).
 
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
+
 <a id="DLM306765"></a>
 
 #### 22 Voluntary insurance against natural disaster damage
 
-(1) On application made by any person having an insurable interest in any residential building, residential land, or personal property, the Commission may enter into a contract to insure that building, land, or personal property under this Act against natural disaster damage for such period and to such amount (not exceeding the amount which would apply if the property were insured under any of [sections 18 to 20](#DLM306761)) and upon or subject to such conditions as the Commission thinks fit.
+(1) On application made by any person having an insurable interest in any residential building or residential land, the Commission may enter into a contract to insure that building or land under this Act against natural disaster damage for such period and to such amount (not exceeding the amount which would apply if the property were insured under [section 18](#DLM306761) or [19](#DLM306762)) and upon or subject to such conditions as the Commission thinks fit.
 
 (2) A contract may be made under this section—
 
-- (a) for the insurance of any residential building, residential land, or personal property that is not insured under any of [sections 18 to 20](#DLM306761); or
-- (b) for the insurance of any residential building, residential land, or personal property in substitution for the insurance of that building, land, or personal property under any of [sections 18 to 20](#DLM306761).
+- (a) for the insurance of any residential building or residential land that is not insured under [section 18](#DLM306761) or [19](#DLM306762); or
+- (b) for the insurance of any residential building or residential land in substitution for the insurance of that building or land under [section 18](#DLM306761) or [19](#DLM306762).
 
 (3) Upon the making of a contract under this section, a premium at the rate prescribed for the purposes of this section or, where no such rate is prescribed, at such rate as the Commission thinks fit shall be payable to the Commission by the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 July 2019, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 22(1): amended, on 1 July 2019, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 22(2)(a): replaced, on 1 July 2019, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 22(2)(b): replaced, on 1 July 2019, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 ### Premiums
 
@@ -480,7 +502,7 @@ Subject to any regulations made under this Act and to [Schedule 3](#DLM307146), 
 
 #### 23 Premiums payable to Commission
 
-(1) When a contract of fire insurance of a kind referred to in any of [sections 18 to 20](#DLM306761) is made, there shall be payable by the insurance company to the Commission a premium, at the rate prescribed by regulations made under this Act, for the insurance against natural disaster damage provided by this Act.
+(1) When a contract of fire insurance of a kind referred to in [section 18](#DLM306761) is made, there shall be payable by the insurance company to the Commission a premium, at the rate prescribed by regulations made under this Act, for the insurance against natural disaster damage provided by this Act.
 
 (2) The amount of a premium for which any insurance company becomes liable under this section in respect of any contract of fire insurance shall, upon the making of the contract, become a debt due by the insured person to the insurance company, and may be recovered by the company accordingly. If at any time before the debt is fully discharged any other person becomes an insured person under the contract of fire insurance the amount remaining unpaid shall thereupon become a debt due by him or her to the insurance company, without prejudice to the liability of any other person. Where 2 or more persons are liable for any amount under this subsection their liability shall be joint and several.
 
@@ -494,6 +516,12 @@ Subject to any regulations made under this Act and to [Schedule 3](#DLM307146), 
 
 - (a) allow to insurance companies such discounts as the Commission thinks fit in respect of premiums payable by them under this section:
 - (b) upon or subject to such conditions as the Commission thinks fit, release any insurance company wholly or partly from its liability in respect of any premium or part of a premium under this section which, in the opinion of the Commission, is irrecoverable by the insurance company from the insured person.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306768"></a>
 
@@ -528,8 +556,15 @@ Every insurance company shall at all times keep in safe custody all records of c
 
 In addition to all other conditions imposed by this Act or by regulations made under this Act—
 
-- (a) the insurance of any residential building, residential land, or personal property under [sections 18 to 20](#DLM306761) shall be subject to the conditions set out in [Schedule 3](#DLM307146); and
-- (b) the insurance of any residential building, residential land, or personal property under [section 22](#DLM306765) shall, except as otherwise provided in the contract of insurance under that section, be subject to the conditions set out in [Schedule 3](#DLM307146).
+- (a) the insurance of any residential building or residential land under [section 18](#DLM306761) or [19](#DLM306762) shall be subject to the conditions set out in [Schedule 3](#DLM307146); and
+- (b) the insurance of any residential building or residential land under [section 22](#DLM306765) shall, except as otherwise provided in the contract of insurance under that section, be subject to the conditions set out in [Schedule 3](#DLM307146).
+
+<details><summary>Amendment history</summary>
+
+- Section 27(a): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 27(b): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306773"></a>
 
@@ -584,20 +619,33 @@ the Commission shall forward a certificate to that effect to the Registrar-Gener
 
 #### 30 Insurance otherwise than under this Act
 
-(1) Where on the occurrence to any property of natural disaster damage against which it is insured under any of [sections 18 to 20](#DLM306761), or [section 22](#DLM306765), the property is also insured against that damage under any contract or contracts made otherwise than under this Act, the insurance of the property under this Act (to the amount to which it is so insured) shall be deemed to be in respect of so much of that natural disaster damage as exceeds the sum of—
+(1) Where on the occurrence to any property of natural disaster damage against which it is insured under [section 18](#DLM306761) or [19](#DLM306762), or [section 22](#DLM306765), the property is also insured against that damage under any contract or contracts made otherwise than under this Act, the insurance of the property under this Act (to the amount to which it is so insured) shall be deemed to be in respect of so much of that natural disaster damage as exceeds the sum of—
 
 - (a) the total amount payable under that contract or those contracts in respect of that natural disaster damage; and
 - (b) the proportion of the natural disaster damage to be borne by the insured person under the conditions applying to the insurance of the property under this Act.
 
 (2) Subsection (1) shall not apply with respect to any contract of insurance made otherwise than under this Act to the extent that the contract provides for cover in excess of the amount to which cover is provided under this Act.
 
-(3) Notwithstanding anything to the contrary in any contract whereby any property is insured against natural disaster damage otherwise than under this Act, where the property is or has at any time also been insured against that natural disaster damage under any of [sections 18 to 20](#DLM306761), or [section 22](#DLM306765), the contract shall have effect in all respects as if the property were not and had never been insured under this Act.
+(3) Notwithstanding anything to the contrary in any contract whereby any property is insured against natural disaster damage otherwise than under this Act, where the property is or has at any time also been insured against that natural disaster damage under [section 18](#DLM306761) or [19](#DLM306762), or [section 22](#DLM306765), the contract shall have effect in all respects as if the property were not and had never been insured under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 30(3): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306776"></a>
 
 #### 31 Application of conditions in other documents
 
-Where there is expressed or implied in any mortgage, lease, instrument, or document, whether executed before or after the commencement of this Act, any covenant, condition, or power relating to the insurance against loss or damage by fire of any property to which any of [sections 18 to 20](#DLM306761), or [section 22](#DLM306765), applies, then, subject to any regulations made under this Act and to the provisions of any express agreement to the contrary, the covenant, condition, or power shall be deemed to be extended so as to apply, so far as is applicable and with the necessary modifications, with respect to the insurance of the property against natural disaster damage under this Act.
+Where there is expressed or implied in any mortgage, lease, instrument, or document, whether executed before or after the commencement of this Act, any covenant, condition, or power relating to the insurance against loss or damage by fire of any property to which [section 18](#DLM306761) or [19](#DLM306762), or [section 22](#DLM306765), applies, then, subject to any regulations made under this Act and to the provisions of any express agreement to the contrary, the covenant, condition, or power shall be deemed to be extended so as to apply, so far as is applicable and with the necessary modifications, with respect to the insurance of the property against natural disaster damage under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306777"></a>
 
@@ -752,11 +800,11 @@ under this section as witnesses have in courts of law.
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) specifying any kind of property for the purposes of [section 21(1)(b)](#DLM306764) or exempting any class of residential buildings, residential land, or personal property from any or all of the provisions of this Act:
-- (b) prescribing conditions (being contemplated by or additional to those specified in, and not inconsistent with, this Act) upon or subject to which any residential buildings, residential land, or personal property, or class of residential building, residential land, or personal property, are insured under any or all of [sections 18 to 20](#DLM306761) and [22](#DLM306765):
+- (a) specifying any kind of property for the purposes of [section 21(1)(b)](#DLM306764) or exempting any class of residential buildings or residential land from any or all of the provisions of this Act:
+- (b) prescribing conditions (being contemplated by or additional to those specified in, and not inconsistent with, this Act) upon or subject to which any residential buildings or residential land, or class of residential building or residential land, are insured under any or all of [sections 18](#DLM306761), [19](#DLM306762), and [22](#DLM306765):
 - (c) prescribing the rates of premiums payable under this Act; and different rates may be prescribed in different cases or classes of cases:
 - (d) empowering the Commission to determine the method of calculation of premiums payable under this Act, but so that any such determination is subject to any regulation prescribing the rates of premiums:
-- (e) providing for the apportionment of premiums payable under this Act among persons interested in any residential buildings, residential land, or personal property or class of residential buildings, residential land, or personal property, and for the partial indemnity of insured persons against their liability for premiums by persons so interested:
+- (e) providing for the apportionment of premiums payable under this Act among persons interested in any residential buildings or residential land, or class of residential buildings or residential land, and for the partial indemnity of insured persons against their liability for premiums by persons so interested:
 - (f) providing for the destination and apportionment of money payable by the Commission in settlement of claims:
 - (g) providing for and regulating the collection, receipt, and payment of money under this Act:
 - (h) requiring insurance companies to make returns and to keep books and accounts for the purposes of this Act:
@@ -769,6 +817,14 @@ under this section as witnesses have in courts of law.
 (2) Subject to subsection (3), the Governor-General may from time to time, by Order in Council, in accordance with the recommendation of the Minister, make regulations which deem any class of premises to be, or not to be, a dwelling for the purposes of this Act.
 
 (3) The Minister shall not make a recommendation under subsection (2) in relation to any class of premises unless the Commission has advised the Minister that doubts have arisen as to whether that class of premises is a dwelling for the purposes of this Act and that an Order in Council is desirable to clarify the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1)(a): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 36(1)(b): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 36(1)(e): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306784"></a>
 
@@ -891,6 +947,43 @@ Information collected by the Commission before [section 5](https://github.com/jo
 (1) [Clauses 7](#DLM307154) and [13](#DLM307160) of Schedule 3, as in force before the commencement date, continue to apply in relation to a claim relating to natural disaster damage that occurred before that date.
 
 (2) In this clause, **commencement date** means the date on which [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 comes into force.
+
+<a id="LMS218707"></a>
+
+#### 3 New regime phased in over 12 months
+
+(1) The new regime applies in relation to all contracts on and after the commencement date unless subclause (2) provides otherwise.
+
+(2) If the period of cover under a contract (the **existing contract**) began before the commencement date,—
+
+- (a) the old regime continues to apply in relation to the existing contract; and
+- (b) if the existing contract is renewed 1 or more times after the commencement date, the old regime also applies in relation to each renewed contract.
+
+(3) However, subclause (2) ceases to have effect (and the old regime therefore ceases to apply) in relation to the existing contract and each renewed contract at the beginning of the first anniversary date of the existing contract after the commencement date.
+
+(4) In this clause,—
+
+**anniversary date of the existing contract** means the anniversary of the first day of the period of cover under,—
+
+- (a) if the existing contract was not a renewal of a previous contract, the existing contract; or
+- (b) if the existing contract was a renewal in a series of 1 or more previous contracts, the first contract in the series
+
+**commencement date** means the date on which [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 comes into force
+
+**contract** means—
+
+- (a) a contract of fire insurance of a kind referred to in [section 18](#DLM306761) or [20](#DLM306763); or
+- (b) a contract entered into by the Commission under [section 22](#DLM306765)
+
+**new regime** means this Act as amended by [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019
+
+**old regime** means this Act as in force immediately before [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 July 2019, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM306794"></a>
 
@@ -1285,7 +1378,7 @@ the Commission may cancel the insurance under this Act by giving written notice 
 (2) Where—
 
 - (a) any natural disaster damage has occurred to—
-  - (i) any residential building, residential land, or personal property as the direct result of a natural landslip; or
+  - (i) any residential building or residential land as the direct result of a natural landslip; or
   - (ii) any residential land as the direct result of a storm or flood; and
 - (b) the Commission considers that—
   - (i) the property or any part of the property is likely to suffer the same, or substantially the same, loss or damage again; and
@@ -1305,6 +1398,12 @@ the Commission may give notice to the insured person to the effect that it may d
 
 - (a) it receives written application for removal of the limitation by any person affected by the limitation; and
 - (b) it considers that the limitation should no longer apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(2)(a)(i): amended, on 1 July 2019, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+
+</details>
 
 <a id="DLM307153"></a>
 
