@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 17 December 2003
 
@@ -51,11 +51,12 @@ The purpose of this Act is to promote balance between work and other aspects of 
 - (b) public holidays for the observance of days of national, religious, or cultural significance:
 - (c) sick leave to assist employees who are unable to attend work because they are sick or injured, or because someone who depends on the employee for care is sick or injured:
 - (d) bereavement leave to assist employees who are unable to attend work because they have suffered a bereavement:
-- (e) domestic violence leave to assist employees to deal with the effects on the employees of being people affected by domestic violence.
+- (e) family violence leave to assist employees to deal with the effects on the employees of being people affected by family violence.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(e): inserted, on 1 April 2019, by [section 18](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50959) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 3(e): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -73,7 +74,7 @@ The purpose of this Act is to promote balance between work and other aspects of 
   - (iii) the application of the Act:
   - (iv) the relationship between the Act and employment agreements:
 - (b) [Part 2](#DLM236869)—
-  - (i) confers minimum entitlements to annual holidays, public holidays, sick leave, bereavement leave, and domestic violence leave:
+  - (i) confers minimum entitlements to annual holidays, public holidays, sick leave, bereavement leave, and family violence leave:
   - (ii) contains provisions dealing with how holiday pay and leave pay is calculated in various circumstances and when it must be paid:
 - (c) [Part 3](#DLM237179) deals with the enforcement of an employee’s entitlements and other matters, including—
   - (i) who can enforce entitlements in addition to the employee:
@@ -83,6 +84,7 @@ The purpose of this Act is to promote balance between work and other aspects of 
 
 <details><summary>Amendment history</summary>
 
+- Section 4(2)(b)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4(2)(b)(i): amended, on 1 April 2019, by [section 19](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50960) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -112,10 +114,6 @@ The purpose of this Act is to promote balance between work and other aspects of 
   - (i) the amount to be paid is not specified in that employment agreement and the employer may determine the amount to be paid; or
   - (ii) the employer is required under that employment agreement to make the payment only if certain conditions are met
 
-**domestic violence** has the meaning given to it in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
-
-**domestic violence leave** means paid domestic violence leave provided under [subpart 5](#LMS185313) of Part 2
-
 **employee** has the same meaning as in [section 6](../2000/24-employment-relations-act-2000.md#DLM58619) (except subsection (1)(b)(ii)) of the Employment Relations Act 2000
 
 **existing collective agreement** means a collective agreement that was entered into before 1 April 2004
@@ -123,6 +121,10 @@ The purpose of this Act is to promote balance between work and other aspects of 
 **existing employment agreement** means an employment agreement that is entered into before 1 April 2004
 
 **existing individual employment agreement** means an individual employment agreement that was entered into before 1 April 2004
+
+**family violence** has the meaning given to it in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
+
+**family violence leave** means paid family violence leave provided under [subpart 5](#LMS185313) of Part 2
 
 **former Act**, in relation to the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), has the same meaning as in [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of that Act
 
@@ -146,15 +148,15 @@ The purpose of this Act is to promote balance between work and other aspects of 
 
 - (a) in relation to an annual holiday, means an annual holiday taken by an employee before the entitlement to the holiday has arisen under [section 16](#DLM236874):
 - (b) in relation to sick leave or bereavement leave, means any sick leave or bereavement leave taken by the employee before the entitlement to the leave has arisen under [section 63](#DLM237158):
-- (c) in relation to domestic violence leave, means any domestic violence leave taken by the employee before the entitlement to the leave has arisen under [section 72C](#LMS185304)
+- (c) in relation to family violence leave, means any family violence leave taken by the employee before the entitlement to the leave has arisen under [section 72C](#LMS185304)
 
-**leave pay** means pay for sick leave, bereavement leave, or domestic violence leave
+**leave pay** means pay for sick leave, bereavement leave, or family violence leave
 
 **ordinary weekly pay** has the meaning given to it by [section 8](#DLM236852)
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means civil union partner or de facto partner
 
-**person affected by domestic violence** has the meaning given to it by [section 72B](#LMS185302)
+**person affected by family violence** has the meaning given to it by [section 72B](#LMS185302)
 
 **public holiday**—
 
@@ -182,15 +184,20 @@ The purpose of this Act is to promote balance between work and other aspects of 
 - Section 5(1) **average daily pay**: inserted, on 1 April 2011, by [section 4(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 5(1) **closedown period**: inserted, on 1 April 2011, by [section 4(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 5(1) **discretionary payment**: inserted, on 1 April 2011, by [section 4(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
-- Section 5(1) **domestic violence**: inserted, on 1 April 2019, by [section 20(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50970) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
-- Section 5(1) **domestic violence leave**: inserted, on 1 April 2019, by [section 20(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50970) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 5(1) **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 5(1) **domestic violence leave**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 5(1) **existing collective agreement**: inserted, on 22 October 2004, by [section 3](../2004/85-holidays-amendment-act-2004.md#DLM315688) of the Holidays Amendment Act 2004 (2004 No 85).
 - Section 5(1) **existing individual employment agreement**: inserted, on 22 October 2004, by [section 3](../2004/85-holidays-amendment-act-2004.md#DLM315688) of the Holidays Amendment Act 2004 (2004 No 85).
+- Section 5(1) **family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 5(1) **family violence leave**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 5(1) **former Act**: amended, on 1 April 2019, by [section 20(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50970) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 5(1) **in advance** paragraph (c): inserted, on 1 April 2019, by [section 20(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50970) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 5(1) **in advance** paragraph (c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 5(1) **leave pay**: amended, on 1 April 2019, by [section 20(4)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50970) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 5(1) **leave pay**: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 5(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 5(1) **person affected by domestic violence**: inserted, on 1 April 2019, by [section 20(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50970) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 5(1) **person affected by domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 5(1) **person affected by family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 5(1) **public holiday**: substituted, on 1 April 2011, by [section 4(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172313) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 5(1) **spouse**: repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -288,7 +295,7 @@ where—
 
 #### 9 Meaning of relevant daily pay
 
-(1) In this Act, unless the context otherwise requires, **relevant daily pay**, for the purposes of calculating payment for a public holiday, an alternative holiday, sick leave, bereavement leave, or domestic violence leave,—
+(1) In this Act, unless the context otherwise requires, **relevant daily pay**, for the purposes of calculating payment for a public holiday, an alternative holiday, sick leave, bereavement leave, or family violence leave,—
 
 - (a) means the amount of pay that the employee would have received had the employee worked on the day concerned; and
 - (b) includes—
@@ -297,14 +304,16 @@ where—
   - (iii) the cash value of any board or lodgings provided by the employer to the employee; but
 - (c) excludes any payment of any employer contribution to a superannuation scheme for the benefit of the employee.
 
-(2) However, an employment agreement may specify a special rate of relevant daily pay for the purpose of calculating payment for a public holiday, an alternative holiday, sick leave, bereavement leave, or domestic violence leave if the rate is equal to, or greater than, the rate that would otherwise be calculated under subsection (1).
+(2) However, an employment agreement may specify a special rate of relevant daily pay for the purpose of calculating payment for a public holiday, an alternative holiday, sick leave, bereavement leave, or family violence leave if the rate is equal to, or greater than, the rate that would otherwise be calculated under subsection (1).
 
 (3) To avoid doubt, if subsection (1)(a) is to be applied in the case of a public holiday, the amount of pay does not include any amount that would be added by virtue of [section 50(1)(a)](#DLM237128) (which relates to the requirement to pay time and a half).
 
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 1 April 2011, by [section 5](../2010/126-holidays-amendment-act-2010.md#DLM3172323) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 9(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 9(1): amended, on 1 April 2019, by [section 21](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50971) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 9(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 9(2): amended, on 1 April 2019, by [section 21](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50971) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -313,7 +322,7 @@ where—
 
 #### 9A Average daily pay
 
-(1) An employer may use an employee's average daily pay for the purposes of calculating payment for a public holiday, an alternative holiday, sick leave, bereavement leave, or domestic violence leave if—
+(1) An employer may use an employee's average daily pay for the purposes of calculating payment for a public holiday, an alternative holiday, sick leave, bereavement leave, or family violence leave if—
 
 - (a) it is not possible or practicable to determine an employee's relevant daily pay under [section 9(1)](#DLM236856); or
 - (b) the employee's daily pay varies within the pay period when the holiday or leave falls.
@@ -336,6 +345,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 1 April 2011, by [section 5](../2010/126-holidays-amendment-act-2010.md#DLM3172323) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 9A(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 9A(1): amended, on 1 April 2019, by [section 22](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50972) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -397,7 +407,7 @@ For the purposes of [sections 8](#DLM236852), [9](#DLM236856), and [14](#DLM2368
 
 #### 12 Determination of what would otherwise be working day
 
-(1) This section applies for the purpose of determining an employee’s entitlements to a public holiday, an alternative holiday, to sick leave, to bereavement leave, or to domestic violence leave.
+(1) This section applies for the purpose of determining an employee’s entitlements to a public holiday, an alternative holiday, to sick leave, to bereavement leave, or to family violence leave.
 
 (2) If it is not clear whether a day would otherwise be a working day for the employee, the employer and employee must take into account the factors listed in subsection (3), with a view to reaching agreement on the matter.
 
@@ -409,18 +419,21 @@ For the purposes of [sections 8](#DLM236852), [9](#DLM236856), and [14](#DLM2368
   - (i) whether the employee works for the employer only when work is available:
   - (ii) the employer’s rosters or other similar systems:
   - (iii) the reasonable expectations of the employer and the employee that the employee would work on the day concerned.
-- (d) whether, but for the day being a public holiday, an alternative holiday, or a day on which the employee was on sick leave or bereavement leave or domestic violence leave, the employee would have worked on the day concerned.
+- (d) whether, but for the day being a public holiday, an alternative holiday, or a day on which the employee was on sick leave or bereavement leave or family violence leave, the employee would have worked on the day concerned.
 
-(3A) If the public holiday, alternative holiday, or day on which the employee was on sick leave or bereavement leave or domestic violence leave falls during a closedown period, the factors listed in subsection (3) must be taken into account as if the closedown period were not in effect.
+(3A) If the public holiday, alternative holiday, or day on which the employee was on sick leave or bereavement leave or family violence leave falls during a closedown period, the factors listed in subsection (3) must be taken into account as if the closedown period were not in effect.
 
 (4) For the purposes of public holidays, if an employee would otherwise work any amount of time on a public holiday, that day must be treated as a day that would otherwise be a working day for the employee.
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 12(1): amended, on 1 April 2019, by [section 23(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50973) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 12(3)(d): added, on 1 April 2011, by [section 7(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172331) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 12(3)(d): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 12(3)(d): amended, on 1 April 2019, by [section 23(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50973) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 12(3A): inserted, on 27 November 2010, by [section 7(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172331) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 12(3A): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 12(3A): amended, on 1 April 2019, by [section 23(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50973) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -444,7 +457,7 @@ In this Act, unless the context otherwise requires, **gross earnings**, in relat
 - (a) means all payments that the employer is required to pay to the employee under the employee’s employment agreement, including, for example—
   - (i) salary or wages:
   - (ii) allowances (except non-taxable payments to reimburse the employee for any actual costs incurred by the employee related to his or her employment):
-  - (iii) payment for an annual holiday, a public holiday, an alternative holiday, sick leave, bereavement leave, or domestic violence leave taken by the employee during the period:
+  - (iii) payment for an annual holiday, a public holiday, an alternative holiday, sick leave, bereavement leave, or family violence leave taken by the employee during the period:
   - (iv) productivity or incentive-based payments (including commission):
   - (v) payments for overtime:
   - (vi) the cash value of any board or lodgings provided by the employer as agreed or determined under [section 10](#DLM236861):
@@ -464,6 +477,7 @@ In this Act, unless the context otherwise requires, **gross earnings**, in relat
 <details><summary>Amendment history</summary>
 
 - Section 14(a)(ii): amended, on 1 April 2011, by [section 8(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172332) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 14(a)(iii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 14(a)(iii): amended, on 1 April 2019, by [section 24(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50974) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 14(a)(vii): amended, on 1 April 2019, by [section 24(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50974) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 14(b)(ii): amended, on 1 April 2019, by [section 24(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50974) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
@@ -509,11 +523,11 @@ The purpose of this subpart is to—
 (2) For the purposes of subsection (1), the 12 months of continuous employment—
 
 - (a) includes any period during which the employee was—
-  - (i) on paid holidays or leave under this Act (for example, domestic violence leave); or
+  - (i) on paid holidays or leave under this Act (for example, family violence leave); or
   - (ii) on parental leave under the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103); or
   - (iii) on volunteers leave within the meaning of the [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765); or
   - (iv) receiving weekly compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or former Act as well as, or instead of, payment from the employer; or
-  - (v) on unpaid sick leave or unpaid bereavement leave or unpaid domestic violence leave; or
+  - (v) on unpaid sick leave or unpaid bereavement leave or unpaid family violence leave; or
   - (vi) on unpaid leave for any other reason for a period of no more than 1 week; but
 - (b) unless otherwise agreed, does not include any other unpaid leave, being leave other than that referred to in paragraph (a)(v) and (vi).
 
@@ -529,9 +543,11 @@ The purpose of this subpart is to—
 <details><summary>Amendment history</summary>
 
 - Section 16(1): amended, on 1 April 2007, by [section 42](#DLM237117).
+- Section 16(2)(a)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 16(2)(a)(i): amended, on 1 April 2019, by [section 25(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50975) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 16(2)(a)(iii): substituted, on 1 April 2004, by [section 15](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240793) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 - Section 16(2)(a)(iv): amended, on 1 April 2019, by [section 25(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50975) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 16(2)(a)(v): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 16(2)(a)(v): amended, on 1 April 2019, by [section 25(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50975) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 16(4): substituted, on 1 April 2011, by [section 17](../2010/126-holidays-amendment-act-2010.md#DLM3172354) of the Holidays Amendment Act 2010 (2010 No 126).
 
@@ -984,21 +1000,24 @@ To avoid doubt, an employer may have different closedown periods for each separa
 
 <a id="LMS185298"></a>
 
-#### 37A Employer must allow employee taking annual holidays to take domestic violence leave
+#### 37A Employer must allow employee taking annual holidays to take family violence leave
 
-(1) This section applies to an employee who is taking annual holidays under this subpart and who then becomes entitled to take domestic violence leave under [section 72C](#LMS185304).
+(1) This section applies to an employee who is taking annual holidays under this subpart and who then becomes entitled to take family violence leave under [section 72C](#LMS185304).
 
-(2) The employer must allow the employee to take any period related to the effects on the employee of domestic violence that the employee would otherwise take as an annual holiday as domestic violence leave.
+(2) The employer must allow the employee to take any period related to the effects on the employee of family violence that the employee would otherwise take as an annual holiday as family violence leave.
 
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 1 April 2019, by [section 26](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50977) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 37A heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 37A(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 37A(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="DLM237110"></a>
 
-#### 38 Sickness, injury, bereavement, or domestic violence arising before scheduled annual holidays
+#### 38 Sickness, injury, bereavement, or family violence arising before scheduled annual holidays
 
 (1) This section applies if—
 
@@ -1007,27 +1026,30 @@ To avoid doubt, an employer may have different closedown periods for each separa
   - (i) becomes sick or injured; or
   - (ii) has a spouse or partner or dependant who becomes sick or injured; or
   - (iii) suffers a bereavement as described in [section 69(2)](#DLM237171); or
-  - (iv) becomes entitled to take domestic violence leave under [section 72C](#LMS185304).
+  - (iv) becomes entitled to take family violence leave under [section 72C](#LMS185304).
 
 (2) The employer must allow the employee to take—
 
 - (a) any period of sickness or injury that the employee would otherwise take as an annual holiday as sick leave:
 - (b) any period related to the bereavement that the employee would otherwise take as an annual holiday as bereavement leave:
-- (c) any period related to the effects on the employee of domestic violence that the employee would otherwise take as an annual holiday as domestic violence leave.
+- (c) any period related to the effects on the employee of family violence that the employee would otherwise take as an annual holiday as family violence leave.
 
 <details><summary>Amendment history</summary>
 
+- Section 38 heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 38 heading: amended, on 1 April 2019, by [section 27(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50978) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 38(1)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 38(1)(b)(iii): amended, on 1 April 2019, by [section 27(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50978) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 38(1)(b)(iv): inserted, on 1 April 2019, by [section 27(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50978) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 38(1)(b)(iv): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 38(2)(c): inserted, on 1 April 2019, by [section 27(4)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50978) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 38(2)(c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="DLM237112"></a>
 
-#### 39 Employer may allow employee to take annual holidays if sick leave, bereavement leave, or domestic violence leave exhausted
+#### 39 Employer may allow employee to take annual holidays if sick leave, bereavement leave, or family violence leave exhausted
 
 (1) This section applies if—
 
@@ -1035,7 +1057,7 @@ To avoid doubt, an employer may have different closedown periods for each separa
   - (i) becomes or remains sick or injured; or
   - (ii) has a spouse or partner or dependant who becomes or remains sick or injured; or
 - (b) an employee requires more leave for a bereavement than he or she is entitled to under [subpart 4](#DLM237155); or
-- (c) an employee requires more leave to assist the employee to deal with the effects on the employee of being a person affected by domestic violence than he or she is entitled to under [subpart 5](#LMS185313).
+- (c) an employee requires more leave to assist the employee to deal with the effects on the employee of being a person affected by family violence than he or she is entitled to under [subpart 5](#LMS185313).
 
 (2) The employer—
 
@@ -1044,10 +1066,12 @@ To avoid doubt, an employer may have different closedown periods for each separa
 
 <details><summary>Amendment history</summary>
 
+- Section 39 heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 39 heading: amended, on 1 April 2019, by [section 28(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50979) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 39(1)(a)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 39(1)(b): amended, on 1 April 2019, by [section 28(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50979) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 39(1)(c): inserted, on 1 April 2019, by [section 28(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50979) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 39(1)(c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -1570,7 +1594,7 @@ An employer must pay an employee for a public holiday in the pay that relates to
 
 <a id="DLM237152"></a>
 
-#### 61A Sickness, injury, bereavement, or domestic violence on public holiday
+#### 61A Sickness, injury, bereavement, or family violence on public holiday
 
 (1) This section applies to an employee who is required, or has agreed, to work on a public holiday but who does not work on the day because—
 
@@ -1578,23 +1602,26 @@ An employer must pay an employee for a public holiday in the pay that relates to
   - (i) becomes or remains sick or injured; or
   - (ii) has a spouse or partner or dependant who becomes or remains sick or injured; or
 - (b) the employee suffers or has suffered a bereavement as described in [section 69(2)](#DLM237171); or
-- (c) the employee becomes entitled to take domestic violence leave under [section 72C](#LMS185304).
+- (c) the employee becomes entitled to take family violence leave under [section 72C](#LMS185304).
 
 (2) If this section applies,—
 
-- (a) the public holiday must continue to be treated as a public holiday and not as sick leave, bereavement leave, or domestic violence leave for the employee; and
+- (a) the public holiday must continue to be treated as a public holiday and not as sick leave, bereavement leave, or family violence leave for the employee; and
 - (b) to avoid doubt, the employee—
   - (i) must be paid for the day in accordance with [section 49](#DLM237127) and is not entitled to be paid at time and a half in accordance with [section 50(1)(a)](#DLM237128); and
   - (ii) is not entitled to an alternative holiday under [section 56](#DLM237143).
 
 <details><summary>Amendment history</summary>
 
+- Section 61A heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 61A heading: amended, on 1 April 2019, by [section 29(1)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50980) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 61A: inserted, on 22 October 2004, by [section 9](../2004/85-holidays-amendment-act-2004.md#DLM315901) of the Holidays Amendment Act 2004 (2004 No 85).
 - Section 61A(1)(a)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 61A(1)(b): replaced, on 1 April 2019, by [section 29(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50980) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 61A(1)(c): inserted, on 1 April 2019, by [section 29(2)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50980) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 61A(1)(c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 61A(2)(a): amended, on 1 April 2019, by [section 29(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50980) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 61A(2)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -1813,11 +1840,12 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 <a id="LMS185313"></a>
 
-### Subpart 5 Domestic violence leave
+### Subpart 5 Family violence leave
 
 <details><summary>Amendment history</summary>
 
-- Part 2 subpart 5: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Subpart 5: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Subpart 5 heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -1825,66 +1853,76 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 #### 72A Purpose of this subpart
 
-The purpose of this subpart is to provide employees who are people affected by domestic violence with a minimum entitlement to paid leave for the purpose of assisting the employees to deal with the effects on the employees of being people affected by domestic violence.
+The purpose of this subpart is to provide employees who are people affected by family violence with a minimum entitlement to paid leave for the purpose of assisting the employees to deal with the effects on the employees of being people affected by family violence.
 
 <details><summary>Amendment history</summary>
 
 - Section 72A: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72A: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185302"></a>
 
-#### 72B Meaning of person affected by domestic violence
+#### 72B Meaning of person affected by family violence
 
-(1) In this subpart, a **person affected by domestic violence** means a person who is 1 or both of the following:
+(1) In this subpart, a **person affected by family violence** means a person who is 1 or both of the following:
 
-- (a) a person against whom any other person is inflicting, or has inflicted, domestic violence:
-- (b) a person with whom there ordinarily or periodically resides a child against whom any other person is inflicting, or has inflicted, domestic violence.
+- (a) a person against whom any other person is inflicting, or has inflicted, family violence:
+- (b) a person with whom there ordinarily or periodically resides a child against whom any other person is inflicting, or has inflicted, family violence.
 
-(2) In this section, **child** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+(2) In this section, **child** has the meaning given to it in [section 8](../2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018.
 
 <details><summary>Amendment history</summary>
 
 - Section 72B: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72B heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72B(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72B(1)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72B(1)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72B(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
-### Entitlement to domestic violence leave
+### Entitlement to family violence leave
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185304"></a>
 
-#### 72C Entitlement to domestic violence leave
+#### 72C Entitlement to family violence leave
 
-An employee may take domestic violence leave—
+An employee may take family violence leave—
 
-- (a) if the employee is a person affected by domestic violence (regardless of how long ago the domestic violence occurred, and even if the domestic violence occurred before the person became an employee); and
+- (a) if the employee is a person affected by family violence (regardless of how long ago the family violence occurred, and even if the family violence occurred before the person became an employee); and
 - (b) in accordance with [sections 72D](#LMS185305) and [72H](#LMS185309).
 
 <details><summary>Amendment history</summary>
 
 - Section 72C: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72C heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72C: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72C(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185305"></a>
 
-#### 72D When entitlement to domestic violence leave arises
+#### 72D When entitlement to family violence leave arises
 
-(1) An employee is entitled to domestic violence leave—
+(1) An employee is entitled to family violence leave—
 
 - (a) after the employee has completed 6 months’ current continuous employment with the employer; or
 - (b) if, in the case of an employee to whom subsection (1)(a) does not apply, the employee has, over a period of 6 months, worked for the employer for—
   - (i) at least an average of 10 hours a week during that period; and
   - (ii) no less than 1 hour in every week during that period or no less than 40 hours in every month during that period.
 
-(2) Domestic violence leave must be provided—
+(2) Family violence leave must be provided—
 
 - (a) to an employee to whom subsection (1)(a) applies, for—
   - (i) the 12-month period of continuous employment beginning at the end of the 6-month period specified in that subsection; and
@@ -1895,109 +1933,132 @@ An employee may take domestic violence leave—
 
 (3) However, an employer and employee may agree that—
 
-- (a) the employee may take domestic violence leave in advance; and
-- (b) in the case of domestic violence leave taken in advance, the amount of leave taken is to be deducted from the employee’s entitlement under this section.
+- (a) the employee may take family violence leave in advance; and
+- (b) in the case of family violence leave taken in advance, the amount of leave taken is to be deducted from the employee’s entitlement under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 72D: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72D heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72D(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72D(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72D(3)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72D(3)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185306"></a>
 
-#### 72E Employee must notify employer of intention to take domestic violence leave
+#### 72E Employee must notify employer of intention to take family violence leave
 
-An employee who intends to take domestic violence leave must notify the employer of that intention—
+An employee who intends to take family violence leave must notify the employer of that intention—
 
-- (a) as early as possible before the employee is due to start work on the day that is intended to be taken as domestic violence leave; or
+- (a) as early as possible before the employee is due to start work on the day that is intended to be taken as family violence leave; or
 - (b) if that is not practicable, as early as possible after that time.
 
 <details><summary>Amendment history</summary>
 
 - Section 72E: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72E heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72E: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72E(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185307"></a>
 
-#### 72F Domestic violence leave need not be paid out
+#### 72F Family violence leave need not be paid out
 
-An employee is not entitled to be paid for any domestic violence leave that has not been taken before the date on which the employee’s employment ends.
+An employee is not entitled to be paid for any family violence leave that has not been taken before the date on which the employee’s employment ends.
 
 <details><summary>Amendment history</summary>
 
 - Section 72F: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72F heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72F: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185308"></a>
 
-#### 72G Proof of domestic violence
+#### 72G Proof of family violence
 
-An employer may require proof that an employee is a person affected by domestic violence to be produced for domestic violence leave taken under [section 72C](#LMS185304).
+An employer may require proof that an employee is a person affected by family violence to be produced for family violence leave taken under [section 72C](#LMS185304).
 
 <details><summary>Amendment history</summary>
 
 - Section 72G: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72G heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72G: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185309"></a>
 
-#### 72H Duration of domestic violence leave
+#### 72H Duration of family violence leave
 
 An employee—
 
-- (a) may take up to 10 days' domestic violence leave in each of the 12-month periods specified in [section 72D(2)](#LMS185305); and
-- (b) cannot carry forward any domestic violence leave not taken in any of those 12-month periods.
+- (a) may take up to 10 days' family violence leave in each of the 12-month periods specified in [section 72D(2)](#LMS185305); and
+- (b) cannot carry forward any family violence leave not taken in any of those 12-month periods.
 
 <details><summary>Amendment history</summary>
 
 - Section 72H: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72H heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72H(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72H(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
-### Payment for domestic violence leave
+### Payment for family violence leave
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185311"></a>
 
-#### 72I Payment for domestic violence leave
+#### 72I Payment for family violence leave
 
-(1) An employer must pay an employee an amount that is equivalent to the employee’s relevant daily pay or average daily pay for each day of domestic violence leave taken by the employee that would otherwise be a working day for the employee.
+(1) An employer must pay an employee an amount that is equivalent to the employee’s relevant daily pay or average daily pay for each day of family violence leave taken by the employee that would otherwise be a working day for the employee.
 
 (2) Despite subsection (1), an employer is not required to pay an employee for any time for which the employee is paid weekly compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or former Act.
 
-(3) An employer must not require an employee to take as domestic violence leave any time for which the employee is being paid—
+(3) An employer must not require an employee to take as family violence leave any time for which the employee is being paid—
 
 - (a) first week compensation by the employer under [section 97](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101448) of the Accident Compensation Act 2001 or former Act; or
 - (b) weekly compensation for a work-related injury within the meaning of that Act or former Act.
 
-(4) However, if an employer pays the difference between the employee’s first week compensation or weekly compensation and ordinary weekly pay, the employer may agree with the employee that the employer may deduct from the employee’s domestic violence leave entitlement 1 day for every 5 whole days that the employer makes that payment.
+(4) However, if an employer pays the difference between the employee’s first week compensation or weekly compensation and ordinary weekly pay, the employer may agree with the employee that the employer may deduct from the employee’s family violence leave entitlement 1 day for every 5 whole days that the employer makes that payment.
 
 <details><summary>Amendment history</summary>
 
 - Section 72I: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72I heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72I(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72I(3): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72I(4): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185312"></a>
 
-#### 72J When payment for domestic violence leave must be made
+#### 72J When payment for family violence leave must be made
 
-(1) An employer must pay an employee for domestic violence leave in the pay that relates to the pay period in which the leave is taken.
+(1) An employer must pay an employee for family violence leave in the pay that relates to the pay period in which the leave is taken.
 
-(2) However, if an employee is required to provide proof under [section 72G](#LMS185308) and fails, without reasonable excuse, to do so, the employer is not required to pay the employee for any domestic violence leave in respect of which the proof is required until the employee complies with that requirement.
+(2) However, if an employee is required to provide proof under [section 72G](#LMS185308) and fails, without reasonable excuse, to do so, the employer is not required to pay the employee for any family violence leave in respect of which the proof is required until the employee complies with that requirement.
 
 <details><summary>Amendment history</summary>
 
 - Section 72J: inserted, on 1 April 2019, by [section 31](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054366) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 72J heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72J(1): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 72J(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -2034,10 +2095,11 @@ An employee—
 - (d) an employer:
 - (e) a Labour Inspector.
 
-(2) An employee’s entitlement to annual holidays, public holidays, sick leave, bereavement leave, or domestic violence leave that are in addition to entitlements under this Act may be enforced only by the persons listed in subsection (1)(a) to (c).
+(2) An employee’s entitlement to annual holidays, public holidays, sick leave, bereavement leave, or family violence leave that are in addition to entitlements under this Act may be enforced only by the persons listed in subsection (1)(a) to (c).
 
 <details><summary>Amendment history</summary>
 
+- Section 74(2): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 74(2): amended, on 1 April 2019, by [section 32](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50992) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -2058,7 +2120,7 @@ An employee—
 - (ba) [sections 28A](#DLM3635923) and [28B](#DLM3635924) (which relate to a request by an employee for a portion of his or her annual holidays to be paid out and payment for that portion):
 - (c) [section 46](#DLM237123), [sections 49 to 56](#DLM237127), [section 60](#DLM237148), and [section 61(3)](#DLM237149) (which relate to an employee’s entitlement to, and payment for, public holidays and alternative holidays):
 - (d) [section 63](#DLM237158), [section 65](#DLM237161), and [sections 69 to 72](#DLM237171) (which relate to an employee’s entitlement to, and payment for, sick leave and bereavement leave):
-- (da) [sections 72C](#LMS185304) and [72H to 72J](#LMS185309) (which relate to an employee’s entitlement to, and payment for, domestic violence leave):
+- (da) [sections 72C](#LMS185304) and [72H to 72J](#LMS185309) (which relate to an employee’s entitlement to, and payment for, family violence leave):
 - (e) [section 81](#DLM237190) (which relates to an employer’s obligation to keep a holiday and leave record):
 - (f) [section 82](#DLM237191) (which relates to requests for access to a holiday and leave record).
 
@@ -2073,6 +2135,7 @@ An employee—
 - Section 75(1)(b): amended, on 1 April 2011, by [section 15(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 75(2)(ba): inserted, on 1 April 2011, by [section 15(3)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 75(2)(da): inserted, on 1 April 2019, by [section 33](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50993) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 75(2)(da): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 75(2)(e): replaced, on 1 April 2016, by [section 5(2)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
 - Section 75(2)(f): inserted, on 1 April 2016, by [section 5(2)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
 - Section 75(3): inserted, on 1 April 2016, by [section 5(3)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
@@ -2220,8 +2283,8 @@ Before making a determination under this Act, a Labour Inspector must—
 - (d) the employee’s current entitlement to annual holidays:
 - (e) the date on which the employee last became entitled to annual holidays:
 - (f) the employee’s current entitlement to sick leave:
-- (g) the dates on which any annual holiday, sick leave, bereavement leave, or domestic violence leave has been taken:
-- (h) the amount of payment for any annual holiday, sick leave, bereavement leave, or domestic violence leave that has been taken:
+- (g) the dates on which any annual holiday, sick leave, bereavement leave, or family violence leave has been taken:
+- (h) the amount of payment for any annual holiday, sick leave, bereavement leave, or family violence leave that has been taken:
 - (ha) the portion of any annual holidays that have been paid out in each entitlement year (if applicable):
 - (hb) the date and amount of payment, in each entitlement year, for any annual holidays paid out under [section 28B](#DLM3635924) (if applicable):
 - (i) the dates of, and payments for, any public holiday on which the employee worked:
@@ -2261,7 +2324,9 @@ Before making a determination under this Act, a Labour Inspector must—
 - Section 81(1): repealed, on 1 April 2016, by [section 9(1)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
 - Section 81(2): amended, on 1 April 2016, by [section 9(2)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
 - Section 81(2)(c): replaced, on 1 April 2016, by [section 9(3)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 81(2)(g): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 81(2)(g): amended, on 1 April 2019, by [section 34](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50994) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Section 81(2)(h): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 81(2)(h): amended, on 1 April 2019, by [section 34](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50994) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 81(2)(ha): inserted, on 1 April 2011, by [section 16(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 81(2)(hb): inserted, on 1 April 2011, by [section 16(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
@@ -2295,7 +2360,7 @@ Before making a determination under this Act, a Labour Inspector must—
 (1) Evidence that an employer has failed to comply with [section 81](#DLM237190) or [section 82](#DLM237191) may be given in an action before the Authority—
 
 - (a) to recover holiday pay or leave pay from an employer; or
-- (b) to enforce an entitlement to annual holidays, public holidays, sick leave, bereavement leave, or domestic violence leave against an employer.
+- (b) to enforce an entitlement to annual holidays, public holidays, sick leave, bereavement leave, or family violence leave against an employer.
 
 (2) To avoid doubt, for the purposes of subsection (1), an action before the Authority includes the determination of an objection to—
 
@@ -2307,12 +2372,14 @@ Before making a determination under this Act, a Labour Inspector must—
 (4) If a finding under subsection (3) is made, then the Authority may accept as proved, in the absence of evidence to the contrary, statements made by the employee about—
 
 - (a) holiday pay or leave pay actually paid to the employee:
-- (b) annual holidays, public holidays, sick leave, bereavement leave, or domestic violence leave actually taken by the employee.
+- (b) annual holidays, public holidays, sick leave, bereavement leave, or family violence leave actually taken by the employee.
 
 <details><summary>Amendment history</summary>
 
+- Section 83(1)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 83(1)(b): amended, on 1 April 2019, by [section 35](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50995) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Section 83(2): substituted, on 1 April 2011, by [section 40](../2010/125-employment-relations-amendment-act-2010.md#DLM3172577) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 83(4)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 83(4)(b): amended, on 1 April 2019, by [section 35](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50995) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
@@ -2481,23 +2548,26 @@ In this Part, **2018 Part** means [Part 2](../2018/21-domestic-violencevictims-p
 
 </details>
 
-### Provisions relating to domestic violence leave
+### Provisions relating to family violence leave
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA heading: inserted, on 1 April 2019, by [section 36(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50997) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
 <a id="LMS185320"></a>
 
-#### 4 Application to pre-commencement domestic violence
+#### 4 Application to pre-commencement family violence
 
-[Subpart 5](#LMS185313) of Part 2 applies even if all or any of the domestic violence occurred before the commencement of the 2018 Part.
+[Subpart 5](#LMS185313) of Part 2 applies even if all or any of the family violence occurred before the commencement of the 2018 Part.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 4: inserted, on 1 April 2019, by [section 36(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS50997) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA clause 4 heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Schedule 1AA clause 4: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -2744,6 +2814,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Domestic Violence—Victims' Protection Act 2018 (2018 No 21): [Part 2](../2018/21-domestic-violencevictims-protection-act-2018.md#DLM7054364)
 
