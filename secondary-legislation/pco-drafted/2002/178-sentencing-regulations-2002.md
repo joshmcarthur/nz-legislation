@@ -10,9 +10,9 @@ gazetted: "2002-06-20"
 
 # Sentencing Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/178/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 1 July 2019
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice and the Department of Corrections.
 
-Pursuant to [section 147](../../../act/public/2002/9-sentencing-act-2002.md#DLM136895) of the Sentencing Act 2002, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 147](../../../act/public/2002/9-sentencing-act-2002.md#DLM136895) of the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -106,12 +106,13 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 (2) As soon as possible after complying with [section 123F(1)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051176) of the Act, the court must send to the Registrar of the Family Court,—
 
 - (a) if the offender has been served with a copy of the order, proof of service; and
-- (b) if the court has directed the offender to attend a specified programme, a copy of that direction; and
+- (b) if the court has made a direction under [section 188](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) of the Family Violence Act 2018, a copy of that direction; and
 - (c) if requested by the Registrar of the Family Court, copies of any other specified information relating to the making of the protection order.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4B: inserted, on 1 July 2010, by [regulation 5](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997625) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
+- Regulation 4B(2)(b): replaced, on 1 July 2019, by [regulation 4](../2019/98-sentencing-family-violence-amendment-regulations-2019.md#LMS195312) of the Sentencing (Family Violence) Amendment Regulations 2019 (LI 2019/98).
 
 </details>
 
@@ -343,7 +344,7 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 - in accordance with [section 58(1) and (2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136048) of the Sentencing Act 2002,—
   - if your sentence requires you to perform community work of 100 hours or less, that sentence must be served within 6 months of the date that it commences:
   - if your sentence requires you to perform community work of more than 100 hours you must serve at least 100 hours in every 6-month period until the number of hours imposed under the sentence has been served:
-- in accordance with section 59A of the Sentencing Act 2002, you are required to allow the collection of biometric information if so directed by a probation officer:
+- in accordance with [section 59A](../../../act/public/2002/9-sentencing-act-2002.md#DLM7423817) of the Sentencing Act 2002, you are required to allow the collection of biometric information if so directed by a probation officer:
 - in accordance with [section 60](../../../act/public/2002/9-sentencing-act-2002.md#DLM136050) of the Sentencing Act 2002, if you move to a new residential address, you must, within 72 hours, notify a probation officer of your new residential address:
 - in accordance with [section 64(3)](../../../act/public/2002/9-sentencing-act-2002.md#DLM136054) of the Sentencing Act 2002, you are not required to work for more than 10 hours in succession, nor more than 40 hours in a week:
 - in accordance with [section 66A](../../../act/public/2002/9-sentencing-act-2002.md#DLM136057) of the Sentencing Act 2002, a probation officer may direct that up to 20% of your community work hours be converted to basic work and living skills training. If you fail, without reasonable excuse, to complete the number of hours training in basic work and living skills directed, no hours spent in training are to be treated as hours of community work, and you will have to complete all of the hours of community work ordered:
@@ -856,224 +857,166 @@ Dated at the \[*specify*\] Court at \[*place*\] on \[*date*\].
 
 \*In the High Court of New Zealand, \[*name of registry*\] Registry
 
-\*In the District Court at \[*place*\]
+\*In the District Court, \[*name of registry*\] Registry
 
 |  |
 | --- |
 | \*Select one. |
 
-No: \[*numbers of proceeding*\]
+No: \[*number(s) of proceeding*\]
 
 **To** \[*full name, address, occupation*\], the offender
 
 The court on \[*date*\] makes a protection order against you under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
 
-###### Person(s) protected by the order
+###### Person(s) protected by order
 
-This order protects the following person(s):
+This order protects the following person(s) (the **protected person(s)**):
 
-\[*Full name of person against whom the offence was committed by the offender*\]
+\[*full name of person against whom the offence was committed by the offender*\]
 
-\*\[*Full name of each child who ordinarily or periodically resides with the person against whom the offence was committed by the offender*\].
+\*\[*full name of each child who ordinarily or periodically resides with the person against whom the offence was committed by the offender*\], and any other child who ordinarily or periodically resides with the person against whom the offence was committed by the offender.
 
 |  |
 | --- |
 | \*Omit if it does not apply. |
 
-###### Conditions of order
+###### 1 Conditions of order
 
-###### 1 Standard conditions prohibiting domestic violence and contact
+###### A Standard conditions: no family violence, no contact, no having others breach order
 
-- It is a condition of this order that—
-  - (a) the offender must not—
-    - (i) physically or sexually abuse any protected person; or
-    - (ii) threaten to physically or sexually abuse any protected person; or
-    - (iii) damage, or threaten to damage, property of any protected person; or
-    - (iv) engage, or threaten to engage, in other behaviour, including intimidation or harassment, that amounts to psychological abuse of any protected person; or
-    - (v) encourage any person to engage in behaviour against any protected person if that behaviour, if engaged in by the offender, would be prohibited by the order; and
-  - (b) unless the protected person and the offender are living in the same dwellinghouse with the express consent (footnote: The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf.) of the protected person (which may be withdrawn at any time), the offender must not—
-    - (i) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
-    - (ii) follow any protected person about, or stop or accost any protected person in any place; or
-    - (iii) without the protected person's express consent<sup>1</sup>, enter or remain on any land or building occupied by any protected person; or
-    - (iv) if any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
-    - (v) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except contact—
-      - (A) that is reasonably necessary in any emergency; or
-      - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
-      - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
+- The offender must not—
+  - (a) engage in behaviour that amounts to any form of family violence against the protected person (whether physical abuse, sexual abuse, or psychological abuse); or
+  - (b) make any unauthorised contact with the protected person; or
+  - (c) encourage a person to engage in behaviour against, or to make contact with, a protected person if the behaviour or contact, if engaged in or made by the offender, would be prohibited by this protection order.
 
-###### Omit this paragraph if it does not apply.
+###### B Exceptions to standard no-contact condition, with consent
 
-- (2) **Standard conditions relating to weapons**
-- It is also a condition of this order that the offender—
-  - (a) must not possess, or have under his or her control, any weapon; and
+- The protected person can suspend or reinstate the no-contact condition by giving or cancelling consent to contact.
+- The protected person’s consent is valid only if given in writing or in a digital communication, but the protected person may withdraw consent at any time and in any way.
+- The protected person cannot consent to any contact inconsistent with—
+  - (a) any order for supervised contact in relation to a child; or
+  - (b) no-contact conditions imposed by a direction under [section 168A](../../../act/public/2011/81-criminal-procedure-act-2011.md#LMS219219) of the Criminal Procedure Act 2011.
+
+###### C Other exceptions to standard no-contact condition
+
+- Contact by the offender with the protected person is authorised, and not in breach of the no-contact condition, if the contact is—
+  - (a) reasonably necessary in any emergency; or
+  - (b) permitted under any order or written agreement relating to the role of providing day-to-day care for, or contact with, or custody of—
+    - (i) any child (within the meaning of [section 8](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004); or
+    - (ii) any child or young person (within the meaning of [section 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
+  - (c) permitted under any special condition of this protection order; or
+  - (d) necessary for the purposes of attending a family group conference (within the meaning of [section 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
+  - (e) necessary to attend any proceeding (of any kind) in or before any court or person acting judicially, or to attend any other matter that is associated with such a proceeding and that is a matter that the parties to the proceeding jointly attend (for example, a restorative justice conference, or a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004).
+
+###### D Standard conditions about weapons
+
+- The offender—
+  - (a) must not possess or have under their control, any weapon; and
   - (b) must not hold a firearms licence; and
-  - (c) must,—
-    - (i) as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after that service; and
-    - (ii) on demand made, at any time, by any constable,—
+  - (c) must, as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and on demand made, at any time, by any constable, surrender to a constable—
+    - (i) any weapon in their possession or under their control, whether or not any such weapon is lawfully in their possession or under their control; and
+    - (ii) any firearms licence held by them.
+- On the making of this protection order, any firearms licence held by the offender is deemed to be revoked.
+- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+- \[*Note: If the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order (whether absolutely or only to the extent that the order relates to the respondent), set out the terms of the court’s decision.*\]
 
-    surrender to a member of the Police—
+###### E Special conditions
 
-    - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
-    - (iv) any firearms licence held by him or her.
-- **Notes**
-  - The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a **weapon** as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
-  - If the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order, set out the terms of the court's decision.
+- The court also imposes the following special conditions on the offender \[*set out any special conditions imposed*\]:
 
-###### Omit this paragraph if it does not apply.
+  \*Special conditions to protect the protected person from further violence by the offender:
 
-- (3) **Special conditions**
-- The court also imposes the following special conditions: \[*specify*\].
-- Unless otherwise stated, these conditions last for the duration of this order.
+  \*Special conditions to address the inflicting of family violence against protected people who are particularly vulnerable (for example, due to age, disability, or health condition):
 
-###### Omit this paragraph if it does not apply.
+  \*Person who may consent to contact on behalf of the protected person and to withdraw such consent \[*name of person who may consent*\]:
 
-- (4) **Attendance at programme**
-- The court directs (*or* has directed) \[*full name of offender*\] to attend the following programme: \[*name of programme and programme provider*\].
-- The offender must attend the programme—
-  - (\*(a) for \[*number*\] sessions per month.
-  - (\*(b) for 1 session per month and for any other session or sessions per month that the programme provider from time to time specifies.
-  - (\*(c) for the number of sessions per month that the programme provider from time to time specifies.
-- The offender must attend the programme for the first time—
-  - (\*(a) on \[*date, time*\] at \[*place*\].
-  - (\*(b) on a date and at a time and place to be advised by the programme provider as soon as practicable.
+  \*Other \[*insert any other special condition*\]:
 
-|  |
-| --- |
-| \*Select one. |
+  Unless otherwise stated, these conditions last for the duration of this order.
+
+  |  |
+  | --- |
+  | \*Omit if it does not apply. |
+
+###### 2 Assessment for, and attendance at, non-violence programme/Assessment for prescribed services and engagement with prescribed standard service\*
+
+- The court directs \[*full name of offender*\] to undertake an assessment for a non-violence programme, and attend a non-violence programme, provided by a service provider, that an assessor determines is an appropriate non-violence programme for the offender to attend.\*
+- The court directs \[*full name of offender*\] to undertake an assessment for prescribed services, and engage with any prescribed standard service, provided by a service provider, that an assessor determines may be appropriate for and may benefit the offender.\*
+- The Registrar of the court will arrange for the offender to be referred to an assessor, and the offender must meet with the assessor so that the assessor may—
+  - (a) undertake an assessment of the offender; and
+  - (b) determine, if the direction in the notification is that the offender undertake an assessment for a non-violence programme, whether there is an appropriate non-violence programme, provided by a service provider, for the offender to attend; and
+  - (c) determine, if the direction in the notification is that the offender undertake an assessment for prescribed services, whether (and, if so, which of) the types of services specified in regulations made under [section 249(a)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113382) of the Family Violence Act 2018 (if any), provided by a service provider, may be appropriate for and may benefit the offender.
+- If there is an appropriate non-violence programme for the offender to attend, the service provider of that programme will settle in writing with the offender the terms of attendance, which must include—
+  - (a) the number of programme sessions that the offender must attend; and
+  - (b) details and arrangements about the programme venue, sessions, and times.
+- Before providing a prescribed standard service to an offender directed to engage with the service, the service provider must settle in writing with the offender the terms of the offender’s engagement with the service.\*
+
+  |  |
+  | --- |
+  | \*Omit if it does not apply. |
 
 Date:
 
 Registrar:
 
-###### Important information for offender
-
 **Effect of protection order**
 
 This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
 
-###### Omit this paragraph if it does not apply.
+###### Modification or discharge of order
 
-**Effect of standard condition relating to weapons**
+You or the protected person may apply to the Family Court at any time—
 
-The effect of this condition is that any firearms licence held by you is automatically revoked.
-
-If you have not already done so, you must surrender to a member of the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order or on demand made by a constable. If you do not, the Police may use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
-
-This order may permit you to have in your possession, or under your control, a specified weapon, or weapons of a specified class, either unconditionally or subject to certain conditions. You may also be permitted to hold a firearms licence. You are in breach of this order if you possess weapons, or have weapons under your control, other than as permitted by this order.
-
-###### Omit this paragraph if it does not apply.
-
-**Direction to attend programme**
-
-The court has directed you to attend a programme. If you fail to attend programme sessions, you may be prosecuted for failing to comply with this order (*see* below).
-
-###### Prohibition on contact with protected person
-
-The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You should read the terms of the order very carefully to find out what contact you may or may not have with any protected person. If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
-
-The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-###### Modification or discharge of this order
-
-You or a protected person may apply to a Family Court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (a) for the modification or discharge of the standard condition about weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further family violence):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction to attend a programme, or for that direction to be made:
-- (d) for this order to be discharged.
+- (c) for this order to be discharged.
 
-###### Consequences of breach of this order
+You or the protected person may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme or engage with a prescribed standard service, or for such a direction to be made.
 
-You commit an offence if you breach the order by—
+###### Consequences of breach of order
+
+You commit an offence if you breach this order by—
 
 - (a) doing an act in contravention of this order; or
-- (b) failing to comply with any condition in this order.
+- (b) failing to comply with any condition of this order; or
+- (c) contravening, or failing to comply with any term and condition of, a related occupation order (for example, by failing to leave the dwellinghouse to which the order relates); or
+- (d) contravening a related tenancy order (for example, by failing to leave the dwellinghouse to which the order relates); or
+- (e) contravening, or failing to comply with any term and condition of, a related ancillary furniture order (for example, by preventing possession and use of all or any items to which the order relates); or
+- (f) contravening, or failing to comply with any term and condition of, a related furniture order (for example, by preventing possession and use of all or any items to which the order relates).
 
 You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
 
-The maximum penalty for this offence is 2 years' imprisonment.
+The maximum penalty for this offence is 3 years’ imprisonment.
 
 If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
-###### Consequences of failing to comply with direction
+###### \*Consequences of failing to comply with direction
 
-You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to attend a programme.
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction made under [section 188](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) or [198](../../../act/public/2018/46-family-violence-act-2018.md#LMS113304) of the Family Violence Act 2018—
 
-The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of a Family Court is open from 9 am to 5 pm on Mondays to Fridays inclusive.
-
-###### Important information for protected persons
-
-**Effect of protection order**
-
-This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
-
-###### Offender prohibited from contact with you
-
-The effect of this order is to prohibit the offender from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the offender.
-
-If you expressly consent to living in the same dwellinghouse with the offender, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
-
-You may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), the offender must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-###### Attendance at programme
-
-You may request to attend a programme, or that any child protected by the order attend a programme, or that both yourself and a child protected by the order attend a programme. If you wish to make such a request, you may do so by contacting the Registrar of a Family Court.
-
-###### Modification or discharge of this order
-
-You (or the offender) may apply to a Family Court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
-- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) for the variation or discharge of a direction that the offender attend a programme, or for that direction to be made:
-- (d) for this order to be discharged.
-
-If the offender makes any of these applications, you will be notified and have an opportunity to dispute the application.
-
-###### Consequences of breach of this order
-
-The offender commits an offence if he or she—
-
-- (a) does any act in contravention of this order; or
-- (b) fails to comply with any condition in this order.
-
-The offender will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
-
-The maximum penalty for this offence is 2 years' imprisonment.
-
-If a constable has good cause to suspect that the offender has breached the order, the offender may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, the offender may apply to a Judge for bail.
-
-###### Consequences of failing to comply with direction
-
-The offender commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to attend a programme.
+- (a) to undertake an assessment for, and attend, a programme; or
+- (b) to undertake an assessment for, or engage with, a prescribed service.
 
 The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
 
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of a Family Court is open from 9 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
+
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 11AA: inserted, on 1 July 2010, by [regulation 6(1)](../2010/123-sentencing-amendment-regulations-2010.md#DLM2997612) of the Sentencing Amendment Regulations 2010 (SR 2010/123).
-- Schedule form 11AA: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule form 11AA: replaced, on 1 July 2019 (immediately after being amended by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46)), by [regulation 5](../2019/98-sentencing-family-violence-amendment-regulations-2019.md#LMS195313) of the Sentencing (Family Violence) Amendment Regulations 2019 (LI 2019/98).
 
 </details>
 
@@ -2377,9 +2320,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987)
+[Sentencing (Family Violence) Amendment Regulations 2019](../2019/98-sentencing-family-violence-amendment-regulations-2019.md#LMS195305) (LI 2019/98)
 
-Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [section 66](../../../act/public/2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887987)
 
 [Sentencing Amendment Regulations 2013](../2013/491-sentencing-amendment-regulations-2013.md#DLM5776126) (SR 2013/491)
 
