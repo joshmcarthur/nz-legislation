@@ -10,11 +10,21 @@ gazetted: "2002-06-20"
 
 # Domestic Violence Amendment Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/185/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/185/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 These rules are administered in the Ministry of Justice.
 
-Pursuant to section [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+<details><summary>Amendment history</summary>
+
+- Domestic Violence Amendment Rules 2002: revoked, on 1 July 2019, pursuant to [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
+
+Pursuant to [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 <a id="DLM134036"></a>
 
@@ -34,7 +44,7 @@ These rules come into force on 30 June 2002.
 
 #### 3 Transfer of information to criminal court
 
-Rule [96(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) of the principal rules is amended by omitting the words “section 15 of the Criminal Justice Act 1985”, and substituting the words “section 26 of the Sentencing Act 2002”.
+[Rule 96(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) of the principal rules is amended by omitting the words “section 15 of the Criminal Justice Act 1985”, and substituting the words “section 26 of the Sentencing Act 2002”.
 
 Marie Shroff,
 
@@ -48,6 +58,20 @@ Clerk of the Executive Council.
 
 These rules, which come into force on 30 June 2002, amend the [Domestic Violence Rules 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md). Rule [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), which relates to transfer of information to a criminal court, is amended. The amendment substitutes a reference to the provision in the [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md#DLM135341) dealing with pre-sentence reports for the equivalent (now repealed) section of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 June 2002.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Domestic Violence Amendment Rules 2002 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
