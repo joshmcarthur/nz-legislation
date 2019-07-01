@@ -9,11 +9,19 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2018-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2019
 
 **Assent:** 28 September 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -912,7 +920,7 @@ A funder’s liability for the cost of the LTR contracted care of a 50+ single p
 
 **health practitioner**—
 
-- (a) has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003; and
+- (a) has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003; and
 - (b) includes a person who is receiving training or gaining experience under the supervision of a health practitioner
 
 **medical services** means services supplied to a person by a health practitioner relating to the treatment or relief of the person’s disability condition or the rehabilitation of the person from that condition.
@@ -1339,16 +1347,23 @@ Regulations made under [section 132D](https://github.com/joshmcarthur/nz-legisla
 - (a) the year 1 July 2018 to 30 June 2019; and
 - (b) all later years beginning on 1 July.
 
-(2) Threshold A is $227,125 and applies to every qualifying person or special case person (**P**)—
+(2) Threshold A is $230,495 and applies to every qualifying person or special case person (**P**)—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a qualifying person or special case person; or
 - (c) whose spouse or partner is not a qualifying person or special case person but who has elected, under [clause 2](#LMS41704), to have Threshold A apply to P rather than Threshold B.
 
-(3) Threshold B is $124,379 and applies to every qualifying person or special case person (**P**)—
+(3) Threshold B is $126,224 and applies to every qualifying person or special case person (**P**)—
 
 - (a) whose spouse or partner is not a qualifying person or special case person; and
 - (b) who has not elected, under [clause 2](#LMS41704), to have Threshold A apply to R.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(2): amended, on 1 July 2019, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200790) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+- Schedule 2 clause 1(3): amended, on 1 July 2019, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200790) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+
+</details>
 
 <a id="LMS41704"></a>
 
@@ -1420,9 +1435,17 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or any other amount or amounts as may be prescribed by regulations made under [section 74](#LMS41682)):
 
-- (a) $992, if the person is single; or
-- (b) $1,983, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,975 if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $1,005, if the person is single; or
+- (b) $2,009, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $3,013 if the person's spouse or partner is not a resident assessed as requiring care.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2019, by [regulation 5(2)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200793) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2019, by [regulation 5(3)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200793) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+- Schedule 2 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2019, by [regulation 5(4)](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200793) of the Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019 (LI 2019/116).
+
+</details>
 
 <a id="LMS41718"></a>
 
@@ -1496,12 +1519,20 @@ If the result of the calculation specified in [clause 2](#LMS41725) is equal to 
 
 MSD must convert an assessment made under [clauses 3 to 5](#LMS41726) to a weekly amount.
 
-**Legislative history**
+**Reprints notes**
 
-2018-07-24 Divided from Social Security Legislation Rewrite Bill (Bill 122–2) as Bill 122–3B
+### 1 General
 
-2018-09-18 Third reading
+This is a reprint of the Residential Care and Disability Support Services Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-09-28 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Social Development.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/116-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS200783) (LI 2019/116)
