@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 28 September 2018
 
@@ -3372,9 +3372,15 @@ MSD may, in accordance with regulations made under [section 434](#DLM6784005), e
 - (d) the child was conceived as a result of incest or sexual violation; or
 - (e) there is some other compelling circumstance for the beneficiary’s failure or refusal to do any of the things referred to in [section 192(2)](#DLM6783508) and in any event there is no real likelihood of child support being collected in the foreseeable future from the other parent or the other parent’s estate.
 
-(2) In subsection (1)(c), **violence** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+(2) In subsection (1)(c), **violence** has the same meaning as in [sections 9(2)](46-family-violence-act-2018.md#LMS112966), [10](46-family-violence-act-2018.md#LMS112967), and [11](46-family-violence-act-2018.md#LMS112968) of the Family Violence Act 2018.
 
 1964 No 136 [s 70A(3), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 193(2): replaced, on 1 July 2019, by [section 259(1)](46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM6783512"></a>
 
@@ -6586,7 +6592,7 @@ Reciprocity agreements with other countries may contain and include mutual assis
 - (a) making an assessment of the tax due by any person under the taxation laws of the requesting party (which, in this subsection, means the party to whom information is supplied by the requested institution of the other party):
 - (b) detecting tax fraud or tax evasion under the laws of the requesting party:
 
-(4) [Sections 100 to 102](#DLM6783310) and [104 to 106](#DLM6783319) of the Privacy Act 1993 apply in respect of the provision as if the provision were an authorised information matching programme and MSD were the only specified agency involved in that programme.
+(4) [Sections 100 to 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [104 to 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 apply in respect of the provision as if the provision were an authorised information matching programme and MSD were the only specified agency involved in that programme.
 
 1990 No 26 [s 19D(3)(a), (b), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
@@ -14468,3 +14474,5 @@ Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (
 Social Security (Rates of Benefits and Allowances) Order 2019 (LI 2019/27): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md), [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/27-social-security-rates-of-benefits-and-allowances-order-2019.md)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 20](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104718)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](46-family-violence-act-2018.md#LMS113400)
