@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2019-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 17 October 2016
 
@@ -4154,12 +4154,18 @@ The transitional, savings, and related provisions set out in [Schedule 3](#DLM69
 | --- | --- | --- | --- | --- |
 |  | Permitted information | (1) | The permanent court record, as prescribed by [rule 7.2](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914785) of the Criminal Procedure Rules 2012 (as from time to time amended or replaced) |  |
 |  |  | (2) | Information that any of the following orders have been made in respect of a person: |  |
-|  |  |  | (a) | any protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341): |
+|  |  |  | (a) | any protection order under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) or [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341): |
 |  |  |  | (b) | any restraining order under the [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077): |
 |  |  |  | (c) | any extended supervision order under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631): |
 |  |  |  | (d) | any non-contact order under the [Victims’ Orders Against Violent Offenders Act 2014](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047): |
 |  |  |  | (e) | any public protection order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) |
 |  |  | (3) | Information that any probation report exists in respect of a person |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part B: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM6942690"></a>
 
@@ -9524,6 +9530,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [District Court (District Court Judges) Amendment Act 2019](../2019/26-district-court-district-court-judges-amendment-act-2019.md#LMS206219) (2019 No 26)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
