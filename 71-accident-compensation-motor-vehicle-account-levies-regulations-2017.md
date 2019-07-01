@@ -10,9 +10,9 @@ gazetted: "2017-04-20"
 
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 July 2019
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Accident Compensation (Motor Vehicle Account Levies) Regulations 2017: revoked, on 1 July 2019, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/85-accident-compensation-motor-vehicle-account-levies-regulations-2019.md) of the Accident Compensation (Motor Vehicle Account Levies) Regulations 2019 (LI 2019/85).
+
+</details>
 
 These regulations are made under [sections 213(7)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817), [216](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102824), and [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
 
@@ -2119,6 +2125,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Accident Compensation (Motor Vehicle Account Levies) Regulations 2019 (LI 2019/85): [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/85-accident-compensation-motor-vehicle-account-levies-regulations-2019.md)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
