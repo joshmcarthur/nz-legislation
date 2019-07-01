@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 1 July 2019
 
 Patsy Reddy, Governor-General
 
@@ -1876,7 +1876,7 @@ A person may apply to WorkSafe under this subpart to be authorised as a complian
 
 - (a) the applicant’s criminal history (if any) in New Zealand and elsewhere:
 - (b) any pending criminal proceedings against the applicant in New Zealand or elsewhere:
-- (c) any protection order made against the applicant under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+- (c) any protection order made against the applicant under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
 - (d) any other court order made against the applicant in New Zealand or elsewhere that is or may be relevant to the application:
 - (e) any matters disclosed to WorkSafe by the Police in relation to the application, including any objection to the grant of authorisation:
 - (f) any other relevant matters.
@@ -1891,6 +1891,12 @@ A person may apply to WorkSafe under this subpart to be authorised as a complian
 
 - (a) an Ombudsman under the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); or
 - (b) the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6.7(1)(c): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM7309796"></a>
 
@@ -2598,7 +2604,7 @@ SR 2001/122 [r 6A](../2001/122-hazardous-substances-and-new-organisms-personnel-
 
 - (a) the applicant's criminal history (if any) in New Zealand and elsewhere:
 - (b) any pending criminal proceedings against the applicant in New Zealand or elsewhere:
-- (c) any protection order made against the applicant under the Domestic Violence Act 1995:
+- (c) any protection order made against the applicant under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
 - (d) any other court order made against the applicant, in New Zealand or elsewhere, that is or may be relevant to the application:
 - (e) the applicant’s history of serious behavioural problems, including any history of violence, drug abuse, or alcohol abuse:
 - (f) any information collected in the course of a Police investigation that relates to the applicant's conduct:
@@ -2614,6 +2620,12 @@ SR 2001/122 [r 6A](../2001/122-hazardous-substances-and-new-organisms-personnel-
 (5) However, subclause (4) does not require WorkSafe to disclose any information that would be likely to endanger the safety of any person.
 
 SR 2001/122 [r 6B](../2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md#DLM43149)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7.2(1)(c): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM7309849"></a>
 
@@ -19096,5 +19108,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
 [Health and Safety at Work (Hazardous Substances) Amendment Regulations 2017](285-health-and-safety-at-work-hazardous-substances-amendment-regulations-2017.md#DLM7491997) (LI 2017/285)
