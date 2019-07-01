@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2018
+**Version as at:** 1 July 2019
 
 **Former title:** Family Courts Act 1980
 
@@ -474,7 +474,7 @@ For the purposes of [section 11B](#DLM2061203), **vulnerable person** means—
 - (e) a person who is a proposed patient, patient, or restricted patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
 - (f) a person who has applied to the Family Court for the issue of a declaration under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995:
 - (g) a person who is a proposed care recipient or care recipient within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
-- (h) a person who has applied for a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or in respect of whom a protection order has been made under that Act:
+- (h) a person who has applied for a protection order under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300), or in respect of whom a protection order has been made under that Act:
 - (i) a person whom the court considers likely for any other reason to be particularly susceptible to any adverse consequences associated with the publication of a report of the proceedings that contains identifying information.
 
 <details><summary>Amendment history</summary>
@@ -482,6 +482,7 @@ For the purposes of [section 11B](#DLM2061203), **vulnerable person** means—
 - Section 11D: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 11D(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11D(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11D(h): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -515,8 +516,9 @@ While any Family Court Rules are in force, all proceedings in the Family Court (
 - (b) [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
 - (c) [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
 - (d) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
-- (e) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+- (e) *\[Repealed\]*
 - (f) [Family Proceedings Act 1980](94-family-proceedings-act-1980.md#DLM39722):
+- (fa) [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300):
 - (g) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
 - (h) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (i) [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384):
@@ -528,6 +530,7 @@ While any Family Court Rules are in force, all proceedings in the Family Court (
 - (b) the District Court having concurrent jurisdiction with the Family Court:
 - (c) the District Court acting under [section 15](#DLM42292):
 - (d) the District Court hearing a proceeding under [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989:
+- (da) the District Court hearing a proceeding under [Part 3](../2018/46-family-violence-act-2018.md#LMS112847) (Police safety orders) of the Family Violence Act 2018:
 - (e) any other court hearing a proceeding that is—
   - (i) under an Act specified in subsection (2); and
   - (ii) not a criminal proceeding; and
@@ -539,10 +542,13 @@ While any Family Court Rules are in force, all proceedings in the Family Court (
 
 - Section 12A: inserted, on 31 March 2014, by [section 5](../2013/78-family-courts-amendment-act-2013.md#DLM5616612) of the Family Courts Amendment Act 2013 (2013 No 78).
 - Section 12A(2)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 12A(2)(e): repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 12A(2)(fa): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 12A(2)(i): inserted, on 14 August 2018, by [section 31](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25394) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 12A(2)(j): inserted, on 14 August 2018, by [section 31](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25394) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 12A(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12A(3)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 12A(3)(da): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -637,9 +643,10 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 - (d) the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (da) the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384):
 - (e) the [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467):
-- (f) the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+- (f) *\[Repealed\]*
 - (g) the [Family Proceedings Act 1980](94-family-proceedings-act-1980.md#DLM39722):
 - (h) the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745):
+- (ha) the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300):
 - (i) the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
 - (j) the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703):
 - (k) the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027):
@@ -658,6 +665,8 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 - Section 16A(4)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 16A(4)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 16A(4)(da): inserted, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 16A(4)(f): repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 16A(4)(ha): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 16A(4)(i): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 16A(4)(l): amended, on 13 September 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
@@ -738,8 +747,10 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
   - (i) [section 7](../2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004:
   - (ii) [section 226](../1991/142-child-support-act-1991.md#DLM257338) of the Child Support Act 1991:
   - (iii) [section 159](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Oranga Tamariki Act 1989:
-  - (iv) [section 81(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
+  - (iv) *\[Repealed\]*
   - (v) [section 162](94-family-proceedings-act-1980.md#DLM41840) of the Family Proceedings Act 1980:
+  - (va) [section 166(1)(b)](../2018/46-family-violence-act-2018.md#LMS113241) of the Family Violence Act 2018:
+  - (vb) [section 166(1)(c)](../2018/46-family-violence-act-2018.md#LMS113241) of the Family Violence Act 2018:
   - (vi) [section 37A](../1976/166-matrimonial-property-act-1976.md#DLM441685) of the Property (Relationships) Act 1976:
   - (vii) [section 20(1)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
   - (viii) [section 19(1)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955; or
@@ -747,8 +758,9 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
   - (i) [section 130](../2004/90-care-of-children-act-2004.md#DLM317960) of the Care of Children Act 2004:
   - (ii) [section 226A](../1991/142-child-support-act-1991.md#DLM6026506) of the Child Support Act 1991:
   - (iii) [section 160](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Oranga Tamariki Act 1989:
-  - (iv) [section 81(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
+  - (iv) *\[Repealed\]*
   - (v) [section 162A](94-family-proceedings-act-1980.md#DLM6029205) of the Family Proceedings Act 1980:
+  - (va) [section 166(1)(a)](../2018/46-family-violence-act-2018.md#LMS113241) of the Family Violence Act 2018:
   - (vi) [section 65A](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027518) of the Protection of Personal and Property Rights Act 1988:
   - (vii) [section 20(2)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
   - (viii) [section 19(2)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955.
@@ -821,10 +833,15 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 
 - Section 16D: inserted, on 31 March 2014, by [section 7](../2013/78-family-courts-amendment-act-2013.md#DLM5616615) of the Family Courts Amendment Act 2013 (2013 No 78).
 - Section 16D(1)(a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)(a)(iv): repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 16D(1)(a)(va): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 16D(1)(a)(vb): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 16D(1)(a)(vi): amended, on 14 August 2018, by [section 32(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)(a)(vii): inserted, on 14 August 2018, by [section 32(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)(a)(viii): inserted, on 14 August 2018, by [section 32(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)(b)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)(b)(iv): repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 16D(1)(b)(va): inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 16D(1)(b)(vii): inserted, on 14 August 2018, by [section 32(3)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)(b)(viii): inserted, on 14 August 2018, by [section 32(3)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(6) heading: replaced, on 14 August 2018, by [section 32(4)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
@@ -941,6 +958,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [sections 31](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25394), [32](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404)
 
