@@ -9,9 +9,9 @@ assent: "1997-12-01"
 
 # Harassment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 July 2019
 
 **Assent:** 1 December 1997
 
@@ -192,10 +192,16 @@ An act is **done to** a person (**person A**), for the purposes of this Act, if 
 (2) This Act aims to achieve its object by—
 
 - (a) making the most serious types of harassment criminal offences:
-- (b) empowering the court to make orders to protect victims of harassment who are not covered by domestic violence legislation:
+- (b) empowering the court to make orders to protect victims of harassment who are not covered by family violence legislation:
 - (c) providing effective sanctions for breaches of the criminal and civil law relating to harassment.
 
 (3) Any court which, or any person who, exercises any power conferred by or under this Act must be guided in the exercise of that power by the object specified in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(b): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 ### Crown bound
 
@@ -246,15 +252,17 @@ This Act binds the Crown.
 
 (3) If the person who is eligible to apply for a restraining order is unable or unwilling, in the circumstances specified in [section 13(1)(b)](#DLM417749), to make the application personally, a representative appointed in accordance with section 13 may make an application on that person's behalf.
 
-(4) A person who is or has been in a domestic relationship with another person may not apply under this Act for a restraining order in respect of that other person.
+(4) A person who is or has been in a family relationship with another person may not apply under this Act for a restraining order in respect of that other person.
 
-(5) For the purposes of subsection (4), **domestic relationship** has the same meaning as it has in the Domestic Violence Act 1995.
+(5) For the purposes of subsection (4), **family relationship** has the same meaning as it has in the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300).
 
 1995 No 86 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 9(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 9(4): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 9(5): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
 
@@ -957,6 +965,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 14](../2016/104-statutes-amendment-act-2016.md#DLM6623817)
 
