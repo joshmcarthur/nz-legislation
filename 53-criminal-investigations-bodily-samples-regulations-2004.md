@@ -10,9 +10,9 @@ gazetted: "2004-03-18"
 
 # Criminal Investigations (Bodily Samples) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 July 2019
 
 Silvia Cartwright, Governor-General
 
@@ -183,7 +183,7 @@ Despite [regulation 10](#DLM247966), the Criminal Investigations (Blood Samples)
 
 <a id="DLM247970"></a>
 
-### 1 Notice of request to suspect of or over the age of 17 years to give bodily sample
+### 1 Notice of request to suspect of or over the age of 18 years to give bodily sample
 
 [Section 7](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369045), Criminal Investigations (Bodily Samples) Act 1995
 
@@ -195,7 +195,7 @@ Despite [regulation 10](#DLM247966), the Criminal Investigations (Blood Samples)
 
 You are being asked to consent to the taking of a bodily sample because—
 
-- it is believed that you have or may have committed the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995; and
+- it is believed that you have or may have committed the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995; and
 - there are reasonable grounds to believe that analysis of a bodily sample would tend to confirm or disprove your involvement in the commission of that offence.
 
 ###### Can I seek legal advice about this request?
@@ -226,7 +226,7 @@ Yes, you may withdraw your consent at any time before the bodily sample is taken
 If you refuse to give consent to the taking of a bodily sample, the Police may apply to a District Court Judge for a suspect compulsion order that requires you to give a bodily sample, but only if—
 
 - there is good cause to suspect that you committed the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
-- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act.
+- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act.
 
 ###### How will the bodily sample be taken?
 
@@ -329,7 +329,7 @@ Your bodily sample, and any information that comes from an analysis of it, will 
 Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
 
 - you are convicted of the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
-- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act.
+- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act.
 
 ###### How long will the Police hold the bodily sample and the analysis of it?
 
@@ -337,8 +337,8 @@ Your bodily sample, every record of the analysis of the sample, all information 
 
 - if you are not charged with the offence referred to at the beginning of this notice or a related offence; or
 - if you are charged, but the charge is withdrawn or you are acquitted; or
-- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995; or
-- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
+- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995; or
+- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
 
 ###### Consent to taking of bodily sample
 
@@ -348,6 +348,8 @@ I consent to give a bodily sample (please write “yes” or “no”)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 1 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 1: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 1: amended, on 4 February 2016, by [regulation 4](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671007) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 1: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
 - Schedule form 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -357,7 +359,7 @@ I consent to give a bodily sample (please write “yes” or “no”)
 
 <a id="DLM247977"></a>
 
-### 2 Notice of request to suspect of or over the age of 14 years but under the age of 17 years to give bodily sample
+### 2 Notice of request to suspect of or over the age of 14 years but under the age of 18 years to give bodily sample
 
 [Section 8](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369050), Criminal Investigations (Bodily Samples) Act 1995
 
@@ -382,7 +384,7 @@ Yes, you or your parent may wish to consult a lawyer before deciding whether or 
 
 ###### Do both of us need to consent?
 
-Yes, as you are under the age of 17 years, a bodily sample may only be taken as a result of this request if both you and one of your parents consent to it being taken.
+Yes, as you are under the age of 18 years, a bodily sample may only be taken as a result of this request if both you and one of your parents consent to it being taken.
 
 ###### Do I have to give a bodily sample?
 
@@ -408,7 +410,7 @@ Yes, you or your parent may withdraw consent at any time before the bodily sampl
 If you or your parent refuse to give consent to the taking of a bodily sample, the Police may apply to a District Court Judge for a juvenile compulsion order that requires you to give a bodily sample, but only if—
 
 - there is good cause to suspect that you committed the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
-- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act.
+- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act.
 
 ###### How will the bodily sample be taken?
 
@@ -453,9 +455,9 @@ You may also have the bodily sample taken in the presence of one other person of
 
 If you choose to take a mouth swab yourself then there must be an independent adult present to hear you confirm that decision and also when you take the mouth swab.
 
-The independent adult may be a parent or the person who has the care of you, or the lawyer or other person either of you has chosen to be present. If none of those persons are present, the independent adult may be any person chosen by you who is of or over the age of 17 years and who is not a constable or a Police employee who is not a constable.
+The independent adult may be a parent or the person who has the care of you, or the lawyer or other person either of you has chosen to be present. If none of those persons are present, the independent adult may be any person chosen by you who is of or over the age of 18 years and who is not a constable or a Police employee who is not a constable.
 
-If you fail or refuse to choose an independent adult, a constable may choose any person who is of or over the age of 17 years and who is not a constable or a Police employee who is not a constable to be the independent adult.
+If you fail or refuse to choose an independent adult, a constable may choose any person who is of or over the age of 18 years and who is not a constable or a Police employee who is not a constable to be the independent adult.
 
 ###### Can I get my own analysis done?
 
@@ -524,7 +526,7 @@ Your bodily sample, and any information that comes from an analysis of it, will 
 Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
 
 - you are convicted of the offence referred to at the beginning of this notice or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
-- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act.
+- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act.
 
 ###### How long will the Police hold the bodily sample and the analysis of it?
 
@@ -532,8 +534,8 @@ Your bodily sample, every record of the analysis of the sample, all information 
 
 - if you are not charged with the offence referred to at the beginning of this notice or a related offence; or
 - if you are charged, but the charge is withdrawn or you are acquitted; or
-- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995; or
-- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
+- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995; or
+- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
 
 ###### Consent to taking of bodily sample
 
@@ -549,6 +551,9 @@ I consent to a bodily sample being taken from \[*specify name of suspect*\] (ple
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 2: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 2: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 2: amended, on 4 February 2016, by [regulation 5](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671008) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 2: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule form 2: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
@@ -561,7 +566,7 @@ I consent to a bodily sample being taken from \[*specify name of suspect*\] (ple
 
 <a id="DLM247985"></a>
 
-### 3 Suspect compulsion order (for suspect of or over the age of 17 years)
+### 3 Suspect compulsion order (for suspect of or over the age of 18 years)
 
 [Section 24](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369211), Criminal Investigations (Bodily Samples) Act 1995
 
@@ -769,16 +774,16 @@ Your bodily sample, and any information that comes from an analysis of it, will 
 Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
 
 - you are convicted of the offence to which this order relates or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
-- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act.
+- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act.
 
 ###### How long will the Police hold the bodily sample and the analysis of it?
 
 Your bodily sample, every record of the analysis of the sample, all information about the sample, and all information linking you with the sample, must be destroyed by the Police (within certain periods specified in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903)) in the following circumstances:
 
-- if you are not charged with the offence to which this order relates, or a related offence that is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995; or
+- if you are not charged with the offence to which this order relates, or a related offence that is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995; or
 - if you are charged, but the charge is withdrawn or you are acquitted; or
-- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act; or
-- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
+- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act; or
+- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
 
 ###### Can a court vary this order?
 
@@ -792,6 +797,8 @@ Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 3 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 3: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 3: amended, on 14 November 2018, by [section 119(2)](../../../act/public/2018/50-courts-matters-act-2018.md#LMS45966) of the Courts Matters Act 2018 (2018 No 50).
 - Schedule form 3: amended, on 14 November 2018, by [section 119(3)](../../../act/public/2018/50-courts-matters-act-2018.md#LMS45966) of the Courts Matters Act 2018 (2018 No 50).
 - Schedule form 3: amended, on 4 February 2016, by [regulation 6](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671009) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -805,7 +812,7 @@ Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 
 <a id="DLM247994"></a>
 
-### 4 Juvenile compulsion order (for suspect under the age of 17 years)
+### 4 Juvenile compulsion order (for suspect under the age of 18 years)
 
 [Section 24](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369211), Criminal Investigations (Bodily Samples) Act 1995
 
@@ -1020,16 +1027,16 @@ Your bodily sample, and any information that comes from an analysis of it, will 
 Information that comes from the analysis of your bodily sample may be stored on a DNA profile databank maintained by or on behalf of the Police if—
 
 - you are convicted of the offence to which this order relates or a related offence (as defined in [section 2(2)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) of the Criminal Investigations (Bodily Samples) Act 1995); and
-- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act.
+- it is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act.
 
 ###### How long will the Police hold the bodily sample and the analysis of it?
 
 Your bodily sample, every record of the analysis of the sample, all information about the sample, and all information linking you with the sample, must be destroyed by the Police (within certain specified periods in the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903)) in the following circumstances:
 
-- if you are not charged with the offence to which this order relates, or a related offence that is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995; or
+- if you are not charged with the offence to which this order relates, or a related offence that is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995; or
 - if you are charged, but the charge is withdrawn or you are acquitted; or
-- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act; or
-- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
+- if you are convicted, but the offence is not an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act; or
+- if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act. (However, in this situation information that comes from the analysis of the sample may be kept on a DNA profile databank.)
 
 ###### Can a court vary this order?
 
@@ -1043,6 +1050,8 @@ Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 4 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 4: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 4: amended, on 4 February 2016, by [regulation 7](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671010) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 4: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
 - Schedule form 4: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1083,7 +1092,7 @@ Yes, you or your parent may also wish to consult with any other person (who is n
 
 ###### Do both of us need to consent?
 
-Yes, as you are under the age of 17 years, a buccal sample (mouth swab) may only be taken as a result of this request if both you and one of your parents consent to it being taken.
+Yes, as you are under the age of 18 years, a buccal sample (mouth swab) may only be taken as a result of this request if both you and one of your parents consent to it being taken.
 
 ###### Do I have to give a buccal sample (mouth swab)?
 
@@ -1095,7 +1104,7 @@ No, you do not have to give a buccal sample\*. Your parent is under no obligatio
 
 ###### What will the buccal sample (mouth swab) be used for if we consent to it being taken?
 
-If you and your parent do decide that you will give a buccal sample by way of a mouth swab, it will be analysed on behalf of the Police. If the results of the analysis tend to confirm your involvement in the offence specified at the beginning of this notice the results may be used to make an application to the Family Court for a declaration that you are in need of care or protection on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989 (relating to the number, nature, or magnitude of your offending giving rise to serious concern for your well-being).
+If you and your parent do decide that you will give a buccal sample by way of a mouth swab, it will be analysed on behalf of the Police. If the results of the analysis tend to confirm your involvement in the offence specified at the beginning of this notice the results may be used to make an application to the Family Court for a care or protection order on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989 (relating to the number, nature, or magnitude of your offending giving rise to serious concern for your well-being).
 
 **Note**: Due to you being under the age of 14 years when the offence was committed you may not be prosecuted for the offence.
 
@@ -1125,9 +1134,9 @@ You may also have the mouth swab taken in the presence of one other person of yo
 
 If you choose to take a mouth swab yourself then there must be an independent adult present to hear you confirm that decision and also when you take the mouth swab.
 
-The independent adult may be a parent, or the person who has the care of you, or the lawyer or other person either of you has chosen to be present. If none of those persons are present, the independent adult may be any person chosen by you who is of or over the age of 17 years who is not a constable or a Police employee who is not a constable.
+The independent adult may be a parent, or the person who has the care of you, or the lawyer or other person either of you has chosen to be present. If none of those persons are present, the independent adult may be any person chosen by you who is of or over the age of 18 years who is not a constable or a Police employee who is not a constable.
 
-If you fail or refuse to choose an independent adult, a constable may choose any person who is of or over the age of 17 years and who is not a constable or a Police employee who is not a constable to be the independent adult.
+If you fail or refuse to choose an independent adult, a constable may choose any person who is of or over the age of 18 years and who is not a constable or a Police employee who is not a constable to be the independent adult.
 
 ###### Can I get my own analysis done?
 
@@ -1169,8 +1178,8 @@ The Police will also make available a copy of any record of any comparison made 
 Your buccal sample, every record of the analysis of the sample, all information about the sample, and all information linking you with the sample, must be destroyed by the Police,—
 
 - in a case where the results of the analysis of the buccal sample do not tend to confirm your involvement in the offence referred to at the beginning of this notice, as soon as practicable after the Police receive those results; or
-- in a case where the results of the analysis of the buccal sample tend to confirm your involvement in the offence referred to at the beginning of this notice, but an application has not been made for a declaration that you are in need of care or protection on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, not later than 60 days after the Police receive the results of the analysis of those results; or
-- in a case where the results of the analysis of the buccal sample tend to confirm your involvement in the offence referred to at the beginning of this notice and an application has been made for a declaration that you are in need of care or protection on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, as soon as practicable after a decision is made by the Family Court in relation to that application (whether or not a declaration is made).
+- in a case where the results of the analysis of the buccal sample tend to confirm your involvement in the offence referred to at the beginning of this notice, but an application has not been made for a care or protection order on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, not later than 60 days after the Police receive the results of the analysis of those results; or
+- in a case where the results of the analysis of the buccal sample tend to confirm your involvement in the offence referred to at the beginning of this notice and an application has been made for a care or protection order on the ground set out in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Oranga Tamariki Act 1989, as soon as practicable after a decision is made by the Family Court in relation to that application (whether or not an order is made).
 
 ###### Consent to taking of buccal sample
 
@@ -1186,6 +1195,8 @@ I consent to the taking of a buccal sample from \[*specify name of suspect*\] (p
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 5: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5: amended, on 1 July 2019, by [section 63](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168746) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule form 5: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule form 5: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1197,7 +1208,7 @@ I consent to the taking of a buccal sample from \[*specify name of suspect*\] (p
 
 <a id="DLM3217501"></a>
 
-### 5A Notice requiring person of or over 14 years but under 17 years to give bodily sample (on ground that he or she has been arrested for, or Police intend to charge him or her with, relevant offence)
+### 5A Notice requiring person of or over 14 years but under 18 years to give bodily sample (on ground that he or she has been arrested for, or Police intend to charge him or her with, relevant offence)
 
 [Sections 24M](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219804) and [24N](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219805), Criminal Investigations (Bodily Samples) Act 1995
 
@@ -1265,7 +1276,7 @@ Yes, if you refuse to give a bodily sample as required by this notice, a constab
 
 ###### Can I have someone with me when I give my sample?
 
-Yes, because you are under 17 years of age, you must have another person with you when the sample is taken. You may have the following people with you:
+Yes, because you are under 18 years of age, you must have another person with you when the sample is taken. You may have the following people with you:
 
 - a lawyer or another person of your choice; and
 - a parent or another person who is your caregiver.
@@ -1357,15 +1368,15 @@ If you are convicted of a relevant offence, your DNA profile will be kept on the
 | [Section 283(a) to (n)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) CYPA order made | 10 years; a subsequent [section 282](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) CYPA order carries a 4-year retention period that runs concurrently with the 10-year period |
 | [Section 283(o)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) CYPA order made | 10 years; a subsequent [section 282](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) CYPA order carries a 4-year retention period that runs concurrently with the 10-year period |
 | Convicted by District Court but not sentenced to imprisonment | 10 years; a subsequent [section 282](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) CYPA order carries a 4-year retention period that runs concurrently with the 10-year period |
-| Sentenced to imprisonment by a court | 10 years after the date on which the person ceases to be subject to a sentence of imprisonment in respect of the offence (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule of the Act since the date of conviction). |
-| Sentenced to community-based sentence | 10 years after the date of conviction (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule of the Act since the date of conviction) |
+| Sentenced to imprisonment by a court | 10 years after the date on which the person ceases to be subject to a sentence of imprisonment in respect of the offence (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1 of the Act since the date of conviction). |
+| Sentenced to community-based sentence | 10 years after the date of conviction (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1 of the Act since the date of conviction) |
 | Others (eg, a [section 283](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) CYPA order is made and during the 10-year retention period another section 283 CYPA order is made against you) | indefinite |
 
 \[[Sections 26A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219862) and [60A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3220357), Criminal Investigations (Bodily Samples) Act 1995.\]
 
 ###### Notification of right to have person present during taking of bodily sample
 
-Because you are under 17 years of age, you must have another person with you when the sample is taken. You can have the following people present:
+Because you are under 18 years of age, you must have another person with you when the sample is taken. You can have the following people present:
 
 - a lawyer or another person of your choice; and
 - a parent or another person who is your caregiver.
@@ -1403,6 +1414,9 @@ Upon signing, the original should be placed on the DNA file and copies given to 
 <details><summary>Amendment history</summary>
 
 - Schedule form 5A: inserted, on 6 September 2010, by [regulation 4(a)](../2010/221-criminal-investigations-bodily-samples-amendment-regulations-2010.md#DLM3126709) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2010 (SR 2010/221).
+- Schedule form 5A heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5A: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5A: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5A: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule form 5A: amended, on 4 February 2016, by [regulation 8](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671011) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 5A: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
@@ -1411,7 +1425,7 @@ Upon signing, the original should be placed on the DNA file and copies given to 
 
 <a id="DLM3217502"></a>
 
-### 5B Notice requiring person of or over 17 years to give bodily sample (on ground that he or she has been arrested for, or Police intend to charge him or her with, imprisonable offence or offence against provision listed in Part 3 of Schedule of Act)
+### 5B Notice requiring person of or over 18 years to give bodily sample (on ground that he or she has been arrested for, or Police intend to charge him or her with, imprisonable offence or offence against provision listed in Part 3 of Schedule 1 of Act)
 
 [Sections 24M](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219804) and [24N](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219805), Criminal Investigations (Bodily Samples) Act 1995
 
@@ -1425,8 +1439,8 @@ You are required to give a bodily sample under [section 24J](../../../act/public
 
 ###### Select whichever of the following grounds applies.
 
-- you have been detained for \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act.
-- the Police intend to charge you with the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act, and triggers the authority to take the bodily sample.
+- you have been detained for \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act.
+- the Police intend to charge you with the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act, and triggers the authority to take the bodily sample.
 
 This notice is issued by \[*officer requiring sample to be taken*\], who is stationed at \[*officer's station*\].
 
@@ -1518,7 +1532,7 @@ Yes, you may request a second sample but you need to make your own arrangements 
 
 Information will be held relating to the sample, the profile, and details identifying you as the donor.
 
-A DNA profile derived under [Part 2B](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219800) of the Criminal Investigations (Bodily Samples) Act 1995 may be stored on a DNA profile databank (kept under [section 25](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369245) of that Act) if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act (either the triggering offence or a related offence). If you were under the age of 17 years on the date of the offence, the profile cannot be stored there unless—
+A DNA profile derived under [Part 2B](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219800) of the Criminal Investigations (Bodily Samples) Act 1995 may be stored on a DNA profile databank (kept under [section 25](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369245) of that Act) if you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act (either the triggering offence or a related offence). If you were under the age of 18 years on the date of the offence, the profile cannot be stored there unless—
 
 - an order has been made under [section 282](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Oranga Tamariki Act 1989 discharging the charge relating to the offence (if it is a relevant offence or a related offence) after finding the offence was proved:
 - a sentence of imprisonment or a non-custodial sentence has been imposed or an order made under [section 283](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of that Act.
@@ -1545,7 +1559,7 @@ Records about your bodily sample must be destroyed—
 - as soon as practicable after the end of 2 months beginning on the date on which your bodily sample was taken, if you are not charged with the offence referred to at the beginning of this notice or a related offence before that 2-month period ends; or
 - as soon as practicable after the charge is withdrawn or you are acquitted of the offence, if that happens.
 
-If you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of that Act, your DNA profile will be kept on the DNA profile databank for a period of time depending on the outcome of the proceedings against you in either the Youth Court or District Court. The following table sets out the retention periods for DNA profiles following certain court sentences or orders, including those for subsequent offences (**CYPA** refers to the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)—disregard the CYPA entries if they do not apply to you):
+If you are convicted of an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of that Act, your DNA profile will be kept on the DNA profile databank for a period of time depending on the outcome of the proceedings against you in either the Youth Court or District Court. The following table sets out the retention periods for DNA profiles following certain court sentences or orders, including those for subsequent offences (**CYPA** refers to the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)—disregard the CYPA entries if they do not apply to you):
 
 | **Sentence or order** | **Retention period(s)** |
 | --- | --- |
@@ -1553,8 +1567,8 @@ If you are convicted of an imprisonable offence or an offence against any of the
 | [Section 283(a) to (n)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) CYPA order made | 10 years; a subsequent [section 282](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) CYPA order carries a 4-year retention period that runs concurrently with the 10-year period |
 | [Section 283(o)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) CYPA order made | 10 years; a subsequent [section 282](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) CYPA order carries a 4-year retention period that runs concurrently with the 10-year period |
 | Convicted by District Court but not sentenced to imprisonment | 10 years; a subsequent [section 282](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) CYPA order carries a 4-year retention period that runs concurrently with the 10-year period |
-| Sentenced to imprisonment by a court | 10 years after the date on which the person ceases to be subject to a sentence of imprisonment in respect of the offence (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule of the Act since the date of conviction) |
-| Sentenced to community-based sentence | 10 years after the date of conviction (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule of the Act since the date of conviction) |
+| Sentenced to imprisonment by a court | 10 years after the date on which the person ceases to be subject to a sentence of imprisonment in respect of the offence (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1 of the Act since the date of conviction) |
+| Sentenced to community-based sentence | 10 years after the date of conviction (if conviction for offence that was not a relevant offence at the time of the conviction and the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of Schedule 1 of the Act since the date of conviction) |
 | Others (eg, a [section 283](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) CYPA order is made and during the 10-year retention period another section 283 CYPA order is made against you) | indefinite |
 
 \[[Sections 26A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3219862) and [60A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3220357), Criminal Investigations (Bodily Samples) Act 1995.\]
@@ -1572,6 +1586,10 @@ Upon signing, the original should be placed on the DNA file and copies given to 
 <details><summary>Amendment history</summary>
 
 - Schedule form 5B: inserted, on 6 September 2010, by [regulation 4(a)](../2010/221-criminal-investigations-bodily-samples-amendment-regulations-2010.md#DLM3126709) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2010 (SR 2010/221).
+- Schedule form 5B heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5B heading: amended, on 1 July 2019, by [section 64(2)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5B: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5B: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5B: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule form 5B: amended, on 4 February 2016, by [regulation 9(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671012) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 5B: amended, on 4 February 2016, by [regulation 9(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671012) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -1586,7 +1604,7 @@ Upon signing, the original should be placed on the DNA file and copies given to 
 
 <a id="DLM248610"></a>
 
-### 6 Notice of request to give bodily sample for DNA profile databank (for person of or over the age of 17 years)
+### 6 Notice of request to give bodily sample for DNA profile databank (for person of or over the age of 18 years)
 
 [Section 31](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369265), Criminal Investigations (Bodily Samples) Act 1995
 
@@ -1731,7 +1749,7 @@ You may generally withdraw your consent to the use of the bodily sample at any t
 
 In certain circumstances you may not withdraw your consent to the use of your bodily sample and the resulting data will remain on the databank.
 
-You may not withdraw your consent if, after the sample is taken, you are convicted of an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995, unless that conviction is later quashed.
+You may not withdraw your consent if, after the sample is taken, you are convicted of an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995, unless that conviction is later quashed.
 
 If you give a sample for a DNA profile databank, you may at the same time agree to let the Police use the sample in the investigation of a specific offence. In that case, you may withdraw your consent to the use of the sample for DNA databank purposes, but the Police may continue to use the sample for the purposes of that investigation.
 
@@ -1745,6 +1763,8 @@ I consent to give a bodily sample (please write “yes” or “no”)
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 6 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 6: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 6: amended, on 4 February 2016, by [regulation 10(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671013) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 6: amended, on 4 February 2016, by [regulation 10(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671013) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 6: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -1769,8 +1789,8 @@ You are being asked to consent to the taking of a bodily sample for 2 separate p
 
 You will be given 2 other notices that explain what those 2 purposes are. The 2 notices are—
 
-- a notice of request to suspect of or over the age of 17 years to give a bodily sample; and
-- notice of request to give a bodily sample for a DNA profile databank (for a person of or over the age of 17 years).
+- a notice of request to suspect of or over the age of 18 years to give a bodily sample; and
+- notice of request to give a bodily sample for a DNA profile databank (for a person of or over the age of 18 years).
 
 |  |
 | --- |
@@ -1798,15 +1818,21 @@ I have received a copy of this notice:
 
 \_\_\_\_ <br>Signature<br> \_\_\_\_ <br>Date
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 7: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
 <a id="DLM248619"></a>
 
-### 8 Databank compulsion notice (for person of or over the age of 17 years)
+### 8 Databank compulsion notice (for person of or over the age of 18 years)
 
 [Section 39A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369288), Criminal Investigations (Bodily Samples) Act 1995
 
 **To** \[*full name of person to whom this databank compulsion notice relates*\]
 
-You are required to give a bodily sample for a DNA profile databank because you have been convicted of the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995.
+You are required to give a bodily sample for a DNA profile databank because you have been convicted of the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995.
 
 This notice is issued by \[*name of constable of or above the level of position of inspector who is issuing this notice*\] who is stationed at \[*name place*\].
 
@@ -1851,7 +1877,7 @@ If you do not think the correct procedure has been followed by the Police, you m
 
 You may request a databank compulsion notice hearing under [section 41(1)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369500) of the Criminal Investigations (Bodily Samples) Act 1995 on any of the following grounds:
 
-- the offence in relation to which this notice has been issued is not an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995:
+- the offence in relation to which this notice has been issued is not an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995:
 - the conviction for the offence in relation to which this notice has been issued is not a conviction to which [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) of the Criminal Investigations (Bodily Samples) Act 1995 applies:
 - the conviction for the offence in relation to which this notice has been issued—
   - was quashed before this notice was issued; or
@@ -2005,6 +2031,8 @@ Information stored on a DNA profile databank may also be used—
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 8 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 8: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 8: amended, on 4 February 2016, by [regulation 11(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671014) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 8: amended, on 4 February 2016, by [regulation 11(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671014) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 8: amended, on 4 February 2016, by [regulation 11(3)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671014) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -2018,7 +2046,7 @@ Information stored on a DNA profile databank may also be used—
 
 <a id="DLM6673100"></a>
 
-### 8A Databank compulsion notice (for returning offender of or over the age of 17 years)
+### 8A Databank compulsion notice (for returning offender of or over the age of 18 years)
 
 [Section 14](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660071), Returning Offenders (Management and Information) Act 2015
 
@@ -2205,19 +2233,20 @@ Information stored on a DNA profile databank may also be used—
 <details><summary>Amendment history</summary>
 
 - Schedule form 8A: inserted, on 26 November 2015, by [regulation 4](../2015/286-criminal-investigations-bodily-samples-amendment-regulations-2015.md#DLM6666107) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2015 (LI 2015/286).
+- Schedule form 8A heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 8A: amended, on 4 February 2016, by [regulation 12](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671015) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 
 </details>
 
 <a id="DLM248628"></a>
 
-### 9 Databank compulsion notice (for person under the age of 17 years)
+### 9 Databank compulsion notice (for person under the age of 18 years)
 
 [Sections 39A](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369288) and [39B](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369290), Criminal Investigations (Bodily Samples) Act 1995
 
 **To** \[*full name of person to whom this databank compulsion notice relates*\]
 
-You are required to give a bodily sample for a DNA profile databank because you have been convicted of the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995.
+You are required to give a bodily sample for a DNA profile databank because you have been convicted of the offence of \[*specify offence*\], which is an imprisonable offence or an offence against any of the provisions listed in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995.
 
 This notice is issued by \[*name of constable of or above the level of position of inspector who is issuing this notice*\] who is stationed at \[*name place*\].
 
@@ -2264,7 +2293,7 @@ If you or your parent, or the person who has the care of you, do not think the c
 
 You or your parent, or the person who has the care of you, may request a databank compulsion notice hearing under [section 41(1) and (3)](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369500) of the Criminal Investigations (Bodily Samples) Act 1995 on any of the following grounds:
 
-- the offence in relation to which this notice has been issued is not an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995:
+- the offence in relation to which this notice has been issued is not an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995:
 - the conviction for the offence in relation to which this notice has been issued is not a conviction to which [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) of the Criminal Investigations (Bodily Samples) Act 1995 applies:
 - the conviction for the offence in relation to which this notice has been issued—
   - was quashed before this notice was issued; or
@@ -2426,6 +2455,8 @@ Information stored on a DNA profile databank may also be used—
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 9 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 9: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 9: amended, on 4 February 2016, by [regulation 13(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671016) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 9: amended, on 4 February 2016, by [regulation 13(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671016) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 9: amended, on 4 February 2016, by [regulation 13(3)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671016) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -2439,7 +2470,7 @@ Information stored on a DNA profile databank may also be used—
 
 <a id="DLM6673103"></a>
 
-### 9A Databank compulsion notice (for returning offender under the age of 17 years)
+### 9A Databank compulsion notice (for returning offender under the age of 18 years)
 
 [Section 14](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660071), Returning Offenders (Management and Information) Act 2015
 
@@ -2636,6 +2667,7 @@ Information stored on a DNA profile databank may also be used—
 <details><summary>Amendment history</summary>
 
 - Schedule form 9A: inserted, on 26 November 2015, by [regulation 4](../2015/286-criminal-investigations-bodily-samples-amendment-regulations-2015.md#DLM6666107) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2015 (LI 2015/286).
+- Schedule form 9A heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 9A: amended, on 4 February 2016, by [regulation 14](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671017) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 
 </details>
@@ -2680,7 +2712,7 @@ The databank compulsion notice was issued on \[*specify date*\].
 
 \[*Specify name of Judge*\] orders that the databank compulsion notice issued in relation to \[*specify full name of person in relation to whom the databank compulsion notice was issued*\] is of no effect because—
 
-- \*the offence in relation to which the databank compulsion notice was issued is not an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of the Schedule of the Criminal Investigations (Bodily Samples) Act 1995.
+- \*the offence in relation to which the databank compulsion notice was issued is not an imprisonable offence or an offence against any of the provisions in [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM3222222) of Schedule 1 of the Criminal Investigations (Bodily Samples) Act 1995.
 - \*the offence in relation to which the databank compulsion notice was issued is not a offence to which [Part 3](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369243) of the Criminal Investigations (Bodily Samples) Act 1995 applies.
 - \*the conviction for the offence in relation to which the databank compulsion notice was issued was quashed before the databank compulsion notice was issued.
 - \*the conviction for the offence in relation to which the databank compulsion notice was issued was quashed after the notice was issued, but before the bodily sample was taken and the Police have not notified the above-named person that the notice is of no effect.
@@ -2700,6 +2732,7 @@ Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 11: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 11: amended, on 4 February 2016, by [regulation 15(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671018) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 11: amended, on 4 February 2016, by [regulation 15(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671018) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 11: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -2878,6 +2911,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 11](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS158764)
 
 Courts Matters Act 2018 (2018 No 50): [section 119](../../../act/public/2018/50-courts-matters-act-2018.md#LMS45966)
 
