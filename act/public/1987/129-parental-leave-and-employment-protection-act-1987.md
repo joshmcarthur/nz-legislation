@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 10 July 1987
 
@@ -2963,19 +2963,19 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 (1) The rate of parental leave payment payable to any eligible employee is the lesser of—
 
-- (a) $564.38 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $585.80 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the employee's ordinary weekly pay before the commencement of the parental leave payments; and
   - (ii) 100% of the employee's average weekly income from work.
 
 (1A) The rate of parental leave payment payable to any eligible self-employed person is the lesser of—
 
-- (a) $564.38 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $585.80 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the self-employed person's average weekly income from work; and
   - (ii) the minimum amount of parental leave payment for a self-employed person set under [section 71N(4)](#DLM121724).
 
-(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $564.38 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
+(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $585.80 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
 
 (2) *\[Repealed\]*
 
@@ -2983,9 +2983,8 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 - Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71M(1): amended, on 1 April 2016, by [section 69(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1)(a): $564.38 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2018, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible employee are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1)(a): $585.80 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2019, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible employee are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1)(a): amended, on 1 April 2016, by [section 69(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1)(a): $516.85 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1)(a): amended, on 1 July 2006, by [section 36(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1)(b)(i): amended, on 1 April 2016, by [section 69(4)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1)(b)(i): amended, on 1 July 2006, by [section 36(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2993,14 +2992,12 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - Section 71M(1)(b)(ii): amended, on 1 April 2016, by [section 69(5)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1A): amended, on 1 April 2016, by [section 69(7)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1A)(a): $564.38 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2018, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1A)(a): $585.80 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2019, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any eligible self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1A)(a): amended, on 1 April 2016, by [section 69(8)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1A)(a): $516.85 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1A)(b)(i): amended, on 1 April 2016, by [section 69(9)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(ii): amended, on 1 April 2016, by [section 69(10)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1A)(b)(ii): $147.50 is the minimum amount of parental leave payment for a self-employed person for the purposes of section 71M(1A)(b)(ii), on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1B): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1B): $564.38 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2018, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any person who is eligible for a parental leave payment as an employee and also as a self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1B): $585.80 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2019, pursuant to [section 71N(5)](#DLM121724). Adjustments to the rate of parental leave payment payable to any person who is eligible for a parental leave payment as an employee and also as a self-employed person are published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(11)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(12)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(2): repealed, on 1 July 2006, by [section 36(4)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -4001,8 +3998,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 [Parental Leave and Employment Protection Amendment Act 2016](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553704) (2016 No 8)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
-
-Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109): [regulations 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md)
 
 [Parental Leave and Employment Protection Amendment Act 2014](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107703) (2014 No 27)
 
