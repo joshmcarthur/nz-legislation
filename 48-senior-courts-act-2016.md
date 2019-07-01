@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 17 October 2016
 
@@ -3248,7 +3248,7 @@ Insert the following Schedule 1AA as the first schedule to appear after the last
 | --- | --- | --- | --- | --- |
 |  | Permitted information | (1) | The permanent court record, as prescribed by [rule 7.2](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914785) of the Criminal Procedure Rules 2012 (as from time to time amended or replaced) |  |
 |  |  | (2) | Information that any of the following orders have been made in respect of a person: |  |
-|  |  |  | (a) | any protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341): |
+|  |  |  | (a) | any protection order under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) or the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341): |
 |  |  |  | (b) | any restraining order under the Harassment Act 1997: |
 |  |  |  | (c) | any extended supervision order under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631): |
 |  |  |  | (d) | any non-contact order under the [Victims’ Orders Against Violent Offenders Act 2014](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047): |
@@ -3285,6 +3285,12 @@ Insert the following Schedule 1AA as the first schedule to appear after the last
 | 6 | Judicial personnel matters, such as salary, leave, and sabbatical records, that have not been anonymised, including allocations of technology, personal expenses records, judicial training programmes, and attendance at overseas conferences |
 | 7 | Separate or collated information relating to the rostering of Judges, judicial activity information, and judicial activity statistics that identify particular Judges |
 | 8 | Judicial communications, including Judges’ papers or notes relating to particular cases |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part B paragraph (2)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM5760349"></a>
 
@@ -4799,5 +4805,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 11](../2018/50-courts-matters-act-2018.md#LMS104266)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
