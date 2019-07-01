@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 23 October 1981
 
@@ -241,10 +241,10 @@ in that vicinity.
 
 (3) This section does not apply in respect of any habitual association between 2 persons in either of the following circumstances:
 
-- (a) where a protection order is in force under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and that order is for the benefit of one of those 2 persons and applies against the other of those 2 persons:
+- (a) where a protection order is in force under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300), and that order is for the benefit of one of those 2 persons and applies against the other of those 2 persons:
 - (b) where—
-  - (i) both persons are, or have been, in a domestic relationship (as defined by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act) with each other; and
-  - (ii) the offences involving violence, the commission of which can reasonably be inferred from that association, are offences that will be committed by one of those persons against the other person, or by one of those persons against a third person who is in a domestic relationship (as so defined) with the other person.
+  - (i) both persons are, or have been, in a family relationship (as defined by [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of that Act) with each other; and
+  - (ii) the offences involving violence, the commission of which can reasonably be inferred from that association, are offences that will be committed by one of those persons against the other person, or by one of those persons against a third person who is in a family relationship (as so defined) with the other person.
 
 (4) To avoid any doubt, if a person who is a violent offender habitually associates with another violent offender in the circumstances specified in subsection (1), this section does not prevent one or both of those persons from being charged with an offence under this section.
 
@@ -258,6 +258,9 @@ in that vicinity.
 - Section 6A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6A(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 6A(3)(a): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 6A(3)(b)(i): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Section 6A(3)(b)(ii): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 6A(3)(b)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6A(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1715,6 +1718,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
