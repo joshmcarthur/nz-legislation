@@ -10,9 +10,9 @@ gazetted: "2016-11-24"
 
 # Maritime Transport (Oil Pollution Levies) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/276/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/276/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 July 2019
 
 Patsy Reddy, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry of Transport.
 
-This order is made under [section 333(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337853) of the Maritime Transport Act 1994—
+This order is made under [section 333(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337853) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister made in accordance with [section 333(4)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337853) of that Act.
@@ -76,7 +76,7 @@ In this order, unless the context otherwise requires,—
 
 **foreign**, in relation to a ship, means a ship that is not a New Zealand ship
 
-**FPSO** means a floating vessel used in the production, storage, and offloading of oil
+**FPSO** means an offshore oil installation that is a floating vessel used in the production, storage, and offloading of oil
 
 **gross tons** means, in relation to a ship, the gross tons of that ship determined or recognised in accordance with the provisions of the Act or any maritime rules but without any reduction on account of segregated ballast tanks
 
@@ -101,6 +101,24 @@ In this order, unless the context otherwise requires,—
 
 **year** means the 12-month period beginning on 1 July in any calendar year.
 
+<details><summary>Amendment history</summary>
+
+- Clause 4 **FPSO**: amended, on 1 July 2019, by [clause 4](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203974) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
+<a id="LMS229275"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS229278) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4A: inserted, on 1 July 2019, by [clause 5](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203976) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
 ### Oil pollution and capability levies
 
 <a id="DLM7016755"></a>
@@ -115,9 +133,9 @@ In this order, unless the context otherwise requires,—
 
 #### 6 Oil pollution levies: contributing ships
 
-(1) Oil pollution levies are imposed for each year that begins on or after 1 July 2017 with respect to every contributing ship within 1 or more classes specified in the first column of the [Schedule](#DLM7016516).
+(1) Oil pollution levies are imposed for each year that begins on or after 1 July 2019 with respect to every contributing ship within 1 or more classes specified in column 1 of [Schedule 1](#DLM7016516).
 
-(2) Oil pollution levies for a year for a ship that belongs to a class or classes specified in the first column of the [Schedule](#DLM7016516) are calculated as set out in the second column of the Schedule in the corresponding row or rows.
+(2) Oil pollution levies for a year for a ship that belongs to a class or classes specified in column 1 of [Schedule 1](#DLM7016516) are calculated as set out in column 2 of that schedule in the corresponding row or rows.
 
 (3) For a domestic ship, an oil pollution levy is a single annual levy for the year.
 
@@ -125,24 +143,36 @@ In this order, unless the context otherwise requires,—
 
 (5) For a foreign ship, an oil pollution levy is a per entry levy payable on each entry during the year of the ship into a New Zealand port from outside the harbour limits of that port.
 
+<details><summary>Amendment history</summary>
+
+- Clause 6(1): amended, on 1 July 2019, by [clause 6(1)(a)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203977) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+- Clause 6(1): amended, on 1 July 2019, by [clause 6(1)(b)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203977) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+- Clause 6(2): amended, on 1 July 2019, by [clause 6(2)(a)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203977) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+- Clause 6(2): amended, on 1 July 2019, by [clause 6(2)(b)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203977) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
 <a id="DLM7016538"></a>
 
 #### 7 Oil pollution levies: contributing oil sites
 
-An oil pollution levy is imposed for each year that begins on or after 1 July 2017 with respect to every contributing oil site within one of the following classes in the amount specified:
+(1) Oil pollution levies are imposed for each year that begins on or after 1 July 2019 with respect to every contributing oil site in a class specified in column 1 of [Schedule 2](#LMS229280).
 
-- (a) for a FPSO, $85,186:
-- (b) for an offshore installation that is not an FPSO, $8,888.89:
-- (c) for an oil pipeline, $8,888.89:
-- (d) for an exploration oil well, $8,888.89.
+(2) The oil pollution levy for a year for a contributing oil site in a class specified in column 1 of [Schedule 2](#LMS229280) is the levy specified for that class of site in column 2 of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: replaced, on 1 July 2019, by [clause 7](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203979) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
 
 <a id="DLM7016504"></a>
 
 #### 8 Capability levies: contributing ships
 
-(1) Capability levies are imposed for each of the years in the period beginning on 1 July 2017 and ending on 30 June 2022 with respect to every contributing ship within 1 or more classes specified in the first column of the [Schedule](#DLM7016516).
+(1) Capability levies are imposed for each of the years in the period beginning on 1 July 2019 and ending on 30 June 2022 with respect to every contributing ship within 1 or more classes specified in column 1 of [Schedule 1](#DLM7016516).
 
-(2) Capability levies for a year for a ship that belongs to a class or classes specified in the first column of the [Schedule](#DLM7016516) are calculated as set out in the third column of the Schedule in the corresponding row or rows.
+(2) Capability levies for a year for a ship that belongs to a class or classes specified in column 1 of [Schedule 1](#DLM7016516) are calculated as set out in column 3 of that schedule in the corresponding row or rows.
 
 (3) For a domestic ship, a capability levy is a single annual levy for the year.
 
@@ -150,16 +180,28 @@ An oil pollution levy is imposed for each year that begins on or after 1 July 20
 
 (5) For a foreign ship, a capability levy is a per entry levy payable on each entry during the year of the ship into a New Zealand port from outside the harbour limits of that port.
 
+<details><summary>Amendment history</summary>
+
+- Clause 8(1): amended, on 1 July 2019, by [clause 8(1)(a)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203980) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+- Clause 8(1): amended, on 1 July 2019, by [clause 8(1)(b)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203980) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+- Clause 8(2): amended, on 1 July 2019, by [clause 8(2)(a)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203980) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+- Clause 8(2): amended, on 1 July 2019, by [clause 8(2)(b)](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203980) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
 <a id="DLM7016540"></a>
 
 #### 9 Capability levies: contributing oil sites
 
-A capability levy is imposed for each of the years in the period beginning on 1 July 2017 and ending on 30 June 2022 with respect to every contributing oil site within one of the following classes in the amount specified:
+(1) Capability levies are imposed for each year in the period beginning on 1 July 2019 and ending on 30 June 2022 with respect to every contributing oil site in a class specified in column 1 of [Schedule 2](#LMS229280).
 
-- (a) for an FPSO, $19,814:
-- (b) for an offshore installation that is not an FPSO, $281:
-- (c) for an oil pipeline, $226:
-- (d) for an oil exploration well, $63.
+(2) The capability levy for a year for a contributing oil site in a class specified in column 1 of [Schedule 2](#LMS229280) is the levy specified for that class of site in column 3 of that schedule.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: replaced, on 1 July 2019, by [clause 9](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203982) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
 
 <a id="DLM7016525"></a>
 
@@ -430,21 +472,84 @@ The [Maritime Transport (Oil Pollution Levies) Order 2013](https://github.com/jo
 
 *\[Revoked\]*
 
+<a id="LMS229278"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[cl 4A](#LMS229275)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2019, by [clause 10](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203983) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
+<a id="LMS229277"></a>
+
+## Part 1 Provision relating to Maritime Transport (Oil Pollution Levies) Amendment Order 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 July 2019, by [clause 10](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203983) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
+<a id="LMS229276"></a>
+
+#### 1 Previous levies still payable
+
+Despite the amendments made by [clauses 6 to 9](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203977) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019, this order and [sections 333 to 341](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM337853) of the Maritime Transport Act 1994 continue to apply on and after the commencement of that amending order to levies under any of [clauses 6 to 9](#DLM7016502) of the Maritime Transport (Oil Pollution Levies) Order 2016 that became payable on or before 30 June 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 July 2019, by [clause 10](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203983) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
 <a id="DLM7016516"></a>
 
-## Schedule Rates of levy
+## Schedule 1 Rates of levy for contributing ships
 
-[cls 6](#DLM7016502), [8](#DLM7016504), [24](#DLM7016506), [26](#DLM7016508)
+[cls 6](#DLM7016502), [8](#DLM7016504)
 
-| **Class of ship** | **Oil pollution levy** | **Capability levy** |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 1 July 2019, by [clause 11](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203984) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
+| **Column 1**<br>**Class of ship** | **Column 2**<br>**Oil pollution levy** | **Column 3**<br>**Capability levy** |
 | --- | --- | --- |
-| Domestic oil tanker, non-persistent oil carried as cargo | 37.92 cents × number of tonnes of non-persistent oil carried as cargo in the year | 21.11 cents × number of tonnes of non-persistent oil carried as cargo in the year |
-| Domestic oil tanker, persistent oil carried as cargo | 36.89 cents × number of tonnes of persistent oil carried as cargo in the year | 20.54 cents × number of tonnes of persistent oil carried as cargo in the year |
-| Domestic ship using bunker fuel (other than a New Zealand fishing vessel) | 265.40 cents × number of gross tons of the ship | 147.79 cents × number of gross tons of the ship |
-| Foreign oil tanker, non-persistent oil carried as cargo | 13.31 cents × number of tonnes of non-persistent oil carried as cargo (per entry) | 7.41 cents × number of tonnes of non-persistent oil carried as cargo (per entry) |
-| Foreign oil tanker, persistent oil carried as cargo | 31.53 cents × number of tonnes of persistent oil carried as cargo (per entry) | 17.56 cents × number of tonnes of persistent oil carried as cargo (per entry) |
-| Foreign ship using bunker fuel | 0.26 cents × number of gross tons of the ship (per entry) | 0.14 cents × number of gross tons of the ship (per entry) |
-| New Zealand fishing vessel | 62.78 cents × number of gross tons of the vessel | 34.96 cents × number of gross tons of the vessel |
+| **Foreign vessels** |  |  |
+| Ship using bunker fuel | 0.54 cents x number of gross tons of ship | 0.30 cents x number of gross tons of ship |
+| Oil tanker, persistent oil as cargo | 36.14 cents x number of tonnes of persistent oil carried as cargo | 20.13 cents x number of tonnes of persistent oil carried as cargo |
+| Oil tanker, non-persistent oil as cargo | 7.60 cents x number of tonnes of non-persistent oil carried as cargo | 4.23 cents x number of tonnes of non-persistent oil carried as cargo |
+| **Domestic vessels** |  |  |
+| Ship using bunker fuel (other than New Zealand fishing vessel) | 414.69 cents x number of gross tons of ship | 230.88 cents x number of gross tons of ship |
+| Oil tanker, persistent oil as cargo | 29.96 cents x number of tonnes of persistent oil carried as cargo in year | 16.68 cents x number of tonnes of persistent oil carried as cargo in year |
+| Oil tanker, non-persistent oil as cargo | 26.76 cents x number of tonnes of non-persistent oil carried as cargo in year | 14.89 cents x number of tonnes of non-persistent oil carried as cargo in year |
+| New Zealand fishing vessel | 73.56 cents x number of gross tons of vessel | 40.95 cents x number of gross tons of vessel |
+
+<a id="LMS229280"></a>
+
+## Schedule 2 Rates of levy for contributing oil sites
+
+[cls 7](#DLM7016538), [9](#DLM7016540)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 July 2019, by [clause 11](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203984) of the Maritime Transport (Oil Pollution Levies) Amendment Order 2019 (LI 2019/127).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+| **Column 1** | **Column 2** | **Column 3** |
+| **Class of oil site** | **Oil pollution levy** | **Capability levy** |
+| FPSO | $858.66 | $478.07 |
+| Oil exploration well | $0.00 | $0.00 |
+| Offshore oil installation other than FPSO or oil exploration well | $10.73 | $5.98 |
+| Oil pipeline | $0.00 | $0.00 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -467,5 +572,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Maritime Transport (Oil Pollution Levies) Amendment Order 2019](../2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md#LMS203966) (LI 2019/127)
 
 Maritime Transport (Oil Pollution Levies) Order 2016 (LI 2016/276): [clause 3](#DLM7016724)
