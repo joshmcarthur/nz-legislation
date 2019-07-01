@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 5 April 2012
 
@@ -482,7 +482,7 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
 - (b) he or she, by reason of his or her physical or mental condition (however caused),—
   - (i) is incapable of having proper control of the arms; or
   - (ii) may kill or cause bodily injury to any person; or
-- (c) that, under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md),—
+- (c) that, under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300),—
   - (i) a protection order or a police safety order is in force against the person; or
   - (ii) there are grounds to make an application against him or her for a protection order.
 
@@ -490,6 +490,12 @@ A constable may, without a warrant, enter and search a vehicle that is in a publ
 
 - (a) in respect of which a category 3 offence, a category 4 offence, or an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) has been committed, or is being committed, or is about to be committed; or
 - (b) that may be evidential material in relation to a category 3 offence, a category 4 offence, or an offence against the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 18(2)(c): amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 <a id="DLM2136654"></a>
 
@@ -6940,6 +6946,8 @@ Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Re
 Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12): [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md)
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
+
+Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Maritime Powers Extension Act 2018 (2018 No 38): Part 2 [subpart 3](../2018/38-maritime-powers-extension-act-2018.md#LMS55055)
 
