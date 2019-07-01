@@ -10,9 +10,9 @@ gazetted: "2015-07-02"
 
 # Privacy (Information Sharing Agreement for Improving Public Services for At-risk Children) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/162/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/162/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 1 July 2019
 
 **Former title:** Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015
 
@@ -79,11 +79,11 @@ This order comes into force on 3 August 2015.
 
 **Children’s Action Plan Directorate** means the part of the Ministry of Social Development formed for the purpose of assisting the National Children’s Director to implement the Government’s Children’s Action Plan
 
-**domestic violence** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
-
 **environment** includes an environment in which a child’s basic emotional, physical, social, developmental, or cultural needs are not met at the child’s home or in the community
 
 **family** has the same meaning as family group in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
+
+**family violence** has the same meaning as in [section 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **Health Information Privacy Code** means the Health Information Privacy Code 1994 issued by the Privacy Commissioner under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act
 
@@ -118,7 +118,9 @@ This order comes into force on 3 August 2015.
 
 - Clause 3(1) **at-risk children**: inserted, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
 - Clause 3(1) **child**: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
+- Clause 3(1) **domestic violence**: revoked, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Clause 3(1) **family**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Clause 3(1) **family violence**: inserted, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Clause 3(1) **Hub**: amended, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
 - Clause 3(1) **improving the well-being of at-risk children**: inserted, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
 - Clause 3(1) **improving the well-being of vulnerable children**: revoked, on 21 December 2018, by [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640) of the Children’s Amendment Act 2018 (2018 No 58).
@@ -246,7 +248,7 @@ The public service that the agreement is intended to facilitate is improving the
 - (i) issues of concern that have been raised with respect to a child’s education, including any special education needs:
 - (j) information that indicates that a child has a record of a substance abuse problem or a history of violence:
 - (k) information about whether a parent or caregiver of a child has a mental illness:
-- (l) information about whether a parent or caregiver of a child has a substance abuse problem or a history of domestic violence:
+- (l) information about whether a parent or caregiver of a child has a substance abuse problem or a history of family violence:
 - (m) information about a person who may pose a risk to a child and information about that risk:
 - (n) an assessment of a child for the purposes of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
@@ -256,6 +258,7 @@ The public service that the agreement is intended to facilitate is improving the
 
 <details><summary>Amendment history</summary>
 
+- Clause 11(1)(l): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Clause 11(1)(n): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -365,5 +368,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children’s Amendment Act 2018 (2018 No 58): [section 10(2)](../../../act/public/2018/58-childrens-amendment-act-2018.md#LMS131640)
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
