@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 July 2019
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -28,9 +28,9 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry for Vulnerable Children, Oranga Tamariki.
+These regulations are administered by Oranga Tamariki—Ministry for Children..
 
-Pursuant to [section 447](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155080) of the Oranga Tamariki Act 1989, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 447](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM155080) of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -157,7 +157,8 @@ In these regulations, unless the context otherwise requires,—
 (1) Every child or young person in a residence is entitled to be afforded a high standard of professional care consistent with—
 
 - (a) the National Code of Practice; and
-- (b) the principles in [sections 5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) and [6](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149441), and, as appropriate, either [section 13](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149454) or [section 208](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152193), of the Act; and
+- (ab) the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029); and
+- (b) the purposes and principles set out in [sections 4A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216298), [5](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440), [13](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149454), and [208](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152193) of the Act (as inserted, substituted, or amended) by [sections 10](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064552), [11](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287325), [16](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064561), and [101](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064670) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017; and
 - (c) any plan approved by a court for the child or young person under—
   - (i) [section 128](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151000) or [section 135](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151015) of the Act; or
   - (ii) [section 335](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154056) of the Act; and
@@ -173,6 +174,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) be prepared in consultation with,—
   - (i) the child or young person; and
   - (ii) where practicable, the parent or guardian (other than the chief executive) of the child or young person, or the person who would otherwise have the care of the child or young person:
+- (ab) be consistent with the other plan prepared for the child or young person under [regulations 16 to 25](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56084) of the Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018 and the requirements for that plan under those regulations:
 - (b) specify the objectives sought to be achieved for the child or young person while in the residence:
 - (c) contain details of the services and assistance and the programmes to be provided for the child or young person while in the residence:
 - (d) state the responsibilities of the child or young person:
@@ -182,8 +184,11 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1)(ab): inserted, on 1 July 2019, by [regulation 4(1)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57204) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
+- Regulation 3(1)(b): replaced, on 1 July 2019, by [regulation 4(2)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57204) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 3(1)(d)(ii): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 3(3)(a)(ii): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 3(3)(ab): inserted, on 1 July 2019, by [regulation 4(3)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57204) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 
 </details>
 
@@ -266,9 +271,12 @@ In these regulations, unless the context otherwise requires,—
 
 (6) Where any personal effect or article is seized by any member of staff of a residence pursuant to subclause (2), that member of staff shall record the details of the seizure, and the action taken, in the daily log.
 
+(7) If there is any inconsistency between this regulation and the provisions of the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), this regulation prevails.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 5(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 5(7): inserted, on 1 July 2019, by [regulation 5](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57205) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 
 </details>
 
@@ -295,6 +303,14 @@ In these regulations, unless the context otherwise requires,—
 (6) Subclauses (2) to (6) of [regulation 5](#DLM226187) shall apply to any article of adornment belonging to or in the possession of a child or young person in the same manner and to the same extent as those subclauses apply to any other personal effects.
 
 (7) No child or young person who is in secure care in a residence shall be required to wear any particular uniform, item of clothing, or other thing, which identifies that child or young person as being in secure care.
+
+(8) If there is any inconsistency between this regulation and the provisions of the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), this regulation prevails.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(8): inserted, on 1 July 2019, by [regulation 6](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57206) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
+
+</details>
 
 <a id="DLM226189"></a>
 
@@ -960,7 +976,7 @@ A community liaison committee shall have the following functions:
 
 #### 37 Inspection of residences
 
-(1) For the purposes of ensuring that the provisions of these regulations and [sections 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) to [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act are complied with, every residence shall be inspected at least once each calendar year by an employee of the department appointed for the purpose by the chief executive.
+(1) For the purposes of ensuring that the provisions of these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), and [sections 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) to [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act are complied with, every residence shall be inspected at least once each calendar year by an employee of the department appointed for the purpose by the chief executive.
 
 (2) An inspection under subclause (1) may be made upon reasonable notice to the manager of the residence, but nothing in this subclause requires any such notice to be given.
 
@@ -970,18 +986,21 @@ A community liaison committee shall have the following functions:
 
 (5) Every such report shall contain—
 
-- (a) a statement as to whether, in the opinion of the person making the report, the provisions of these regulations and [sections 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) to [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act are being complied with in the residence; and
-- (b) details of any circumstances or matter in respect of which, in the opinion of that person, there has been a failure to comply with these regulations or [sections 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) to [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act; and
+- (a) a statement as to whether, in the opinion of the person making the report, the provisions of these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), and [sections 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) to [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act are being complied with in the residence; and
+- (b) details of any circumstances or matter in respect of which, in the opinion of that person, there has been a failure to comply with these regulations, the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029), or [sections 384B](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154393) to [384K](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154511) of the Act; and
 - (c) any recommendations in relation to any such circumstances or matter.
 
 (6) Every person who furnishes a report to the chief executive under subclause (4) in respect of a residence shall forthwith supply a copy of that report to the manager, and to the Children's Commissioner.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37(1): amended, on 1 July 2019, by [regulation 7(1)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57207) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 37(1): amended, on 18 July 2002, by [regulation 9(1)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 37(1): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 37(4): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Regulation 37(5)(a): amended, on 1 July 2019, by [regulation 7(2)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57207) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 37(5)(a): amended, on 18 July 2002, by [regulation 9(2)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
+- Regulation 37(5)(b): amended, on 1 July 2019, by [regulation 7(2)](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57207) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 37(5)(b): amended, on 18 July 2002, by [regulation 9(3)](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131711) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 37(6): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
 - Regulation 37(6): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -1382,7 +1401,7 @@ Each of the types of record required to be maintained under this Part may be mai
 
 (1) Each of the types of record required to be maintained under this Part shall be kept securely and treated as confidential subject to—
 
-- (a) any provision of any enactment under or by virtue of which access may be obtained or given to records or information concerning a child or young person:
+- (a) any provision of the [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md#LMS56029) and any other enactment under or by virtue of which access may be obtained or given to records or information concerning a child or young person:
 - (b) any court order for access to records or information concerning a child or young person:
 - (c) subclause (2).
 
@@ -1407,6 +1426,7 @@ Each of the types of record required to be maintained under this Part may be mai
 
 <details><summary>Amendment history</summary>
 
+- Regulation 58(1)(a): amended, on 1 July 2019, by [regulation 8](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57208) of the Oranga Tamariki (Residential Care) Amendment Regulations 2018 (LI 2018/112).
 - Regulation 58(2)(g): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Regulation 58(2)(g): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 58(2)(i): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -1557,7 +1577,7 @@ The following regulations are hereby revoked:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2012](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 December 1996.
 
@@ -1577,6 +1597,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Oranga Tamariki (Residential Care) Amendment Regulations 2018](../2018/112-oranga-tamariki-residential-care-amendment-regulations-2018.md#LMS57197) (LI 2018/112)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
@@ -1591,6 +1613,6 @@ Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 71(2)](../../../act/public/2001/96-human-rights-amendment-act-2001.md#DLM122581)
 
-[Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2000](../2000/205-children-young-persons-and-their-families-residential-care-amendment.md#DLM9522) (SR 2000/205)
+[Children, Young Persons, and their Families (Residential Care) Amendment Regulations 2000](../2000/205-children-young-persons-and-their-families-residential-care-amendment.md#DLM9522) (SR 2000/205)
 
-Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 11(3), (6)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
+Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 11(3), (6)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413)
