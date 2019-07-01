@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2018
+**Version as at:** 1 July 2019
 
 **Former title:** Family Courts Rules 2002
 
@@ -70,7 +70,7 @@ These rules come into force on 21 October 2002.
 
 #### 3 Purpose of these rules
 
-(1) The purpose of these rules is to make it possible for proceedings in Family Courts to be dealt with—
+(1) The purpose of these rules is to make it possible for proceedings in the Family Court to be dealt with—
 
 - (a) as fairly, inexpensively, simply, and speedily as is consistent with justice; and
 - (b) in such a way as to avoid unnecessary formality; and
@@ -79,6 +79,12 @@ These rules come into force on 21 October 2002.
 (2) These rules must be read in the light of their purpose.
 
 SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Overview
 
@@ -90,9 +96,9 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) [Part 1](#DLM142999) contains preliminary provisions (for example, provisions about the purpose, general scheme and effect, and application of these rules).
 
-(3) [Part 2](#DLM144168) sets out the general procedure in Family Courts.
+(3) [Part 2](#DLM144168) sets out the general procedure in the Family Court.
 
-(4) [Part 3](#DLM144744) contains rules about particular aspects of proceedings in Family Courts (for example, service of documents).
+(4) [Part 3](#DLM144744) contains rules about particular aspects of proceedings in the Family Court (for example, service of documents).
 
 (5) [Part 4](#DLM146770) sets out procedures for dealing with interlocutory matters (that is, matters that arise in the course of proceedings).
 
@@ -100,7 +106,7 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (6A) [Part 5A](#DLM6024533) sets out rules applying to proceedings under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (other than proceedings under [subpart 2](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317473) of Part 2 of that Act (which relates to international child abduction)).
 
-(7) [Part 6](#DLM150122) contains rules about Registry matters, fees, and transitional matters (for example, Family Court offices, Family Court office hours, fees payable in respect of proceedings in a Family Court, records, searches, the transfer of records or information, and proceedings, etc, that originated under previous rules).
+(7) [Part 6](#DLM150122) contains rules about Registry matters, fees, and transitional matters (for example, Family Court offices, Family Court office hours, fees payable in respect of proceedings in the Family Court, records, searches, the transfer of records or information, and proceedings, etc, that originated under previous rules).
 
 (8) [Schedules 1 to 10](#DLM150160) set out the forms prescribed by these rules.
 
@@ -109,7 +115,10 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Rule 4(1): amended, on 31 March 2014, by [rule 4(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 4(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 4(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 4(6A): inserted, on 31 March 2014, by [rule 4(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 4(7): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 4(8): amended, on 31 March 2014, by [rule 4(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884211) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
@@ -120,9 +129,9 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 5 Application of these rules
 
-(1) All proceedings in a Family Court must be brought and dealt with in accordance with these rules, except to the extent that the family law Act under which they are brought provides for them to be brought or dealt with under some enactment other than these rules.
+(1) All proceedings in the Family Court must be brought and dealt with in accordance with these rules, except to the extent that the family law Act under which they are brought provides for them to be brought or dealt with under some enactment other than these rules.
 
-(2) [Parts 1 to 4](#DLM142999) and [6](#DLM150122) (the **general rules**) apply to all proceedings in a Family Court.
+(2) [Parts 1 to 4](#DLM142999) and [6](#DLM150122) (the **general rules**) apply to all proceedings in the Family Court.
 
 (3) However, the application of the general rules to any proceedings is modified,—
 
@@ -131,32 +140,36 @@ SR 1992/109 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) Rules in [Part 5](#DLM147518) that are referred to in a paragraph of [rule 6(1)](#DLM144109) apply only to proceedings brought under the 1 or more family law Acts referred to in that paragraph of rule 6(1).
 
-(5) In this rule, **proceedings in a Family Court** includes all proceedings in a District Court under—
+(5) In this rule, **proceedings in the Family Court** includes all proceedings in the District Court under—
 
-- (a) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980; or
+- (a) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980; or
 - (b) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989.
 
 SR 1992/109 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 5(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 5(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 5(3): replaced, on 31 March 2014, by [rule 5(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 5(4): amended, on 31 March 2014, by [rule 5(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884212) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 5(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 5(5)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 5(5)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM3004201"></a>
 
-#### 5A Limited application of District Courts Rules 2014
+#### 5A Limited application of District Court Rules 2014
 
-A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) does not apply to proceedings in a Family Court unless that rule is specifically applied by these rules.
+A rule in the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) does not apply to proceedings in the Family Court unless that rule is specifically applied by these rules.
 
 <details><summary>Amendment history</summary>
 
 - Rule 5A: inserted, on 27 May 2010, by [rule 4](../2010/97-family-courts-amendment-rules-2010.md#DLM2912045) of the Family Courts Amendment Rules 2010 (SR 2010/97).
-- Rule 5A heading: amended, on 1 July 2014, by [rule 4(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095307) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
-- Rule 5A: amended, on 1 July 2014, by [rule 4(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095307) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 5A heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 5A: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -169,19 +182,21 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 - (a) [rules 240 to 253](#DLM147522) ([Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660)):
 - (b) [rules 254 to 273](#DLM147542) ([Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150)):
 - (c) [rules 274 to 303](#DLM147571) ([Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)):
-- (d) [rules 304 to 332](#DLM148211) ([Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)):
+- (d) [rules 304 to 329](#DLM148211) (Family Violence Act 2018):
 - (e) [rules 333 to 376](#DLM148249) ([Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004):
 - (f) [rules 377 to 387](#DLM149155) ([Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703)):
 - (g) [rules 388 to 404](#DLM149174) ([Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)):
 - (h) [rules 405 to 416](#DLM150109) ([Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)).
 
-(2) [Part 5A](#DLM6024533) sets out special rules prescribing the procedure in Family Courts that apply to applications made under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (other than applications under [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of that Act (which relates to international child abduction)).
+(2) [Part 5A](#DLM6024533) sets out special rules prescribing the procedure in the Family Court that apply to applications made under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (other than applications under [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of that Act (which relates to international child abduction)).
 
 <details><summary>Amendment history</summary>
 
 - Rule 6(1)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 6(1)(d): replaced, on 1 July 2019, by [rule 4](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193963) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 6(1)(e): amended, on 31 March 2014, by [rule 6(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884213) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 6(2): inserted, on 31 March 2014, by [rule 6(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884213) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 6(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -217,15 +232,19 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 **application** means an application (other than an interlocutory application) under a family law Act
 
+**approved organisation** means an organisation approved under [section 71](../../../act/public/2018/46-family-violence-act-2018.md#LMS113124) of the Family Violence Act 2018
+
+**authorised approved organisation**, in relation to a child as defined in [section 8](../../../act/public/2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018 and to whom [section 62](../../../act/public/2018/46-family-violence-act-2018.md#LMS113107) or [140](../../../act/public/2018/46-family-violence-act-2018.md#LMS113212) of that Act applies, means an approved organisation authorised by [section 74](../../../act/public/2018/46-family-violence-act-2018.md#LMS113128) of that Act to take proceedings under that Act on behalf of the child
+
 **court**—
 
-- (a) means a Family Court; and includes a Family Court Judge; and
-- (b) in any case where a District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes a District Court and a District Court Judge; and
+- (a) means the Family Court, and includes a Family Court Judge; and
+- (b) in any case where the District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes the District Court and a District Court Judge; and
 - (c) in relation to proceedings,—
-  - (i) means the court in which they were commenced; but
-  - (ii) if they have been transferred, or the hearing of them has been transferred, to another Family Court, means that other court
+  - (i) means the office of the court in which they were commenced; but
+  - (ii) if they have been transferred, or the hearing of them has been transferred, to another office of the court, means that other office of the court
 
-**DCRs** means the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566)
+**DCRs** means the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566)
 
 **family law Act** means an Act that provides for proceedings to be heard and determined by a court
 
@@ -248,7 +267,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 **Judge**—
 
 - (a) means a Family Court Judge; and
-- (b) in any case where a District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes a District Court Judge; and
+- (b) in any case where a District Court is empowered by [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Court Act 1980 or [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989 to hear and determine any proceedings, includes the District Court Judge; and
 - (c) in relation to any proceedings, means the Judge who is presiding in the proceedings
 
 **judgment** has the meaning given to it in [rule 196](#DLM146741)
@@ -264,7 +283,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 **manager** means a manager of the kind specified in [rule 91(1)](#DLM144787)
 
-**Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Family Courts Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253)
+**Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253)
 
 **on notice**, in relation to an application, means on notice—
 
@@ -273,10 +292,10 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 **reasons for judgment** has the meaning given to it in [rule 196](#DLM146741)
 
-**Registrar**, in relation to a court,—
+**Registrar**, in relation to the court,—
 
-- (a) means the Registrar of the court (who may also be the Registrar of the District Court of which the court is a division under [section 4](../../../act/public/1980/161-family-courts-act-1980.md#DLM42268) of the Family Courts Act 1980); and
-- (b) includes a Deputy Registrar of the court (who may also be a Deputy Registrar of that District Court)
+- (a) means a Registrar of the court (who may be a Registrar of both the Family Court and the District Court); and
+- (b) includes a Deputy Registrar (who may be a Deputy Registrar of both the Family Court and the District Court)
 
 **Registrar's list** means a list—
 
@@ -291,16 +310,17 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 - (a) a person treated as appointed as a next friend for a minor under [rule 90B](#DLM5972531); or
 - (b) a person appointed as a litigation guardian for a minor under [rule 90C](#DLM5972532); or
-- (c) a person appointed under [rule 90D](#DLM5972533) as a litigation guardian for a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity); or
+- (ba) in relation to a child as defined in [section 8](#DLM144114) of the Family Violence Act 2018 and to whom [section 62](../../../act/public/2018/46-family-violence-act-2018.md#LMS113107) or [140](../../../act/public/2018/46-family-violence-act-2018.md#LMS113212) of that Act applies, an authorised approved organisation; or
+- (c) in relation to a person lacking capacity to whom [section 67](../../../act/public/2018/46-family-violence-act-2018.md#LMS113115) of the Family Violence Act 2018 applies, a person appointed under [rule 90D](#DLM5972533) as a litigation guardian, or an approved organisation authorised by [section 74](../../../act/public/2018/46-family-violence-act-2018.md#LMS113128) of that Act, to take proceedings under that Act on behalf of that person; or
 - (d) a person appointed under [rule 90F](#DLM5972535) as a litigation guardian for an incapacitated person; or
-- (e) a person appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 as a representative of a person who is unable to make an application personally by reason of physical incapacity or fear of harm or other sufficient cause; or
+- (e) in relation to a person to whom [section 69](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120) of the Family Violence Act 2018 applies who is unable to make an application personally by reason of physical incapacity, fear of harm, or other sufficient cause, a litigation guardian appointed under [section 69](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120) of that Act, or an approved organisation authorised by [section 74](../../../act/public/2018/46-family-violence-act-2018.md#LMS113128) of that Act, to take proceedings under that Act on behalf of that person; or
 - (f) a person appointed under [section 13](../../../act/public/1997/92-harassment-act-1997.md#DLM417749) of the Harassment Act 1997 as a representative of a person who is unable or unwilling to make an application personally by reason of physical incapacity or fear of harm or other sufficient cause; or
 - (g) a person appointed as a guardian *ad litem* for a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988; or
 - (h) a person appointed as an attorney for another person under an enduring power of attorney for the purpose of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 (but only if that enduring power of attorney authorises the attorney to bring or defend proceedings on behalf of the person, and only in a proceeding to which that authority extends)
 
 **social worker** has the same meaning as in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989
 
-**without notice**, in relation to an application under a family law Act or the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566), includes an application that the Act provides, or that those rules provide, may be made *ex parte*
+**without notice**, in relation to an application under a family law Act or the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566), includes an application that the Act provides, or that those rules provide, may be made *ex parte*
 
 **working day**, in relation to a court, means a day on which the court office is not closed under [DCR 2.1](../2014/179-district-courts-rules-2014.md#DLM4891426) or [2.3](../2014/179-district-courts-rules-2014.md#DLM4891428) (and [DCR 1.22](../2014/179-district-courts-rules-2014.md#DLM4889607) applies accordingly).
 
@@ -311,22 +331,31 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Rule 8(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499138) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 8(1) **court** paragraph (b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 8(1) **approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 8(1) **authorised approved organisation**: inserted, on 1 July 2019, by [rule 5(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 8(1) **court**: replaced, on 1 July 2019, by [rule 47(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194098) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **DCRs**: replaced, on 1 July 2014, by [rule 5(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 8(1) **DCRs**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **HCRs** or **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 8(1) **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 8(1) **Judge** paragraph (b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **Judge** paragraph (b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 8(1) **lawyer**: replaced, on 1 March 2014, by [rule 4(2)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 8(1) **litigation guardian** paragraph (a): replaced, on 1 March 2014, by [rule 4(3)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **Minister**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 8(1) **Registrar**: replaced, on 1 July 2019, by [rule 47(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194098) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **Registrar's list** paragraph (a): amended, on 1 November 2009, by [rule 4(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **Registrar's list date**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 8(1) **Registrar's list of section 37 applications**: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 8(1) **representative**: replaced, on 1 March 2014, by [rule 4(4)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 8(1) **representative** paragraph (ba): inserted, on 1 July 2019, by [rule 5(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 8(1) **representative** paragraph (c): replaced, on 1 July 2019, by [rule 5(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 8(1) **representative** paragraph (e): replaced, on 1 July 2019, by [rule 5(4)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193973) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **social worker**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Rule 8(1) **without notice**: amended, on 1 July 2014, by [rule 5(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 8(1) **without notice**: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 8(1) **working day**: replaced, on 1 July 2014, by [rule 5(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(2): inserted, on 1 July 2014, by [rule 5(4)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
@@ -349,12 +378,13 @@ SR 1981/261 [r 3(2)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
 
 (1) In these rules, a reference to a numbered form is a reference to that form as set out in [Schedules 1 to 10](#DLM150160).
 
-(2) For requirements to use forms, *see* [rules 62](#DLM144748) and [62A](#DLM6021237), and the special rules in [Parts 5](#DLM147518) and [5A](#DLM6024533).
+(2) For requirements to use forms, *see* [rules 62](#DLM144748), [62A](#DLM6021237), and [62AB](#DLM6278309), and the special rules in [Parts 5](#DLM147518) and [5A](#DLM6024533).
 
 <details><summary>Amendment history</summary>
 
 - Rule 10(1): amended, on 31 March 2014, by [rule 7(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884214) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 10(2): replaced, on 31 March 2014, by [rule 7(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884214) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 10(2): amended, on 1 July 2019, by [rule 6](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193974) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -370,7 +400,7 @@ A requirement imposed on a Registrar by these rules to do a thing is a requireme
 
 #### 12 Powers of Registrars under rules
 
-(1) A Registrar has all the powers of a Judge to do any of the following if, and to the extent that, these rules authorise the Registrar to do any of the following:
+(1) A Registrar has all the powers of a Judge to do any of the following if, and to the extent that, these rules authorise a Registrar to do any of the following:
 
 - (a) hear and determine any proceedings:
 - (b) make any direction or order.
@@ -386,6 +416,7 @@ A requirement imposed on a Registrar by these rules to do a thing is a requireme
 
 <details><summary>Amendment history</summary>
 
+- Rule 12(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 12(2)(a): amended, on 1 July 2005, by [rule 4](../2005/101-family-courts-amendment-rules-2005.md#DLM326610) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -396,11 +427,17 @@ A requirement imposed on a Registrar by these rules to do a thing is a requireme
 
 #### 13 Practices must be consistent
 
-(1) A practice that is not consistent with these rules or a family law Act must not be followed in any court.
+(1) A practice that is not consistent with these rules or a family law Act must not be followed in the court.
 
 (2) Subclause (1) overrides [rules 14 to 16](#DLM144164).
 
 SR 1981/261 [r 5(1)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
+
+<details><summary>Amendment history</summary>
+
+- Rule 13(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM144164"></a>
 
@@ -436,11 +473,17 @@ SR 1992/109 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 16 Judges may give directions to regulate court's business
 
-(1) The Judge presiding over a court may, at any time, give any directions he or she thinks proper for regulating the court's business.
+(1) The Judge presiding over the court may, at any time, give any directions the Judge thinks proper for regulating the court’s business.
 
 (2) This rule is subject to [rule 13(1)](#DLM144163).
 
 SR 1981/261 [r 5(6)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
+
+<details><summary>Amendment history</summary>
+
+- Rule 16(1): replaced, on 1 July 2019, by [rule 48](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194099) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM144167"></a>
 
@@ -482,7 +525,13 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM144168"></a>
 
-## Part 2 General procedure in Family Courts
+## Part 2 General procedure in Family Court
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: replaced, on 1 July 2019, by [rule 49](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194101) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Overview of Part
 
@@ -490,7 +539,7 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 18 Overview of this Part
 
-(1) This Part sets out the general procedure in Family Courts in all proceedings other than those to which [Part 5A](#DLM6024533) applies.
+(1) This Part sets out the general procedure in the Family Court in all proceedings other than those to which [Part 5A](#DLM6024533) applies.
 
 (2) It should be read with all other Parts of these rules.
 
@@ -509,6 +558,7 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Rule 18(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 18(1): amended, on 31 March 2014, by [rule 8](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884216) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
@@ -519,7 +569,13 @@ SR 1992/109 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 19 How proceedings are commenced
 
-For the purposes of these rules, proceedings are commenced when a person makes an application to a court for a particular order or declaration under a family law Act.
+For the purposes of these rules, proceedings are commenced when a person makes an application to the court for a particular order or declaration under a family law Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 19: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### What to file
 
@@ -529,18 +585,39 @@ For the purposes of these rules, proceedings are commenced when a person makes a
 
 (1) An application is made by filing the following documents:
 
-- (a) the application form (set out in [Schedules 2 to 9](#DLM150820)) for the particular order or declaration sought or, if there is no application form for that order or declaration, the general application form (set out in [Schedule 1](#DLM150160)), which form must, if practicable, list the names and addresses of the persons on whom the application is required or intended to be served (*see* [rule 36](#DLM144700)):
-- (b) an information sheet (which contains particulars about the parties) on yellow paper and in [form G 7](#DLM2512085) (set out in Schedule 1) or (as the case requires) in [form CYPF 4](#DLM2512558) (in Schedule 4) or in [form DV 4A](#DLM6278366) (in Schedule 5) or in [form PPPR 14](#DLM2512678) (in Schedule 9):
+- (a) the application form for the particular order or declaration sought, which must, if practicable, list the names and addresses of the persons on whom the application is required or intended to be served (*see* [rule 36](#DLM144700)):
+- (b) an information sheet that contains particulars about the parties:
 - (c) any affidavit required or permitted by special rules in [Part 5](#DLM147518) to be filed with the documents to be filed to make the application (*see* [rule 21](#DLM144175)):
 - (d) any other documents required or permitted by a family law Act or these rules to be filed with the documents to be filed to make the application (for examples, *see* [rule 22](#DLM144178)):
 - (e) if the applicant is acting in a representative capacity, a statement setting out the capacity in which the applicant is acting, as required by [rule 94](#DLM144790):
-- (f) if an order or agreement is to be used in support of the application, a copy of that order or agreement (unless the Registrar directs otherwise).
+- (f) if an order or agreement is to be used in support of the application, a copy of that order or agreement (unless a Registrar directs otherwise).
 
 (2) If the application is on notice, then, together with the documents referred to in subclause (1), there must also be filed the same number of copies of the documents specified in [rule 32(3)](#DLM144194) (except paragraph (c)) as there are persons on whom documents relating to the application are required or intended to be served.
 
 <details><summary>Amendment history</summary>
 
-- Rule 20(1)(b): amended, on 1 October 2014, by [rule 4](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160108) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 20(1)(a): replaced, on 1 July 2019, by [rule 7](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193975) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 20(1)(b): replaced, on 1 July 2019, by [rule 7](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193975) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 20(1)(f): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS226477"></a>
+
+#### 20A Special rules relating to information sheets
+
+For the purpose of [rule 20(1)(b)](#DLM144174),—
+
+- (a) an information sheet filed with an application under either of the following Acts must be in an approved form:
+  - (i) the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (*see* [rule 416F(4)(b)](#DLM6024563)):
+  - (ii) the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) (*see* [rule 309(1)(a)](#DLM148222)):
+- (b) an information sheet filed with an application under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) must be on yellow paper and in [form CYPF 4](#DLM2512558) (in Schedule 4):
+- (c) an information sheet filed with an application under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) must be on yellow paper and in [form PPPR 14](#DLM2512678) (in Schedule 9):
+- (d) an information sheet filed with any other application must be on yellow paper and in [form G 7](#DLM2512085) (in Schedule 1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 20A: inserted, on 1 July 2019, by [rule 8](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193977) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -554,7 +631,7 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 - (b) applicants under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) who make certain applications without notice, or who make certain applications on notice, must file with the other documents to be filed to make their application an affidavit in support (*see* [rules 257](#DLM147553) and [258](#DLM147554)):
 - (c) applicants for an urgent maintenance order under [section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381) of the Child Support Act 1991 must file with the other documents to be filed to make their application an affidavit of financial means and their sources (*see* [rule 260](#DLM147556)):
 - (d) applicants (and other parties) under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) must, at least 10 working days before the hearing of the application, file an affidavit of financial means and their sources (*see* [rule 266(1)](#DLM147562)):
-- (e) applicants for a protection order or for a property order (as defined in [rule 304](#DLM148211)) under the Domestic Violence Act 1995 must file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 309(1)(a)](#DLM148222):
+- (e) applicants for a protection order or for a property order (as defined in [rule 304](#DLM148211)) under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) must file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 309(1)(b)](#DLM148222):
 - (f) applicants under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) who make certain applications without notice must file with the other documents to be filed to make their application an affidavit in support (*see* [rule 336](#DLM148265)):
 - (g) applicants for an order dissolving a marriage or civil union, under [section 39](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40403) of the Family Proceedings Act 1980, may file with the other documents to be filed to make their application an accompanying affidavit (*see* [rule 337](#DLM148272)):
 - (h) applicants under the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) or the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) must, if their application is made without notice, file with the other documents to be filed to make their application an affidavit of the kind referred to in [rule 383](#DLM149167):
@@ -562,6 +639,7 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 
 <details><summary>Amendment history</summary>
 
+- Rule 21(e): replaced, on 1 July 2019, by [rule 9](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193978) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 21(f): amended, on 31 March 2014, by [rule 9](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884217) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 21(g): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -571,18 +649,20 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 
 #### 22 Special rules relating to other documents
 
-[Part 5](#DLM147518) also contains special rules about other documents to be filed to make applications under the following family law Acts or to be filed before the hearing of those applications or by a time the Registrar may direct:
+[Part 5](#DLM147518) also contains special rules about other documents to be filed to make applications under the following family law Acts or to be filed before the hearing of those applications or by a time a Registrar may direct:
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660) (*see* [rule 242](#DLM147528) – evidence of child's identity, and [rule 245](#DLM147531) – other documents):
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see* [rule 266(2)](#DLM147562) – further information to be filed and served before hearing):
 - (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 279](#DLM147583) – application under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of Act to be accompanied by documents on family group conference, and [rule 289](#DLM147594) – documents filed on family group conference):
-- (d) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (*see* [rule 308](#DLM148221) – certificate of lawyer to be included in certain applications without notice, and [rule 309](#DLM148222) – documents to be filed to make certain applications):
+- (d) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) (*see* [rule 308](#DLM148221) (certificate of lawyer to be included in certain applications without notice) and [rule 309](#DLM148222) (documents to be filed to make certain applications)):
 - (e) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (*see* [rule 338](#DLM148275) – separation order or separation agreement, [rule 339](#DLM148277) – marriage or civil union certificate, and [rule 344](#DLM148287) – affidavit of financial means and their sources):
 - (f) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see* [rule 408(a)](#DLM150113) – medical or other report in support of application to be filed).
 
 <details><summary>Amendment history</summary>
 
+- Rule 22: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 22(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 22(d): replaced, on 1 July 2019, by [rule 10](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193979) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 22(e): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -603,7 +683,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 - (a) the delay that would be caused by making the application on notice would or might entail,—
   - (i) in proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004, serious injury or undue hardship, or risk to the personal safety of the applicant or any child of the applicant's family, or both; and
-  - (ii) in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), a risk of harm or undue hardship to the applicant or any child of the applicant's family, or both; and
+  - (ii) in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), a risk of harm or undue hardship to the applicant or any child of the applicant's family, or both; and
   - (iii) in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), irreparable injury; or
 - (b) the application affects the applicant only, or is in respect of a routine matter, or is about a matter that does not affect the interests of any other person; or
 - (c) every person in respect of whom the order is sought has either died or cannot be found.
@@ -611,6 +691,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 <details><summary>Amendment history</summary>
 
 - Rule 24(2)(a)(i): amended, on 31 March 2014, by [rule 10](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884218) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 24(2)(a)(ii): amended, on 1 July 2019, by [rule 11](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193980) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -650,11 +731,11 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 (1) If some or all of the parties to an application under a family law Act (the **later application**) were parties to an application made earlier to a different court under that Act or under a former Act that corresponds to that Act (the **earlier application**), the later application must show—
 
 - (a) the location of the court in which the earlier application or applications were made (if known to the applicant); and
-- (b) the file number of the earlier application or, if the applicant does not know the file number, any information that may help the Registrar to find it out.
+- (b) the file number of the earlier application or, if the applicant does not know the file number, any information that may help a Registrar to find it out.
 
 (2) If the earlier application and the later application were made under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or a former Act that corresponds to that Act, subclause (1) applies only if those applications are made in respect of the same child or young person.
 
-(3) If the later application is made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), the reference in subclause (1) to “the earlier application” must be read as if it includes references to applications for an order under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or under the Guardianship Act 1968 or under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232).
+(3) If the later application is made under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), the reference in subclause (1) to “the earlier application” must be read as if it includes references to applications for an order under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or under the Guardianship Act 1968 or under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232).
 
 (4) Nothing in this rule limits [rule 433](#DLM150153) (transfer of documents relating to earlier application).
 
@@ -662,7 +743,9 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 <details><summary>Amendment history</summary>
 
+- Rule 26(1)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 26(2): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 26(3): amended, on 1 July 2019, by [rule 12](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193981) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 26(3): amended, on 1 July 2005, by [rule 8](../2005/101-family-courts-amendment-rules-2005.md#DLM326614) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -673,39 +756,54 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 Every document or form to be filed must comply with applicable requirements stated or referred to in [rules 63 to 74](#DLM144750) (shape, etc, of documents to be filed), for example,—
 
-- (a) if the document is not a document referred to in [rule 72(4)](#DLM144760), it must have a front page in [form G 1](#DLM2512079) (of Schedule 1) stating an address for service; and
+- (a) if the document is not a document referred to in [rule 72(4)](#DLM144760), it must have a front page stating an address for service; and
 - (b) if the document is the first document filed by, or on behalf of, a party, it must have on that front page the memorandum required by [rule 82](#DLM144775) (memorandum to be on front page with first document filed).
+
+<details><summary>Amendment history</summary>
+
+- Rule 27(a): amended, on 1 July 2019, by [rule 13](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193982) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Where applications to be made
 
 <a id="DLM144189"></a>
 
-#### 28 Applications to be filed in proper court
+#### 28 Applications to be filed in proper office of the court
 
 (1) Unless an Act or another of these rules requires otherwise, every application must be filed—
 
-- (a) in the court nearest to where the applicant (or any one of the applicants) resides; or
-- (b) in the court nearest to where the person who may oppose, or be interested in, or be likely to be affected by, the application (or, if there are 2 or more persons of that kind, any one of those persons) resides; or
-- (c) in the court that is specified in a written consent that is signed by each person who may oppose, or be interested in, or be likely to be affected by, the application.
+- (a) in the office of the court nearest to where the applicant (or any one of the applicants) resides; or
+- (b) in the office of the court nearest to where the person who may oppose, or be interested in, or be likely to be affected by, the application (or, if there are 2 or more persons of that kind, any one of those persons) resides; or
+- (c) in the office of the court that is specified in a written consent that is signed by each person who may oppose, or be interested in, or be likely to be affected by, the application.
 
-(2) Subclause (1) does not apply to the following appeals and applications (which must each be filed or made in the court nearest the Registrar-General's office):
+(2) Subclause (1) does not apply to the following appeals and applications (which must each be filed or made in the office of the court nearest the Registrar-General's office):
 
-- (a) appeals to the court under section [15A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or [section 18(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995:
-- (b) applications to the court under [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act.
+- (a) appeals to the office of the court under section [15A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or [section 18(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995:
+- (b) applications to the office of the court under [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act.
 
-(3) [Part 5](#DLM147518) contains special rules about the proper court for the following applications:
+(3) [Part 5](#DLM147518) contains special rules about the proper office of the court for the following applications:
 
 - (a) applications under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) if the Commissioner is a party (*see* [rule 261](#DLM147557)); and
 - (b) applications under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 277](#DLM147580)); and
-- (c) applications under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (*see* [rule 312](#DLM148225)); and
+- (c) applications under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) (*see* [rule 312](#DLM148225)); and
 - (d) applications under, and certain applications filed with or in relation to applications under, [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 (*see* [rule 340](#DLM148280)); and
 - (e) applications under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see* [rule 390](#DLM149189)); and
 - (f) applications under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see* [rule 407](#DLM150112)).
 
 <details><summary>Amendment history</summary>
 
+- Rule 28 heading: amended, on 1 July 2019, by [rule 50(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 28(1)(a): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 28(1)(b): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 28(1)(c): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 28(2): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 28(2)(a): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(2)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Rule 28(2)(b): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 28(3): amended, on 1 July 2019, by [rule 50(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194102) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 28(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 28(3)(c): replaced, on 1 July 2019, by [rule 14](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193983) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -719,18 +817,29 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 <a id="DLM144192"></a>
 
-#### 30 Procedure if applications presented or accepted for filing in wrong court
+#### 30 Procedure if applications presented or accepted for filing in wrong office of the court
 
-(1) A Registrar who considers that the documents to be filed to make an application have been presented for filing in the wrong court may decline to accept them for filing.
+(1) A Registrar who considers that the documents to be filed to make an application have been presented for filing in the wrong office of the court may decline to accept them for filing.
 
-(2) An applicant who disagrees with the Registrar about whether the court is the proper court in which to make the application may, by an interlocutory application for the purpose, apply for a direction from a Judge that the applicant is entitled to make the application in that court.
+(2) An applicant who disagrees with the Registrar about whether the office of the court is the proper office of the court in which to make the application may, by an interlocutory application for the purpose, apply for a direction from a Judge that the applicant is entitled to make the application in that office of the court.
 
-(3) If an application is filed in the wrong court, a Judge may, on his or her own initiative or an interlocutory application for the purpose, direct that the proceedings—
+(3) If an application is filed in the wrong office of the court, a Judge may, on his or her own initiative or an interlocutory application for the purpose, direct that the proceedings—
 
-- (a) be transferred to the proper court; or
-- (b) may continue in the court in which they have been commenced, in which case no later objection may be taken on the grounds that the proceedings are being conducted in the wrong court.
+- (a) be transferred to the proper office of the court; or
+- (b) may continue in the office of the court in which they have been commenced, in which case no later objection may be taken on the grounds that the proceedings are being conducted in the wrong office of the court.
 
 (4) A direction under subclause (3) may be subject to any terms or conditions the Judge thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Rule 30 heading: amended, on 1 July 2019, by [rule 51(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(1): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(2): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(3): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(3)(a): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 30(3)(b): amended, on 1 July 2019, by [rule 51(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194103) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM144193"></a>
 
@@ -741,13 +850,14 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 - (a) decline to accept them for filing; or
 - (b) decline to accept them for filing, but explain to the applicant, and ask the applicant to do, what is necessary to put them in order for filing.
 
-(1A) An information sheet required to be filed under [rule 20(1)(b)](#DLM144174) that is not on yellow paper is in order and must, when presented for filing, be accepted by the Registrar.
+(1A) An information sheet required to be filed under [rule 20(1)(b)](#DLM144174) that is not on yellow paper is in order and must, when presented for filing, be accepted by a Registrar.
 
 (2) A person who is dissatisfied with a Registrar's decision under subclause (1) may make an interlocutory application without notice to a Judge to have the decision varied or rescinded.
 
 <details><summary>Amendment history</summary>
 
 - Rule 31(1A): inserted, on 7 August 2008, by [rule 6](../2008/207-family-courts-amendment-rules-2008.md#DLM1425814) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 31(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -776,20 +886,22 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 - (d) any affidavits filed with the application; and
 - (e) any other document required to be issued for service on each person of that kind by a special rule contained in [Part 5](#DLM147518) (for example, by [rule 408(b)](#DLM150113)).
 
-(4) Subclauses (2) and (3) do not apply where the Registrar accepts for filing an application on notice for a separation order made under [section 20](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40243) of the Family Proceedings Act 1980 (*see* instead [rules 341](#DLM148282) and [342](#DLM148283)).
+(4) Subclauses (2) and (3) do not apply where a Registrar accepts for filing an application on notice for a separation order made under [section 20](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40243) of the Family Proceedings Act 1980 (*see* instead [rules 341](#DLM148282) and [342](#DLM148283)).
 
 (5) A Judge may, on his or her own initiative or on an interlocutory application for the purpose, order that a copy of an affidavit issued for service under subclause (2)(c)—
 
 - (a) not be served on any or all of the persons required or intended to be served with the application; or
 - (b) not be served on any or all of those persons for the time being.
 
-(6) An applicant who has made an application on notice or the Registrar may, under [rules 77 to 79](#DLM144768), amend the application.
+(6) An applicant who has made an application on notice or a Registrar may, under [rules 77 to 79](#DLM144768), amend the application.
 
 <details><summary>Amendment history</summary>
 
 - Rule 32(1): replaced, on 1 November 2009, by [rule 5(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 32(2): replaced, on 1 November 2009, by [rule 5(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 32(4): replaced, on 1 November 2009, by [rule 5(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374320) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 32(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 32(6): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -802,7 +914,13 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 - (a) fix a date and time for the hearing of the application; and
 - (b) inform the applicant of the date and time fixed for the hearing.
 
-(2) An applicant who has made an application without notice or the Registrar may, under [rules 77 to 79](#DLM144768), amend the application.
+(2) An applicant who has made an application without notice or a Registrar may, under [rules 77 to 79](#DLM144768), amend the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 33(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM144197"></a>
 
@@ -810,9 +928,15 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 If an application without notice is made, and an order is made on the application,—
 
-- (a) the Registrar must, if the applicant was not present at the hearing of the application, make a copy of the order available to the applicant without delay:
+- (a) a Registrar must, if the applicant was not present at the hearing of the application, make a copy of the order available to the applicant without delay:
 - (b) a copy of the order must, under [rule 101](#DLM145600) (documents to be served), be served on every person against whom the order is made:
 - (c) each person against whom the order is made may, at any time, make an interlocutory application to a Judge to have the order varied or rescinded.
+
+<details><summary>Amendment history</summary>
+
+- Rule 34(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Before any hearing
 
@@ -1050,7 +1174,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A party to an application may get more information, or get an admission, from another party to the proceedings, or a person who is not a party to the proceedings, by—
 
-- (a) filing and serving on the other party interrogatories, under the provisions of the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) specified in [rule 137(2)](#DLM145668):
+- (a) filing and serving on the other party interrogatories, under the provisions of the [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) specified in [rule 137(2)](#DLM145668):
 - (b) issuing to the other party, under [rule 138](#DLM145669), a notice to admit facts:
 - (c) issuing to the other party, under [rule 139](#DLM145670), a notice requiring the other party to file in court and serve on each person served with the proceedings further particulars:
 - (d) applying to the Judge (*see* [rules 140 to 152](#DLM145672)) for an order for discovery of documents that—
@@ -1073,7 +1197,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Rule 47(1)(a): amended, on 1 July 2014, by [rule 7](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095317) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 47(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1117,22 +1241,24 @@ The following rules apply in respect of affidavits:
 
 #### 51 Witness entitled to expenses
 
-(1) A witness attending a court on a witness summons or any other person giving evidence in the proceedings is entitled to receive, from the party calling him or her, a sum for fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
+(1) A witness attending the court on a witness summons or any other person giving evidence in the proceedings is entitled to receive, from the party calling him or her, a sum for fees, allowances, and travelling expenses in accordance with the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
 
 (2) The court may, on an interlocutory application for the purpose,—
 
 - (a) disallow the whole or part of that sum; or
 - (b) order that subclause (1) does not apply.
 
-(3) Subclause (1) does not apply to a person called as a witness by a court under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (including persons to whom that section applies by virtue of [section 51O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or [78(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act).
+(3) Subclause (1) does not apply to a person called as a witness by the court under [section 169](../../../act/public/2018/46-family-violence-act-2018.md#LMS113244) of the Family Violence Act 2018 (including persons to whom that section applies by virtue of [section 150(5)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113223), [208](../../../act/public/2018/46-family-violence-act-2018.md#LMS113316), or [209](../../../act/public/2018/46-family-violence-act-2018.md#LMS113317) of that Act).
 
-(4) Nothing in subclause (3) limits [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md) of the Domestic Violence (General) Regulations 1996.
+(4) Nothing in subclause (3) limits [regulations 8 to 10](../2019/96-family-violence-regulations-2019.md#LMS194761) of the Family Violence Regulations 2019.
 
 SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 51(3): amended, on 1 October 2014, by [rule 5](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160109) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 51(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 51(3): replaced, on 1 July 2019, by [rule 15](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193984) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 51(4): replaced, on 1 July 2019, by [rule 15](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193984) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1140,13 +1266,13 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 52 Conferences
 
-(1) A party to proceedings or the Judge may (under the following rules or under the provisions of the family law Acts referred to in those rules) ask the Registrar to arrange for the following conferences, chaired by a Judge, to be convened:
+(1) A party to proceedings or the Judge may (under the following rules or under the provisions of the family law Acts referred to in those rules) ask a Registrar to arrange for the following conferences, chaired by a Judge, to be convened:
 
 - (a) ([rules 292 to 295](#DLM147597)) a [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) mediation conference or judicial conference:
 - (b) *\[Revoked\]*
 - (c) ([rule 413](#DLM150118)) a [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) pre-hearing conference.
 
-(2) The Judge may at any time before or during the hearing of an application, either on his or her own initiative or on an interlocutory application for the purpose by a party, direct the Registrar to arrange for—
+(2) The Judge may at any time before or during the hearing of an application, either on his or her own initiative or on an interlocutory application for the purpose by a party, direct a Registrar to arrange for—
 
 - (a) a judicial conference to be convened under [rule 174](#DLM146709); or
 - (b) a settlement conference to be convened under [rule 178](#DLM146713).
@@ -1156,14 +1282,17 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) on such terms as the Judge thinks fit; and
 - (b) whether or not a conference referred to in subclause (1) has been convened.
 
-(3) Nothing in this rule limits the court's power, on an application under [section 38](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Property (Relationships) Act 1976, to appoint the Registrar of the court, or another person the court thinks fit, to make an inquiry into the matters of fact in issue between the parties, and to report on them to the court.
+(3) Nothing in this rule limits the court's power, on an application under [section 38](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Property (Relationships) Act 1976, to appoint a Registrar of the court, or another person the court thinks fit, to make an inquiry into the matters of fact in issue between the parties, and to report on them to the court.
 
 <details><summary>Amendment history</summary>
 
+- Rule 52(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 52(1)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 52(1)(b): revoked, on 31 March 2014, by [rule 13](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884221) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 52(2): replaced, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 52(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 52(2A): inserted, on 1 November 2009, by [rule 8](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374324) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 52(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1179,7 +1308,7 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 52A Judge may require Registrar to fix date and time for hearing of application
 
-(1) A Judge may, at any time on his or her own initiative, direct the Registrar to fix a date and time for the hearing of an application.
+(1) A Judge may, at any time on his or her own initiative, direct a Registrar to fix a date and time for the hearing of an application.
 
 (2) After a Judge gives a direction under subclause (1), the Registrar must—
 
@@ -1192,6 +1321,7 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 52A: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 52A(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1209,16 +1339,16 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (ii) a settlement conference:
   - (iii) a judicial conference.
 
-(2) The Registrar must fix a date and time for the hearing of an application if there is filed an application for fixture in [form G 17](#DLM2512095) that is signed by, or on behalf of, all parties.
+(2) A Registrar must fix a date and time for the hearing of an application if there is filed an application for fixture in [form G 17](#DLM2512095) that is signed by, or on behalf of, all parties.
 
-(3) The Registrar may fix a date and time for the hearing of an application even though the application for fixture is not signed by all of the parties if the Registrar is satisfied that the parties who have not signed the application—
+(3) A Registrar may fix a date and time for the hearing of an application even though the application for fixture is not signed by all of the parties if the Registrar is satisfied that the parties who have not signed the application—
 
 - (a) have refused to do so; and
 - (b) have no reasonable reason for that refusal.
 
 (4) A Registrar who fixes a date and time under subclause (2) or (3) must note on the application for fixture that he or she has done so.
 
-(5) The Registrar must give notice of the date and time of the hearing of the application to—
+(5) A Registrar must give notice of the date and time of the hearing of the application to—
 
 - (a) the parties; and
 - (b) any person (not being a party) who has filed a notice of intention to appear.
@@ -1226,6 +1356,9 @@ SR 1996/148 [r 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 52B: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 52B(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 52B(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 52B(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1245,7 +1378,7 @@ After receiving a notice under [rule 52A(2)(c)(i)](#DLM3004205) or [52B(5)(a)](#
 
 #### 52D Only certain steps may be taken after notice of hearing date given
 
-(1) After the Registrar has given notice of the date and time fixed for the hearing of an application, a party may only do the following:
+(1) After a Registrar has given notice of the date and time fixed for the hearing of an application, a party may only do the following:
 
 - (a) file—
   - (i) an application for leave under subclause (2):
@@ -1261,6 +1394,7 @@ After receiving a notice under [rule 52A(2)(c)(i)](#DLM3004205) or [52B(5)(a)](#
 <details><summary>Amendment history</summary>
 
 - Rule 52D: inserted, on 27 May 2010, by [rule 5](../2010/97-family-courts-amendment-rules-2010.md#DLM2912047) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 52D(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1278,7 +1412,7 @@ After receiving a notice under [rule 52A(2)(c)(i)](#DLM3004205) or [52B(5)(a)](#
 
 #### 54 Ascertaining wishes or views of child or young person
 
-If a court is required, or considers it necessary or desirable, to ascertain the wishes of a child or young person at any hearing of any application, the court may—
+If the court is required, or considers it necessary or desirable, to ascertain the wishes of a child or young person at any hearing of any application, the court may—
 
 - (a) order that any party to the proceedings, and the lawyers or other persons representing a party or the child or young person, be excluded from the hearing for so long as may be necessary to ascertain those wishes or views; or
 - (b) direct when and where the Judge will ascertain those wishes or views.
@@ -1286,6 +1420,7 @@ If a court is required, or considers it necessary or desirable, to ascertain the
 <details><summary>Amendment history</summary>
 
 - Rule 54 heading: amended, on 1 July 2005, by [rule 10(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326616) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 54: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 54(a): amended, on 1 July 2005, by [rule 10(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326616) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 54(b): amended, on 1 July 2005, by [rule 10(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326616) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
@@ -1390,7 +1525,7 @@ Certain parties to proceedings have, under the family law Act under which the pr
 
 #### 61 Overview of this Part
 
-(1) This Part contains rules about particular aspects of proceedings in Family Courts.
+(1) This Part contains rules about particular aspects of proceedings in the Family Court.
 
 (2) It should be read with all other Parts of these rules.
 
@@ -1413,6 +1548,7 @@ Certain parties to proceedings have, under the family law Act under which the pr
 
 <details><summary>Amendment history</summary>
 
+- Rule 61(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 61(3): replaced, on 31 March 2014, by [rule 14](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884223) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
@@ -1423,13 +1559,13 @@ Certain parties to proceedings have, under the family law Act under which the pr
 
 #### 62 Forms
 
-(1) The forms to be used in proceedings in a court are those set out in [Schedule 1](#DLM150160), unless—
+(1) The forms to be used in proceedings in the court are those set out in [Schedule 1](#DLM150160), unless—
 
 - (a) a rule in [Part 5](#DLM147518) requires or permits, in proceedings under a particular family law Act, the use of a particular form set out in [Schedules 2 to 9](#DLM150820); or
 - (b) a rule in [Part 5A](#DLM6024533) requires or permits, in proceedings to which that Part applies, the use of a particular form set out in [Schedule 10](#DLM6026323); or
 - (c) the use of an approved form—
   - (i) is required or permitted by a rule in [Part 5A](#DLM6024533) (*see* [rules 62A](#DLM6021237) and [416E](#DLM6024561)); or
-  - (ii) is required by [rule 305(a)](#DLM148218) (*see* [rule 62AB](#DLM6278309)).
+  - (ii) is required by [rule 305(1)(b) or (c)](#DLM148218) (*see* [rule 62AB](#DLM6278309)).
 
 (2) *\[Revoked\]*
 
@@ -1446,7 +1582,9 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Rule 62(1): replaced, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 62(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 62(1)(c): replaced, on 1 October 2014, by [rule 6](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160110) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 62(1)(c)(ii): amended, on 1 July 2019, by [rule 16](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193985) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 62(2): revoked, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 62(3): revoked, on 31 March 2014, by [rule 15](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884224) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
@@ -1482,9 +1620,9 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM6278309"></a>
 
-#### 62AB Approved forms for use in proceedings under Domestic Violence Act 1995
+#### 62AB Approved forms for use in proceedings under Family Violence Act 2018
 
-(1) The Secretary for Justice may approve forms that are required by [rule 305(a)](#DLM148218) to be used by service providers in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+(1) The Secretary for Justice may approve forms that are required by [rule 305(1)(b) and (c)](#DLM148218) to be used by service providers, applicants, parties, and other persons in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300).
 
 (2) The following rules apply to a document that is an approved form:
 
@@ -1496,11 +1634,18 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (3) Every form approved by the Secretary for Justice under this rule—
 
 - (a) must be published on the Ministry of Justice website; and
-- (b) must be available to be downloaded, free of charge, from that Internet site.
+- (b) must be available to be downloaded, free of charge, from that Internet site; and
+- (c) must include a front page, or require the attachment of a front page on an approved form.
+
+(4) Subclause (3)(c) does not apply to a form that is to be used by a service provider.
 
 <details><summary>Amendment history</summary>
 
 - Rule 62AB: inserted, on 1 October 2014, by [rule 7](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160111) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 62AB heading: amended, on 1 July 2019, by [rule 17(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193986) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 62AB(1): replaced, on 1 July 2019, by [rule 17(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193986) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 62AB(3)(c): inserted, on 1 July 2019, by [rule 17(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193986) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 62AB(4): inserted, on 1 July 2019, by [rule 17(4)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193986) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1513,11 +1658,13 @@ SR 1996/148 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 In [rules 64 to 69](#DLM144752), **document** means—
 
 - (a) a prescribed form (other than an information sheet); or
-- (b) an affidavit (but not an exhibit to an affidavit), other than an affidavit made in proceedings to which [Part 5A](#DLM6024533) applies.
+- (b) an affidavit (but not an exhibit to an affidavit), other than an affidavit made—
+  - (i) in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300); or
+  - (ii) in proceedings to which [Part 5A](#DLM6024533) applies.
 
 <details><summary>Amendment history</summary>
 
-- Rule 63(b): amended, on 31 March 2014, by [rule 17](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884227) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 63(b): replaced, on 1 July 2019, by [rule 18](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193987) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1610,8 +1757,11 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A document (other than a document specified in subclause (4)) to be filed by a party to proceedings must have a front page—
 
-- (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 9](#DLM150820); or
-- (b) if no form is prescribed for those particular proceedings, in [form G 1](#DLM2512079) (as set out in Schedule 1).
+- (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 4](#DLM150820) and [6 to 9](#DLM151819); or
+- (b) if no form is prescribed for those particular proceedings, in [form G 1](#DLM2512079) (as set out in Schedule 1); or
+- (c) on an approved form for—
+  - (i) proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300); or
+  - (ii) proceedings to which [Part 5A](#DLM6024533) applies.
 
 (2) If 1 or more of the parties to the proceedings resides in a country other than New Zealand, the words “New Zealand” must appear on the front page after the location of the court where the proceedings have been filed.
 
@@ -1620,9 +1770,9 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The following documents do not need a front page:
 
 - (a) a document tendered in evidence, a certificate, or a report:
-- (b) an information sheet (for example, [form G 7](#DLM2512085), [form CYPF 4](#DLM2512558), [form DV 4A](#DLM6278366) and [form PPPR 14](#DLM2512678)):
-- (c) [form DV 6](#DLM2512575) (information for Police if application made for protection order):
-- (d) an approved form filed in [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) proceedings under [Part 5A](#DLM6024533).
+- (b) an information sheet (for example, [form G 7](#DLM2512085) in Schedule 1, [form CYPF 4](#DLM2512558) in Schedule 4, and [form PPPR 14](#DLM2512678) in Schedule 9).
+- (c) *\[Revoked\]*
+- (d) *\[Revoked\]*
 
 (5) This rule is subject to directions of the court to the contrary (for example, a direction that the address of an applicant or respondent be omitted).
 
@@ -1630,8 +1780,12 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 
 <details><summary>Amendment history</summary>
 
+- Rule 72(1)(a): amended, on 1 July 2019, by [rule 19(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 72(1)(c): inserted, on 1 July 2019, by [rule 19(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 72(4): replaced, on 31 March 2014, by [rule 18](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884228) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
-- Rule 72(4)(b): amended, on 1 October 2014, by [rule 8](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160113) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 74(4)(b): replaced, on 1 July 2019, by [rule 19(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 72(4)(c): revoked, on 1 July 2019, by [rule 19(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 72(4)(d): revoked, on 1 July 2019, by [rule 19(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1639,7 +1793,7 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 
 #### 73 Heading
 
-(1) A document to be issued by a court or Registrar must have a heading—
+(1) A document to be issued by the court or a Registrar must have a heading—
 
 - (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 10](#DLM150820); or
 - (b) if no form is prescribed for those particular proceedings, in [form G 2](#DLM2512080) (as set out in Schedule 1).
@@ -1659,6 +1813,7 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 
 <details><summary>Amendment history</summary>
 
+- Rule 73(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 73(1): amended, on 31 March 2014, by [rule 19(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884229) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 73(1)(a): amended, on 31 March 2014, by [rule 19(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884229) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 73(4): revoked, on 31 March 2014, by [rule 19(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884229) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
@@ -1679,14 +1834,16 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 
 (1) To file a document, the person seeking to file it must—
 
-- (a) present the document for filing at the office of the proper court; and
-- (b) pay any applicable fee that has not been waived or postponed by the Registrar.
+- (a) present this document for filing at the proper office of the court; and
+- (b) pay any applicable fee that has not been waived or postponed by a Registrar.
 
-(2) A document is filed when it is accepted for filing by the Registrar.
+(2) A document is filed when it is accepted for filing by a Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Rule 75: replaced, on 1 March 2014, by [rule 5](../2014/3-family-courts-amendment-rules-2014.md#DLM5883468) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 75(1): replaced, on 1 July 2019, by [rule 52](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194104) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 75(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1696,7 +1853,7 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 
 (1) Any document may be presented for filing at a court office by—
 
-- (a) delivering it to the Registrar by hand; or
+- (a) delivering it to a Registrar by hand; or
 - (b) sending it to the court office by prepaid post.
 
 (2) If the document is an application made without notice or a document required or permitted by a family law Act or these rules to be filed with that kind of application, the document may be presented for filing at a court office—
@@ -1704,11 +1861,13 @@ If a document is the first document filed by, or on behalf of, a party in any pa
 - (a) by either of the ways specified in subclause (1); or
 - (b) by sending it to an electronic system used by the court.
 
-(3) Where a document has been presented for filing in accordance with subclause (2)(b), the Registrar may require that document to also be presented for filing in either of the ways specified in subclause (1).
+(3) Where a document has been presented for filing in accordance with subclause (2)(b), a Registrar may require that document to also be presented for filing in either of the ways specified in subclause (1).
 
 <details><summary>Amendment history</summary>
 
 - Rule 76: replaced, on 1 March 2014, by [rule 6](../2014/3-family-courts-amendment-rules-2014.md#DLM5883470) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 76(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 76(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1761,10 +1920,10 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1A) A lawyer may act for any party to proceedings under any Act, but in proceedings to which [Part 5A](#DLM6024533) applies, a lawyer may act only as provided in [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004.
 
-(2) This rule is subject to enactments that permit or require a court or Registrar to appoint a lawyer for a party, for example,—
+(2) This rule is subject to enactments that permit or require the court or a Registrar to appoint a lawyer for a party, for example,—
 
 - (a) [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Oranga Tamariki Act 1989:
-- (b) [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
+- (b) [section 166](../../../act/public/2018/46-family-violence-act-2018.md#LMS113241) of the Family Violence Act 2018:
 - (c) [section 162](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41840) of the Family Proceedings Act 1980:
 - (d) [section 7](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317243) of the Care of Children Act 2004:
 - (e) [rule 95(4)(a)](#DLM144791).
@@ -1772,7 +1931,9 @@ SR 1996/148 [r 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Rule 80(1A): inserted, on 31 March 2014, by [rule 20](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884230) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 80(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 80(2)(a): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 80(2)(b): replaced, on 1 July 2019, by [rule 20](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193989) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 80(2)(d): replaced, on 1 July 2005, by [rule 11](../2005/101-family-courts-amendment-rules-2005.md#DLM326617) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -1847,14 +2008,15 @@ SR 1992/109 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM5678719"></a>
 
-#### 83A Authority of certain Australian solicitors in certain trans-Tasman proceedings: District Courts Rules 2014 apply
+#### 83A Authority of certain Australian solicitors in certain trans-Tasman proceedings: District Court Rules 2014 apply
 
-[DCR 5.39](../2014/179-district-courts-rules-2014.md#DLM6119682) (relating to authority of certain Australian solicitors in certain Trans-Tasman proceedings) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
+[DCR 5.39](../2014/179-district-courts-rules-2014.md#DLM6119682) (relating to authority of certain Australian solicitors in certain Trans-Tasman proceedings) applies, so far as applicable and with all necessary modifications, to proceedings in the court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 83A: inserted, on 11 October 2013, by [rule 7](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499142) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 83A heading: amended, on 1 July 2014, by [rule 9(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095319) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 83A heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 83A: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 83A: amended, on 1 July 2014, by [rule 9(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095319) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
@@ -1895,7 +2057,7 @@ SR 1992/109 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) the party wishes to change that party's lawyer; or
 - (c) the party for whom a lawyer has acted wishes to act in person.
 
-(1A) In proceedings to which [Part 5A](#DLM6024533) applies, if a lawyer starts to act for a party, or ceases to act for a party, solely as a result of the operation of [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004, the lawyer must notify the Registrar of the change by notice in writing.
+(1A) In proceedings to which [Part 5A](#DLM6024533) applies, if a lawyer starts to act for a party, or ceases to act for a party, solely as a result of the operation of [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004, the lawyer must notify a Registrar of the change by notice in writing.
 
 (2) If the party's address for service after the change of representation will be different from that which applied before the change, the party must also serve a copy of the notice at the address that was, immediately before the change, the party's address for service.
 
@@ -1915,6 +2077,7 @@ SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/
 
 - Rule 87(1): amended, on 31 March 2014, by [rule 22(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 87(1A): inserted, on 31 March 2014, by [rule 22(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884232) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 87(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 87(3)(b): amended, on 1 September 2017, by [rule 5](../2017/189-family-court-amendment-rules-2017.md#DLM7377209) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
@@ -1928,7 +2091,7 @@ SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/
 - (a) the party engages a new lawyer to act for the party under [rule 87](#DLM144780); or
 - (b) the party decides to act in person under [rule 87](#DLM144780); or
 - (ba) in the case of proceedings to which [Part 5A](#DLM6024533) applies, the lawyer ceases, in accordance with [section 7A](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Care of Children Act 2004, to act for the party; or
-- (c) a court, by an order made on an interlocutory application for the purpose by the lawyer, declares that the lawyer is no longer acting for the party.
+- (c) the court, by an order made on an interlocutory application for the purpose by the lawyer, declares that the lawyer is no longer acting for the party.
 
 (2) An application under subclause (1)(c) must—
 
@@ -1947,6 +2110,7 @@ SR 1992/109 [r 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 88(1)(ba): inserted, on 31 March 2014, by [rule 23](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884233) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 88(1)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -1972,48 +2136,62 @@ In [rules 90 to 98](#DLM144786), unless the context otherwise requires,—
 
 <a id="DLM144786"></a>
 
-#### 90 Minor must be represented by next friend or litigation guardian
+#### 90 Minor must be represented by next friend or litigation guardian or authorised approved organisation
 
 (1) A minor under the age of 18 years must not take part in proceedings without—
 
 - (a) a next friend; or
-- (b) a litigation guardian.
+- (b) a litigation guardian; or
+- (c) in relation to a child as defined in [section 8](../../../act/public/2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018 and to whom [section 62](../../../act/public/2018/46-family-violence-act-2018.md#LMS113107) or [140](../../../act/public/2018/46-family-violence-act-2018.md#LMS113212) of that Act applies, an authorised approved organisation.
 
 (2) Subclause (1) does not apply to a minor who—
 
-- (a) is required by an enactment to take part in proceedings without a next friend or litigation guardian (for example, [sections 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and [71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995); or
-- (b) is permitted by an enactment to take part in proceedings without a next friend or litigation guardian (for example, [section 50(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 52](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441913) of the Property (Relationships) Act 1976, [section 158](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41829) of the Family Proceedings Act 1980, [section 225](../../../act/public/1991/142-child-support-act-1991.md#DLM257337) of the Child Support Act 1991, and [section 31(2)(e)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004); or
-- (c) is authorised under [rule 90A](#DLM5972530) to take part in proceedings without a next friend or litigation guardian.
+- (a) is required by an enactment to take part in proceedings without a next friend or litigation guardian or authorised approved organisation; or
+- (b) is permitted by an enactment to take part in proceedings without a next friend or litigation guardian (for example, [section 98(4)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942399) of the District Court Act 2016, [section 52](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441913) of the Property (Relationships) Act 1976, [section 158](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41829) of the Family Proceedings Act 1980, [section 225](../../../act/public/1991/142-child-support-act-1991.md#DLM257337) of the Child Support Act 1991, [section 31(2)(e)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004, and [section 62(2)(b)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113107) or [140(2)(b)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113212) of the Family Violence Act 2018); or
+- (c) is authorised under [rule 90A](#DLM5972530) to take part in proceedings without a next friend or litigation guardian or authorised approved organisation.
 
 SR 2002/261 r 89(2), (4) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.31](../2016/225-high-court-rules-2016.md#DLM6951345)
 
 <details><summary>Amendment history</summary>
 
 - Rule 90: replaced, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 90 heading: amended, on 1 July 2019, by [rule 21(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193990) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90(1)(b): replaced, on 1 July 2019, by [rule 21(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193990) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90(1)(c): inserted, on 1 July 2019, by [rule 21(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193990) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90(2)(a): amended, on 1 July 2019, by [rule 21(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193990) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90(2)(b): amended, on 1 July 2019, by [rule 21(4)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193990) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90(2)(b): amended, on 1 July 2019, by [rule 53](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194105) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90(2)(c): amended, on 1 July 2019, by [rule 21(5)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193990) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
 <a id="DLM5972530"></a>
 
-#### 90A Minor may apply to take part in proceedings without next friend or litigation guardian
+#### 90A Minor may apply to take part in proceedings without next friend or litigation guardian or authorised approved organisation
 
 (1) This rule applies to a minor under the age of 18 years who—
 
-- (a) is not required or permitted by an enactment to take part in proceedings without a next friend or litigation guardian; and
-- (b) is not prohibited by an enactment from taking part in proceedings without a next friend or litigation guardian.
+- (a) is not required or permitted by an enactment to take part in proceedings without a next friend or litigation guardian or authorised approved organisation; and
+- (b) is not prohibited by an enactment from taking part in proceedings without a next friend or litigation guardian or authorised approved organisation.
 
-(2) A minor who wishes to take part in proceedings in his or her own name may apply to the court for authorisation to take part in the proceedings without a next friend or litigation guardian.
+(2) A minor who wishes to take part in proceedings in his or her own name may apply to the court for authorisation to take part in the proceedings without a next friend or litigation guardian or authorised approved organisation.
 
-(3) On an application under subclause (2), the court or Registrar may make an order allowing the minor to take part in the proceedings without a next friend or litigation guardian if the court or Registrar is satisfied that—
+(3) On an application under subclause (2), the court or Registrar may make an order allowing the minor to take part in the proceedings without a next friend or litigation guardian or authorised approved organisation if the court or Registrar is satisfied that—
 
 - (a) the minor is capable of making the decisions required or likely to be required in the proceedings; and
-- (b) no reason exists that would make it in the interests of the minor to be represented by a next friend or litigation guardian.
+- (b) no reason exists that would make it in the interests of the minor to be represented by a next friend or litigation guardian or authorised approved organisation.
 
 1908 No 89 Schedule 2 [r 4.32](../2016/225-high-court-rules-2016.md#DLM6951346)
 
 <details><summary>Amendment history</summary>
 
 - Rule 90A: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 90A heading: amended, on 1 July 2019, by [rule 22(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193991) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90A(1)(a): amended, on 1 July 2019, by [rule 22(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193991) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90A(1)(b): amended, on 1 July 2019, by [rule 22(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193991) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90A(2): amended, on 1 July 2019, by [rule 22(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193991) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90A(3): amended, on 1 July 2019, by [rule 22(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193991) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90A(3)(b): amended, on 1 July 2019, by [rule 22(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193991) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2067,27 +2245,31 @@ SR 2002/261 r 90(1), (3) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.35](../2
 
 <a id="DLM5972533"></a>
 
-#### 90D Appointment of litigation guardian for person to whom section 11 of Domestic Violence Act 1995 applies
+#### 90D Appointment of litigation guardian for person to whom section 67 of the Family Violence Act 2018 applies
 
-(1) This rule applies in respect of a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 applies (that is, a person lacking capacity, and includes a person to whom that section applies by virtue of [section 22(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act).
+(1) This rule applies in respect of a person (**P**) to whom [section 67](../../../act/public/2018/46-family-violence-act-2018.md#LMS113115) of the Family Violence Act 2018 applies (that is, a person lacking capacity as defined in [section 8](../../../act/public/2018/46-family-violence-act-2018.md#LMS112963) of that Act, and includes a person to whom that section applies by virtue of [section 111](../../../act/public/2018/46-family-violence-act-2018.md#LMS113174), [143](../../../act/public/2018/46-family-violence-act-2018.md#LMS113215), [162](../../../act/public/2018/46-family-violence-act-2018.md#LMS113236), or [178](../../../act/public/2018/46-family-violence-act-2018.md#LMS113256) of that Act).
 
-(2) The court or Registrar may appoint a litigation guardian for a person to whom this rule applies if the court or Registrar is satisfied that the litigation guardian—
+(2) The court or Registrar may appoint a litigation guardian for P if the court or Registrar is satisfied—
 
-- (a) is able fairly and competently to conduct proceedings on behalf of the person; and
-- (b) does not have interests adverse to those of the person; and
-- (c) consents to being a litigation guardian.
+- (a) that [section 67(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113115) of that Act has been complied with for the appointment; and
+- (b) that it is in P’s best interests to make the appointment; and
+- (c) that the proposed appointee—
+  - (i) is 18 years old or over; and
+  - (ii) is not incapacitated (as defined in [section 69(5)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120) of that Act); and
+  - (iii) consents in writing to the appointment; and
+- (d) that the proposed appointee is able fairly and competently to conduct proceedings on behalf of P; and
+- (e) that the proposed appointee does not have interests adverse to those of P, and so that there is unlikely to be any conflict between the interests of the proposed appointee and P’s interests; and
+- (f) that the proposed appointee has filed in the court an undertaking to be responsible for any costs awarded against P in the proceedings.
 
-(3) The court or Registrar may appoint a litigation guardian under subclause (2) if an interlocutory application for the purpose has been made with or without notice, in [form DV 7](#DLM2512576),—
+(3) The court or Registrar may appoint a litigation guardian under subclause (2) if an interlocutory application for the purpose has been made (with or without notice), on an approved form,—
 
 - (a) by the proposed litigation guardian; or
 - (b) by a party to the proceedings; or
 - (c) by any other person, with the leave of the court.
 
-SR 2002/261 r 90(2), (3) (pre-1 March 2014)
-
 <details><summary>Amendment history</summary>
 
-- Rule 90D: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 90D: replaced, on 1 July 2019, by [rule 23](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193994) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2111,7 +2293,7 @@ SR 2002/261 r 89(2A), (2B) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.30](..
 
 #### 90F Appointment of litigation guardian for incapacitated person
 
-(1) This rule applies if an incapacitated person does not have a litigation guardian within the meaning of paragraph (a)(ii) of the definition of litigation guardian in [rule 8](#DLM144114).
+(1) This rule applies if an incapacitated person does not have a litigation guardian within the meaning of paragraph (a) of the definition of litigation guardian in [rule 8](#DLM144114).
 
 (2) The court or Registrar may appoint a litigation guardian if the court or Registrar is satisfied that—
 
@@ -2133,22 +2315,27 @@ SR 2002/261 r 90(3A), (3B), (3C) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.
 <details><summary>Amendment history</summary>
 
 - Rule 90F: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 90F(1): amended, on 1 July 2019, by [rule 24](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193995) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
 <a id="DLM5972536"></a>
 
-#### 90G Notification of appointment
+#### 90G Notification of appointment or of authorisation of approved organisation
 
 (1) A person appointed under [rule 90C](#DLM5972532), [90D](#DLM5972533), or [90F](#DLM5972535) as a litigation guardian for a party to a proceeding must give notice of the appointment to other parties in the proceeding as soon as practicable after the appointment.
 
 (2) A person appointed as a guardian *ad litem* for a person under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 must file in the court a copy of the order appointing him or her in that capacity unless [rule 92](#DLM144788) applies.
+
+(3) An approved organisation that is authorised by [section 74](../../../act/public/2018/46-family-violence-act-2018.md#LMS113128) of the Family Violence Act 2018 to make under [section 62](../../../act/public/2018/46-family-violence-act-2018.md#LMS113107), [67](../../../act/public/2018/46-family-violence-act-2018.md#LMS113115), [69](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120), [140](../../../act/public/2018/46-family-violence-act-2018.md#LMS113212), or [143](../../../act/public/2018/46-family-violence-act-2018.md#LMS113215) of that Act, on behalf of a child or person, an application (made with or without notice) for an order gives notice of the authorisation to other parties in the proceeding by complying with section 74(2) of that Act.
 
 SR 2002/269 r 90(5) (pre-1 March 2014); 1908 No 89 Schedule 2 [r 4.37](../2016/225-high-court-rules-2016.md#DLM6951351)
 
 <details><summary>Amendment history</summary>
 
 - Rule 90G: inserted, on 1 March 2014, by [rule 7](../2014/3-family-courts-amendment-rules-2014.md#DLM5883432) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 90G heading: amended, on 1 July 2019, by [rule 25(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193996) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 90G(3): inserted, on 1 July 2019, by [rule 25(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193996) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2199,19 +2386,16 @@ SR 1992/109 [rr 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM144788"></a>
 
-#### 92 Family Courts appointing guardians *ad litem* or managers for proceedings in District Courts
+#### 92 Family Court appointing guardians *ad litem* or managers for proceeding in District Court
 
-If, for the purpose of particular proceedings in a District Court, a Family Court makes an order under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 appointing a guardian *ad litem* to, or a manager for, a person,—
+If, for the purpose of particular proceedings in the District Court, the Family Court makes an order under [section 10(1)(i)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126583) of the Protection of Personal and Property Rights Act 1988 appointing a guardian *ad litem* to, or a manager for, a person,—
 
-- (a) the Registrar of the Family Court must send a copy of that order to the Registrar of the District Court in which the proceedings are to be, or have been, commenced; and
-- (b) the guardian *ad litem* or manager need not comply with the duty under [rule 90G](#DLM5972536) or [rule 91(1)](#DLM144787) to file a copy of the order.
-
-SR 1992/109 [r 94(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+- (a) a Registrar of the Family Court must send a copy of that order to a Registrar of the office of the District Court in which the proceedings are to be, or have been, commenced; and
+- (b) the guardian *ad litem* or manager need not comply with the duty under [rule 90G(2)](#DLM5972536) or [91(1)](#DLM144787) to file a copy of the order.
 
 <details><summary>Amendment history</summary>
 
-- Rule 92: amended, on 7 August 2008, by [rule 10](../2008/207-family-courts-amendment-rules-2008.md#DLM1425818) of the Family Courts Amendment Rules 2008 (SR 2008/207).
-- Rule 92(b): amended, on 1 March 2014, by [rule 9](../2014/3-family-courts-amendment-rules-2014.md#DLM5883489) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 92: replaced, on 1 July 2019, by [rule 54](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194107) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2250,7 +2434,7 @@ SR 1992/109 [r 125](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) costs awarded against the party he or she represents; and
 - (b) costs (including solicitor and client costs) paid or incurred by the representative while acting as a representative.
 
-(2) The court or the Registrar may, on the appointment of a representative under [rule 90C](#DLM5972532) or [90D](#DLM5972533) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, order that the representative not be responsible for any costs awarded against the party he or she represents.
+(2) The court or a Registrar may, on the appointment of a representative under [rule 90C](#DLM5972532) or [90D](#DLM5972533) or [section 69](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120) of the Family Violence Act 2018, order that the representative not be responsible for any costs awarded against the party he or she represents.
 
 (3) A representative may, by an interlocutory application, apply to the court for an order that the representative—
 
@@ -2268,6 +2452,8 @@ SR 1992/109 [rr 84(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <details><summary>Amendment history</summary>
 
+- Rule 95(2): amended, on 1 July 2019, by [rule 26](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193997) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 95(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 95(2): amended, on 1 March 2014, by [rule 10](../2014/3-family-courts-amendment-rules-2014.md#DLM5883490) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 95(3)(b)(i): amended, on 7 August 2008, by [rule 12(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425820) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 95(4)(b): amended, on 7 August 2008, by [rule 12(2)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425820) of the Family Courts Amendment Rules 2008 (SR 2008/207).
@@ -2295,22 +2481,25 @@ SR 1992/109 [r 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) A representative who retires must, if an opposite party requires, give security for some or all of the costs incurred by the party represented by the representative unless the court orders otherwise.
 
-(3) A court that considers it appropriate to do so may order that a person be removed as a party's representative.
+(3) The court may order that a person be removed as a party’s representative if the court considers that it is appropriate to do so.
 
-(4) A court that makes an order under subclause (3) may also order that the representative give to the party represented by the representative, or to an opposite party, security for some or all of the costs already incurred in the proceedings.
+(4) If the court makes an order under subclause (3), it may also order that the representative give to the party represented by the representative, or to an opposite party, security for some or all of the costs already incurred in the proceedings.
 
 (5) If a party's representative in proceedings dies, retires, or is removed, and [rule 98](#DLM144794) does not apply to the party, no further steps may be taken in the proceedings until another person has been appointed as—
 
 - (a) the party's representative in the proceedings; or
 - (b) a manager.
 
-(6) In the case of a person appointed as a representative under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, subclause (5) is subject to section 12(5) of that Act.
+(6) *\[Revoked\]*
 
 SR 1992/109 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Rule 97(3): replaced, on 1 July 2019, by [rule 55(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194108) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 97(4): amended, on 1 July 2019, by [rule 55(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194108) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 97(5)(a): amended, on 1 March 2014, by [rule 11](../2014/3-family-courts-amendment-rules-2014.md#DLM5883491) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 97(6): revoked, on 1 July 2019, by [rule 27](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193998) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2321,8 +2510,8 @@ SR 1992/109 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) This rule applies to the following parties for whom a representative or manager has been appointed or is acting:
 
 - (a) a person who was a minor but who has turned 18 years of age:
-- (b) a minor taking part in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) if the minor marries or enters into a civil union or turns 17 years of age:
-- (c) a person for whom a representative is appointed under [rule 90D](#DLM5972533) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 if the person ceases to be a person to whom [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or section 12 of that Act applies:
+- (b) *\[Revoked\]*
+- (c) a person for whom a representative is appointed under [rule 90D](#DLM5972533) or [section 69](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120) of the Family Violence Act 2018 if the person ceases to be a person to whom [section 67](../../../act/public/2018/46-family-violence-act-2018.md#LMS113115) or [69](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120) of that Act applies:
 - (d) a person who has been an incapacitated person if the person is no longer incapacitated:
 - (e) a person who, under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), has a manager empowered to take part in the proceedings for the person if, under [section 34](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127026) of that Act,—
   - (i) the person ceases to be subject to a property order; or
@@ -2333,16 +2522,17 @@ SR 1992/109 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) any further steps in the proceedings must be taken by the party and not by the party's representative or manager; and
 - (b) the party becomes responsible for all the costs associated with the proceedings (including solicitor and client costs) as if the party had been responsible for the costs when the proceedings began.
 
-(3) In the case of a person of the kind specified in subclause (1)(c), subclause (2)(a) is subject to [section 12(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+(3) *\[Revoked\]*
 
 SR 1992/109 [rr 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 98(1)(a): amended, on 1 July 2014, by [rule 10](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095320) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
-- Rule 98(1)(b): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Rule 98(1)(c): amended, on 1 March 2014, by [rule 12](../2014/3-family-courts-amendment-rules-2014.md#DLM5883492) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 98(1)(b): revoked, on 1 July 2019, by [rule 28(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193999) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 98(1)(c): replaced, on 1 July 2019, by [rule 28(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193999) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 98(1)(d): replaced, on 7 August 2008, by [rule 13](../2008/207-family-courts-amendment-rules-2008.md#DLM1425821) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 98(3): revoked, on 1 July 2019, by [rule 28(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193999) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2386,7 +2576,7 @@ Unless an Act or these rules provide otherwise, a Registrar who is required to g
 
 #### 101 Documents to be served
 
-(1) If no other person is required to do so by an Act or these rules, the Registrar must serve, or cause to be served, without delay, the following documents:
+(1) If no other person is required to do so by an Act or these rules, a Registrar must serve, or cause to be served, without delay, the following documents:
 
 - (a) the documents issued for service under [rule 32(2)(c)](#DLM144194) or [Part 5A](#DLM6024533):
 - (b) any summons issued under a family law Act or these rules:
@@ -2395,15 +2585,18 @@ Unless an Act or these rules provide otherwise, a Registrar who is required to g
 - (e) any notice required to be served under a family law Act or these rules:
 - (f) any other document required to be served under a family law Act or these rules, or that the Judge directs must be served.
 
-(2) The Registrar may serve, or cause to be served, any other document he or she considers should be served.
+(2) A Registrar may serve, or cause to be served, any other document he or she considers should be served.
 
-(3) However, the Registrar is not obliged by subclause (1)(a) to serve or cause to be served any documents issued for service under [rule 32(2)(c)](#DLM144194) in relation to an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980.
+(3) However, a Registrar is not obliged by subclause (1)(a) to serve or cause to be served any documents issued for service under [rule 32(2)(c)](#DLM144194) in relation to an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980.
 
 SR 1981/261 [r 39](../1981/261-family-proceedings-rules-1981.md#DLM76347)
 
 <details><summary>Amendment history</summary>
 
+- Rule 101(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 101(1)(a): amended, on 31 March 2014, by [rule 24](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884234) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 101(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 101(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2457,7 +2650,7 @@ A document must not be served on a Sunday, Christmas Day, New Year's Day, Good F
 - (a) it is a witness summons; or
 - (b) it is an interlocutory injunction; or
 - (c) it is an interim order; or
-- (d) it is a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); or
+- (d) it is a protection order under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300); or
 - (e) it is an order or warrant to prevent the removal of a child or young person from New Zealand (for example, an order made or issued—
   - (i) under [section 205](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151666) of the Oranga Tamariki Act 1989; or
   - (ii) under [section 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665), or under [sections 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665) and [118](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317943), of the Care of Children Act 2004); or
@@ -2467,6 +2660,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 104(d): amended, on 1 July 2019, by [rule 29](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194000) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 104(e)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 104(e)(ii): replaced, on 1 July 2005, by [rule 13](../2005/101-family-courts-amendment-rules-2005.md#DLM326619) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
@@ -2481,7 +2675,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) The following must be served by personal service on the person to be served:
 
 - (a) an application under any of the following family law Acts:
-  - (i) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
+  - (i) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
   - (ii) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722):
   - (iii) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
 - (b) a summons issued under any of these rules or a family law Act referred to in paragraph (a).
@@ -2490,6 +2684,7 @@ SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 105(1)(a)(i): amended, on 1 July 2019, by [rule 30](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194001) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 105(1)(a)(iii): replaced, on 1 July 2005, by [rule 14](../2005/101-family-courts-amendment-rules-2005.md#DLM326620) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 
 </details>
@@ -2547,21 +2742,27 @@ SR 1996/148 [r 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) who is normally resident with the person to be served at that place; and
 - (b) who appears to be over the age of 18 years.
 
-(3) Personal service of a document on a person on whose behalf proceedings have been brought by a representative by virtue of [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 must be effected by serving the document, in accordance with these rules,—
+(3) Personal service of a document on a person on whose behalf proceedings have been brought by a representative by virtue of [section 67](../../../act/public/2018/46-family-violence-act-2018.md#LMS113115) of the Family Violence Act 2018 must be effected by serving the document, in accordance with these rules,—
 
 - (a) on that person's representative appointed under [rule 90D](#DLM5972533); or
 - (b) if there is no such representative for the time being, on any adult person with whom the party resides or in whose care he or she is.
 
-(4) Personal service on a person in relation to whom a representative is appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 must be effected by serving the document, in accordance with these rules, on the representative.
+(4) Personal service on a person in relation to whom a representative is appointed under [section 69](../../../act/public/2018/46-family-violence-act-2018.md#LMS113120) of the Family Violence Act 2018 must be effected by serving the document, in accordance with these rules, on the representative.
 
-(5) Nothing in subclause (3) or subclause (4) limits [rule 123](#DLM145641).
+(5) Personal service of a document on a person on whose behalf proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) have been taken by a representative that is an approved organisation authorised to take those proceedings by [section 74](../../../act/public/2018/46-family-violence-act-2018.md#LMS113128) of that Act must be effected by serving the document, in accordance with these rules, on a member, officer, or employee of the representative who is authorised by the organisation to accept service on behalf of the representative.
+
+(6) Nothing in subclause (3), (4), or (5) limits [rule 123](#DLM145641).
 
 SR 1989/295 [r 37(1)(b)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132450); SR 1992/109 [r 219](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 1996/148 [rr 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
 - Rule 107(2): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 107(3): amended, on 1 July 2019, by [rule 31(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194002) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 107(3)(a): amended, on 1 March 2014, by [rule 13](../2014/3-family-courts-amendment-rules-2014.md#DLM5883493) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 107(4): amended, on 1 July 2019, by [rule 31(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194002) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 107(5): replaced, on 1 July 2019, by [rule 31(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194002) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 107(6): inserted, on 1 July 2019, by [rule 31(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194002) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2617,7 +2818,7 @@ SR 1992/109 [r 222](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 112 Personal service on minors
 
-(1) Personal service on a minor who is not authorised by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (as applied by [section 16](../../../act/public/1980/161-family-courts-act-1980.md#DLM42293) of the Family Courts Act 1980) to commence or defend any proceedings may be effected by service in accordance with [rule 107(1)](#DLM145615)—
+(1) Personal service on a minor who is not authorised by [section 98](../../../act/public/2016/49-district-court-act-2016.md#DLM6942399) of the District Court Act 2016 (as applied by [section 16](../../../act/public/1980/161-family-courts-act-1980.md#DLM42293) of the Family Court Act 1980) to commence or defend any proceedings may be effected by service in accordance with [rule 107(1)](#DLM145615)—
 
 - (a) on the minor's representative appointed under these rules; or
 - (b) if no representative has been appointed under these rules, on any adult person with whom the minor resides and under whose care the minor is.
@@ -2628,6 +2829,8 @@ SR 1992/109 [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 112(1): amended, on 1 July 2019, by [rule 56](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194109) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 112(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 112(2): amended, on 7 August 2008, by [rule 15](../2008/207-family-courts-amendment-rules-2008.md#DLM1425823) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 112(2): amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -2635,9 +2838,9 @@ SR 1992/109 [r 228](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM145626"></a>
 
-#### 113 Personal service: District Courts Rules 2014 apply
+#### 113 Personal service: District Court Rules 2014 apply
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
+The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in the court:
 
 - (a) [6.12](../2014/179-district-courts-rules-2014.md#DLM4874308)—personal service on New Zealand corporations:
 - (b) [6.13](../2014/179-district-courts-rules-2014.md#DLM4874309)—personal service in New Zealand on foreign corporations:
@@ -2650,6 +2853,8 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 <details><summary>Amendment history</summary>
 
 - Rule 113: replaced, on 1 July 2014, by [rule 11](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095321) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 113 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 113: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2948,7 +3153,7 @@ SR 1992/109 [rr 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) make an order dispensing altogether with the service required; or
 - (b) make an order for substituted service in [form G 9](#DLM2512087) that changes, in any way, the service required (for example, an order permitting the document to be brought to the notice of the person to be served using social media, or by advertisement in [form G 10](#DLM2512088), or by some other means).
 
-(3) In response to the application, the Registrar may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order of the kind described in subclause (2)(b).
+(3) In response to the application, a Registrar may, if satisfied of the matters specified in subclause (1)(a) to (c), make an order of the kind described in subclause (2)(b).
 
 (4) If an order for substituted service does not dispense altogether with the service required, compliance with the requirements of the order—
 
@@ -2960,6 +3165,7 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 126(2): replaced, on 1 September 2017, by [rule 15](../2017/189-family-court-amendment-rules-2017.md#DLM7377221) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 126(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -2991,7 +3197,7 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (ii) in a certificate attached to the original document, or on a copy of it, signed by the person who served the document; or
 - (b) in either of the ways referred to in subclause (1).
 
-(5) If the document being served is a temporary protection order or a final protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and service is being proved in the manner specified in subclause (1)(b) or subclause (4)(a), the affidavit of service or (as the case requires) endorsement or certificate must also state the time that service took place.
+(5) If the document being served is a temporary protection order or a final protection order under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), and service is being proved in the manner specified in subclause (1)(b) or subclause (4)(a), the affidavit of service or (as the case requires) endorsement or certificate must also state the time that service took place.
 
 SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356); SR 1992/109 [r 218(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -2999,6 +3205,7 @@ SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356
 
 - Rule 127(4): amended, on 1 September 2017, by [rule 16](../2017/189-family-court-amendment-rules-2017.md#DLM7377222) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 127(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Rule 127(5): amended, on 1 July 2019, by [rule 32](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194003) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -3015,12 +3222,13 @@ SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356
 
 - (a) on oath before the court; or
 - (b) by affidavit; or
-- (c) by any other means satisfactory to the Registrar.
+- (c) by any other means satisfactory to a Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Rule 128 heading: amended, on 1 September 2017, by [rule 17(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377223) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 128(2): inserted, on 1 September 2017, by [rule 17(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377223) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 128(2)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -3061,9 +3269,9 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM145652"></a>
 
-#### 130 Service on absentee: District Courts Rules 2014 apply
+#### 130 Service on absentee: District Court Rules 2014 apply
 
-(1) The DCRs set out in subclause (2) apply, so far as applicable and with all necessary modifications, to proceedings in a court under any of the Acts specified in subclause (4).
+(1) The DCRs set out in subclause (2) apply, so far as applicable and with all necessary modifications, to proceedings in the court under any of the Acts specified in subclause (4).
 
 (2) The DCRs referred to in subclause (1) are—
 
@@ -3082,14 +3290,14 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (c) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150):
 - (d) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (e) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
-- (f) [Domestic Violence Act 1995](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
+- (f) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300):
 - (g) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745):
 - (h) [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703):
 - (i) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027):
 - (j) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944):
 - (k) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
-(5) [DCR 6.30](../2014/179-district-courts-rules-2014.md#DLM4874335) (relating to service in convention countries) applies, so far as applicable and with all necessary modifications, to proceedings in a court under any of the following Acts:
+(5) [DCR 6.30](../2014/179-district-courts-rules-2014.md#DLM4874335) (relating to service in convention countries) applies, so far as applicable and with all necessary modifications, to proceedings in the court under any of the following Acts:
 
 - (a) [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232):
 - (b) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722):
@@ -3098,7 +3306,11 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 <details><summary>Amendment history</summary>
 
 - Rule 130: replaced, on 1 July 2014, by [rule 12](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095323) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 130 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 130(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 130(4)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 130(4)(f): amended, on 1 July 2019, by [rule 33](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194004) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 130(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -3112,9 +3324,9 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM145657"></a>
 
-#### 131 Māori and other languages: District Courts Rules 2014 apply
+#### 131 Māori and other languages: District Court Rules 2014 apply
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
+The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in the court:
 
 - (a) [1.15](../2014/179-district-courts-rules-2014.md#DLM4891460)—speaking in Māori:
 - (b) [1.16](../2014/179-district-courts-rules-2014.md#DLM4891461)—translation of documents into te reo Māori:
@@ -3125,6 +3337,8 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 <details><summary>Amendment history</summary>
 
 - Rule 131: replaced, on 1 July 2014, by [rule 13](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095325) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 131 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 131: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -3199,9 +3413,9 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM145663"></a>
 
-#### 134 Change of parties: District Courts Rules 2014 apply
+#### 134 Change of parties: District Court Rules 2014 apply
 
-(1) The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
+(1) The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in the court:
 
 - (a) [4.49](../2014/179-district-courts-rules-2014.md#DLM4874169)—proceeding not to come to end:
 - (b) [4.50](../2014/179-district-courts-rules-2014.md#DLM4874170)—procedure on death, bankruptcy, and devolution:
@@ -3210,11 +3424,14 @@ SR 1992/109 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (e) [4.53](../2014/179-district-courts-rules-2014.md#DLM4874174)—discharge or variation of new parties order:
 - (f) [4.54](../2014/179-district-courts-rules-2014.md#DLM4874176)—change of name.
 
-(2) [DCR 4.49](../2014/179-district-courts-rules-2014.md#DLM4874169) applies subject to [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2) [DCR 4.49](../2014/179-district-courts-rules-2014.md#DLM4874169) applies subject to [section 100](../../../act/public/2016/49-district-court-act-2016.md#DLM6942402) of the District Court Act 2016.
 
 <details><summary>Amendment history</summary>
 
 - Rule 134: replaced, on 1 July 2014, by [rule 14](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095327) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 134 heading: amended, on 1 July 2019, by [rule 57(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194110) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 134(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 134(2): amended, on 1 July 2019, by [rule 57(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194110) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -3270,9 +3487,9 @@ SR 1992/109 [r 385](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM145668"></a>
 
-#### 137 Interrogatories: District Courts Rules 2014 apply
+#### 137 Interrogatories: District Court Rules 2014 apply
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
+The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in the court:
 
 - (a) [8.12](../2014/179-district-courts-rules-2014.md#DLM4874469)—orders that may be made:
 - (b) [8.34](../2014/179-district-courts-rules-2014.md#DLM4874516)—interrogatories by notice:
@@ -3290,6 +3507,8 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 <details><summary>Amendment history</summary>
 
 - Rule 137: replaced, on 1 July 2014, by [rule 15](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095329) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 137 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 137: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -3301,15 +3520,22 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 (2) An admission made in compliance with a notice under this rule—
 
-- (a) may be amended or withdrawn at any time, if a court allows and on any terms the court thinks fit:
+- (a) may be amended or withdrawn at any time, if the court allows and on any terms the court thinks fit:
 - (b) must not be used against the party who made it in proceedings or an interlocutory application other than the proceedings or an interlocutory application for the purpose of which it was made.
 
-(3) The cost of proving the facts required by the notice must, unless a court orders otherwise, be paid by the party on whom the notice was served if that party refuses or neglects to admit the facts set out in the notice—
+(3) The cost of proving the facts required by the notice must, unless the court orders otherwise, be paid by the party on whom the notice was served if that party refuses or neglects to admit the facts set out in the notice—
 
 - (a) within 7 working days after the date of service; or
 - (b) within a longer time allowed for the purpose by the court.
 
 SR 1992/109 [r 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 138(2)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 138(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM145670"></a>
 
@@ -3501,9 +3727,15 @@ SR 1992/109 [r 328](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (a) to produce the document for inspection at a time and place specified in the order; or
 - (b) to serve on any person a copy of all or any part of the document with or without an affidavit verifying the copy by a person who has examined the original and the copy of the document.
 
-(3) Unless a court orders otherwise, an affidavit required under subclause (2) must state whether there are any erasures from, or additions or alterations to, the document copied and, if so, what they are.
+(3) Unless the court orders otherwise, an affidavit required under subclause (2) must state whether there are any erasures from, or additions or alterations to, the document copied and, if so, what they are.
 
 SR 1992/109 [r 329](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 147(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM145680"></a>
 
@@ -3812,9 +4044,15 @@ SR 1992/109 [r 517](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 168 Authority to take affidavits
 
-Unless an affidavit is sworn before a person who is authorised under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to take it, it must not be read or used in proceedings in a court.
+Unless an affidavit is sworn before a person who is authorised under [section 104](../../../act/public/2016/49-district-court-act-2016.md#DLM6942407) of the District Court Act 2016 to take it, it must not be read or used in proceedings in a court.
 
 SR 1992/109 [r 518](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 168: amended, on 1 July 2019, by [rule 58](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194111) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146702"></a>
 
@@ -3859,9 +4097,9 @@ SR 1992/109 [r 506](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM146705"></a>
 
-#### 171 Evidence by deposition: District Courts Rules 2014 apply
+#### 171 Evidence by deposition: District Court Rules 2014 apply
 
-(1) The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
+(1) The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in the court:
 
 - (a) [9.17](../2014/179-district-courts-rules-2014.md#DLM4874571)—order for examination of witness or for letters of request:
 - (b) [9.20](../2014/179-district-courts-rules-2014.md#DLM4874575)—procedure for examination before examiner:
@@ -3870,22 +4108,24 @@ SR 1992/109 [r 506](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) *\[Revoked\]*
 
-(3) The fact that an examination is pending under [DCRs 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) or [9.20](../2014/179-district-courts-rules-2014.md#DLM4874575), as applied to proceedings in a court, does not suspend or prevent the exercise by a Judge or Registrar of a power or jurisdiction that he or she would otherwise possess in respect of the application.
+(3) The fact that an examination is pending under [DCRs 9.17](../2014/179-district-courts-rules-2014.md#DLM4874571) or [9.20](../2014/179-district-courts-rules-2014.md#DLM4874575), as applied to proceedings in the court, does not suspend or prevent the exercise by a Judge or Registrar of a power or jurisdiction that he or she would otherwise possess in respect of the application.
 
 SR 1996/148 [r 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 171 heading: amended, on 1 July 2014, by [rule 16(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 171 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 171(1): replaced, on 1 July 2014, by [rule 16(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 171(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 171(2): revoked, on 1 July 2014, by [rule 16(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 171(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 171(3): amended, on 1 July 2014, by [rule 16(3)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095331) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
 
 <a id="DLM146706"></a>
 
-#### 172 Taking evidence outside New Zealand: District Courts Rules 2014 apply
+#### 172 Taking evidence outside New Zealand: District Court Rules 2014 apply
 
 (1) The following DCRs apply, so far as applicable and with all necessary modifications:
 
@@ -3899,7 +4139,7 @@ SR 1996/148 [r 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Rule 172 heading: amended, on 1 July 2014, by [rule 17(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095332) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 172 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 172(1): replaced, on 1 July 2014, by [rule 17(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095332) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
@@ -3926,14 +4166,15 @@ In [rules 173A to 173E](#DLM2524725), unless the context otherwise requires, ter
 
 <a id="DLM2524725"></a>
 
-#### 173A Leave to serve New Zealand subpoena on witness in Australia: District Courts Rules 2014 apply
+#### 173A Leave to serve New Zealand subpoena on witness in Australia: District Court Rules 2014 apply
 
-[DCR 9.51](../2014/179-district-courts-rules-2014.md#DLM6117353) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
+[DCR 9.51](../2014/179-district-courts-rules-2014.md#DLM6117353) applies, so far as applicable and with all necessary modifications, to proceedings in the court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 173A: replaced, on 11 October 2013, by [rule 13](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499151) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 173A heading: amended, on 1 July 2014, by [rule 18(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095333) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 173A heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 173A: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 173A: amended, on 1 July 2014, by [rule 18(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095333) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
@@ -3996,14 +4237,15 @@ A certificate under [section 161](../../../act/public/2006/69-evidence-act-2006.
 
 <a id="DLM2524729"></a>
 
-#### 173E Evidence and submissions by remote appearance medium from Australia: District Courts Rules 2014 apply
+#### 173E Evidence and submissions by remote appearance medium from Australia: District Court Rules 2014 apply
 
-[DCR 9.57](../2014/179-district-courts-rules-2014.md#DLM4874633) applies, so far as applicable and with all necessary modifications, to proceedings in a court.
+[DCR 9.57](../2014/179-district-courts-rules-2014.md#DLM4874633) applies, so far as applicable and with all necessary modifications, to proceedings in the court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 173E: replaced, on 11 October 2013, by [rule 15](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499155) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
-- Rule 173E heading: amended, on 1 July 2014, by [rule 20(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095336) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 173E heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 173E: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 173E: amended, on 1 July 2014, by [rule 20(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095336) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
@@ -4057,7 +4299,7 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 
 #### 175B Judicial conference: who may attend
 
-(1) The Registrar must give notice of the date, time, and place of the judicial conference to the parties to the application.
+(1) A Registrar must give notice of the date, time, and place of the judicial conference to the parties to the application.
 
 (2) If a lawyer is acting for a party,—
 
@@ -4071,6 +4313,7 @@ To ensure that an application is determined as fairly, inexpensively, simply, an
 <details><summary>Amendment history</summary>
 
 - Rule 175B: inserted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175B(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -4108,7 +4351,7 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
 - (i) permit a party to administer interrogatories:
 - (j) with the consent of the parties, make an order for settlement relating to the application that has the same effect as if it were an order made under [rule 179](#DLM146714):
 - (k) issue any warrant or summons:
-- (l) direct the Registrar to fix a date, time, and place for the hearing of the proceedings:
+- (l) direct a Registrar to fix a date, time, and place for the hearing of the proceedings:
 - (m) determine which witnesses may give oral evidence in support:
 - (n) if the proceedings relate to or include an application under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944),—
   - (i) appoint a person under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of that Act to make an inquiry into the matters of fact in issue between the parties, and to report on them to the court; or
@@ -4118,6 +4361,7 @@ The Judge presiding over a judicial conference may adjourn the judicial conferen
 <details><summary>Amendment history</summary>
 
 - Rule 175D: inserted, on 1 November 2009, by [rule 18](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374347) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 175D(2)(l): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 175D(2)(l): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 
 </details>
@@ -4179,7 +4423,7 @@ SR 1992/109 [r 436](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) The Judge presiding over a settlement conference may adjourn a settlement conference at any time and to any place.
 
-(4) Except as provided in [rule 179(3)(b)](#DLM146714), no evidence of any of the following is admissible in any court, or before any person acting judicially:
+(4) Except as provided in [rule 179(3)(b)](#DLM146714), no evidence of any of the following is admissible in the court, or before any person acting judicially:
 
 - (a) any information, statement, or admission disclosed or made to any person in the course of a settlement conference; or
 - (b) any matter arising out of a settlement conference.
@@ -4190,6 +4434,7 @@ SR 1992/109 [r 438(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 - Rule 178(1): replaced, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 - Rule 178(2): replaced, on 1 November 2009, by [rule 19](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374355) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 178(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -4324,23 +4569,31 @@ SR 1992/109 [r 355](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 186 Transfer of proceedings
 
-A court or Registrar may order that proceedings in the court be transferred to another court if the court or, as the case requires, the Registrar is satisfied that the proceedings can be more conveniently or fairly dealt with in that other court.
+The court or a Registrar may order that proceedings in one office of the court be transferred to another office of the court if the court or, as the case requires, the Registrar is satisfied that the proceedings can be more conveniently or fairly dealt with in that other office of the court.
 
-1996/148 [r 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+<details><summary>Amendment history</summary>
+
+- Rule 186: replaced, on 1 July 2019, by [rule 59](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194114) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146728"></a>
 
 #### 187 Transfer for hearing
 
-A court or Registrar may order that the hearing of an application filed in the court be transferred to another court if the court or, as the case requires, the Registrar is satisfied that the application can be more conveniently or fairly heard in that other court.
+The court or a Registrar may order that the hearing of an application filed in one office of the court be transferred to another office of the court if the court or, as the case requires, the Registrar is satisfied that the application can be more conveniently or fairly heard in that other office of the court.
 
-SR 1996/148 [r 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+<details><summary>Amendment history</summary>
+
+- Rule 187: replaced, on 1 July 2019, by [rule 59](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194114) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146729"></a>
 
 #### 188 Transfers under rule 186 or rule 187
 
-(1) A court or Registrar may order a transfer under [rule 186](#DLM146727) or [rule 187](#DLM146728)—
+(1) The court or a Registrar may order a transfer under [rule 186](#DLM146727) or [rule 187](#DLM146728)—
 
 - (a) on his or her or its own initiative; or
 - (b) on an interlocutory application for the purpose on not less than 3 working days' notice.
@@ -4350,9 +4603,16 @@ SR 1996/148 [r 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (3) If an order is made for the transfer of proceedings or a hearing,—
 
 - (a) the order must be endorsed on the application; and
-- (b) the Registrar must cause notice of the transfer to be given to all parties.
+- (b) a Registrar must cause notice of the transfer to be given to all parties.
 
 SR 1996/148 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 188(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 188(3)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146730"></a>
 
@@ -4360,14 +4620,18 @@ SR 1996/148 [r 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) If an order is made under [rule 186](#DLM146727) for the transfer of proceedings,—
 
-- (a) the Registrar of the court in which the order is made must—
-  - (i) send to the Registrar of the other court all the documents in his or her custody relating to the proceedings; and
-  - (ii) note the records of the court accordingly; and
-- (b) the Registrar of the court to which the proceedings are transferred must enter the proceedings in the records of that court.
+- (a) a Registrar of the office of the court in which the order was made (**Registrar A**) must—
+  - (i) send to a Registrar of the office of the court to which the proceedings are transferred (**Registrar B**) all the documents in A’s custody relating to the proceedings; and
+  - (ii) note the records accordingly; and
+- (b) Registrar B must enter the proceedings in the records of the office of the court to which the proceedings are transferred.
 
-(2) On transfer, the proceedings continue as if they were originally filed in the court to which they have been transferred.
+(2) On transfer, the proceedings continue as if they were originally filed in the office of the court to which they have been transferred.
 
-SR 1996/148 [r 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+<details><summary>Amendment history</summary>
+
+- Rule 189: replaced, on 1 July 2019, by [rule 60](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194121) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146731"></a>
 
@@ -4375,29 +4639,39 @@ SR 1996/148 [r 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) If an order is made under [rule 187](#DLM146728) for the transfer of a hearing,—
 
-- (a) the Registrar of the court in which the application is pending must—
-  - (i) send to the Registrar of the other court all the documents in his or her custody relating to the proceedings; and
-  - (ii) note the records of the court accordingly; and
-- (b) the Registrar of the court in which the proceedings are to be heard must make an appropriate entry in the records of the court.
+- (a) a Registrar of the office of the court in which the application is pending (**Registrar A**) must—
+  - (i) send to a Registrar of the office of the court in which the proceedings are to be heard (**Registrar B**) all the documents in Registrar A’s custody relating to the proceedings; and
+  - (ii) note the records accordingly; and
+- (b) Registrar B must make an appropriate entry in the records of the court in which the proceedings are to be heard.
 
-(2) For the purposes of the hearing, the application must be dealt with as if it had been filed in the court of hearing.
+(2) For the purposes of the hearing, the application must be dealt with as if it had been filed in the office of the court in which the proceedings are to be heard.
 
 (3) When the hearing is concluded,—
 
-- (a) the Registrar of the court of hearing must return all the documents relating to the proceedings, including every order that has been made in those proceedings, to the Registrar of the court from which the documents were sent; and
-- (b) the Registrar to whom the documents are returned must—
-  - (i) record every order made in the proceedings in the records of the court; and
+- (a) the Registrar of the office of the court in which the proceedings were heard must return all documents relating to the proceedings, including every order that has been made in those proceedings, to a Registrar of the office of the court from which the documents were sent; and
+- (b) a Registrar of the office of the court to which the documents are returned must—
+  - (i) record every order made in the proceedings in the records of that office of the court; and
   - (ii) take the steps required by [rule 206](#DLM146755) to serve a copy of every order on the parties.
 
-SR 1996/148 [r 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+<details><summary>Amendment history</summary>
+
+- Rule 190: replaced, on 1 July 2019, by [rule 60](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194121) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146732"></a>
 
 #### 191 Transfer of proceedings to High Court
 
-[Rule 189](#DLM146730) applies with all necessary modifications to the transfer of proceedings to the High Court under a family law Act or [section 14](../../../act/public/1980/161-family-courts-act-1980.md#DLM42291) of the Family Courts Act 1980.
+[Rule 189](#DLM146730) applies with all necessary modifications to the transfer of proceedings to the High Court under a family law Act or [section 14](../../../act/public/1980/161-family-courts-act-1980.md#DLM42291) of the Family Court Act 1980.
 
 SR 1996/148 [r 81(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 191: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Adjournment of hearing
 
@@ -4405,9 +4679,15 @@ SR 1996/148 [r 81(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 192 Adjournment of hearing
 
-The court or the Registrar may, before or at the hearing, if it appears expedient in the interests of justice to do so, postpone or adjourn the hearing for a time, to a place, and on any other terms (for example, as to the application concerned being entered on the Registrar's list (as defined in [rule 8](#DLM144114))), the court or Registrar thinks fit.
+The court or a Registrar may, before or at the hearing, if it appears expedient in the interests of justice to do so, postpone or adjourn the hearing for a time, to a place, and on any other terms (for example, as to the application concerned being entered on the Registrar's list (as defined in [rule 8](#DLM144114))), the court or Registrar thinks fit.
 
 SR 1992/109 [r 484](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 192: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Striking out pleading
 
@@ -4490,13 +4770,14 @@ SR 1992/109 [r 482](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (5) If a discontinuance order is made under subclause (4)(a),—
 
 - (a) the applicant's substantive application ends against those respondents specified in the order; and
-- (b) the Registrar must serve on every party to the applicant's substantive application a discontinuance order in [form G 29](#DLM5973638).
+- (b) a Registrar must serve on every party to the applicant's substantive application a discontinuance order in [form G 29](#DLM5973638).
 
 (6) The discontinuance of an applicant's substantive application does not affect the determination of costs in respect of that application.
 
 <details><summary>Amendment history</summary>
 
 - Rule 195A: inserted, on 1 March 2014, by [rule 17](../2014/3-family-courts-amendment-rules-2014.md#DLM5883498) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 195A(5)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -4557,7 +4838,7 @@ SR 1992/109 [r 529](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (4) A written judgment is given when the judgment—
 
 - (a) is—
-  - (i) signed by the Judge (or by the Registrar, in accordance with [rule 12(4)](#DLM144160)); or
+  - (i) signed by the Judge (or by a Registrar, in accordance with [rule 12(4)](#DLM144160)); or
   - (ii) authenticated by the Judge in accordance with subclause (4A); and
 - (b) is endorsed with the date and time that purport to be the date on which and the time at which—
   - (i) the Judge (or Registrar) signed the judgment in accordance with paragraph (a)(i); or
@@ -4574,6 +4855,7 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 197(4): replaced, on 1 March 2014, by [rule 18](../2014/3-family-courts-amendment-rules-2014.md#DLM5883702) of the Family Courts Amendment Rules 2014 (LI 2014/3).
+- Rule 197(4)(a)(i): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 197(4A): revoked, on 1 September 2017, by [rule 19](../2017/189-family-court-amendment-rules-2017.md#DLM7377225) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
@@ -4582,7 +4864,7 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 198 Judgments to be sealed and dated
 
-(1) Every judgment must be drawn up in a form approved by the Registrar, who must seal it with the seal of the court.
+(1) Every judgment must be drawn up in a form approved by a Registrar, who must seal it with the seal of the court.
 
 (2) A judgment may be sealed—
 
@@ -4596,6 +4878,12 @@ SR 1992/109 [r 530](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1992/109 [rr 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [290(3), (4),](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) [531](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 198(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM146748"></a>
 
 #### 199 When drawing up of order unnecessary
@@ -4608,9 +4896,15 @@ Unless the court directs otherwise, it is not necessary under [rule 198](#DLM146
 - (d) an order giving leave to commence proceedings:
 - (e) an order giving directions for the service of any documents relating to an application, unless service is directed to be effected on the representative of a person (for example, by a direction under [rule 124](#DLM145643)):
 - (f) an order amending or granting leave to amend a document filed in a proceeding, or granting leave to file any document:
-- (g) an order authorising the omitting or waiving of an act by the Registrar or another officer of the court except a lawyer; but in each case of that kind a minute of the order must be made on the notice of application (if any) or other appropriate document and signed by the Judge making the order or by the Registrar.
+- (g) an order authorising the omitting or waiving of an act by a Registrar or another officer of the court except a lawyer; but in each case of that kind a minute of the order must be made on the notice of application (if any) or other appropriate document and signed by the Judge making the order or by a Registrar.
 
 SR 1992/109 [r 291](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 199(g): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146749"></a>
 
@@ -4624,11 +4918,17 @@ SR 1992/109 [r 532](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 201 When judgment takes effect
 
-(1) Subject to [section 79(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a judgment takes effect when it is given.
+(1) Subject to [section 139(1)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942467) of the District Court Act 2016, a judgment takes effect when it is given.
 
 (2) However, no step may be taken on a judgment before it has been sealed.
 
 SR 1992/109 [r 533(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 201(1): amended, on 1 July 2019, by [rule 61](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194122) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146751"></a>
 
@@ -4663,25 +4963,37 @@ SR 1992/109 [r 535](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The judgment may be corrected by the court or, if the judgment was made by a Registrar, by the Registrar.
 
-(3) The correction may be made by the court or the Registrar, as the case requires, on his or her or its own initiative or on an interlocutory application for the purpose.
+(3) The correction may be made by the court or a Registrar, as the case requires, on his or her or its own initiative or on an interlocutory application for the purpose.
 
 SR 1992/109 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 204(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146754"></a>
 
 #### 205 Death, etc, of Judge before judgment
 
-(1) If a Judge who has signed a judgment or reasons for judgment dies or retires or becomes otherwise incapable before the judgment is given or the reasons are delivered, another Judge or the Registrar may give that judgment or deliver those reasons.
+(1) If a Judge who has signed a judgment or reasons for judgment dies or retires or becomes otherwise incapable before the judgment is given or the reasons are delivered, another Judge or a Registrar may give that judgment or deliver those reasons.
 
 (2) If subclause (1) does not apply and a Judge dies or retires or otherwise becomes incapable of giving judgment, the proceedings or issue must be reheard.
 
 SR 1992/109 [r 539](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 205(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM146755"></a>
 
 #### 206 Service of judgments
 
-(1) The Registrar must, as soon as practicable after a judgment (for example, an interim or temporary or interlocutory order, or an order issued by the Registrar under [rule 318](#DLM148231)) is given, take all reasonable steps to serve a copy of the judgment on the parties.
+(1) A Registrar must, as soon as practicable after a judgment (for example, an interim or temporary or interlocutory order, or an order issued by the a Registrar under [rule 318](#DLM148231)) is given, take all reasonable steps to serve a copy of the judgment on the parties.
 
 (2) In proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), or [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722),—
 
@@ -4709,10 +5021,10 @@ SR 1992/109 [r 539](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
   - (iii) last known electronic address; or
 - (c) by substituted service (under an order under [rule 126](#DLM145646)).
 
-(5) In proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), this rule is subject to—
+(5) In proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), this rule is subject to—
 
-- (a) [rule 326](#DLM148239) (certain documents to be served with temporary protection orders and temporary property orders); and
-- (b) [rule 327](#DLM148240) (extension of period for service).
+- (a) [rule 323](#DLM148236) (certain documents to be served with temporary protection orders and temporary property orders); and
+- (b) [rule 324](#DLM148237) (extension of period for service).
 
 (6) In proceedings under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), this rule is subject to [rule 360](#DLM149126) (sealing and service of order dissolving marriage or civil union: order made by Judge in defended proceedings).
 
@@ -4720,11 +5032,15 @@ SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 19
 
 <details><summary>Amendment history</summary>
 
+- Rule 206(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 206(2): amended, on 1 July 2005, by [rule 17](../2005/101-family-courts-amendment-rules-2005.md#DLM326624) of the Family Courts Amendment Rules 2005 (SR 2005/101).
 - Rule 206(2)(b): replaced, on 1 September 2017, by [rule 20(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 206(3): replaced, on 1 September 2017, by [rule 20(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 206(3A): inserted, on 1 September 2017, by [rule 20(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 206(4)(b): replaced, on 1 September 2017, by [rule 20(3)](../2017/189-family-court-amendment-rules-2017.md#DLM7377226) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 206(5): amended, on 1 July 2019, by [rule 34(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194005) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 206(5)(a): amended, on 1 July 2019, by [rule 34(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194005) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 206(5)(b): amended, on 1 July 2019, by [rule 34(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194005) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 206(6): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -4790,26 +5106,28 @@ A document (including an order or direction) that is to be transmitted electroni
 
 #### 207A Enforcement of order for costs
 
-An order for the payment of costs may be enforced in the same manner as an order of a District Court for the payment of money.
+An order for the payment of costs may be enforced in the same manner as an order of the District Court for the payment of money.
 
 <details><summary>Amendment history</summary>
 
 - Rule 207A: inserted, on 1 November 2009, by [rule 20](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374356) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 207A: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
 <a id="DLM2524755"></a>
 
-#### 207B Security for costs: District Courts Rules 2014 apply
+#### 207B Security for costs: District Court Rules 2014 apply
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in a court:
+The following DCRs apply, so far as applicable and with all necessary modifications, to proceedings in the court:
 
 - (a) [1.10](../2014/179-district-courts-rules-2014.md#DLM6129578)—security:
 - (b) [5.48](../2014/179-district-courts-rules-2014.md#DLM6115750)—power to make order for security for costs.
 
 <details><summary>Amendment history</summary>
 
-- Rule 207B: replaced, on 1 July 2014, by [rule 22](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095339) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 207B heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 207B: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -4825,7 +5143,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 #### 208 Investment of funds in court
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in a court:
+The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in the court:
 
 - (a) [2.13](../2014/179-district-courts-rules-2014.md#DLM4889635)—application for order:
 - (b) [2.14](../2014/179-district-courts-rules-2014.md#DLM4889636)—powers of court in relation to application:
@@ -4834,6 +5152,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 <details><summary>Amendment history</summary>
 
 - Rule 208: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 208: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -4849,7 +5168,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 #### 208A Inspection and testing of property
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in a court:
+The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in the court:
 
 - (a) [9.25](../2014/179-district-courts-rules-2014.md#DLM4874591)—order for inspection, etc:
 - (b) [9.26](../2014/179-district-courts-rules-2014.md#DLM4874593)—notice of application.
@@ -4857,6 +5176,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 <details><summary>Amendment history</summary>
 
 - Rule 208A: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 208A: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -4872,7 +5192,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 #### 208B Interim preservation, etc, of property
 
-The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in a court:
+The following DCRs apply, so far as applicable and with all necessary modifications, to a proceeding in the court:
 
 - (a) [7.47](../2014/179-district-courts-rules-2014.md#DLM4980754)—preservation of property:
 - (b) [7.48](../2014/179-district-courts-rules-2014.md#DLM4980755)—sale of perishable property before hearing:
@@ -4882,6 +5202,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 <details><summary>Amendment history</summary>
 
 - Rule 208B: replaced, on 1 July 2014, by [rule 23](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095341) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 208B: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -4969,24 +5290,34 @@ SR 1992/109 [r 493(2), (4)–(6)](https://github.com/joshmcarthur/nz-legislation
 
 (1) If the court orders a rehearing of all or any part of an application,—
 
-- (a) a court must rehear the proceedings; and
-- (b) the court or the Registrar must fix a time and place for the rehearing.
+- (a) the court must rehear the proceedings; and
+- (b) the court or a Registrar must fix a time and place for the rehearing.
 
-(2) The Registrar must give every party notice of the time and place fixed for the rehearing.
+(2) A Registrar must give every party notice of the time and place fixed for the rehearing.
 
 (3) [Rules 53 to 58](#DLM144731) apply to a rehearing of all or any part of an application as if the rehearing were the hearing of an application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 213(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 213(1)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 213(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Contempt
 
 <a id="DLM146769"></a>
 
-#### 214 Contempt of court: District Courts Rules 2014 apply
+#### 214 Contempt of court: District Court Rules 2014 apply
 
-[DCR 21.6](../2014/179-district-courts-rules-2014.md#DLM6127812) and [forms 114](../2014/179-district-courts-rules-2014.md#DLM6125565) and [115](../2014/179-district-courts-rules-2014.md#DLM6125567) of the District Courts Rules 2014 (which relate to contempt) apply, so far as applicable and with all necessary modifications, to a proceeding in a court.
+[DCR 21.6](../2014/179-district-courts-rules-2014.md#DLM6127812) and [forms 114](../2014/179-district-courts-rules-2014.md#DLM6125565) and [115](../2014/179-district-courts-rules-2014.md#DLM6125567) of the District Court Rules 2014 (which relate to contempt) apply, so far as applicable and with all necessary modifications, to a proceeding in the court.
 
 <details><summary>Amendment history</summary>
 
 - Rule 214: replaced, on 1 July 2014, by [rule 24](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095348) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 214 heading: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 214: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -5045,14 +5376,21 @@ In this Part, unless the context otherwise requires,—
 
 (2) A consent memorandum must be signed by all parties and persons to be affected by the order sought (or by their respective lawyers or representatives), and must signify their consent to the making of that order and any terms and conditions on which that consent is given.
 
-(3) On the filing of a consent memorandum, the Registrar must—
+(3) On the filing of a consent memorandum, a Registrar must—
 
 - (a) make and seal an order in terms of the memorandum; or
 - (b) refer the memorandum to a Judge.
 
-(4) If the Registrar refers the memorandum to a Judge, the memorandum must be treated as if it were a filed and served application on notice for the order.
+(4) If a Registrar refers the memorandum to a Judge, the memorandum must be treated as if it were a filed and served application on notice for the order.
 
 SR 1992/109 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 217(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 217(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Interlocutory applications on notice or without notice
 
@@ -5074,14 +5412,14 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 #### 220 Applications that may be made without notice
 
-(1) An application need not be made on notice if the family law Act or District Courts Rule under which it is made provides, or any other of these rules provide, that the application, or an application of that kind, may be made without notice.
+(1) An application need not be made on notice if the family law Act or District Court Rule under which it is made provides, or any other of these rules provide, that the application, or an application of that kind, may be made without notice.
 
-(2) An application need not be made on notice if subclause (1) does not apply and the application, or an application of that kind, is not expressly required to be made on notice by the family law Act or District Courts Rule under which it is made or by any other of these rules, and the court is satisfied that—
+(2) An application need not be made on notice if subclause (1) does not apply and the application, or an application of that kind, is not expressly required to be made on notice by the family law Act or District Court Rule under which it is made or by any other of these rules, and the court is satisfied that—
 
 - (a) the delay that would be caused by making the application on notice would or might entail,—
   - (i) in proceedings under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), serious injury or undue hardship, or risk to the personal safety of the child or young person who is the subject of the proceedings, or any person with whom that child or young person is residing, or both; and
   - (ii) in proceedings under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) or the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), serious injury or undue hardship, or risk to the personal safety of the applicant, or any child of the applicant's family, or both; and
-  - (iii) in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), a risk of harm or undue hardship to the applicant, or any child of the applicant's family, or both; and
+  - (iii) in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), a risk of harm or undue hardship to the applicant, or any child of the applicant's family, or both; and
   - (iv) in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), irreparable injury; or
   - (v) in any other proceedings, undue delay or serious detriment to the applicant; or
 - (b) the application affects the applicant only or is in respect of a routine matter or is about a matter that does not affect the interests of any other person; or
@@ -5089,8 +5427,11 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 <details><summary>Amendment history</summary>
 
+- Rule 220(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 220(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 220(2)(a)(i): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 220(2)(a)(ii): amended, on 1 July 2005, by [rule 18](../2005/101-family-courts-amendment-rules-2005.md#DLM326625) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 220(2)(a)(iii): amended, on 1 July 2019, by [rule 35](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194006) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -5102,9 +5443,15 @@ An application must be made on notice unless [rule 220(1) or (2)](#DLM146788) ap
 
 (1) Except as provided otherwise in an Act or in any other provision of these rules, the jurisdiction of a Judge to hear and determine any application may be exercised by a Registrar.
 
-(2) If the Registrar has power to hear and determine an application, the application must be made to the Registrar in the first instance.
+(2) If a Registrar has power to hear and determine an application, the application must be made to a Registrar in the first instance.
 
 (3) Subclause (2) does not apply if a Judge, on another application for the purpose, orders that the application be made to a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Rule 221(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM146792"></a>
 
@@ -5157,11 +5504,19 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 <a id="DLM147500"></a>
 
-#### 227 Registrar may transfer for hearing to another court application accepted for filing
+#### 227 Registrar may transfer for hearing to another court office application accepted for filing
 
-(1) If an application is presented and accepted for filing in a court and the Registrar is satisfied that, because of the absence or unavailability of Judges at the court, the application can be more speedily heard and determined at another court, the Registrar may, on his or her own initiative or a request by any party to the application, order that the application be transferred for hearing to that other court.
+(1) If an application is presented and accepted for filing in a court office and a Registrar is satisfied that, because of the absence or availability of Judges, the application can be more speedily heard and determined in another court office, the Registrar may, on the Registrar’s own initiative or a request by any party to the application, order that the application be transferred for hearing to that other court office.
 
 (2) [Rule 190](#DLM146731) (procedure on transfer for hearing) applies to an application transferred under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 227 heading: amended, on 1 July 2019, by [rule 62(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194123) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 227(1): replaced, on 1 July 2019, by [rule 62(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194123) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 227(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Procedure for interlocutory applications without notice
 
@@ -5169,12 +5524,19 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 #### 228 Procedure if applications without notice accepted for filing
 
-(1) If an application made without notice is presented and accepted for filing in a court, the Judge or, as the case requires, the Registrar must,—
+(1) If an application made without notice is presented and accepted for filing in the court, a Judge or, as the case requires, a Registrar must,—
 
 - (a) if he or she considers that no appearance by the applicant is required, make any order on the application he or she thinks fit or dismiss the application; or
 - (b) if he or she considers that an appearance by the applicant is required, fix a date and time for the hearing of the application and inform the applicant of the date and time fixed for the hearing, under [rule 234](#DLM147510), of the application.
 
-(2) Promptly after an application is disposed of under subclause (1)(a), the Registrar must give notice of the result to all parties to the proceedings (or to their lawyers).
+(2) Promptly after an application is disposed of under subclause (1)(a), a Registrar must give notice of the result to all parties to the proceedings (or to their lawyers).
+
+<details><summary>Amendment history</summary>
+
+- Rule 228(1): amended, on 1 July 2019, by [rule 63](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194124) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 228(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Procedure for interlocutory applications on notice
 
@@ -5182,19 +5544,28 @@ An application must be filed in accordance with [rules 75](#DLM144765) and [76](
 
 #### 229 Procedure if applications on notice accepted for filing
 
-(1) If an application made on notice is presented and accepted for filing in a court, the Registrar must either—
+(1) If an application made on notice is presented and accepted for filing in the court, a Registrar must either—
 
 - (a) immediately fix a date and time for the hearing of the application; or
 - (b) enter the application on the Registrar's list (as defined in [rule 8](#DLM144114)), so that the proceedings are regularly monitored, and managed and progressed either—
   - (i) to resolution without a hearing; or
-  - (ii) to a point where the Registrar thinks fit to fix a date and time for the hearing of the application, and does so under this subparagraph.
+  - (ii) to a point where a Registrar thinks fit to fix a date and time for the hearing of the application, and does so under this subparagraph.
 
-(2) Promptly after a date and time is fixed for the hearing of an application, under subclause (1)(a) or (b)(ii), the Registrar must—
+(2) Promptly after a date and time is fixed for the hearing of an application, under subclause (1)(a) or (b)(ii), a Registrar must—
 
 - (a) note the date and time fixed on the copies of the application filed for service; and
 - (b) issue for service (that is, make ready and complete for delivery to each person who may oppose, or be interested in, or likely to be affected by, the application) the copies of the application filed for service.
 
-(3) Unless the court or the Registrar orders otherwise, the application must be served on each person who may oppose, or be interested in, or likely to be affected by, it, no later than the fourth working day before the date fixed for the hearing of the application.
+(3) Unless the court or a Registrar orders otherwise, the application must be served on each person who may oppose, or be interested in, or likely to be affected by, it, no later than the fourth working day before the date fixed for the hearing of the application.
+
+<details><summary>Amendment history</summary>
+
+- Rule 229(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 229(1)(b)(ii): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 229(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 229(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM147505"></a>
 
@@ -5253,7 +5624,7 @@ An affidavit setting out evidence in support of the notice of oppostion must be 
 
 #### 231 Where appearance at hearing of application on notice not required
 
-(1) Unless a court directs otherwise, an appearance by a party to an application is not required at any hearing of the application if—
+(1) Unless the court directs otherwise, an appearance by a party to an application is not required at any hearing of the application if—
 
 - (a) the party, on being served with the application,—
   - (i) consents in writing to the application; and
@@ -5266,18 +5637,30 @@ An affidavit setting out evidence in support of the notice of oppostion must be 
 
 SR 1992/109 [r 280(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 231(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM147507"></a>
 
 #### 232 Procedure if no appearance required at hearing of application on notice
 
 (1) An application on notice in respect of which no appearance is required may be disposed of at any time, even though the date and time fixed for the hearing of the application may not have arrived.
 
-(2) Promptly after the application has been disposed of, the Registrar must give notice of the result to the applicant (or his or her lawyer) and to the following parties (or their lawyers):
+(2) Promptly after the application has been disposed of, a Registrar must give notice of the result to the applicant (or his or her lawyer) and to the following parties (or their lawyers):
 
 - (a) each party who filed in the court a consent in writing to the application (*see* [rule 231(1)(a)](#DLM147506)):
 - (b) each party who filed in the court submissions on the application and a request in writing to be excused from an appearance (*see* [rule 231(1)(b)](#DLM147506)).
 
 SR 1992/109 [r 280(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 232(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Hearing of interlocutory applications
 
@@ -5293,7 +5676,7 @@ SR 1996/148 [r 64(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 234 Hearing of applications
 
-(1) In addition to all other powers given to the Registrar by these rules, the Registrar has the jurisdiction and powers of the court in Chambers to adjourn a hearing of an application, reserving to the court the costs of or arising out of the adjournment.
+(1) In addition to all other powers given to a Registrar by these rules, a Registrar has the jurisdiction and powers of the court in Chambers to adjourn a hearing of an application, reserving to the court the costs of or arising out of the adjournment.
 
 (2) If, at the hearing of an application, an appearance by the applicant is required but he or she fails to appear, the court or Registrar may strike out the application, adjourn it, or deal with it in any other way the court or Registrar thinks fit.
 
@@ -5308,6 +5691,12 @@ SR 1996/148 [r 64(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 (7) [Rules 196 to 206](#DLM146741) apply in respect of judgments and orders.
 
 SR 1992/109 [rr 283](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [284](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [293(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 234(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM147511"></a>
 
@@ -5337,15 +5726,24 @@ SR 1996/148 [r 64(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 (1) If a party to proceedings defaults in complying with an interlocutory order (that is, an order made on an application),—
 
-- (a) if the party in default is the applicant in the proceedings, a court may order that the proceedings be stayed or dismissed as to the whole or any part of the relief claimed by the applicant in the proceedings:
-- (b) if the party in default is a respondent in the proceedings, a court may order that the party's defence be struck out:
-- (c) subject to [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a court may order that the party in default be committed.
+- (a) if the party in default is the applicant in the proceedings, the court may order that the proceedings be stayed or dismissed as to the whole or any part of the relief claimed by the applicant in the proceedings:
+- (b) if the party in default is a respondent in the proceedings, the court may order that the party's defence be struck out:
+- (c) subject to [section 138](../../../act/public/2016/49-district-court-act-2016.md#DLM6942466) of the District Court Act 2016, the court may order that the party in default be committed.
 
 (2) The court may make an order under subclause (1) on its own initiative or on another application for the purpose.
 
 (3) This rule is subject to any express provision to the contrary in any of these rules.
 
 SR 1992/109 [r 299(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 237(1)(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 237(1)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 237(1)(c): amended, on 1 July 2019, by [rule 64](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194125) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 237(1)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Costs of interlocutory applications
 
@@ -5377,7 +5775,7 @@ SR 1996/148 [r 64(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660) (*see* [rules 240 to 253](#DLM147522)):
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see* [rules 254 to 273](#DLM147542)):
 - (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rules 274 to 303](#DLM147571)):
-- (d) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (*see* [rules 304 to 332](#DLM148211)):
+- (d) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) (*see* [rules 304 to 329](#DLM148211)):
 - (e) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) and [subpart 4](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317687) of Part 2 of the Care of Children Act 2004 (which relates to international child abduction) (*see* [rules 333 to 376](#DLM148249)):
 - (f) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (*see* [rules 377 to 387](#DLM149155)):
 - (g) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see* [rules 388 to 404](#DLM149174)):
@@ -5388,6 +5786,7 @@ SR 1996/148 [r 64(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 <details><summary>Amendment history</summary>
 
 - Rule 239(3)(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 239(3)(d): replaced, on 1 July 2019, by [rule 36](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194007) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 239(3)(e): amended, on 31 March 2014, by [rule 26](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884237) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
 </details>
@@ -5512,12 +5911,18 @@ SR 1959/109 [r 10](../1959/109-adoption-regulations-1959.md#DLM13670)
 
 #### 250 Registrar to give notice of making of interim order
 
-If, on an application for an adoption order, the court makes an interim order in favour of the applicants, then, promptly after the making of the order, the Registrar must—
+If, on an application for an adoption order, the court makes an interim order in favour of the applicants, then, promptly after the making of the order, a Registrar must—
 
 - (a) send the applicants a notice of the making of the order in [form A 6](#DLM2512505) (notice of interim order); and
 - (b) give the social worker a written notice setting out the particulars of the order.
 
 SR 1959/109 [r 11](../1959/109-adoption-regulations-1959.md#DLM13671)
+
+<details><summary>Amendment history</summary>
+
+- Rule 250: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM147538"></a>
 
@@ -5531,7 +5936,7 @@ SR 1959/109 [r 12](../1959/109-adoption-regulations-1959.md#DLM13672)
 
 #### 252 Adoption order
 
-(1) If an adoption order is issued or made, then, promptly after the issue or making of the order, the Registrar must send notice in [form A 8](#DLM2512507) of the issue or making of the order to—
+(1) If an adoption order is issued or made, then, promptly after the issue or making of the order, a Registrar must send notice in [form A 8](#DLM2512507) of the issue or making of the order to—
 
 - (a) the applicants or the lawyer acting for them:
 - (b) the social worker.
@@ -5542,6 +5947,12 @@ SR 1959/109 [r 12](../1959/109-adoption-regulations-1959.md#DLM13672)
 - (b) by order of the High Court made on special grounds.
 
 SR 1959/109 [r 13](../1959/109-adoption-regulations-1959.md#DLM13673)
+
+<details><summary>Amendment history</summary>
+
+- Rule 252(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM147540"></a>
 
@@ -5580,7 +5991,7 @@ The forms in [Schedule 3](#DLM150850) must be used in proceedings under the Act.
 (1) The following applications may be made without notice:
 
 - (a) an application for a suspension order under [section 117(5)](../../../act/public/1991/142-child-support-act-1991.md#DLM255382) of the Act:
-- (b) an application for an order under [section 120(2)](../../../act/public/1991/142-child-support-act-1991.md#DLM255391) of the Act dispensing with security for an appeal to the High Court against an order or declaration of a court under the Act:
+- (b) an application for an order under [section 120(2)](../../../act/public/1991/142-child-support-act-1991.md#DLM255391) of the Act dispensing with security for an appeal to the High Court against an order or declaration of the court under the Act:
 - (c) an application for a charging order under [section 184](../../../act/public/1991/142-child-support-act-1991.md#DLM257033) of the Act:
 - (d) an application for a receiving order under [section 187](../../../act/public/1991/142-child-support-act-1991.md#DLM257040) of the Act:
 - (e) an application for a warrant of arrest of a liable person under [section 199](../../../act/public/1991/142-child-support-act-1991.md#DLM257063) of the Act:
@@ -5593,6 +6004,12 @@ The forms in [Schedule 3](#DLM150850) must be used in proceedings under the Act.
 (4) If an order is made against a person on an application without notice, under [rule 24(2)](#DLM144181) or subclause (1) or subclause (2), the person may apply under [rule 34(c)](#DLM144197) to vary or rescind the order.
 
 SR 1992/58 [r 16(1)](../1992/58-child-support-rules-1992.md#DLM153239)
+
+<details><summary>Amendment history</summary>
+
+- Rule 256(1)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM147553"></a>
 
@@ -5641,7 +6058,7 @@ SR 1992/58 [r 18(2)](../1992/58-child-support-rules-1992.md#DLM153241)
 
 #### 262 Copy of documents filed to make application to be sent to Commissioner in certain cases
 
-(1) As soon as practicable after accepting for filing documents of a kind specified in subclause (2), the Registrar must send a copy of those documents to the Commissioner.
+(1) As soon as practicable after accepting for filing documents of a kind specified in subclause (2), a Registrar must send a copy of those documents to the Commissioner.
 
 (2) The documents are those required to be filed to make an application under the following sections of the Act:
 
@@ -5654,6 +6071,7 @@ SR 1992/58 [r 18(2)](../1992/58-child-support-rules-1992.md#DLM153241)
 
 <details><summary>Amendment history</summary>
 
+- Rule 262(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 262(2)(aa): inserted, on 7 August 2008, by [rule 21](../2008/207-family-courts-amendment-rules-2008.md#DLM1425832) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 
 </details>
@@ -5709,9 +6127,9 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
 
 (1) Unless a Judge in a particular case orders otherwise, no date and time may be fixed for the hearing of an application under the Act before the time for filing a notice of defence, specified in or under [rule 41](#DLM144708), has expired.
 
-(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of, all parties to the proceedings.
+(2) A Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of, all parties to the proceedings.
 
-(3) However, the Registrar may fix a date and time for the hearing,—
+(3) However, a Registrar may fix a date and time for the hearing,—
 
 - (a) even though the application for a fixture is signed by one party alone, if the Registrar is satisfied that—
   - (i) the persons who have not signed the application have refused to do so; and
@@ -5729,6 +6147,13 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
 (6) All parties must give the Registrar, without delay, all available information affecting any estimated length of the hearing.
 
 SR 1992/58 [r 25](../1992/58-child-support-rules-1992.md#DLM153248)
+
+<details><summary>Amendment history</summary>
+
+- Rule 267(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 267(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM147564"></a>
 
@@ -5763,11 +6188,11 @@ SR 1992/58 [r 44](../1992/58-child-support-rules-1992.md#DLM153273)
 
 (1) A Registrar must note on a request for the issue of a warrant to seize property the precise time of the request.
 
-(2) If a warrant to seize property is issued, the Registrar must endorse the warrant with the precise time of the request.
+(2) If a warrant to seize property is issued, a Registrar must endorse the warrant with the precise time of the request.
 
 (3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in order of the times of the making of the requests noted under subclause (1).
 
-(4) A warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act must rank in order of priority with a warrant to seize property issued under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(4) A warrant issued under [section 183](../../../act/public/1991/142-child-support-act-1991.md#DLM257031) of the Act must rank in order of priority with a warrant to seize property issued under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200).
 
 SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 1992/58 [r 55](../1992/58-child-support-rules-1992.md#DLM153292)
 
@@ -5775,10 +6200,11 @@ SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 19
 
 - Rule 270 heading: replaced, on 14 April 2014, by [rule 4(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 270(1): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 270(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 270(2): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 270(3): amended, on 14 April 2014, by [rule 4(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 270(4): replaced, on 14 April 2014, by [rule 4(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646208) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 270(4): amended, on 1 July 2014, by [rule 25](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095350) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 270(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -5786,7 +6212,7 @@ SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 19
 
 #### 271 Bond by receiver
 
-A person appointed under [section 187](../../../act/public/1991/142-child-support-act-1991.md#DLM257040) of the Act as a receiver of property to which a respondent is entitled must, before acting as receiver, give security for the due administration of the receivership to the Registrar's satisfaction unless the person is—
+A person appointed under [section 187](../../../act/public/1991/142-child-support-act-1991.md#DLM257040) of the Act as a receiver of property to which a respondent is entitled must, before acting as receiver, give security for the due administration of the receivership to a Registrar’s satisfaction unless the person is—
 
 - (a) Public Trust (as defined in [section 4](../../../act/public/2001/100-public-trust-act-2001.md#DLM123406) of the Public Trust Act 2001); or
 - (b) the Māori Trustee; or
@@ -5796,6 +6222,7 @@ SR 1981/261 [r 85](../1981/261-family-proceedings-rules-1981.md#DLM76543); SR 19
 
 <details><summary>Amendment history</summary>
 
+- Rule 271: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 271(b): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -5842,9 +6269,15 @@ SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 19
 
 #### 273 Commissioner to receive copy of order made under Act
 
-Where the court makes an order under the Act, the Registrar or other responsible officer of the court must, within 14 days after the day on which the order is made, send a certified or sealed copy of the order to the Commissioner in accordance with [section 126](../../../act/public/1991/142-child-support-act-1991.md#DLM256007) of the Act.
+Where the court makes an order under the Act, a Registrar or other responsible officer of the court must, within 14 days after the day on which the order is made, send a certified or sealed copy of the order to the Commissioner in accordance with [section 126](../../../act/public/1991/142-child-support-act-1991.md#DLM256007) of the Act.
 
 SR 1992/58 [r 35(4)](../1992/58-child-support-rules-1992.md#DLM153262)
+
+<details><summary>Amendment history</summary>
+
+- Rule 273: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Oranga Tamariki Act 1989
 
@@ -6102,18 +6535,24 @@ SR 1989/295 [r 73](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 289 Documents filed on family group conference
 
-If a family group conference was held in respect of a child or young person who is the subject of proceedings in a court under the Act, the following documents must be filed in the court (*see* [rule 20(1)(d)](#DLM144174)):
+If a family group conference was held in respect of a child or young person who is the subject of proceedings in the court under the Act, the following documents must be filed in the court (*see* [rule 20(1)(d)](#DLM144174)):
 
 - (a) a duly completed certificate in [form CYPF 3](#DLM2512557), certifying that the family group conference has been held; and
 - (b) a copy of the written record made under [section 29(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149489) of the Act in relation to the conference.
 
 SR 1989/295 [r 15(3)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132410)
 
+<details><summary>Amendment history</summary>
+
+- Rule 289: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM147595"></a>
 
 #### 290 Notice of appointment of lawyer or lay advocate
 
-If, in proceedings under the Act, the court makes an appointment under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 160](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) or [section 163](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151090) of the Act, the Registrar must give notice of the appointment to—
+If, in proceedings under the Act, the court makes an appointment under [section 159](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) or [section 160](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) or [section 163](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151090) of the Act, a Registrar must give notice of the appointment to—
 
 - (a) the appointee; and
 - (b) every party to the proceedings; and
@@ -6122,6 +6561,12 @@ If, in proceedings under the Act, the court makes an appointment under [section 
   - (ii) any lay advocate appointed to appear in support of that child or young person in the proceedings.
 
 SR 1989/295 [r 22](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132422)
+
+<details><summary>Amendment history</summary>
+
+- Rule 290: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM147596"></a>
 
@@ -6137,7 +6582,7 @@ SR 1989/295 [r 20(1)](../1989/295-children-young-persons-and-their-families-rule
 
 #### 292 Mediation conference
 
-(1) A request to the Registrar, under [section 170(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151604) of the Act, for a mediation conference may be made—
+(1) A request to a Registrar, under [section 170(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151604) of the Act, for a mediation conference may be made—
 
 - (a) by a Judge, at any stage of the proceedings; and
 - (b) by a person referred to in [section 170(1)(a) to (d)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151604) of the Act, at any time before the hearing of the proceedings has commenced.
@@ -6145,6 +6590,12 @@ SR 1989/295 [r 20(1)](../1989/295-children-young-persons-and-their-families-rule
 (2) The request may be made orally or in writing but, if made orally, must be confirmed in writing as soon as possible.
 
 SR 1989/295 [r 23](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132424)
+
+<details><summary>Amendment history</summary>
+
+- Rule 292(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM3004228"></a>
 
@@ -6177,7 +6628,7 @@ SR 1989/295 [r 24](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 294 Judicial conference: how convened
 
-(1) The Registrar must arrange for a judicial conference to be convened if—
+(1) A Registrar must arrange for a judicial conference to be convened if—
 
 - (a) an application is made to the court—
   - (i) for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act; or
@@ -6193,13 +6644,20 @@ SR 1989/295 [r 24](../1989/295-children-young-persons-and-their-families-rules-1
 - (b) the lawyer representing the child or young person who is the subject of the proceedings; or
 - (c) the lay advocate appointed to appear in support of that child or young person.
 
-(3) The Registrar must give notice of the time and place for the holding of the judicial conference to—
+(3) A Registrar must give notice of the time and place for the holding of the judicial conference to—
 
 - (a) the parties to the proceedings; and
 - (b) the lawyer representing the child or young person who is the subject of the proceedings; and
 - (c) any lay advocate appointed to appear in support of that child or young person in the proceedings.
 
 SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132429)
+
+<details><summary>Amendment history</summary>
+
+- Rule 294(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 294(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148200"></a>
 
@@ -6239,12 +6697,13 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 - (a) make a direction under [section 74](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150063) of the Act:
 - (b) make an order that the court is empowered to make under [section 78](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [88](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150097), or [92](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150405) of the Act:
 - (c) make an order that the court is empowered to make under [section 127](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150495) of the Act in respect of an order, or any condition of an order, made under any of those sections referred to in paragraph (b):
-- (d) ask the Registrar to convene a mediation conference under [section 170](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151604) of the Act:
+- (d) ask a Registrar to convene a mediation conference under [section 170](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151604) of the Act:
 - (e) fix a date and time for the hearing of the application.
 
 <details><summary>Amendment history</summary>
 
 - Rule 295A: inserted, on 1 November 2009, by [rule 26](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374371) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 295A(2)(d): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6278,26 +6737,35 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 - (a) before a request for the convening of a mediation conference in respect of the application has been disposed of; or
 - (b) before the time for filing a notice of intention to appear (as specified in or under [rule 41(b)](#DLM144708) or [rule 291(2)](#DLM147596)) has expired.
 
-(2) However, subclause (1)(a) is subject to [section 200](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151656) of the Act (which requires a court to ensure that an application for a declaration that a child or young person is in need of care or protection is dealt with promptly), and [rule 295](#DLM148200).
+(2) However, subclause (1)(a) is subject to [section 200](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151656) of the Act (which requires the court to ensure that an application for a declaration that a child or young person is in need of care or protection is dealt with promptly), and [rule 295](#DLM148200).
 
-(3) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of,—
+(3) A Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of,—
 
 - (a) the applicant; and
 - (b) the lawyer representing the child or young person in respect of whom the application is made; and
 - (c) every person (if any) who has filed a notice of intention to appear.
 
-(4) However, the Registrar may fix a date and time for the hearing even though the application for a fixture is not signed by all of the persons specified in subclause (3) if the Registrar is satisfied—
+(4) However, a Registrar may fix a date and time for the hearing even though the application for a fixture is not signed by all of the persons specified in subclause (3) if the Registrar is satisfied—
 
 - (a) that the persons who have not signed the application have refused to do so; and
 - (b) that none of those persons has, in the circumstances, a reasonable reason for refusing to sign the application.
 
 (5) A Registrar who fixes a date and time under subclause (4) must note on the application that the Registrar has done so.
 
-(6) The Registrar must give notice of the date and time of the hearing to the parties and to the lawyer representing the child or young person in respect of whom the application is made.
+(6) A Registrar must give notice of the date and time of the hearing to the parties and to the lawyer representing the child or young person in respect of whom the application is made.
 
 (7) All parties must give the Registrar, without delay, all available information affecting any estimated length of the hearing.
 
 SR 1989/295 [r 27](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132431)
+
+<details><summary>Amendment history</summary>
+
+- Rule 296(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 296(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 296(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 296(6): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148202"></a>
 
@@ -6346,15 +6814,15 @@ SR 1989/295 [r 43(1), (4)](../1989/295-children-young-persons-and-their-families
 (3) Nothing in this rule affects—
 
 - (a) an order made under [rule 170](#DLM146704) (pre-hearing rulings on evidence):
-- (b) [rule 171](#DLM146705) (evidence by deposition: [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply):
-- (c) [rule 172](#DLM146706) (taking evidence outside New Zealand: [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply).
+- (b) [rule 171](#DLM146705) (evidence by deposition: [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply):
+- (c) [rule 172](#DLM146706) (taking evidence outside New Zealand: [District Court Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) apply).
 
 SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132495)
 
 <details><summary>Amendment history</summary>
 
-- Rule 299(3)(b): amended, on 1 July 2014, by [rule 26(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095351) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
-- Rule 299(3)(c): amended, on 1 July 2014, by [rule 26(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095351) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 299(3)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 299(3)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6377,9 +6845,15 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
   - (ii) that order may not be made unless a particular person or organisation has been informed of the proposal or intention to make the order and has been given an opportunity to make representations to the court or to appear and be heard by the court; and
 - (c) that person or organisation has not consented to the making of the order.
 
-(4) When this subclause applies, the Registrar must give notice in [form CYPF 7](#DLM2512561) to the person or organisation specifying the order that the court proposes to make and the time and place at which the person or organisation may make representations to the court.
+(4) When this subclause applies, a Registrar must give notice in [form CYPF 7](#DLM2512561) to the person or organisation specifying the order that the court proposes to make and the time and place at which the person or organisation may make representations to the court.
 
 SR 1989/295 [r 29](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132435)
+
+<details><summary>Amendment history</summary>
+
+- Rule 300(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148206"></a>
 
@@ -6421,28 +6895,44 @@ SR 1989/295 [r 74](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 303 Copy of orders to be sent to principal manager of office of department in relevant area
 
-The Registrar must, as soon as practicable after the making of an order (including an interim or interlocutory order) under the Act, deliver or post a copy of the order to the principal manager of the office of the department in the area in which the court that made the order is situated.
+A Registrar must, as soon as practicable after the making of an order (including an interim or interlocutory order) under the Act, deliver or post a copy of the order to the principal manager of the office of the department in the area in which the court that made the order is situated.
 
 SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132462)
 
-### Domestic Violence Act 1995
+<details><summary>Amendment history</summary>
+
+- Rule 303: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+### Family Violence Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148211"></a>
 
 #### 304 Interpretation
 
-(1) In this rule and [rules 305 to 332](#DLM148218), unless the context otherwise requires,—
+(1) In this rule and [rules 305 to 329](#DLM148218), unless the context otherwise requires,—
 
-**Act** means the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+**Act** means the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)
 
-**approved form** means a form approved by the Secretary for Justice under [rule 62AB](#DLM6278309) for use by service providers in proceedings under the Act
+**approved form** means a form approved by the Secretary for Justice under [rule 62AB](#DLM6278309) for use by service providers, applicants, parties, and other persons in proceedings under the Act
 
-**objector** means a respondent or an associated respondent who notifies the court under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act that he or she objects to a direction to—
+**objector** means a respondent (as defined in [section 184](../../../act/public/2018/46-family-violence-act-2018.md#LMS113286) of the Act) who notifies the court under [section 189(2)(b)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113295) of the Act that the respondent objects to—
 
-- (a) undertake an assessment; and
-- (b) attend a non-violence programme
+- (a) a direction made under [section 188(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) of the Act to—
+  - (i) undertake an assessment for a non-violence programme; and
+  - (ii) attend a non-violence programme, provided by a service provider, that an assessor determines is an appropriate non-violence programme for the respondent to attend:
+- (b) a direction made under [section 188(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) of the Act to—
+  - (i) undertake an assessment for prescribed services; and
+  - (ii) engage with any prescribed standard service, provided by a service provider, that an assessor determines may be appropriate for and may benefit the respondent
 
-**prescribed form** means a form used or issued by the court or a Registrar and prescribed in [Schedule 5](#DLM151500)
+**prescribed form** means a form used or issued by the court or a Registrar and prescribed in [Schedule 5](#LMS228665)
 
 **property order** means one of the following orders, whether temporary or final:
 
@@ -6451,29 +6941,31 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 - (c) an ancillary furniture order:
 - (d) a furniture order.
 
-(2) For the purposes of [rule 312](#DLM148225) and the forms in [Schedule 5](#DLM151500), **applicant** includes—
+(2) For the purposes of [rule 312](#DLM148225), approved forms, and prescribed forms, **applicant** includes—
 
-- (a) a person for whose safety a temporary protection order has been issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
-- (b) a victim of an offence for whose protection a protection order has been made under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
+- (a) a person for whose safety a temporary protection order has been issued under [section 46](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085) of the Act; and
+- (b) a person for whose safety a temporary protection order is made under [section 57A](../../../act/public/2004/90-care-of-children-act-2004.md#LMS220002) of the Care of Children Act 2004; and
+- (c) a victim of an offence for whose protection a protection order has been made under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
 
-(3) For the purposes of [rule 319](#DLM148232), **applicant** includes a person for whose safety a temporary protection order has been issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+(3) For the purposes of [rule 319](#DLM148232), **applicant** includes—
 
-(4) For the purposes of this rule and [rules 307](#DLM148220), [312](#DLM148225), and [323](#DLM148236) and the forms in [Schedule 5](#DLM151500), **respondent** includes—
+- (a) a person for whose safety a temporary protection order has been issued under [section 46](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085) of the Act; and
+- (b) a person for whose safety a temporary protection order is made under [section 57A](../../../act/public/2004/90-care-of-children-act-2004.md#LMS220002) of the Care of Children Act 2004.
 
-- (a) a person against whom a temporary protection order is issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
-- (b) an offender against whom a protection order is made under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
+(4) For the purposes of this rule and [rules 307](#DLM148220), [312](#DLM148225), and [322](#DLM148235), approved forms, and prescribed forms, **respondent** includes—
 
-(5) For the purposes of [rules 315](#DLM148228) and [327](#DLM148240), **respondent** includes a person against whom a temporary protection order is issued under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+- (a) a person against whom a temporary protection order is issued under [section 46](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085) of the Act; and
+- (b) a person against whom a temporary protection order is made under [section 57A](../../../act/public/2004/90-care-of-children-act-2004.md#LMS220002) of the Care of Children Act 2004; and
+- (c) an offender against whom a protection order is made under [section 123B](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
+
+(5) For the purposes of [rules 315](#DLM148228) and [324](#DLM148237), **respondent** includes—
+
+- (a) a person against whom a temporary protection order is issued under [section 46](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085) of the Act; and
+- (b) a person against whom a temporary protection order is made under [section 57A](../../../act/public/2004/90-care-of-children-act-2004.md#LMS220002) of the Care of Children Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Rule 304(1) **approved form**: inserted, on 1 October 2014, by [rule 9(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160114) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 304(1) **objector**: replaced, on 1 October 2014, by [rule 9(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160114) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 304(1) **prescribed form**: inserted, on 1 October 2014, by [rule 9(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160114) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 304(2): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Rule 304(3): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Rule 304(4): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Rule 304(5): inserted, on 1 July 2010, by [rule 4](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976770) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Section 304: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6483,16 +6975,27 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 (1) In proceedings to which the Act applies,—
 
-- (a) approved forms must be used by service providers when—
-  - (i) giving notice to the Registrar under any of [sections 51I to 51N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act:
-  - (ii) providing a report to the Registrar under [section 51R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
-- (b) prescribed forms must be used by the court, a Registrar, and any other persons.
+- (a) the court and Registrars must use the forms prescribed in [Schedule 5](#LMS228665):
+- (b) service providers must use approved forms when—
+  - (i) giving notice to a Registrar under any of [sections 199](../../../act/public/2018/46-family-violence-act-2018.md#LMS113305), [200](../../../act/public/2018/46-family-violence-act-2018.md#LMS113306), [201](../../../act/public/2018/46-family-violence-act-2018.md#LMS113307), [203](../../../act/public/2018/46-family-violence-act-2018.md#LMS113309), and [207](../../../act/public/2018/46-family-violence-act-2018.md#LMS113315) of the Act:
+  - (ii) providing a report to a Registrar under [section 204](../../../act/public/2018/46-family-violence-act-2018.md#LMS113310) of the Act:
+- (c) applicants, parties, and other persons must use approved forms, if those forms are available on the Ministry of Justice website.
 
-(2) The information sheet to be filed with every application under the Act must be in [form DV 4A](#DLM6278366) (and if an application under this Act is filed with 1 or more applications under any other Act or Acts, only 1 information sheet in form DV 4A is required).
+(2) If a rule in any other part of these rules requires a person (not being the court or a Registrar) to use a particular prescribed form in [Schedule 1](#DLM150160) (for example, [form G 1](#DLM2512079) or [G 8](#DLM2512086)), then, if there is an approved form that corresponds to that form, the person must use the corresponding approved form.
+
+(3) Approved forms for proceedings to which the Act applies may be varied as the circumstances of a particular case require.
+
+(4) Strict compliance with approved forms for proceedings to which the Act applies is not required; substantial compliance, or the compliance that the particular circumstances of the case allows, is sufficient.
+
+(5) Subclauses (3) and (4) do not apply, however, to an approved form for a notice under [rule 309(1)(c)](#DLM148222) or [311](#DLM148224).
+
+(6) If there is no suitable approved form for a particular purpose, the parties may devise an appropriate form, using other approved forms as guides (and noting the requirements of [rule 62AB(2)](#DLM6278309)).
+
+(7) A Registrar may refuse to accept for filing any document that does not comply with this rule and any rule in [Part 2](#DLM144168) that relates to the requirements for documents to be filed.
 
 <details><summary>Amendment history</summary>
 
-- Rule 305: replaced, on 1 October 2014, by [rule 10](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160122) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Section 305: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6502,9 +7005,9 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 (1) The following applications may be made without notice:
 
-- (a) an application under [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act for a protection order:
-- (b) an application under [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act for an occupation order or tenancy order:
-- (c) an application under [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act for an ancillary furniture order or furniture order.
+- (a) an application under [section 75](../../../act/public/2018/46-family-violence-act-2018.md#LMS113130) of the Act for a protection order:
+- (b) an application under [section 125](../../../act/public/2018/46-family-violence-act-2018.md#LMS113193) of the Act for an occupation order or a tenancy order:
+- (c) an application under [section 139](../../../act/public/2018/46-family-violence-act-2018.md#LMS113210) of the Act for an ancillary furniture order or a furniture order.
 
 (2) Nothing in subclause (1) prevents—
 
@@ -6515,24 +7018,30 @@ SR 1989/295 [r 46](../1989/295-children-young-persons-and-their-families-rules-1
 
 SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 306: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM148220"></a>
 
 #### 307 Certain applications by respondent or associate respondent to be on notice
 
 (1) The following applications relating to a protection order must be made on notice, if made by the respondent or an associated respondent:
 
-- (a) an application under [section 22(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the imposition, discharge, and modification of the standard condition relating to weapons):
-- (b) an application under [section 46(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relates to the variation of a protection order):
-- (c) an application under [section 47(1) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relate to the discharge of a protection order).
+- (a) an application under [section 108(1) or (2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113171) of the Act (which relates to the variation of a protection order):
+- (b) an application under [section 109(1) or (4)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113172) of the Act (which relates to the discharge of a protection order):
+- (c) an application under [section 159](../../../act/public/2018/46-family-violence-act-2018.md#LMS113233) or [160](../../../act/public/2018/46-family-violence-act-2018.md#LMS113234) of the Act (which relates to the addition, removal, or change of the standard condition about weapons).
 
 (2) The following applications made in relation to a property order must be made on notice, if made by the respondent:
 
-- (a) in the case of an occupation order, an application under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relates to variation and discharge):
-- (b) in the case of a tenancy order, an application under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relates to discharge):
-- (c) in the case of an ancillary furniture order, an application under [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relates to variation and discharge):
-- (d) in the case of a furniture order, an application under [section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act (which relates to variation and discharge).
+- (a) in the case of an occupation order, an application under [section 120](../../../act/public/2018/46-family-violence-act-2018.md#LMS113185) of the Act (which relates to variation and discharge):
+- (b) in the case of a tenancy order, an application under [section 124](../../../act/public/2018/46-family-violence-act-2018.md#LMS113191) of the Act (which relates to discharge):
+- (c) in the case of an ancillary furniture order, an application under [section 132](../../../act/public/2018/46-family-violence-act-2018.md#LMS113201) of the Act (which relates to variation and discharge):
+- (d) in the case of a furniture order, an application under [section 138](../../../act/public/2018/46-family-violence-act-2018.md#LMS113208) of the Act (which relates to variation and discharge).
 
-(3) Nothing in subclause (1) or subclause (2)—
+(3) Nothing in subclause (1) or (2)—
 
 - (a) prevents the respondent or an associated respondent from applying for a reduction in time under [rule 132](#DLM145659) (changing times by which things to be done); or
 - (b) limits [rule 126](#DLM145646) (order dispensing with or changing service required).
@@ -6541,7 +7050,7 @@ SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Rule 307(1)(b): replaced, on 1 October 2014, by [rule 11](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160124) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Section 307: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6557,7 +7066,7 @@ SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) If this rule applies to an application, the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)) include a certificate signed by the party's lawyer certifying—
 
 - (a) that the lawyer has advised the applicant that every affidavit filed with an application must fully and frankly disclose all relevant circumstances, whether or not they are advantageous to the applicant or another person for whose benefit the order is sought; and
-- (b) that the lawyer has made reasonable enquiries of the applicant in order to establish whether the relevant circumstances have been disclosed; and
+- (b) that the lawyer has made reasonable inquiries of the applicant in order to establish whether the relevant circumstances have been disclosed; and
 - (c) that, to the best of the lawyer's knowledge, every affidavit filed with the application discloses all relevant circumstances; and
 - (d) that the lawyer is satisfied—
   - (i) that the application and every affidavit filed with it complies with the requirements of the Act and these rules; and
@@ -6565,7 +7074,7 @@ SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) A certificate given by a lawyer under subclause (2)—
 
-- (a) must be signed by the lawyer personally in his or her own name; and
+- (a) must be signed by the lawyer personally in the lawyer’s own name; and
 - (b) may be given by the lawyer who has taken the affidavit in support or any other affidavit relevant to the application.
 
 (4) Before giving a certificate under subclause (2), a lawyer must be satisfied—
@@ -6577,18 +7086,31 @@ SR 1996/148 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1996/148 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 308: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM148222"></a>
 
 #### 309 Documents to be filed to make certain applications
 
-(1) The documents required to be filed to make an application for a protection order or a property order under the Act (*see* [rule 20(1)(c) and (d)](#DLM144174)) include—
+(1) The documents required to be filed to make an application for a protection order or property order under the Act (*see* [rule 20(1)(b), (c), and (d)](#DLM144174)) include—
 
-- (a) an affidavit in [form DV 4](#DLM2512573) (affidavit in support of application for protection order/property orders) deposing to the matters on which the application is based; and
-- (b) if the application is one for a protection order, a notice in [form DV 6](#DLM2512575) (information for Police if application made for protection order) setting out information about firearms licences and weapons.
+- (a) an information sheet on an approved form (but if multiple application forms are being filed by the applicant, only 1 information sheet is required); and
+- (b) an affidavit in support, on an approved form, deposing to the matters on which the application is based; and
+- (c) if the application is for a protection order, a notice, on an approved form, setting out information for the Police about firearms licences and weapons.
 
-(2) If a protection order or property order is to be used in support of an application, then, unless the Registrar directs otherwise, the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)) include either a copy of the order, or a copy of a copy of the order.
+(2) If a protection order or property order is to be used in support of an application, then, unless a Registrar directs otherwise, the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)) include either a copy of the order, or a copy of a copy of the order.
 
 SR 1996/148 [rr 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 309: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148223"></a>
 
@@ -6596,11 +7118,11 @@ SR 1996/148 [rr 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) This rule applies to a person if the person is—
 
-- (a) a party to proceedings relating wholly or partly to an application made, by or on behalf of the party, for a protection order, or for an order under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or for both; or
-- (b) a party to an appeal from the determination of a court in proceedings to which paragraph (a) applies; or
+- (a) a party to proceedings relating wholly or partly to an application made, by or on behalf of the party, for a protection order, or for a property order (that is, an order made under [Part 5](../../../act/public/2018/46-family-violence-act-2018.md#LMS112849) of the Act), or for both; or
+- (b) a party to an appeal from the determination of the court in proceedings to which paragraph (a) applies; or
 - (c) a party to proceedings relating to, or arising out of, an order of the kind referred to in paragraph (a) if the decision was made in that party's favour.
 
-(2) The person need not give a residential address on a document presented for filing in a court in proceedings under the Act.
+(2) The person need not give a residential address on a document presented for filing in the court in proceedings under the Act.
 
 (3) The person must provide an address for service, in accordance with [rule 82](#DLM144775).
 
@@ -6608,18 +7130,30 @@ SR 1996/148 [rr 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1996/148 [r 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 310: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM148224"></a>
 
 #### 311 Applicant for protection order may request that residential address be kept confidential
 
-(1) An applicant for a protection order who wants his or her residential address not to be disclosed to a respondent or associated respondent must include, in the documents required to be filed to make the application, a notice in [form DV 5](#DLM2512574) (notice of residential address and request for confidentiality)—
+(1) An applicant for a protection order who wants the applicant’s residential address not to be disclosed to a respondent or an associated respondent must include, in the documents required to be filed to make the application, a notice on an approved form—
 
 - (a) stating the applicant's residential address; and
 - (b) requesting that the address be kept confidential.
 
-(2) If an applicant files a notice of that kind but later changes his or her address, the applicant may notify the court of the change by filing a further notice of that kind.
+(2) If an applicant files a notice of that kind but later changes the applicant’s address, the applicant may notify the court of the change by filing a further notice of that kind.
 
 SR 1996/148 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 311: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148225"></a>
 
@@ -6628,7 +7162,7 @@ SR 1996/148 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) An application under the Act must be filed—
 
 - (a) in the court nearest to the place where the applicant or one of the applicants resides; or
-- (b) in the court nearest to the place specified by the applicant or one of the applicants as his or her address for service; or
+- (b) in the court nearest to the place specified by the applicant or one of the applicants as that person’s address for service; or
 - (c) in the court nearest to the place where the respondent or any associated respondent resides; or
 - (d) with the written consent of every respondent and every associated respondent, in any other court.
 
@@ -6638,15 +7172,27 @@ SR 1996/148 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1996/148 [r 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 312: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM148226"></a>
 
 #### 313 Registrar to fix earliest practicable date for hearing of applications on notice
 
-(1) If an application under the Act is made on notice, the date and time that the Registrar must assign or fix, under [rule 32(1)](#DLM144194), for the hearing of the application is the date and time that is as soon as practicable after the application is made.
+(1) If an application under the Act is made on notice, the date and time that a Registrar must assign or fix, under [rule 32(1)](#DLM144194), for the hearing of the application is the date and time that is as soon as practicable after the application is made.
 
 (2) Nothing in this rule limits any provision of the Act that requires that, unless there are special circumstances, the hearing date assigned or fixed must be no later than a specified period after the application is made.
 
 SR 1996/148 [r 29(1)(b), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 313: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148227"></a>
 
@@ -6654,20 +7200,26 @@ SR 1996/148 [r 29(1)(b), (2)](https://github.com/joshmcarthur/nz-legislation/blo
 
 (1) A person served with documents relating to an application under the Act and who intends to defend the application may file in the court and serve on the applicant, under [rule 40](#DLM144707),—
 
-- (a) a notice of defence in [form DV 10](#DLM2512579) (notice of defence); and
+- (a) a notice of defence on an approved form; and
 - (b) if the application is for a protection order, property order, or both, an affidavit—
   - (i) setting out sufficient particulars to indicate the grounds on which the defence is based; and
   - (ii) containing sufficient information to inform the court of the facts relied on in support of the defence.
 
-(2) For the purposes of [rule 41(a)](#DLM144708), the person must file and serve the notice of defence and, if applicable, an affidavit no later than the sixth day before the date of the hearing.
+(2) For the purposes of [rule 41(a)](#DLM144708), the person must file and serve the notice of defence and, if applicable, an affidavit at least 5 clear days before the date of the hearing.
 
 (3) [Rule 42](#DLM144709) applies if the person fails to file and serve a notice of defence and, if applicable, an affidavit, within the time fixed by subclause (2); however,—
 
-- (a) if the application is one referred to in subclause (1)(b), the references in [rule 42(1)(a)(i) and (b)](#DLM144709) to a notice of defence must be read as including a reference to an affidavit described in subclause (1)(b) of this rule; and
-- (b) if the hearing is to be adjourned, under [rule 42(2)](#DLM144709), it must be adjourned to a time and date as soon as practicable and no later than 42 days after the date of the granting of the adjournment unless there are special circumstances; and
+- (a) if the application is one referred to in subclause (1)(b), the reference in [rule 42(1)(b)](#DLM144709) to a notice of defence must be read as including a reference to an affidavit described in subclause (1)(b) of this rule; and
+- (b) if the hearing is to be adjourned, under [rule 42(5)(a)(ii)](#DLM144709), it must be adjourned to a time and date as soon as practicable and no later than 42 days after the date of the granting of the adjournment unless there are special circumstances; and
 - (c) the court may, at the hearing, make a decision on the application.
 
 SR 1996/148 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 314: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148228"></a>
 
@@ -6677,11 +7229,11 @@ SR 1996/148 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 - (a) the respondent in proceedings under the Act:
 - (b) an associated respondent in proceedings under the Act:
-- (c) a person of the kind referred to in [section 79(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+- (c) a person of the kind referred to in [section 151(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113224) of the Act.
 
-(2) A person to whom this rule applies may file in court and serve on the other party to the proceedings, under [rule 40](#DLM144707), a notice of intention to appear in [form DV 11](#DLM2512580) (notice of intention to appear).
+(2) A person to whom this rule applies may file in court and serve on the other party to the proceedings, under [rule 40](#DLM144707), a notice of intention to appear on an approved form.
 
-(3) For the purposes of [rule 41(a)](#DLM144708), the notice of intention to appear must be filed and served before the day on which the temporary protection order or temporary property order relating to that person becomes final under [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+(3) For the purposes of [rule 41(a)](#DLM144708), the notice of intention to appear must be filed and served before the day on which the temporary protection order or temporary property order relating to that person becomes final under [sections 148](../../../act/public/2018/46-family-violence-act-2018.md#LMS113221) and [149](../../../act/public/2018/46-family-violence-act-2018.md#LMS113222) of the Act.
 
 (4) An affidavit must be filed with the notice of intention to appear, and must set out—
 
@@ -6690,12 +7242,18 @@ SR 1996/148 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) If a notice of intention to appear is filed, a Registrar must—
 
-- (a) assign a hearing date under [section 76(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
+- (a) assign a hearing date under [section 147(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113220) of the Act; and
 - (b) notify the parties to the proceedings accordingly.
 
-(6) Nothing in this rule limits [section 60(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+(6) Nothing in this rule limits [section 125(4)(c)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113193) of the Act.
 
 SR 1996/148 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 315: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148229"></a>
 
@@ -6708,15 +7266,38 @@ Service of a document relating to proceedings under the Act must be effected—
 
 SR 1996/148 [r 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 316: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM6572401"></a>
 
-#### 316A Information about respondent available from criminal court
+#### 316A Information about respondent (to application under Act for protection order) available from criminal court
 
-If a respondent to an application under the Act for a protection order is or has been involved in criminal proceedings, the [Criminal Procedure (Transfer of Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) may apply.
+If a respondent to an application under the Act for a protection order is or has been involved in a criminal proceeding, the [Criminal Procedure (Transfer of Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) may apply.
 
 <details><summary>Amendment history</summary>
 
-- Rule 316A: inserted, on 1 September 2015, by [rule 4](../2015/155-family-courts-amendment-rules-2015.md#DLM6512749) of the Family Courts Amendment Rules 2015 (LI 2015/155).
+- Rule 316A: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS228222"></a>
+
+#### 316B Proceedings on interim orders in respect of child of applicant’s family to be dealt with on without notice track
+
+(1) This rule applies to an interim order or orders—
+
+- (a) about the role of providing day-to-day care for, or about contact with, a child of the applicant’s family; and
+- (b) made under [section 105](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167) of the Act.
+
+(2) Proceedings on the interim order or orders must be dealt with on the without notice track under [Part 5A](#DLM6024533) of these rules (*see* [rules 416C(3)(b)](#DLM6024555) and [416U](#DLM6024582)) as if the proceedings were commenced by an application made without notice.
+
+<details><summary>Amendment history</summary>
+
+- Rule 316B: inserted, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6730,31 +7311,37 @@ If a respondent to an application under the Act for a protection order is or has
 - (b) the court at the same time makes a temporary protection order; and
 - (c) a notice of intention to appear is filed under [rule 315](#DLM148228) in respect of both orders.
 
-(2) If this subclause applies in accordance with subclause (1), the hearing date that the Registrar assigns under [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act in respect of the temporary property order referred to in subclause (1)(a) must be the same as the hearing date assigned under that section in respect of the temporary protection order referred to in subclause (1)(b).
+(2) If this subclause applies in accordance with subclause (1), the hearing date that a Registrar assigns under [section 147](../../../act/public/2018/46-family-violence-act-2018.md#LMS113220) of the Act in respect of the temporary property order referred to in subclause (1)(a) must be the same as the hearing date assigned under that section in respect of the temporary protection order referred to in subclause (1)(b).
 
 (3) Subclause (4) applies if—
 
-- (a) an occupation order or tenancy order is made on an application without notice while the applicant and respondent are living in the same house; and
+- (a) an occupation order or a tenancy order is made on an application without notice while the applicant and respondent are living in the same house; and
 - (b) the court does not make a temporary protection order at the same time; and
 - (c) a notice of intention to appear is filed under [rule 315](#DLM148228) in respect of the occupation order or tenancy order.
 
-(4) If this subclause applies in accordance with subclause (3), the hearing date that the Registrar assigns under [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act in respect of a temporary property order referred to in paragraph (3)(a) must not be later than the seventh day after the date of the making of the order.
+(4) If this subclause applies in accordance with subclause (3), the hearing date that a Registrar assigns under [section 147](../../../act/public/2018/46-family-violence-act-2018.md#LMS113220) of the Act in respect of a temporary property order referred to in paragraph (3)(a) must not be later than the seventh day after the date of the making of the order.
 
 SR 1996/148 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 317: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM148231"></a>
 
 #### 318 Registrar to issue order when temporary order becomes final or is confirmed
 
-(1) If a temporary order becomes final (in whole or in part) under [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a Registrar must immediately issue a final order in the appropriate prescribed form confirming that the temporary order has become final (in whole or in part) and setting out the terms and conditions of the final order.
+(1) If a temporary order becomes final (in whole or in part) under [section 148(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113221) of the Act, a Registrar must immediately issue a final order in the appropriate prescribed form confirming that the temporary order has become final (in whole or in part) and setting out the terms and conditions of the final order.
 
-(2) If the court confirms a temporary order (with or without variation) under [section 80(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar must immediately issue a final order in the appropriate prescribed form, setting out the terms and conditions of the order as confirmed (including the terms and conditions of the order to the extent that it has already become final).
+(2) If the court confirms a temporary order (with or without variation) under [section 155](../../../act/public/2018/46-family-violence-act-2018.md#LMS113228) of the Act, a Registrar must immediately issue a final order in the appropriate prescribed form, setting out the terms and conditions of the order as confirmed (including the terms and conditions of the order to the extent that it has already become final).
 
-(3) A court must direct a Registrar to immediately issue a final order in the appropriate prescribed form confirming that a temporary property order has become final (in whole or in part) and setting out the terms and conditions of the final order, if—
+(3) The court must direct a Registrar to immediately issue a final order in the appropriate prescribed form confirming that a temporary property order has become final (in whole or in part) and setting out the terms and conditions of the final order, if—
 
 - (a) notice has been given to any person having an interest in the property affected; and
 - (b) that person so notified has taken no steps in the proceedings; and
-- (c) the order has become final (in whole or in part) under [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+- (c) the order has become final (in whole or in part) under [section 148(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113221) of the Act.
 
 (4) Subclause (1) is subject to subclause (3).
 
@@ -6765,29 +7352,31 @@ SR 1996/148 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 318: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM148232"></a>
 
-#### 319 Notice of objection to direction to undertake assessment and attend non-violence programme
+#### 319 Notice of objection to direction (for assessment, non-violence programme, or prescribed standard services) made under section 188 of Act
 
-(1) A notice of objection, under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM2512595).
+(1) A notice of objection under [section 189(2)(b)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113295) of the Act must be on an approved form.
 
 (2) If a notice of objection is filed, a Registrar must—
 
 - (a) arrange for a copy of the notice to be served on the applicant; and
-- (b) advise the applicant that he or she may make written submissions in relation to the objection, and that any submissions of that kind must be received within 10 working days after the day on which the notice is served on him or her; and
-- (c) if the objector wishes to be heard, advise the applicant that the applicant is entitled to appear and be heard in person, or to have his or her lawyer appear on his or her behalf.
+- (b) advise the applicant that the applicant may make written submissions in relation to the objection, and that any submissions of that kind must be received within 10 working days after the day on which the notice is served on the applicant; and
+- (c) if the objector wishes to be heard, advise the applicant that the applicant is entitled to appear and be heard in person, or to have the applicant’s lawyer appear on the applicant’s behalf.
 
-(3) A Registrar may, on a written request by the objector for the purpose, amend a notice of objection made under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act before it is served under subclause (2)(a).
+(3) A Registrar may, on a written request by the objector for the purpose, amend a notice of objection made under [section 189(2)(b)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113295) of the Act before it is served under subclause (2)(a).
 
 SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [83](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 319 heading: replaced, on 1 October 2014, by [rule 12(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160125) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 319(1): amended, on 1 October 2014, by [rule 12(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160125) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 319(2)(a): replaced, on 1 July 2010, by [rule 5](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976775) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Rule 319(2)(b): amended, on 17 November 2011, by [rule 10(2)](../2011/349-family-courts-amendment-rules-2011.md#DLM4046838) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Rule 319(3): amended, on 1 October 2014, by [rule 12(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160125) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 319: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6795,7 +7384,7 @@ SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 320 How notice of objection to be dealt with
 
-(1) A Registrar may exercise the court's power under [section 51F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, but must not discharge a direction.
+(1) A Registrar may exercise the court's power under [section 190](../../../act/public/2018/46-family-violence-act-2018.md#LMS113296) of the Act, but must not discharge a direction.
 
 (2) If an objector seeks the discharge of a direction, or if a Registrar considers that the discharge of a direction may be appropriate, the Registrar must refer the objection to a Judge at the next convenient opportunity.
 
@@ -6806,19 +7395,14 @@ SR 1996/148 [rr 67(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (4) If the objector does wish to be heard,—
 
-- (a) the Registrar must assign a hearing date in accordance with [section 51E(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act; and
-- (b) the objector may appear at the hearing and be heard in person or by his or her lawyer.
-
-(5) *\[Revoked\]*
+- (a) the Registrar must assign a hearing date in accordance with [section 189(3)(a)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113295) of the Act; and
+- (b) the objector may appear at the hearing and be heard in person or by the objector’s lawyer.
 
 SR 1996/148 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
-- Rule 320(1): amended, on 1 October 2014, by [rule 13(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 320(3): replaced, on 1 October 2014, by [rule 13(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 320(4): replaced, on 1 October 2014, by [rule 13(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Rule 320(5): revoked, on 1 October 2014, by [rule 13(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160126) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 320: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6826,14 +7410,28 @@ SR 1996/148 [r 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 321 Notice of result of objection
 
-As soon as practicable after a decision is made on an objection under [section 51F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act confirming, varying, or discharging a direction, a Registrar must—
+As soon as practicable after a decision is made on an objection under [section 190(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113296) of the Act confirming, varying, or discharging a direction, a Registrar must—
 
-- (a) arrange for the decision to be drawn up in [form DV 25](#DLM2512596) (notice of result of objection to direction to undertake assessment and attend non-violence programme); and
+- (a) arrange for the decision to be drawn up in [form FV 15](#LMS228698) (notice of result of objection to direction for assessment, non-violence programme, or prescribed standard services); and
 - (b) arrange for a copy of the decision to be served on each of the parties.
 
 <details><summary>Amendment history</summary>
 
-- Rule 321: replaced, on 1 October 2014, by [rule 14](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160127) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 321: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS227165"></a>
+
+#### 322 Witness summons calling respondent or associated respondent before court
+
+(1) If a Registrar under [section 208](../../../act/public/2018/46-family-violence-act-2018.md#LMS113316) of the Act, or a Judge under [section 209](../../../act/public/2018/46-family-violence-act-2018.md#LMS113317) of the Act, calls a respondent or an associated respondent to appear before the court, the summons must be in [form FV 3](#LMS228686).
+
+(2) [Rule 321](#DLM148234) applies, so far as applicable and with all modifications, to a decision of the court made under [section 210(1)](#DLM146764) of the Act to confirm, vary or replace, or discharge a direction, or change the terms of attendance at or engagement with the programme or prescribed service under [section 201](../../../act/public/2018/46-family-violence-act-2018.md#LMS113307) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 322: inserted, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -6851,45 +7449,7 @@ As soon as practicable after a decision is made on an objection under [section 5
 
 <a id="DLM148236"></a>
 
-#### 323 Witness summons calling respondent or associated respondent before court
-
-(1) If a Registrar under [section 51O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or a Judge under [section 51P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, calls a respondent or an associated respondent to appear before the court, the summons must be in [form DV 13](#DLM2512582).
-
-(2) [Rule 321](#DLM148234) applies, so far as applicable and with all modifications, to a decision of the court made under [section 51Q(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act to confirm, vary, or discharge a direction.
-
-<details><summary>Amendment history</summary>
-
-- Rule 323: replaced, on 1 October 2014, by [rule 16](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160130) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-
-</details>
-
-<a id="DLM148237"></a>
-
-#### 324 Enforcement of occupation orders and tenancy orders: District Courts Rules 2014 apply
-
-[DCR 19.65](../2014/179-district-courts-rules-2014.md#DLM6125987) (which relates to warrants to recover land) applies, so far as applicable and with all necessary modifications, to the enforcement of occupation orders and tenancy orders made under the Act.
-
-<details><summary>Amendment history</summary>
-
-- Rule 324: replaced, on 1 July 2014, by [rule 28](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095353) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
-
-</details>
-
-<a id="DLM148238"></a>
-
-#### 325 Enforcement of ancillary furniture orders and furniture orders: District Courts Rules 2014 apply
-
-[DCR 19.61](../2014/179-district-courts-rules-2014.md#DLM6124095) (which relates to warrant for recovery of chattels) applies, so far as applicable and with all necessary modifications, to the enforcement of ancillary furniture orders and furniture orders made under the Act.
-
-<details><summary>Amendment history</summary>
-
-- Rule 325: replaced, on 1 July 2014, by [rule 29](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095355) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
-
-</details>
-
-<a id="DLM148239"></a>
-
-#### 326 Certain documents to be served with temporary protection orders and temporary property orders
+#### 323 Certain documents to be served with temporary protection orders and temporary property orders
 
 (1) When a temporary protection order or a temporary property order is to be served, under [rule 206(1)](#DLM146755), the order must be accompanied by—
 
@@ -6898,37 +7458,49 @@ As soon as practicable after a decision is made on an objection under [section 5
   - (i) a copy of the application for the order; and
   - (ii) a copy of any accompanying affidavit.
 
-(2) However, a Judge may direct that 1 or more of the documents referred to in subclause 1(b) not be served with the temporary order, and may also direct either or both of the following:
+(2) However, a Judge may direct that 1 or more of the documents referred to in subclause (1)(b) not be served with the temporary order, and may also direct either or both of the following:
 
 - (a) that service of the document or documents on that party be delayed for a period (not exceeding 5 days) after service of the temporary order the Judge directs:
 - (b) that the document or documents be served on that party in a manner the Judge directs (for example, by making the document or documents available for collection by that party from a specified place).
 
 SR 1996/148 [r 53(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
-<a id="DLM148240"></a>
+<details><summary>Amendment history</summary>
 
-#### 327 Extension of period for service
+- Rule 323: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-(1) This rule applies to a temporary order made by a court if the respondent or associated respondent has not been served with a copy of the order within the 3-month period specified in [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+</details>
 
-(2) The court may, in accordance with [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, extend the period within which the order may be served, either on its own initiative or on an interlocutory application by a party for the purpose.
+<a id="DLM148237"></a>
 
-(3) A Registrar may exercise the court's power, under [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, to extend the period of service.
+#### 324 Extension of period for service
+
+(1) This rule applies to a temporary order made by the court if the respondent or associated respondent has not been served with a copy of the order within the 3-month period specified in [section 148(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113221) of the Act.
+
+(2) The court may, in accordance with [section 149(2) and (3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113222) of the Act, extend the period within which the order may be served, either on its own initiative or on an interlocutory application by a party for the purpose.
+
+(3) A Registrar may exercise the court's power, under [section 149(2) and (3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113222) of the Act, to extend the period of service.
 
 SR 1996/148 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
-<a id="DLM148241"></a>
+<details><summary>Amendment history</summary>
 
-#### 328 Copies of orders to be sent to Police
+- Rule 324: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM148238"></a>
+
+#### 325 Copies of orders to be sent to Police
 
 (1) This rule applies to a temporary order or a final order made under the Act.
 
 (2) On the making of the order, a Registrar must immediately send to the District Commander at the appropriate Police district headquarters—
 
 - (a) a copy of the order; and
-- (b) in the case of a protection order made available to the District Commander under [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a copy of the notice in [form DV 6](#DLM2512575) (information for Police if application made for protection order) filed with the application.
+- (b) in the case of a protection order made available to the District Commander under [section 174(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113249) of the Act, a copy of the notice, on an approved form, setting out information for the Police about firearms licences and weapons filed with the application.
 
-(3) A copy of the order may be made available by ordinary post or in one of the ways specified in [section 88(3)(a), (b), or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+(3) A copy of the order may be made available by ordinary post or in one of the ways specified in [section 174(3)(a), (b), or (d)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113249) of the Act.
 
 (4) In this rule, **order** includes—
 
@@ -6938,53 +7510,116 @@ SR 1996/148 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1996/148 [rr 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
-<a id="DLM148243"></a>
+<details><summary>Amendment history</summary>
 
-#### 329 Service of certain orders to be communicated to Police
+- Rule 325: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-(1) A person required by [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act to give notice to an officer in charge of a Police station of the service of a copy of a protection order or of a copy of any order varying a protection order may initially give the notice orally but must, as soon as practicable, confirm that oral notice in writing.
+</details>
 
-(2) If a person required to give notice is an officer of the court, the notice may be given in any of the ways set out in [section 88(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+<a id="DLM148239"></a>
+
+#### 326 Service of certain orders to be communicated to Police
+
+(1) A person required by [section 175](../../../act/public/2018/46-family-violence-act-2018.md#LMS113252) of the Act to give notice to an officer in charge of a Police station of the service of a copy of a protection order or of a copy of any order varying a protection order may initially give the notice orally but must, as soon as practicable, confirm that oral notice in writing.
+
+(2) If a person required to give notice is an officer of the court, the notice may be given in any of the ways set out in [section 174(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113249) of the Act.
 
 SR 1996/148 [r 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
-<a id="DLM148244"></a>
+<details><summary>Amendment history</summary>
 
-#### 330 Registration of foreign protection orders
+- Rule 326: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-If a certified copy of a foreign protection order is registered under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar must—
+</details>
 
-- (a) enter the particulars of the order in the records in the same way as if the order had been made by the Family Court that is a division of the District Court in which the order is registered; and
-- (b) add to the entry and on all copies of the order the words “Registered in the District Court at \[*place of registration*\] on \[*date of registration*\] under section 97 of the Domestic Violence Act 1995”.
+<a id="DLM148240"></a>
+
+#### 327 Registration of foreign protection orders
+
+If a certified copy of a foreign protection order is registered under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Act, a Registrar must—
+
+- (a) enter the particulars of the order in the records in the same way as if the order had been made by the Family Court; and
+- (b) add to the entry and on all copies of the order the words “Registered in the Family Court at \[*place of registration*\] on \[*date of registration*\] under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Family Violence Act 2018”.
 
 SR 1996/148 [r 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
-<a id="DLM148245"></a>
+<details><summary>Amendment history</summary>
 
-#### 331 Notice of registration of foreign protection orders
+- Rule 327: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-(1) If an order is registered in a court under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar of the court must cause to be served on the respondent notice of the registration in [form DV 27](#DLM2512598) (notice of registration of foreign protection order).
+</details>
+
+<a id="DLM148241"></a>
+
+#### 328 Notice of registration of foreign protection orders
+
+(1) If an order is registered in the court under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Act, a Registrar of the court must cause to be served on the respondent notice of the registration in [form FV 16](#LMS228699) (notice of registration of foreign protection order).
 
 (2) Failure to serve a notice of that kind does not affect the validity of the registration or any proceedings relating to the order.
 
 SR 1996/148 [r 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 328: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM148243"></a>
+
+#### 329 Notice to be given to foreign court or authority
+
+(1) If a foreign protection order is registered under [section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332) of the Act, a Registrar must cause a copy of the notice of registration to be sent as soon as practicable to the court or appropriate authority in the country in which the order was made.
+
+(2) If the court makes an order varying a foreign protection order under [section 221](../../../act/public/2018/46-family-violence-act-2018.md#LMS113334) of the Act, a Registrar must cause a copy of the order varying the foreign protection order to be sent as soon as practicable to the court or appropriate authority in the country in which the foreign protection order was made.
+
+(3) If, under [section 223](../../../act/public/2018/46-family-violence-act-2018.md#LMS113336) of the Act, the registration of a foreign protection order is cancelled, a Registrar must cause notice of the cancellation to be sent as soon as practicable to the court or appropriate authority in the country in which the order was made.
+
+(4) If this rule requires a notice or a copy of a notice or of an order to be sent, the notice or copy may, in the first instance, be sent by means of electronic transmission (whether by way of fax, email, or other similar means of communication).
+
+SR 1996/148 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 329: replaced, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM148244"></a>
+
+#### 330 Registration of foreign protection orders
+
+<details><summary>Amendment history</summary>
+
+- Rule 330: revoked, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM148245"></a>
+
+#### 331 Notice of registration of foreign protection orders
+
+<details><summary>Amendment history</summary>
+
+- Rule 331: revoked, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+*\[Revoked\]*
+
 <a id="DLM148246"></a>
 
 #### 332 Notice to be given to foreign court or authority
 
-(1) If a foreign protection order is registered under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a Registrar must cause a copy of the notice of registration to be sent as soon as practicable to the court or appropriate authority in the country in which the order was made.
+<details><summary>Amendment history</summary>
 
-(2) If a court makes an order varying a foreign protection order under [section 99(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a Registrar must cause a copy of the order varying the foreign protection order to be sent as soon as practicable to the court or appropriate authority in the country in which the foreign protection order was made.
+- Rule 332: revoked, on 1 July 2019, by [rule 37](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194052) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-(3) If, under [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the registration of a foreign protection order is cancelled, the Registrar must cause notice of the cancellation to be sent as soon as practicable to the court or appropriate authority in the country in which the order was made.
+</details>
 
-(4) If this rule requires a notice or a copy of a notice or of an order to be sent,—
-
-- (a) the notice or copy may, in the first instance, be sent by means of electronic transmission (whether by way of fax, email, or other similar means of communication):
-- (b) whether or not the notice or copy is sent by electronic transmission, the notice or copy must also be sent, in documentary form, by airmail or in any other manner that is appropriate in the circumstances.
-
-SR 1996/148 [r 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+*\[Revoked\]*
 
 ### Family Proceedings Act 1980 and subpart 4 of Part 2 of Care of Children Act 2004
 
@@ -7135,13 +7770,14 @@ If a copy of a separation order or separation agreement is to be used in support
 - (a) if the application is accompanied by an affidavit in [form FP 12](#DLM2512610) or [form FP 14](#DLM2512612), as the case may require, be annexed to that affidavit; or
 - (b) in any other case, be lodged in the office of the court—
   - (i) at the time of the filing of the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)); or
-  - (ii) at another time the Registrar may direct.
+  - (ii) at another time a Registrar may direct.
 
 SR 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
 <details><summary>Amendment history</summary>
 
 - Rule 338: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 338(b)(ii): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7154,14 +7790,14 @@ SR 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 - (a) if the application is accompanied by an affidavit in [form FP 12](#DLM2512610) (affidavit to accompany application by one party for order dissolving marriage or civil union) or [form FP 14](#DLM2512612) (affidavit to accompany joint application for order dissolving marriage or civil union), as the case may require, be annexed to that affidavit; or
 - (b) in any other case, be lodged in the office of the court—
   - (i) at the time of the filing of the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)); or
-  - (ii) at another time the Registrar may direct.
+  - (ii) at another time a Registrar may direct.
 
 (2) The original or a certified copy of the certificate of a marriage or civil union to which an application under [section 27](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40263) or [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) or [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) of the Family Proceedings Act relates must be lodged in the office of the court—
 
 - (a) at the time of the filing of the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)); or
-- (b) at another time the Registrar may direct.
+- (b) at another time a Registrar may direct.
 
-(3) The Registrar may dispense with the lodging of a certificate under subclause (1)(b) or subclause (2), if he or she is satisfied that the certificate is not available.
+(3) A Registrar may dispense with the lodging of a certificate under subclause (1)(b) or subclause (2), if he or she is satisfied that the certificate is not available.
 
 SR 1981/261 [r 19](../1981/261-family-proceedings-rules-1981.md#DLM76083)
 
@@ -7170,7 +7806,10 @@ SR 1981/261 [r 19](../1981/261-family-proceedings-rules-1981.md#DLM76083)
 - Rule 339 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 339(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 339(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 339(1)(b)(ii): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 339(2): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 339(2)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 339(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7178,23 +7817,26 @@ SR 1981/261 [r 19](../1981/261-family-proceedings-rules-1981.md#DLM76083)
 
 #### 340 Filing of certain applications
 
-(1) The following applications may be filed in any court:
+(1) The following applications may be filed in any office of the court:
 
 - (a) an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act (which Part concerns proceedings relating to the status of marriage or civil union); and
 - (b) any other application under either of the Acts and that is filed with, or is filed in relation to, an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act.
 
-(2) On a written request for the purpose made by the respondent within 21 days after the date of service on him or her of the application, the Registrar of the court in which an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act is filed must transfer the application to the court in paragraph (a)(i) or (ii) and notify the applicant of that transfer if—
+(2) The Registrar of the office of the court in which an application under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the Family Proceedings Act 1980 is filed must transfer the application to the office of the court in paragraph (b)(i) or (ii) and notify the applicant of the transfer if—
 
-- (a) the court in which the application is filed is neither—
-  - (i) the court nearest to the place where the applicant resides; nor
-  - (ii) the court nearest to the place where the respondent resides; and
-- (b) the respondent has not consented in writing to the filing of the application in the court in which it is filed.
+- (a) the respondent requests the transfer within 21 days after the date on which the application is served on the respondent; and
+- (b) the office of the court where the application is filed is neither—
+  - (i) the office of the court nearest to where the applicant lives; nor
+  - (ii) the office of the court nearest to where the respondent lives; and
+- (c) the respondent has not consented in writing to the filing of the application in the office of the court in which it is filed.
 
 SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM76086)
 
 <details><summary>Amendment history</summary>
 
+- Rule 340(1): amended, on 1 July 2019, by [rule 65(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194126) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 340(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 340(2): replaced, on 1 July 2019, by [rule 65(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194126) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7372,12 +8014,14 @@ SR 1981/261 [r 27E](../1981/261-family-proceedings-rules-1981.md#DLM76311)
 
 If an application is made under either of the Acts (other than under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act), then,—
 
-- (a) unless a Judge in a particular case orders otherwise, no date and time may be fixed by the Registrar for the hearing of the application before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; and
-- (b) all parties must give the Registrar, without delay, all available information affecting any estimated length of the hearing.
+- (a) unless a Judge in a particular case orders otherwise, no date and time may be fixed by a Registrar for the hearing of the application before the time for filing a notice of defence, as specified in [rule 41](#DLM144708), has expired; and
+- (b) all parties must give a Registrar, without delay, all available information affecting any estimated length of the hearing.
 
 <details><summary>Amendment history</summary>
 
 - Rule 351: replaced, on 31 March 2014, by [rule 33](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884251) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 351(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 351(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7387,13 +8031,13 @@ If an application is made under either of the Acts (other than under [section 32
 
 (1) This rule applies where a respondent has filed a notice of defence to an application under either of the Acts (except an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act 1980).
 
-(1A) Unless a Judge in a particular case orders otherwise, the Registrar must fix a date and time for the hearing of an application if there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by or on behalf of all parties.
+(1A) Unless a Judge in a particular case orders otherwise, a Registrar must fix a date and time for the hearing of an application if there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by or on behalf of all parties.
 
-(2) However, the Registrar may fix a date and time for the hearing of the application even though the application for the fixture is signed by one party alone if the Registrar is satisfied that the other party or parties have refused to sign the application and that the refusal is, in the circumstances, unreasonable.
+(2) However, a Registrar may fix a date and time for the hearing of the application even though the application for the fixture is signed by one party alone if the Registrar is satisfied that the other party or parties have refused to sign the application and that the refusal is, in the circumstances, unreasonable.
 
 (3) A Registrar who fixes a date and time under subclause (2) must note on the application that the Registrar has done so.
 
-(4) The Registrar must give the parties notice of the date and time fixed for the hearing of the application.
+(4) A Registrar must give the parties notice of the date and time fixed for the hearing of the application.
 
 (5) *\[Revoked\]*
 
@@ -7405,6 +8049,9 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 - Rule 352(1): replaced, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 352(1A): inserted, on 27 May 2010, by [rule 11](../2010/97-family-courts-amendment-rules-2010.md#DLM2912061) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Rule 352(1A): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 352(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 352(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 352(5): revoked, on 31 March 2014, by [rule 34](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884253) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 352(6): revoked, on 31 March 2014, by [rule 34](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884253) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 
@@ -7416,7 +8063,7 @@ SR 1981/261 [r 32A](../1981/261-family-proceedings-rules-1981.md#DLM76324)
 
 If no respondent has filed a notice of defence to an application made under either of the Acts (other than an application made under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) or [37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act),—
 
-- (a) the date and time for the hearing of the application must be fixed by the Registrar; and
+- (a) the date and time for the hearing of the application must be fixed by a Registrar; and
 - (b) the Registrar must give notice of the date and time fixed for the hearing of the application—
   - (i) to the applicant; and
   - (ii) to the respondent if he or she has filed an address for service, or has been served with the documents issued for service in relation to the application.
@@ -7424,6 +8071,7 @@ If no respondent has filed a notice of defence to an application made under eith
 <details><summary>Amendment history</summary>
 
 - Rule 353: replaced, on 31 March 2014, by [rule 35](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884254) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 353(a): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7431,15 +8079,15 @@ If no respondent has filed a notice of defence to an application made under eith
 
 #### 354 Fixing date and time for hearing of application for declaration or order dissolving marriage or civil union
 
-(1) If an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) of the Family Proceedings Act (that is, an application for an order declaring that the other party to the marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) is made in a court, the Registrar of the court must, on the filing in the court of the application, fix the date and time for the hearing of the application.
+(1) If an application under [section 32](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40283) of the Family Proceedings Act (that is, an application for an order declaring that the other party to the marriage or civil union is presumed to be dead and that the marriage or civil union is dissolved) is made in the court, a Registrar of the court must, on the filing in the court of the application, fix the date and time for the hearing of the application.
 
-(2) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act (that is, an application for an order dissolving a marriage or civil union) is made in a court, the Registrar of the court must, on the filing in a court of the application, fix the date and time for the hearing of the application if, at the time that the application is filed,—
+(2) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act (that is, an application for an order dissolving a marriage or civil union) is made in the court, a Registrar of the court must, on the filing in the court of the application, fix the date and time for the hearing of the application if, at the time that the application is filed,—
 
 - (a) in the case of a joint application, both applicants do not consent to the order being made in their absence; or
 - (b) in the case of an application other than a joint application, the applicant does not consent to the order being made in his or her absence; or
 - (c) [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act (which requires that the application be accompanied by an affidavit stating certain matters) is not complied with.
 
-(3) The Registrar may, by telephone or any other means the Registrar thinks fit,—
+(3) The Registrar may, by telephone or any other means a Registrar thinks fit,—
 
 - (a) change, to a later date, the date fixed under subclause (1) or subclause (2) for the hearing of the application; and
 - (b) authorise the applicant to make corresponding alterations in the documents to be served on the respondent.
@@ -7449,8 +8097,11 @@ SR 1981/261 [r 32C](../1981/261-family-proceedings-rules-1981.md#DLM76328)
 <details><summary>Amendment history</summary>
 
 - Rule 354 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 354(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 354(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 354(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 354(2): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 354(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7458,7 +8109,7 @@ SR 1981/261 [r 32C](../1981/261-family-proceedings-rules-1981.md#DLM76328)
 
 #### 355 Registrar's list of section 37 applications (for order dissolving marriage or civil union)
 
-(1) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act is made in a court, the Registrar of the court must, instead of fixing a date and time for the hearing of the application, enter the application on the Registrar's list of section 37 applications if, at the time that the application is filed,—
+(1) If an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act is made in the court, a Registrar of the court must, instead of fixing a date and time for the hearing of the application, enter the application on the Registrar's list of section 37 applications if, at the time that the application is filed,—
 
 - (a) in the case of a joint application,—
   - (i) both applicants consent to the order being made in their absence; and
@@ -7467,13 +8118,13 @@ SR 1981/261 [r 32C](../1981/261-family-proceedings-rules-1981.md#DLM76328)
   - (i) the applicant consents to the order being made in his or her absence; and
   - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 12](#DLM2512610) (affidavit to accompany application by one party for order dissolving marriage or civil union).
 
-(2) The Registrar may make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
+(2) A Registrar may make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
 
 - (a) the respondent does not file a notice of defence to the application within the time specified in or under [rule 41](#DLM144708); and
 - (b) the respondent does not file a request for an appearance in relation to the application within the time specified by or under [rule 346](#DLM148289); and
 - (c) by the time at which the Registrar processes the list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications on which the application appears, the Registrar has not received a request for a hearing in [form FP 20](#DLM2512619).
 
-(3) The Registrar must not make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
+(3) A Registrar must not make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
 
 - (a) the respondent files a notice of defence to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified in or under [rule 41](#DLM144708); or
 - (b) the respondent files a request for an appearance in relation to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified by or under [rule 346](#DLM148289); or
@@ -7484,17 +8135,21 @@ SR 1981/261 [r 32C](../1981/261-family-proceedings-rules-1981.md#DLM76328)
 - (a) fix a date and time for the hearing of the application; and
 - (b) give the parties notice of the date and time fixed for the hearing of the application.
 
-(5) The Registrar may, by telephone or any other means the Registrar thinks fit, change, to a later date, the date fixed for the hearing under subclause (4).
+(5) A Registrar may, by telephone or any other means the Registrar thinks fit, change, to a later date, the date fixed for the hearing under subclause (4).
 
 SR 1981/261 [r 32D](../1981/261-family-proceedings-rules-1981.md#DLM76331)
 
 <details><summary>Amendment history</summary>
 
 - Rule 355 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 355(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 355(1)(a)(ii): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 355(1)(b)(ii): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 355(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 355(2): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 355(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 355(3): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 355(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7504,12 +8159,12 @@ SR 1981/261 [r 32D](../1981/261-family-proceedings-rules-1981.md#DLM76331)
 
 (1) A party who, after an order dissolving a marriage or civil union is made and before the order takes effect as a final order, seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act must file in the court a request for a hearing in [form FP 20](#DLM2512619).
 
-(2) If subclause (1) applies, the Registrar must—
+(2) If subclause (1) applies, a Registrar must—
 
 - (a) fix a date and time for the hearing; and
 - (b) issue for service on the other party a copy of the request for a hearing.
 
-(3) The Registrar may, by telephone or any other means the Registrar thinks fit,—
+(3) A Registrar may, by telephone or any other means the Registrar thinks fit,—
 
 - (a) change, to a later date, the date fixed, under subclause (2), for the hearing of the application; and
 - (b) authorise the party who seeks a hearing to make corresponding alterations in the documents to be served on the other party.
@@ -7520,6 +8175,8 @@ SR 1981/261 [r 32E](../1981/261-family-proceedings-rules-1981.md#DLM76334)
 
 - Rule 356 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 356(1): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 356(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 356(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7533,7 +8190,7 @@ SR 1981/261 [r 32E](../1981/261-family-proceedings-rules-1981.md#DLM76334)
 - (b) an application under [section 29](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40270) of the Family Proceedings Act (for an order declaring a marriage or civil union to be void *ab initio*); or
 - (c) an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act (for an order dissolving a marriage or civil union) and that is not on the Registrar's list of section 37 applications.
 
-(2) A court may hear the application only if it is satisfied that—
+(2) The court may hear the application only if it is satisfied that—
 
 - (a) the application is a joint application for an order dissolving the marriage or civil union; or
 - (b) service on the respondent has been altogether dispensed with; or
@@ -7550,6 +8207,7 @@ SR 1981/261 [r 44](../1981/261-family-proceedings-rules-1981.md#DLM76356)
 - Rule 357(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 357(1)(b): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 357(1)(c): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 357(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 357(2)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Rule 357(2)(e): amended, on 1 July 2004, by [rule 5](../2004/165-family-courts-amendment-rules-2004.md#DLM264704) of the Family Courts Amendment Rules 2004 (SR 2004/165).
 
@@ -7581,13 +8239,14 @@ SR 1981/261 [r 44A](../1981/261-family-proceedings-rules-1981.md#DLM76359)
 
 (1) If the Attorney-General is requested, under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act, to appear in proceedings under [Part 4](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of that Act, these rules apply as if the Attorney-General were a party to the proceedings unless the court or a Judge directs otherwise.
 
-(2) A copy of an affidavit filed by the Attorney-General under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act must be served by the Registrar on every other party to the proceedings as soon as practicable after it is filed.
+(2) A copy of an affidavit filed by the Attorney-General under [section 161](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41839) of the Family Proceedings Act must be served by a Registrar on every other party to the proceedings as soon as practicable after it is filed.
 
 SR 1981/261 [r 57](../1981/261-family-proceedings-rules-1981.md#DLM76384)
 
 <details><summary>Amendment history</summary>
 
 - Rule 359 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 359(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7595,7 +8254,7 @@ SR 1981/261 [r 57](../1981/261-family-proceedings-rules-1981.md#DLM76384)
 
 #### 360 Sealing and service of order dissolving marriage or civil union: order made by Judge in defended proceedings
 
-(1) The Registrar must—
+(1) A Registrar must—
 
 - (a) seal an order dissolving a marriage or civil union made in defended proceedings at the expiration of 1 month after the date on which the order was made; and
 - (b) take all reasonable steps to serve a copy of the order on the parties.
@@ -7607,6 +8266,7 @@ SR 1981/261 [r 58(1)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 <details><summary>Amendment history</summary>
 
 - Rule 360 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 360(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 360(1)(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -7615,7 +8275,7 @@ SR 1981/261 [r 58(1)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 #### 361 Sealing and service of order dissolving marriage or civil union: order made by Judge in undefended proceedings
 
-The Registrar must—
+A Registrar must—
 
 - (a) seal an order dissolving a marriage or civil union made by a Judge in undefended proceedings as soon as the order is made; and
 - (b) serve a copy of the order on the parties, whether or not the respondent has filed an address for service.
@@ -7625,6 +8285,7 @@ SR 1981/261 [r 58(2)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 <details><summary>Amendment history</summary>
 
 - Rule 361 heading: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Rule 361: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 361(a): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -7678,20 +8339,27 @@ SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 #### 363 Registration of orders made in Commonwealth or designated countries
 
-(1) A certified copy of an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act by the Registrar entering the particulars in the records of the court.
+(1) A certified copy of an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act by a Registrar entering the particulars in the records of the court.
 
 (2) The Registrar must—
 
-- (a) enter the particulars in the same manner as if the order had been made by the Family Court that is a division of the District Court in which the order is registered; and
+- (a) enter the particulars in the same manner as if the order had been made by the Family Court; and
 - (b) write and sign, under that entry and on the copy of the order, the following minute “Registered in the District Court at \[*place*\] in New Zealand on \[*date of registration*\] under section 136 of the Family Proceedings Act 1980”.
 
 SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
+
+<details><summary>Amendment history</summary>
+
+- Rule 363(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 363(2)(a): amended, on 1 July 2019, by [rule 66](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194127) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM149140"></a>
 
 #### 364 Notice of registration of orders made in Commonwealth or designated countries
 
-(1) The Registrar of the court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act must cause notice of the registration in [form FP 21](#DLM2512620) to be served on the respondent.
+(1) A Registrar of the court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act must cause notice of the registration in [form FP 21](#DLM2512620) to be served on the respondent.
 
 (2) However, a failure to serve a notice of the registration does not affect—
 
@@ -7700,13 +8368,19 @@ SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
 SR 1981/261 [r 61](../1981/261-family-proceedings-rules-1981.md#DLM76396)
 
+<details><summary>Amendment history</summary>
+
+- Rule 364(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM149141"></a>
 
 #### 365 Order on application for confirmation of provisional order
 
-(1) If a court has heard an application for confirmation of a provisional order, under [section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) or [section 139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of the Family Proceedings Act, the Registrar must send to the court that made the provisional order—
+(1) If the court has heard an application for confirmation of a provisional order, under [section 138](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) or [139](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41425) of the Family Proceedings Act 1980, a Registrar must send to the office of the court that made the provisional order—
 
-- (a) a copy of the confirming order if the provisional order has been confirmed (with or without modification); or
+- (a) a copy of the confirming order, if the provisional order has been confirmed (with or without modifications); or
 - (b) in any other case, a copy of the decision.
 
 (2) If the provisional order has been confirmed (with or without modification), the copy of the confirming order must be accompanied by a copy of any order under [section 138(9)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) of the Family Proceedings Act for the payment of a sum for past maintenance.
@@ -7716,6 +8390,12 @@ SR 1981/261 [r 61](../1981/261-family-proceedings-rules-1981.md#DLM76396)
 (4) If the decision is that the case be remitted for the taking of further evidence, a notice setting out the matters on which further evidence is required must be sent to the court that made the provisional order.
 
 SR 1981/261 [r 66](../1981/261-family-proceedings-rules-1981.md#DLM76503)
+
+<details><summary>Amendment history</summary>
+
+- Rule 365(1): replaced, on 1 July 2019, by [rule 67](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194128) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM149142"></a>
 
@@ -7774,13 +8454,13 @@ SR 1981/261 [r 62](../1981/261-family-proceedings-rules-1981.md#DLM76397)
 
 (3) Any such adjournment, bail, or remand may be extended or renewed from time to time by the court until the proceedings in respect of which the warrant was issued are finally disposed of by the court.
 
-(4) If a respondent is remanded in custody without bail being granted, or if the respondent is granted bail but the bond is not entered into immediately, the Registrar must issue a warrant in [form FP 29](#DLM2512628). If bail has been granted, the Registrar must certify on a warrant of that kind the terms of the bail.
+(4) If a respondent is remanded in custody without bail being granted, or if the respondent is granted bail but the bond is not entered into immediately, a Registrar must issue a warrant in [form FP 29](#DLM2512628). If bail has been granted, a Registrar must certify on a warrant of that kind the terms of the bail.
 
-(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM2512629) and may be entered into before a Judge or Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. The Registrar of the court must give the parties entering into a bond of that kind notice of its terms.
+(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM2512629) and may be entered into before a Judge or Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. A Registrar of the court must give the parties entering into a bond of that kind notice of its terms.
 
 (6) If all the parties to a bond have entered into it, then, if a warrant has been issued under subclause (4), a warrant of deliverance in [form FP 31](#DLM2512630) may be issued by a Judge or Registrar who knows that all the parties to the bond have entered into it and the warrant may be sent to the manager of the prison in which the respondent is detained.
 
-(7) A Judge may issue a warrant to arrest the respondent and bring the respondent before a court if—
+(7) A Judge may issue a warrant to arrest the respondent and bring the respondent before the court if—
 
 - (a) the respondent was allowed to go at large but failed to attend at the time and place to which the hearing had been adjourned; or
 - (b) the respondent was released on bail but—
@@ -7793,7 +8473,10 @@ SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 19
 
 <details><summary>Amendment history</summary>
 
+- Rule 369(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 369(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 369(6): amended, on 1 July 2005, by [rule 30](../2005/101-family-courts-amendment-rules-2005.md#DLM326646) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Rule 369(7): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 369(8): amended, on 1 July 2013, by [rule 5](../2013/181-family-courts-amendment-rules-2013.md#DLM5185520) of the Family Courts Amendment Rules 2013 (SR 2013/181).
 
 </details>
@@ -7802,11 +8485,18 @@ SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 19
 
 #### 370 Copies of orders varying maintenance orders
 
-(1) If, in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), the court varies, extends, suspends, or discharges a maintenance order made by another court, the Registrar of the court must send the Registrar of the other court a copy of the order of variation, extension, suspension, or discharge.
+(1) If, in proceedings under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944), the court varies, extends, suspends, or discharges a maintenance order made by another court, a Registrar of the court must send a Registrar of the other court a copy of the order of variation, extension, suspension, or discharge.
 
-(2) The Registrar of the other court must note the court records accordingly.
+(2) A Registrar of the other court must note the court records accordingly.
 
 SR 1981/261 [r 76](../1981/261-family-proceedings-rules-1981.md#DLM76523)
+
+<details><summary>Amendment history</summary>
+
+- Rule 370(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 370(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM149148"></a>
 
@@ -7851,24 +8541,26 @@ SR 1981/261 [r 82](../1981/261-family-proceedings-rules-1981.md#DLM76537)
 
 #### 374 Order of priority of warrants to seize property
 
-(1) The Registrar must note on a request for the issue of a warrant to seize property the precise time of the request.
+(1) A Registrar must note on a request for the issue of a warrant to seize property the precise time of the request.
 
-(2) If a warrant to seize property is issued, the Registrar must endorse the warrant with the precise time of the request.
+(2) If a warrant to seize property is issued, a Registrar must endorse the warrant with the precise time of the request.
 
 (3) If more than 1 warrant to seize property is issued against the same person, the warrants must be executed in the order of the times of the making of the requests noted under subclause (1).
 
-(4) A warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 must rank in order of priority with a warrant to seize property issued under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(4) A warrant issued under [section 103](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41249) of the Family Proceedings Act 1980 must rank in order of priority with a warrant to seize property issued under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200).
 
 SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 1992/58 [r 55](../1992/58-child-support-rules-1992.md#DLM153292)
 
 <details><summary>Amendment history</summary>
 
 - Rule 374 heading: replaced, on 14 April 2014, by [rule 7(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 374(1): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 374(2): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 374(3): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 374(4): replaced, on 14 April 2014, by [rule 7(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
-- Rule 374(4): amended, on 1 July 2014, by [rule 30](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095357) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 374(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -7884,7 +8576,7 @@ SR 1981/261 [r 84](../1981/261-family-proceedings-rules-1981.md#DLM76541)
 
 #### 376 Bond by receiver
 
-A person appointed under [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act as a receiver of property to which a respondent is entitled must, before acting as receiver, give security for the due administration of the receivership to the Registrar's satisfaction unless the person is—
+A person appointed under [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act as a receiver of property to which a respondent is entitled must, before acting as receiver, give security for the due administration of the receivership to a Registrar’s satisfaction unless the person is—
 
 - (a) Public Trust (as defined in [section 4](../../../act/public/2001/100-public-trust-act-2001.md#DLM123406) of the Public Trust Act 2001); or
 - (b) the Māori Trustee; or
@@ -7894,6 +8586,7 @@ SR 1981/261 [r 85](../1981/261-family-proceedings-rules-1981.md#DLM76543); SR 19
 
 <details><summary>Amendment history</summary>
 
+- Rule 376: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 376(b): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -7940,7 +8633,7 @@ SR 1992/109 [r 443](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) the applicant is in doubt as to the person on whom the application must be served; or
 - (c) an order is sought that a person represent a person, or class of persons, who should be served; or
 - (d) the court directs the applicant to do so; or
-- (e) the Registrar directs the applicant to do so.
+- (e) a Registrar directs the applicant to do so.
 
 (2A) An interlocutory application filed under subclause (2) must also seek such orders for representation as may be required.
 
@@ -7957,6 +8650,7 @@ SR 1992/109 [r 444(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/
 - Rule 380(2): amended, on 3 August 2009, by [rule 8(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 380(2)(d): amended, on 3 August 2009, by [rule 8(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Rule 380(2)(e): inserted, on 3 August 2009, by [rule 8(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 380(2)(e): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 380(2A): inserted, on 3 August 2009, by [rule 8(3)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -8339,11 +9033,12 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 
 (3) Party A may continue in the proceedings (whether as applicant or respondent) only if Judge orders that party A be allowed to continue, and the Judge may make that order on such terms as the Judge thinks fit.
 
-(4) Nothing in subclause (3) limits [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (which relates to committal for contempt).
+(4) Nothing in subclause (3) limits [section 212](../../../act/public/2016/49-district-court-act-2016.md#DLM6942601) of the District Court Act 2016 (which relates to committal for contempt).
 
 <details><summary>Amendment history</summary>
 
 - Rule 401: replaced, on 31 March 2014, by [rule 38](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884259) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 401(4): amended, on 1 July 2019, by [rule 68](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194129) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -8400,7 +9095,7 @@ SR 2001/380 r 19
 
 (1) An examination under [rule 400](#DLM150103) must be made orally on oath before the court.
 
-(2) A party A who is brought before a court under [rule 400](#DLM150103)—
+(2) A party A who is brought before the court under [rule 400](#DLM150103)—
 
 - (a) must appear personally; but
 - (b) may be represented by a lawyer who may examine party A and be heard on the matter of party A's property.
@@ -8418,6 +9113,7 @@ SR 2001/380 r 20
 
 <details><summary>Amendment history</summary>
 
+- Rule 404(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 404(2): amended, on 31 March 2014, by [rule 41(1)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 404(2)(b): amended, on 31 March 2014, by [rule 41(2)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 404(2)(b): amended, on 31 March 2014, by [rule 41(3)](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884272) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
@@ -8484,13 +9180,19 @@ SR 1988/213 r 24
 
 (1) [Section 30(3)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Act affects who must be served with a copy of an application for a temporary order under the Act.
 
-(2) [Section 63(1)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127084) and [section 108(a)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127572) of the Act affect who must be served with a copy of an application for the exercise of a court's jurisdiction under the Act.
+(2) [Section 63(1)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127084) and [section 108(a)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127572) of the Act affect who must be served with a copy of an application for the exercise of the court’s jurisdiction under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 411(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM150117"></a>
 
 #### 412 Service on persons other than parties
 
-(1) A party to proceedings under the Act may apply to the Registrar for a direction that a person who is not a party be served.
+(1) A party to proceedings under the Act may apply to a Registrar for a direction that a person who is not a party be served.
 
 (2) The application must state the reasons why the person specified in the application should be served.
 
@@ -8500,17 +9202,29 @@ SR 1988/213 r 24
 
 SR 1988/213 r 32
 
+<details><summary>Amendment history</summary>
+
+- Rule 412(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM150118"></a>
 
 #### 413 Pre-hearing conference
 
-(1) A request under [section 66(1)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127093) of the Act for the convening of a pre-hearing conference may be made to the Registrar at any time before the hearing of the proceedings has commenced.
+(1) A request under [section 66(1)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127093) of the Act for the convening of a pre-hearing conference may be made to a Registrar at any time before the hearing of the proceedings has commenced.
 
 (2) The request may be made orally or in writing but, if made orally, must be confirmed in writing as soon as possible.
 
 (3) Under [section 66(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127093) of the Act, a Judge may (at any stage of the proceedings) direct a Registrar to convene a pre-hearing conference.
 
 SR 1988/213 r 19
+
+<details><summary>Amendment history</summary>
+
+- Rule 413(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM150119"></a>
 
@@ -8529,24 +9243,32 @@ SR 1988/213 r 20
 - (a) before a request for the convening of a pre-hearing conference in respect of the application has been disposed of; or
 - (b) before the time for the filing of a notice of intention to appear has expired.
 
-(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by, or on behalf of,—
+(2) A Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by, or on behalf of,—
 
 - (a) the applicant; and
 - (b) the lawyer representing the person in respect of whom the application is made; and
 - (c) every person (if any) who has filed a notice of intention to appear.
 
-(3) However, the Registrar may fix a date and time for the hearing even though the application for a fixture is not signed by all of the persons specified in subclause (2)(a) to (c) if the Registrar is satisfied that—
+(3) However, a Registrar may fix a date and time for the hearing even though the application for a fixture is not signed by all of the persons specified in subclause (2)(a) to (c) if the Registrar is satisfied that—
 
 - (a) the persons who have not signed the application have refused to do so; and
 - (b) none of those persons has, in the circumstances, a reasonable reason for refusing to sign the application.
 
 (4) A Registrar who fixes a date and time under subclause (3) must note on the application that the Registrar has done so.
 
-(5) The Registrar must give notice of the date and time of the hearing to the parties and to the lawyer representing the person in respect of whom the application is made.
+(5) A Registrar must give notice of the date and time of the hearing to the parties and to the lawyer representing the person in respect of whom the application is made.
 
 (6) All parties must give the Registrar, without delay, all available information affecting any estimated length of the hearing.
 
 SR 1988/213 r 22
+
+<details><summary>Amendment history</summary>
+
+- Rule 415(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 415(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 415(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM150121"></a>
 
@@ -8650,7 +9372,7 @@ In this Part, unless the context otherwise requires,—
 (3) Proceedings are dealt with on the following tracks, in accordance with [rules 416P](#DLM6024575) to [416V](#DLM6024583):
 
 - (a) standard track—for all proceedings other than those on the simple track or the without notice track (*see* [rule 416S](#DLM6024579)):
-- (b) without notice track—for all proceedings commenced by an application made without notice (*see* [rule 416U](#DLM6024582)) or directed by a Judge to proceed as if the proceedings were commenced by an application made without notice (*see* [section 7A(4)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act):
+- (b) without notice track—for all proceedings commenced by an application made without notice (*see* [rule 416U](#DLM6024582)) or directed by a Judge to proceed as if the proceedings were commenced by an application made without notice (*see* [section 7A(4)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027320) of the Act) or on an interim order or orders made under [section 105](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167) of the Family Violence Act 2018 and required to be dealt with as if the proceedings were commenced by an application made without notice (*see* [rule 316B](#LMS228222)):
 - (c) simple track—for uncontested proceedings (ie, for proceedings commenced by an application for a consent order and proceedings in which no notice of response is filed) (*see* [rule 416V](#DLM6024583)).
 
 (4) There are 5 kinds of conferences, none of which are mandatory. No more than 1 of each should normally be convened in the course of proceedings, except case management conferences (which are only available for complex cases).
@@ -8675,6 +9397,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Rule 416C: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416C(3)(b): amended, on 1 July 2019, by [rule 38](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194053) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 416C(5): replaced, on 1 September 2017, by [rule 24](../2017/189-family-court-amendment-rules-2017.md#DLM7377233) of the Family Court Amendment Rules 2017 (LI 2017/189).
 
 </details>
@@ -8707,9 +9430,13 @@ In this Part, unless the context otherwise requires,—
 
 #### 416E Forms
 
-(1) In proceedings to which this Part applies, the court and Registrars must use the forms set out in [Schedule 10](#DLM6026323), but applicants, parties, and other persons must use approved forms (which are available on the Ministry of Justice website), if available.
+(1) In proceedings to which this Part applies, the court and Registrars must use the forms set out in [Schedule 10](#DLM6026323) (or, for a temporary protection order made under [section 57A](../../../act/public/2004/90-care-of-children-act-2004.md#LMS220002) of the Act, [form FV 4](#LMS228687) in Schedule 5), but applicants, parties, and other persons must use approved forms (which are available on the Ministry of Justice website), if available.
 
 (2) If a rule in any other part of these rules requires a person (not being the court or a Registrar) to use a particular prescribed form in [Schedule 1](#DLM150160) (for instance, [form G 1](#DLM2512079) or [form G 8](#DLM2512086)), then, if there is an approved form that corresponds to that form, the person must use the corresponding approved form.
+
+(2A) Approved forms for proceedings to which this Part applies may be varied as the circumstances of a particular case require.
+
+(2B) Strict compliance with approved forms for proceedings to which this Part applies is not required; substantial compliance, or the compliance that the particular circumstances of the case allows, is sufficient.
 
 (3) If there is no suitable approved form for a particular purpose, the parties may devise an appropriate form, using other approved forms as guides (and noting the requirements of [rule 62A(2)](#DLM6021237)).
 
@@ -8718,6 +9445,9 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Rule 416E: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416E(1): amended, on 1 July 2019, by [rule 39(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194054) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416E(2A): inserted, on 1 July 2019, by [rule 39(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194054) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416E(2B): inserted, on 1 July 2019, by [rule 39(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194054) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -8829,6 +9559,23 @@ An application without notice may be made only if—
 
 </details>
 
+<a id="LMS228236"></a>
+
+#### 416HB Information about party (to application under Act) available from criminal court
+
+If a party to any of the following applications under the Act is or has been involved in a criminal proceeding, the [Criminal Procedure (Transfer of Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) may apply:
+
+- (a) an application for a guardianship order under [section 19](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317422) or [27](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317444):
+- (b) an application for a direction under [section 46R](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027395) in relation to a guardianship dispute:
+- (c) an application for a parenting order under [section 48](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) (whether an interim parenting order or a final parenting order):
+- (d) an application under [section 56](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317622) for a variation of a parenting order.
+
+<details><summary>Amendment history</summary>
+
+- Rule 416HB: inserted, on 1 July 2019, by [rule 40](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194056) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 ### After application filed
 
 <details><summary>Amendment history</summary>
@@ -8841,7 +9588,7 @@ An application without notice may be made only if—
 
 #### 416I What happens with applications filed on notice
 
-(1) After an application made on notice is accepted for filing, the Registrar must complete a notice to respondent (referred to in paragraph (d)) and must issue for service (that is, in general terms, make ready and complete for delivery) the following documents:
+(1) After an application made on notice is accepted for filing, a Registrar must complete a notice to respondent (referred to in paragraph (d)) and must issue for service (that is, in general terms, make ready and complete for delivery) the following documents:
 
 - (a) the application form:
 - (b) the affidavit or affidavits in support filed with the application:
@@ -8849,7 +9596,7 @@ An application without notice may be made only if—
 - (d) a notice to respondent (which indicates that the application has been made and how, in general terms, it may be responded to or defended) in [form COC 1](#DLM6026324) or, if the respondent resides outside New Zealand, in [form COC 2](#DLM6026325):
 - (e) any other document required, by the Act or these rules, to be issued for service.
 
-(2) The Registrar must either arrange for the service of the documents referred to in subclause (1), or make them available for service, on each person who will be a party to, or is interested in, or is likely to be affected by, the proceedings, unless a Registrar or Judge directs otherwise on an interlocutory application for the purpose.
+(2) A Registrar must either arrange for the service of the documents referred to in subclause (1), or make them available for service, on each person who will be a party to, or is interested in, or is likely to be affected by, the proceedings, unless a Registrar or Judge directs otherwise on an interlocutory application for the purpose.
 
 (3) The documents must be served as provided in [rule 35(1)](#DLM144199), and rule 35(2) applies.
 
@@ -8861,8 +9608,10 @@ An application without notice may be made only if—
 <details><summary>Amendment history</summary>
 
 - Rule 416I: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416I(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 416I(1): amended, on 1 September 2017, by [rule 26(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377237) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 416I(1)(d): amended, on 1 September 2017, by [rule 26(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377237) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416I(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -8884,7 +9633,7 @@ An application without notice may be made only if—
   - (ii) direct that the application be dealt with as if it had been made on notice and that the proceedings be dealt with on the standard track (whether or not the Judge also makes a direction under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act that the parties to the proceedings attend FDR); or
   - (iii) direct, under [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act, that the parties to the proceedings attend FDR.
 
-(3) Then the Registrar must, without delay,—
+(3) Then a Registrar must, without delay,—
 
 - (a) make a copy of any order made available to the applicant; and
 - (b) arrange for service (under [rule 101](#DLM145600)) of any order made on every person against whom it is made; and
@@ -8897,6 +9646,7 @@ An application without notice may be made only if—
 - Rule 416J(2)(a): replaced, on 1 September 2017, by [rule 27(1)](../2017/189-family-court-amendment-rules-2017.md#DLM7377238) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 416J(2)(c)(ii): replaced, on 1 September 2017, by [rule 27(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377238) of the Family Court Amendment Rules 2017 (LI 2017/189).
 - Rule 416J(2)(c)(iii): inserted, on 1 September 2017, by [rule 27(2)](../2017/189-family-court-amendment-rules-2017.md#DLM7377238) of the Family Court Amendment Rules 2017 (LI 2017/189).
+- Rule 416J(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -8904,7 +9654,7 @@ An application without notice may be made only if—
 
 #### 416K Notice of response by respondent who opposes application
 
-(1) A person who is served with an application (whether the application is made on notice or without notice), and who opposes all or any part of it, may file in court a notice of response and must (unless the Registrar arranges to do this) serve a copy of the notice of response on every other party to the proceedings.
+(1) A person who is served with an application (whether the application is made on notice or without notice), and who opposes all or any part of it, may file in court a notice of response and must (unless a Registrar arranges to do this) serve a copy of the notice of response on every other party to the proceedings.
 
 (2) Every notice of response must—
 
@@ -8927,6 +9677,7 @@ An application without notice may be made only if—
 <details><summary>Amendment history</summary>
 
 - Rule 416K: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416K(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -8997,8 +9748,8 @@ An application without notice may be made only if—
 - (a) make orders by consent:
 - (b) appoint, in accordance with [section 7](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317243) of the Act, a lawyer to represent the child or children:
 - (c) appoint, under [section 130](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317960) of the Act, a lawyer to assist the court:
-- (d) seek a report referred to in [section 132(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317962) of the Act by requesting, or directing the Registrar to request, a copy of an application for guardianship or for a parenting order (other than an interim parenting order) to be supplied to the chief executive of the department responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
-- (e) request, or direct the Registrar to request, under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act, the preparation of a cultural report, medical report, psychiatric report, or psychological report:
+- (d) seek a report referred to in [section 132(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317962) of the Act by requesting, or directing a Registrar to request, a copy of an application for guardianship or for a parenting order (other than an interim parenting order) to be supplied to the chief executive of the department responsible for the administration of the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (e) request, or direct a Registrar to request, under [section 133](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act, the preparation of a cultural report, medical report, psychiatric report, or psychological report:
 - (f) give approval under [section 133(10)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317963) of the Act for the preparation and presentation of a second opinion:
 - (g) direct the parties to attend FDR (but only in accordance with [section 46F](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027371) of the Act):
 - (h) refer the parties to counselling services (but only in accordance with [section 46G](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027380) of the Act):
@@ -9008,7 +9759,9 @@ An application without notice may be made only if—
 <details><summary>Amendment history</summary>
 
 - Rule 416P: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416P(2)(d): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 416P(2)(d): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Rule 416P(2)(e): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9200,13 +9953,14 @@ A party may not, after filing an initial affidavit in support (whether with an a
 
 (6) A conference may be held by way of teleconference, video conference, or any other electronic means, as directed by a Judge or Registrar.
 
-(7) As soon as practicable after every conference, the Registrar must provide the parties with a record of all orders made and directions given by the Judge at the conference.
+(7) As soon as practicable after every conference, a Registrar must provide the parties with a record of all orders made and directions given by the Judge at the conference.
 
 (8) [Rule 176](#DLM146711) (about non-compliance with orders made and directions given at a conference) applies to every conference held under this Part as if it were a judicial conference.
 
 <details><summary>Amendment history</summary>
 
 - Rule 416W: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416W(7): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9379,9 +10133,9 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 
 #### 416ZE Hearings generally
 
-(1) As soon as practicable after a Judge directs that an application proceed to a hearing, the Registrar must (unless the Judge directs otherwise) fix a date and time for the hearing.
+(1) As soon as practicable after a Judge directs that an application proceed to a hearing, a Registrar must (unless the Judge directs otherwise) fix a date and time for the hearing.
 
-(2) When the Registrar fixes the date and time for a hearing, he or she must give notice of the date, time, and place of the hearing to the parties as soon as practicable.
+(2) When a Registrar fixes the date and time for a hearing, he or she must give notice of the date, time, and place of the hearing to the parties as soon as practicable.
 
 (3) The following rules in [Part 2](#DLM144168) apply, with any necessary modifications, to all hearings held in proceedings under the Act:
 
@@ -9400,6 +10154,8 @@ The purpose of an issues conference is to enable a Judge, having seen and spoken
 <details><summary>Amendment history</summary>
 
 - Rule 416ZE: inserted, on 31 March 2014, by [rule 42](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884274) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 416ZE(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 416ZE(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9538,18 +10294,17 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 #### 418 Court offices and hours
 
-(1) Every court has an office.
+(1) The Family Court has offices.
 
-(2) The office is the office for the District Court of which the court is a division.
+(2) The offices are the same as the offices of the District Court.
 
-(3) All business relating to proceedings in a court must be conducted through its office.
+(3) The Registrar of an office of the Family Court must keep the office open during the same hours as the office of the District Court.
 
-(4) The Registrar must keep the court office open during the office hours stated in, or fixed under, [DCR 1.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), and DCR 1.22.4 applies accordingly.
+(4) All business relating to proceedings in the court must be conducted through its offices.
 
 <details><summary>Amendment history</summary>
 
-- Rule 418(2): replaced, on 1 November 2009, by [rule 32(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374381) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
-- Rule 418(4): replaced, on 1 November 2009, by [rule 32(2)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374381) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 418: replaced, on 1 July 2019, by [rule 69](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194131) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9559,9 +10314,9 @@ A party to a parenting order (**party A**) who applies under [section 71](../../
 
 #### 419 Sittings when court office closed
 
-(1) A court may sit on a day that is not a working day if a Judge decides that any matters need to be dealt with.
+(1) The court may sit on a day that is not a working day if a Judge decides that any matters need to be dealt with.
 
-(2) A Judge must not decide that a court will sit on a Sunday, New Year's Day, Good Friday, or Christmas Day unless he or she is satisfied that the matters to be dealt with are extremely urgent.
+(2) Despite subclause (1), the court may sit on a Sunday, New Year’s Day, Good Friday, or Christmas Day only if a Judge is satisfied that the matters to be dealt with are extremely urgent.
 
 (3) For the purpose of a hearing on a day that is not a working day, or of giving effect to an order made at a hearing on a day that is not a working day, the Judge may authorise the issue or receipt of any document that complies with these rules.
 
@@ -9573,6 +10328,8 @@ SR 1992/109 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Rule 419(1): amended, on 1 July 2019, by [rule 70(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194132) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 419(2): replaced, on 1 July 2019, by [rule 70(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194132) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 419(5): amended, on 1 July 2014, by [rule 31](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095358) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
 </details>
@@ -9748,7 +10505,7 @@ In [rules 427 to 430](#DLM150144),—
 (3) Despite subclause (1), a person referred to in subclause (2)(a) to (c) may not have access to a document or court file if—
 
 - (a) to allow the person access to the document or court file would contravene any order or direction of the court; or
-- (b) the Registrar considers that there is some special reason why the person should not have access to the document or court file.
+- (b) a Registrar considers that there is some special reason why the person should not have access to the document or court file.
 
 <details><summary>Amendment history</summary>
 
@@ -9759,6 +10516,7 @@ In [rules 427 to 430](#DLM150144),—
 - Rule 427(2)(c)(i): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 427(2)(c)(ii): revoked, on 1 August 2014, by [rule 17(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160132) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 427(3): amended, on 1 July 2014, by [rule 32](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095359) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Rule 427(3)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9794,7 +10552,7 @@ During the second access period—
 - (b) state what access is sought to that document or court file by the applicant; and
 - (c) explain the purpose for which the applicant seeks that access to the document or court file.
 
-(3) On receipt of an application made under subclause (2), the Registrar may,—
+(3) On receipt of an application made under subclause (2), a Registrar may,—
 
 - (a) if the Registrar considers that the applicant has a genuine and proper interest,—
   - (i) make an order permitting the applicant access to the document or court file; or
@@ -9819,6 +10577,7 @@ During the second access period—
 - Rule 429(1): replaced, on 1 July 2014, by [rule 34](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095362) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 429(2): amended, on 1 August 2014, by [rule 18(1)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 429(3): replaced, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Rule 429(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 429(4): replaced, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 429(5): inserted, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
 - Rule 429(6): inserted, on 1 August 2014, by [rule 18(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160133) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
@@ -9873,23 +10632,29 @@ During the second access period—
 
 <a id="DLM3076026"></a>
 
-#### 431A Information requested by District Court for purposes of section 124N of Domestic Violence Act 1995
+#### 431A Information requested by District Court for purposes of section 46 of Family Violence Act 2018
 
 (1) In this rule,—
 
-**Person A** means a person against whom a Police safety order has been issued under [section 124B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**Person A** means a person against whom a Police safety order has been issued under [section 28](../../../act/public/2018/46-family-violence-act-2018.md#LMS113060) of the Family Violence Act 2018
 
 **Person B** means the person named in the Police safety order for whose safety the order was issued.
 
-(2) This rule applies when a complaint has been made to a District Court under [section 124L(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 for a direction or an order under [section 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act in respect of person A.
+(2) This rule applies when a complaint has been made to the District Court under [section 45](../../../act/public/2018/46-family-violence-act-2018.md#LMS113082) of the Family Violence Act 2018 for a direction or an order under [section 46](../../../act/public/2018/46-family-violence-act-2018.md#LMS113085) of that Act in respect of person A.
 
-(3) The Registrar of the District Court may, on receipt of a complaint, request the Registrar of a Family Court to confirm whether there is, in the Family Courts, an application filed by person B for a protection order against person A currently pending determination.
+(3) A Registrar of the District Court may, on receipt of a complaint, request a Registrar of the Family Court to confirm whether there is, in the Family Court, an application filed by person B for a protection order against person A currently pending determination.
 
-(4) A Registrar of a Family Court to whom a request under subclause (3) is made must respond to that request without delay.
+(4) A Registrar of the Family Court to whom a request under subclause (3) is made must respond to that request without delay.
 
 <details><summary>Amendment history</summary>
 
 - Rule 431A: inserted, on 1 July 2010, by [rule 6](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976776) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 431A heading: amended, on 1 July 2019, by [rule 41(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194058) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431A(1): amended, on 1 July 2019, by [rule 41(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194058) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431A(2): amended, on 1 July 2019, by [rule 41(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194058) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431A(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431A(3): replaced, on 1 July 2019, by [rule 71](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194133) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431A(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9899,18 +10664,23 @@ During the second access period—
 
 (1) This rule applies where—
 
-- (a) a court convicts an offender of a domestic violence offence; and
+- (a) a court convicts an offender of a family violence offence; and
 - (b) the victim of the offence does not object to the court making, for his or her protection, a protection order against the offender under [section 123B(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051172) of the Sentencing Act 2002.
 
-(2) The Registrar of the court may request the Registrar of a Family Court to confirm whether there is currently in force a protection order against the offender made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for the protection of the victim of the offence.
+(2) A Registrar of the court may request a Registrar of the Family Court to confirm whether there is currently in force a protection order against the offender made under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) for the protection of the victim of the offence.
 
-(3) A Registrar of a Family Court to whom a request under subclause (2) is made must respond to that request without delay.
+(3) A Registrar of the Family Court to whom a request under subclause (2) is made must respond to that request without delay.
 
-(4) In this rule, **domestic violence offence** and **victim of the offence** have the meanings given to them by [section 123A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051159) of the Sentencing Act 2002.
+(4) In this rule, **family violence offence** and **victim of the offence** have the meanings given to them by [section 123A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3051159) of the Sentencing Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Rule 431B: inserted, on 1 July 2010, by [rule 6](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976776) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
+- Rule 431B(1)(a): amended, on 1 July 2019, by [rule 42(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194061) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431B(2): amended, on 1 July 2019, by [rule 42(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194061) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431B(2): amended, on 1 July 2019, by [rule 72](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194134) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431B(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431B(4): amended, on 1 July 2019, by [rule 42(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194061) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9924,33 +10694,35 @@ During the second access period—
 - (b) [section 162C](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM6029207) of the Family Proceedings Act 1980:
 - (c) [section 226C](../../../act/public/1991/142-child-support-act-1991.md#DLM6026508) of the Child Support Act 1991.
 
-(2) The chief executive of the Ministry of Justice may request the Registrar of a Family Court, or the Registrars of all Family Courts, to provide to the chief executive, in a specified manner, the information required to enable the chief executive to enforce a cost contribution order made against any person.
+(2) The chief executive of the Ministry of Justice may request a Registrar of the Family Court, or all Registrars of the Family Court, to provide to the chief executive, in a specified manner, the information required to enable the chief executive to enforce a cost contribution order made against any person.
 
-(3) A Registrar of a Family Court to whom a request under subclause (2) is made must respond to the request by providing the information in the specified manner.
+(3) A Registrar of the Family Court to whom a request under subclause (2) is made must respond to the request by providing the information in the specified manner.
 
 <details><summary>Amendment history</summary>
 
 - Rule 431C: inserted, on 31 March 2014, by [rule 43](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884346) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
+- Rule 431C(2): replaced, on 1 July 2019, by [rule 73](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194135) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 431C(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
 <a id="DLM150150"></a>
 
-#### 432 Information about domestic violence proceedings available to criminal court
+#### 432 Information about family violence proceedings available to criminal court
 
 (1) In this rule,—
 
-**civil proceeding** means a proceeding in the Family Court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+**civil proceeding** means a proceeding in the Family Court under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)
 
 **court file** means a collection of documents that relate to a civil proceeding and are in the custody or control of a court
 
-**criminal proceeding** means a proceeding for an offence against any enactment (other than the Act) that consists of or includes conduct that is domestic violence
+**criminal proceeding** means a proceeding for an offence against any enactment (including the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)) that consists of or includes conduct that is family violence
 
 **database**, in relation to a civil proceeding, means any electronic system in or on which information about the civil proceeding is recorded
 
-**domestic violence** has the meaning given to it by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**family violence** has the meaning given to it in [section 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
-**protection order** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+**protection order** has the meaning given to it in [section 8](../../../act/public/2018/46-family-violence-act-2018.md#LMS112963) of the Family Violence Act 2018.
 
 (2) This rule applies if a defendant in a criminal proceeding—
 
@@ -9969,6 +10741,54 @@ During the second access period—
 <details><summary>Amendment history</summary>
 
 - Rule 432: replaced, on 1 September 2015, by [rule 5](../2015/155-family-courts-amendment-rules-2015.md#DLM6512751) of the Family Courts Amendment Rules 2015 (LI 2015/155).
+- Rule 432 heading: amended, on 1 July 2019, by [rule 43(1)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194070) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 432(1) **civil proceeding**: amended, on 1 July 2019, by [rule 43(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194070) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 432(1) **criminal proceeding**: amended, on 1 July 2019, by [rule 43(3)(a)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194070) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 432(1) **criminal proceeding**: amended, on 1 July 2019, by [rule 43(3)(b)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194070) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 432(1) **domestic violence**: revoked, on 1 July 2019, by [rule 43(4)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194070) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 432(1) **family violence**: inserted, on 1 July 2019, by [rule 43(4)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194070) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 432(1) **protection order**: amended, on 1 July 2019, by [rule 43(5)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194070) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS228271"></a>
+
+#### 432A Information about CoCA proceedings available to criminal court
+
+(1) In this rule,—
+
+**CoCA** means the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)
+
+**CoCA information** means information about a CoCA proceeding
+
+**CoCA proceeding** means a proceeding under CoCA
+
+**court file** means a collection of documents that relate to a CoCA proceeding and are in the custody or control of a court
+
+**criminal proceeding** means a proceeding for an offence against any enactment (including the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)) that consists of or includes conduct that is family violence
+
+**database**, in relation to a CoCA proceeding, means any electronic system in or on which information about the CoCA proceeding is recorded
+
+**event date**, for an application, means, if allocated, the date and nature of a hearing or conference that is to be held next in respect of the application
+
+**family violence** has the meaning given to it in [section 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018.
+
+(2) A Registrar of a court dealing with a criminal proceeding may request CoCA information from a Family Court Registrar to be used by the court when considering—
+
+- (a) whether to grant bail; and
+- (b) any conditions of any bail granted (for example, conditions imposed under [section 30AAA](../../../act/public/2000/38-bail-act-2000.md#LMS139788) of the Bail Act 2000).
+
+(3) A Family Court Registrar may, in response to the request, obtain from the court file, or any database, relating to the CoCA proceedings, and disclose to the other Registrar if the defendant in the criminal proceeding is a party to the CoCA proceedings, the following CoCA information:
+
+- (a) whether there are any active CoCA proceedings:
+- (b) whether any orders made under CoCA are in force, and any conditions of those orders (including, for example, details of supervised contact):
+- (c) the next event date(s) for any applications made under CoCA.
+
+(4) A Registrar of a court dealing with a criminal proceeding and who has obtained CoCA information under subclause (3) must make that information available to the court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 432A: inserted, on 1 July 2019, by [rule 44](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194088) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -9993,7 +10813,13 @@ SR 1996/148 [r 25(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 #### 434 Transfer of proceedings to High Court
 
-[Rule 191](#DLM146732) applies in relation to the transfer to the High Court of proceedings in a court.
+[Rule 191](#DLM146732) applies in relation to the transfer to the High Court of proceedings in the court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 434: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 ### Proceedings, etc, that originated under previous rules
 
@@ -10001,17 +10827,25 @@ SR 1996/148 [r 25(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 #### 435 Transitional provision
 
-(1) In this rule, **previous rules**, in relation to proceedings in a court, means the rules that, immediately before the commencement of these rules, applied to the proceedings.
+(1) In this rule, **previous rules**, in relation to proceedings in the court, means the rules that, immediately before the commencement of these rules, applied to the proceedings.
 
 (2) Except as provided in subclauses (4) and (5), the things specified in subclause (3) enure for the purposes of these rules as if they had originated under the corresponding provisions of these rules, and accordingly must, where necessary, be treated as if they had originated under these rules.
 
 (3) The things referred to in subclause (2) are all appointments, records, accounts, books, seals, certificates, summonses, applications, notices, documents, warrants, judgments, orders, decisions, directions, appeals and generally all acts of authority that originated under any previous rules and are subsisting or in force at the commencement of these rules.
 
-(4) All proceedings in a court commenced before and pending or in progress on the commencement of these rules may be continued, completed, and enforced under these rules, and accordingly these rules, so far as practicable, apply to those proceedings. However, in so far as it is not practicable for any provision of these rules to be applied to any such proceedings, the previous rules, to such extent as may be necessary, continue to apply to those proceedings.
+(4) All proceedings in the court commenced before and pending or in progress on the commencement of these rules may be continued, completed, and enforced under these rules, and accordingly these rules, so far as practicable, apply to those proceedings. However, in so far as it is not practicable for any provision of these rules to be applied to any such proceedings, the previous rules, to such extent as may be necessary, continue to apply to those proceedings.
 
-(5) If in any proceedings to which subclause (4) applies a question arises as to the application of any of these rules or of the previous rules, the court or the Registrar may, either on the application of a party to the proceedings or on its or his or her own initiative, determine the question and make any order on the question as it or he or she thinks fit.
+(5) If in any proceedings to which subclause (4) applies a question arises as to the application of any of these rules or of the previous rules, the court or a Registrar may, either on the application of a party to the proceedings or on its or his or her own initiative, determine the question and make any order on the question as it or he or she thinks fit.
 
 SR 1992/109 [r 677](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 435(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 435(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 435(5): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM150160"></a>
 
@@ -10073,7 +10907,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 \*the applicant (*or* respondent *or* third party) now acts in person in place of \[*name and address of previous lawyer and the lawyer's firm, if any*\].
 
-\*the address for service of the applicant (*or* respondent *or* third party) is now \[*address complying with the definition of the term address for service in rule 8 of the Family Courts Rules 2002*\].
+\*the address for service of the applicant (*or* respondent *or* third party) is now \[*address complying with the definition of the term address for service in rule 8 of the Family Court Rules 2002*\].
 
 |  |
 | --- |
@@ -10090,6 +10924,12 @@ Family Court at \[*place*\]
 **and**
 
 **To** \[*name of other party to proceeding*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 3: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM2512082"></a>
 
@@ -10419,7 +11259,7 @@ A copy of the application, with a notice containing information for you, may be 
 
 **or**
 
-\[*If the application is made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).*\]
+\[*If the application is made under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300).*\]
 
 \[*Full name*\] has filed an application in respect of \[*name of the person the application is about*\] for the following order(s) (*or* declaration(s)): \[*specify order(s) or declaration(s) applied for*\].
 
@@ -10445,6 +11285,7 @@ Any person knowing the whereabouts of \[*full name*\] is asked to bring this not
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form G 10: amended, on 1 July 2019, by [rule 45](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194089) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 1 form G 10: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 form G 10: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -10949,7 +11790,7 @@ Signature:
   | --- |
   | \*Select one. |
 
-**Note**: [Section 156(2)](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form (namely, [form G 27](#DLM2526905) of Schedule 1 of the Family Courts Rules 2002) of the rights and obligations of the person served.
+**Note**: [Section 156(2)](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form (namely, [form G 27](#DLM2526905) of Schedule 1 of the Family Court Rules 2002) of the rights and obligations of the person served.
 
 Date:
 
@@ -10972,6 +11813,7 @@ Sealed: \[*date*\]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 25: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 25: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 1 form G 25: amended, on 11 October 2013, by [rule 16(1)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499157) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 25: amended, on 11 October 2013, by [rule 16(2)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499157) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 
@@ -10995,7 +11837,7 @@ Sealed: \[*date*\]
   | --- |
   | \*Select one. |
 
-**Note**: [Section 156(2)](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form (namely, [form G 27](#DLM2526905) of Schedule 1 of the Family Courts Rules 2002) of the rights and obligations of the person served.
+**Note**: [Section 156(2)](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006 of New Zealand allows this order of subpoena to be served in Australia only if it is accompanied by a copy of the order granting leave to serve it, and a statement in the prescribed form (namely, [form G 27](#DLM2526905) of Schedule 1 of the Family Court Rules 2002) of the rights and obligations of the person served.
 
 ###### List of documents or things
 
@@ -11022,6 +11864,7 @@ Sealed: \[*date*\]
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form G 26: inserted, on 1 November 2009, by [rule 34](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374383) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Schedule 1 form G 26: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 1 form G 26: amended, on 11 October 2013, by [rule 17(1)(a)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499158) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 26: amended, on 11 October 2013, by [rule 17(1)(b)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499158) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Schedule 1 form G 26: amended, on 11 October 2013, by [rule 17(2)](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499158) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
@@ -12904,7 +13747,7 @@ If no sufficient goods or money can be found or if the respondent cannot be foun
 
 *Sale by auction*
 
-Goods seized in execution under this warrant must be sold by public auction unless a court otherwise orders.
+Goods seized in execution under this warrant must be sold by public auction unless the court otherwise orders.
 
 ###### Restriction on sale
 
@@ -12927,11 +13770,12 @@ This warrant was received by me on \[*date*\] at \[*time*\].
 
 \_\_\_\_ <br>Bailiff (*or* Constable)
 
-\[*[Form 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) in the District Courts Rules 1992 must be endorsed on this form if necessary.*\]
+\[*[Form 74](../2014/179-district-courts-rules-2014.md#DLM6124332) in the District Court Rules 2014 must be endorsed on this form if necessary.*\]
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 form CS 30 heading: replaced, on 14 April 2014, by [rule 9(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646215) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 3 form CS 30: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 3 form CS 30: amended, on 14 April 2014, by [rule 9(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646215) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 
 </details>
@@ -13261,13 +14105,19 @@ I am satisfied that—
 - (1) the respondent has a liability to pay financial support under the Act.
 - (2) the respondent is about to leave New Zealand with intent to avoid payment of that liability.
 
-(\*There being no District Court Judge available and the case appearing to be one of urgency,) I direct you to arrest the respondent and bring the respondent before a District Court as soon as possible.
+(\*There being no District Court Judge available and the case appearing to be one of urgency,) I direct you to arrest the respondent and bring the respondent before the District Court as soon as possible.
 
 |  |
 | --- |
 | \*Delete if inapplicable. |
 
 \_\_\_\_ <br>Judge<br>(*or* Registrar (not being<br>a constable))<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 39: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM151262"></a>
 
@@ -13998,1129 +14848,132 @@ At any hearing of the matter, you are entitled to appear and be heard as a party
 
 </details>
 
-<a id="DLM151500"></a>
+<a id="LMS228665"></a>
 
-## Schedule 5 Forms for proceedings under Domestic Violence Act 1995
+## Schedule 5 Forms for proceedings under Family Violence Act 2018
 
 [r 305](#DLM148218)
 
-<a id="DLM2512570"></a>
+<details><summary>Amendment history</summary>
 
-### DV 1 Front page for documents filed in court under Domestic Violence Act 1995
+- Schedule 5: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-[rr 72(1)(a)](#DLM144760), [305](#DLM148218)
+</details>
 
-|  |  |
-| --- | --- |
-| In the Family Court<br>at \[*place*\] | DV No:  \_\_\_\_ |
+<a id="LMS228684"></a>
 
-|  |
-| --- |
-| \[*full name, address, and occupation of applicant*\]<br>Applicant |
-| \[*full name, address, and occupation of respondent*\]<br>Respondent |
-| \*\[*full name, address, and occupation of associated respondent*\]<br>Associated Respondent |
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
-
-\_\_\_\_
-
-This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
-
-###### Note
-
-[Rules 310](#DLM148223) and [311](#DLM148224) of the Family Courts Rules 2002 permit the applicant's address to be omitted from the front page.
-
-<a id="DLM2512571"></a>
-
-### DV 2 Heading of documents issued by court or Registrar under Domestic Violence Act 1995
+### FV 1 Heading of documents issued by court or Registrar under Family Violence Act 2018
 
 [rr 73(1)(a)](#DLM144762), [305](#DLM148218)
 
-|  |  |
-| --- | --- |
-| In the Family Court<br>at \[*place*\] | DV No:  \_\_\_\_ |
+|  |
+| --- |
+| In the Family Court<br>at \[*place*\] |
+| FV No: \[*number of proceeding*\] |
 
 |  |
 | --- |
-| \[*full name, address, and occupation of applicant*\]<br>Applicant |
-| \[*full name, address, and occupation of respondent*\]<br>Respondent |
-| \*\[*full name, address, and occupation of associated respondent*\]<br>Associated Respondent |
+| \[*full name, address, and occupation*\]<br>(Applicant) |
+| \[*full name, address, and occupation*\]<br>(Respondent) |
+| \*\[*full name, address, and occupation*\]<br>(Associated Respondent) |
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Delete if it does not apply. |
 
 ###### Note
 
-[Rule 311](#DLM148224) of the Family Courts Rules 2002 permits the applicant's address to be omitted from the heading.
-
-<a id="DLM2512572"></a>
-
-### DV 3 Application for protection order/property orders
-
-[r 305](#DLM148218)
-
-[Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or [section 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), Domestic Violence Act 1995
-
-###### (Front page—Form DV 1)
-
-###### \*Application for protection order
-
-I, \[*full name*\], apply (\*without notice) for a protection order against \[*full name*\], the respondent.
-
-###### \*Request for direction to protect specified persons
-
-\[Note: *A protection order automatically protects children of the applicant's family.*\]
-
-I also seek a direction that the protection order apply for the benefit of \[*full name*\].
-
-###### \*Request for protection from respondent's associates
-
-I also seek a direction that the protection order apply against \[*full name*\], the associated respondent.
-
-###### \*Request for special conditions
-
-I request that the following special conditions be part of the protection order: \[*set out in sufficient detail the nature of the special conditions sought, eg, a condition specifying a person who, for the purposes of [sections 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, is entitled to consent on behalf of a protected person*\].
-
-###### \*Request for direction relating to standard condition relating to weapons
-
-\[Note: *This request may be made only if the application is on notice.*\]
-
-I seek—
-
-- (\*(a) a direction that the standard condition relating to weapons not be a condition of the protection order.
-- (\*(b) modification of the terms of the standard condition relating to weapons, as follows: \[*specify the modifications sought*\].
-
-###### \*Request for provision of safety programme
-
-I request the Registrar to authorise the provision of a safety programme to the following person(s): \[*full name(s)*\]. (*See* “**Notes**” below.)
-
-###### \*Application for occupation order (*or* tenancy order)
-
-\*I apply (\*without notice) for an occupation order granting me the right to personally occupy the dwellinghouse situated at \[*full address*\] (\*for a period of \[*state if order sought for specific period*\]).
-
-\*I request that the occupation order be made on the following terms and conditions: \[*specify any terms and conditions sought*\].
-
-\*I apply (\*without notice) for a tenancy order vesting in me the tenancy of the dwellinghouse situated at \[*full address*\].
-
-###### \*Application for ancillary furniture order
-
-I apply for an ancillary furniture order granting me the possession and use of—
-
-- (\*(a) all of the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]:
-- (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items in respect of which the application is made are readily ascertainable*\]—
-
-\*for a period of \[*state if order sought for a specific period*\].
-
-\*I request that the ancillary furniture order be made on the following terms and conditions: \[*specify any terms and conditions sought*\].
-
-###### \*Application for furniture order
-
-I apply (\*without notice) for a furniture order granting me the possession and use of—
-
-- (\*(a) all of the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]:
-- (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items in respect of which the application is made are readily ascertainable*\]—
-
-\*for a period of \[*state if order sought for a specific period*\].
-
-\*I request that the furniture order be made on the following terms and conditions: \[*specify any terms and conditions sought*\].
-
-###### Affidavit in support
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this application (*or* these applications).
-
-###### \*Previous proceedings
-
-\*The parties to this application were the parties (*or* some of the parties) to a previous application—
-
-- (\*(a) under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
-- (\*(b) under \[*specify previous enactment corresponding to Domestic Violence Act 1995*\]:
-- (\*(c) to which the Family Courts Rules 2002 apply,—
-
-and that previous application was filed in a court other than the court in which this application is filed.
-
-\*The file number of that previous application is \[*specify*\].
-
-**or**
-
-\*\[*State other information that may assist in identifying the file.*\]
-
-\*The previous application was filed in the \[*specify*\] Court at \[*place*\].
-
-\*I request that all documents relating to the previous application be transferred to the court in which this application is filed.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
-
-###### \*Certificate of lawyer for application made without notice
-
-\[Note: *Complete if applying without notice for a protection order or a property order, or both, and the application is not intended to be made by the applicant in person.*\]
-
-I certify that—
-
-- (a) I have advised the applicant that every affidavit that accompanies this application must fully and frankly disclose all relevant circumstances, whether or not they are advantageous to the applicant and any other person for whose benefit the order is sought; and
-- (b) I have made reasonable enquiries of the applicant to establish whether the relevant circumstances have been disclosed, and to the best of my knowledge every affidavit filed in support of this application discloses all said circumstances; and
-- (c) I am satisfied—
-  - (i) that the application and every affidavit comply with the requirements of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and the Family Courts Rules 2002; and
-  - (ii) that the order sought ought to be made (*or* that the orders sought are orders that ought to be made).
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Lawyer for applicant<br> \_\_\_\_ <br>Date
-
-###### \*Certificate of lawyer for application for protection order
-
-\[Note: *Complete if applying for a protection order.*\]
-
-I certify that I have advised the applicant that, if the court makes a protection order, the applicant may request the Registrar to authorise the provision of a safety programme to the applicant and to any other person protected by the order, including a child of the applicant’s family.
-
-Date:
-
-Signature:
-
-(Lawyer for applicant)
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### \*Date of hearing
-
-\[Note: *The Registrar must complete the following appointment for a hearing*—
-
-- (a) *if the application is made on notice; or*
-- (b) *if, in the case of an application without notice, an appearance is necessary or required.*\]
-
-I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application (*or* these applications).
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Notes
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-<a id="DLM6160140"></a>
-
-###### Safety programmes
-
-If, on your application for a protection order, the court makes either a temporary or final protection order, you may request the Registrar of the court to arrange for you to attend a safety programme.
-
-You may also request the Registrar to arrange for the children of your family, or any other person for whose benefit the court directs that the protection order applies, to attend a safety programme.
-
-A request to attend a safety programme may be made at any time while the protection order remains in force.
-
-<a id="DLM6160141"></a>
-
-###### What must be filed with this application
-
-The following must be filed with this application:
-
-- (a) affidavit in support ([form DV 4](#DLM2512573)):
-- (b) information sheet ([form DV 4A](#DLM6278366)). You may request that your residential address be kept confidential (*see* [rule 311](#DLM148224) of the Family Courts Rules 2002).
-
-You must also file an information for Police ([form DV 6](#DLM2512575)) if you are applying for a protection order. It informs the Police about what, if any, access the respondent and associated respondent have to firearms and other weapons.
-
-###### Application may be made on behalf of another person
-
-A person may be appointed by the court to make this application on behalf of another person (including a child). *See* [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+[Rule 311](#DLM148224) of the Family Court Rules 2002 permits the applicant's address to be omitted from the heading.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 3: amended, on 1 October 2014, by [rule 21(6)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160137) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form FV 1: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512573"></a>
+<a id="LMS228685"></a>
 
-### DV 4 Affidavit in support of application for protection order/property orders
-
-[r 309(1)(a)](#DLM148222)
-
-[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-###### (Front page—Form DV 1)
-
-I, \[*full name*\], of \*\[*address*\], \[*occupation*\], **swear** (*or* **affirm**):
-
-- (1) I am the applicant in these proceedings.
-- (2) I am (*or* have been) in a domestic relationship with \[*full name*\], the respondent.
-- (3) The nature of my domestic relationship with the respondent is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship with the respondent (ie, whether a present or former spouse or partner, family or household member, or a close personal relationship) and its duration (if applicable)*\].
-
-###### \*Facts in support of application for protection order
-
-\[Note: *Complete paragraphs 4 to 16 (where applicable) if applying for protection order.*\]
-
-###### \*Facts relating to respondent
-
-- (\*4) The respondent has used domestic violence against me (*or* a child of my family) as follows: \[*state sufficient facts to indicate the nature and history of the domestic violence, including*—
-  - (a) *an outline of the current situation or most recent incident:*
-  - (b) *an outline of any behaviour that forms part of a pattern of behaviour from which protection is needed:*
-  - (c) *details of any contact with Police or visits to a doctor or hospital*\].
-- (\*5) The respondent—
-  - (\*(a) holds a firearms licence:
-  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
-
-**or**
-
-- (\*(5) The respondent does not—
-  - (\*(a) hold a firearms licence:
-  - (\*(b) possess, or have under his (*or* her) control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
-
-**or**
-
-- (\*(5) I do not know whether the respondent—
-  - (\*(a) holds a firearms licence:
-  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
-
-\[Note: *The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).*\]
-
-###### \*Facts relating to special conditions
-
-\[Note: *Complete paragraph 6 if applying for special conditions.*\]
-
-- (\*6) The special conditions that I have requested be part of the protection order are necessary to protect me (*or* to protect \[*state the names of the persons who would be protected by the protection order sought*\]) from further domestic violence for the following reasons: \[*state sufficient facts to show why the special conditions are necessary for the protection of the applicant or others who will be covered by the protection order*\].
-
-###### \*Facts relating to other person to be protected by protection order
-
-\[Note: *Complete paragraphs 7 to 12 if seeking a direction that the order protect another person. The order will automatically protect children of the applicant's family.*\]
-
-- (\*7) I have a domestic relationship with \[*full name of other person for whom protection from domestic violence is sought*\].
-- (\*8) The nature of my domestic relationship with \[*full name*\] is as follows: \[*state sufficient facts to indicate the nature of the domestic relationship (ie, whether a spouse or partner, a family or household member, or a close personal relationship)*\].
-- (\*9) The respondent is engaging (*or* has engaged) in behaviour against \[*full name*\] that would amount to domestic violence against him (*or* her) if the respondent and he (*or* she) were in a domestic relationship as follows: \[*state sufficient facts to indicate the nature and history of the respondent's behaviour towards the person*\].
-- (\*10) The respondent's behaviour is due, in whole or in part, to my relationship with \[*full name*\]: \[*state sufficient facts to indicate the reasons for this belief*\].
-- (\*11) It is necessary for the protection of \[*full name*\] that a direction be made that the protection order apply to him (*or* her): \[*state sufficient facts to indicate the reasons for this belief*\].
-- (\*12) \[*Full name*\] consents to the direction being made: \[*attach written consent if available, or indicate reasons for believing that the person consents*\].
-
-**or**
-
-- (\*12) It is not practicable for \[*full name*\] to consent to the direction being made for the following reasons: \[*state why consent has not been obtained*\].
-
-###### \*Facts relating to associated respondent
-
-\[Note: *Complete paragraphs 13 to 15 if seeking a direction that the order apply to the associated respondent.*\]
-
-- (\*13) The respondent is encouraging (*or* has encouraged) \[*full name*\], the associated respondent, to engage in behaviour against me (*or* a child of my family *or* the person referred to in paragraph 7) that would amount to domestic violence if it were engaged in by the respondent: \[*state sufficient facts to indicate the way in which the respondent is encouraging or has encouraged the associated respondent's behaviour*\].
-- (\*14) The associated respondent has engaged in the behaviour set out in paragraph 13 as follows: \[*state sufficient facts to indicate the nature and history of the associated respondent's behaviour, including—*
-  - (a) *an outline of the current situation or most recent incident:*
-  - (b) *an outline of any behaviour that forms part of a pattern of behaviour from which protection is needed:*
-  - (c) *details of any contact with Police or visits to a doctor or hospital*\].
-- (\*15) The associated respondent—
-  - (\*(a) holds a firearms licence:
-  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
-
-**or**
-
-- (\*15) The associated respondent does not—
-  - (\*(a) hold a firearms licence:
-  - (\*(b) possess, or have under his (*or* her) control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
-
-**or**
-
-- (\*15) I do not know whether the associated respondent—
-  - (\*(a) holds a firearms licence:
-  - (\*(b) possesses, or has under his (*or* her) control, weapons (as defined in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)).
-
-\[Note: *The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).*\]
-
-###### \*Facts in support of application for protection order without notice
-
-\[Note: *Complete paragraph 16 if applying for a protection order without notice to the respondent.*\]
-
-- (\*16) The application for a protection order is being made without notice to the respondent (\*and associated respondent) because the delay that would be caused by proceeding on notice would or might entail—
-  - (\*(a) a risk of harm:
-  - (\*(b) undue hardship—
-  - to me (*or* a child of my family *or* both me and a child of my family) as follows: \[*state sufficient facts to indicate the reasons for these statements*\].
-
-###### \*Facts in support of application for occupation order
-
-\[Note: *Complete paragraphs 17 to 19 (where applicable) if applying for occupation order.*\]
-
-- (\*17) I own (*or* have a legal interest in) (*or* The respondent owns (*or* has a legal interest in)) the dwellinghouse at \[*full address*\]. \[*State nature of legal interest if the property is not owned by either party*\].
-- (\*18) The making of an occupation order is necessary for my protection (*or* in the best interests of a child (*or* children) of my family) for the following reasons: \[*state reasons for belief. If seeking particular terms and conditions, indicate reasons for doing so*\].
-- (\*19) The following people have an interest in the dwellinghouse that would be affected by the making of an occupation order: \[*list names of people and their addresses, and state the nature of their interests*\].
-
-###### \*Facts in support of application for tenancy order
-
-\[Note: *Complete paragraphs 20 to 22 (where applicable) if applying for tenancy order.*\]
-
-- (\*20) The respondent is a sole tenant (*or* a tenant holding jointly, or in common, with me) of the dwellinghouse at \[*full address*\].
-- (\*21) The making of a tenancy order is necessary for my protection (*or* in the best interests of a child (*or* children) of my family) for the following reasons: \[*state reasons for belief*\].
-- (\*22) The following people have an interest in the dwellinghouse that would be affected by the making of a tenancy order: \[*list names of people and their addresses, and state the nature of their interests*\].
-
-###### \*Facts in support of application for ancillary furniture order
-
-\[Note: *Complete paragraphs 23 to 25 (where applicable) if applying for ancillary furniture order*.\]
-
-- (\*23) I am applying for an occupation order (*or* a tenancy order) (*or* have a current occupation order (*or* tenancy order)) in respect of the dwellinghouse situated at \[*full address*\].
-- (\*24) The respondent and I have lived in the same dwellinghouse at the same time for \[*state period during which you and the respondent lived in same house at same time*\] and I am (*or* I will be) living in the dwellinghouse specified in paragraph 23. \[*If not currently living in the dwellinghouse, give sufficient information to indicate intention to return. If seeking particular terms or conditions, indicate the reasons for doing so*.\]
-- (\*25) The following people have an interest in the furniture, household appliances, and household effects that would be affected by the making of an ancillary furniture order: \[*list names of people and their addresses, and state the nature of their interests*\].
-
-###### \*Facts in support of application for furniture order
-
-\[Note: *Complete paragraphs 26 to 31 (where applicable) if applying for furniture order*.\]
-
-- (\*26) I am applying for (*or* have been granted) a protection order against the respondent.
-- (\*27) The respondent and I live in the same dwellinghouse at \[*full address*\] (*or* have lived in the same dwellinghouse at \[*full address*\] at the same time).
-- (\*28) I am not applying for (*or* did not apply for) an occupation order or a tenancy order in respect of that dwellinghouse.
-- (\*29) A child (*or* children) of my family is (*or* are) living (*or* has (*or* have) lived) in that dwellinghouse.
-- (\*30) The furniture, household appliances, and household effects in respect of which I am seeking a furniture order are reasonably required to equip another dwellinghouse in which I am living (*or* will live) (*or* a child of my family lives (*or* will live) *or* both I and a child of my family are living (*or* will live)): \[*state sufficient facts to indicate the reasons for these statements. If seeking particular terms or conditions, indicate the reasons for doing so*\].
-- (\*31) The following people have an interest in the furniture, household appliances, and household effects that would be affected by the making of a furniture order: \[*list names of people and their addresses, and state the nature of their interests*\].
-
-###### \*Facts in support of application for property order without notice
-
-\[Note: *Complete paragraph 32 if applying for a property order without notice to the respondent*.\]
-
-- (\*32) The application for an occupation order (*or* a tenancy order *or* an ancillary furniture order *or* a furniture order) is made without notice to the respondent because—
-  - (\*(a) the respondent has physically abused (*or* sexually abused) me (*or* a child of my family).
-  - (\*(b) the delay that would be caused by proceeding on notice would or might expose me (*or* a child of my family) to physical or sexual abuse.
-
-\[*State sufficient facts to indicate the reasons for these statements*.\]
-
-###### \*Other facts in support of application
-
-\[*Set out sufficient information to inform the court of any other facts relied on in support of each application*.\]
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature of deponent
-
-**Sworn** (*or* **Affirmed**) at \[*place*\], this \[*date*\], before me:
-
-\_\_\_\_ <br>Registrar<br>(*or* Solicitor of the High Court<br>*or* Justice of the Peace)
-
-###### Notes
-
-- (1) [Rule 62(4)](#DLM144748) of the Family Courts Rules 2002 permits this form to be varied if the circumstances of a particular case require.
-- (2) Material referred to in this affidavit may be attached as an exhibit, endorsed with the appropriate exhibit note.
-- (3) It is not necessary to repeat the full name of a person referred to more than once in the affidavit if the identity of the person being referred to in a particular paragraph is clear.
-- (4) If the facts that support particular applications have been referred to in earlier paragraphs, it is sufficient to refer back to those paragraphs by number rather than repeating the facts.
-- (5) A separate affidavit by the person referred to in paragraph 7 and giving details of the respondent's behaviour may be necessary.
-- (6) [Rules 310](#DLM148223) and [311](#DLM148224) of the Family Courts Rules 2002 permit the applicant to omit his or her residential address from this affidavit if he or she wants the address to be kept confidential from the respondent or the associated respondent.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 form DV 4: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
-
-<a id="DLM6278366"></a>
-
-### DV 4A Information sheet to accompany applications under the Domestic Violence Act 1995 (including application made without notice)
-
-[rr 20(1)(b)](#DLM144174), [305](#DLM148218)
-
-In the Family Court at \[*place*\]
-
-No: FAM—
-
-This information sheet accompanies applications for the following order(s): \[*list orders*\]
-
-Applicant's full name:
-
-\*Home address:
-
-\*Work address:
-
-\*Email address:
-
-\*Contact telephone No: \[*home, work, mobile*\]
-
-\*Preferred method of contact:
-
-\*Emergency contact: \[*if applying for a protection order, give contact details of another person who can be contacted in an emergency*\]
-
-Date of birth:
-
-Age:
-
-Gender:
-
-Occupation:
-
-Ethnic origin (select from the following list):
-
-- New Zealand European
-- Māori
-- Samoan
-- Cook Island Māori
-- Tongan
-- Niuean
-- Chinese
-- Indian
-- Other: \[*specify*\]
-
-\*Country of residence:
-
-Interpreter required: Yes/No
-
-Language: \[*specify*\]
-
-|  |
-| --- |
-| \*The applicant may omit these items from copies to be served. |
-
-Full name of other party (or other applicant (in the case of a joint application)):
-
-Relationship to applicant:
-
-Home address:
-
-Work address:
-
-Contact phone No: \[*home, work, mobile*\]
-
-Date of birth:
-
-Age:
-
-Gender:
-
-Occupation:
-
-Ethnic origin (select from the following list):
-
-- New Zealand European
-- Māori
-- Samoan
-- Cook Island Māori
-- Tongan
-- Niuean
-- Chinese
-- Indian
-- Other: \[*specify*\]
-
-Country of residence:
-
-Interpreter required: Yes/No
-
-Language: \[*specify*\]
-
-Date of marriage or civil union:
-
-Place of marriage or civil union:
-
-Date by which de facto relationship had begun:
-
-Children affected by the application:
-
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Full name of each child | Age | Date of birth | M/F | Ethnic origin\* | Name of person with whom each child is living at time of application and relationship (if any) of that person to child | Relationship of applicant to child | Relationship of respondent to child |
-
-|  |  |
-| --- | --- |
-| \*Select ethnic origin from the following list: |  |
-| 1 | New Zealand European |
-| 2 | Māori |
-| 3 | Samoan |
-| 4 | Cook Island Māori |
-| 5 | Tongan |
-| 6 | Niuean |
-| 7 | Chinese |
-| 8 | Indian |
-| 9 | Other: \[*specify*\] |
-
-Previous applications: \[*give file number of any previous applications between the parties, and the court where they were filed*\]
-
-Existing orders between the parties: \[*give details of any existing order between the parties, including the date the order was made, the court that made the order, and the court file number*\]
-
-Existing orders relating to any child: \[*give details of any existing order relating to any child affected by the application, including the date the order was made, the court that made the order, and the court file number*\]
-
-Previous attendance at a safety programme: \[*if you have previously attended a safety programme provided by a service provider and wish to attend a further programme with that provider, give the name of that service provider*\]
-
-Date stamp:
-
-The accompanying applications are filed by:
-
-Address for service:
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 form DV 4A: inserted, on 1 October 2014, by [rule 22](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160142) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-
-</details>
-
-<a id="DLM2512574"></a>
-
-### DV 5 Notice of residential address and request for confidentiality
-
-[r 311](#DLM148224)
-
-[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-###### (Front page—Form DV 1)
-
-**To** the Registrar
-
-Family Court at \[*place*\]
-
-I, \[*full name*\], am applying for a protection order against \[*full name*\], the respondent.
-
-My residential address is \[*address*\].
-
-My contact telephone number(s) is (*or* are):
-
-\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
-
-I request that my residential address and telephone numbers be kept confidential from the respondent (\*and the associated respondent).
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-I have provided an address for service on the information sheet accompanying the application.
-
-\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
-
-<a id="DLM2512575"></a>
-
-### DV 6 Information for Police if application made for protection order
-
-[r 309(1)(b)](#DLM148222)
-
-[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
-
-###### Applicant
-
-Full name:  \_\_\_\_
-
-\*Residential address:  \_\_\_\_
-
-\*Contact telephone number(s):
-
-\_\_\_\_ \*\[*home*\]  \_\_\_\_ \*\[*work*\]
-
-|  |
-| --- |
-| \*These details must not be disclosed to the respondent or associated respondent. |
-
-###### Respondent
-
-Full name:  \_\_\_\_
-
-Residential address:  \_\_\_\_
-
-Occupation:  \_\_\_\_
-
-Name and address of employer:  \_\_\_\_
-
-Contact telephone number(s):
-
-\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
-
-Date of birth:  \_\_\_\_ / \_\_\_\_ / \_\_\_\_   \_\_\_\_  Age in years:  \_\_\_\_
-
-###### \*Associated respondent
-
-Full name:  \_\_\_\_
-
-Residential address:  \_\_\_\_
-
-Occupation:  \_\_\_\_
-
-Name and address of employer:  \_\_\_\_
-
-Contact telephone number(s):
-
-\_\_\_\_ \[*home*\]  \_\_\_\_ \[*work*\]
-
-Date of birth:  \_\_\_\_ / \_\_\_\_ / \_\_\_\_   \_\_\_\_  Age in years:  \_\_\_\_
-
-###### Information about firearms licence and weapons
-
-\[Note: *Circle the appropriate answer. Please see the note at the end of this form about what is a weapon*.\]
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 1 | Does the respondent have a firearms licence? | yes | no | unknown |
-| \*2 | Does the associated respondent have a firearms licence? | yes | no | unknown |
-| 3 | Does the respondent have access to a weapon? |  |  |  |
-|  | at home | yes | no | unknown |
-|  | at work (eg, sporting goods shop) | yes | no | unknown |
-|  | through part-time work (eg, territorial soldier) | yes | no | unknown |
-|  | through sporting interests (eg, gun club) | yes | no | unknown |
-|  | through a relative or friend | yes | no | unknown |
-| \*4 | Does the associated respondent have access to a weapon? |  |  |  |
-|  | at home | yes | no | unknown |
-|  | at work (eg, sporting goods shop) | yes | no | unknown |
-|  | through part-time work (eg, territorial soldier) | yes | no | unknown |
-|  | through sporting interests (eg, gun club) | yes | no | unknown |
-|  | through a relative or friend | yes | no | unknown |
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\[Note: *If you answered yes to any part of question 3 or question 4, please answer questions 5 to 8. Circle unknown if you do not know the answer*.\]
-
-- (5) How many weapons does the respondent (*or* the associated respondent) have access to?  \_\_\_\_
-
-  \_\_\_\_
-
-- (6) What types of weapons does the respondent (*or* the associated respondent) have access to?  \_\_\_\_
-
-  \_\_\_\_
-
-- (7) Where are the weapons kept or stored? \[*Please be as precise as possible*.\]
-
-  \_\_\_\_
-
-  \_\_\_\_
-
-- (8) If the respondent (*or* the associated respondent) has access to a relative's or friend's weapons, please give the name and address of each of those people:
-
-  \_\_\_\_
-
-\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
-
-\[Note: *The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).*\]
-
-<a id="DLM2512576"></a>
-
-### DV 7 Application for appointment as representative
-
-[r 90D](#DLM5972533)
-
-[Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (or [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)), Domestic Violence Act 1995
-
-###### (Front page—Form DV 1)
-
-###### \*Application to be appointed representative of child
-
-I, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of child to be represented*\], the child, on the grounds that—
-
-- (a) the child is eligible to apply for a protection order:
-- (b) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the child.
-
-###### Affidavit (*or* statement) in support
-
-\[Note: *You must*—
-
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the age of the child and your relationship to the child); or*
-- (b) *complete a statement in support as set out below.*\]
-
-###### \*Affidavit in support
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
-
-**or**
-
-###### \*Statement in support
-
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the age of the child and your relationship to the child)*\].
-
-###### \*Application to be appointed representative of person lacking capacity
-
-I, \[*full name*\], apply (\*without notice) for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the grounds that—
-
-- (a) the specified person is eligible to apply for a protection order (*or* property order):
-- (\*(b) the specified person lacks, wholly or partly, the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his (*or* her) personal care and welfare:
-
-***or***
-
-- (\*(b) the specified person has the capacity to understand the nature, and to foresee the consequences, of decisions in respect of matters relating to his (*or* her) personal care and welfare, but wholly lacks the capacity to communicate decisions in respect of those matters:
-- (c) an application for a protection order (*or* property order) must be made, on the specified person's behalf, by a representative because—
-  - (\*(i) no one has power, under an appointment made under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), to make the application on the specified person's behalf:
-  - (\*(ii) although a person has power, under an appointment made under the Protection of Personal and Property Rights Act 1988, to make the application on the specified person's behalf, that person has refused or failed to do so:
-  - (\*(iii) the specified person is a minor who is not a child:
-- (d) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the specified person.
-
-###### Affidavit (*or* statement) in support
-
-\[Note: *You must*—
-
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity); or*
-- (b) *complete a statement in support as set out below.*\]
-
-###### \*Affidavit in support
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
-
-**or**
-
-###### \*Statement in support
-
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person lacks capacity)*\].
-
-###### \*Application to be appointed representative of person unable to make application personally
-
-I, \[*full name*\], apply without notice for an order appointing me as representative of \[*full name of person to be represented*\], the specified person, on the grounds that—
-
-- (a) the specified person is eligible to apply for a protection order (*or* property order):
-- (b) the specified person is unable to make the application personally:
-- (c) it is desirable that the protection order (*or* the property order) be sought on an application without notice:
-- (d) reasonable steps have been taken to ascertain the wishes of the specified person in relation to this application, and those wishes have been ascertained (*or* but those wishes have not been able to be ascertained):
-- (\*(e) the specified person—
-  - (\*(i) does not object to my appointment:
-  - (\*(ii) objects to my appointment, but that objection is not freely made:
-- (f) it is in the best interests of the specified person to make this appointment:
-- (g) I am an adult, I am not under disability, and there is unlikely to be any conflict between my interests and the interests of the specified person.
-
-###### Affidavit (*or* statement) in support
-
-\[Note: *You must*—
-
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally); or*
-- (b) *complete a statement in support as set out below.*\]
-
-###### \*Affidavit in support
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
-
-***or***
-
-###### \*Statement in support
-
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application (including the reasons for believing that the specified person is unable to make the application personally)*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
-
-###### To the Registrar
-
-Family Court at \[*place*\]
-
-This application is filed by \[*full name*\], whose address for service is \[*address*\].
-
-###### Date of hearing
-
-I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Notes
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 form DV 7 heading: amended, on 1 March 2014, by [rule 23](../2014/3-family-courts-amendment-rules-2014.md#DLM5883721) of the Family Courts Amendment Rules 2014 (LI 2014/3).
-
-</details>
-
-<a id="DLM2512577"></a>
-
-### DV 8 Application for modification, discharge, or imposition of standard condition relating to weapons
-
-[r 305](#DLM148218)
-
-[Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
-
-###### (Front page—Form DV 1)
-
-I, \[*full name*\], apply (\*without notice) for a variation of the (\*temporary) protection order made on \[*date*\] in favour of \[*full name of applicant for protection order*\] against \[*full name of respondent*\].
-
-I apply for the court to vary the order (\*, in so far as it relates to the associated respondent,) by—
-
-- (\*(a) directing that the standard condition relating to weapons be a condition of the order without modification (*or* with the following modifications: \[*specify modifications sought*\]).
-- (\*(b) discharging the standard condition relating to weapons.
-- (\*(c) modifying the terms of the standard condition relating to weapons as follows: \[*specify modifications sought*\].
-
-###### Affidavit (*or* statement) in support
-
-\[Note: *You must*—
-
-- (a) *file an affidavit containing sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application; or*
-- (b) *complete a statement in support as set out below.*\]
-
-###### \*Affidavit in support
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
-
-*or*
-
-###### \*Statement in support
-
-I say: \[*set out sufficient particulars to show the grounds on which you claim to be entitled to the order sought, and sufficient information to inform the court of the facts relied on in support of the application*\].
-
-\_\_\_\_ <br>Signature of applicant<br> \_\_\_\_ <br>Date
-
-###### To the Registrar
-
-Family Court at \[*place*\]
-
-**and**
-
-**To** the protected person(s)
-
-(*or* the respondent) (*or* the associated respondent)
-
-This application is filed by \[*full name*\], whose address for service is \[*address*\].
-
-###### \*Date of hearing
-
-\[Note: *The Registrar must complete the following appointment for hearing if an appearance is necessary or required*.\]
-
-I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this application.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Notes
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-<a id="DLM2512578"></a>
-
-### DV 9 Notice to respondent or associated respondent
+### FV 2 Notice to respondent or associated respondent
 
 [r 32(2)(b)](#DLM144194)
 
-[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
-**To**
+**To** \[*name of respondent/associated respondent*\*\]
 
-\_\_\_\_
-
-\_\_\_\_
-
-\_\_\_\_
+|  |
+| --- |
+| \*Select one. |
 
 ###### Notification of application for order
 
-\[*Full name*\], the applicant, has filed an application in this court.
+An application (*see* the attached copy) has been made by \[*full name*\] (the applicant).
 
-A copy of the application is attached. The order (*or* orders) sought is (*or* are) specified in the application.
+The order *or* orders\* sought is *or* are\* specified in the application.
 
-The applicant's address for service is \[*address*\].
+|  |
+| --- |
+| \*Select one. |
+
+The applicant's address for service is: \[*address*\].
 
 ###### Notice of defence
 
-If you wish to defend the application, you must file a notice of defence in this office of the court at least 5 clear days before the date of the hearing. In some cases, an affidavit must be filed with the notice of defence.
-
-If you file a notice of defence, you must serve a copy of the notice of defence on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
-
-You should note that if you do not file and serve a notice of defence and an affidavit (if required) at least 5 clear days before the date of the hearing you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
-
-- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
-- (b) decline to allow you to take part.
-
-You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and an affidavit (if required) within time.
+- (1) If you wish to respond to the application, you must, at least 5 clear days before the date of the hearing,—
+  - (a) file a notice of defence and, if needed, an affidavit (which depends on the type of application made) in this office of the court; and
+  - (b) serve a copy of the notice of defence and the affidavit (if required) on the other party to the proceedings. That copy may be sent to the address for service given by the applicant.
+- (2) The notice of defence must be on an approved form. Approved forms are available on the Ministry of Justice website (*see* below).
+- (3) If you do not file and serve a notice of defence and an affidavit (if required) at least 5 clear days before the date of the hearing, you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+  - (a) allow you to be heard, but only in a way that the Judge thinks fit; or
+  - (b) decline to allow you to be heard.
+- (4) The Judge may also make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and an affidavit (if required) within the time allowed.
 
 ###### Address for service
 
 If you do not wish to defend the application but you do wish to know what is happening, you should—
 
 - (a) file in this office of the court a notice giving the address of a place in New Zealand at which documents may be left for you; and
-- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+- (b) serve a copy of the notice on the other party to the proceedings. That copy may be sent to the address for service given by the applicant.
 
 ###### Assistance
 
-If you wish, a lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see an example of the form of the notice of defence at any office of the Family Court.
+A lawyer may prepare a notice of defence and an affidavit for you. If you want a lawyer but think you cannot afford one, you can find information about what assistance may be available on the Ministry of Justice website (*see* below), or by contacting a lawyer, the Ministry of Justice call centre (*see* below), or an office of the Family Court.
 
 ###### Copies of order
 
-You will get copies of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+You will receive a copy of any orders made against you by the court. However, any order will normally be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
+
+Signature:
+
+(Registrar)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 9: amended, on 3 August 2009, by [rule 14(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167031) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Schedule 5 form FV 2: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512579"></a>
+<a id="LMS228686"></a>
 
-### DV 10 Notice of defence
+### FV 3 Summons to appear as witness (*or* appear before court)
 
-[r 314(1)(a)](#DLM148227)
+[rr 305](#DLM148218), [322(1)](#LMS227165)
 
-###### (Front page—Form DV 1)
+[Section 169](../../../act/public/2018/46-family-violence-act-2018.md#LMS113244), Family Violence Act 2018
 
-I, \[*full name*\], of \[*address*\], \[*occupation*\], the respondent (*or* associated respondent), give notice that I intend to defend the application for \[*specify the order(s)*\].
-
-###### Affidavit (*or* statement) in support
-
-\[*If this notice is filed in respect of an application for a protection order or a property order, you must file with the notice an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support*.
-
-*If this notice relates to another kind of application, you must*—
-
-- (a) *file an affidavit setting out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the court of the facts relied on in support of the defence. The affidavit should cover the matters set out below in relation to a statement in support; or*
-- (b) *complete a statement of support as set out below.*\]
-
-###### \*Affidavit in support
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this application.
-
-**or**
-
-###### \*Statement in support
-
-I say, in answer to the applicant,—
-
-- (1) \[*state whether the facts given in the application are accepted or rejected and, if any facts are rejected, state reasons*\].
-- (2) \[*set out sufficient particulars to indicate the grounds on which the defence is based, and sufficient information to inform the court of the facts relied on in support of the defence*\].
-- (3) \[*set out any other facts relating to the application or the circumstances that have existed or are existing between the parties that the court should be told about*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Respondent<br>(*or* Associated respondent)
-
-###### To the Registrar
-
-Family Court at \[*place*\]
-
-**and**
-
-**To** the applicant
-
-(*or* the respondent *or* the associated respondent)
-
-This notice is filed by \[*full name*\], whose address for service is \[*address*\].
-
-<a id="DLM2512580"></a>
-
-### DV 11 Notice of intention to appear
-
-[r 315(2)](#DLM148228)
-
-[Section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
-
-###### (Front page—Form DV 1)
-
-I, \[*full name*\], of \[*address*\], \[*occupation*\], the respondent (*or* associated respondent), give notice that I wish to be heard on whether a final order should be substituted for the following temporary order(s) made on \[*date*\]:
-
-\*protection order
-
-\*occupation order
-
-\*tenancy order
-
-\*ancillary furniture order
-
-\*furniture order
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Affidavit in support
-
-\[Note: *You must file an affidavit with this notice. The affidavit must*—
-
-- (a) *set out sufficient particulars to indicate the reasons for giving notice; and*
-- (b) *state whether the facts given in the affidavit in support of the application are accepted or rejected. If any facts are rejected, state reasons; and*
-- (c) *set out any other facts relating to the application or to the circumstances that have existed or exist between the parties that the court should be told about.*\]
-
-I rely on the content of the affidavit dated \[*date*\] filed in support of this notice.
-
-\_\_\_\_ <br>Respondent<br>(*or* Associated respondent)<br> \_\_\_\_ <br>Date
-
-###### To the Registrar
-
-Family Court at \[*place*\]
-
-**and**
-
-**To** the applicant
-
-(*or* the respondent *or* the associated respondent)
-
-This notice is filed by \[*full name*\], whose address for service is \[*address*\].
-
-###### Date of hearing
-
-I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-<a id="DLM2512581"></a>
-
-### DV 12 Affidavit of service
-
-[r 305](#DLM148218)
-
-###### (Front page—Form DV 1)
-
-I, \[*full name*\], of \[*address*\], \[*occupation*\], swear (*or* affirm):
-
-- (1) On \[*date*\] I served on \[*full name*\], the respondent (*or* the associated respondent), a copy of \[*specify document*\] annexed to this affidavit and marked with the letter A by delivering it to him (*or* her) personally at \[*address*\].
-
-**or**
-
-- (1) On \[*date*\] at \[*time*\], I served on \[*full name*\], the respondent (*or* the associated respondent), a copy of a temporary protection order (*or* final protection order) annexed to this affidavit and marked with the letter A by delivering it to the respondent (*or* the associated respondent) personally at \[*address*\].
-- (2) At the same time, I served on the respondent (*or* the associated respondent) a copy of \[*specify document*\] annexed to this affidavit and marked with the letter B by delivering it to him (*or* her) personally at \[*address*\].
-- (\*3) The respondent (*or* associated respondent) is personally known to me by reason of the following facts: \[*state facts establishing personal knowledge*\].
-
-**or**
-
-- (\*3) The respondent (*or* associated respondent) is not personally known to me, but I believe that the person I served was the respondent (*or* associated respondent) by reason of the following facts: \[*state facts on which the respondent relies*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Signature of deponent
-
-**Sworn** (*or* **Affirmed**) at \[*place*\], this \[*date*\], before me:
-
-\_\_\_\_ <br>Registrar<br>(*or* Solicitor of the High Court<br>*or* Justice of the Peace)
-
-<a id="DLM2512582"></a>
-
-### DV 13 Summons to appear as witness (*or* appear before court)
-
-[rr 305](#DLM148218), [323(1)](#DLM148236)
-
-[Section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
-
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
 **To** \[*full name*\], of \[*address*\], \[*occupation*\]
 
@@ -15134,15 +14987,19 @@ I, \[*full name*\], of \[*address*\], \[*occupation*\], swear (*or* affirm):
 
 \*A hearing is to be held to decide—
 
-- (\*(a) whether the order(s) sought should be made.
-- (\*(b) whether a final order should be substituted for the temporary order.
+- (\*(a) whether the order(s) sought should be made:
+- (\*(b) whether a final order should be substituted for the temporary order:
 - (\*(c) whether specified parts of the order made or sought should be part of a final order.
 
 I believe that you are capable of giving evidence that may assist the court.
 
 ###### \*Summons to appear before court
 
-\*On \[*date*\], the court directed you to undertake an assessment and attend a non-violence programme.
+\*On \[*date*\], the court directed you to undertake an assessment for a non-violence programme and attend a non-violence programme/‡undertake an assessment for prescribed services and engage with any prescribed standard service, provided by a service provider, that an assessor determines may be appropriate for and may benefit you.
+
+|  |
+| --- |
+| ‡Select one. |
 
 The service provider to whom you have been referred has notified the Registrar that you have failed to comply with that direction \[*set out nature of non-compliance*\].
 
@@ -15150,9 +15007,13 @@ The service provider to whom you have been referred has notified the Registrar t
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Delete if it does not apply. |
 
-\_\_\_\_ <br>Judge (*or* Registrar)<br> \_\_\_\_ <br>Date
+Date:
+
+Signature:
+
+Judge (*or* Registrar)
 
 ###### Notes
 
@@ -15164,127 +15025,139 @@ If, without sufficient cause, you refuse or fail to attend, you may be prosecute
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Delete if it does not apply. |
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 13: amended, on 1 October 2014, by [rule 23(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160143) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 13: amended, on 1 October 2014, by [rule 23(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160143) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 13: amended, on 3 August 2009, by [rule 14(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167031) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Schedule 5 form FV 3: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512583"></a>
+<a id="LMS228687"></a>
 
-### DV 14 Temporary protection order
+### FV 4 Temporary protection order
 
 [r 305](#DLM148218)
 
-[Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 79](../../../act/public/2018/46-family-violence-act-2018.md#LMS113135), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
 On application without notice, the court makes a temporary protection order against \[*full name*\], the respondent.
 
 ###### \*Order to apply against other person(s) (*or* associated respondent(s))
 
-\*The court also directs that the order applies against the following person(s):
+\*The court also directs that the order apply against the following person(s):
 
-\[*full name of each person in respect of whom the court makes a direction under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\].
+\[*full name of each person in respect of whom the court makes a direction under [section 89(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113146) of the Family Violence Act 2018*\].
 
-###### Person(s) protected by the order
+###### Person(s) protected by order
 
-This order protects the following person(s):
+This order protects the following person(s) (the **protected person(s)**):
 
 \[*full name of applicant*\]:
 
-\*\[*full name of each child of the applicant's family*\].
+\*\[*full name of each child of the applicant's family*\], and any other child of the applicant’s family.
 
 \*The court also directs that the order applies for the benefit of the following person(s):
 
-\[*full name of each person in respect of whom the court makes a direction under [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\].
+\[*full name of each person in respect of whom the court makes a direction under [section 87(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113144) of the Family Violence Act 2018*\].
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Delete if it does not apply. |
 
-###### Conditions of order
+###### 1 Conditions of order
 
-###### 1 Standard conditions prohibiting domestic violence and contact
+###### A Standard conditions: no family violence, no contact, no having others breach order
 
-- It is a condition of this order that—
-  - (a) the respondent, and any associated respondent, must not—
-    - (i) physically or sexually abuse any protected person; or
-    - (ii) threaten to physically or sexually abuse any protected person; or
-    - (iii) damage, or threaten to damage, property of any protected person; or
-    - (iv) engage, or threaten to engage, in other behaviour, including intimidation or harassment, that amounts to psychological abuse of any protected person; or
-    - (v) encourage any person to engage in behaviour against any protected person if that behaviour, if engaged in by the respondent or any associated respondent, would be prohibited by the order; and
-  - (b) unless the protected person and the respondent or associated respondent are living in the same dwellinghouse with the express consent<sup>1</sup> of the protected person (which may be withdrawn at any time), the respondent or associated respondent must not—
-    - (i) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
-    - (ii) follow any protected person about, or stop or accost any protected person in any place; or
-    - (iii) without the protected person's express consent,<sup>1</sup> enter or remain on any land or building occupied by any protected person; or
-    - (iv) if any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
-    - (v) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except contact—
-      - (A) that is reasonably necessary in any emergency; or
-      - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
-      - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
-      - (E) that is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
+- The respondent, and any associated respondent, must not—
+  - (a) engage in behaviour that amounts to any form of family violence against the protected person (whether physical abuse, sexual abuse, or psychological abuse); or
+  - (b) make any unauthorised contact with the protected person; or
+  - (c) encourage a person to engage in behaviour against, or to make contact with, a protected person if the behaviour or contact, if engaged in or made by the respondent, would be prohibited by this protection order.
 
-|  |
-| --- |
-| <sup>1</sup>The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf. |
+###### B Exceptions to standard no-contact condition, with consent
 
-###### 2 Standard conditions relating to weapons
+- The protected person can suspend or reinstate the no-contact condition by giving or cancelling consent to contact.
+- The protected person’s consent is valid only if given in writing or in a digital communication, but the protected person may withdraw consent at any time and in any way.
+- The protected person cannot consent to any contact inconsistent with—
+  - (a) any order for supervised contact in relation to a child; or
+  - (b) no-contact conditions imposed by a direction under [section 168A](../../../act/public/2011/81-criminal-procedure-act-2011.md#LMS219219) of the Criminal Procedure Act 2011.
 
-- It is also a condition of this order that the respondent, and any associated respondent,—
-  - (a) must not possess, or have under his or her control, any weapon; and
+###### C Other exceptions to standard no-contact condition
+
+- Contact by the respondent, or associated respondent, with the protected person is authorised, and not in breach of the no-contact condition, if the contact is—
+  - (a) reasonably necessary in any emergency; or
+  - (b) permitted under any order or written agreement relating to the role of providing day-to-day care for, or contact with, or custody of—
+    - (i) any child (within the meaning of [section 8](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004); or
+    - (ii) any child or young person (within the meaning of [section 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
+  - (c) permitted under any special condition of this protection order; or
+  - (d) necessary for the purposes of attending a family group conference (within the meaning of [section 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
+  - (e) necessary to attend any proceeding (of any kind) in or before any court or person acting judicially, or to attend any other matter that is associated with such a proceeding and that is a matter that the parties to the proceeding jointly attend (for example, a restorative justice conference, or a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004).
+
+###### D Standard conditions about weapons
+
+- The respondent and any associated respondent—
+  - (a) must not possess, or have under their control, any weapon; and
   - (b) must not hold a firearms licence; and
-  - (c) must,—
-    - (i) as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after that service; and
-    - (ii) on demand made, at any time, by any member of the Police,—
+  - (c) must, as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and on demand made, at any time, by any constable, surrender to a constable—
+    - (i) any weapon in their possession or under their control, whether or not any such weapon is lawfully in their possession or under their control; and
+    - (ii) any firearms licence held by them.
+- On the making of this temporary protection order, any firearms licence held by the respondent, and any associated respondent, is deemed to be suspended.
+- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
 
-    surrender to a member of the Police—
+###### E Special conditions
 
-    - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
-    - (iv) any firearms licence held by him or her.
+- The court also imposes the following special conditions on the respondent, associated respondent, or both \[*set out any special conditions imposed*\]:
 
-\[Note: *The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).*\]
+  \*Special conditions to protect the protected person from further violence by the respondent, associated respondent, or both:
 
-###### \*3 Special conditions
+  \*Special conditions to address the inflicting of family violence against protected people who are particularly vulnerable (for example, due to age, disability, or health condition):
 
-- The court also imposes the following special conditions: \[*set out any special conditions imposed*\].
+  \*Special conditions for the manner in which arrangements for access to a child are to be implemented:
+
+  \*Special conditions for the manner and circumstances in which the respondent or the associated respondent, or both, may make contact with the protected person:
+
+  \* Person who may consent to contact on behalf of the protected person and to withdraw such consent \[*name of person who may consent*\]:
+
+  \*Other \[*insert any other special condition*\]:
 
   Unless otherwise stated, these conditions last for the duration of this order.
 
-###### \*4 Attendance at assessment and non-violence programme
+  |  |
+  | --- |
+  | \*Omit if it does not apply. |
 
-The court directs \[*full name of respondent*\] to undertake an assessment and attend a non-violence programme.
+###### 2 Assessment for, and attendance at, non-violence programme/Assessment for prescribed services and engagement with prescribed standard service\*
 
-The Registrar of the court will arrange for the respondent to be referred to a service provider, and the respondent must meet with the service provider so that the service provider may—
+- The court directs \[*full name of respondent/associated respondent*\] (the **specified person**) to undertake an assessment for a non-violence programme, and attend a non-violence programme, provided by a service provider, that an assessor determines is an appropriate non-violence programme for the specified person to attend.\*
+- The court directs \[*full name of respondent/associated respondent*\] (the **specified person**) to undertake an assessment for prescribed services, and engage with any prescribed standard service, provided by a service provider, that an assessor determines may be appropriate for and may benefit the specified person.\*
+- The Registrar of the court will arrange for the specified person to be referred to an assessor, and the specified person must meet with the assessor so that the assessor may—
+  - (a) undertake an assessment of the specified person; and
+  - (b) determine, if the direction in the notification is that the specified person undertake an assessment for a non-violence programme, whether there is an appropriate non-violence programme, provided by a service provider, for the specified person to attend; and
+  - (c) determine, if the direction in the notification is that the specified person undertake an assessment for prescribed services, whether (and, if so, which of) the types of services specified in regulations made under [section 249(a)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113382) of the Family Violence Act 2018 (if any), provided by a service provider, may be appropriate for and may benefit the specified person.
+- If there is an appropriate non-violence programme for the specified person to attend, the service provider of that programme will settle in writing with the specified person the terms of attendance, which must include—
+  - (a) the number of programme sessions that the specified person must attend; and
+  - (b) details and arrangements about the programme venue, sessions, and times.
+- Before providing a prescribed standard service to a specified person directed to engage with the service, the service provider must settle in writing with the specified person the terms of the specified person’s engagement with the service.\*
 
-- (a) undertake an assessment of the respondent; and
-- (b) determine whether there is an appropriate non-violence programme for the respondent to attend.
+  |  |
+  | --- |
+  | \*Omit if it does not apply. |
 
-If there is an appropriate non-violence programme for the respondent to attend, the service provider of that programme will settle in writing with the respondent—
+Date:
 
-- (a) the number of programme sessions the respondent must attend; and
-- (b) the place, date, and time of the first programme session, and all subsequent programme sessions, that the respondent must attend; and
-- (c) any other terms of attendance.
+Signature:
 
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+(Registrar)
 
 ###### \*Direction that hearing be held
 
@@ -15296,15 +15169,11 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this h
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
-
-<a id="DLM4046867"></a>
+| \*Delete if it does not apply. |
 
 ###### \*Review of contact arrangements
 
 Although no application has been made to it, the court, on its own initiative, has decided to direct that there be a review of the arrangements for contact between the respondent and \[*full name of each child of the applicant's family in respect of whom contact arrangements are to be reviewed*\].
-
-<a id="DLM4046868"></a>
 
 ###### Date of review
 
@@ -15314,17 +15183,13 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this r
 | --- |
 | \*Omit if court does not direct that there be a review. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent (*or* associated respondent)
+Signature:
+
+(Registrar)
 
 **Effect of temporary protection order**
-
-The applicant has made an application to the court for a protection order, and this order has been made without notice first being given to you. A copy of the application and related papers—
-
-- (\*(a) accompany this order.
-- (\*(b) will be served on you shortly.
-- (\*(c) may be obtained from the court that made the order (\[*specify place*\]).
 
 This order is a temporary order.
 
@@ -15338,65 +15203,28 @@ If you do nothing, the court may make a final order in your absence (*or* the pa
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Delete if it does not apply. |
 
-###### Effect of standard condition relating to weapons
+###### Modification or discharge of order
 
-The effect of this condition is that any firearms licence held by you is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, you may apply to the court to modify or discharge this condition (*see* below).
+You or the protected person may apply to the Family Court at any time—
 
-If you do not surrender to the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order, or on demand made by a member of the Police, the Police may use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
-
-###### \*Objection to direction to attend assessment and non-violence programme
-
-The court has directed you to undertake an assessment and attend a non-violence programme.
-
-You have 10 working days after you have been served with this order to notify the Family Court at \[*place*\] if you object to that direction.
-
-If you do not make an objection within that period, and then fail without reasonable excuse to comply with the direction, you may be prosecuted. (*See* **Consequences of failing to comply with direction** below.)
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Prohibition on contact with protected person
-
-The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You must read the terms of the order very carefully to find out what contact you may or may not have with any protected person.
-
-If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
-
-The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-If a child of the applicant's family attains the age of 17 and continues to ordinarily or periodically reside with the applicant, then that adult child continues to be a protected person under this order.
-
-If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
-
-###### \*Notification of safety concerns for protected persons
-
-If, following an assessment, or at any time during your attendance at a non-violence programme, a service provider has concerns about the safety of a protected person, the service provider must without delay notify the Registrar of the court about those concerns.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Modification or discharge of this order
-
-You (or any other party) may apply to the court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
+- (a) for the modification or discharge of the standard condition about weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further family violence.):
 - (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) *\[Revoked\]*
-- (d) for this order to be discharged.
+- (c) for this order to be discharged.
 
-You or the applicant may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme, or for such a direction to be made.
+You or the protected person may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme or engage with a prescribed standard service, or for such a direction to be made.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-You commit an offence if you breach the order by—
+You commit an offence if you breach this order by—
 
 - (a) doing an act in contravention of this order; or
-- (b) failing to comply with any condition in this order.
+- (b) failing to comply with any condition of this order; or
+- (c) contravening, or failing to comply with any term and condition of, a related occupation order (for example, by failing to leave the dwellinghouse to which the order relates); or
+- (d) contravening a related tenancy order (for example, by failing to leave the dwellinghouse to which the order relates); or
+- (e) contravening, or failing to comply with any term and condition of, a related ancillary furniture order (for example, by preventing possession and use of all or any items to which the order relates); or
+- (f) contravening, or failing to comply with any term and condition of, a related furniture order (for example, by preventing possession and use of all or any items to which the order relates).
 
 You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
 
@@ -15406,180 +15234,121 @@ If a constable has good cause to suspect that you have breached this order, you 
 
 ###### \*Consequences of failing to comply with direction
 
-You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction made under [section 188](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) or [198](../../../act/public/2018/46-family-violence-act-2018.md#LMS113304) of the Family Violence Act 2018—
 
-The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
+- (a) to undertake an assessment for, and attend, a programme; or
+- (b) to undertake an assessment for, or engage with, a prescribed service.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
-###### Important information for protected persons
-
-**Effect of temporary protection order**
-
-This order has been made without notice first being given to the respondent.
-
-This order is a temporary order.
-
-\*If the respondent or associated respondent does nothing after being served, this order will automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order. The respondent or associated respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held and you will be notified of the hearing date.
-
-\*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
-
-You are entitled to appear or be represented at the hearing to present your case to satisfy the court that the order must be made final (*or* the parts of the order in relation to which the hearing is required must be part of the final order. If the respondent does nothing, the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing).
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Respondent or associated respondent prohibited from contact with you
-
-The effect of this order is to prohibit the respondent or associated respondent from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the respondent or associated respondent.
-
-If you expressly consent to living in the same dwellinghouse with the respondent or associated respondent, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
-
-You may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-###### Standard condition relating to weapons
-
-The effect of this condition is that any firearms licence held by the respondent or associated respondent is automatically suspended as soon as this order is made. If the order becomes final, the licence is automatically revoked. However, this condition may be modified or discharged by the court (*see* below).
-
-###### Attendance at safety programme
-
-If you have requested a referral to a safety programme, you will be contacted by a service provider in the near future.
-
-If you wish to request a referral for yourself or for 1 or more children of your family or for any other persons protected by the protection order, you may do so by contacting the Registrar.
-
-###### Modification or discharge of this order
-
-You (or any other party, including the respondent or associated respondent) may apply to the court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
-- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) *\[Revoked\]*
-- (d) for this order to be discharged.
-
-If you are the applicant, then either you or the respondent may apply to a Family Court at any time for the variation or discharge of a direction that the respondent undertake an assessment and attend a non-violence programme, or for such a direction to be made.
-
-If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
-
-###### Consequences of breach of this order
-
-The respondent or associated respondent commits an offence if he or she—
-
-- (a) does any act in contravention of this order; or
-- (b) fails to comply with any condition in this order.
-
-The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
-
-The maximum penalty for this offence is 3 years’ imprisonment.
-
-If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
-
-###### \*Consequences of failing to comply with direction
-
-The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
-
-The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 14: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(6)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(7)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(8)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(9)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(10)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(11)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(12)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(13)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(14)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(15)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 1 October 2014, by [rule 24(16)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160144) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 14: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Schedule 5 form DV 14: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
-- Schedule 5 form DV 14: amended, on 1 July 2005, by [rule 33(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 5 form FV 4: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM6197443"></a>
+<a id="LMS228688"></a>
 
-### DV 14A Interim parenting order
+### FV 5 Interim parenting order
 
 [r 305](#DLM148218)
 
-Section 28B, Domestic Violence Act 1995
+[Section 105](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167), Family Violence Act 2018
 
-###### (General heading—Form G 2)
+###### (Complete and insert the general heading set out in form G 2)
 
-The court orders that—
+On application made to it for a protection order, the court orders that—
 
-- (a) the following person has/people have\* the role of providing day-to-day care of the child(ren) listed below, during the times stated: \[*for each child specify the full name of the person having the role of providing day-to-day care of the child and, if more than 1 person has that role, specify the full name of each person and when each person has that role*\]:
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (b) the following person has/people have\* contact with the child(ren) listed below, during the times and in the ways stated: \[*for each child specify the full name of the person having contact with the child, when that person has contact, and how that contact is to occur (for example, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider). If more than 1 person has contact with the child, specify this information for each person*\].
+- (a) the following person has/people have\* the role of providing day-to-day care for the child(ren) listed below, during the times stated:
 
   |  |
   | --- |
   | \*Select one. |
 
-###### Effect of interim parenting order
+  |  |  |  |
+  | --- | --- | --- |
+  | **Full name of child and date of birth** | **Full name of person** | **Times when person has role of providing day-to-day care** |
+  | \[*state*\] | \[*state*\] | \[*specify*\] |
 
-While exercising the role of providing day-to-day care for a child, you have exclusive responsibility for the child's day-to-day living arrangements, subject to—
+- (b) the following person has/people have\* contact with the child(ren) listed below, during the times and in the ways stated:
 
-- any court order:
-- any conditions stated below.
+  |  |
+  | --- |
+  | \*Select one. |
 
-###### \*Conditions
+  |  |  |  |
+  | --- | --- | --- |
+  | **Full name of child and date of birth** | **Full name of person** | **Times, location, and nature of contact** |
+  | \[*state*\] | \[*state*\] | \[*specify, eg, face-to-face contact, letters, telephone, email, supervised by a person other than an approved provider*\] |
 
-The court imposes the following conditions: \[*specify any conditions to which the interim parenting order is subject that have been imposed by the court*\].
+**Effect of interim parenting order**
 
-|  |
-| --- |
-| \*Omit this paragraph if it does not apply. |
+List of all existing relevant orders (if any) made under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), with statement in this order making clear, as required by [section 105(5)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113167) of the Family Violence Act 2018, how this order operates with, overrides, or replaces all, or any parts, of those existing relevant orders: \[*insert list and statement*\].
+
+The role of providing day-to-day care for a child may continue until the child turns 16 years old (*see* [sections 48 to 50](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004).
+
+While exercising the role of providing day-to-day care for a child, you have exclusive responsibility for the child’s day-to-day living arrangements, subject to any court order and the following conditions (if any): \[*specify any conditions to which the interim parenting order is subject that have been imposed by the court*\].
+
+If you are a guardian, unless your role or another guardian’s role is modified by a court order, you must act jointly (for example, consulting whenever practicable with the aim of reaching agreement) when making guardianship decisions for a child.
 
 ###### Duration of interim parenting order
 
-Unless the court orders otherwise, this order continues in effect until the earliest of the following:
+*Select the statement that applies*
 
-- \[*state specific date that is 1 year after the date the order was made*\]:
-- until it is replaced by another order:
-- until the child attains the age of 16 years.
+This order continues in effect until \[*state specific date or specific event*\] or until it is replaced by another interim order or final order, as the case may be.
 
-###### Application to be made under Care of Children Act 2004
+***or***
 
-If under this order you have either the role of providing day-to-day care for a child, or contact with a child, you must as soon as possible make an application under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) for a parenting order.
+The court has directed that this order is to become a final parenting order on \[*date*\] unless, before that date,—
 
-However, you do not need to make an application if some other person has already made an application under the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) in respect of the child and that application has not been determined.
+- you notify the court that you wish to be heard; or
+- if a lawyer has been appointed to represent the child/children\*, that lawyer has notified the court that that lawyer wishes to be heard.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### If parent has neither role of providing day-to-day care nor contact
+
+If, under this order, a parent of a child has neither the role of providing day-to-day care for, nor contact with, the child, there must be a hearing within 3 months on whether a further interim order or a final order should replace this order.
+
+*Select the statement that applies*
+
+I appoint \[*date within 3 months*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+***or***
+
+I will advise you of the date, time, and place of the hearing as soon as practicable.
+
+###### Application to vary or discharge
+
+If the order was made on an application without notice to you, you may make an application to the court to vary or discharge this order.
+
+###### \*Monitoring and review
+
+This order is subject to the following monitoring and review requirements: \[*specify details of any monitoring or review requirements relating to this order, including any dates or processes by which the order is to be reviewed or monitored, and any requirements for parties to report back to the court on progress*\].
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+###### Variation or discharge of order
+
+Any person affected by this order, or a person acting for a child who is the subject of this order, may apply to the court to vary or discharge this order.
 
 ###### Consequences of non-compliance
 
@@ -15587,21 +15356,62 @@ You must comply with the conditions of this parenting order. If you do not, anot
 
 It is also an offence, without reasonable excuse and with the intention of preventing compliance with a parenting order, to contravene a parenting order. The penalty for this offence is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500.
 
+\*Because of the history of your case, the following actions are likely to be taken in the event of one or other of the parties to the order not complying: \[*specify any particular actions (eg, summonses, variation of order, bond, warrant) that are more likely to be considered because of the parties’ previous behaviour in relation to the order*\].
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+###### \*Bond
+
+This order requires \[*full name of person required to enter into the bond*\] to enter into a bond for the purpose of \[*state purpose of the bond*\].
+
+\[*Full name of person required to enter into the bond*\] is required to deposit the sum of $\[*specify*\] with the Family Court at \[*place*\] by \[*date for payment of bond*\].
+
+The bond may be forfeited to the Crown if \[*full name of person required to enter into the bond*\] does not meet the purpose of the bond or in the following circumstances: \[*specify circumstances that may result in forfeiture of the bond*\].
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+Date:
+
+Signature:
+
+(Registrar)
+
+###### Advice
+
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
+
+Ministry of Justice website: http://www.justice.govt.nz
+
+Ministry of Justice call centre: 0800 268 787
+
+###### General information to accompany parenting orders (as required by section 55(1)(b) of the Care of Children Act 2004)
+
+*See also* the general information, set out above, about—
+
+- the effect of a parenting order; and
+- the processes for the monitoring and review of the order; and
+- the means by which the order can be varied or discharged; and
+- the consequences that may follow if the order is not complied with.
+
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 14A: inserted, on 1 July 2014, by [rule 35](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095363) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
+- Schedule 5 form FV 5: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512585"></a>
+<a id="LMS228689"></a>
 
-### DV 15 Protection order
+### FV 6 Protection order
 
 [r 305](#DLM148218)
 
-[Sections 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Sections 79](../../../act/public/2018/46-family-violence-act-2018.md#LMS113135) and [148](../../../act/public/2018/46-family-violence-act-2018.md#LMS113221), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
 \*On application, the court makes a protection order against \[*full name*\], the respondent.
 
@@ -15613,295 +15423,108 @@ It is also an offence, without reasonable excuse and with the intention of preve
 
 \*The court also directs that the order applies against the following person(s):
 
-\[*full name of each person in respect of whom the court makes a direction under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\].
+\[*full name of each person in respect of whom the court makes a direction under [section 89(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113146) of the Family Violence Act 2018*\].
 
-###### Person(s) protected by the order
+###### Person(s) protected by order
 
-This order protects the following person(s):
+This order protects the following person(s) (the **protected person(s)**):
 
-\[*full name of applicant*\].
+\[*full name of applicant*\]:
 
-\*\[*full name of each child of the applicant's family*\].
+\*\[*full name of each child of the applicant's family*\], and any other child of the applicant’s family.
 
 \*The court also directs that the order applies for the benefit of the following person(s):
 
-\[*full name of each person in respect of whom the court makes a direction under [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act*\].
-
-###### Conditions of order
-
-###### 1 Standard conditions prohibiting domestic violence and contact
-
-- It is a condition of this order that—
-  - (a) the respondent, and any associated respondent, must not—
-    - (i) physically or sexually abuse any protected person; or
-    - (ii) threaten to physically or sexually abuse any protected person; or
-    - (iii) damage, or threaten to damage, property of any protected person; or
-    - (iv) engage, or threaten to engage, in other behaviour, including intimidation or harassment, that amounts to psychological abuse of any protected person; or
-    - (v) encourage any person to engage in behaviour against any protected person if that behaviour, if engaged in by the respondent or any associated respondent, would be prohibited by the order; and
-  - (b) unless the protected person and the respondent or associated respondent are living in the same dwellinghouse with the express consent<sup>1</sup> of the protected person (which may be withdrawn at any time), the respondent or associated respondent must not—
-    - (i) watch, loiter near, or prevent or hinder access to or from, any protected person's place of residence, business, employment, educational institution, or any other place that any protected person visits often; or
-    - (ii) follow any protected person about, or stop or accost any protected person in any place; or
-    - (iii) without the protected person's express consent,<sup>1</sup> enter or remain on any land or building occupied by any protected person; or
-    - (iv) if any protected person is present on any land or building, enter or remain on that land or building in circumstances that constitute a trespass; or
-    - (v) make any other contact with any protected person (whether by telephone, electronic message, correspondence, or otherwise), except contact—
-      - (A) that is reasonably necessary in any emergency; or
-      - (B) that is permitted under any order or written agreement relating to the role of providing day-to-day care for, or access to, or contact with, or custody of, any minor; or
-      - (C) that is permitted under any special condition of this protection order; or
-      - (D) that is necessary for the purposes of attending a family group conference under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
-      - (E) that is necessary for the purposes of attending a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004.
+\[*full name of each person in respect of whom the court makes a direction under [section 87(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113144) of the Family Violence Act 2018*\].
 
 |  |
 | --- |
-| <sup>1</sup>The court may specify, in a special condition of a protection order, a person who may consent or withdraw consent on a protected person's behalf. |
+| \*Delete if it does not apply. |
 
-###### \*2 Standard conditions relating to weapons
+###### 1 Conditions of order
 
-- It is also a condition of this order that the respondent, and any associated respondent,—
-  - (a) must not possess, or have under his or her control, any weapon; and
+###### A Standard conditions: no family violence, no contact, no having others breach order
+
+- The respondent, and any associated respondent, must not—
+  - (a) engage in behaviour that amounts to any form of family violence against the protected person (whether physical abuse, sexual abuse, or psychological abuse); or
+  - (b) make any unauthorised contact with the protected person; or
+  - (c) encourage a person to engage in behaviour against, or to make contact with, a protected person if the behaviour or contact, if engaged in or made by the respondent, would be prohibited by this protection order.
+
+###### B Exceptions to standard no-contact condition, with consent
+
+- The protected person can suspend or reinstate the no-contact condition by giving or cancelling consent to contact.
+- The protected person’s consent is only valid if given in writing or in a digital communication but the protected person may withdraw consent at any time and in any way.
+- The protected person cannot consent to any contact inconsistent with—
+  - (a) any order for supervised contact in relation to a child; or
+  - (b) no-contact conditions imposed by a direction under [section 168A](../../../act/public/2011/81-criminal-procedure-act-2011.md#LMS219219) of the Criminal Procedure Act 2011.
+
+###### C Other exceptions to standard no-contact condition
+
+- Contact by the respondent, or associated respondent, with the protected person is authorised, and not in breach of the no-contact condition, if the contact is—
+  - (a) reasonably necessary in any emergency; or
+  - (b) permitted under any order or written agreement relating to the role of providing day-to-day care for, or contact with, or custody of—
+    - (i) any child (within the meaning of [section 8](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004); or
+    - (ii) any child or young person (within the meaning of [section 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
+  - (c) permitted under any special condition of this protection order; or
+  - (d) necessary for the purposes of attending a family group conference (within the meaning of [section 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989); or
+  - (e) necessary to attend any proceeding (of any kind) in or before any court or person acting judicially, or to attend any other matter that is associated with such a proceeding and that is a matter that the parties to the proceeding jointly attend (for example, a restorative justice conference, or a settlement conference convened under [section 46Q](../../../act/public/2004/90-care-of-children-act-2004.md#DLM6027393) of the Care of Children Act 2004).
+
+###### D Standard conditions about weapons
+
+- The respondent and any associated respondent—
+  - (a) must not possess, or have under their control, any weapon; and
   - (b) must not hold a firearms licence; and
-  - (c) must,—
-    - (i) as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after that service; and
-    - (ii) on demand made, at any time, by any member of the Police,—
+  - (c) must, as soon as practicable after being served with a copy of this order, but in any case no later than 24 hours after such service; and on demand made, at any time, by any constable, surrender to a constable—
+    - (i) any weapon in their possession or under their control, whether or not any such weapon is lawfully in their possession or under their control; and
+    - (ii) any firearms licence held by them.
+- On the making of this protection order, any firearms licence held by the respondent, and any associated respondent, is deemed to be revoked.
+- **Note**: The [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) defines a weapon as any firearm, airgun, pistol, prohibited magazine, prohibited part, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).
+- \[*Note: If the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order (whether absolutely or only in so far as the order relates to the respondent or associated respondent), set out the terms of the court’s decision.*\]
 
-    surrender to a member of the Police—
+###### E Special conditions
 
-    - (iii) any weapon in his or her possession, or under his or her control, whether or not the weapon is lawfully in his or her possession or under his or her control; and
-    - (iv) any firearms licence held by him or her.
+- The court also imposes the following special conditions on the respondent, associated respondent, or both \[*set out any special conditions imposed*\]:
 
-\[Note: *The [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) defines a weapon as any firearm, airgun, pistol, restricted weapon, ammunition, or explosive, as those terms are defined in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md).*\]
+  \*Special conditions to protect the protected person from further violence by the respondent, associated respondent, or both:
 
-\[Note: *If the court has modified the terms of the standard condition relating to weapons, or directed that the standard condition relating to weapons is not a condition of the order (whether absolutely or only in so far as the order relates to the respondent or associated respondent), set out the terms of the court's decision.*\]
+  \*Special conditions to address the inflicting of family violence against protected people who are particularly vulnerable (for example, due to age, disability, or health condition):
 
-###### \*3 Special conditions
+  \*Special conditions for the manner in which arrangements for access to a child are to be implemented:
 
-- The court also imposes the following special conditions: \[*set out any special conditions imposed*\].
+  \*Special conditions for the manner and circumstances in which the respondent or the associated respondent, or both, may make contact with the protected person:
+
+  \* Person who may consent to contact on behalf of the protected person and to withdraw such consent \[*name of person who may consent*\]:
+
+  \*Other \[*insert any other special condition*\]:
 
   Unless otherwise stated, these conditions last for the duration of this order.
 
-###### \*4 Attendance at assessment and non-violence programme
-
-The court directs \[*full name of respondent*\] to undertake an assessment and attend a non-violence programme.
-
-The Registrar of the court will arrange for the respondent to be referred to a service provider, and the respondent must meet with the service provider so that the service provider may—
-
-- (a) undertake an assessment of the respondent; and
-- (b) determine whether there is an appropriate non-violence programme for the respondent to attend.
-
-If there is an appropriate non-violence programme for the respondent to attend, the service provider of that programme will settle in writing with the respondent—
-
-- (a) the number of programme sessions the respondent must attend; and
-- (b) the place, date, and time of the first programme session, and all subsequent programme sessions, that the respondent must attend; and
-- (c) any other terms of attendance.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Important information for respondent (*or* associated respondent)
-
-**Effect of protection order**
-
-This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
-
-###### \*Effect of standard condition relating to weapons
-
-\*The effect of this condition is that any firearms licence held by you is automatically revoked.
-
-\*If you have not already done so, you must surrender to the Police all weapons in your possession or under your control, and your firearms licence, within 24 hours after being served with this order or on demand made by a member of the Police. If you do not, the Police may use their powers under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) to enter your property without warrant and search for and seize the weapons. You may also be prosecuted for failing to comply with this order (*see* below).
-
-\*This order may permit you to have in your possession, or under your control, a specified weapon, or weapons of a specified class, either unconditionally or subject to certain conditions. You may also be permitted to hold a firearms licence. You are in breach of this order if you possess weapons, or have weapons under your control, other than as permitted by this order.
-
-###### \*Objection to direction to attend assessment and non-violence programme
-
-The court has directed you to undertake an assessment and attend a non-violence programme.
-
-You have 10 working days after you have been served with this order to notify the Family Court at \[*place*\] if you object to that direction.
-
-If you do not make an objection within that period, and then fail without reasonable excuse to comply with the direction, you may be prosecuted. (*See* **Consequences of failing to comply with direction** below.)
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Prohibition on contact with protected person
-
-The effect of this order is to prohibit you from having contact with any protected person in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and a protected person. You should read the terms of the order very carefully to find out what contact you may or may not have with any protected person. If the protected person has expressly consented to living in the same dwellinghouse with you, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
-
-The protected person may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), you must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-If a child of the applicant's family attains the age of 17 and continues to ordinarily or periodically reside with the applicant, then that adult child continues to be a protected person under this order.
-
-If the applicant dies, this order continues to apply for the benefit of the other protected persons until it lapses or is discharged. In the case of a protected person who at the time of the applicant's death was a child of the applicant's family, the order continues to apply to that person until he or she attains the age of 17, unless it sooner lapses or is discharged.
-
-###### \*Notification of safety concerns for protected persons
-
-If, following an assessment, or at any time during your attendance at a non-violence programme, a service provider has concerns about the safety of a protected person, the service provider must without delay notify the Registrar of the court about those concerns.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Modification or discharge of this order
-
-You (or any other party) may apply to the court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
-- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) *\[Revoked\]*
-- (d) for this order to be discharged.
-
-You or the applicant may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme, or for such a direction to be made.
-
-###### Consequences of breach of this order
-
-You commit an offence if you breach the order by—
-
-- (a) doing an act in contravention of this order; or
-- (b) failing to comply with any condition in this order.
-
-You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
-
-The maximum penalty for this offence is 3 years’ imprisonment.
-
-If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
-
-###### \*Consequences of failing to comply with direction
-
-You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
-
-The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-###### Important information for protected persons
-
-**Effect of protection order**
-
-This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
-
-###### Respondent or associated respondent prohibited from contact with you
-
-The effect of this order is to prohibit the respondent or associated respondent from having contact with you in any of the ways set out in the order. This order may also contain special conditions relating to contact between you and the respondent or associated respondent.
-
-If you expressly consent to living in the same dwellinghouse with the respondent or associated respondent, the prohibition on contact and any special condition that is inconsistent with living in the same dwellinghouse are suspended.
-
-You may withdraw that consent at any time. If that happens (and this order has not in the meantime been discharged or varied), the respondent or associated respondent must comply with all the standard conditions and special conditions of the order.
-
-Note that the special conditions of this order may specify who is entitled to consent (or withdraw consent) on behalf of a protected person.
-
-###### Attendance at safety programme
-
-If you have requested a referral to a safety programme, you will be contacted by a service provider in the near future.
-
-If you wish to request a referral for yourself or for 1 or more children of your family or for any other persons protected by the protection order, you may do so by contacting the Registrar.
-
-###### Modification or discharge of this order
-
-You (or any other party, including the respondent or associated respondent) may apply to the court at any time—
-
-- (a) for the modification or discharge of the standard condition relating to weapons. (The court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further domestic violence):
-- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
-- (c) *\[Revoked\]*
-- (d) for this order to be discharged.
-
-If you are the applicant, then either you or the respondent may apply to a Family Court at any time for the variation or discharge of a direction that the respondent undertake an assessment and attend a non-violence programme, or for such a direction to be made.
-
-If the respondent or associated respondent makes any of these applications, you will be notified and have an opportunity to dispute the application.
-
-###### Consequences of breach of this order
-
-The respondent or associated respondent commits an offence if he or she—
-
-- (a) does any act in contravention of this order; or
-- (b) fails to comply with any condition in this order.
-
-The respondent or associated respondent will have a defence to proceedings for this offence if it can be proved that he or she had a reasonable excuse for breaching the order.
-
-The maximum penalty for this offence is 3 years’ imprisonment.
-
-If a constable has good cause to suspect that the respondent or associated respondent has breached the order, the respondent or associated respondent may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
-
-###### \*Consequences of failing to comply with direction
-
-The respondent or associated respondent commits an offence if, without reasonable excuse, he or she fails on any occasion to comply with a direction to undertake an assessment and attend a non-violence programme.
-
-The maximum penalty for this offence is 6 months’ imprisonment or a fine not exceeding $5,000.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 form DV 15 heading: amended, on 1 July 2010, by [rule 7(1)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Schedule 5 form DV 15: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(6)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(7)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(8)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(9)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(10)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(11)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(12)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(13)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(14)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(15)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 1 October 2014, by [rule 25(16)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160155) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 15: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Schedule 5 form DV 15: amended, on 1 July 2010, by [rule 7(2)](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976783) of the Family Courts Amendment Rules (No 2) 2010 (SR 2010/122).
-- Schedule 5 form DV 15: amended, on 28 October 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
-- Schedule 5 form DV 15: amended, on 1 July 2005, by [rule 33(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326651) of the Family Courts Amendment Rules 2005 (SR 2005/101).
-
-</details>
-
-<a id="DLM2512587"></a>
-
-### DV 16 Temporary occupation order
-
-[r 305](#DLM148218)
-
-[Section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
-
-###### (Heading—Form DV 2)
-
-On application without notice, the court makes a temporary occupation order against \[*full name*\], the respondent.
-
-The court orders that \[*full name*\], the applicant, be entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse that are used, or ordinarily would be used, for the purposes of a household.
-
-\*The court directs that the applicant be entitled to occupy the dwellinghouse for the period from \[*date*\] to \[*date*\].
-
-\*The court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+  |  |
+  | --- |
+  | \*Omit if it does not apply. |
+
+###### 2 Assessment for, and attendance at, non-violence programme/Assessment for prescribed services and engagement with prescribed standard service\*
+
+- The court directs \[*full name of respondent/associated respondent*\] (the **specified person**) to undertake an assessment for a non-violence programme, and attend a non-violence programme, provided by a service provider, that an assessor determines is an appropriate non-violence programme for the specified person to attend.\*
+- The court directs \[*full name of respondent/associated respondent*\] (the **specified person**) to undertake an assessment for prescribed services, and engage with any prescribed standard service, provided by a service provider, that an assessor determines may be appropriate for and may benefit the specified person.\*
+- The Registrar of the court will arrange for the specified person to be referred to an assessor, and the specified person must meet with the assessor so that the assessor may—
+  - (a) undertake an assessment of the specified person; and
+  - (b) determine, if the direction in the notification is that the specified person undertake an assessment for a non-violence programme, whether there is an appropriate non-violence programme, provided by a service provider, for the specified person to attend; and
+  - (c) determine, if the direction in the notification is that the specified person undertake an assessment for prescribed services, whether (and, if so, which of) the types of services specified in regulations made under section 249(a) of the Act (if any), provided by a service provider, may be appropriate for and may benefit the specified person.
+- If there is an appropriate non-violence programme for the specified person to attend, the service provider of that programme will settle in writing with the specified person the terms of attendance, which must include—
+  - (a) the number of programme sessions that the specified person must attend; and
+  - (b) details and arrangements about the programme venue, sessions, and times.
+- Before providing a prescribed standard service to a specified person directed to engage with the service, the service provider must settle in writing with the specified person the terms of the specified person’s engagement with the service.\*
+
+  |  |
+  | --- |
+  | \*Omit if it does not apply. |
+
+Date:
+
+Signature:
+
+(Registrar)
 
 ###### \*Direction that hearing be held
 
@@ -15913,19 +15536,121 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this h
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
+
+**Effect of protection order**
+
+This order is a final protection order that lasts indefinitely. Certain conditions of this order may have a limited duration.
+
+###### Modification or discharge of order
+
+You or the protected person may apply to the Family Court at any time—
+
+- (a) for the modification or discharge of the standard condition about weapons. (The Family Court may make a change to this standard condition only if it is satisfied that the condition, or a term of the condition, is not needed to protect the persons for whose benefit this order applies from further family violence.):
+- (b) for a variation or discharge of any special conditions of this order, or for the imposition of a new special condition:
+- (c) for this order to be discharged.
+
+You or the protected person may apply to the Family Court for a variation or discharge of a direction to undertake an assessment and attend a non-violence programme or engage with a prescribed standard service, or for such a direction to be made.
+
+###### Consequences of breach of order
+
+You commit an offence if you breach this order by—
+
+- (a) doing an act in contravention of this order; or
+- (b) failing to comply with any condition of this order; or
+- (c) contravening, or failing to comply with any term and condition of, a related occupation order (for example, by failing to leave the dwellinghouse to which the order relates); or
+- (d) contravening a related tenancy order (for example, by failing to leave the dwellinghouse to which the order relates); or
+- (e) contravening, or failing to comply with any term and condition of, a related ancillary furniture order (for example, by preventing possession and use of all or any items to which the order relates); or
+- (f) contravening, or failing to comply with any term and condition of, a related furniture order (for example, by preventing possession and use of all or any items to which the order relates).
+
+You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order.
+
+The maximum penalty for this offence is 3 years’ imprisonment.
+
+If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
+
+###### \*Consequences of failing to comply with direction
+
+You commit an offence if, without reasonable excuse, you fail on any occasion to comply with a direction made under [section 188](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) or [198](../../../act/public/2018/46-family-violence-act-2018.md#LMS113304) of the Family Violence Act 2018—
+
+- (a) to undertake an assessment for, and attend, a programme; or
+- (b) to undertake an assessment for, or engage with, a prescribed service.
+
+The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000.
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+###### Advice
+
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
+
+Ministry of Justice website: http://www.justice.govt.nz
+
+Ministry of Justice call centre: 0800 268 787
+
+*See also* the information sheet accompanying this order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form FV 6: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS228690"></a>
+
+### FV 7 Temporary occupation order
+
+[r 305](#DLM148218)
+
+[Section 116](../../../act/public/2018/46-family-violence-act-2018.md#LMS113181), Family Violence Act 2018
+
+###### (Complete and insert the heading as set out in form FV 1)
+
+On or after making a protection order on \[*date*\], in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, on an application without notice for an occupation order, makes a temporary occupation order against the respondent.
+
+The court orders that \[*full name*\], the applicant, be entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements related to the dwellinghouse that are used, or ordinarily would be used, for the purposes of a household.
+
+\*The court directs that the applicant be entitled to occupy the dwellinghouse for the period from \[*date*\] to \[*date*\].
+
+\*The court also imposes the following terms and conditions relating to the occupation of the dwellinghouse: \[*set out any terms and conditions imposed*\].
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+Date:
+
+Signature:
+
+(Registrar)
+
+###### \*Direction that hearing be held
+
+The court directs that there be a hearing in relation to the whole of this order (*or* the following parts of this order: \[*specify parts*\]).
+
+###### \*Date of hearing
+
+I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this hearing.
+
+|  |
+| --- |
+| \*Omit if it does not apply. |
+
+Date:
+
+Signature:
+
+(Registrar)
 
 **Effect of temporary occupation order**
-
-The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
-
-- (\*(a) accompany this order.
-- (\*(b) will be served on you shortly.
-- (\*(c) may be obtained from the court that made the order (*or* from \[*specify place*\]).
 
 This order is a temporary order.
 
@@ -15942,14 +15667,13 @@ If you do nothing, the court may make a final order in your absence (*or* the pa
 \*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
 
 - (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
-- (b) on the discharge of a temporary protection order made in conjunction with this order; or
-- (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
+- (b) on the discharge of a temporary protection order made in conjunction with this order.
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-###### Variation or discharge of this order
+###### Variation or discharge of order
 
 You (or any other party) may apply to the court at any time—
 
@@ -15957,92 +15681,41 @@ You (or any other party) may apply to the court at any time—
 - (b) to vary or discharge any terms and conditions imposed by the court; or
 - (c) to discharge this order.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
-
-If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by failing to leave the dwellinghouse to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
-###### Important information for applicant
-
-**Effect of temporary occupation order**
-
-This order has been made without notice first being given to the respondent.
-
-This order is a temporary order.
-
-\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
-
-\*The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
-
-\*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
-
-You are entitled to appear or be represented at the hearing to present your case to satisfy the court that the order should be made final (*or* the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing).
-
-\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
-
-\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
-
-- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
-- (b) on the discharge of a temporary protection order made in conjunction with this order; or
-- (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Variation or discharge of this order
-
-You (or any other party) may apply to the court at any time—
-
-- (a) to extend or reduce the period for which this order is in force; or
-- (b) to vary or discharge any terms and conditions imposed by the court; or
-- (c) to discharge this order.
-
-###### Consequences of breach of this order
-
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
-
-If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 16: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Schedule 5 form DV 16: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 5 form FV 7: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512588"></a>
+<a id="LMS228691"></a>
 
-### DV 17 Occupation order
+### FV 8 Occupation order
 
 [r 305](#DLM148218)
 
-[Section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 116](../../../act/public/2018/46-family-violence-act-2018.md#LMS113181), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
-\*On application, the court makes an occupation order against \[*full name*\], the respondent.
+\*On or after making a protection order on \[*date*\], in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, on an application for an occupation order, makes an occupation order against the respondent.
 
 \*On application without notice, the court made a temporary occupation order against \[*full name*\], the respondent, on \[*date*\], which order is now final in whole (*or* in part *or* with modifications *or* without modifications).
 
-The court orders that \[*full name*\], the applicant, is entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements appurtenant to the dwellinghouse that are used, or ordinarily would be used, for the purposes of a household.
+The court orders that \[*full name*\], the applicant, is entitled, to the exclusion of the respondent, to personally occupy the dwellinghouse at \[*full address*\], together with any land, buildings, or improvements related to the dwellinghouse that are used, or ordinarily would be used, for the purposes of a household.
 
 \*The court directs that the applicant is entitled to occupy the dwellinghouse for the period from \[*date*\] to \[*date*\].
 
@@ -16050,17 +15723,19 @@ The court orders that \[*full name*\], the applicant, is entitled, to the exclus
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
 
 **Effect of occupation order**
 
 This order is a final occupation order that lasts for the period specified in the order or, if no period is specified, indefinitely.
 
-###### Variation or discharge of this order
+###### Variation or discharge of order
 
 You (or any other party) may apply to the court at any time—
 
@@ -16068,72 +15743,48 @@ You (or any other party) may apply to the court at any time—
 - (b) to vary or discharge any terms and conditions imposed by the court; or
 - (c) to discharge this order.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
-
-If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by failing to leave the dwellinghouse to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
-###### Important information for applicant
-
-**Effect of occupation order**
-
-This order is a final occupation order that lasts for the period specified in the order or, if no period is specified, indefinitely.
-
-###### Variation or discharge of this order
-
-You (or any other party) may apply to the court at any time—
-
-- (a) to extend or reduce the period for which this order is in force; or
-- (b) to vary or discharge any terms and conditions imposed by the court; or
-- (c) to discharge this order.
-
-###### Consequences of breach of this order
-
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
-
-If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 17: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 5 form FV 8: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512589"></a>
+<a id="LMS228692"></a>
 
-### DV 18 Temporary tenancy order
+### FV 9 Temporary tenancy order
 
 [r 305](#DLM148218)
 
-[Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 122](../../../act/public/2018/46-family-violence-act-2018.md#LMS113189), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
-On application without notice, the court makes a temporary tenancy order against \[*full name*\], the respondent.
+On or after making a protection order on \[*date*\], in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, on application without notice for a tenancy order, makes a temporary tenancy order against the respondent.
 
 The court orders—
 
 - (a) that the tenancy of the dwellinghouse at \[*full address*\] be vested in \[*full name*\], the applicant, on and subject to the terms and conditions of the tenancy in force on \[*date on which order is made*\]; and
 - (b) that the respondent cease to be a tenant.
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
+
+Signature:
+
+(Registrar)
 
 ###### \*Direction that hearing be held
 
@@ -16145,19 +15796,15 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this h
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
 
 **Effect of temporary tenancy order**
-
-The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
-
-- (\*(a) accompany this order.
-- (\*(b) will be served on you shortly.
-- (\*(c) may be obtained from the court that made the order (*or* \[*specify place*\]).
 
 This order is a temporary order.
 
@@ -16174,172 +15821,102 @@ If you do nothing, the court may make a final order in your absence.
 \*If this order is made while you and the applicant are living in the same dwellinghouse, this order will expire—
 
 - (a) on its discharge by the court (although the order may still become final, or be substituted by a final order, as set out above); or
-- (b) on the discharge of a temporary protection order made in conjunction with this order; or
-- (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
+- (b) on the discharge of a temporary protection order made in conjunction with this order.
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-###### Discharge of this order
-
-You (or any other party) may apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
-
-###### Consequences of breach of this order
-
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
-
-If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-###### Important information for applicant
-
-**Effect of temporary tenancy order**
-
-This order has been made without notice first being given to the respondent.
-
-This order is a temporary order.
-
-\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
-
-The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
-
-\*The court has directed that a hearing be held in relation to this order.
-
-You are entitled to appear or be represented at the hearing to present your case to satisfy the court that the order must be made final.
-
-\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
-
-\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
-
-- (a) on its discharge by the court (although the order may still become final, or be substituted by a final order, as set out above); or
-- (b) on the discharge of a temporary protection order made in conjunction with this order; or
-- (c) if no protection order has been made, and this order is not sooner discharged, 7 days after this order is made.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Discharge of this order
+###### Discharge of order
 
 You (or any other party) may apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
-
-If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by failing to leave the dwellinghouse to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
+
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 18: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Schedule 5 form DV 18: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 5 form FV 9: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512590"></a>
+<a id="LMS228693"></a>
 
-### DV 19 Tenancy order
+### FV 10 Tenancy order
 
 [r 305](#DLM148218)
 
-[Section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 122](../../../act/public/2018/46-family-violence-act-2018.md#LMS113189), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
-\*On application, the court makes a tenancy order against \[*full name*\], the respondent.
+\*On or after making a protection order on \[*date*\], in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, on an application for a tenancy order, makes a tenancy order against the respondent.
 
 \*On application without notice, the court made a temporary tenancy order against \[*full name*\], the respondent, on \[*date*\], which order is now final.
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
 The court orders—
 
 - (a) that the tenancy of the dwellinghouse at \[*full address*\] be vested in \[*full name*\], the applicant, on and subject to the terms and conditions of the tenancy in force on \[*date on which order is made*\]; and
 - (b) that the respondent cease to be a tenant.
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
 
 **Effect of tenancy order**
 
 This order is a final tenancy order that lasts indefinitely. The applicant becomes the tenant of the dwellinghouse to which this order relates, subject to the terms and conditions of the tenancy in force at the time this order is made. You cease to be a tenant.
 
-###### Discharge of this order
+###### Discharge of order
 
 You (or any other party) may apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-If you breach this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove you from the property.
-
-If you stay or go on to the property in breach of this order, you may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by failing to leave the dwellinghouse to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
-###### Important information for applicant
-
-**Effect of tenancy order**
-
-This order is a final tenancy order that lasts indefinitely. You become the tenant of the dwellinghouse to which this order relates, subject to the terms and conditions of the tenancy in force at the time this order is made. The respondent ceases to be a tenant.
-
-###### Discharge of this order
-
-You (or any other party) may apply to the court at any time to discharge this order and revest the tenancy. The court cannot vary the terms and conditions of the tenancy itself.
-
-###### Consequences of breach of this order
-
-If the respondent breaches this order by staying on the property, a warrant may be issued by a District Court authorising a bailiff or constable to remove the respondent from the property.
-
-If the respondent stays or goes on to the property in breach of this order, the respondent may also commit the offence of trespass. That offence carries a maximum penalty of 3 months' imprisonment.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 19: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 5 form FV 10: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512591"></a>
+<a id="LMS228694"></a>
 
-### DV 20 Temporary ancillary furniture order
+### FV 11 Temporary ancillary furniture order
 
 [r 305](#DLM148218)
 
-[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 128](../../../act/public/2018/46-family-violence-act-2018.md#LMS113197), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
 Having made—
 
@@ -16353,15 +15930,17 @@ The court orders that the applicant be entitled, to the exclusion of the respond
 - (\*(a) all the furniture, household appliances, and household effects in the dwellinghouse to which the occupation order (*or* tenancy order) relates, which is situated at \[*full address*\].
 - (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse to which the occupation order (*or* tenancy order) relates, which is situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
 
-\*The court directs that this order continue in force for \[*specify duration if order made for specific period*\].
-
 \*The court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
+
+Signature:
+
+(Registrar)
 
 ###### \*Direction that hearing be held
 
@@ -16373,19 +15952,15 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this h
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
 
 **Effect of temporary ancillary furniture order**
-
-The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
-
-- (\*(a) accompany this order.
-- (\*(b) will be served on you shortly.
-- (\*(c) may be obtained from the court that made the order (*or* from \[*specify place*\]).
 
 This order is a temporary order.
 
@@ -16401,14 +15976,7 @@ If you do nothing, the court may make a final order in your absence (*or* the pa
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
-
-###### Duration of order
-
-This order continues in force for—
-
-- (\*(a) 6 months from the date on which it is made.
-- (\*(b) \[*as directed by the court*\].
+| \*Omit if it does not apply. |
 
 This order expires if the occupation order (*or* tenancy order) to which this order relates expires or is discharged.
 
@@ -16419,70 +15987,9 @@ This order expires if the occupation order (*or* tenancy order) to which this or
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-###### Variation or discharge of this order
-
-You (or any other party) may apply to the court at any time—
-
-- (a) to extend or reduce any period specified by the court as the period for which this order is in force; or
-- (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the court; or
-- (d) to discharge this order.
-
-###### Consequences of breach of this order
-
-This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court may make further orders to ensure compliance with this order.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-###### Important information for applicant
-
-**Effect of temporary ancillary furniture order**
-
-This order has been made without notice first being given to the respondent.
-
-This order is a temporary order.
-
-\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
-
-The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.
-
-\*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
-
-You are entitled to appear or be represented at the hearing to present your case to satisfy the court that the order must be made final (*or* the parts of the order in relation to which the hearing is required must be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing).
-
-\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Duration of order
-
-This order continues in force for—
-
-- (\*(a) 6 months from the date on which it is made.
-- (\*(b) \[*as directed by the court*\].
-
-This order expires if the occupation order (*or* tenancy order) to which this order relates expires or is discharged.
-
-\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
-
-- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
-- (b) on the discharge of the occupation order (*or* tenancy order) to which this order relates.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Variation or discharge of this order
+###### Variation or discharge of order
 
 You (or any other party) may apply to the court at any time—
 
@@ -16491,33 +15998,35 @@ You (or any other party) may apply to the court at any time—
 - (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court may make further orders to ensure compliance with this order.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by preventing possession and use of all or any items to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
+
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 20: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
+- Schedule 5 form FV 11: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512592"></a>
+<a id="LMS228695"></a>
 
-### DV 21 Ancillary furniture order
+### FV 12 Ancillary furniture order
 
 [r 305](#DLM148218)
 
-[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 128](../../../act/public/2018/46-family-violence-act-2018.md#LMS113197), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
 \*Having made—
 
@@ -16539,11 +16048,13 @@ The court orders that the applicant be entitled, to the exclusion of the respond
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
 
 **Effect of ancillary furniture order**
 
@@ -16560,49 +16071,9 @@ This order expires if the occupation order (*or* tenancy order) to which this or
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-###### Variation or discharge of this order
-
-You (or any other party) may apply to the court at any time—
-
-- (a) to extend or reduce any period specified by the court as the period for which this order is in force; or
-- (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the court; or
-- (d) to discharge this order.
-
-###### Consequences of breach of this order
-
-This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court may make further orders to ensure compliance with this order.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-###### Important information for applicant
-
-**Effect of ancillary furniture order**
-
-This is a final order that gives you possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, the respondent is not entitled to possession of these items.
-
-###### Duration of order
-
-This order continues in force for—
-
-- (\*(a) 6 months from the date on which it is made.
-- (\*(b) \[*as directed by the court*\].
-
-This order expires if the occupation order (*or* tenancy order) to which this order relates expires or is discharged.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Variation or discharge of this order
+###### Variation or discharge of order
 
 You (or any other party) may apply to the court at any time—
 
@@ -16611,40 +16082,50 @@ You (or any other party) may apply to the court at any time—
 - (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court may make further orders to ensure compliance with this order.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by preventing possession and use of all or any items to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
-<a id="DLM2512593"></a>
+*See also* the information sheet accompanying this order.
 
-### DV 22 Temporary furniture order
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form FV 12: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS228696"></a>
+
+### FV 13 Temporary furniture order
 
 [r 305](#DLM148218)
 
-[Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 134](../../../act/public/2018/46-family-violence-act-2018.md#LMS113204), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
-Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, on application without notice, makes a temporary furniture order.
+On or after making a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, on application without notice, makes a temporary furniture order.
 
 The court orders that the applicant be entitled, to the exclusion of the respondent, to the possession of—
 
 - (\*(a) all the furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\].
 - (\*(b) the following furniture, household appliances, and household effects in the dwellinghouse situated at \[*full address*\]: \[*specify the items. It is not necessary to specify every item as long as the items to which the order relates are readily ascertainable from the terms of this order*\].
 
-\*The court directs that this order continue in force for \[*specify duration if order made for specific period*\].
-
 \*The court also imposes the following terms and conditions relating to the furniture, household appliances, and household effects to which this order relates: \[*set out any terms and conditions imposed*\].
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
+
+Signature:
+
+(Registrar)
 
 ###### \*Direction that hearing be held
 
@@ -16656,19 +16137,15 @@ I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for this h
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
 
 **Effect of temporary furniture order**
-
-The applicant has made an application to the court, and this order has been made without notice first being given to you. A copy of the application and related papers—
-
-- (\*(a) accompany this order.
-- (\*(b) will be served on you shortly.
-- (\*(c) may be obtained from the court that made the order (*or* \[*specify place*\]).
 
 This order is a temporary order.
 
@@ -16684,14 +16161,7 @@ If you do nothing, the court may make a final order in your absence (*or* the pa
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
-
-###### Duration of order
-
-This order continues in force for—
-
-- (\*(a) 6 months from the date on which it is made.
-- (\*(b) \[*as directed by the court*\].
+| \*Omit if it does not apply. |
 
 This order expires if the protection order to which this order relates expires or is discharged.
 
@@ -16702,66 +16172,9 @@ This order expires if the protection order to which this order relates expires o
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-###### Variation or discharge of this order
-
-You (or any other party) may apply to the court at any time—
-
-- (a) to extend or reduce any period specified by the court as the period for which this order is in force; or
-- (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the court; or
-- (d) to discharge this order.
-
-###### Consequences of breach of this order
-
-This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court may make further orders to ensure compliance with this order.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
-###### Important information for applicant
-
-**Effect of temporary furniture order**
-
-This order has been made without notice first being given to the respondent.
-
-This order is a temporary order.
-
-(\*If the respondent does nothing after being served, this order will (subject to notice being given to other persons with an interest in the property) automatically become a final order 3 months after the date on which it was made and will come into effect immediately. You will then be sent a copy of the final order.
-
-The respondent may, however, give notice that he or she wishes to dispute this order. In that case, a hearing will be held, and you will be notified of the hearing date.)
-
-\*The court has directed that a hearing be held in relation to the whole of this order (*or* specified parts of this order).
-
-You are entitled to appear on or be represented at the hearing to present your case to satisfy the court that the order should be made final (*or* the parts of the order in relation to which the hearing is required should be part of the final order. If the respondent does nothing, then (subject to action being taken by another person with an interest in the property) the parts of the order in relation to which a hearing is not required will become final 3 months after the date on which this order was made, and the court may confirm the other parts of the order at the hearing).
-
-\*If another person who has an interest in the property and who has been given notice wishes to be heard, a hearing will be required, even if the respondent does not wish to be heard. In that case, you will be notified of the hearing date.
-
-###### Duration of order
-
-This order continues in force for—
-
-- (\*(a) 6 months from the date on which it is made; or
-- (\*(b) \[*as directed by the court*\].
-
-This order expires if the protection order to which this order relates expires or is discharged.
-
-\*If this order is made while you and the respondent are living in the same dwellinghouse, this order will expire—
-
-- (a) on its discharge by the court (although the order may still become final, or be confirmed by the court, as set out above); or
-- (b) on the discharge of the protection order to which this order relates.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Variation or discharge of this order
+###### Variation or discharge of order
 
 You (or any other party) may apply to the court at any time—
 
@@ -16770,34 +16183,35 @@ You (or any other party) may apply to the court at any time—
 - (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court may make further orders to ensure compliance with this order.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by preventing possession and use of all or any items to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
+
+*See also* the information sheet accompanying this order.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 22: amended, on 17 November 2011, by [rule 11](../2011/349-family-courts-amendment-rules-2011.md#DLM4046816) of the Family Courts Amendment Rules 2011 (SR 2011/349).
-- Schedule 5 form DV 22: amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
+- Schedule 5 form FV 13: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
-<a id="DLM2512594"></a>
+<a id="LMS228697"></a>
 
-### DV 23 Furniture order
+### FV 14 Furniture order
 
 [r 305](#DLM148218)
 
-[Section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Section 134](../../../act/public/2018/46-family-violence-act-2018.md#LMS113204), Family Violence Act 2018
 
-###### (Heading—Form DV 2)
+###### (Complete and insert the heading as set out in form FV 1)
 
 \*Having made a protection order on \[*date*\] in favour of \[*full name*\], the applicant, against \[*full name*\], the respondent, the court, on application, makes a furniture order.
 
@@ -16814,11 +16228,13 @@ The court orders that the applicant be entitled, to the exclusion of the respond
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
+Date:
 
-###### Important information for respondent
+Signature:
+
+(Registrar)
 
 **Effect of furniture order**
 
@@ -16835,9 +16251,9 @@ This order expires if the protection order to which this order relates expires o
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-###### Variation or discharge of this order
+###### Variation or discharge of order
 
 You (or any other party) may apply to the court at any time—
 
@@ -16846,57 +16262,438 @@ You (or any other party) may apply to the court at any time—
 - (c) to vary or discharge any terms and conditions imposed by the court; or
 - (d) to discharge this order.
 
-###### Consequences of breach of this order
+###### Consequences of breach of order
 
-This order may be enforced as if it were an order of the court for delivery of chattels made in the applicant's favour. The court may make further orders to ensure compliance with this order.
+You commit an offence if you contravene or fail to comply with any term and condition of this order (for example by preventing possession and use of all or any items to which the order relates). You have a defence to proceedings for this offence if you can prove that you had a reasonable excuse for breaching the order. The maximum penalty for this offence is 3 years’ imprisonment. If a constable has good cause to suspect that you have breached this order, you may be arrested without warrant. Police bail is not available during the 24 hours immediately following an arrest. During that period, any bail application must be made to a Judge.
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
 
-###### Important information for applicant
+*See also* the information sheet accompanying this order.
 
-**Effect of furniture order**
+<details><summary>Amendment history</summary>
 
-This is a final order that gives you possession of the furniture, household appliances, and household effects to which it relates. While this order remains in force, the respondent is not entitled to possession of these items.
+- Schedule 5 form FV 14: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-###### Duration of order
+</details>
 
-This order continues in force for—
+<a id="LMS228698"></a>
 
-- (\*(a) 6 months from the date on which it is made.
-- (\*(b) \[*as directed by the court*\].
+### FV 15 Notice of result of objection to direction for assessment, non-violence programme, or prescribed standard services
 
-This order expires if the protection order to which this order relates expires or is discharged.
+[r 321(a)](#DLM148234)
+
+[Section 190(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113296), Family Violence Act 2018
+
+###### (Complete and insert the heading as set out in form FV 1)
+
+The objector \[*full name*\] is the respondent (*or* the associated respondent) under a temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant.
+
+The objector has made an objection under [section 189](../../../act/public/2018/46-family-violence-act-2018.md#LMS113295) of the Family Violence Act 2018 to—
+
+- (a) a direction made under [section 188(1)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) of the Act that the objector undertake an assessment for a non-violence programme, and attend a non-violence programme, provided by a service provider, that an assessor determines is an appropriate non-violence programme for the objector to attend:
+- (\*(b) a direction made under [section 188(3)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) of the Act that the objector undertake an assessment for prescribed services, and engage with any prescribed standard service, provided by a service provider, that an assessor determines may be appropriate for and may benefit the objector.
+
+After considering the objection, the court—
+
+- (\*(a) confirms the direction(s). The terms of the direction(s) are as follows: \[*set out terms of the direction(s) confirmed*\].
+- (\*(b) confirms the direction(s) but varies the terms of the direction(s) as follows: \[*set out terms of the variation*\]. The terms of the direction(s), as varied, are as follows: \[*set out terms of the direction(s), as varied*\].
+- (\*(c) discharges the direction(s).
 
 |  |
 | --- |
-| \*Delete if inapplicable. |
+| \*Omit if it does not apply. |
 
-###### Variation or discharge of this order
+Date:
 
-You (or any other party) may apply to the court at any time—
+Signature:
 
-- (a) to extend or reduce any period specified by the court as the period for which this order is in force; or
-- (b) to vary the furniture, household appliances, and household effects to which this order relates; or
-- (c) to vary or discharge any terms and conditions imposed by the court; or
-- (d) to discharge this order.
+(Registrar)
 
-###### Consequences of breach of this order
+###### Important information for respondent (*or* associated respondent) if direction confirmed or varied
 
-This order may be enforced as if it were an order of the court for delivery of chattels made in your favour. The court may make further orders to ensure compliance with this order.
+**Consequences of failure to comply with direction**
+
+If, without reasonable excuse, you fail to comply with a direction made under [section 188](../../../act/public/2018/46-family-violence-act-2018.md#LMS113294) of the Family Violence Act 2018, you commit an offence. The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000, or both (*see* [section 211](../../../act/public/2018/46-family-violence-act-2018.md#LMS113319) of the Act).
 
 ###### Advice
 
-If you need help, consult a lawyer or contact a Family Court office immediately.
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
 
-###### Office hours
+Ministry of Justice website: http://www.justice.govt.nz
 
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+Ministry of Justice call centre: 0800 268 787
+
+*See also* the information sheet accompanying this order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form FV 15: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="LMS228699"></a>
+
+### FV 16 Notice of registration of foreign protection order
+
+[r 328(1)](#DLM148241)
+
+[Section 219](../../../act/public/2018/46-family-violence-act-2018.md#LMS113332), Family Violence Act 2018
+
+###### (Complete and insert the heading as set out in form FV 1)
+
+###### To \[*name of respondent*\]
+
+\[*address*\]
+
+An order was made for \[*full name of applicant*\] at \[*place where foreign order made*\] on \[*date*\].
+
+I have registered the order today, in this court.
+
+The order protects the following people: \[*full names of protected persons*\].
+
+Now that this order has been registered in New Zealand, it will be treated like a protection order made by a court here. A copy of a New Zealand protection order is attached to this notice. While you are in New Zealand, you must comply with the conditions set out in that order.
+
+Date:
+
+Signature:
+
+(Registrar)
+
+\[*Attach copy of New Zealand protection order, and relevant information sheet*.\]
+
+###### Notes
+
+*Advice*
+
+If you need help, consult a lawyer, check the Ministry of Justice website, call the Ministry of Justice call centre, or contact an office of the Family Court immediately.
+
+Ministry of Justice website: http://www.justice.govt.nz
+
+Ministry of Justice call centre: 0800 268 787
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form FV 16: inserted, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM151500"></a>
+
+## Schedule 5 Forms for proceedings under Domestic Violence Act 1995
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512570"></a>
+
+### DV 1 Front page for documents filed in court under Domestic Violence Act 1995
+
+[rr 72(1)(a)](#DLM144760), [305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 1: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512571"></a>
+
+### DV 2 Heading of documents issued by court or Registrar under Domestic Violence Act 1995
+
+[rr 73(1)(a)](#DLM144762), [305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 2: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512572"></a>
+
+### DV 3 Application for protection order/property orders
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 3: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512573"></a>
+
+### DV 4 Affidavit in support of application for protection order/property orders
+
+[r 309(1)(a)](#DLM148222)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 4: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM6278366"></a>
+
+### DV 4A Information sheet to accompany applications under the Domestic Violence Act 1995 (including application made without notice)
+
+[rr 20(1)(b)](#DLM144174), [305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 4A: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512574"></a>
+
+### DV 5 Notice of residential address and request for confidentiality
+
+[r 311](#DLM148224)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 5: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512575"></a>
+
+### DV 6 Information for Police if application made for protection order
+
+[r 309(1)(b)](#DLM148222)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 6: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512576"></a>
+
+### DV 7 Application for appointment as representative
+
+[r 90D](#DLM5972533)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 7: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512577"></a>
+
+### DV 8 Application for modification, discharge, or imposition of standard condition relating to weapons
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 8: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512578"></a>
+
+### DV 9 Notice to respondent or associated respondent
+
+[r 32(2)(b)](#DLM144194)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 9: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512579"></a>
+
+### DV 10 Notice of defence
+
+[r 314(1)(a)](#DLM148227)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 10: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512580"></a>
+
+### DV 11 Notice of intention to appear
+
+[r 315(2)](#DLM148228)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 11: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512581"></a>
+
+### DV 12 Affidavit of service
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 12: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512582"></a>
+
+### DV 13 Summons to appear as witness (*or* appear before court)
+
+[rr 305](#DLM148218), [323(1)](#DLM148236)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 13: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512583"></a>
+
+### DV 14 Temporary protection order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 14: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM6197443"></a>
+
+### DV 14A Interim parenting order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 14A: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512585"></a>
+
+### DV 15 Protection order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 15: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512587"></a>
+
+### DV 16 Temporary occupation order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 16: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512588"></a>
+
+### DV 17 Occupation order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 17: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512589"></a>
+
+### DV 18 Temporary tenancy order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 18: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512590"></a>
+
+### DV 19 Tenancy order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 19: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512591"></a>
+
+### DV 20 Temporary ancillary furniture order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 20: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512592"></a>
+
+### DV 21 Ancillary furniture order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 21: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512593"></a>
+
+### DV 22 Temporary furniture order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 22: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
+<a id="DLM2512594"></a>
+
+### DV 23 Furniture order
+
+[r 305](#DLM148218)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 23: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM2512595"></a>
 
@@ -16904,70 +16701,9 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 319(1)](#DLM148232)
 
-[Section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
-
-###### (Front page—Form DV 1)
-
-I, \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against me (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), object to the direction that I undertake an assessment and attend a non-violence programme.
-
-I request—
-
-- (\*(a) that the direction be discharged.
-- (\*(b) that the terms of the direction be varied as follows: \[*give details of variation sought*\].
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-###### Statement in support
-
-I say: \[*set out sufficient information to inform the court of the reasons for seeking the discharge or variation*\].
-
-I wish to be heard at a hearing.
-
-**or**
-
-I do not wish to be heard at a hearing.
-
-\[*Include any other relevant information that may assist the court.*\]
-
-\_\_\_\_ <br>Signature of objector<br> \_\_\_\_ <br>Date
-
-###### To the Registrar
-
-Family Court at \[*place*\]
-
-**and**
-
-**To** the applicant
-
-This objection is filed by \[*full name*\], whose address for service is \[*address*\].
-
-###### \*Date of hearing
-
-I appoint \[*date*\] at \[*time*\] at the Family Court at \[*place*\] for the hearing of this objection.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Notes
-
-*Advice*
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 24 heading: replaced, on 1 October 2014, by [rule 26(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160166) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 24: amended, on 1 October 2014, by [rule 26(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160166) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 24: amended, on 1 October 2014, by [rule 26(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160166) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 24: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -16977,42 +16713,9 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 321(1)](#DLM148234)
 
-[Section 51F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
-
-###### (Heading—Form DV 2)
-
-After considering the objection of \[*full name*\], the respondent (*or* the associated respondent) under the temporary protection order made on \[*date*\] in favour of \[*full name*\], the applicant, against the objector (*or* \[*full name of respondent if objection made by associated respondent*\], the respondent), to the direction that the objector undertake an assessment and attend a non-violence programme, the court—
-
-- (\*(a) confirms the direction. The terms of the direction are as follows: \[*set out terms of the direction confirmed*\].
-- (\*(b) confirms the direction but varies the terms of the direction as follows: \[*set out terms of the variation*\]. The terms of the direction, as varied, are as follows: \[*set out terms of the direction, as varied*\].
-- (\*(c) discharges the direction.
-
-|  |
-| --- |
-| \*Delete if inapplicable. |
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-###### Important information for respondent (*or* associated respondent) if direction confirmed or varied
-
-**Consequences of failure to comply with direction**
-
-If, without reasonable excuse, you fail to comply with a direction to undertake an assessment and attend a non-violence programme, you commit an offence. The maximum penalty for this offence is 6 months' imprisonment or a fine not exceeding $5,000, or both.
-
-###### Advice
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-**Office hours**
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 form DV 25 heading: replaced, on 1 October 2014, by [rule 27(2)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 25: amended, on 1 October 2014, by [rule 27(3)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 25: amended, on 1 October 2014, by [rule 27(4)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
-- Schedule 5 form DV 25: amended, on 1 October 2014, by [rule 27(5)](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160168) of the Family Courts Amendment Rules (No 5) 2014 (LI 2014/214).
+- Schedule 5 form DV 25: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -17034,33 +16737,11 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 331(1)](#DLM148245)
 
-[Section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+<details><summary>Amendment history</summary>
 
-###### (Heading—Form DV 2)
+- Schedule 5 form DV 27: revoked, on 1 July 2019, by [rule 46](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194090) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
-###### To \[*name of respondent*\]
-
-\[*address*\]
-
-I have today registered in this court an order made on the application of \[*full name of applicant*\] at \[*place where foreign order made*\] on \[*date*\].
-
-The order protects the following people: \[*full names of protected persons*\].
-
-Now that this order has been registered in New Zealand, it will be treated like a protection order made by a court here. A copy of a New Zealand protection order is attached to this notice. While you are in New Zealand, you must comply with the conditions set out in that order.
-
-\_\_\_\_ <br>Registrar<br> \_\_\_\_ <br>Date
-
-\[*Attach copy of New Zealand protection order, including important information for respondent*.\]
-
-###### Notes
-
-*Advice*
-
-If you need help, consult a lawyer or contact a Family Court office immediately.
-
-###### Office hours
-
-The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+</details>
 
 <a id="DLM151819"></a>
 
@@ -18107,12 +17788,13 @@ Family Court at \[*place*\]
 
 I, \[*full name*\], am the respondent to the application for an order dissolving a marriage or civil union made by \[*name of applicant*\] on \[*date*\].
 
-I request an appearance when the application is heard by a Family Court.
+I request an appearance when the application is heard by the Family Court.
 
 \_\_\_\_ <br>Signature of respondent<br> \_\_\_\_ <br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 19: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 6 form FP 19: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -18327,9 +18009,15 @@ A certified copy of that order, together with the other necessary documents, has
 
 I am satisfied that the address of the respondent is unknown (*or* a summons has been issued for the attendance of the respondent at this court, but has not been served because the respondent cannot be found).
 
-I direct you to arrest the respondent and bring the respondent before a court as soon as possible.
+I direct you to arrest the respondent and bring the respondent before the court as soon as possible.
 
 \_\_\_\_ <br>Judge<br>(*or* Registrar)<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 24: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM2512624"></a>
 
@@ -18411,9 +18099,15 @@ The application, together with the other necessary documents, has now been sent 
 
 I am satisfied that the address of the respondent is unknown (*or* a summons has been issued for the attendance of the respondent at this court, but has not been served because the respondent cannot be found).
 
-I direct you to arrest the respondent and bring the respondent before a court as soon as possible.
+I direct you to arrest the respondent and bring the respondent before the court as soon as possible.
 
 \_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 26: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM2512626"></a>
 
@@ -18942,7 +18636,7 @@ I direct you to immediately levy or cause to be levied the sum of $\[*specify*\]
 
 Under that direction, you are also authorised to seize and take away, and deliver to the Registrar of this court, any money, bank notes, bills of exchange, promissory notes, bonds, specialities, or other securities for money belonging to the respondent.
 
-You are directed to pay what you levy to the Registrar of this court  and to make return of what you do by virtue of this warrant immediately on its execution.
+You are directed to pay what you levy to the Registrar of this court and to make return of what you do by virtue of this warrant immediately on its execution.
 
 If insufficient goods or money can be found or if the respondent cannot be found, you are required to report back to this court and to state what your inquiries have shown.
 
@@ -18952,7 +18646,7 @@ If insufficient goods or money can be found or if the respondent cannot be found
 
 ###### Sale by auction
 
-Goods seized in execution under this warrant may be sold by public auction unless a court otherwise orders.
+Goods seized in execution under this warrant may be sold by public auction unless the court otherwise orders.
 
 ###### Restriction on sale
 
@@ -18975,11 +18669,12 @@ This warrant was received by me on \[*date*\] at \[*time*\].
 
 \_\_\_\_ <br>Bailiff (*or* Constable)
 
-\[*[Form 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) in the District Courts Rules 1992 must be endorsed on this form if necessary*.\]
+\[*[Form 74](../2014/179-district-courts-rules-2014.md#DLM6124332) in the District Court Rules 2014 must be endorsed on this form if necessary*.\]
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 43 heading: replaced, on 14 April 2014, by [rule 11(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Schedule 6 form FP 43: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 6 form FP 43: amended, on 14 April 2014, by [rule 11(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Schedule 6 form FP 43: amended, on 14 April 2014, by [rule 11(3)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646217) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 
@@ -19194,13 +18889,19 @@ If you believe that the respondent cannot be brought before the court within 72 
 
 I am satisfied that there is reasonable cause to believe the respondent is about to leave New Zealand with intent to avoid payment of maintenance.
 
-(\*There being no District Court Judge available and the case appearing to be one of urgency,) I direct you to arrest the respondent and bring the respondent before a District Court as soon as possible.
+(\*There being no District Court Judge available and the case appearing to be one of urgency,) I direct you to arrest the respondent and bring the respondent before the District Court as soon as possible.
 
 |  |
 | --- |
 | \*Delete if inapplicable. |
 
 \_\_\_\_ <br>Judge<br>(*or* Registrar (not being a constable))<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 form FP 49: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM2512652"></a>
 
@@ -19235,7 +18936,7 @@ When you have executed this warrant in accordance with the direction, you must a
 | --- |
 | \*Delete if inapplicable. |
 
-\_\_\_\_ <br>Judge<br>(*or* Registrar of a District Court<br>(not being a constable))<br> \_\_\_\_ <br>Date
+\_\_\_\_ <br>Judge<br>(*or* Registrar of the District Court<br>(not being a constable))<br> \_\_\_\_ <br>Date
 
 ###### Notes
 
@@ -19253,6 +18954,7 @@ If use of a faxed copy of this warrant is authorised by an authority to prevent 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 form FP 49A: inserted, on 1 July 2005, by [rule 36](../2005/101-family-courts-amendment-rules-2005.md#DLM326654) of the Family Courts Amendment Rules 2005 (SR 2005/101).
+- Schedule 6 form FP 49A: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
 
@@ -20135,7 +19837,7 @@ If you wish to defend the application, you must, within **21 days** after the da
 
 A copy of an affidavit filed by the applicant in support of his (*or* her) application is also attached.
 
-You must, within **20 working days** of the date on which you receive the attached application, file an affidavit in support of the facts you rely on. *See* [rule 392(3)](#DLM149192) of the Family Courts Rules 2002.
+You must, within **20 working days** of the date on which you receive the attached application, file an affidavit in support of the facts you rely on. *See* [rule 392(3)](#DLM149192) of the Family Court Rules 2002.
 
 Your affidavit in support must have a front page (in [form G 1](#DLM2512079)) and include information about any of the following matters that are relevant to your case—
 
@@ -20166,7 +19868,7 @@ You must, within **20 working days** of receiving the applicant's affidavit of a
 
 ###### How case will proceed
 
-The date set out on the foot of the application is the date when a Registrar will monitor compliance with the Family Courts Rules 2002 and make directions about how the case will proceed. It is not necessary for you or your lawyer to attend on that date, but if you oppose the application and have filed a notice of defence, you may advise the court of any directions that you seek on that date.
+The date set out on the foot of the application is the date when a Registrar will monitor compliance with the Family Court Rules 2002 and make directions about how the case will proceed. It is not necessary for you or your lawyer to attend on that date, but if you oppose the application and have filed a notice of defence, you may advise the court of any directions that you seek on that date.
 
 ###### Address for service
 
@@ -20190,6 +19892,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form P(R) 2: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 8 form P(R) 2: amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 8 form P(R) 2: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -20207,11 +19910,11 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 **To** the respondent
 
-\*You have failed to file an affidavit of assets and liabilities as required by [rule 398](#DLM150101)of the Family Courts Rules 2002.
+\*You have failed to file an affidavit of assets and liabilities as required by [rule 398](#DLM150101)of the Family Court Rules 2002.
 
-\*You have failed to file a sufficient affidavit of assets and liabilities as required by [rule 398](#DLM150101) of the Family Courts Rules 2002.
+\*You have failed to file a sufficient affidavit of assets and liabilities as required by [rule 398](#DLM150101) of the Family Court Rules 2002.
 
-You are ordered to attend for examination by the Family Court as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+You are ordered to attend for examination by the Family Court as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Court Rules 2002.
 
 You are ordered to appear at \[*time*\] on \[*date*\] at the Family Court at \[*place*\].
 
@@ -20243,6 +19946,12 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form P(R) 3: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
+
 <a id="DLM2512662"></a>
 
 ### P(R) 4 Warrant to arrest respondent for examination
@@ -20255,7 +19964,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 **To** every constable
 
-An order was made on \[*date*\] requiring the respondent, \[*full name*\], to appear on \[*date*\] at the Family Court at \[*place*\] to be examined as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+An order was made on \[*date*\] requiring the respondent, \[*full name*\], to appear on \[*date*\] at the Family Court at \[*place*\] to be examined as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Court Rules 2002.
 
 \*The examination was adjourned to \[*date*\].
 
@@ -20265,13 +19974,19 @@ An order was made on \[*date*\] requiring the respondent, \[*full name*\], to ap
 
 The order could not be served (*or* The respondent did not appear).
 
-I direct you to arrest the respondent and bring the respondent before a Family Court as soon as possible.
+I direct you to arrest the respondent and bring the respondent before the Family Court as soon as possible.
 
-If you believe the respondent cannot be brought before a Family Court within 72 hours after the arrest of the respondent, you need not execute the warrant immediately.
+If you believe the respondent cannot be brought before the Family Court within 72 hours after the arrest of the respondent, you need not execute the warrant immediately.
 
 This warrant ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
 
 \_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form P(R) 4: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM2512663"></a>
 
@@ -20291,7 +20006,7 @@ This warrant ceases to have effect if a sufficient affidavit of assets and liabi
 
 \_\_\_\_
 
-\[*Full name*\] has been ordered to attend for examination as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+\[*Full name*\] has been ordered to attend for examination as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Court Rules 2002.
 
 I believe—
 
@@ -20325,6 +20040,7 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 form P(R) 5: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 8 form P(R) 5: amended, on 3 August 2009, by [rule 16](../2009/185-family-courts-amendment-rules-2009.md#DLM2167033) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
@@ -20341,7 +20057,7 @@ If you need help, consult a lawyer or contact a Family Court office immediately.
 
 **To** every constable
 
-\[*Full name*\], of \[*address*\], \[*occupation*\], was summoned to appear on \[*date*\] at \[*place*\] as a witness at an examination of the respondent as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+\[*Full name*\], of \[*address*\], \[*occupation*\], was summoned to appear on \[*date*\] at \[*place*\] as a witness at an examination of the respondent as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Court Rules 2002.
 
 The witness failed to appear.
 
@@ -20350,13 +20066,19 @@ I am satisfied—
 - (a) that the summons was duly served on the witness; and
 - (b) that the witness was not required to travel more than 20 kilometres to attend the examination (*or* that expenses in accordance with the prescribed scale were tendered to the witness).
 
-I direct you to arrest the witness, \[*full name*\], and bring him (*or* her) before a Family Court as soon as possible.
+I direct you to arrest the witness, \[*full name*\], and bring him (*or* her) before the Family Court as soon as possible.
 
 If you believe that the witness cannot be brought before the Family Court within 72 hours after the arrest of the witness, you need not execute the warrant immediately.
 
 This warrant ceases to have effect if a sufficient affidavit of assets and liabilities is filed by the respondent.
 
 \_\_\_\_ <br>Judge<br> \_\_\_\_ <br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form P(R) 6: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+
+</details>
 
 <a id="DLM152589"></a>
 
@@ -20791,7 +20513,7 @@ The court must not appoint more than 1 welfare guardian for any person unless, i
 
 ###### Wishes of the person in respect of whom the application is made
 
-So far as is practicable in the circumstances, a court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
+So far as is practicable in the circumstances, the court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
 
 ###### Periodic reviews of order
 
@@ -20799,6 +20521,7 @@ If the court makes an order, it will be required to specify in it a date by whic
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 7: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 9 form PPPR 7: amended, on 7 August 2008, by [rule 27](../2008/207-family-courts-amendment-rules-2008.md#DLM1425838) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 7: amended, on 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
 - Schedule 9 form PPPR 7: amended, on 26 April 2005, by [section 8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -20889,7 +20612,7 @@ The court must not appoint more than 1 welfare guardian for any person unless, i
 
 ###### Wishes of the person in respect of whom the application is made
 
-So far as is practicable in the circumstances, a court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
+So far as is practicable in the circumstances, the court must ascertain the wishes of the person in respect of whom the application is made when determining whom to appoint as welfare guardian.
 
 ###### Periodic reviews of order
 
@@ -20897,6 +20620,7 @@ If the court makes an order, it will be required to specify in it a date by whic
 
 <details><summary>Amendment history</summary>
 
+- Schedule 9 form PPPR 8: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Schedule 9 form PPPR 8: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 9 form PPPR 8: amended, on 7 August 2008, by [rule 28](../2008/207-family-courts-amendment-rules-2008.md#DLM1425839) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Schedule 9 form PPPR 8: amended, on 1 August 2007, by [rule 4(1)](../2007/197-family-courts-amendment-rules-2007.md#DLM442859) of the Family Courts Amendment Rules 2007 (SR 2007/197).
@@ -22903,6 +22627,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Family Court (Family Violence and Other Matters) Amendment Rules 2019](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193956) (LI 2019/94)
+
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402)
 
 [Family Court Amendment Rules 2017](../2017/189-family-court-amendment-rules-2017.md#DLM7377200) (LI 2017/189)
@@ -22940,8 +22666,6 @@ Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/4
 [Family Courts Amendment Rules (No 2) 2010](../2010/122-family-courts-amendment-rules-no-2-2010.md#DLM2976763) (SR 2010/122)
 
 [Family Courts Amendment Rules 2010](../2010/97-family-courts-amendment-rules-2010.md#DLM2912038) (SR 2010/97)
-
-Domestic Violence Amendment Act 2009 (2009 No 43): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md)
 
 [Family Courts Amendment Rules (No 2) 2009](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374300) (SR 2009/292)
 
