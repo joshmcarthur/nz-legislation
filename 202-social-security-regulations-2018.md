@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 June 2019
+**Version as at:** 1 July 2019
 
 Patsy Reddy, Governor-General
 
@@ -68,7 +68,7 @@ These regulations are the Social Security Regulations 2018.
 
 **dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
 
-**family violence** includes, but is not limited to, domestic violence as that term is defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+**family violence** includes, but is not limited to, family violence as that term is defined in [section 9](../../../act/public/2018/46-family-violence-act-2018.md#LMS112966) of the Family Violence Act 2018
 
 **foster child** means a child (except a dependent child) placed in a person’s charge under [section 362](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of the Oranga Tamariki Act 1989
 
@@ -81,6 +81,12 @@ These regulations are the Social Security Regulations 2018.
 **reciprocity agreement** means an agreement (for example, one entitled a Convention), or an alteration to an agreement, with the Government of another country providing for reciprocity in respect of matters relating to social security monetary benefits.
 
 (2) In these regulations, unless the context otherwise requires, terms used and not defined, but listed in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act, have the meanings given to them (for the relevant provisions or purposes of the Act) by the definitions set out, or referred to, in Schedule 2 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **family violence**: amended, on 1 July 2019, by [regulation 4](../2019/99-social-security-family-violence-amendment-regulations-2019.md#LMS193938) of the Social Security (Family Violence) Amendment Regulations 2019 (LI 2019/99).
+
+</details>
 
 <a id="LMS96238"></a>
 
@@ -7207,6 +7213,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209282) (LI 2019/128)
 
 [Social Security (Residential Requirement—Christchurch Response Visa) Amendment Regulations 2019](../2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md#LMS204474) (LI 2019/115)
+
+[Social Security (Family Violence) Amendment Regulations 2019](../2019/99-social-security-family-violence-amendment-regulations-2019.md#LMS193930) (LI 2019/99)
 
 [Social Security (Cash Assets and Income Exemptions—Refunds of Specified Debt Repayments) Amendment Regulations 2019](../2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md#LMS185140) (LI 2019/76)
 
