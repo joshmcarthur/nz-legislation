@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 16 November 2009
 
@@ -81,11 +81,13 @@ This Act is the Immigration Act 2009.
   - (i) enable immigration officers to gather information in relation to visa holders, employers, and education providers to determine compliance with obligations in respect of the system; and
   - (ii) prescribe the system for the deportation of people who are not New Zealand citizens and who fail to comply with immigration requirements, commit criminal offences, or are considered to pose a threat or risk to security; and
 - (f) establishes a specialist tribunal to consider appeals against decisions made under this Act and to consider humanitarian appeals; and
-- (g) supports the settlement of migrants, refugees, and protected persons.
+- (g) supports the settlement of migrants, refugees, and protected persons; and
+- (h) enables a levy to be charged to fund, or contribute to the funding of, costs associated with conservation or tourism.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(2)(c): replaced, on 28 September 2017, by [section 266](../2017/10-intelligence-and-security-act-2017.md#DLM6921342) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(2)(h): inserted, on 1 July 2019, by [section 4](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206959) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 
 </details>
 
@@ -175,6 +177,8 @@ In this Act, unless the context otherwise requires,—
 - (b) provided to a person at any time during the period beginning on the person’s fifth birthday and ending on 1 January following the person’s 19th birthday
 
 **conditions** include conditions precedent as well as conditions subsequent (whether imposed by an immigration officer, the Minister, or the Tribunal)
+
+**conservation** has the meaning given to it in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
 **contact address** has the meaning given to it by [section 387A](#DLM6471321)
 
@@ -281,13 +285,15 @@ In this Act, unless the context otherwise requires,—
 
 **infringement offence** has the meaning given to it by [section 359](#DLM1441169)
 
+**international visitor conservation and tourism levy** means a levy imposed by regulations under [section 400](#DLM1441233) for the purposes of [section 399A](#LMS226608)
+
 **invitation to apply** means an invitation to apply for a visa, as described in [section 94](#DLM1440722)
 
 **leave New Zealand** means, except in the circumstances specified in [section 121](#DLM1440770), leave New Zealand for a destination in another country
 
 **mass arrival group** has the meaning given to it by [section 9A](#DLM5296608)
 
-**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+**Minister**, in relation to a provision of, or made under, this Act (or to such a provision for particular purposes), means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the provision (or for its administration for those purposes)
 
 **New Zealand** means any land territory within the territorial limits of New Zealand; and includes—
 
@@ -465,6 +471,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **chief executive** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **compulsory education** paragraph (a): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 4 **compulsory education** paragraph (a): amended, on 13 June 2013, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 **conservation**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **contact address**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **course of study** paragraph (a)(i): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 4 **course of study** paragraph (a)(i): amended, on 13 June 2013, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
@@ -473,7 +480,10 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **deportation liability notice**: amended, on 7 May 2015, by [section 4(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **deportation order** paragraph (ab): inserted, on 7 May 2015, by [section 4(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **government agency** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 **international visitor conservation and tourism levy**: inserted, on 1 July 2019, by [section 5(1)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(a)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+- Section 4 **Minister**: amended, on 1 July 2019, by [section 5(2)(b)](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206964) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
 - Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **review proceedings** paragraph (a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
@@ -1116,6 +1126,17 @@ A person who is unlawfully in New Zealand may not—
 (4) However, nothing in this section prevents an immigration officer or the Minister from imposing further conditions, or varying or cancelling conditions under any of [sections 50 to 55](#DLM1440653), on or in relation to a visa granted by way of an automated electronic system.
 
 (5) Where a decision to grant or refuse to grant a visa or entry permission, or to issue or refuse to issue an invitation to apply for a visa, is made by way of an automated electronic system, that decision must for all purposes be treated as a decision of an immigration officer who is authorised to make the decision under this Act.
+
+(6) An automated electronic system may be used by the Department to process, accept, or refuse a request by a person seeking to rely on a visa waiver.
+
+(7) Where a decision to accept or refuse a request is made under subsection (6) by way of an automated electronic system, that decision must for all purposes be treated as a decision of an immigration officer who is authorised to make the decision under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(6): inserted, on 1 July 2019, by [section 6](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206965) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+- Section 28(7): inserted, on 1 July 2019, by [section 6](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206965) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+
+</details>
 
 <a id="DLM1440627"></a>
 
@@ -10466,6 +10487,58 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 
 </details>
 
+<a id="LMS226608"></a>
+
+#### 399A International visitor conservation and tourism levy
+
+(1) Regulations made under [section 400](#DLM1441233) may provide for the imposition and collection of an international visitor conservation and tourism levy on—
+
+- (a) applicants for a temporary entry class visa:
+- (b) persons seeking to rely on a waiver under [section 69](#DLM1440682) of the requirement to hold a temporary entry class visa permitting travel to New Zealand.
+
+(2) The purpose of the levy is to fund, or contribute to the funding of,—
+
+- (a) conservation:
+- (b) infrastructure used for tourism (including the cost of operating the infrastructure):
+- (c) other initiatives related to tourism.
+
+(3) Regulations made for the purposes of this section may—
+
+- (a) specify the categories or classes of person who are liable to pay the levy:
+- (b) prescribe the amount or method of calculation of the levy:
+- (c) prescribe different amounts or methods of calculation of the levy in respect of different categories or classes of person:
+- (d) provide for exemptions from, or refunds of, all or part of the levy in any class of case:
+- (e) provide for the manner of collection of the levy, including provision for the relevant amount of levy to be deposited with the chief executive.
+
+(4) The Minister may, by special direction,—
+
+- (a) exempt any person or persons from the obligation to pay all or part of the levy; or
+- (b) refund all or part of a levy paid.
+
+(5) All levy money collected under this section must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 399A: inserted, on 1 July 2019, by [section 7](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206968) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+
+</details>
+
+<a id="LMS226609"></a>
+
+#### 399B International visitor conservation and tourism levy: consultation and review
+
+(1) Before recommending the making of regulations for the purposes of [section 399A](#LMS226608), the Minister must consult any persons and organisations that the Minister considers appropriate.
+
+(2) However, the requirement to consult persons and organisations does not apply to the first regulations made for those purposes.
+
+(3) At intervals of no more than 5 years following the commencement of [section 399A](#LMS226608), the Department must review the amount or method of calculation of any international visitor conservation and tourism levy.
+
+<details><summary>Amendment history</summary>
+
+- Section 399B: inserted, on 1 July 2019, by [section 7](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206968) of the Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019 (2019 No 24).
+
+</details>
+
 ### Regulations
 
 <a id="DLM1441233"></a>
@@ -13717,7 +13790,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 8](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374307) (except section 106(2) and (6))
+[Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019](../2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md#LMS206945) (2019 No 24)
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 8](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374307)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
