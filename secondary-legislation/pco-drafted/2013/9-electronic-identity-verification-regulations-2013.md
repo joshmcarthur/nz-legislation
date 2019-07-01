@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 October 2018
+**Version as at:** 1 July 2019
 
 Jerry Mateparae, Governor-General
 
@@ -216,8 +216,6 @@ Nest Kids and Co Limited
 
 New Zealand Law Society, within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
-New Zealand Racing Board
-
 Ngāti Whātua Ōrākei Whai Maia Limited
 
 NZ Tax Refunds Limited
@@ -241,6 +239,8 @@ Progressive Enterprises Limited
 Prometheus Finance Limited
 
 PropertyNZ Limited
+
+Racing Industry Transition Agency
 
 Real Estate Institute of New Zealand Incorporated
 
@@ -270,6 +270,7 @@ Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
 - Schedule 1: amended, on 26 October 2018, by [regulation 5](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104946) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Schedule 1: amended, on 17 March 2017, by [regulation 4](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128808) of the Electronic Identity Verification Amendment Regulations 2017 (LI 2017/45).
 - Schedule 1: amended, on 30 September 2016, by [regulation 6](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962805) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
@@ -320,6 +321,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
 
 [Electronic Identity Verification Amendment Regulations 2018](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104930) (LI 2018/207)
 
