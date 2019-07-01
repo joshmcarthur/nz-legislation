@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/95/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 July 2019
 
 Jerry Mateparae, Governor-General
 
@@ -74,11 +74,9 @@ In these regulations, unless the context otherwise requires,—
 
 **financial year** means the period 1 July to 30 June
 
-**large exporter** means a registered exporter or other person who exported more than 636 000 kg of dairy products (as based on Customs tariff codes for dairy products) in the previous financial year
+**large exporter** means a registered exporter or other person who exported more than 466,000 kg of dairy products (as based on Customs tariff codes for dairy products) in the previous financial year
 
-**large processor** means a person with a farm dairy risk management programme who is a collection agent and who collected more than 491 000 kg of milksolids from dairy farmers directly (that is, not through another collection agent) in the previous financial year
-
-**medium processor** means a person with a farm dairy risk management programme who is a collection agent and who collected more than 16 500 kg and less than or equal to 491 000 kg of raw milksolids from dairy farmers directly (that is, not through another collection agent) in the previous financial year
+**large processor** means a person with a farm dairy risk management programme who is a collection agent and who collected more than 151,000 kg of milksolids from dairy farmers directly (that is, not through another collection agent) in the previous financial year
 
 **milksolids** means milk-fat and protein components of raw animal milk
 
@@ -88,20 +86,25 @@ In these regulations, unless the context otherwise requires,—
 
 **registered farm dairy operator** has the meaning given in [regulation 4(1)](309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671308) of the Raw Milk for Sale to Consumers Regulations 2015
 
-**small exporter** means a registered exporter who exported less than or equal to 636 000 kg of dairy products (as based on the Customs tariff codes for dairy products) in the previous financial year
+**small exporter** means a registered exporter who exported less than or equal to 466,000 kg of dairy products (as based on the Customs tariff codes for dairy products) in the previous financial year
 
 **small processor** means a person with a farm dairy risk management programme who—
 
 - (a) is not a collection agent; or
-- (b) is a collection agent who collected less than, or equal to, 16 500 kg of milksolids directly (that is, not through another collection agent) in the previous financial year
+- (b) is a collection agent who collected less than, or equal to, 151,000 kg of milksolids directly (that is, not through another collection agent) in the previous financial year
 
 **total number of export declarations** means total number of export declarations raised in E-cert by all infant formula exporters in a given year, as fixed by the Director-General by notice under [section 167(1)(ma)](../../../act/public/1999/93-animal-products-act-1999.md#DLM36133) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **large exporter**: amended, on 1 July 2019, by [regulation 4(1)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 3 **large processor**: amended, on 1 July 2019, by [regulation 4(2)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 3 **medium processor**: revoked, on 1 July 2019, by [regulation 4(3)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 - Regulation 3 **RCS raw milk**: inserted, on 1 July 2016, by [regulation 4](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836733) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
 - Regulation 3 **registered depot operator**: inserted, on 1 July 2016, by [regulation 4](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836733) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
 - Regulation 3 **registered farm dairy operator**: inserted, on 1 July 2016, by [regulation 4](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836733) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
+- Regulation 3 **small exporter**: amended, on 1 July 2019, by [regulation 4(4)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 3 **small processor** paragraph (b): amended, on 1 July 2019, by [regulation 4(5)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202885) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 
 </details>
 
@@ -145,7 +148,13 @@ In calculating the amount of levy payable under the [Schedule](#DLM6444706) by a
 
 (2) The Director-General may then invoice each processor for the levy, indicating the processor’s milksolids collection for the previous financial year and the total milksolids collected from large processors in the previous financial year.
 
-(3) A large processor is liable to pay the levy for a medium processor if the application of the prescribed formula in the [Schedule](#DLM6444706) in that processor’s case produces an amount lower than the levy for a medium processor.
+(3) A large processor is liable to pay the levy for a small processor if the application of the prescribed formula in the [Schedule](#DLM6444706) in that processor’s case produces an amount lower than the levy for a medium processor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(3): amended, on 1 July 2019, by [regulation 5](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202886) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+
+</details>
 
 <a id="DLM6466072"></a>
 
@@ -153,19 +162,17 @@ In calculating the amount of levy payable under the [Schedule](#DLM6444706) by a
 
 (1) This regulation applies if, during a financial year,—
 
-- (a) a small processor’s collection of milksolids makes the processor a medium or large processor; or
-- (b) a medium processor’s collection of milksolids makes the processor a small or large processor; or
-- (c) a large processor’s collection of milksolids makes the processor a medium or small processor; or
-- (d) a person becomes a dairy processor of dairy material that is not RCS raw milk.
+- (a) a small processor’s collection of milksolids makes the processor a large processor; or
+- (b) a large processor’s collection of milksolids makes the processor a small processor; or
+- (c) a person becomes a dairy processor of dairy material that is not RCS raw milk.
 
-(2) A processor to whom this regulation applies must pay the levy for a small, medium, or large processor, as the case may be, until the Director-General next determines each large processor’s milksolids collection for the previous financial year and the total milksolids collected for the previous financial year from large processors.
+(2) A processor to whom this regulation applies must pay the levy for a small or large processor, as the case may be, until the Director-General next determines each large processor’s milksolids collection for the previous financial year and the total milksolids collected for the previous financial year from large processors.
 
 (3) For the purposes of subclause (2),—
 
-- (a) a small processor who becomes a medium or large processor is liable to pay the levy for a small processor:
-- (b) a medium processor who becomes a small or large processor is liable to pay the levy for a medium processor:
-- (c) a large processor who becomes a medium or small processor is liable to pay the levy for a large processor:
-- (d) a person to whom subclause (1)(d) applies is liable to pay the levy for a small processor.
+- (a) a small processor who becomes a large processor is liable to pay the levy for a small processor:
+- (b) a large processor who becomes a small processor is liable to pay the levy for a large processor:
+- (c) a person to whom subclause (1)(c) applies is liable to pay the levy for a small processor.
 
 (4) If the Director-General has some but not full milksolids collection data for the previous financial year, the Director-General may estimate the processor’s full-year milksolids collection by interpolating the processor’s monthly data from the previous financial year and may make any necessary adjustments to other milksolids collection data.
 
@@ -175,8 +182,9 @@ In calculating the amount of levy payable under the [Schedule](#DLM6444706) by a
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8(1)(d): replaced, on 1 July 2016, by [regulation 5(1)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836740) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Regulation 8(3)(d): amended, on 1 July 2016, by [regulation 5(2)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836740) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
+- Regulation 8(1): replaced, on 1 July 2019, by [regulation 6](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202887) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 8(2): replaced, on 1 July 2019, by [regulation 6](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202887) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 8(3): replaced, on 1 July 2019, by [regulation 6](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202887) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 
 </details>
 
@@ -184,16 +192,24 @@ In calculating the amount of levy payable under the [Schedule](#DLM6444706) by a
 
 #### 9 Director-General may require information for purpose of calculating levies
 
-(1) For the purposes of determining whether a processor is a medium processor or a large processor and of determining each large processor’s milksolids collection for the previous financial year and the total milksolids collected for the previous financial year from all large processors, the Director-General may require DairyNZ Limited (or its successor) to provide him or her, by the end of August in each year, with—
+(1) For the purposes of determining whether a processor is a large processor and of determining each large processor’s milksolids collection for the previous financial year and the total milksolids collected for the previous financial year from all large processors, the Director-General may require DairyNZ Limited (or its successor) to provide him or her, by the end of August in each year, with—
 
 - (a) data for the volume of milksolids collection of individual businesses for the previous financial year (by month, if available); and
 - (b) the identity of the individual businesses.
 
-(2) A non-cow dairy processor who falls within the definition of a medium processor or a large processor must provide the Director-General with the processor’s annual milksolids collection data for the previous financial year by the end of August in each year.
+(2) A non-cow dairy processor who falls within the definition of a large processor must provide the Director-General with the processor’s annual milksolids collection data for the previous financial year by the end of August in each year.
 
-(3) The Director-General may require a cow dairy processor who falls within the definition of a medium processor or a large processor to provide him or her with the processor’s milksolids collection data for the previous financial year by a date specified by the Director-General if for any reason DairyNZ Limited (or its successor) could not provide the data.
+(3) The Director-General may require a cow dairy processor who falls within the definition of a large processor to provide him or her with the processor’s milksolids collection data for the previous financial year by a date specified by the Director-General if for any reason DairyNZ Limited (or its successor) could not provide the data.
 
 (4) DairyNZ Limited (or its successor) and processors must comply with applicable requirements made by the Director-General under subclause (1) or (3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 1 July 2019, by [regulation 7](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202888) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 9(2): amended, on 1 July 2019, by [regulation 7](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202888) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Regulation 9(3): amended, on 1 July 2019, by [regulation 7](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202888) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+
+</details>
 
 <a id="DLM6466076"></a>
 
@@ -312,56 +328,48 @@ The [Animal Products (Dairy Industry Fees and Charges) Regulations 2007](https:/
 
 ### Part 1 Fixed fees, charges, and levies
 
-| **Service area** | **Fee, charge, or levy\*** | **When fee, charge, or levy payable and by whom** |
-| --- | --- | --- |
-| *Standards setting, compliance and monitoring* |  |  |
-| Development and maintenance of New Zealand standards, performance monitoring, and dairy residue monitoring | L = \[(TCMPI Annual × MS last) ÷ MStotal last\]<br>where—<br>L is the levy payable by the processor<br>TCMPI Annual is $4,935,867, being the Ministry’s total cost payable by large processors<br>MS last is the processor’s milksolids collection for the previous year<br>MStotal last is the total milksolids collected for the previous year from all large processors.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large processors in equal instalments on 30 September, 31 December, 31 March, and 30 June |
-|  | $930 | Payable by medium processors on 30 September |
-|  | $465 | Payable by small processors on 30 September |
-| Development and maintenance of New Zealand standards relating to RCS raw milk, and performance monitoring and dairy residue monitoring in relation to RCS raw milk | $581.25 | Payable by registered farm dairy operators on 30 September each year |
-| Development and maintenance of market access standards and programme and export standards | L = \[(ETCMPI Annual × EM last) ÷ EMTotal last\]<br>where—<br>L is the levy payable by the exporter<br>ETCMPI Annual is $1,355,100, being the Ministry’s total cost payable by large exporters<br>EM last is the exporter’s dairy export mass for the previous year<br>EMTotal last is the total dairy export mass for all large exporters for the previous year.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large exporters in equal instalments on 30 September, 31 December, 31 March, and 30 June, who export dairy products that fall within any of the following Customs tariff codes:<br>- (a) all codes under 04.01 milk and cream, not concentrated nor containing added sugar or other sweetening matter:<br>- (b) all codes under 04.02 milk and cream, concentrated or containing added sugar or other sweetening matter:<br>- (c) all codes under 04.03 buttermilk, curdled milk and cream, yogurt, kephir, and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts, or cocoa:<br>- (d) all codes under 04.04 whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included: |
-|  |  | - (e) all codes under 04.05 butter and other fats and oils derived from milk; dairy spreads:<br>- (f) all codes under 04.06 cheese and curd:<br>- (g) 35.01 casein, caseinates, and other casein derivatives; casein glues:<br>- (h) 3502.20.00 00C: milk albumin, including concentrates of two or more whey proteins: |
-|  |  | - (i) 21.05 ice cream and other edible ice, whether or not containing cocoa:<br>- (j) 1901.10.09 00C and 1901.90.09 28B: these codes cover infant formula, follow on formula and supplementary food for young children and adult nutritional powders:<br>- (k) 1702.11.00 00F: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter:<br>- (l) 1702.19.00 00B: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter and Other:<br>- (m) 2106.10.09 00J: protein concentrates and textured protein substances – Other (non-vegetable protein). |
-|  | $310 | Payable by small exporters on 30 September each year |
-| *Approvals* |  |  |
-| Application for, assessment of, and approval or renewal of registration of person as a registered farm dairy operator or registered depot operator under the regulated control scheme imposed by the [Raw Milk for Sale to Consumers Regulations 2015](309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671300) | $155 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| Application for, evaluation of, and approval or variation of risk management programmes and quota compliance programmes | $155 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| Application for, evaluation of, and approval or variation of approval of laboratories | $155 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| Application for, evaluation of, and approval or variation of codes of practice | $155 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| Application for, evaluation of, and recognition, variation, or renewal of agency or person as recognised agency or recognised person under [Part 8](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715459) of the Act | $155 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| Application for agreement to minor amendments of risk management programme | $77.50 per application<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM6466033) | Applicant |
-| *Market access functions* |  |  |
-| Application for market access functions | $155 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| *Compliance and monitoring* |  |  |
-| Verification inspection and audits | $155<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Payable by occupier of the premises subject to verification inspection and audits |
-| Application for product disposition | $155<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| *Official assurances* |  |  |
-| Issue of official assurance under section 61 of the Act | $32 per application<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Applicant |
-| Reissue of official assurance under section 64(2) of the Act if replacement assurance demanded by importing country | $465 per replacement certificate<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM6466033) | Applicant |
-| *Exporter registration* |  |  |
-| Application for registration or renewal of registration | $155<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
-| <br> |  |  |
-| <br>*Performance of functions, powers, or duties not elsewhere provided for* |  |  |
-| Performance or exercise of a function, power, or duty that—<br>- is required to be undertaken under the Act, including under any regulations or notices; and<br>- is not prescribed elsewhere in these regulations | $77.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM6466033) | The person whose actions resulted in the function, power, or duty being required to be performed or exercised |
-| *Maintenance compounds* |  |  |
-| Application for approval of any maintenance compounds that is required to be undertaken under the Act, including under any regulations or notices | $77.50 per application<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM6466033) | Applicant |
-| *Infant formula* |  |  |
-| Issue of exporter declaration for infant formula product or formulated supplementary food for young children (within the meaning of those terms in clause 1.2(1) of the Animal Products Notice: Export Requirements for Infant Formula Products and Formulated Supplementary Foods for Young Children (1 February 2016)) | F1 = (TAC1 ÷ TED1)<br>where—<br>F1 is the fee per declaration payable in the first year on application by the applicant<br>TAC1 is the estimated total approval costs payable in the first year<br>TED1 is the estimated total number of export declarations in the first year.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by the exporter within 1 month of issue of the invoice |
-|  | FP = (TACP ÷ TEDP)<br>where—<br>FP is the fee per declaration payable by the exporter<br>TACP is the total approval costs for the previous year<br>TEDP is the total number of export declarations in the previous year.<br>In the items above, **year** means a 1 July to 30 June year. |  |
-| \*Fee, charge, or levy exclusive of any applicable costs payable under [Parts 3](#DLM6466047) and [4](#DLM6466049) |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1: amended, on 1 July 2018, by [regulation 4(1)](../2018/93-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS44382) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/93).
-- Schedule Part 1: amended, on 1 July 2018, by [regulation 4(2)](../2018/93-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS44382) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/93).
-- Schedule Part 1: amended, on 1 July 2016, by [regulation 7(1)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Schedule Part 1: amended, on 1 July 2016, by [regulation 7(2)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Schedule Part 1: amended, on 1 July 2016, by [regulation 7(3)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Schedule Part 1: amended, on 1 July 2016, by [regulation 7(4)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Schedule Part 1: amended, on 1 July 2016, by [regulation 7(5)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Schedule Part 1: amended, on 1 July 2016, by [regulation 7(6)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
+- Schedule Part 1: replaced, on 1 July 2019, by [regulation 8(1)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202890) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 
 </details>
+
+| **Service area** | **Fee, charge, or levy\*** | **When fee, charge, or levy payable and by whom** |
+| --- | --- | --- |
+| *Standards setting, compliance, and monitoring* |  |  |
+| Development and maintenance of New Zealand standards, performance monitoring, and dairy residue monitoring | L = \[(TCMPI Annual × MS last) ÷ MStotal last\]<br>where—<br>*L* is the levy payable by the processor<br>*TCMPI Annual* is $4,935,867, being the Ministry’s total cost payable by large processors<br>*MS last* is the processor’s milksolids collection for the previous year<br>*MStotal last* is the total milksolids collected for the previous year from all large processors.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large processors in equal instalments on 30 September, 31 December, 31 March, and 30 June each year |
+|  | $400 | Payable by small processors on 30 September each year |
+| Development and maintenance of New Zealand standards relating to RCS raw milk, and performance monitoring and dairy residue monitoring in relation to RCS raw milk | $581.25 | Payable by registered farm dairy operators on 30 September each year |
+| Development and maintenance of market access standards and programme and export standards | L = \[(ETCMPI Annual × EM last) ÷ EMTotal last\]<br>where—<br>*L* is the levy payable by the exporter<br>*ETCMPI Annual* is $1,355,100, being the Ministry’s total cost payable by large exporters<br>*EM last* is the exporter’s dairy export mass for the previous year<br>*EMTotal last* is the total dairy export mass for all large exporters for the previous year.<br>In the items above, **year** means a 1 July to 30 June year. | Payable by large exporters in equal instalments on 30 September, 31 December, 31 March, and 30 June each year, who export dairy products that fall within any of the following Customs tariff codes:<br>- (a) all codes under 04.01 milk and cream, not concentrated nor containing added sugar or other sweetening matter:<br>- (b) all codes under 04.02 milk and cream, concentrated or containing added sugar or other sweetening matter:<br>- (c) all codes under 04.03 buttermilk, curdled milk and cream, yogurt, kephir, and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts, or cocoa:<br>- (d) all codes under 04.04 whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included: |
+|  |  | - (e) all codes under 04.05 butter and other fats and oils derived from milk; dairy spreads:<br>- (f) all codes under 04.06 cheese and curd:<br>- (g) 35.01 casein, caseinates, and other casein derivatives; casein glues:<br>- (h) 3502.20.00 00C: milk albumin, including concentrates of two or more whey proteins: |
+|  |  | - (i) 21.05 ice cream and other edible ice, whether or not containing cocoa:<br>- (j) 1901.10.09 00C and 1901.90.09 28B: these codes cover infant formula, follow on formula and supplementary food for young children and adult nutritional powders:<br>- (k) 1702.11.00 00F: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter:<br>- (l) 1702.19.00 00B: containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter and Other:<br>- (m) 2106.10.09 00J: protein concentrates and textured protein substances – Other (non-vegetable protein). |
+|  | $200 | Payable by small exporters on 30 September each year |
+| *Approvals* |  |  |
+| Application for, assessment of, and approval or renewal of registration of person as a registered farm dairy operator or registered depot operator under the regulated control scheme imposed by the [Raw Milk for Sale to Consumers Regulations 2015](309-raw-milk-for-sale-to-consumers-regulations-2015.md#DLM6671300) | $135 per application | Applicant |
+| Application for, evaluation of, and approval or variation of risk management programmes and quota compliance programmes | $135 per application | Applicant |
+| Application for, evaluation of, and approval or variation of approval of laboratories | $135 per application | Applicant |
+| Application for, evaluation of, and approval or variation of codes of practice | $135 per application | Applicant |
+| Application for, evaluation of, and recognition, variation, or renewal of agency or person as recognised agency or recognised person under [Part 8](../../../act/public/1999/93-animal-products-act-1999.md#DLM4715459) of the Act | $135 per application | Applicant |
+| Application for agreement to minor amendments of risk management programme | $67.50 per application | Applicant |
+| *Market access functions* |  |  |
+| Application for market access functions | $135 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Applicant |
+| *Compliance and monitoring* |  |  |
+| Verification inspection and audits | $135<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM6466033) | Payable by occupier of the premises subject to verification inspection and audits |
+| Application for product disposition | $135 per application | Applicant |
+| *Official assurances* |  |  |
+| Issue of official assurance under [section 61](../../../act/public/1999/93-animal-products-act-1999.md#DLM34841) of the Act | $33.75 per application<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Applicant |
+| Reissue of official assurance under [section 64(2)](../../../act/public/1999/93-animal-products-act-1999.md#DLM34848) of the Act if replacement assurance demanded by importing country | $405 per replacement certificate<br>plus assessment charge on hourly basis after the first 3 hours as specified in [Part 2](#DLM6466033) | Applicant |
+| *Exporter registration* |  |  |
+| Application for registration or renewal of registration | $135 per application | Applicant |
+| *Performance of functions, powers, or duties not elsewhere provided for* |  |  |
+| Performance or exercise of a function, power, or duty that—<br>- is required to be undertaken under the Act, including under any regulations or notices; and<br>- is not prescribed elsewhere in these regulations | $67.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM6466033) | The person whose actions resulted in the function, power, or duty being required to be performed or exercised |
+| *Maintenance compounds* |  |  |
+| Application for approval of any maintenance compounds that is required to be undertaken under the Act, including under any regulations or notices | $67.50 per application | Applicant |
+| *Infant formula* |  |  |
+| Issue of exporter declaration for infant formula product or formulated supplementary food for young children (within the meaning of those terms in clause 1.2(1) of the Animal Products Notice: Export Requirements for Infant Formula Products and Formulated Supplementary Foods for Young Children (1 February 2016)) | $33.75 per declaration<br>plus assessment charge on hourly basis after the first 15 minutes as specified in [Part 2](#DLM6466033) | Payable by the exporter within 1 month of issue of the invoice |
+| *Stand-alone animal product storage premises* |  |  |
+| Development and maintenance of standards that apply to premises that—<br>- store animal products; and<br>- are covered by a risk management plan that does not include processing or manufacturing activities | $207.30 per premises | Payable by the operator of the premises on 30 September each year |
+| \*Fee, charge, or levy exclusive of any applicable costs payable under [Parts 3](#DLM6466047) and [4](#DLM6466049) |  |  |
 
 <a id="DLM6466033"></a>
 
@@ -371,8 +379,15 @@ Where [Part 1](#DLM6466051) specifies an assessment charge on an hourly basis, t
 
 | **Category** |  | **Fee ($)** |
 | --- | --- | --- |
-| (a) | For each hour (excluding final part-hour) spent by an officer or employee of the Ministry, or a person engaged by the Ministry who is not an officer or employee | 155.00 |
-| (b) | For each 15-minute block in final part-hour spent under paragraph (a) | 38.75 |
+| (a) | For each hour (excluding final part-hour) spent by an officer or employee of the Ministry, or a person engaged by the Ministry who is not an officer or employee | 135.00 |
+| (b) | For each 15-minute block in final part-hour spent under paragraph (a) | 33.75 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 item (a): amended, on 1 July 2019, by [regulation 8(2)(a)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202890) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+- Schedule Part 2 item (b): amended, on 1 July 2019, by [regulation 8(2)(b)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202890) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
+
+</details>
 
 <a id="DLM6466047"></a>
 
@@ -559,20 +574,15 @@ In this Part,—
 |  | (b) | shift rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $41.00 per shift per verifier for evening shift<br>- (ii) $41.00 per shift per verifier for night shift |
 |  | (c) | penal rates | the relevant rate specified in paragraphs (a) and (b), plus an additional rate of—<br>- (i) $37.60 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $75.10 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $150.20 per hour per verifier for penal time worked at penal rate 2.0 |
 |  | (d) | reserve rate | $75.10 per hour for each hour worked by a reserve verifer |
-|  |  |  |  |
 | **2** | **Circuit charge** |  |  |
-| A | *Basic hourly charge on dairy processors* |  |  |
-|  | Charge for each hour spent by a verifier in verification function |  | $44.90 per hour |
-| B | *\[Revoked\]* |  |  |
-| C | *Hourly charges for verifiers* |  |  |
+|  | *Hourly charges for verifiers* |  |  |
 |  | (for all verification activities) |  |  |
 |  | Verifier— |  |  |
 |  | (a) | non-penal rates— |  |
-|  |  | per hour (excluding seafood and coolstore premises) | $120.10 |
-|  |  | per hour for seafood and coolstore premises | $120.10 |
-|  |  | per hour at 1½ time | $180.10 |
-|  |  | per hour at double time | $240.10 |
-|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $60.10 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $120.10 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $240.10 per hour per verifier for penal time worked at penal rate 2.0 |
+|  |  | per hour | $176.00 |
+|  |  | per hour at 1½ time | $264.00 |
+|  |  | per hour at double time | $352.00 |
+|  | (b) | penal rates | the relevant rate specified in paragraph (a), plus an additional rate of—<br>- (i) $88.00 per hour per verifier for penal time worked at penal rate 0.5<br>- (ii) $176.00 per hour per verifier for penal time worked at penal rate 1.0<br>- (iii) $352.00 per hour per verifier for penal time worked at penal rate 2.0 |
 | **3** | **After-hours callout charge** |  |  |
 | A | *Minimum charge* |  |  |
 |  | Minimum charge for any individual after-hours callout, however long |  | charge for 3 hours at the relevant rate under item B (plus flat rate of $8.70 breakfast shift charge, if applicable) |
@@ -592,9 +602,7 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 7 table item 2 item A: amended, on 1 July 2016, by [regulation 7(7)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Schedule Part 7 table item 2 item A: amended, on 1 July 2016, by [regulation 7(8)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
-- Schedule Part 7 table item 2 item B: revoked, on 1 July 2016, by [regulation 7(9)](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836744) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/100).
+- Schedule Part 7 table item 2: replaced, on 1 July 2019, by [regulation 8(3)](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202890) of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019 (LI 2019/124).
 
 </details>
 
@@ -620,7 +628,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2018](../2018/93-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS44375) (LI 2018/93)
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2019](../2019/124-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS202873) (LI 2019/124)
 
 [Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016](../2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836725) (LI 2016/100)
 
