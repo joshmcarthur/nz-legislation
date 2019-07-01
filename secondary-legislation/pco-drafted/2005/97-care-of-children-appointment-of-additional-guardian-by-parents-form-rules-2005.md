@@ -10,9 +10,9 @@ gazetted: "2005-04-21"
 
 # Care of Children (Appointment of Additional Guardian by Parents) (Forms) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/97/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/97/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 July 2019
 
 Silvia Cartwright, Governor-General
 
@@ -34,7 +34,7 @@ These rules are administered by the Ministry of Justice.
 
 </details>
 
-Pursuant to [sections 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) and [146(4)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317980) of the Care of Children Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+Pursuant to [sections 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) and [146(4)(b)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317980) of the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
 
@@ -213,12 +213,12 @@ Notice of a Registrar's approval given in accordance with [section 25](../../../
 |  | □ | does not have a testamentary guardian appointed by the Court under [section 26(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317443) of the Act; *and* |
 |  | □ | does not have a guardian (either sole or additional) appointed by the Court under [section 27](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317444) of the Act; *and* |
 |  | □ | is not, and has not been, involved in proceedings under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; *and* |
-|  | □ | is not, and has not been, an applicant for, or the subject of, a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md). |
+|  | □ | is not, and has not been, an applicant for, or the subject of, a protection order under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300). |
 | (2) | Under [section 22(2)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317430) of the Act, the appointment ***cannot*** be made unless ***all*** of the following statements apply \[*tick those that apply*\]. A parent authorised by [section 21](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317427) of the Act to make the appointment— |  |
 |  | □ | has not already appointed an additional guardian for the child under [section 23](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act; *and* |
 |  | □ | has not been deprived of his or her guardianship by an order under [section 29](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317448) of the Act; *and* |
 |  | □ | is not, and has not been, involved in proceedings concerning a child under the Act, a former Act corresponding to the Act, or [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; *and* |
-|  | □ | is not, and has not been, a respondent or associated respondent in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md). |
+|  | □ | is not, and has not been, a respondent or associated respondent in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300). |
 | (3) | As required by [section 22(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317430) of the Act, either \[*tick one*\]— |  |
 |  | □ | the child; *or* |
 |  | □ | \[*full name*\], a parent of the child;— |
@@ -234,7 +234,7 @@ Notice of a Registrar's approval given in accordance with [section 25](../../../
 | □ | is or has been the spouse, civil union partner, or de facto partner of the parent who is making the appointment; *and* |  |
 | □ | is not a parent of the child, but shares responsibility for the child's day-to-day care, and has done so for not less than 1 year; *and* |  |
 | □ | is not, and has never been, involved in proceedings concerning a child under the Act, a former Act corresponding to the Act, or [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Oranga Tamariki Act 1989; *and* |  |
-| □ | is not, and has never been, either a respondent or an associated respondent in proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); *and* |  |
+| □ | is not, and has never been, either a respondent or an associated respondent in proceedings under the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300); *and* |  |
 | □ | has never been convicted of an offence involving harm to a child, including (without limitation)— |  |
 |  | • | an offence involving violence (that is, physical abuse or sexual abuse), ill-treatment, abuse, neglect, or deprivation in relation to a child; *or* |
 |  | • | an offence against the [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) involving a child pornography publication (as defined in [section 23(3)](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317431) of the Act). |
@@ -325,6 +325,7 @@ Information submitted as part of this form will be used by the Registrar of the 
 <details><summary>Amendment history</summary>
 
 - Schedule form 1 heading: substituted, on 1 November 2009, by [rule 8](../2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md#DLM2376414) of the Care of Children (Appointment of Additional Guardian by Parents) (Form) Amendment Rules 2009 (SR 2009/291).
+- Schedule form 1: amended, on 1 July 2018, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule form 1: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -375,6 +376,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
