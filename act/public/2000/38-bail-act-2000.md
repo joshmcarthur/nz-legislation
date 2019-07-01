@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 10 October 2000
 
@@ -167,8 +167,6 @@ In this Act, unless the context otherwise requires,—
 
 #### 3AA References to Family Violence Act 2018
 
-A reference in this Act to the whole or a provision of the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) is, until 1 July 2019, a reference to the whole or the corresponding provision of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
-
 2019-07-01
 
 [Bail Act 2000](#DLM68379)
@@ -177,9 +175,11 @@ Family Violence (Amendments) Act 2018 section 5(2), repeals this section on 1 Ju
 
 <details><summary>Amendment history</summary>
 
-- Section 3AA: inserted, on 3 December 2018, by [section 5(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113449) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 3AA: repealed, on 1 July 2019, by [section 5(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113449) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7253645"></a>
 
@@ -309,7 +309,10 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 
 #### 9A Restriction on bail if defendant charged with murder
 
-(1) This section applies to a defendant of or over the age of 17 years who is charged with murder under [section 167](../1961/43-crimes-act-1961.md#DLM329311) or [168](../1961/43-crimes-act-1961.md#DLM329312) of the Crimes Act 1961.
+(1) This section applies to a defendant who is charged with murder under [section 167](../1961/43-crimes-act-1961.md#DLM329311) or [168](../1961/43-crimes-act-1961.md#DLM329312) of the Crimes Act 1961 and who is—
+
+- (a) of or over the age of 18 years; or
+- (b) aged 17 years and charged with the offence in the High Court.
 
 (2) No defendant to whom this section applies may be granted bail or allowed to go at large except by order of a High Court Judge or a District Court Judge.
 
@@ -322,6 +325,7 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 4 September 2013, by [section 7](../2013/66-bail-amendment-act-2013.md#DLM4454140) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 9A(1): replaced, on 1 July 2019, by [section 18](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158686) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -329,7 +333,9 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 
 #### 10 Restriction on bail if defendant with previous conviction for specified offence charged with further specified offence
 
-(1) This section applies to a defendant of or over the age of 17 years who is charged with a specified offence (as defined in subsection (2)), and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences).
+(1) This section applies to a defendant of or over the age of 18 years who is charged with a specified offence (as defined in subsection (2)), and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences).
+
+(1A) This section also applies to a defendant aged 17 years who is charged in the District Court or the High Court with a specified offence and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences).
 
 (2) In this section, **specified offence** means any offence against any of the following provisions of the Crimes Act 1961:
 
@@ -364,6 +370,8 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 1 July 2019, by [section 19(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158687) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 10(1A): inserted, on 1 July 2019, by [section 19(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158687) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 10(2): replaced, on 4 September 2013, by [section 8](../2013/66-bail-amendment-act-2013.md#DLM4454142) of the Bail Amendment Act 2013 (2013 No 66).
 
 </details>
@@ -372,9 +380,18 @@ No defendant who is charged with a crime against [section 73](../1961/43-crimes-
 
 #### 11 Restriction on bail if defendant with previous conviction for specified offence found guilty or pleads guilty to further specified offence
 
-No defendant of or over the age of 17 years who is found guilty of, or pleads guilty to, a specified offence (as defined in [section 10(2)](#DLM68907)) and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences) may, while waiting to be sentenced or otherwise dealt with for the first-mentioned specified offence, be granted bail or allowed to go at large.
+(1) No defendant of or over the age of 18 years who is found guilty of, or pleads guilty to, a specified offence (as defined in [section 10(2)](#DLM68907)) and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences) may, while waiting to be sentenced or otherwise dealt with for the first-mentioned specified offence, be granted bail or allowed to go at large.
+
+(2) No defendant aged 17 years who is found guilty of, or pleads guilty to, a specified offence in the District Court or the High Court and who has 1 or more previous convictions for a specified offence (whether those convictions were for the same specified offence or for different specified offences) may, while waiting to be sentenced or otherwise dealt with for the first-mentioned specified offence, be granted bail or allowed to go at large.
 
 1961 No 43 [s 318(6)](../1961/43-crimes-act-1961.md#DLM331254)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 July 2019, by [section 20(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158688) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 11(2): inserted, on 1 July 2019, by [section 20(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158688) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
 
 <a id="DLM68911"></a>
 
@@ -382,16 +399,27 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 (1) This section applies to a defendant if—
 
-- (a) the defendant is of or over the age of 17 years and—
+- (a) the defendant is of or over the age of 18 years and—
   - (i) is charged with an offence under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) that carries a maximum sentence of 3 or more years' imprisonment; and
   - (ii) at the time of the alleged commission of the offence was remanded at large or on bail awaiting trial for another offence under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) that carries a maximum sentence of 3 or more years' imprisonment; and
   - (iii) has at any time previously received a sentence of imprisonment (within the meaning of that term in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002); or
-- (b) the defendant is of or over the age of 17 years and—
+- (b) the defendant is of or over the age of 18 years and—
   - (i) is charged with an offence that carries a maximum sentence of 3 or more years' imprisonment; and
   - (ii) has previously received 14 or more sentences of imprisonment (within the meaning of that term in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002); and
   - (iii) has previously been convicted of an offence that was committed while the defendant was remanded at large or on bail and that carries a maximum sentence of 3 or more years' imprisonment (whether or not the conviction resulted in any of the sentences of imprisonment referred to in subparagraph (ii)).
 
-(2) For the purposes of subsection (1), a sentence of imprisonment is counted whether or not it was served concurrently with any other 1 or more sentences.
+(1A) This section also applies to a defendant if—
+
+- (a) the defendant is aged 17 years and—
+  - (i) is charged in the District Court or the High Court with an offence under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) that carries a maximum sentence of 3 or more years’ imprisonment; and
+  - (ii) at the time of the alleged commission of the offence was remanded at large or on bail awaiting trial in the District Court or the High Court for another offence under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) that carries a maximum sentence of 3 or more years’ imprisonment; and
+  - (iii) has at any time previously received a sentence of imprisonment (within the meaning of that term in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002); or
+- (b) the defendant is aged 17 years and—
+  - (i) is charged in the District Court or the High Court with an offence that carries a maximum sentence of 3 or more years’ imprisonment; and
+  - (ii) has previously received 14 or more sentences of imprisonment (within the meaning of that term in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002); and
+  - (iii) has previously been convicted of an offence that was committed while the defendant was remanded at large or on bail and that carries a maximum sentence of 3 or more years’ imprisonment (whether or not the conviction resulted in any of the sentences of imprisonment referred to in subparagraph (ii)).
+
+(2) For the purposes of subsections (1) and (1A), a sentence of imprisonment is counted whether or not it was served concurrently with any other 1 or more sentences.
 
 (3) No defendant to whom this section applies may be granted bail or allowed to go at large except by order of a High Court Judge or a District Court Judge.
 
@@ -410,9 +438,13 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1)(a): amended, on 1 July 2019, by [section 21(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158689) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 12(1)(a)(iii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 12(1)(b): amended, on 1 July 2019, by [section 21(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158689) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 12(1)(b)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 12(1)(b)(iii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 12(1A): inserted, on 1 July 2019, by [section 21(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158689) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 12(2): amended, on 1 July 2019, by [section 21(3)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158689) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 12(2): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 12(8): added, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
@@ -493,11 +525,11 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 <a id="DLM68921"></a>
 
-#### 15 Granting of bail to defendant who is 17 years of age
+#### 15 Granting of bail to defendant who is 18 years of age or younger
 
 (1) A court that remands a defendant at any stage of the proceedings for the offence with which the defendant is charged, including for sentence, must release the defendant on bail or otherwise subject to such conditions as it thinks fit if—
 
-- (a) the defendant appears to the court to be 17 years of age; and
+- (a) the defendant appears to the court to be 18 years of age; and
 - (b) the defendant has not previously been sentenced to imprisonment.
 
 (2) Subsection (1) is subject to—
@@ -507,16 +539,31 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 but no other enactment.
 
+(2A) A court that remands a defendant at any stage of the proceedings for the offence with which the defendant is charged, including for sentence, must release the defendant on bail or otherwise subject to such conditions as it thinks fit if—
+
+- (a) the defendant is 17 years old; and
+- (b) the defendant is charged with, or convicted of, any offence in the District Court or the High Court; and
+- (c) the defendant has not previously been sentenced to imprisonment.
+
+(2B) Subsection (2A) is subject to—
+
+- (a) [sections 7](#DLM68903) (except subsection (5)), [9 to 12](#DLM68906), and [16 to 17A](#DLM68923); and
+- (b) [section 175](../2011/81-criminal-procedure-act-2011.md#DLM3360304) of the Criminal Procedure Act 2011.
+
 (3) Subject to [sections 171(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360298) and [172(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360300) of the Criminal Procedure Act 2011 and to the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), this section applies in respect of a defendant who is under the age of 17 years and who is charged with or convicted of any offence in the District Court or the High Court.
 
 1985 No 120 [s 142(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 15 heading: amended, on 1 July 2019, by [section 22(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158690) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 15 heading: amended, on 4 September 2013, by [section 9(1)](../2013/66-bail-amendment-act-2013.md#DLM4454144) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(1): replaced, on 4 September 2013, by [section 9(2)](../2013/66-bail-amendment-act-2013.md#DLM4454144) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 15(1)(a): amended, on 1 July 2019, by [section 22(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158690) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 15(2)(a): amended, on 4 September 2013, by [section 9(3)](../2013/66-bail-amendment-act-2013.md#DLM4454144) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(2)(b): replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 15(2A): inserted, on 1 July 2019, by [section 22(3)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158690) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Section 15(2B): inserted, on 1 July 2019, by [section 22(3)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158690) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 15(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 15(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 15(3): amended, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
@@ -553,7 +600,10 @@ A defendant who is charged with or convicted of a drug dealing offence may be gr
 
 #### 17A Restriction on bail if defendant charged with serious Class A drug offence
 
-(1) This section applies to a defendant of or over the age of 17 years who is charged with a serious Class A drug offence.
+(1) This section applies to a defendant who is charged with a serious Class A drug offence and who is—
+
+- (a) of or over the age of 18 years; or
+- (b) aged 17 years and is charged with the offence in the District Court or the High Court.
 
 (2) No defendant to whom this section applies may be granted bail or allowed to go at large unless the defendant satisfies the Judge that bail or remand at large should be granted.
 
@@ -567,6 +617,7 @@ A defendant who is charged with or convicted of a drug dealing offence may be gr
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 4 September 2013, by [section 12](../2013/66-bail-amendment-act-2013.md#DLM4454148) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 17A(1): replaced, on 1 July 2019, by [section 23](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158691) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -1595,12 +1646,19 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 (2) The Police must bring a defendant on bail with an EM condition who surrenders himself or herself to Police custody before a judicial officer at the earliest opportunity.
 
-(3) If a defendant on bail with an EM condition who is under the age of 17 years surrenders himself or herself to Police custody, [sections 234(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [235](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152943), and [236](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152945) of the Oranga Tamariki Act 1989 apply with any necessary modifications.
+(3) If a defendant on bail with an EM condition who is under the age of 18 years surrenders himself or herself to Police custody, [sections 234(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [235](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152943), and [236](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152945) of the Oranga Tamariki Act 1989 apply with any necessary modifications.
+
+(4) However, subsection (3) does not apply to a defendant aged 17 years who—
+
+- (a) is charged with, or convicted of, any offence in the District Court or the High Court; and
+- (b) is on bail with an EM condition for the offence or the alleged offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 4 September 2013, by [section 24](../2013/66-bail-amendment-act-2013.md#DLM4454192) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 34A(3): amended, on 1 July 2019, by [section 24(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158692) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 34A(3): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 34A(4): inserted, on 1 July 2019, by [section 24(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158692) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -1626,12 +1684,19 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 (6) Nothing in this section prevents a constable from seeking a warrant to arrest a defendant under [section 37](#DLM68959).
 
+(7) [Sections 215 to 232](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152905) of the Oranga Tamariki Act 1989 apply to a defendant aged 17 years who—
+
+- (a) has been charged with, or convicted of, any offence (except a drug dealing offence) in the District Court or the High Court; and
+- (b) has been released on bail for the offence, or the alleged offence, by a court, a Registrar, or a Police employee; and
+- (c) is arrested without warrant under subsection (1).
+
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 35(1): amended, on 4 September 2013, by [section 25(1)](../2013/66-bail-amendment-act-2013.md#DLM4454194) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 35(2): replaced, on 4 September 2013, by [section 25(2)](../2013/66-bail-amendment-act-2013.md#DLM4454194) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 35(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(7): inserted, on 1 July 2019, by [section 25](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158693) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -1664,6 +1729,12 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 (7) Nothing in this section prevents a constable from seeking a warrant to arrest a defendant under [section 37](#DLM68959).
 
+(8) [Sections 215 to 232](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152905) of the Oranga Tamariki Act 1989 apply to a defendant aged 17 years who—
+
+- (a) has been charged with, or convicted of, a drug dealing offence in the District Court or the High Court; and
+- (b) has been released on bail for the offence, or the alleged offence, by a District Court Judge or a High Court Judge; and
+- (c) is arrested without warrant under subsection (1).
+
 <details><summary>Amendment history</summary>
 
 - Section 36: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
@@ -1671,6 +1742,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 - Section 36(3): amended, on 4 September 2013, by [section 26(2)](../2013/66-bail-amendment-act-2013.md#DLM4454166) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 36(4): amended, on 4 September 2013, by [section 26(3)](../2013/66-bail-amendment-act-2013.md#DLM4454166) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 36(5): amended, on 4 September 2013, by [section 26(4)](../2013/66-bail-amendment-act-2013.md#DLM4454166) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 36(8): inserted, on 1 July 2019, by [section 26](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158694) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -2495,7 +2567,7 @@ Despite the repeal of any enactment by this Act, where any notice of appeal has 
 
 #### 1 Interpretation
 
-In this schedule,—
+In this Part,—
 
 **commencement date** means the date on which the [Bail (Drug and Alcohol Testing) Amendment Act 2016](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM6223130) comes into force
 
@@ -2510,6 +2582,7 @@ In this schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 1: inserted, on 15 May 2017, by [section 12](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017049) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Schedule 1AA clause 1: amended, on 1 July 2019, by [section 27(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158695) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -2527,6 +2600,106 @@ In this schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 2: inserted, on 15 May 2017, by [section 12](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017049) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="LMS216399"></a>
+
+## Part 2 Provisions relating to Oranga Tamariki Legislation Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 July 2019, by [section 27(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158695) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS216408"></a>
+
+#### 3 Interpretation
+
+In this Part,—
+
+**2019 Act** means the [Oranga Tamariki Legislation Act 2019](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158643)
+
+**commencement date** means the date on which [subpart 1](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158696) of Part 2 of the 2019 Act comes into force
+
+**proceeding**—
+
+- (a) means a proceeding that has been commenced by—
+  - (i) the filing of a charging document; or
+  - (ii) the filing of a notice of hearing under, or in accordance with, [section 21(8)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (b) includes an appeal against conviction or sentence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 July 2019, by [section 27(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158695) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS216409"></a>
+
+#### 4 Proceeding under way on commencement date against defendant aged 17 years
+
+(1) This clause applies to any defendant aged 17 years in a proceeding that is under way in the District Court or the High Court on the commencement date.
+
+(2) The defendant must be dealt with by the court under this Act as if [subpart 1](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158696) of Part 2 of the 2019 Act had not come into force.
+
+(3) This clause is subject to [clauses 6](#LMS216411) and [7](#LMS216412).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 July 2019, by [section 27(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158695) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS216410"></a>
+
+#### 5 Proceeding commenced on or after commencement date for offence committed before commencement date
+
+(1) This clause applies to any defendant aged 17 years in a proceeding that—
+
+- (a) is commenced on or after the commencement date; and
+- (b) is for an offence, or an alleged offence, that was committed before the commencement date when the defendant was 17 years of age.
+
+(2) The defendant must be dealt with by the court under this Act as amended by [subpart 1](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158696) of Part 2 of the 2019 Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 1 July 2019, by [section 27(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158695) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS216411"></a>
+
+#### 6 Arrest of person aged 17 years without warrant under section 35(1)
+
+[Section 35(7)](#DLM68957) applies to a person aged 17 years if—
+
+- (a) the person—
+  - (i) is a defendant in a proceeding for any offence (except a drug dealing offence), or any alleged offence, that is under way in the District Court or the High Court on the commencement date; and
+  - (ii) is released on bail (before, on, or after the commencement date) for the offence, or the alleged offence, by a court, a Registrar, or a Police employee; and
+- (b) any of the circumstances set out in [section 35(1)](#DLM68957) apply to the person so as to empower the arrest without warrant of the person on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 1 July 2019, by [section 27(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158695) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+
+</details>
+
+<a id="LMS216412"></a>
+
+#### 7 Arrest of person aged 17 years without warrant under section 36(1)
+
+[Section 36(8)](#DLM68958) applies to a person aged 17 years if—
+
+- (a) the person—
+  - (i) is a defendant in a proceeding for a drug dealing offence, or an alleged drug dealing offence, that is under way in the District Court or the High Court on the commencement date; and
+  - (ii) is released on bail (before, on, or after the commencement date) for the offence, or the alleged offence, by a District Court Judge or a High Court Judge; and
+- (b) any of the circumstances set out in [section 36(1)](#DLM68958) apply to the person so as to empower the arrest without warrant of the person on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 1 July 2019, by [section 27(2)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158695) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 
 </details>
 
@@ -2823,6 +2996,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 1](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158696)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 1](../2018/50-courts-matters-act-2018.md#DLM7371790)
 
