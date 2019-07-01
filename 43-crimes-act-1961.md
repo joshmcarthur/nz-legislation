@@ -9,9 +9,9 @@ assent: "1961-10-31"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2019-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2019
+**Version as at:** 1 July 2019
 
 **Assent:** 1 November 1961
 
@@ -4453,7 +4453,7 @@ Every one is liable to imprisonment for a term not exceeding 2 years who—
 
 (2) In subsection (1), **family relationship** has the same meaning as in [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018.
 
-(3) The reference in subsection (2) to the meaning of family relationship in [section 12](../2018/46-family-violence-act-2018.md#LMS112972) of the Family Violence Act 2018 is, until 1 July 2019, a reference to the meaning of domestic relationship in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+(3) *\[Repealed\]*
 
 2019-07-01
 
@@ -4464,6 +4464,7 @@ Repeal section 194A(3) on 1 July 2019 (see section 25(2) of Family Violence (Ame
 <details><summary>Amendment history</summary>
 
 - Section 194A: inserted, on 3 December 2018, by [section 25(1)](../2018/47-family-violence-amendments-act-2018.md#LMS113483) of the Family Violence (Amendments) Act 2018 (2018 No 47).
+- Section 194A(3): repealed, on 1 July 2019, pursuant to [section 25(2)](../2018/47-family-violence-amendments-act-2018.md#LMS113483) of the Family Violence (Amendments) Act 2018 (2018 No 47).
 
 </details>
 
