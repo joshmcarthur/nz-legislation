@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 July 2019
 
 **Assent:** 15 December 1995
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Domestic Violence Act 1995: repealed, on 1 July 2019, by [section 258](../2018/46-family-violence-act-2018.md#LMS113398) of the Family Violence Act 2018 (2018 No 46).
+
+</details>
 
 An Act to provide greater protection from domestic violence
 
@@ -4055,6 +4061,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Family Violence Act 2018 (2018 No 46): [section 258](../2018/46-family-violence-act-2018.md#LMS113398)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 12](../2018/27-statutes-amendment-act-2018.md#DLM7227109)
 
