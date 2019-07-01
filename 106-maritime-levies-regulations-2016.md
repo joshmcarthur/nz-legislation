@@ -10,9 +10,9 @@ gazetted: "2016-06-02"
 
 # Maritime Levies Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/106/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/106/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 July 2019
 
 Jerry Mateparae, Governor-General
 
@@ -55,8 +55,6 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659)
 
-**chartered fishing vessel** means a ship licensed under [Part 5](../../../act/public/1996/88-fisheries-act-1996.md#DLM396589) of the Fisheries Act 1996
-
 **deadweight** means the difference in tonnes between the displacement of the ship in water of specific gravity of 1.025 at the load waterline corresponding to the assigned summer load line and the lightweight of the ship
 
 **Director** means the Director of Maritime New Zealand
@@ -77,8 +75,6 @@ In these regulations, unless the context otherwise requires,—
 - (a) the inshore limits set out in Appendix 1 of Part 20 of the Maritime Rules; and
 - (b) in relation to a ship, the limits within the territorial sea assigned to the ship by a surveyor under rule 20.20 of the Maritime Rules
 
-**International Tonnage Certificate**, in relation to a New Zealand commercial ship, means the certificate issued under [section 41](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335706) of the Act that certifies the gross tonnage of the ship
-
 **invoice** means an invoice issued under [regulation 13](#DLM6800711)
 
 **levy year** means the 12-month period beginning on 1 July in any year
@@ -98,19 +94,14 @@ In these regulations, unless the context otherwise requires,—
 - (b) includes a commercial ship that is not registered under that Act but is required or entitled to be registered under that Act; and
 - (c) includes a foreign-registered commercial ship on demise charter to a New Zealand-based operator to which [section 198(1)(b)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 applies
 
-**New Zealand fishing ship** means a New Zealand commercial ship registered under [section 103](../../../act/public/1996/88-fisheries-act-1996.md#DLM396970) of the Fisheries Act 1996
-
-**New Zealand non-passenger ship** means a New Zealand commercial ship of 45 metres or more in length that proceeds beyond restricted limits, but does not include a New Zealand passenger ship or a New Zealand fishing ship
-
-**New Zealand passenger ship** means a New Zealand commercial ship that has a passenger capacity of more than 12 passengers and that—
-
-- (a) is 45 metres or more in length and proceeds beyond restricted limits; or
-- (b) is engaged on an international voyage
+**New Zealand non-SOLAS ship** means a New Zealand commercial ship other than a New Zealand SOLAS ship
 
 **New Zealand port** means—
 
 - (a) any place designated as a Customs port under [section 55](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039259) of the Customs and Excise Act 2018:
 - (b) any place within New Zealand waters where any ship is anchored or moored
+
+**New Zealand SOLAS ship** has the meaning given in [regulation 3A](#LMS228572)
 
 **New Zealand waters** means—
 
@@ -129,12 +120,19 @@ In these regulations, unless the context otherwise requires,—
 
 **overall length** has the same meaning as in [section 2(1)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
 
-**passenger capacity**, in relation to a foreign passenger ship or New Zealand passenger ship, means the maximum number of passengers that may be carried on a ship as set out in the relevant certificate
+**passenger capacity**, in relation to a passenger ship, means the maximum number of passengers that may be carried on a ship as set out in the relevant certificate
+
+**passenger ship** means—
+
+- (a) a New Zealand commercial ship that carries any passengers and does not proceed beyond restricted limits; or
+- (b) a New Zealand commercial ship that has a passenger capacity of more than 12 passengers and proceeds beyond restricted limits; or
+- (c) a foreign passenger ship
 
 **relevant certificate**, in relation to a ship, means—
 
 - (a) a Passenger Ship Safety Certificate and Record of Equipment issued in accordance with SOLAS:
 - (b) a New Zealand Ship Safety Certificate and Record of Equipment issued under the Maritime Rules:
+- (ba) a certificate issued under the maritime rules that specifies the maximum number of passengers that the ship may carry:
 - (c) an equivalent certificate issued under the laws of the country where the ship is registered
 
 **restricted limits** means—
@@ -148,7 +146,37 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **chartered fishing vessel**: revoked, on 1 July 2019, by [regulation 4(2)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **International Tonnage Certificate**: revoked, on 1 July 2019, by [regulation 4(2)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **New Zealand fishing ship**: revoked, on 1 July 2019, by [regulation 4(2)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **New Zealand non-passenger ship**: revoked, on 1 July 2019, by [regulation 4(2)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **New Zealand non-SOLAS ship**: inserted, on 1 July 2019, by [regulation 4(1)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **New Zealand passenger ship**: revoked, on 1 July 2019, by [regulation 4(2)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
 - Regulation 3 **New Zealand port** paragraph (a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 3 **New Zealand SOLAS ship**: inserted, on 1 July 2019, by [regulation 4(1)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **passenger capacity**: amended, on 1 July 2019, by [regulation 4(3)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **passenger ship**: inserted, on 1 July 2019, by [regulation 4(1)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 3 **relevant certificate** paragraph (ba): inserted, on 1 July 2019, by [regulation 4(4)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201500) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
+
+<a id="LMS228572"></a>
+
+#### 3A Meaning of New Zealand SOLAS ship
+
+In these regulations, unless the context otherwise requires, **New Zealand SOLAS ship** means a New Zealand commercial ship that—
+
+- (a) either—
+  - (i) is 45 metres or more in length and proceeds beyond restricted limits; or
+  - (ii) has a passenger capacity of more than 12 passengers and is engaged on an international voyage; and
+- (b) is either—
+  - (i) certified as a SOLAS ship; or
+  - (ii) a ship in relation to which a New Zealand Ship Safety Certificate has been issued under the maritime rules; and
+- (c) is not registered as a fishing vessel under [section 103](../../../act/public/1996/88-fisheries-act-1996.md#DLM396970) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2019, by [regulation 5](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201503) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
 
 </details>
 
@@ -165,7 +193,13 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 Except as provided in [regulation 6](#DLM6843809) and in the Act, maritime levies are payable for—
 
 - (a) every commercial ship that enters a New Zealand port or operates in New Zealand waters; and
-- (b) every river raft that operates in New Zealand waters for hire or reward.
+- (b) every commercial raft to which Part 81 of the maritime rules applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(b): replaced, on 1 July 2019, by [regulation 6](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201504) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
 
 <a id="DLM6843809"></a>
 
@@ -176,13 +210,24 @@ Except as provided in [regulation 6](#DLM6843809) and in the Act, maritime levie
 - (a) ships that put in to any New Zealand port—
   - (i) because of stress of weather; or
   - (ii) because of, or to repair, damage:
-- (b) ships used in searching for or rendering emergency assistance to any person or ship:
-- (c) pleasure craft.
+- (b) ships that are used in searching for or rendering emergency assistance to any person or ship (and that would not otherwise be liable for a maritime levy):
+- (c) pleasure craft:
+- (d) New Zealand commercial ships—
+  - (i) for which a maritime document is not required; and
+  - (ii) that are operated as part of an adventure activity registered under the [Health and Safety at Work (Adventure Activities) Regulations 2016](19-health-and-safety-at-work-adventure-activities-regulations-2016.md#DLM6725702).
 
 (2) However, the exemption specified in subclause 1(a) applies only if—
 
 - (a) no passenger permanently embarks or disembarks; and
 - (b) no cargo (other than fuel or supplies intended for use on board) is loaded or permanently unloaded.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(b): amended, on 1 July 2019, by [regulation 7(1)(a)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201505) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 6(1)(b): amended, on 1 July 2019, by [regulation 7(1)(b)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201505) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+- Regulation 6(1)(d): inserted, on 1 July 2019, by [regulation 7(2)](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201505) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
 
 <a id="DLM6843810"></a>
 
@@ -200,46 +245,127 @@ Except as provided in [regulation 6](#DLM6843809) and in the Act, maritime levie
 
 <a id="DLM6843811"></a>
 
-#### 8 Rates of maritime levies for foreign ships
+#### 8 Maritime levies for foreign commercial ships: Part 1 of Schedule 2
 
-The rates of the maritime levies payable for foreign ships for any levy year are specified in [Part 1](#DLM6843819) of Schedule 2, and the maritime levies must be calculated,—
+(1) A maritime levy is payable for a foreign commercial ship in relation to each visit by the ship to a New Zealand port in the levy year.
 
-- (a) for a foreign non-passenger ship with a summer load line,—
-  - (i) in relation to the first New Zealand port that the ship visits on each voyage in any levy year, by multiplying the deadweight tonnage of the ship by the amount specified for that category in the first table; and
-  - (ii) in relation to each New Zealand port that the ship subsequently visits on that voyage in that levy year, by multiplying the deadweight tonnage of the ship by the amount specified for that category in the first table:
-- (b) for a foreign non-passenger ship without a summer load line,—
-  - (i) in relation to the first New Zealand port that the ship visits on each voyage in any levy year, by multiplying the deadweight tonnage of the ship by the amount specified for that category in the second table; and
-  - (ii) in relation to each New Zealand port that the ship subsequently visits on that voyage in that levy year, by multiplying the deadweight tonnage of the ship by the amount specified for that category in the second table:
-- (c) for a foreign passenger ship, by multiplying the passenger capacity of the ship by the amount specified in the third table.
+(2) The levy for each port visit by a ship of a class specified in column 1 of the table in [Part 1](#LMS228794) of Schedule 2 during a levy year specified in column 2 of that table must be calculated in accordance with the following formula:
+
+(g x c3) + (d x c4) + (p x c5) = $L
+
+where—
+
+*g* is the gross tonnage of the ship
+
+*d* is the deadweight tonnage of the ship
+
+*p* is the passenger capacity of the ship
+
+*c3* is the relevant gross tonnage rate specified in column 3 of the table
+
+*c4* is the relevant deadweight tonnage rate specified in column 4 of the table
+
+*c5* is the relevant passenger capacity rate specified in column 5 of the table
+
+*$L* is the levy payable
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 1 July 2019, by [regulation 8](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201512) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
 
 <a id="DLM6843812"></a>
 
-#### 9 Rates of maritime levies for New Zealand ships
+#### 9 Maritime levies for New Zealand commercial ships: Part 2 of Schedule 2
 
-The rates of the maritime levies payable for New Zealand ships for any levy year are specified in [Part 2](#DLM6843826) of Schedule 2, and the maritime levies must be calculated,—
+(1) A maritime levy is payable in each levy year for the following ships:
 
-- (a) for a New Zealand non-passenger ship, by multiplying the deadweight tonnage of the ship by the amount specified for that category:
-- (b) for a New Zealand passenger ship, by multiplying the passenger capacity of the ship by the amount specified for that category.
+- (a) a New Zealand SOLAS ship:
+- (b) a New Zealand non-SOLAS ship that is 24 metres or more in length:
+- (c) a New Zealand non-SOLAS ship that is less than 24 metres in length.
+
+(2) The maritime levy for a New Zealand SOLAS ship that is of a class specified in column 1 of the table in [Part 2](#LMS228796) of Schedule 2 in relation to a levy year specified in column 2 of that table must be calculated in accordance with the following formula:
+
+(g x c3) + (d x c5) + (p x c6) = $L
+
+where—
+
+*g* is the gross tonnage of the ship
+
+*d* is the deadweight tonnage of the ship
+
+*p* is the passenger capacity of the ship (if the ship is a passenger ship)
+
+*c3* is the relevant gross tonnage rate specified in column 3 of the table
+
+*c5* is the relevant deadweight tonnage rate specified in column 5 of the table
+
+*c6* is the relevant passenger capacity rate specified in column 6 of the table (if applicable)
+
+*$L* is the levy payable
+
+(3) The maritime levy for a New Zealand non-SOLAS ship that is 24 metres or more in length and that is of a class specified in column 1 of the table in [Part 2](#LMS228796) of Schedule 2 in relation to a levy year specified in column 2 of that table must be calculated in accordance with the following formula:
+
+(g x c3) + (p x c6) = $L
+
+where—
+
+*g* is the gross tonnage of the ship
+
+*p* is the passenger capacity of the ship (if the ship is a passenger ship)
+
+*c3* is the relevant gross tonnage rate specified in column 3 of the table
+
+*c6* is the relevant passenger capacity rate specified in column 6 of the table (if applicable)
+
+*$L* is the levy payable
+
+(4) The maritime levy for a New Zealand non-SOLAS ship that is less than 24 metres in length and that is of a class specified in column 1 of the table in [Part 2](#LMS228796) of Schedule 2 in relation to a levy year specified in column 2 of that table must be calculated in accordance with the following formula:
+
+(l x c4) + (p x c6) = $L
+
+where—
+
+*l* is the overall length of the ship
+
+*p* is the passenger capacity of the ship (if the ship is a passenger ship)
+
+*c4* is the relevant length rate specified in column 4 of the table
+
+*c6* is the relevant passenger capacity rate specified in column 6 of the table (if applicable)
+
+*$L* is the levy payable
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: replaced, on 1 July 2019, by [regulation 8](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201512) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
 
 <a id="DLM6843813"></a>
 
 #### 10 Rates of maritime levies for New Zealand commercial river rafts, New Zealand fishing ships, and other New Zealand commercial ships
 
-(1) The rates of the maritime levies payable for New Zealand commercial river rafts, New Zealand fishing ships, or other New Zealand commercial ships not referred to in [regulation 9](#DLM6843812), for any levy year, are specified in [Part 3](#DLM6843828) of Schedule 2, and the maritime levies must be calculated,—
+<details><summary>Amendment history</summary>
 
-- (a) for a New Zealand fishing ship, by multiplying the overall length of the ship in metres or the gross tonnage of the ship by the amount specified for that category, whichever produces the greater rate:
-- (b) for a New Zealand commercial river raft, by multiplying the overall length of the ship in metres or the gross tonnage of the ship by the amount specified for that category, whichever produces the greater rate:
-- (c) for any other New Zealand commercial ship, by multiplying the overall length of the ship in metres or the gross tonnage of the ship or the deadweight tonnage of the ship by the amount specified for that category, whichever produces the greatest rate.
+- Regulation 10: revoked, on 1 July 2019, by [regulation 9](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201513) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
 
-(2) Maritime levies for New Zealand ships and vessels referred to in subclause (1) for which no international tonnage certificate is held must, in all cases, be calculated by reference to the overall length of the ship or vessel.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6843814"></a>
 
 #### 11 Rates of maritime levies for chartered fishing vessels
 
-(1) For a chartered fishing vessel, maritime levies are payable for every month or part of a month during which the vessel is or remains in operation in New Zealand waters.
+<details><summary>Amendment history</summary>
 
-(2) The amount payable must be calculated at a monthly rate of one-twelfth of the rate payable in accordance with [regulation 10(1)(a)](#DLM6843813).
+- Regulation 11: revoked, on 1 July 2019, by [regulation 9](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201513) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6800700"></a>
 
@@ -255,10 +381,13 @@ The rates of the maritime levies payable for New Zealand ships for any levy year
 
 *b* is the number of whole months remaining before the next 1 July, from and including, the date on which the ship becomes a ship in respect of which maritime levies are payable.
 
-(2) This regulation—
+(2) This regulation applies to maritime levies that are payable on an annual basis.
 
-- (a) applies to maritime levies that are payable on an annual basis; but
-- (b) does not apply to any chartered fishing vessel.
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): replaced, on 1 July 2019, by [regulation 10](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201514) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
 
 <a id="DLM6800711"></a>
 
@@ -326,7 +455,7 @@ Any maritime levy that is payable under these regulations must be paid to the Di
 
 #### 19 Refunds or waivers of maritime levies
 
-(1) This regulation applies to ships for which maritime levies have been paid or are payable under [regulation 8](#DLM6843811), [9](#DLM6843812), [10](#DLM6843813), or [11](#DLM6843814).
+(1) This regulation applies to ships for which maritime levies have been paid or are payable under [regulation 8](#DLM6843811) or [9](#DLM6843812).
 
 (2) The Director must, on receipt of a written application, refund to the person who paid the maritime levies the appropriate proportion of those maritime levies, or, if the maritime levies have not been paid, waive the appropriate proportion of the maritime levies otherwise payable if the Director is satisfied that a ship has, for a period of 3 consecutive months or more, been—
 
@@ -343,6 +472,12 @@ Any maritime levy that is payable under these regulations must be paid to the Di
 - (b) to grant any waiver of maritime levies unless a written application for the waiver is made within 12 months of the date on which payment of the maritime levies was due.
 
 (6) The Director may waive a maritime levy (in whole or in part) if the amount of the maritime levy is less than the reasonable cost of recovering it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 1 July 2019, by [regulation 11](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201515) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
+
+</details>
 
 <a id="DLM6800739"></a>
 
@@ -374,64 +509,55 @@ There are no transitional, savings, or related provisions relating to these regu
 
 <a id="DLM6843818"></a>
 
-## Schedule 2 Levies
+## Schedule 2 Maritime levies
 
-[rr 8](#DLM6843811), [9](#DLM6843812), [10](#DLM6843813)
+[rr 8](#DLM6843811), [9](#DLM6843812)
 
-<a id="DLM6843819"></a>
+<details><summary>Amendment history</summary>
 
-## Part 1 Foreign ships
+- Schedule 2: replaced, on 1 July 2019, by [regulation 12](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201516) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
 
-<a id="DLM6843820"></a>
+</details>
 
-### Subpart Foreign non-passenger ship with summer load line
+<a id="LMS228794"></a>
 
-|  |  |
-| --- | --- |
-| **Category** | **Rate per tonne (cents)** |
-| Deadweight tonne (first visit to New Zealand port) | 11.08 |
-| Deadweight tonne (each subsequent visit to New Zealand port) | 3.76 |
+### Part 1 Foreign commercial ships
 
-<a id="DLM6843822"></a>
+<details><summary>Amendment history</summary>
 
-### Subpart Foreign non-passenger ship without summer load line
+- Schedule 2 Part 1: replaced, on 1 July 2019, by [regulation 12](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201516) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
 
-|  |  |
-| --- | --- |
-| **Category** | **Rate per tonne (cents)** |
-| Deadweight tonne (first visit to New Zealand port) | 15.35 |
-| Deadweight tonne (each subsequent visit to New Zealand port) | 3.84 |
+</details>
 
-<a id="DLM6843824"></a>
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Column 1** | **Column 2** | **Column 3** | **Column 4** | **Column 5** |
+| **Class of ship** | **Levy year** | **Gross tonnage rate ($)** | **Deadweight tonnage rate ($)** | **Passenger capacity rate ($)** |
+| Passenger | 2019–20 <br>to 2021–22 | 0.0836 | 0.0075 | 1.6848 |
+|  | 2022–23 <br>to 2024–25 | 0.1004 | 0.0082 | 2.0248 |
+| Non-passenger | 2019–20 <br>to 2021–22 | 0.1078 | 0.0087 | – |
+|  | 2022–23 <br>to 2024–25 | 0.1178 | 0.0095 | – |
 
-### Subpart Foreign passenger ship
+<a id="LMS228796"></a>
 
-|  |  |
-| --- | --- |
-| **Category** | **Rate per passenger ($)** |
-| Passenger | 3.09 |
+### Part 2 New Zealand commercial ships
 
-<a id="DLM6843826"></a>
+<details><summary>Amendment history</summary>
 
-## Part 2 New Zealand ships
+- Schedule 2 Part 2: replaced, on 1 July 2019, by [regulation 12](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201516) of the Maritime Levies Amendment Regulations 2019 (LI 2019/109).
 
-| **Category** | **Rate per tonne or passenger ($)** |
-| --- | --- |
-| Deadweight tonne | 2.46 |
-| Passenger | 238.14 |
+</details>
 
-<a id="DLM6843828"></a>
-
-## Part 3 New Zealand commercial river rafts, New Zealand fishing ships, and other New Zealand commercial ships
-
-|  |  |  |
-| --- | --- | --- |
-| **Category** | **Measurement unit** | **Rate per measurement unit ($)** |
-| New Zealand fishing ship | Metre | 13.70 |
-| New Zealand fishing ship | Gross tonne | 4.11 |
-| Commercial river raft and other commercial ships | Metre | 17.11 |
-| Commercial river raft and other commercial ships | Gross tonne | 5.14 |
-| Other commercial ships | Deadweight tonne | 2.62 |
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Column 1** | **Column 2** | **Column 3** | **Column 4** | **Column 5** | **Column 6** |
+| **Class of ship** | **Levy year** | **Gross tonnage rate ($)** | **Overall length rate ($)** | **Deadweight tonnage rate ($)** | **Passenger capacity rate ($)** |
+| NZ SOLAS | 2019–20 <br>to 2021–22 | 7.1327 |  | 0.4216 | 42.7515 |
+|  | 2022–23 <br>to 2024–25 | 7.7931 |  | 0.4607 | 46.7100 |
+| NZ non-SOLAS (24 m or more in length) | 2019–20 <br>to 2021–22 | 7.5215 |  | – | 16.0538 |
+|  | 2022–23 <br>to 2024–25 | 8.2197 |  | – | 17.5403 |
+| NZ non-SOLAS (less than 24 m in length) | 2019–20 <br>to 2021–22 |  | 13.8886 | – | 16.0538 |
+|  | 2022–23 <br>to 2024–25 |  | 15.1746 | – | 17.5403 |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -454,5 +580,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Maritime Levies Amendment Regulations 2019](../2019/109-maritime-levies-amendment-regulations-2019.md#LMS201480) (LI 2019/109)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
