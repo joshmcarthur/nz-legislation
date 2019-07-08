@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2019-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2019
+**Version as at:** 8 July 2019
 
 **Assent:** 20 December 1994
 
@@ -82,7 +82,7 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 **activities undertaken as an airport operator**, in [section 42](#DLM351328), has the meaning given to airport operator activities in [section HR 7](../2007/97-income-tax-act-2007.md#DLM1517669) of the Income Tax Act 2007
 
-**agency** is defined in section 18E(6) for the purposes of that section and section 18F
+**agency** is defined in [section 18E(6)](#LMS181144) for the purposes of that section and [section 18F](#LMS181148)
 
 **amount payable** is defined in [section 157(10)](#DLM356984) for the purposes of that section
 
@@ -12863,7 +12863,7 @@ In this Part—
 
 (1B) The Commissioner may make a binding ruling on how the record-keeping requirements of this Act apply. The provisions are—
 
-- (a) section 15M:
+- (a) [section 15M](#DLM1253864):
 - (b) [section 17G](#LMS181090):
 - (c) [section 22](#DLM350462):
 - (d) [section 22AA](#LMS191640):
@@ -19926,6 +19926,7 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 <details><summary>Amendment history</summary>
 
 - Section 142AB: inserted, on 1 April 2018, by [section 359](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175803) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142AB: so far as it relates to income tax (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), brought into force, on 18 July 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/21-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2019.md#LMS154962) of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2019 (LI 2019/21).
 - Section 142AB: so far as it relates to goods and services tax, brought into force, on 18 June 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md#LMS40506) of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018 (LI 2018/73).
 
 </details>
@@ -24497,7 +24498,7 @@ This section and any unexpired regulations made under this section expire and ar
 (8) For the purposes of subsections (2) and (4), and despite the relevant commencement provisions in [section 2](#DLM348351),—
 
 - (a) [sections 17(2) and (3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225), [20](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175231), [153](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175404), [158](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175409), [159](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175410), [191](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175440), [196](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175444), [203](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175457), [207 to 209](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175461), [239](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175491), [240](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175494), [243(20), (24), (26), (53), and (54)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498), [261(2), (5), (13), and (26)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611), [267](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175656), [272](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175661), [274 to 276](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175665), [279](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175693), [280](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175703), [303](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175751), [313](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175760), [315](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175761), [334](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175781), [352 to 357](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797), [360](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175806), [363 to 367](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175809), [372(1)(a) to (c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821), [374 to 380](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825), [383 to 388](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175839), and [406](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12394) of the amendment Act are treated as having a commencement date of 1 April 2018 and as applying for, or in relation to, an employer from the date on which they choose to apply the relevant provisions:
-- (b) the due dates for employment income information under sections 23E to 23I do not apply in the transitional period for the purposes of determining a penalty under [section 139A(6) to (8)](#DLM356114) or [142](#DLM356638).
+- (b) the due dates for employment income information under [sections 23E to 23I](#LMS191839) do not apply in the transitional period for the purposes of determining a penalty under [section 139A(6) to (8)](#DLM356114) or [142](#DLM356638).
 
 (9) An employer who makes an election under subsection (2) may not revert to the provisions for the delivery of the employer monthly schedule and PAYE income payment form under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and must continue to apply the provisions of the amendment Act for the remainder of the transitional period unless the employer and Commissioner agree otherwise. As a consequence, the early commencement and application dates set out in subsection (8) no longer apply.
 
@@ -27308,6 +27309,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Taxation (New Due Date for New and Increased Assessments) Commencement Order 2019](../../../secondary-legislation/pco-drafted/2019/21-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2019.md#LMS154958) (LI 2019/21)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 82–106](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850)
 
