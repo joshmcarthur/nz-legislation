@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2019-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 31 July 2019
 
 **Assent:** 17 December 1986
 
@@ -651,7 +651,9 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 
 (1D) The requirement that the landlord’s statement under subsection (1A) or (1CA) be signed by the landlord is in addition to the requirement under [section 13(1)](#DLM95022) that the landlord sign the tenancy agreement.
 
-(1DA) The requirement that the landlord’s statement under subsection (1CB) be signed by the landlord is in addition to the requirement under [section 13B(1)](#DLM95026) that the landlord sign the variation or renewal.
+(1DA) However, the landlord’s statements under subsections (1A) and (1CA) can be combined, with the landlord signing once to confirm both statements (in addition to the landlord signing the tenancy agreement).
+
+(1DB) The requirement that the landlord’s statement under subsection (1CB) be signed by the landlord is in addition to the requirement under [section 13B(1)](#DLM95026) that the landlord sign the variation or renewal.
 
 (1E) The landlord’s statement under subsection (1A), (1CA), or (1CB) does not affect the landlord’s duties in respect of insulation or the healthy homes standards under [section 45(1)](#DLM95099) or [66I(1)](#DLM3283910) or otherwise.
 
@@ -679,7 +681,9 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - Section 13A(1CB): inserted, on 1 July 2019, by [section 4(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 13A(1D): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1D): amended, on 1 July 2019, by [section 4(3)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
-- Section 13A(1DA): inserted, on 1 July 2019, by [section 4(4)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 13A(1DA): inserted, on 31 July 2019, by [section 5(2)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS12450) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 13A(1DB): inserted, as section 13A(1DA), on 1 July 2019, by [section 4(4)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 13A(1DB) subsection number: replaced, on 31 July 2019, by [section 5(1)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS12450) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 13A(1E): replaced, on 1 July 2019, by [section 4(5)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 13A(1F): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1F)(a): amended, on 1 July 2019, by [section 4(6)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512913) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
@@ -5834,13 +5838,65 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 <a id="LMS215508"></a>
 
-#### 138C Powers to make regulations under sections 138A and 138B not limited by other enactments
+#### 138C Regulations in respect of contaminants and contaminated premises
 
-To avoid doubt, nothing in the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or in any other enactment relating to buildings, health, or safety, limits the provision that may be made by regulations under [section 138A](#DLM6866584) or [138B](#DLM6866586).
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing substances, or classes of substances, as contaminants for the purposes of this Act.
+
+(2) Before making a recommendation for the purposes of subsection (1), the Minister must be satisfied that the substance may be harmful to the health of persons.
+
+(3) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) prescribing maximum acceptable levels, or a means of calculating maximum acceptable levels, of contaminants for premises for the purposes of the definition of contaminated:
+- (b) prescribing maximum inhabitable levels of contaminants for premises for the purpose of section 59B:
+- (c) imposing on landlords requirements in respect of contaminants for the purposes of [section 45(1)(bd)](#DLM95099) or [66I(1)(bc)](#DLM3283910):
+- (d) prescribing methods for carrying out tests for the presence of contaminants in premises (including for testing premises, taking samples for testing, testing of samples, establishing levels of contaminants present in premises, and who is authorised to carry out the tests or parts of the tests):
+- (e) prescribing decontamination processes (which may extend to pre-decontamination and post-decontamination assessment, sampling, and testing, and may include who is authorised to carry out processes or parts of processes):
+- (f) prescribing, for the purposes of [section 45(1AAB)(b)](#DLM95099) or [66I(1B)(b)](#DLM3283910), additional rules about how decontamination of premises is to be carried out while the landlord continues to provide the premises to the tenant (for example, periods (or means of calculating periods) within which processes or parts of processes must be begun or completed):
+- (g) prescribing processes and duties for the purposes of [section 62(3A)](#DLM95531) (which relates to abandoned goods on contaminated premises).
+
+(4) Regulations under this section may make different provision for different cases on any differential basis, including—
+
+- (a) contaminants or classes of contaminants:
+- (b) spaces, materials, or other aspects of premises or goods, or for different descriptions of premises or goods:
+- (c) levels of contamination:
+- (d) without limiting paragraph (b), ways in which premises or goods, or spaces or materials or other aspects (for example, surfaces) of premises or goods, may have or may become contaminated.
+
+(5) The requirements that may be imposed by regulations under subsection (3)(c) include the following (for example):
+
+- (a) requirements to test premises for the presence of contaminants in certain circumstances:
+- (b) requirements to use the methods prescribed, or parts of those prescribed methods, for carrying out tests or parts of tests for the presence of contaminants in premises, in all or in certain circumstances:
+- (c) requirements to use prescribed decontamination processes if decontaminating premises.
+
+(6) Requirements under subsection (5)(a) may apply to, or may be different for, different stages of tenancies (for example, at the commencement of or during a tenancy).
+
+(7) Regulations under this section, including requirements imposed by regulations under this section, may be subject to exceptions.
+
+(8) Regulations under subsection (3)(g) may—
+
+- (a) require compliance with, or otherwise incorporate, [sections 62(3)](#DLM95531) and [62A to 62D](#DLM3280861)—
+  - (i) in whole or in part; and
+  - (ii) with modifications, additions, or variations specified in the regulations; and
+- (b) without limiting the generality of the above, permit the landlord to decontaminate abandoned goods and deduct from the proceeds of sale the costs of decontaminating the goods that were reasonably incurred by the landlord.
+
+(9) In this section, **premises** includes facilities.
 
 <details><summary>Amendment history</summary>
 
-- Section 138C: inserted, on 1 July 2019, by [section 6](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512909) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 138C: replaced, on 31 July 2019, by [section 47](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247581) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237269"></a>
+
+#### 138D Powers to make regulations under sections 138A to 138C not limited by other enactments, etc
+
+(1) To avoid doubt, nothing in the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or in any other enactment relating to buildings, health, or safety, limits the provision that may be made by regulations under [section 138A](#DLM6866584), [138B](#DLM6866586), or [138C](#LMS215508).
+
+(2) Regulations under [section 138B(1)](#DLM6866586) may provide that a provision of any regulations in force under [section 120C](../1956/65-health-act-1956.md#DLM308431) of the Health Act 1956 that relates to any matter referred to in section 138B(2) does not apply in relation to premises (read in accordance with section 138B(7)) that are subject to tenancies.
+
+<details><summary>Amendment history</summary>
+
+- Section 138D: inserted, on 31 July 2019, by [section 47](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247581) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -6138,6 +6194,145 @@ In this Part, **HHG Act** means the [Healthy Homes Guarantee Act 2017](../2017/4
 - (b) any tenancy agreement entered into before that date (whether the tenancy agreement took effect before or takes effect on or after that date); or
 - (c) any assignment or subletting if the landlord consented to the assignment or subletting before that date (whether the assignment or subletting took effect before or takes effect on or after that date); or
 - (d) any amount that is charged in relation to a subletting, if the Tribunal consented to the charge before that date.
+
+<a id="LMS237240"></a>
+
+## Part 4 Provisions relating to Residential Tenancies Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237227"></a>
+
+#### 15 Interpretation
+
+In this Part,—
+
+**2019 Amendment Act** means the [Residential Tenancies Amendment Act 2019](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247504)
+
+**amendment** means an amendment to this Act made by a provision of the 2019 Amendment Act
+
+**commencement date**, in relation to an amendment, means the date on which the provision of the 2019 Amendment Act that makes the amendment comes into force
+
+**tenancy** includes a tenancy to which this Act applies as a result of [section 4(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247520) of the 2019 Amendment Act (which replaces the definition of residential premises in [section 2(1)](#DLM94283)) and that subsists on the date on which that amendment came into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 15: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237228"></a>
+
+#### 16 Existing tenancies, etc
+
+(1) An amendment applies to a tenancy whether the tenancy commences before, on, or after the commencement date.
+
+(2) This clause is subject to [clause 19](#LMS237236).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 16: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237229"></a>
+
+#### 17 New unlawful acts
+
+An amendment that creates a new unlawful act does not apply to acts or omissions before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 17: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237230"></a>
+
+#### 18 Proceedings that have commenced
+
+An amendment does not apply to proceedings commenced before the Tribunal before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 18: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237236"></a>
+
+#### 19 Application of insurance and tenant liability provisions to social housing provider tenancies under existing Property Law Act 2007 leases
+
+(1) This clause applies only in circumstances where—
+
+- (a) Housing New Zealand Corporation or a registered community housing provider (a **housing provider**) is the landlord of residential premises that are the subject of a tenancy agreement; and
+- (b) the housing provider is a lessee of those premises under a lease—
+  - (i) to which the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) applies; and
+  - (ii) that was entered into before the date on which [section 5](../2019/37-residential-tenancies-amendment-act-2019.md#LMS12450) of the 2019 Amendment Act came into force (and including any renewal term commencing on or after that date if the right of renewal existed in the lease before that date); and
+- (c) the housing provider has no legally enforceable right to require the lessor under that lease to provide the housing provider with the information that the housing provider would need to possess in order to be able to comply with the insurance information sections.
+
+(2) If this clause applies,—
+
+- (a) the insurance information sections do not apply to the housing provider; and
+- (b) for the purpose of determining the tenant’s liability under section 49B(2), the premises are treated as not insured against the destruction or damage (so that the applicable limit in section 49B(3)(b) applies).
+
+(3) In this clause,—
+
+**insurance information sections** means—
+
+- (a) [section 13A(2) to (4)](#DLM95024) (as inserted by [section 5](../2019/37-residential-tenancies-amendment-act-2019.md#LMS12450) of the 2019 Amendment Act); and
+- (b) [section 45(2B) to (2D)](#DLM95099) (as inserted by [section 7](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231181) of the 2019 Amendment Act); and
+- (c) [section 66J(5) to (7)](#DLM3283911) (as inserted by [section 15](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231182) of the 2019 Amendment Act)
+
+**registered community housing provider** has the same meaning as in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 19: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237237"></a>
+
+#### 20 Transitional provision for continuing tenancy agreement when circumstances in clause 19 cease applying
+
+(1) This clause applies if [clause 19](#LMS237236) ceases to apply but the tenancy agreement is continuing, and the tenancy agreement was entered into on or after the date on which [section 13A(2)](#DLM95024) (as inserted by [section 5](../2019/37-residential-tenancies-amendment-act-2019.md#LMS12450) of the 2019 Amendment Act) came into force.
+
+(2) For the purpose of [section 13A(3)](#DLM95024), the tenancy agreement is treated as having been entered into before section 13A(2) came into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 20: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237238"></a>
+
+#### 21 Application of section 56A(1) to existing tenancies
+
+Section 56A(1) (as inserted by [section 12](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247543) of the 2019 Amendment Act) applies to a tenant of a tenancy of premises that are unlawful residential premises immediately after the commencement of section 56A(1) as if the tenancy had started on commencement of that section.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 21: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS237239"></a>
+
+#### 22 Application of section 78A to certain work orders
+
+Section 78A (as inserted by [section 19](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247551) of the 2019 Amendment Act) does not apply to subsequent proceedings taken for enforcement of a work order made in a matter for which proceedings commenced before the Tribunal before the date on which that section comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 22: inserted, on 31 July 2019, by [section 23](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247557) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
 
 <a id="DLM96428"></a>
 
@@ -6543,6 +6738,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Tenancies Amendment Act 2019](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247504) (2019 No 37)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 17](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374568)
 
