@@ -9,7 +9,7 @@ assent: "2019-07-31"
 
 # Ngāti Rangi Claims Settlement Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2019-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/40-ngati-rangi-claims-settlement-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/40/en/2019-07-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 31 July 2019
 
@@ -171,7 +171,7 @@ This Act binds the Crown.
 
 **Te Tiriti o Waitangi**
 
-(2) E whakaae ana te Karauna i te wā i waitohutia e ngā rangatira o Ngāti Rangi te Tiriti o Waitangi he whakaū tērā i tō rātou mana motuhake me te tino rangatiranga. E whakaae ana te Karauna e whai ana a Ngāti Rangi ki te whakaū i tōna mana motuhake me te whiri i ngā taura here ki te Karauna, engari, kāore te Karauna i ū ki te whakahōnore i taua whanaungatanga, nā konei, i takahia ngā mōtika o Ngāti Rangi i raro i te Tiriti o Waitangi.
+(2) E whakaae ana te Karauna i te wā i waitohutia e ngā rangatira o Ngāti Rangi te Tiriti o Waitangi he whakaū tērā i tō rātou mana motuhake me te tino rangatiratanga. E whakaae ana te Karauna e whai ana a Ngāti Rangi ki te whakaū i tōna mana motuhake me te whiri i ngā taura here ki te Karauna, engari, kāore te Karauna i ū ki te whakahōnore i taua whanaungatanga, nā konei, i takahia ngā mōtika o Ngāti Rangi i raro i te Tiriti o Waitangi.
 
 **Ngā Ture Hoia**
 
@@ -2059,9 +2059,9 @@ In this subpart and [Schedule 4](#LMS48552),—
 
 (1) Two members of Te Pae Ao must be appointed by the trustees and 2 members must be appointed by the Director-General.
 
-(2) A member is not appointed unless the appointer gives written notice to the other appointer—
+(2) A member is not appointed unless the appointer gives written notice to the other appointer of—
 
-- (a) of the members proposed for the committee, with the full name, address, and other contact details of each person proposed; and
+- (a) the members proposed for the committee, with the full name, address, and other contact details of each person proposed; and
 - (b) the date on which the appointment takes effect, which must not be earlier than the date of the notice.
 
 (3) A member may,—
@@ -2437,7 +2437,7 @@ For the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987
 
 <a id="LMS48368"></a>
 
-#### 115 Purpose of Ngā Wai Tōtā
+#### 115 Purposes of Ngā Wai Tōtā
 
 The purposes of Ngā Wai Tōtā are to—
 
@@ -4071,10 +4071,10 @@ Each relevant local authority must ensure that Te Tāhoratanga is available for 
 
 (3) If Ngā Wai Tōtā considers, as a result of the review, that Te Tāhoratanga should be amended in a material way, the amendment must be prepared and approved in accordance with [clauses 2](#LMS48566) and [3](#LMS48567), with all necessary modifications, as if the review of the document were the preparation of the draft Te Tāhoratanga.
 
-(4) If Ngā Wai Tōtā considers that Te Tāhoratanga should be amended in a way that is not material, Ngā Wai Tōtā—
+(4) If Ngā Wai Tōtā considers that Te Tāhoratanga should be amended in a way that is not material, Ngā Wai Tōtā may—
 
-- (a) may approve the amendment; and
-- (b) give public notice of the amendment in accordance with [clause 4(1)](#LMS48568).
+- (a) approve the amendment; and
+- (b) give public notice of the amendment in accordance with [clause 4](#LMS48568).
 
 <a id="LMS48580"></a>
 
