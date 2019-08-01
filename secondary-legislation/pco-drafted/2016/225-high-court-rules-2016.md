@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 1 August 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -4619,11 +4619,12 @@ Any affidavit in support of the application must be filed at the same time as th
 - (a) dismissing the application; or
 - (b) if 1 or more orders have been made by the court in reliance on the application, rescinding those orders.
 
-(5) This rule does not apply to an application for a grant of letters of administration without notice (*see* [rule 27.4](#DLM6952857)).
+(5) This rule does not apply to an application for a grant of administration without notice (*see* [rule 27.4](#DLM6952857)).
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.23: replaced, on 1 September 2017, by [rule 15](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374027) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 7.23(5): amended, on 1 August 2019, by [rule 4](../2019/150-high-court-amendment-rules-2019.md#LMS214583) of the High Court Amendment Rules 2019 (LI 2019/150).
 
 </details>
 
@@ -7140,7 +7141,7 @@ When a party who has given an undertaking under [rule 9.26(1)(b)(ii)](#DLM695187
 
 #### 9.30 Order for medical examination
 
-(1) An order under [section 100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act may be made—
+(1) An order under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act may be made—
 
 - (a) at any time after the time for filing a statement of defence to the plaintiff’s statement of claim has expired, on the application of any party to the proceeding; or
 - (b) by the court on its own initiative.
@@ -7149,11 +7150,17 @@ When a party who has given an undertaking under [rule 9.26(1)(b)(ii)](#DLM695187
 
 1908 No 89 Schedule 2 r 318
 
+<details><summary>Amendment history</summary>
+
+- Rule 9.30(1): amended, on 1 August 2019, by [rule 5](../2019/150-high-court-amendment-rules-2019.md#LMS214584) of the High Court Amendment Rules 2019 (LI 2019/150).
+
+</details>
+
 <a id="DLM6951885"></a>
 
 #### 9.31 Report
 
-When an order is made under [section 100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act the court may require a medical practitioner making the examination—
+When an order is made under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act the court may require a medical practitioner making the examination—
 
 - (a) to furnish to the court, within the time specified in the order, a report in writing setting out—
   - (i) the medical practitioner’s clinical findings; and
@@ -7162,6 +7169,12 @@ When an order is made under [section 100(1)](https://github.com/joshmcarthur/nz-
 - (b) to deliver, within the same time, a copy of the report to the party (if any) who applied for the order.
 
 1908 No 89 Schedule 2 r 319
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.31: amended, on 1 August 2019, by [rule 6](../2019/150-high-court-amendment-rules-2019.md#LMS214585) of the High Court Amendment Rules 2019 (LI 2019/150).
+
+</details>
 
 <a id="DLM6951886"></a>
 
@@ -8560,6 +8573,22 @@ Duplicates of a judgment, with the word duplicate on the front page, may be issu
 - (d) do whatever is necessary, up to and including the sealing of judgment.
 
 1908 No 89 Schedule 2 r 543
+
+<a id="LMS236997"></a>
+
+#### 11.8A Further submissions after end of hearing but before judgment
+
+(1) This rule applies after a proceeding or an application has been heard but before judgment has been given.
+
+(2) A party may file a memorandum seeking leave to make further submissions.
+
+(3) The Judge responsible for the judgment may grant leave to a party to make further submissions.
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.8A: inserted, on 1 August 2019, by [rule 7](../2019/150-high-court-amendment-rules-2019.md#LMS214587) of the High Court Amendment Rules 2019 (LI 2019/150).
+
+</details>
 
 <a id="DLM6952044"></a>
 
@@ -12109,7 +12138,7 @@ Applications to the court under the following enactments must be made by origina
 
 - (a) the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 and [clause 5](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 of that Act):
 - (b) [section 21(1)(a) and (b)](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309939) and [Parts 3](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309953), [4](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309966), and [5](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309982) of the Charitable Trusts Act 1957:
-- (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), and [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
+- (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [329](../../../act/public/1993/105-companies-act-1993.md#DLM322857), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
 - (d) [sections 34](../../../act/public/2006/38-coroners-act-2006.md#DLM377556), [41](../../../act/public/2006/38-coroners-act-2006.md#DLM377574), [75](../../../act/public/2006/38-coroners-act-2006.md#DLM377817), [95](../../../act/public/2006/38-coroners-act-2006.md#DLM377840), [97](../../../act/public/2006/38-coroners-act-2006.md#DLM377842), and [126](../../../act/public/2006/38-coroners-act-2006.md#DLM377880) of the Coroners Act 2006:
 - (e) [sections 58](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the Corporations (Investigation and Management) Act 1989:
 - (ea) [sections 32](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559905) and [33](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559907) of the Cultural Property (Protection in Armed Conflict) Act 2012:
@@ -12127,12 +12156,14 @@ Applications to the court under the following enactments must be made by origina
 - (p) [section 112](../../../act/public/2013/68-patents-act-2013.md#DLM1419358) of the Patents Act 2013 (subject to [Part 22](#DLM6952501) of these rules):
 - (q) [sections 128](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47197), [179](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47633) of the Personal Property Securities Act 1999:
 - (r) the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
-- (s) [sections 126](../../../act/public/2007/91-property-law-act-2007.md#DLM969297), [136](../../../act/public/2007/91-property-law-act-2007.md#DLM969307), [244](../../../act/public/2007/91-property-law-act-2007.md#DLM969451), [248](../../../act/public/2007/91-property-law-act-2007.md#DLM969455), [253](../../../act/public/2007/91-property-law-act-2007.md#DLM969460), [254](../../../act/public/2007/91-property-law-act-2007.md#DLM969461), [258](../../../act/public/2007/91-property-law-act-2007.md#DLM969465), [261](../../../act/public/2007/91-property-law-act-2007.md#DLM969469), and 357 of the Property Law Act 2007:
+- (s) [sections 126](../../../act/public/2007/91-property-law-act-2007.md#DLM969297), [136](../../../act/public/2007/91-property-law-act-2007.md#DLM969307), [244](../../../act/public/2007/91-property-law-act-2007.md#DLM969451), [248](../../../act/public/2007/91-property-law-act-2007.md#DLM969455), [253](../../../act/public/2007/91-property-law-act-2007.md#DLM969460), [254](../../../act/public/2007/91-property-law-act-2007.md#DLM969461), [258](../../../act/public/2007/91-property-law-act-2007.md#DLM969465), [261](../../../act/public/2007/91-property-law-act-2007.md#DLM969469), [319](../../../act/public/2007/91-property-law-act-2007.md#DLM969559), and [357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007:
 - (t) the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+- (ta) [section 76](../../../act/public/2001/100-public-trust-act-2001.md#DLM123797) of the Public Trust Act 2001:
 - (u) the [Reciprocal Enforcement of Judgments Act 1934](../../../act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422):
 - (v) [section 44C(2) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
 - (w) [section 47E](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153309) of the Terrorism Suppression Act 2002:
 - (x) [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
+- (xaa) [section 8](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381456) of the Trustee Companies Act 1967:
 - (xa) [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543) of the Wills Act 2007:
 - (y) [rule 7.81](#DLM6951710), [9.60](#DLM6951924), [24.11](#DLM6952650), [24.35](#DLM6952680), [24.44](#DLM6952695),  [24.56](#DLM6952712), [28.4](#DLM6952927), or [32.2](#DLM6953042) of these rules:
 - (z) any repealed enactment if—
@@ -12144,7 +12175,7 @@ Applications to the court under the following enactments must be made by origina
 
 <details><summary>Amendment history</summary>
 
-- Rule 19.2(c): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 19.2(c): amended, on 1 August 2019, by [rule 8(1)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
 - Rule 19.2(d): amended, on 1 September 2017, by [rule 22](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374039) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 19.2(ea): inserted, on 1 July 2013, by [rule 4](../2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193613) of the High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/196).
 - Rule 19.2(g): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -12152,6 +12183,9 @@ Applications to the court under the following enactments must be made by origina
 - Rule 19.2(na): inserted, on 3 November 2011, by [rule 4](../2011/350-high-court-amendment-rules-2011.md#DLM4048018) of the High Court Amendment Rules 2011 (SR 2011/350).
 - Rule 19.2(p): amended, on 13 September 2014, by [rule 7](../2014/127-high-court-amendment-rules-2014.md#DLM6039901) of the High Court Amendment Rules 2014 (LI 2014/127).
 - Rule 19.2(r): replaced, on 1 December 2009, by [rule 4](../2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
+- Rule 19.2(s): amended, on 1 August 2019, by [rule 8(2)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Rule 19.2(ta): inserted, on 1 August 2019, by [rule 8(3)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Rule 19.2(xaa): inserted, on 1 August 2019, by [rule 8(4)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
 - Rule 19.2(xa): inserted, on 1 January 2015, by [rule 8](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312320) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 - Rule 19.2(y): amended, on 1 July 2015, by [rule 12](../2015/102-high-court-amendment-rules-2015.md#DLM6467617) of the High Court Amendment Rules 2015 (LI 2015/102).
 - Rule 19.2(za): inserted, on 20 June 2011, by [rule 20](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329045) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
@@ -13572,7 +13606,7 @@ In a proceeding for infringement of a patent, no costs are allowed to the partie
 
 #### 23.1 Scope and interpretation
 
-(1) This subpart applies to the enforcement of judgments under the [Act](../../../act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422).
+(1) This subpart applies to the enforcement of judgments under the Act.
 
 (2) With the exception of subclause (3), this subpart does not apply to, and does not affect—
 
@@ -17844,7 +17878,7 @@ In this Part, **extraordinary remedy** means—
 
 (3) A statement of claim seeking an extraordinary remedy may claim more than 1 of those remedies and may claim any other relief (including damages) to which the plaintiff may be entitled.
 
-(4) [Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 applies in respect of an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of that Act as if the reference to a motion were a reference to a notice of proceeding filed in accordance with the rules.
+(4) *\[Revoked\]*
 
 1908 No 89 Schedule 2 r 628
 
@@ -17852,6 +17886,7 @@ In this Part, **extraordinary remedy** means—
 
 - Rule 30.3(1): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 30.3(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 30.3(4): revoked, on 1 August 2019, by [rule 9](../2019/150-high-court-amendment-rules-2019.md#LMS214589) of the High Court Amendment Rules 2019 (LI 2019/150).
 
 </details>
 
@@ -18840,7 +18875,7 @@ In the High Court of New Zealand
 
 \*\[*Name of registry in English. Select from the table below.*\] Registry
 
-I Te Kōti Matua O Aotearoa
+I te Kōti Matua o Aotearoa
 
 \[*Name of registry in te reo Māori. Select from the table below.*\] Rohe
 
@@ -21582,57 +21617,11 @@ Signature:
 
 [r 29.7(a)](#DLM6952951)
 
-*To complete this document—*
+<details><summary>Amendment history</summary>
 
-- (•) *complete and insert the heading as set out in [form G 1](#DLM6953087), modified by the addition of the words “Commercial list” immediately under the reference to registry:*
-- (•) *complete and attach the memorandum as set out in [form G 3](#DLM6953092).*
+- Schedule 1 form CL 1: revoked, on 1 August 2019, by [rule 10](../2019/150-high-court-amendment-rules-2019.md#LMS214590) of the High Court Amendment Rules 2019 (LI 2019/150).
 
-###### **To** the defendant/defendants\*
-
-|  |
-| --- |
-| \*Select one. |
-
-- (1) This proceeding is entered on the commercial list established at the registry of this court at \[*place*\].
-- (2) The plaintiff may proceed to a hearing and judgment on the claim in your absence unless, within 10 working days after the date on which you are served with this notice, you file in this registry of the court at \[*place*\]—
-  - (a) a statement of your defence to the plaintiff’s claim (copy attached); or
-  - (b) an appearance indicating that you oppose the plaintiff’s claim and that you want to be heard in relation to it; or
-  - (c) an appearance objecting to the jurisdiction; or
-  - (d) an appearance for an ancillary purpose; or
-  - (e) an appearance reserving rights.
-- (3) The trial of the proceeding, if a trial is necessary, will be held in this court at \[*place*\] at a time to be fixed by the court.
-- (4) As this proceeding is entered on a commercial list it cannot be tried before a jury.
-- (5) A commercial list Judge may, on the application of any party or on the Judge’s own initiative, order the removal of any proceeding from the commercial list.
-
-Date:
-
-Signature:
-
-(plaintiff/solicitor for plaintiff\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-*Omit the following paragraph if it does not apply.*
-
-The court has directed that this notice and the statement of claim be served not only on the defendant/defendants\* but also on the following persons: \[*full name, place of residence, and occupation of each person directed to be served*\].
-
-|  |
-| --- |
-| \*Select one. |
-
-Date:
-
-Signature:
-
-(Registrar/Deputy Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-**Note**: Please carefully read the memorandum attached to this notice.
+</details>
 
 <a id="DLM6953203"></a>
 
@@ -21640,28 +21629,9 @@ Signature:
 
 [rr 29.7(b)](#DLM6952951), [29.17(3)](#DLM6952965)
 
-*To complete this document—*
-
-- (•) *complete and insert the heading as set out in [form G 1](#DLM6953087), modified by the addition of the words “Commercial list” immediately under the reference to registry:*
-- (•) *complete and attach the memorandum as set out in [form G 10](#DLM6953105).*
-
-###### The defendant, by this appearance, gives notice that the defendant opposes the plaintiff’s claim and wants to be heard in relation to it.
-
-Date:
-
-Signature:
-
-(solicitor/counsel\* for defendant)
-
-|  |
-| --- |
-| \*Select one. |
-
-**Note**: Please carefully read the memorandum attached to this notice.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CL 2: amended, on 1 January 2011, by [rule 31](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329055) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 1 form CL 2: revoked, on 1 August 2019, by [rule 10](../2019/150-high-court-amendment-rules-2019.md#LMS214590) of the High Court Amendment Rules 2019 (LI 2019/150).
 
 </details>
 
@@ -21671,56 +21641,11 @@ Signature:
 
 [r 29.17(2)](#DLM6952965)
 
-*To complete this document—*
+<details><summary>Amendment history</summary>
 
-- (•) *complete and insert the heading as set out in [form G 2](#DLM6953088), modified by the addition of the words “Commercial list” immediately under the reference to registry:*
-- (•) *complete and attach the memorandum as set out in [form G 10](#DLM6953105).*
+- Schedule 1 form CL 3: revoked, on 1 August 2019, by [rule 10](../2019/150-high-court-amendment-rules-2019.md#LMS214590) of the High Court Amendment Rules 2019 (LI 2019/150).
 
-###### **To** the defendant/defendants\*
-
-|  |
-| --- |
-| \*Select one. |
-
-- (1) The plaintiff seeks the determination of questions involved in a dispute.
-- (2) A commercial list Judge may determine the questions involved in the dispute in your absence unless, within 10 working days after the date on which you are served with this notice, you file in this registry of the court at \[*place*\]—
-  - (a) a statement of your defence to the plaintiff’s claim (copy attached); or
-  - (b) an appearance indicating that you oppose the plaintiff’s claim and that you want to be heard in relation to it; or
-  - (c) an appearance under protest to jurisdiction; or
-  - (d) an appearance for an ancillary purpose; or
-  - (e) an appearance reserving rights.
-- (3) The determination of the questions involved in the dispute will take place in this court at \[*place*\] at a time to be fixed by a commercial list Judge.
-- (4) If the proper determination of the questions involved in the dispute requires evidence to be heard other than that contained in or exhibited to the affidavit filed by the plaintiff, or cross-examination on that affidavit or those exhibits, a commercial list Judge may, on the application of any party or on the Judge’s own initiative, order that the proceeding be placed on the commercial list.
-
-Date:
-
-Signature:
-
-(plaintiff/solicitor for plaintiff\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-*Omit the following paragraph if it does not apply.*
-
-The court has directed that this notice and the statement of claim be served not only on the defendant/defendants\* but also on the following persons: \[*full name, place of residence, and occupation of each person directed to be served*\].
-
-|  |
-| --- |
-| \*Select one. |
-
-Date:
-
-Signature:
-
-(Deputy Registrar/Registrar\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-**Note:** Please carefully read the memorandum attached to this notice.
+</details>
 
 <a id="DLM7439025"></a>
 
@@ -25628,7 +25553,7 @@ and
 - (7) The Assignee relies on the following evidence: \[*list any affidavits filed or to be filed*\].
 - (8) A person who, having been served with this application, wants to oppose the making of an order referred to in paragraph 1—
   - (a) is advised to consult a solicitor for that purpose without delay:
-  - (b) must comply with the procedural rules set out in Part 19 of the High Court Rules:
+  - (b) must comply with the procedural rules set out in [Part 19](#DLM6952397) of the High Court Rules:
   - (c) must file and serve a notice of opposition (in [form G 33](#DLM6953158) of the High Court Rules) to the application within the earlier of—
     - (i) 10 working days after being served with this application:
     - (ii) 3 working days before the hearing date for this application.
@@ -25767,13 +25692,13 @@ Deputy Registrar
 
 <a id="DLM6953317"></a>
 
-## Schedule 2 Appropriate daily recovery rates
+## Schedule 2 Appropriate daily recovery rate
 
 [r 14.4](#DLM6952108)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 July 2015, by [rule 19](../2015/102-high-court-amendment-rules-2015.md#DLM6467624) of the High Court Amendment Rules 2015 (LI 2015/102).
+- Schedule 2: replaced, on 1 August 2019, by [rule 11](../2019/150-high-court-amendment-rules-2019.md#LMS214591) of the High Court Amendment Rules 2019 (LI 2019/150).
 
 </details>
 
@@ -25782,9 +25707,9 @@ Deputy Registrar
 |  |  |
 | --- | --- |
 | **Category of proceedings (rule 14.3)** | **Appropriate daily recovery rate ($)** |
-| 1 | 1,480 |
-| 2 | 2,230 |
-| 3 | 3,300 |
+| 1 | 1,590 |
+| 2 | 2,390 |
+| 3 | 3,530 |
 
 <a id="DLM6953320"></a>
 
@@ -25835,11 +25760,15 @@ Deputy Registrar
 | 27 | Second and subsequent counsel if allowed by court | 50% of allowance for appearance for principal counsel |  |  |
 | 28 | Obtaining judgment without appearance | 0.3 | 0.3 | 0.5 |
 | 29 | Sealing order or judgment | 0.2 | 0.2 | 0.2 |
-|  | *Trial preparation and appearance* |  |  |  |
-| 30 | Plaintiff's or defendant's preparation of briefs or affidavits | 1.5 | 2.5 | 5 |
-| 31 | Plaintiff's preparation of list of issues, authorities, and common bundle | 1.5 | 2.5 | 5 |
-| 32 | Defendant's preparation of list of issues, authorities, and common bundle | 1 | 2 | 4 |
-| 33 | Preparation for hearing | 2 | 3 | 5 |
+|  | *Preparing for affidavit hearing* | *Time (in days) allocated, per hearing day, for preparation steps identified in columns 1 and 2* |  |  |
+| 30 | Preparation of affidavits, list of issues or authorities; and agreeing common bundle | 1 for first hearing day:<br>0.75 per day for the second to fifth hearing days:<br>no further allowance after the fifth day | 2 for first hearing day:<br>1 per day for the second to fifth hearing days:<br>no further allowance after the fifth day | 4 for first hearing day:<br>2 per day for the second to fifth hearing days:<br>no further allowance after the fifth day |
+| 31 | Additional allowance for whichever party prepared common bundle | 0.5 | 0.5 | 1 |
+| 32 | Preparation for hearing | All bands:<br>2 days for first hearing day:<br>1 per day for second to fifth hearing days:<br>0.75 per day from then on |  |  |
+|  | *Preparing for witness hearing* | *(calculated by length of hearing)* |  |  |
+| 33 | Preparation of briefs, list of issues, authorities, and agreeing common bundle | All bands:<br>1 per day for first to fifth hearing days:<br>0.75 per day from sixth to tenth hearing days:<br>0.5 per day from then on |  |  |
+| 33A | Additional allowance for whichever party prepared common bundle | All bands: 0.5 |  |  |
+| 33B | Preparation for hearing | All bands:<br>1 per day for first to fifth hearing days:<br>0.75 per day for sixth to tenth hearing days:<br>0.5 per day from then on |  |  |
+|  | *Appearances at affidavit hearing or witness hearing and other steps* |  |  |  |
 | 34 | Appearance at hearing for sole or principal counsel | The time occupied by the hearing measured in quarter days |  |  |
 | 35 | Second and subsequent counsel if allowed by court | 50% of allowance for appearance for principal counsel |  |  |
 | 36 | Other steps in proceeding not specifically mentioned | As allowed by the court |  |  |
@@ -25879,6 +25808,7 @@ Deputy Registrar
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 August 2019, by [rule 12](../2019/150-high-court-amendment-rules-2019.md#LMS214592) of the High Court Amendment Rules 2019 (LI 2019/150).
 - Schedule 3: amended, on 11 October 2013, by [rule 32](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502033) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
@@ -25982,17 +25912,29 @@ Deputy Registrar
   - (b) should there be a pre-trial conference?
   - (c) what is the estimated length of trial? (The Judge will estimate this by the number of witnesses and the estimate of duration of their testimony.)
   - (d) what timetable is required for written briefs?
-  - (e) is expert evidence required and, if so, what are the proposals for that evidence (including prior exchange and how the witnesses are to be heard)?
+  - (e) is expert evidence required and, if so, what are the proposals for that evidence, including prior exchange, whether expert witnesses should conference, and how expert evidence is to be given (ie, in the normal course of a party’s case, consecutively, or by way of panel)?
   - (f) are any special resources or requirements needed for the hearing?
-  - (g) can the proceeding be placed on a short-notice list or put down as a back-up fixture?
-  - (h) is alternative dispute resolution suitable to try to facilitate settlement prior to trial?
-  - (i) what is the categorisation of the proceeding in relation to costs?
+  - (g) is an electronic common bundle and/or an electronic casebook to be prepared?
+  - (h) can the proceeding be placed on a short-notice list or put down as a back-up fixture?
+  - (i) is alternative dispute resolution suitable to try to facilitate settlement prior to trial?
+  - (j) what is the categorisation of the proceeding in relation to costs?
 
 <a id="DLM6953336"></a>
 
 ###### Other
 
 - (9) Any other matters, provided that those matters have been discussed between the parties at least 5 working days before the conference.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 8(e): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 5 clause 8(f): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 5 clause 8(g): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 5 clause 8(h): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 5 clause 8(i): replaced, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Schedule 5 clause 8(j): inserted, on 1 August 2019, by [rule 13](../2019/150-high-court-amendment-rules-2019.md#LMS214593) of the High Court Amendment Rules 2019 (LI 2019/150).
+
+</details>
 
 <a id="DLM6953337"></a>
 
@@ -26426,6 +26368,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Amendment Rules 2019](../2019/150-high-court-amendment-rules-2019.md#LMS214576) (LI 2019/150)
 
 Senior Courts (Access to Court Documents) Rules 2017 (LI 2017/193): [rule 19](../2017/193-senior-courts-access-to-court-documents-rules-2017.md#DLM7379893)
 
