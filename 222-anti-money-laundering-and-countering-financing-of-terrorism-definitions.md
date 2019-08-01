@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2019-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2019
+**Version as at:** 1 August 2019
 
 Anand Satyanand, Governor-General
 
@@ -130,6 +130,26 @@ For the purposes of [section 27(1)](../../../act/public/2009/35-anti-money-laund
 
 </details>
 
+### Applicable threshold value for high-value dealers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2019, by [regulation 4](../2019/143-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS204764) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2019 (LI 2019/143).
+
+</details>
+
+<a id="LMS238032"></a>
+
+#### 5AB Applicable threshold value for high-value dealers is $10,000
+
+For the purposes of the definition of high-value dealer in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, the applicable threshold value is $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5AB: inserted, on 1 August 2019, by [regulation 4](../2019/143-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS204764) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2019 (LI 2019/143).
+
+</details>
+
 ### Definition of customer
 
 <details><summary>Amendment history</summary>
@@ -210,32 +230,25 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 #### 8 Prescribed member: overseas companies, etc
 
-Bodies corporate are entities, for the purposes of paragraph (d)(xiii) of the definition of designated business group in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act, if each body corporate—
-
-- (a) is either a company within the meaning of [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993 or an overseas company within the meaning of that section; and
-- (b) is related, within the meaning of [section 12(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013, to every body corporate in the designated business group or proposed designated business group; and
-- (c) is either—
-  - (i) a reporting entity resident in New Zealand; or
-  - (ii) a person that is resident in a country with sufficient anti-money laundering and countering financing of terrorism systems and that is supervised or regulated for anti-money laundering and countering the financing of terrorism purposes.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8: amended, on 18 January 2018, by [regulation 9](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502007) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
-- Regulation 8(b): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Regulation 8: revoked, on 1 August 2019, by [section 69(2)](../../../act/public/2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161356) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3845854"></a>
 
 #### 9 Prescribed condition of membership of designated business group
 
-The only prescribed conditions of membership of a designated business group are those set out in [section 5(3)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 9: replaced, on 18 January 2018, by [regulation 10](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7502008) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Regulation 9: revoked, on 1 August 2019, by [section 69(2)](../../../act/public/2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161356) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
+
+*\[Revoked\]*
 
 ### Definition of occasional transaction
 
@@ -350,6 +363,7 @@ The only prescribed conditions of membership of a designated business group are 
 - (a) has a maximum possible value at any one time of,—
   - (i) if the stored value instrument is redeemable for cash, $1,000 or more:
   - (ii) if the stored value instrument is not redeemable for cash, $5,000 or more; or
+  - (iii) despite subparagraphs (i) and (ii), if the stored value instrument is a voucher issued by the Racing Industry Transition Agency, $10,000 or more; or
 - (b) is capable of being reloaded with $10,000 or more in any consecutive 12-month period; or
 - (c) is capable of being reloaded directly through transfer from an account held at a financial institution that is—
   - (i) unregulated for AML/CFT purposes; or
@@ -373,15 +387,23 @@ The only prescribed conditions of membership of a designated business group are 
 
 **stored value instrument**—
 
-- (a) means a portable device, including a gift facility, that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
+- (a) means a portable device, including a gift facility or voucher, that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
 - (b) includes—
   - (i) a portable device whose value, or associated value, is transferable to a third party or is able to be remitted; and
   - (ii) any account or other arrangement associated with the value stored on the device; but
-- (c) does not include a credit card or a debit card.
+- (c) does not include a credit card or a debit card
+
+**voucher** includes any document or other instrument issued by the Racing Industry Transition Agency that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
+
+- (a) it can be redeemed for cash:
+- (b) it can be split or consolidated for use in 2 or more transactions.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 15(1)(a)(iii): inserted, on 1 August 2019, by [regulation 4(1)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
+- Regulation 15(4) **stored value instrument** paragraph (a): amended, on 1 August 2019, by [regulation 4(2)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
+- Regulation 15(4) **voucher**: inserted, on 1 August 2019, by [regulation 4(3)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
 
 </details>
 
@@ -484,17 +506,14 @@ The only prescribed conditions of membership of a designated business group are 
 
 #### 20 Exclusion: lawyers, etc
 
-(1) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person’s business as one of the following:
-
-- (a) *\[Revoked\]*
-- (b) an executor, an administrator, or a trustee in respect of services provided in the administration of an estate or, in the case of a trustee, in respect of services provided to beneficiaries of a family trust.
+(1) A person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person’s business as an executor, an administrator, or a trustee in respect of services provided in the administration of an estate or, in the case of a trustee, in respect of services provided to beneficiaries of a family trust.
 
 (2) If subclause (1) applies to a person (**A**), it applies equally to any director, employee, agent, or other person while acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
-- Regulation 20(1)(a): revoked, on 1 January 2019, by [regulation 13(3)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501865) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
+- Regulation 20(1): replaced, on 1 August 2019, by [section 69(3)](../../../act/public/2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161356) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
 
@@ -534,6 +553,28 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 - Regulation 21A: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 - Regulation 21A heading: amended, on 1 January 2019, by [regulation 5(1)](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69018) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
 - Regulation 21A(1): revoked, on 1 January 2019, by [regulation 5(2)](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69018) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018 (LI 2018/125).
+
+</details>
+
+<a id="LMS237704"></a>
+
+#### 21AB Exclusion: certain registered auctioneers
+
+(1) A person who is a registered auctioneer is declared not to be a reporting entity for the purposes of the Act.
+
+(2) However, the declaration does not apply to a registered auctioneer who—
+
+- (a) provides real estate agency work referred to in paragraph (a) of the definition of designated non-financial business or profession in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act; or
+- (b) carries out the activities referred in paragraph (a) of the definition of high-value dealer in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act; or
+- (c) is a reporting entity under the Act for a reason other than being a registered auctioneer.
+
+(3) A registered auctioneer that is a reporting entity by reason only that the registered auctioneer has reporting obligations for the activities specified in subclause (2) has reporting obligations only in respect of those activities.
+
+(4) In this regulation, **registered auctioneer** has the same meaning as in [section 4(1)](../../../act/public/2013/148-auctioneers-act-2013.md#DLM5788508) of the Auctioneers Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21AB: inserted, on 1 August 2019, by [regulation 5](../2019/143-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS204767) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2019 (LI 2019/143).
 
 </details>
 
@@ -666,12 +707,16 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2019](../2019/143-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS204755) (LI 2019/143).
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92690) (LI 2018/199) (as amended by [Racing Reform Act 2019](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201150) (2019 No 32))
+
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2018](../2018/125-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS69007) (LI 2018/125)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501894) (LI 2017/305)
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) (LI 2016/132)
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35): [section 69](../../../act/public/2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161356)
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) (LI 2016/132)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211350) (SR 2013/230)
