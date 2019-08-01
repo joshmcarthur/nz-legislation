@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 August 2019
 
 **Assent:** 1 April 1996
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Financial Transactions Reporting Act 1996: repealed, on 1 August 2019, by [section 73](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161359) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+
+</details>
 
 An Act to facilitate the prevention, detection, investigation, and prosecution of money laundering, and the enforcement of the Terrorism Suppression Act 2002 and the Criminal Proceeds (Recovery) Act 2009, by—
 
@@ -202,7 +208,7 @@ and to provide for matters incidental thereto
 - (h) *\[Repealed\]*
 - (ha) *\[Repealed\]*
 - (i) *\[Repealed\]*
-- (j) the Racing Industry Transition Agency continued by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003.
+- (j) *\[Repealed\]*
 - (k) *\[Repealed\]*
 - (l) *\[Repealed\]*
 - (la) *\[Repealed\]*
@@ -222,8 +228,7 @@ and to provide for matters incidental thereto
 - Section 3(1)(h): repealed, on 9 August 2017, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70) (as amended by [section 98(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971800) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12)).
 - Section 3(1)(ha): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(1)(i): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(j): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
-- Section 3(1)(j): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 3(1)(j): repealed, on 1 August 2019, by [section 72(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 3(1)(k): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)(l): repealed, on 1 July 2018, by [section 72(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 3(1)(la): repealed, on 1 July 2018, by [section 72(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -1460,11 +1465,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
-
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
-Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35): [section 72](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358)
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35): [sections 72](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358), [73](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161359)
 
 [Financial Transactions Reporting Amendment Act 2015](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603302) (2015 No 103)
 
@@ -1491,8 +1494,6 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 348](../2006/1-lawyers-
 Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DLM210735)
 
 Crimes Amendment Act 2003 (2003 No 39): [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436)
-
-Racing Act 2003 (2003 No 3): [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)
 
 Terrorism Suppression Act 2002 (2002 No 34): [section 77](../2002/34-terrorism-suppression-act-2002.md#DLM2456107)
 
