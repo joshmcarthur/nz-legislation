@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 August 2019
 
 Anand Satyanand, Governor-General
 
@@ -31,7 +31,7 @@ These regulations are administered by the Ministry of Justice.
 Pursuant to [sections 153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061) and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)and [section 56(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), His Excellency the Governor-General makes the following regulations acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) in relation to regulations made under [section 154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, on the recommendation of the Minister (as defined by [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act) made in accordance with section 154(2) and (3) of that Act.
+- (b) in relation to regulations made under [section 154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), on the recommendation of the Minister (as defined by [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act) made in accordance with section 154(2) and (3) of that Act.
 
 **Regulations**
 
@@ -134,6 +134,18 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 </details>
 
+<a id="LMS237454"></a>
+
+#### 6AB Exemption of Racing Industry Transition Agency from some duties under section 31 of Act
+
+The Racing Industry Transition Agency (the **Agency**), in carrying out its duties under [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) of the Act, is not required to link a cash transaction between a person and the NZRB involving less than $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6AB: inserted, on 1 August 2019, by [regulation 4](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95108) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+
+</details>
+
 <a id="DLM3844018"></a>
 
 #### 7 Certain transactions in casinos exempt from section 49 of Act
@@ -153,6 +165,29 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 - Regulation 7 heading: amended, on 30 June 2013, by [regulation 5(1)](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211132) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
 - Regulation 7(1): replaced, on 30 June 2013, by regulation 5(2) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+
+</details>
+
+<a id="LMS237457"></a>
+
+#### 7A Certain transactions with Racing Industry Transition Agency exempt from section 49(2) of Act
+
+(1) This regulation applies to 1 or more of the following transactions that take place between a person and the Racing Industry Transition Agency (the **Agency**):
+
+- (a) the purchase of vouchers below $10,000:
+- (b) the redemption of vouchers below $10,000:
+- (c) the exchange of coins below $10,000 into different denominations of the same currency:
+- (d) the exchange of notes below $10,000 into different denominations of the same currency.
+
+(2) A transaction to which this regulation applies is exempt from [section 49(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904) of the Act.
+
+(3) To avoid doubt, the exemption in subclause (2) does not affect a reporting entity’s duty to carry out customer due diligence in accordance with [subpart 1](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140840) of Part 2 of the Act or keep records in accordance with [section 50](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140905) or [51](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140906) of the Act.
+
+(4) In this regulation, **voucher** has the same meaning as in [regulation 15(3)](#DLM3844321).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 August 2019, by [regulation 5](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95111) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
 
 </details>
 
@@ -334,7 +369,8 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 - (a) has a maximum possible value at any one time of less than,—
   - (i) if the stored value instrument is redeemable for cash, $1,000:
-  - (ii) if the stored value instrument is not redeemable for cash, $5,000; and
+  - (ii) if the stored value instrument is not redeemable for cash, $5,000:
+  - (iii) if the stored value instrument is a voucher issued by the Racing Industry Transition Agency (the **Agency**), $10,000; and
 - (b) is not capable of being reloaded with $10,000 or more in any consecutive 12-month period; and
 - (c) is not capable of being reloaded directly through transfer from an account held at a financial institution that is—
   - (i) unregulated for AML/CFT purposes; or
@@ -350,15 +386,23 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 **stored value instrument**—
 
-- (a) means a portable device, including a gift facility, that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
+- (a) means a portable device, including a gift facility or voucher, that is capable of storing monetary value in a form that is not physical currency, regardless of whether the device is reloadable or able to be redeemed for cash; and
 - (b) includes—
   - (i) a portable device whose value, or associated value, is transferable to a third party or able to be remitted; and
   - (ii) any account or other arrangement associated with the value stored on the device; but
-- (c) does not include a credit card or a debit card.
+- (c) does not include a credit card or a debit card
+
+**voucher** includes any document or other instrument issued by the Agency to a person that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
+
+- (a) it can be redeemed for cash:
+- (b) it can be split or consolidated for use in 2 or more transactions.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15: replaced, on 30 June 2013, by [regulation 8](../2013/231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211141) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013 (SR 2013/231).
+- Regulation 15(1)(a)(iii): inserted, on 1 August 2019, by [regulation 6(1)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 15(3) **stored value instrument** paragraph (a): amended, on 1 August 2019, by [regulation 6(2)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
+- Regulation 15(3) **voucher**: inserted, on 1 August 2019, by [regulation 6(3)](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95115) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018 (LI 2018/200).
 
 </details>
 
@@ -658,6 +702,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2018](../2018/200-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#LMS95100) (LI 2018/200) (as amended by [Racing Reform Act 2019](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201150) (2019 No 32))
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498614) (LI 2017/303)
 
