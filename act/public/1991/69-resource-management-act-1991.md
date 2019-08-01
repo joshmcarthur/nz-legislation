@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2018
+**Version as at:** 1 August 2019
 
 **Assent:** 22 July 1991
 
@@ -28850,6 +28850,8 @@ Ngati Porou Claims Settlement Act 2012
 
 Ngāti Pūkenga Claims Settlement Act 2017
 
+Ngāti Rangi Claims Settlement Act 2019
+
 Ngāti Rangiteaorere Claims Settlement Act 2014
 
 Ngāti Rangiwewehi Claims Settlement Act 2014
@@ -28933,6 +28935,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Pāhauwera Treaty Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 79](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562785) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
 - Schedule 11 Ngati Porou Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 56](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548996) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 11 Ngāti Pūkenga Claims Settlement Act 2017: inserted, on 15 August 2017, by [section 41(2)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745774) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
+- Schedule 11 Ngāti Rangi Claims Settlement Act 2019: inserted, on 1 August 2019, by [section 39(2)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48177) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
 - Schedule 11 Ngāti Rangiteaorere Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 44](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324314) of the Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13).
 - Schedule 11 Ngāti Rangiwewehi Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 46](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992605) of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
 - Schedule 11 Ngati Ruanui Claims Settlement Act 2003: inserted, on 6 May 2003, by [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390) of the Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
@@ -29641,28 +29644,6 @@ This Act amends the Resource Management Act 1991.
 
 (2) The legal effect of the rule must be determined as if the amendments made by this Act had not been made.
 
-<a id="LMS47900"></a>
-
-#### 152 Existing rules providing for protection of trees
-
-(1) On 1 January 2012, an existing rule or part of a rule in a district plan or proposed district plan that prohibits or restricts the felling, damaging, or removal of any tree, or group of trees, in an urban environment is revoked without further authority than this section.
-
-(2) On the commencement of this section, an existing rule or part of a rule in a district plan or proposed district plan that prohibits or restricts the trimming of any tree, or group of trees, in an urban environment is revoked without further authority than this section.
-
-(3) Subsections (1) and (2) apply unless the rule relates to a tree, or group of trees,—
-
-- (a) specifically identified in the plan or proposed plan; or
-- (b) located within an area in the district that—
-  - (i) is a reserve (within the meaning of section 2(1) of the Reserves Act 1977); or
-  - (ii) is subject to a conservation management plan or conservation management strategy prepared in accordance with the Conservation Act 1987 or the Reserves Act 1977.
-
-(4) Each local authority must, before 1 January 2012,—
-
-- (a) amend any rule in its plan or proposed plan to which subsection (1) applies; and
-- (b) use the Schedule 1 procedure in the principal Act to make the amendment.
-
-(5) In this section, **urban environment** has the meaning given in section 76(4B) of the principal Act.
-
 <a id="LMS47901"></a>
 
 #### 153 National environmental standards
@@ -29813,6 +29794,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): [section 39](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48177)
 
 Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): [section 47](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381917)
 
