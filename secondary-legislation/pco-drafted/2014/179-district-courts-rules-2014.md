@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2018
+**Version as at:** 1 August 2019
 
 **Former title:** District Courts Rules 2014
 
@@ -1839,7 +1839,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (2) When, in accordance with [rule 4.59(3)](#DLM4874190), a statement of claim and notice of proceeding have been filed and served together with an affidavit under [rule 4.60](#DLM4874191), the claimant must file and serve a statement of defence with the claimant’s affidavit.
 
-(3) If the claimant, had the claimant been a defendant, might have filed an appearance under [rules 5.51 to 5.53](#DLM4874171), the claimant may, instead of filing and serving an affidavit under subclause (1), file and serve an appearance.
+(3) If the claimant, had the claimant been a defendant, might have filed an appearance under [rules 5.51 to 5.53](#DLM4874261), the claimant may, instead of filing and serving an affidavit under subclause (1), file and serve an appearance.
 
 (4) An appearance filed and served under subclause (3), for all the purposes of [rules 4.63](#DLM4874194) and [4.64](#DLM4874195), has effect as though the claimant were a defendant in a proceeding brought by the applicant or by any other claimant referred to in the appearance.
 
@@ -11992,7 +11992,7 @@ SR 2009/257 [r 9.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 20.88 Opposition to application for adjudicator’s determination to be enforced
 
-(1) A defendant who wishes to oppose the application for an adjudicator’s determination to be enforced must, within 15 working days after the date on which a copy of the application is served on the defendant,—
+(1) A defendant who wishes to oppose the application for an adjudicator’s determination to be enforced must, within 5 working days after the date on which a copy of the application is served on the defendant,—
 
 - (a) file an application in the court seeking an order that enforcement of the adjudicator’s determination be refused; and
 - (b) serve a copy of the application and of any accompanying documents on—
@@ -12002,6 +12002,12 @@ SR 2009/257 [r 9.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 (2) The application must be in [form 105](#DLM6125510).
 
 SR 2009/257 [r 9.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.88(1): amended, on 1 August 2019, by [rule 4](../2019/151-district-court-amendment-rules-2019.md#LMS214542) of the District Court Amendment Rules 2019 (LI 2019/151).
+
+</details>
 
 <a id="DLM6129135"></a>
 
@@ -12294,7 +12300,7 @@ SR 2009/257 [r 16.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 21.2 Misconduct or neglect of officers
 
-(1) If a complaint is made against an officer of the court under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act,—
+(1) If a complaint is made against an officer of the court under [section 70](../../../act/public/2016/49-district-court-act-2016.md#DLM6942362) or [204](../../../act/public/2016/49-district-court-act-2016.md#DLM6942579) of the District Court Act 2016,—
 
 - (a) the Registrar must issue a summons in [form 109](#DLM6125554) or [110](#DLM6125556); and
 - (b) the summons must be served on the officer personally at least 15 working days before the day of hearing appointed in the summons.
@@ -12572,7 +12578,7 @@ Every reference in these rules to the Youth Court is, until the establishment of
 
 ## Schedule 2 Forms
 
-[r 1.29](#DLM4891399)
+[r 1.29](#DLM4889613)
 
 <a id="DLM4873901"></a>
 
@@ -13312,29 +13318,59 @@ Signature:
 
 [rr 7.12(4)](#DLM4980714), [7.16(1)](#DLM4980718)
 
-To the Registrar of the District Court at \[*place*\]
+**To** the Registrar of the District Court at \[*place*\]
+
+<a id="LMS236412"></a>
 
 ###### This document notifies you that—
 
 - (1) The applicant, \[*name, place of residence, occupation*\], applies for an order/orders\* \[*specify orders sought, numbering them if more than 1*\].
-- (2) The grounds on which each order is sought are as follows: \[*specify concisely the grounds on which each order is sought*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The grounds on which each order is sought are as follows: \[*specify concisely the grounds on which each order is sought*\]/set out in the accompanying memorandum\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
 - (3) The application is made in reliance on \[*specify any particular provision of an enactment, principle of law, or judicial decision relied on*\].
+- (4) The application is made without notice to any other party on the following ground(s):\*
+  - (a) that requiring the applicant to proceed on notice would cause undue delay or prejudice to the applicant:
+  - (b) that the application affects only the applicant:
+  - (c) that the application relates to a routine matter:
+  - (d) that an enactment expressly permits the application to be made without serving notice of the application:
+  - (e) that the interests of justice require the application to be determined without serving notice of the application.
 
-###### I certify that this application complies with the rules.\*
+  |  |
+  | --- |
+  | \*Select the ground or grounds that are applicable. At least one of the grounds must apply. |
 
-\*This certificate may be dispensed with if a Judge so orders under [rule 7.23(5)](#DLM4980726). If dispensation is sought, the reasons for the absence of a lawyer's certificate must be stated.
+- (5) I certify that—
+  - (a) the grounds set out in paragraph 4 on which the application relies are made out; and
+  - (b) all reasonable inquiries and all reasonable steps have been made or taken to ensure that the application contains all relevant information, including any opposition or defence that might be relied on by any other party, or any facts that would support the position of any other party.
 
 Date:
 
 Signature:
 
-(solicitor for applicant/counsel for applicant/applicant\*)
+(applicant *or* solicitor/counsel\* for applicant)
+
+Phone number:
+
+(applicant *or* solicitor/counsel\* for applicant)
 
 |  |
 | --- |
 | \*Select one. |
 
-\[*Telephone number*\]
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 18: replaced, on 1 August 2019, by [rule 5](../2019/151-district-court-amendment-rules-2019.md#LMS214543) of the District Court Amendment Rules 2019 (LI 2019/151).
+
+</details>
 
 <a id="DLM6120617"></a>
 
@@ -18099,7 +18135,7 @@ You should immediately seek legal advice about this application.
 
 ###### How and when can I oppose this application
 
-If you wish to oppose this application, you must, within 15 working days after this application is served on you, file in the court and serve on the plaintiff and all other parties to the relevant adjudication proceedings an application for an order that this application be refused.
+If you wish to oppose this application, you must, within 5 working days after this application is served on you, file in the court and serve on the plaintiff and all other parties to the relevant adjudication proceedings an application for an order that this application be refused.
 
 Your application may be made only on the following grounds:
 
@@ -18771,17 +18807,17 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: replaced, on 1 July 2015, by [rule 12](../2015/103-district-courts-amendment-rules-2015.md#DLM6464460) of the District Courts Amendment Rules 2015 (LI 2015/103).
+- Schedule 5: replaced, on 1 August 2019, by [rule 6](../2019/151-district-court-amendment-rules-2019.md#LMS214544) of the District Court Amendment Rules 2019 (LI 2019/151).
 
 </details>
 
-**Note**: The following are the appropriate daily recovery rates for the categories of the proceedings referred to in [rule 14.3](#DLM4908703).
+**Note:** The following are the appropriate daily recovery rates for the categories of the proceedings referred to in [rule 14.3](#DLM4908703).
 
 | **Category of proceedings referred to in rule 14.3** | **Appropriate daily recovery rate** |
 | --- | --- |
-| Category 1 proceedings | $1,180 per day |
-| Category 2 proceedings | $1,780 per day |
-| Category 3 proceedings | $2,640 per day |
+| Category 1 proceedings | $1,270 per day |
+| Category 2 proceedings | $1,910 per day |
+| Category 3 proceedings | $2,820 per day |
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -18804,6 +18840,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Court Amendment Rules 2019](../2019/151-district-court-amendment-rules-2019.md#LMS214535) (LI 2019/151)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 38](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25422)
 
