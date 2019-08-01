@@ -10,9 +10,9 @@ gazetted: "2017-07-13"
 
 # Fisheries (Electronic Monitoring on Vessels) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2019-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/156/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2019
+**Version as at:** 1 August 2019
 
 Patsy Reddy, Governor-General
 
@@ -151,7 +151,7 @@ The following persons must ensure that the obligations set out in [regulations 9
   - (iii) any bycatch mitigation measures adopted or used; and
 - (b) estimate the size and quantity of the fish, aquatic life, or seaweed taken or transported.
 
-(3) Any requirements in a circular issued under regulation 13(1)(f) must be complied with.
+(3) Any requirements in a circular issued under [regulation 13(1)(f)](#DLM7328417) must be complied with.
 
 <a id="DLM7328904"></a>
 
@@ -397,7 +397,7 @@ For the purposes of [regulations 18(1)(b)](#DLM7328933) and [23(2)](#DLM7328927)
 
 (1) A permit holder may, at any time after a vessel-specific monitoring plan is approved, submit an amended plan to the chief executive for approval.
 
-(2) [Regulations 18](#DLM7328933) and [19](#DLM7328918) apply in relation to the amended plan as if it were a new plan required under regulation 16 (and with any other necessary modifications).
+(2) [Regulations 18](#DLM7328933) and [19](#DLM7328918) apply in relation to the amended plan as if it were a new plan required under [regulation 16](#DLM7328924) (and with any other necessary modifications).
 
 <a id="DLM7329249"></a>
 
@@ -441,7 +441,7 @@ For the purposes of [regulations 18(1)(b)](#DLM7328933) and [23(2)](#DLM7328927)
 
 (4) The third defence relates to a master’s failure to comply with [regulation 15](#DLM7328961), [20](#DLM7328929), or [24](#DLM7328931). The defence is that the master did not know, and could not reasonably have been expected to know, of—
 
-- (a) the existence of the approved vessel-specific monitoring plan, in the case of a breach of regulation 15; or
+- (a) the existence of the approved vessel-specific monitoring plan, in the case of a breach of [regulation 15](#DLM7328961); or
 - (b) the circumstances giving rise to the application of the prohibition under [regulation 20](#DLM7328929) or [24](#DLM7328931), in the case of a breach of regulation 20 or 24.
 
 ### Infringement offences
@@ -450,7 +450,7 @@ For the purposes of [regulations 18(1)(b)](#DLM7328933) and [23(2)](#DLM7328927)
 
 #### 28 Infringement offences
 
-(1) A person commits an infringement offence for the purposes of [sections 260A to 260C](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Act if the person fails to comply with regulation 7(a), but provides to the chief executive the video recordings and associated information required by that regulation—
+(1) A person commits an infringement offence for the purposes of [sections 260A to 260C](../../../act/public/1996/88-fisheries-act-1996.md#DLM399320) of the Act if the person fails to comply with [regulation 7(a)](#DLM7328901), but provides to the chief executive the video recordings and associated information required by that regulation—
 
 - (a) in a period starting on the 16th day of the month in which the video and associated information is due and ending on the 20th day of that month:
 - (b) in a period starting on the 21st day of the month in which the video and associated information is due and ending on the 15th day of the following month.
@@ -482,83 +482,69 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 
 [r 4](#DLM7328970)
 
-<a id="DLM7329253"></a>
-
-## Part 1 Provisions relating to these regulations as made
-
-<a id="DLM7329254"></a>
-
-#### 1 When these regulations apply in relation to different vessels
-
-(1AAA) These regulations apply in relation to vessels as follows:
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| **Regulations apply for the period** |  | **if the vessel is used for this fishing method** |  | **and the overall length of the vessel is** |
-| Starting on 1 October 2018 and ending on 31 January 2019 |  | Surface longlining |  | Any length |
-|  | Trawling |  | \<28 m |  |
-
-(1) These regulations apply in relation to vessels as follows:
-
-|  |  |  |
-| --- | --- | --- |
-| **Regulations apply on and from** | **if the vessel is used for this fishing method** | **and the overall length of the vessel is** |
-| 1 August 2019 | Surface longlining | Any length |
-|  | Trawling | \<28 m |
-| 1 August 2019 | Bottom longlining | ≥7 m |
-|  | Danish seining | Any length |
-|  | Purse seining | Any length |
-|  | Set netting | ≥7 m |
-| 1 August 2019 | Potting | Any length |
-|  | Trawling | ≥28 m |
-| 1 October 2019 | Dredging | Any length |
-|  | Trolling | Any length |
-| 1 April 2020 | Bottom longlining | \<7 m |
-|  | Set netting | \<7 m |
-|  | Any other fishing method | Any length |
-
-(2) If a vessel is used for more than 1 fishing method, a person must comply with these regulations only in relation to each fishing method to which these regulations have started to apply.
-
-(3) In this clause,—
-
-**bottom longlining** means the use of a line to which 7 or more hooks (whether baited or not) are attached, and that is sunk using weights
-
-**Danish seining** has the meaning given by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
-
-**dredging** means the use of a dredge as defined by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
-
-**fishing method** has the meaning given by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
-
-**potting** means the use of—
-
-- (a) a pot (whether baited or not) that is capable of catching and holding fish, aquatic life, or seaweed; or
-- (b) any other similar device that—
-  - (i) is capable of catching, holding, or storing fish, aquatic life, or seaweed; and
-  - (ii) is not used for another fishing method
-
-**set netting** means the use of a set net as defined by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
-
-**surface longlining** means the use of a line—
-
-- (a) to which hooks (whether baited or not) are attached; and
-- (b) that is suspended by floats; and
-- (c) that is not anchored to the sea floor
-
-**trawling** has the meaning given by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
-
-**trolling** has the meaning given by [regulation 9](../2013/482-fisheries-amateur-fishing-regulations-2013.md#DLM5789940) of the Fisheries (Amateur Fishing) Regulations 2013.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(1AAA): inserted, on 31 January 2019, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
-- Schedule 1 clause 1(1): amended, on 31 January 2019, by [regulation 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
-- Schedule 1 clause 1(1): amended, on 31 January 2019, by [regulation 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
-- Schedule 1 clause 1(1): amended, on 31 January 2019, by [regulation 4(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
-- Schedule 1 clause 1(2) example: revoked, on 31 January 2019, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019 (LI 2019/8).
+- Schedule 1: replaced, on 1 August 2019, by [regulation 4](../2019/152-fisheries-electronic-monitoring-on-vessels-amendment-regulations-no-2-2019.md#LMS211094) of the Fisheries (Electronic Monitoring on Vessels) Amendment Regulations (No 2) 2019 (LI 2019/152).
 
 </details>
 
-<a id="DLM7329274"></a>
+<a id="LMS237961"></a>
+
+## Part 1 Provisions relating to these regulations as made
+
+<a id="LMS237959"></a>
+
+#### 1 When these regulations apply in relation to different vessels
+
+(1) These regulations apply in relation to vessels as follows:
+
+| **Regulations apply on and from** | **if the vessel is being used for fishing in this area** | **and either of these fishing methods is being used** | **and the register length of the vessel is** | **and the vessel of the specified length was previously used for fishing in the specified area, using the specified method(s), at any time during this period** |
+| --- | --- | --- | --- | --- |
+| 1 November 2019 | West Coast North Island | Trawling | ≤29 m | 1 October 2017 to 30 September 2018 |
+|  | Set netting | ≥8 m |  |  |
+| On and from 1 July 2020, all vessels used for fishing in any area using any fishing method must comply with these regulations. |  |  |  |  |
+
+(2) In this clause,—
+
+**fishing method** has the meaning given by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
+
+**register length** has the meaning given by [section 2(1)](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275032) of the Ship Registration Act 1992
+
+**set netting** means the use of a set net as defined by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
+
+**trawling** has the meaning given by [regulation 3](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76412) of the Fisheries (Commercial Fishing) Regulations 2001
+
+**West Coast North Island** means the area of New Zealand fisheries waters enclosed by a line—
+
+- (1) starting at Tauroa Point (at 35°10.000′S and 173°04.000′E); and
+- (2) then proceeding due west to a point at 35°10.000′S and 172°00.000′E; and
+- (3) then proceeding due south to a point at 37°02.000′S and 172°00.000′E; and
+- (4) then proceeding due east to a point at 37°02.000′S and 173°00.000′E; and
+- (5) then proceeding due south to a point at 39°04.000′S and 173°00.000′E; and
+- (6) then proceeding due west to a point at 39°04.000′S and 172°41.000′E; and
+- (7) then proceeding due south to a point at 39°56.000′S and 172°41.000′E; and
+- (8) then proceeding due east to a point on the mean high-water mark (at 39°56.000′S and 174°58.250′E); and
+- (9) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Kawhia Harbour (at 38°05.370′S and 174°46.220′E); and
+- (10) then proceeding in a straight line to a point on the northern entrance of Kawhia Harbour (at 38°04.985′S and 174°47.043′E); and
+- (11) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Aotea Harbour (at 38°02.229′S and 174°47.070′E); and
+- (12) then proceeding in a straight line to a point on the northern entrance of Aotea Harbour (at 38°00.431′S and 174°47.762′E); and
+- (13) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Raglan Harbour (at 37°48.268′S and 174°50.568′E); and
+- (14) then proceeding in a straight line to a point on the northern entrance of Raglan Harbour (at 37°47.843′S and 174°50.528′E); and
+- (15) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern mouth of the Waikato River (at 37°22.667′S and 174°42.171′E); and
+- (16) then proceeding in a straight line to a point on the northern mouth of the Waikato River (at 37°20.996′S and 174°41.207′E); and
+- (17) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Manukau Harbour (at 37°03.544′S and 174°32.155′E); and
+- (18) then proceeding in a straight line to a point on the northern entrance of Manukau Harbour (at 37°02.975′S and 174°29.580′E); and
+- (19) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Kaipara Harbour (at 36°28.917′S and 174°09.716′E); and
+- (20) then proceeding in a straight line to a point on the northern entrance of Kaipara Harbour (at 36°23.468′S and 174°03.165′E); and
+- (21) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Hokianga Harbour (at 35°32.008′S and 173°22.045′E); and
+- (22) then proceeding in a straight line to a point on the northern entrance of Hokianga Harbour (at 35°31.392′S and 173°21.395′E); and
+- (23) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Whangape Harbour (at 35°22.917′S and 173°13.131′E); and
+- (24) then proceeding in a straight line to a point on the northern entrance of Whangape Harbour (at 35°22.706′S and 173°12.899′E); and
+- (25) then following a line in a generally northerly direction by the mean high-water mark to a point on the southern entrance of Herekino Harbour (at 35°17.680′S and 173°09.518′E); and
+- (26) then proceeding in a straight line to a point on the northern entrance of Herekino Harbour (at 35°17.524′S and 173°09.685′E); and
+- (27) then following a line in a generally northerly direction by the mean high-water mark to the starting point at Tauroa Point (at 35°10.000′S and 173°04.000′E).
+
+<a id="LMS237960"></a>
 
 #### 2 Temporary exemption for fishing trip underway when these regulations start to apply
 
@@ -569,58 +555,6 @@ An infringement offence reminder notice issued under [section 260B](../../../act
 (3) The exemption expires at the end of the fishing trip.
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM7329276"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 October 2018, provide for the electronic monitoring of vessels used to fish under permits issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) or [113H](../../../act/public/1996/88-fisheries-act-1996.md#DLM397340) of the Fisheries Act 1996. When a vessel is on a fishing trip under one of those permits,—
-
-- the fishing and fish taken must be filmed; and
-- the transportation of fish on the vessel (whether taken under the permit or not) must be filmed; and
-- associated information must be recorded.
-
-*Part 1* provides for the following matters regarding the installation and use of electronic monitoring equipment:
-
-- the requirements for permit holders to—
-  - ensure that electronic monitoring equipment is installed (*[regulation 6](#DLM7328419)*); and
-  - provide video recordings and associated information to the Director-General of the Ministry for Primary Industries (the **Director-General**) (referred to in the regulations as the chief executive) (*[regulation 7](#DLM7328901)*):
-- the requirements for permit holders and masters of vessels to—
-  - record the required matters and ensure that the video recordings are sufficiently clear (*[regulation 9](#DLM7328415)*); and
-  - maintain electronic monitoring equipment (*[regulation 10](#DLM7328904)*); and
-  - notify the Director-General if there is a mechanical or technical failure that prevents them from being able to comply with *[regulation 7](#DLM7328901), [9](#DLM7328415), or [10](#DLM7328904)* (*[regulation 11](#DLM7328914)*):
-- a general requirement not to interfere with or obstruct electronic monitoring equipment (*[regulation 12](#DLM7328986)*):
-- the Director-General’s powers to—
-  - issue circulars dealing with various matters, including technical requirements for electronic monitoring equipment and how the equipment must be installed (*[regulation 13](#DLM7328417)*); and
-  - grant exemptions from the need to comply with requirements in *[Part 1](#DLM7328989)* (*[regulation 14](#DLM7328991)*).
-
-*[Part 2](#DLM7328993)* provides for the following matters regarding vessel-specific monitoring plans:
-
-- the requirement for the holder of a permit under which a vessel fishes and the master of the vessel to comply with any approved plan for the vessel (*[regulation 15](#DLM7328961)*):
-- the power of the Director-General to require a permit holder to develop and submit a plan for a vessel if the Director-General has reason to believe that, in relation to the vessel, there have been 2 or more breaches of *[regulation 9](#DLM7328415) or [10](#DLM7328904)* within the last year (*[regulation 16](#DLM7328924)*):
-- the contents of a plan, which can include any requirements that the Director-General would be able to specify in a circular (whether or not the plan’s requirements are more stringent than the general requirements specified in circulars at the time) (*[regulation 17](#DLM7328936)*):
-- the process and criteria for approving a plan submitted by a permit holder (*[regulations 18](#DLM7328933) and [19](#DLM7328918)*):
-- a prohibition on using a vessel for fishing until the Director-General has approved a plan for the vessel and is satisfied that it has been implemented (*[regulation 20](#DLM7328929)*):
-- matters relating to the amendment of a plan after it has been approved. Amendments may be required by the Director-General in certain circumstances or submitted voluntarily by a permit holder (*[regulations 22 to 25](#DLM7328920)*).
-
-*Part 3*—
-
-- provides for offences and penalties for the breach of certain regulations (*[regulation 26](#DLM7328955)*); and
-- sets out a general defence and specific defences for the breach of certain regulations (*[regulation 27](#DLM7329205)*); and
-- specifies some offences as infringement offences (*[regulation 28](#DLM7328953)*).
-
-These regulations do not apply to a vessel that is used only for hand-gathering or a vessel that is a tender used only for purse seining. The dates on which these regulations start to apply to other vessels are staggered, as set out in *[Schedule 1](#DLM7328424)*.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 29 May 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mpi.govt.nz/law-and-policy/legal-overviews/regulatory-impact-statements/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -642,4 +576,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/8-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2019.md) (LI 2019/8)
+[Fisheries (Electronic Monitoring on Vessels) Amendment Regulations (No 2) 2019](../2019/152-fisheries-electronic-monitoring-on-vessels-amendment-regulations-no-2-2019.md#LMS211087) (LI 2019/152)
