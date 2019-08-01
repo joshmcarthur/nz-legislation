@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2018-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2018
+**Version as at:** 1 August 2019
 
 **Assent:** 10 October 1975
 
@@ -1514,6 +1514,8 @@ Ngati Porou Claims Settlement Act 2012, [section 13(4) and (5)](../2012/31-ngati
 
 Ngāti Pūkenga Claims Settlement Act 2017, [section 15(4) and (5)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745709)
 
+Ngāti Rangi Claims Settlement Act 2019, [section 15(4) and (5)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48127)
+
 Ngāti Rangiteaorere Claims Settlement Act 2014, [section 16(4) and (5)](../2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324242)
 
 Ngāti Rangiwewehi Claims Settlement Act 2014, [section 16(4) and (5)](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992527)
@@ -1582,6 +1584,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 August 2019, by [section 16(2)](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48129) of the Ngāti Rangi Claims Settlement Act 2019 (2019 No 40).
 - Schedule 3: amended, on 19 December 2018, by [section 16(2)](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381852) of the Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55).
 - Schedule 3: amended, on 14 September 2018, by [section 16(2)](../2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md#DLM7072430) of the Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018 (2018 No 28).
 - Schedule 3: amended, on 11 July 2018, by [section 16(2)](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311714) of the Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19).
@@ -1648,6 +1651,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): [section 16](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48129)
 
 Ngāti Tūwharetoa Claims Settlement Act 2018 (2018 No 55): [section 16](../2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md#DLM7381852)
 
