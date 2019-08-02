@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2019-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 2 August 2019
 
 **Assent:** 31 October 1953
 
@@ -3818,9 +3818,9 @@ provided that all warrants under section 3 or section 4 of the Animals Protectio
 |  | Paradise shelduck (*Tadorna variegata*) |
 | Partridge: |  |
 |  | Grey partridge (*Perdix perdix*): except on Chatham Islands |
-|  | Red-legged partridge (*Alectoris rufa rufa*): except on Chatham Islands |
+|  | Red-legged partridge *(Alectoris rufa rufa),* except—<br>- (a) on Chatham Islands; and<br>- (b) within the areas (commonly known as upland game preserves) specified in [Part 2](#LMS238693) of Schedule 3 |
 | Pheasant: |  |
-|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: except on Chatham Islands |
+|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant, except—<br>- (a) on Chatham Islands; and<br>- (b) within the areas (commonly known as upland game preserves) specified in [Part 2](#LMS238693) of Schedule 3 |
 | Pukeko (*Porphyrio melanotus*): except on Chatham Islands |  |
 | Quail: |  |
 |  | Bobwhite quail (*Colinus virginianus*): except on Chatham Islands |
@@ -3829,6 +3829,7 @@ provided that all warrants under section 3 or section 4 of the Animals Protectio
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 2 August 2019, by [clause 5](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md#LMS210161) of the Wildlife Order 2019 (LI 2019/154).
 - Schedule 1: amended, on 9 June 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md#DLM3697506) of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 - Schedule 1: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 - Schedule 1: amended, on 5 November 1970, by [clause 3](../../../secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md#DLM32933) of the Wildlife Order (No 2) 1970 (SR 1970/208).
@@ -3863,6 +3864,16 @@ Silvereye (*Zosterops lateralis*)
 
 [s 6](#DLM277094)
 
+<a id="LMS238687"></a>
+
+## Part 1 Wildlife that may be hunted or killed subject to conditions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 heading: inserted, on 2 August 2019, by [clause 6(1)](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md#LMS210165) of the Wildlife Order 2019 (LI 2019/154).
+
+</details>
+
 |  |  |
 | --- | --- |
 | Australasian harrier (harrier hawk) (*Circus approximans*) |  |
@@ -3874,11 +3885,11 @@ Silvereye (*Zosterops lateralis*)
 |  | Mallard duck (*Anas platyrhynchos*) and any cross of that species with any other species, variety, or kind of duck (on Chatham Islands only) |
 | Grey-faced petrel (northern mutton bird) (*Pterodroma macroptera*) |  |
 | Mute swan (*Cygnus olor*) |  |
-| Partridge— |  |
+| Partridge: |  |
 |  | Grey partridge (*Perdix perdix*): on Chatham Islands only |
-|  | Red-legged partridge (*Alectoris rufa rufa*): on Chatham Islands only |
-| Pheasant— |  |
-|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant: on Chatham Islands only |
+|  | Red-legged partridge *(Alectoris rufa rufa)*—<br>- (a) on Chatham Islands; and<br>- (b) within the areas (commonly known as upland game preserves) specified in [Part 2](#LMS238693) of this schedule |
+| Pheasant: |  |
+|  | any bird, not being a domestic bird, of the genus *Phasianus* and any cross of any such bird with any other species, variety, or kind of pheasant—<br>- (a) on Chatham Islands; and<br>- (b) within the areas (commonly known as upland game preserves) specified in [Part 2](#LMS238693) of this schedule |
 | Pukeko (*Porphyrio melanotus*): on Chatham Islands only |  |
 | Quail— |  |
 |  | Bobwhite quail (*Colinus virginianus*): on Chatham Islands only |
@@ -3895,10 +3906,54 @@ Silvereye (*Zosterops lateralis*)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
-- Schedule 3: amended, on 5 May 1973, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) of the Wildlife (Canada Goose) Order 1973 (SR 1973/2).
+- Schedule 3 Part 1: amended, on 2 August 2019, by [clause 6(2)](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md#LMS210165) of the Wildlife Order 2019 (LI 2019/154).
+- Schedule 3 Part 1: amended, on 5 May 1973, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) of the Wildlife (Canada Goose) Order 1973 (SR 1973/2).
 
 </details>
+
+<a id="LMS238693"></a>
+
+## Part 2 Specified areas (commonly known as upland game preserves) where certain wildlife may be hunted or killed subject to conditions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2: inserted, on 2 August 2019, by [clause 6(3)](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md#LMS210165) (and see [clause 4](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md#LMS210159) for interpretation) of the Wildlife Order 2019 (LI 2019/154).
+
+</details>
+
+**Eastern Fish and Game Region**
+
+- (a) Equine and Cropp Farms (Rotoma): 283 ha, more or less, being Pt Section 2 Blk I Rotoma SD (SO 17091) and Lot 5 DPS 34925; and 316 ha, more or less, being Secs 17 (SO 17091), 22 and 23 (SO 49960) Blk I Rotoma SD:
+- (b) Prime Pine (Matata): 118 ha, more or less, being Pt Lot 1 DPS 58240:
+- (c) Totara Lodge (Wairakei): 1242 ha, more or less, being Lots 1, 2, 4, and 5 DPS 61926, Part Tatua East 18 Block, Tatua East 17 Block, Tatua East Hunahuna Reserve, Tatua East 16A, Part Tatua East 16B, and Lot 3 DP 338327:
+- (d) Coates Road (Lake Ohakuri): 389 ha, more or less, being Lots 1 and 3 DPS 87775, Sections 2–5 SO 60470, and Lot 2 DP 476535:
+
+**Hawke’s Bay Fish and Game Region**
+
+- (e) Whanawhana (Hawke’s Bay): 758 ha, more or less, being Lots 2 and 3 DP 24970:
+- (f) Tuna Nui Station (Hawke’s Bay): 927 ha, more or less, being Lot 1 DP 11019, Lots 5 and 8 DP 24213, Pt Lot 1 DP 7979, Lot 2 DP 350254, Lots 1 and 2 DP 460372, Lots 2–4 DP 24212, Lot 2 DP 307838, and Lot 1 DP 365103:
+- (g) Ngamatea Station (Waiouru): 1257 ha, more or less, being the area encompassed within a 2,000 m radius of the point of latitude 39°25′08.76″S and longitude 176°08′53.82″E:
+- (h) Wharehunga (Waipukurau): 487 ha, more or less, being Lots 2 and 3 DP 339686, and Section 13 Block VIII Takapau SD:
+
+**Wellington Fish and Game Region**
+
+- (i) Rathmoy (Hunterville): (a) 1531 ha, more or less, being Certificates of Title WN40B/749, WN40B/748, WN52D/111, WN432/197, WN40C/405, WN538/44, WN538/45, WN538/46, WN5D/245, WN5D/244, WN257/17, WN33D/15, WN319/55, WN188/149, WN538/43, WN50D/387, WN441/119, and WN264/131, and Pt Lot 1 DP 5613, Lot 2 DP 326478, and Lots 90–99 DP 297; and (b) adjoining land 64 ha, more or less, being Sections 125–128 Blk VII Ongo SD and Pt Lot 3 DP 2689; and (c) adjoining land 21 ha, more or less, being Pt Lot 8A DP 309, Pt Lot 2 DP 2689, and Section 102 Blk VII Ongo SD:
+- (j) Te Para Hut (Taihape): 128 ha, more or less, being Lots 1 and 2 DP 58801 Block VI Hautapu SD:
+- (k) Papanui (Wellington): 302 ha, more or less, being Lot 3 DP 423315:
+
+**West Coast Fish and Game Region**
+
+- (l) Haupiri River (Greymouth): 1666 ha, more or less, being the area contained in Certificates of Title WS5A/972, WS5D/97, WS5A/973, WS5B/308, WS5B/309, WS2D/1052, WS2A/905, WS5A/545, WS2A/1197, WS8A/680, WS1A/1421, WS2D/876, WS1B/486, WS8C/1072, WS8C/1073, WS2D/854, WS8A/681, and WS5B/311:
+
+**Central South Island Fish and Game Region**
+
+- (m) Craigmore (Timaru): 1291 ha, more or less, being Lots 1–3 DP 14945, Section 3 SO 18577, and Lots 1 and 2 DP 315289:
+- (n) Pinegrove (Timaru): 65 ha, more or less, being Lot 2 DP 437900 and Lot 2 DP 321973:
+- (o) Waituna (Waimate): 1044 ha, more or less, being the land covered by Titles 330672, 656084, 749455, 749453, CB37C/1038, CB23K/728-729, and CB774/85; and the land covered by Titles 305507 and 330671:
+
+**Otago Fish and Game Region**
+
+- (p) Rough Ridge (Oturehua): 841 ha, more or less, being Section 3 Block VI Poolburn SD and Section 2 Block XVII, Section 24 Block XVI, Pt Section 10 Block XVI, and Section 42 Block XVI Blackstone SD.
 
 <a id="DLM278567"></a>
 
@@ -4560,6 +4615,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Wildlife Order 2019](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md#LMS210152) (LI 2019/154)
 
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 8](../2018/61-conservation-infringement-system-act-2018.md#DLM7116379)
 
