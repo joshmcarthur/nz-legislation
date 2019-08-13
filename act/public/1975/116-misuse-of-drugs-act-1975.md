@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2019-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2018
+**Version as at:** 13 August 2019
 
 **Assent:** 10 October 1975
 
@@ -55,9 +55,9 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **Class B controlled drug** means the controlled drugs specified or described in [Schedule 2](#DLM436586)
 
-**Class C controlled drug** means the controlled drugs specified or described in [Schedule 3](#DLM436723); and includes any controlled drug analogue
+**Class C controlled drug** means the controlled drugs specified or described in [Schedule 3](#DLM436723); and includes any temporary class drug and any controlled drug analogue
 
-**controlled drug** means any substance, preparation, mixture, or article specified or described in [Schedule 1](#DLM436576), [Schedule 2](#DLM436586), or [Schedule 3](#DLM436723); and includes any controlled drug analogue
+**controlled drug** means any substance, preparation, mixture, or article specified or described in [Schedule 1](#DLM436576), [Schedule 2](#DLM436586), or [Schedule 3](#DLM436723); and includes any temporary class drug and any controlled drug analogue
 
 **controlled drug analogue** means any substance, such as the substances specified or described in [Part 7](#DLM436767) of Schedule 3, that has a structure substantially similar to that of any controlled drug; but does not include—
 
@@ -132,6 +132,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **supply** includes distribute, give, and sell
 
+**temporary class drug** means any substance, preparation, mixture, or article specified as a temporary class drug by an order made under [section 4C](#LMS239792)
+
 **veterinarian** means a veterinarian or a specialist within the meaning of [section 4](../2005/126-veterinarians-act-2005.md#DLM363866) of the Veterinarians Act 2005
 
 **Vienna Convention** means the United Nations Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances adopted in Vienna on 19 December 1988.
@@ -158,7 +160,9 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **Class A controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) **Class B controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Section 2(1) **Class C controlled drug**: inserted, on 2 September 1996, by section 2(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 2(1) **Class C controlled drug**: amended, on 13 August 2019, by [section 4(1)](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167560) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) **controlled drug**: replaced, on 2 September 1996, by section 2(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 2(1) **controlled drug**: amended, on 13 August 2019, by [section 4(2)](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167560) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) **controlled drug analogue**: inserted, on 13 January 1988, by section 2(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Section 2(1) **controlled drug analogue** paragraph (b): amended, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **controlled drug analogue** paragraph (c): inserted, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
@@ -180,6 +184,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered nurse**: inserted, on 31 January 2018, by [section 4(1)](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984408) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 2(1) **standing order**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) **temporary class drug**: inserted, on 13 August 2019, by [section 4(3)](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167560) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 2(1) **temporary class drug**: repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **temporary class drug notice**: repealed, on 18 July 2013, by [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149) of the Psychoactive Substances Act 2013 (2013 No 53).
 - Section 2(1) **veterinarian**: inserted, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
@@ -371,6 +376,32 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 </details>
 
+<a id="LMS239792"></a>
+
+#### 4C Temporary class drug order
+
+(1) The Minister may, by an order published in the *Gazette*, specify any substance, preparation, mixture, or article as a temporary class drug.
+
+(2) The Minister must not make an order if the substance, preparation, mixture, or article is already a Class A controlled drug, a Class B controlled drug, a Class C controlled drug (except a controlled drug analogue), or a precursor substance.
+
+(3) The Minister must not make an order unless satisfied that the substance, preparation, mixture, or article that is to be specified in the order—
+
+- (a) poses, or may pose, a risk of harm to individuals or to society; and
+- (b) has not been classified under this Act, except as a controlled drug analogue.
+
+(4) An order may describe the substance, preparation, mixture, or article by either or both of the following:
+
+- (a) its chemical name, or one of its chemical names:
+- (b) a description of the substance, preparation, mixture, or article, in the form that the Minister considers appropriate for the purposes of the order.
+
+(5) An order must state the date on which the order comes into force, and that date must not be earlier than the day after the date of the publication of the order in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 4C: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+
+</details>
+
 <a id="DLM3935908"></a>
 
 #### 4C Temporary class drug notice
@@ -382,6 +413,24 @@ The classification of a drug under this Act is based on the risk of harm the dru
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS239793"></a>
+
+#### 4D Effect of temporary class drug order
+
+(1) This section applies to every temporary class drug while it remains subject to a temporary class drug order.
+
+(2) The temporary class drug must be treated for all purposes as if the drug were a controlled drug that is specified or described in Part 1 of [Schedule 3](#DLM436723).
+
+(3) *See* [section 7(5)](#DLM436239) for a prosecutorial discretion that applies to possession and use offences for all controlled drugs (including temporary class drugs).
+
+(4) A substance that has a structure substantially similar to the temporary class drug must not be treated as a controlled drug analogue just because of that similarity.
+
+<details><summary>Amendment history</summary>
+
+- Section 4D: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+
+</details>
 
 <a id="DLM3935909"></a>
 
@@ -395,6 +444,23 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 *\[Repealed\]*
 
+<a id="LMS239794"></a>
+
+#### 4E Further action relating to temporary class drugs
+
+(1) While a temporary class drug order is in place, the Minister must seek advice, as the Minister considers appropriate, under [section 5](#DLM436212) or [5AA](#DLM436213) (or both) about the temporary class drug and its appropriate classification (if any, including as a precursor substance) under this Act.
+
+(2) As soon as possible after the publication of a temporary class drug order in the *Gazette*, the Director-General of Health must ensure that, while the order remains in force, both the order and information about its effects are available—
+
+- (a) on the Ministry of Health's Internet site, in an electronic form that is publicly accessible; and
+- (b) in any other way that the Director-General considers appropriate in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 4E: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+
+</details>
+
 <a id="DLM3935910"></a>
 
 #### 4E Duration of temporary class drug notice
@@ -406,6 +472,44 @@ The classification of a drug under this Act is based on the risk of harm the dru
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS239795"></a>
+
+#### 4F Duration of temporary class drug order
+
+(1) A temporary class drug order expires at the earliest of—
+
+- (a) the close of the day that is 1 year after the date on which the order came into force; and
+- (b) the date on which the substance, preparation, mixture, or article is—
+  - (i) classified as a Class A controlled drug; or
+  - (ii) classified as a Class B controlled drug; or
+  - (iii) classified as a Class C controlled drug; or
+  - (iv) added to [Schedule 4](#DLM436770) as a precursor substance; and
+- (c) its revocation by the Minister by order in the *Gazette*.
+
+(2) A temporary class drug order may be renewed by the Minister—
+
+- (a) before the date of its expiry as calculated under subsection (1); and
+- (b) on 1 occasion only; and
+- (c) only for the purpose of allowing sufficient time for the Minister to obtain the advice that is to be sought under [section 4E(1)](#LMS239794).
+
+<details><summary>Amendment history</summary>
+
+- Section 4F: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+
+</details>
+
+<a id="LMS239892"></a>
+
+#### 4G Status of temporary class drug order
+
+A temporary class drug order is a disallowable instrument but not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4G: inserted, on 13 August 2019, by [section 5](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167566) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+
+</details>
 
 <a id="DLM436212"></a>
 
@@ -581,6 +685,10 @@ provided that, where any person is convicted of an offence against subsection (1
 
 (4) Nothing in subsection (3) or (3A) shall prejudice any defence which it is open to a person charged with an offence against this section to raise apart from that subsection.
 
+(5) To avoid doubt, it is affirmed that there is a discretion to prosecute for an offence against subsection (1)(a), and a prosecution should not be brought unless it is required in the public interest.
+
+(6) When considering whether a prosecution is required in the public interest, in addition to any other relevant matters, consideration should be given to whether a health-centred or therapeutic approach would be more beneficial to the public interest.
+
 1965 No 45 s 6; Misuse of Drugs Act 1971 s 5(4), (6) (UK)
 
 <details><summary>Amendment history</summary>
@@ -589,6 +697,8 @@ provided that, where any person is convicted of an offence against subsection (1
 - Section 7(2) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3A): inserted, on 18 December 2018, by [section 6(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518719) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 7(4): amended, on 18 December 2018, by [section 6(2)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518719) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
+- Section 7(5): inserted, on 13 August 2019, by [section 6](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167567) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Section 7(6): inserted, on 13 August 2019, by [section 6](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167567) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 
 </details>
 
@@ -2110,6 +2220,10 @@ The following Orders in Council are hereby revoked, namely:
 
 **Acetorphine** (*0*<sup>3</sup>-acetyl-7,8-dihydro-7 α-\[1 (*R*)-hydroxy-1-methylbutyl\]-*0*<sup>6</sup>-methyl-6,14-*endo*ethenomorphine)
 
+**5F-ADB** Methyl (2S)-2-{\[1-(5-fluoropentyl)-1H-indazole-3-carbonyl\]amino}-3,3-dimethylbutanoate
+
+**AMB-FUBINACA** Methyl (2S)-2-({1-\[(4-fluorophenyl)methyl\]-1H-indazole-3-carbonyl}amino)-3-methylbutanoate
+
 **Bufotenine** (3-(2-dimethylaminoethyl)-5-hydroxyindole)
 
 **Cantharidin** (hexahydro-3a,7a-dimethyl-4,7-epoxyisobenzofuran-1,3-dione)
@@ -2182,6 +2296,8 @@ The following Orders in Council are hereby revoked, namely:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1 **5F-ADB**: inserted, on 13 August 2019, by [section 7](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167569) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
+- Schedule 1 clause 1 **AMB-FUBINACA**: inserted, on 13 August 2019, by [section 7](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167569) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Schedule 1 clause 1 **4-bromo-2,5-dimethoxyamphetamine**: repealed, on 2 September 1996, by section 6(1)(a) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 - Schedule 1 clause 1 **Cocaine**: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 - Schedule 1 clause 1 **2,5-dimethoxyamphetamine**: repealed, on 2 September 1996, by section 6(1)(b) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -4373,6 +4489,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Misuse of Drugs Amendment Act 2019](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167546) (2019 No 42)
 
 [Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518702) (2018 No 54)
 
