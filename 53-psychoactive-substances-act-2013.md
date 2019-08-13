@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2019-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 13 August 2019
 
 **Assent:** 17 July 2013
 
@@ -283,12 +283,13 @@ In this Act, unless the context otherwise requires,—
 (2) **Psychoactive substance** includes—
 
 - (a) an approved product:
-- (b) a substance, mixture, preparation, article, device, or thing that is, or that is of a kind that is, or belongs to a class that is, declared by the Governor-General by Order in Council made under section 99 to be a psychoactive substance for the purposes of this Act.
+- (b) a substance, mixture, preparation, article, device, or thing that is, or that is of a kind that is, or belongs to a class that is, declared by the Governor-General by Order in Council made under [section 99](#DLM5043132) to be a psychoactive substance for the purposes of this Act.
 
 (3) Despite subsections (1) and (2), **psychoactive substance** does not include—
 
 - (a) a controlled drug specified or described in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576), [2](../1975/116-misuse-of-drugs-act-1975.md#DLM436586), or [3](../1975/116-misuse-of-drugs-act-1975.md#DLM436723) of the Misuse of Drugs Act 1975:
 - (b) a precursor substance specified or described in [Schedule 4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of the Misuse of Drugs Act 1975:
+- (ba) a substance, preparation, mixture, or article specified by an order made under [section 4C](../1975/116-misuse-of-drugs-act-1975.md#LMS239792) of the Misuse of Drugs Act 1975 as a temporary class drug:
 - (c) a medicine within the meaning of [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981 or a related product within the meaning of [section 94](../1981/118-medicines-act-1981.md#DLM56098) of that Act:
 - (d) a herbal remedy (within the meaning of [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981):
 - (e) a dietary supplement (within the meaning of [regulation 2A](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM2856310) of the Dietary Supplements Regulations 1985):
@@ -301,6 +302,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 9(3)(ba): inserted, on 13 August 2019, by [section 8(2)](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167570) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 9(3)(f): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -2636,6 +2638,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Misuse of Drugs Amendment Act 2019 (2019 No 42): [Part 2](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167571)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
