@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2019-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 14 August 2019
 
 **Assent:** 28 April 1986
 
@@ -1405,6 +1405,14 @@ Trade Practices Act 1974 s 100(1), (2) (Aust)
 
 </details>
 
+### Exceptions to Part 2
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 August 2019, by [section 9](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335528) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+
+</details>
+
 <a id="DLM88405"></a>
 
 #### 43 Statutory exceptions
@@ -1440,12 +1448,9 @@ Trade Practices Act 1974 s 100(1), (2) (Aust)
 - (a) the entering into of a contract or arrangement, or arriving at an understanding, or the giving or requiring the giving of a covenant, if the only parties, or (in the case of a covenant or proposed covenant) the only persons who are or would be respectively bound by, or entitled to the benefit of, the covenant or proposed covenant, are, or would be, interconnected bodies corporate:
 - (b) any act done to give effect to a provision of a contract, arrangement, or understanding, or to a covenant referred to in paragraph (a).
 
-(2) Nothing in this Part applies—
+(2) *\[Repealed\]*
 
-- (a) to the entering into of a contract, or arrangement, or arriving at an understanding in so far as it contains a provision exclusively for the carriage of goods by sea from a place in New Zealand to a place outside New Zealand or from a place outside New Zealand to a place in New Zealand; or
-- (b) to any act done to give effect to a provision of a contract, arrangement, or understanding referred to in paragraph (a).
-
-(3) For the purposes of subsection (2), a provision of a contract, arrangement, or understanding is not a provision exclusively for the carriage of goods by sea if it relates to the carriage of goods to or from a ship or the loading or unloading of a ship.
+(3) *\[Repealed\]*
 
 Trade Practices Act 1974 s 51(2), (2A) (Aust)
 
@@ -1454,7 +1459,71 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 - Section 44(1)(b): repealed, on 26 May 2001, by [section 10(1)](../2001/32-commerce-amendment-act-2001.md#DLM92245) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 44(1)(e): replaced, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 44(1A): inserted, on 26 May 2001, by [section 10(2)](../2001/32-commerce-amendment-act-2001.md#DLM92245) of the Commerce Amendment Act 2001 (2001 No 32).
-- Section 44(3): added, on 31 August 1990, by section 11(1) of the Port Companies Amendment Act 1990 (1990 No 120).
+- Section 44(2): repealed, on 14 August 2019, by [section 34](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188717) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 44(3): repealed, on 14 August 2019, by [section 34](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188717) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+
+</details>
+
+<a id="LMS239751"></a>
+
+#### 44A Exceptions in relation to international liner shipping services
+
+(1) Nothing in [section 27(1)](#DLM88263) applies to a person in relation to a provision of a contract, arrangement, or understanding if, at the time of entering into or arriving at the contract, arrangement, or understanding, the circumstances in subsection (6) apply.
+
+(2) Nothing in [section 27(2)](#DLM88263) applies to a person in relation to a provision of a contract, arrangement, or understanding if, at the time of giving effect to the provision, the circumstances in subsection (6) apply.
+
+(3) Nothing in [section 27(4)](#DLM88263) affects the enforceability of a provision in any contract to which subsection (1) or (2) applies.
+
+(4) Nothing in [section 30(a)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of restricting output or market allocating if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision, the circumstances in subsection (6) apply.
+
+(5) Nothing in [section 30(b)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of restricting output or market allocating if, at the time of giving effect to the provision, the circumstances in subsection (6) apply.
+
+(6) The circumstances are that—
+
+- (a) the person and all other parties to the contract, arrangement, or understanding that contains the provision are supplying an international liner shipping service in co-operation with each other; and
+- (b) the co-operation improves the service supplied to owners or consignors of goods carried at sea; and
+- (c) the provision relates to—
+  - (i) a specified activity carried out for the purposes of the co-operation; or
+  - (ii) an activity ancillary to a specified activity that is reasonably necessary for the purposes of the co-operation.
+
+(7) For the purposes of subsection (6)(a), **parties to the contract, arrangement, or understanding** excludes persons who are parties only because [section 30B(a)](#DLM7416024) applies.
+
+(8) In this section,—
+
+**specified activity** means any of the following:
+
+- (a) the co-ordination of schedules and the determination of port calls:
+- (b) the exchange, sale, hire, or lease (including the sublease) of space on a ship:
+- (c) the pooling of ships to operate a network:
+- (d) the sharing or exchanging of equipment such as containers:
+- (e) capacity adjustments in response to fluctuations in supply and demand for international liner shipping services.
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 14 August 2019, by [section 10](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335530) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+
+</details>
+
+<a id="LMS239768"></a>
+
+#### 44B Further exception in relation to international liner shipping services (price fixing in relation to space on ship)
+
+(1) Nothing in [section 30(a)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of price fixing if, at the time of entering into or arriving at the contract, arrangement, or understanding that contains the provision, the circumstances in subsection (3) apply.
+
+(2) Nothing in [section 30(b)](#DLM88271) applies to a person in relation to a cartel provision that has the effect, or likely effect, of price fixing if, at the time of giving effect to the provision, the circumstances in subsection (3) apply.
+
+(3) The circumstances are that—
+
+- (a) the person and all other parties to the contract, arrangement, or understanding that contains the cartel provision are supplying an international liner shipping service in co-operation with each other; and
+- (b) the co-operation improves the service supplied to owners or consignors of goods carried at sea; and
+- (c) the provision relates to the exchange, sale, hire, or lease (including the sublease) of space on a ship between the person and 1 or more parties to the contract, arrangement, or understanding; and
+- (d) the exchange, sale, hire, or lease (including the sublease) is carried out for the purposes of the co-operation.
+
+(4) For the purposes of subsection (3)(a), **parties to the contract, arrangement, or understanding** excludes persons who are parties only because [section 30B(a)](#DLM7416024) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: inserted, on 14 August 2019, by [section 10](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM7335530) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 
 </details>
 
@@ -8399,22 +8468,19 @@ For the purposes of this Act, the Commission may from time to time prescribe for
 
 #### 4 Transitional provision relating to amendments to Shipping Act 1987
 
-(1) This clause applies to a contract, arrangement, or understanding, or to a proposed contract, arrangement, or understanding, in so far as it contains a provision to which the exception in [section 44(2)](#DLM88406) applies.
-
-(2) At any time before [section 33](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188714) of the Amendment Act 2017 comes into force, any carrier (as defined in [section 2](../1987/183-shipping-act-1987.md#DLM125302) of the Shipping Act 1987) who is a party to the contract, arrangement, or understanding may apply to the Commission for the following:
-
-- (a) an authorisation under [section 58](#DLM89031), in which case the Commission may grant the authorisation in accordance with that section:
-- (b) a clearance under [section 65A](#DLM7415570), in which case the Commission may grant the clearance in accordance with that section, except that the clearance may be granted in respect of a contract, arrangement, or understanding that has already been entered into or arrived at (and not just in relation to proposed contracts, arrangements, or understandings).
-
-(3) This clause is repealed at the close of the day immediately before [section 33](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM5188714) of the Amendment Act 2017 comes into force.
-
-(4) Despite the repeal of this clause, any application made pursuant to subclause (2) before its repeal may continue to be dealt with by the Commission as if the clause had not been repealed.
-
 2019-08-14
 
 [Commerce Act 1986](#DLM87622)
 
 s 33 of the Commerce (Cartels and Other Matters) Amendment Act 2017 (PCO 14455) commences 2 years after the day on which it received the Royal assent (as per s 2(2)(b) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: repealed, on the close of 13 August 2019, by Schedule 1AA [clause 4(3)](#DLM7417543).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7417544"></a>
 
@@ -8986,8 +9052,6 @@ Judicature Amendment Act 1991 (1991 No 60): [section 3(4)](https://github.com/jo
 
 National Provident Fund Restructuring Act 1990 (1990 No 126): [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616)
 
-Port Companies Amendment Act 1990 (1990 No 120): section 11(1)
-
 Commerce Amendment Act 1990 (1990 No 41)
 
 Civil Aviation Amendment Act 1987 (1987 No 12): section 2(3)
@@ -8995,3 +9059,5 @@ Civil Aviation Amendment Act 1987 (1987 No 12): section 2(3)
 Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
 
 Fair Trading Act 1986 (1986 No 121): [section 49(2)](121-fair-trading-act-1986.md#DLM97350)
+
+Commerce Act 1986 (1986 No 5): Schedule 1AA [clause 4](#DLM7417543)
