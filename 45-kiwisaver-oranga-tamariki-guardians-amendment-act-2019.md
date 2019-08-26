@@ -9,7 +9,7 @@ assent: "2019-08-26"
 
 # KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/45/en/2019-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/45/en/2019-08-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 26 August 2019
 
@@ -33,7 +33,11 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Principal Act
 
-This Act amends the KiwiSaver Act 2006 (the **principal Act**).
+This Act amends the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (the **principal Act**).
+
+2019-08-27
+
+[KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
 
 <a id="LMS145022"></a>
 
@@ -83,11 +87,11 @@ After [section 59CB(9)](../2006/40-kiwisaver-act-2006.md#DLM6866927), insert:
 
 <a id="LMS145031"></a>
 
-#### 7 New section 241 inserted (Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019)
+#### 7 New section 242 inserted (Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019)
 
-After [section 240](../2006/40-kiwisaver-act-2006.md#DLM6490430), insert:
+After [section 241](../2006/40-kiwisaver-act-2006.md#LMS182404), insert:
 
-> #### 241 Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019
+> #### 242 Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019
 >
 > Non-compliance with financial markets legislation, as defined in section 6(1) of the Financial Markets Conduct Act 2013, or the Fair Trading Act 1986 is ignored if the non-compliance results from the enactment of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 and—
 >
