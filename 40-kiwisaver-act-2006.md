@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2019-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 27 August 2019
 
 **Assent:** 6 September 2006
 
@@ -98,11 +98,6 @@ This Act is the KiwiSaver Act 2006.
 - (a) the contribution made by the Crown under [section 226](#DLM379476):
 - (b) the amount of tax credit under [section MK 1](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007 that is treated as a Crown contribution for a member under [section MK 5](../2007/97-income-tax-act-2007.md#DLM1518613) of that Act
 
-**CYPFA guardian**, of a person, means any other person—
-
-- (a) appointed by an order under [section 110(1)(a) to (d)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
-- (b) whose sole guardianship of the person arises under [section 119](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150465) of that Act (about the death of a guardian appointed under [section 110(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act who, on his or her death, was the person's sole guardian)
-
 **deduction rate** means the rate at which deductions must be made under [section 66](#DLM379040) or [66A](#DLM1233453), as the case may be
 
 **default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which [section 132](#DLM379149) applies
@@ -175,7 +170,7 @@ This Act is the KiwiSaver Act 2006.
 
 **gross salary or wages** means salary or wages before the deduction of tax (as tax is defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994)
 
-**guardian** has the same meaning as in the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), but excludes a CYPFA guardian
+**guardian** has the same meaning as in the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), but excludes a Oranga Tamariki guardian
 
 **holding account** means the Inland Revenue KiwiSaver Holding Account established by the Commissioner under [section 72](#DLM379049)
 
@@ -242,6 +237,12 @@ This Act is the KiwiSaver Act 2006.
 **opt out** means to opt out of the overall KiwiSaver scheme as provided in [sections 16 to 21](#DLM378847)
 
 **opt-out notice** means a notice given under [section 17](#DLM378848)
+
+**Oranga Tamariki guardian**, of a person (**B**), means any person—
+
+- (a) appointed by an order under [section 110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of the Oranga Tamariki Act 1989 as the sole guardian of B or as a guardian of B in addition to any other guardians of B; or
+- (b) appointed by an order under [section 113A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6890569) of that Act as a special guardian of B; or
+- (c) whose sole guardianship of B arises under [section 119](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150465) of that Act (about the death of a guardian appointed under [section 110(1)(e)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act who, on his or her death, was B’s sole guardian)
 
 **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer’s employees may be members of the scheme as amended from time to time
 
@@ -319,8 +320,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **Crown contribution**: substituted, on 1 July 2007, by [section 58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **Crown contribution** paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 715(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4(1) **CYPFA guardian**: inserted, on 1 July 2014, by [section 4(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110701) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 4(1) **CYPFA guardian** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4(1) **CYPFA guardian**: repealed, on 27 August 2019, by [section 4(1)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS145022) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) **deduction rate**: substituted, on 1 April 2008, by [section 27(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **default investment product**: amended, on 1 December 2014, by [section 75(3)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **default KiwiSaver provider**: amended, on 1 December 2014, by [section 75(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -348,6 +348,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) **Government Actuary**: repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) **guardian**: inserted, on 7 September 2010, by [section 176(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546428) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 4(1) **guardian**: amended, on 27 August 2019, by [section 4(2)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS145022) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) **guardian**: amended, on 1 July 2014, by [section 4(1)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110701) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 4(1) **independent trustee**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **investment manager**: replaced, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -366,6 +367,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **nominated person**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **nominee**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **non-deduction notice**: inserted (with effect on 1 July 2012), on 2 November 2012, by [section 228](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 4(1) **Oranga Tamariki guardian**: inserted, on 27 August 2019, by [section 4(3)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS145022) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **PAYE period**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 715(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1012,7 +1014,7 @@ A person may opt in at any time provided—
 - (b) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017; and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
-(3) A person who is 16 or 17 years old with a guardian or a CYPFA guardian may opt in if the person and 1 of their guardians or CYPFA guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
+(3) A person who is 16 or 17 years old with a guardian or an Oranga Tamariki guardian may opt in if the person and 1 of their guardians or Oranga Tamariki guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
 - (b) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017; and
@@ -1023,28 +1025,25 @@ A person may opt in at any time provided—
 - (a) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017:
 - (b) opting in under [section 34(1)(a)](#DLM378873).
 
-(5) A person who is less than 16 years with a CYPFA guardian may opt in if the CYPFA guardian (independently from the person, and from all other, if any, CYPFA guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
+(5) A person who is less than 16 years with an Oranga Tamariki guardian may opt in if 1 of the person’s Oranga Tamariki guardians (independently from the person, and from all other, if any, Oranga Tamariki guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
 - (b) 18 years for the purposes of [subpart 6](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844186) of Part 2 of the Contract and Commercial Law Act 2017; and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
-(6) If a person who is less than 16 years with a CYPFA guardian is a member of a KiwiSaver scheme (whether opted into before or while the CYPFA guardian's guardianship has effect), the CYPFA guardian has for the purposes of this Act authority (instead of all guardians, if any, of the person, and independently from the person, and from all other, if any, CYPFA guardians of the person) to make decisions (for example, voluntary transfer decisions), or to take other steps, in respect of the person's membership of the scheme.
+(6) If a person who is less than 16 years with a Oranga Tamariki guardian is a member of a KiwiSaver scheme (whether opted into before or while the Oranga Tamariki guardian's guardianship has effect), the Oranga Tamariki guardian has for the purposes of this Act authority (instead of all guardians, if any, of the person, and independently from the person, and from all other, if any, Oranga Tamariki guardians of the person) to make decisions (for example, voluntary transfer decisions), or to take other steps, in respect of the person's membership of the scheme.
 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2): substituted, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(2)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 35(3): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 35(3): amended, on 1 July 2014, by [section 5(1)(a)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 35(3): amended, on 1 July 2014, by [section 5(1)(b)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 35(3)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 35(3): replaced, on 27 August 2019, by [section 5(1)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31323) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35(4): added, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 35(4)(a): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
-- Section 35(5): inserted, on 1 July 2014, by [section 5(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 35(5)(b): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 35(5): replaced, on 27 August 2019, by [section 5(2)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31323) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35(6): inserted, on 1 July 2014, by [section 5(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110705) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
+- Section 35(6): amended, on 27 August 2019, by [section 5(3)](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31323) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 - Section 35 compare note: repealed, on 7 September 2010, by [section 182](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546437) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -1710,9 +1709,12 @@ This subpart applies when, because of a mistake,—
 
 (9) If the person does not opt out under subsection (3), the relevant provider does not pay the member’s accumulation for the person to the Commissioner.
 
+(10) References in this section to a guardian include an Oranga Tamariki guardian.
+
 <details><summary>Amendment history</summary>
 
 - Section 59CB: inserted, on 2 June 2016, by [section 215](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516273) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59CB(10): inserted, on 27 August 2019, by [section 6](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS150472) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
 
 </details>
 
@@ -6123,6 +6125,21 @@ Non-compliance with an enactment related to securities is ignored if the non-com
 
 </details>
 
+<a id="LMS247450"></a>
+
+#### 242 Protection from non-compliance: KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019
+
+Non-compliance with financial markets legislation, as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013, or the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) is ignored if the non-compliance results from the enactment of the [KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31316) and—
+
+- (a) the non-compliance does not continue on or after the expiry of the 2-month period that starts on the date of Royal assent of that Act; or
+- (b) the non-compliance relates to a product disclosure statement under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) and the period of the non-compliance ends before the expiry of the 4-month period that starts on the date of Royal assent of the [KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31316).
+
+<details><summary>Amendment history</summary>
+
+- Section 242: inserted, on 27 August 2019, by [section 7](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS145031) of the KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019 (2019 No 45).
+
+</details>
+
 <a id="DLM379487"></a>
 
 ## Schedule 1 KiwiSaver scheme rules
@@ -6998,11 +7015,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31316) (2019 No 45)
+
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 308–321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55654)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 374–389](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825)
-
-Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
