@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2019-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 27 August 2019
 
 **Assent:** 19 April 2010
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Justice, Ministry of Housing and Urban Development, and Land Information New Zealand.
+This Act is administered by the Ministry of Justice, the Ministry of Housing and Urban Development, and Land Information New Zealand.
 
 <a id="DLM1160443"></a>
 
@@ -2672,7 +2672,7 @@ The body corporate may enter into an agreement with the owner of a future develo
 
 (2) The body corporate may not grant a mortgage or a charge or any encumbrance over the common property.
 
-1972 No 15[Schedule 2 cl 3(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+1972 No 15 [Schedule 2 cl 3(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
 <a id="DLM1160714"></a>
 
@@ -3586,6 +3586,7 @@ The owner of a future development unit in a unit title development to which this
 (1) [Part 3](../1986/120-residential-tenancies-act-1986.md#DLM95545) of the Residential Tenancies Act 1986 applies with all necessary modifications in respect of the hearing and determination of a unit title dispute by a Tenancy Tribunal except the following sections:
 
 - (a) [section 77](../1986/120-residential-tenancies-act-1986.md#DLM95578) (which relates to the Tribunal’s jurisdiction):
+- (aa) [section 78A](../1986/120-residential-tenancies-act-1986.md#LMS246412) (which relates to orders of the Tribunal relating to unlawful residential premises):
 - (b) [section 106](../1986/120-residential-tenancies-act-1986.md#DLM95929) (which relates to the enforcement of possession orders):
 - (c) [section 109](../1986/120-residential-tenancies-act-1986.md#DLM95936) (which relates to unlawful acts and claims for exemplary damages).
 
@@ -3596,6 +3597,12 @@ OIC (SR 2011/121) 2011-06-20
 [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)
 
 176(2) above requires “pursuant to” amendments to be made to Part 3 of the Residential Tenancies Act 1986. But go cautiously and check with JP, especially if the Act hasn't been officialised. Make sure that the change makes sense (CB).
+
+<details><summary>Amendment history</summary>
+
+- Section 176(1)(aa): inserted, on 27 August 2019, by [section 25(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247561) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
 
 <a id="DLM1319511"></a>
 
@@ -5021,13 +5028,15 @@ This is a reprint of the Unit Titles Act 2010 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18 of the Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Residential Tenancies Amendment Act 2019 (2019 No 37): [section 25](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247561)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
