@@ -10,9 +10,9 @@ gazetted: "2017-08-17"
 
 # Housing Accords and Special Housing Areas (Nelson) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/237/en/2018-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/237/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2018
+**Version as at:** 30 August 2019
 
 Patsy Reddy, Governor-General
 
@@ -69,7 +69,7 @@ In this order, unless the context otherwise requires, **Act** means the [Housing
 
 (1) This order—
 
-- (a) declares 17 areas in the district of Nelson City Council to be special housing areas for the purposes of the Act; and
+- (a) declares 21 areas in the district of Nelson City Council to be special housing areas for the purposes of the Act; and
 - (b) sets out criteria that apply for qualifying developments in those special housing areas or parts of those special housing areas.
 
 (2) This clause is only a guide to the general scheme and effect of this order.
@@ -78,7 +78,7 @@ In this order, unless the context otherwise requires, **Act** means the [Housing
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(1)(a): amended, on 7 December 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018 (LI 2018/243).
+- Clause 5(1)(a): amended, on 30 August 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
 - Clause 5(1)(b): amended, on 27 April 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/62-housing-accords-and-special-housing-areas-nelson-amendment-order-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order 2018 (LI 2018/62).
 - Clause 5(3): replaced, on 7 December 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) of the Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018 (LI 2018/243).
 
@@ -139,6 +139,51 @@ All the following land:
 | Maximum number of storeys that buildings may have: | 3 |
 | Maximum calculated height that buildings must not exceed: | 8 metres |
 | Minimum number of dwellings to be built: | 106 |
+
+<a id="LMS247630"></a>
+
+## Schedule 1A Beachville (Haven Road) special housing area
+
+[cls 6](#DLM7395407), [7](#DLM7395409)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 30 August 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+<a id="LMS247627"></a>
+
+## Part 1 Description of area
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A Part 1: inserted, on 30 August 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+| **Land identification** | **Record of title** | **Area (ha)** |
+| Part Lot 3 DP 3483 | NL11B/896 | 0.2721 |
+| Lot 1 DP 5679 | NL147/94 | 0.0932 |
+
+<a id="LMS247629"></a>
+
+## Part 2 Criteria for qualifying developments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A Part 2: inserted, on 30 August 2019, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+|  |  |
+| --- | --- |
+| Maximum number of storeys that buildings may have: | 6 |
+| Maximum calculated height that buildings must not exceed: | 20 metres |
+| Minimum number of dwellings to be built: | 25 |
+| Percentage of dwellings that must be sold for a price that does not exceed $595,000 (including goods and services tax, if any): | 40% |
 
 <a id="DLM7395455"></a>
 
@@ -321,6 +366,89 @@ All the following land:
 | Maximum calculated height that buildings must not exceed: | 7.5 metres |
 | Minimum number of dwellings to be built: | 3 |
 
+<a id="LMS247690"></a>
+
+## Schedule 7AAA Richmond (3A Hill Street) special housing area
+
+[cls 6](#DLM7395407), [7](#DLM7395409)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7AAA: inserted, on 30 August 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+<a id="LMS247687"></a>
+
+## Part 1 Description of area
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7AAA Part 1: inserted, on 30 August 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+All the land within the boundaries (shown by red dashed lines) shown on the drawing named Richmond (3A Hill Street) and dated 10 June 2019 (as available on https://www.hud.govt.nz/residential-housing/housing-affordability/housing-accord/nelson-housing-accord) on the date of commencement of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019) (more generally being an area of approximately 1.64 hectares located at 3A Hill Street, comprising part of Lot 4 DP 8212 (record of title NL3C/1249)).
+
+<a id="LMS247689"></a>
+
+## Part 2 Criteria for qualifying developments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7AAA Part 2: inserted, on 30 August 2019, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+|  |  |
+| --- | --- |
+| Maximum number of storeys that buildings may have: | 2 |
+| Maximum calculated height that buildings must not exceed: | 7.5 metres |
+| Minimum number of dwellings to be built: | 20 |
+
+<a id="LMS247695"></a>
+
+## Schedule 7AAB Richmond (3D Hill Street) special housing area
+
+[cls 6](#DLM7395407), [7](#DLM7395409)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7AAB: inserted, on 30 August 2019, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+<a id="LMS247692"></a>
+
+## Part 1 Description of area
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7AAB Part 1: inserted, on 30 August 2019, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+| **Land identification** | **Record of title** | **Area (ha)** |
+| Part Lot 1 DP 8212 | NL8C/678 | 1.7141 |
+
+<a id="LMS247694"></a>
+
+## Part 2 Criteria for qualifying developments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7AAB Part 2: inserted, on 30 August 2019, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+|  |  |
+| --- | --- |
+| Maximum number of storeys that buildings may have: | 2 |
+| Maximum calculated height that buildings must not exceed: | 7.5 metres |
+| Minimum number of dwellings to be built: | 15 |
+
 <a id="LMS148249"></a>
 
 ## Schedule 7AA Richmond (Ngāti Rarua Street) special housing area
@@ -407,6 +535,51 @@ All the land shown shaded green, blue, and orange on the drawing named Nelson So
 | Maximum number of storeys that buildings may have: | 2 |
 | Maximum calculated height that buildings must not exceed: | 8 metres |
 | Minimum number of dwellings to be built: | 8 |
+
+<a id="LMS247722"></a>
+
+## Schedule 8AA Stoke (Suffolk Street) special housing area
+
+[cls 6](#DLM7395407), [7](#DLM7395409)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8AA: inserted, on 30 August 2019, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+<a id="LMS247719"></a>
+
+## Part 1 Description of area
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8AA Part 1: inserted, on 30 August 2019, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+| **Land identification** | **Record of title** | **Area (ha)** |
+| Lot 1 DP 6283 | NL1A/282 | 0.1335 |
+| Part Lot 1 DP 6810 and Lot 1 DP 13380 | NL8B/748 | 0.1756 |
+| Lot 18 DP 499751 | 742320 | 0.1132 |
+
+<a id="LMS247721"></a>
+
+## Part 2 Criteria for qualifying developments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8AA Part 2: inserted, on 30 August 2019, by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
+
+|  |  |
+| --- | --- |
+| Maximum number of storeys that buildings may have: | 2 |
+| Maximum calculated height that buildings must not exceed: | 7.5 metres |
+| Minimum number of dwellings to be built: | 11 |
 
 <a id="LMS38925"></a>
 
@@ -586,6 +759,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) (LI 2019/202)
 
 [Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) (LI 2018/243)
 
