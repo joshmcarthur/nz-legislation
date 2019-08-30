@@ -10,9 +10,9 @@ gazetted: "2017-08-17"
 
 # Housing Accords and Special Housing Areas (Queenstown-Lakes) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/239-housing-accords-and-special-housing-areas-queenstown-lakes-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/239-housing-accords-and-special-housing-areas-queenstown-lakes-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/239-housing-accords-and-special-housing-areas-queenstown-lakes-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/239/en/2019-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/239-housing-accords-and-special-housing-areas-queenstown-lakes-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/239-housing-accords-and-special-housing-areas-queenstown-lakes-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/239-housing-accords-and-special-housing-areas-queenstown-lakes-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/239/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2019
+**Version as at:** 30 August 2019
 
 Patsy Reddy, Governor-General
 
@@ -77,7 +77,7 @@ In this order, unless the context otherwise requires,—
 
 (1) This order—
 
-- (a) declares 4 areas in the district of Queenstown-Lakes District Council to be special housing areas for the purposes of the Act; and
+- (a) declares 5 areas in the district of Queenstown-Lakes District Council to be special housing areas for the purposes of the Act; and
 - (b) sets out criteria that apply for qualifying developments in those special housing areas or in parts of those special housing areas.
 
 (2) This clause is only a guide to the general scheme and effect of this order.
@@ -86,7 +86,7 @@ In this order, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Clause 5(1)(a): amended, on 28 June 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/140-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-2019.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order 2019 (LI 2019/140).
+- Clause 5(1)(a): amended, on 30 August 2019, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/200-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-no-2.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order (No 2) 2019 (LI 2019/200).
 - Clause 5(1)(a): amended, on 7 December 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/244-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-2018.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order 2018 (LI 2018/244).
 - Clause 5(1)(b): amended, on 7 December 2018, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/244-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-2018.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order 2018 (LI 2018/244).
 - Clause 5(3): replaced, on 7 December 2018, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/244-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-2018.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order 2018 (LI 2018/244).
@@ -324,6 +324,44 @@ The area comprising all the land identified in [Part 1](#DLM7395016) of each sch
 | Maximum calculated height that buildings must not exceed: | 11 metres |
 | Minimum number of dwellings to be built: | 30 |
 
+<a id="LMS247731"></a>
+
+## Schedule 5 Queenstown (Coneburn Valley) special housing area
+
+[cls 6](#DLM7395013), [7](#DLM7395014)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 30 August 2019, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/200-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-no-2.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order (No 2) 2019 (LI 2019/200).
+
+</details>
+
+<a id="LMS247728"></a>
+
+## Part 1 Description of area
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 1: inserted, on 30 August 2019, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/200-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-no-2.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order (No 2) 2019 (LI 2019/200).
+
+</details>
+
+All the land shown hatched red on the drawing named Queenstown (Coneburn Valley) special housing area dated 17 June 2019 (as available on https://www.hud.govt.nz/residential-housing/housing-affordability/housing-accord/queenstown-lakes-housing-accord/ on the date of commencement of the [Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order (No 2) 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/200-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-no-2.md)) (more generally being an area of approximately 48.45 hectares located at 436 Kingston Road, comprising part of Lot 2 DP 475609 (record of title 655559)).
+
+<a id="LMS247730"></a>
+
+## Part 2 Criteria for qualifying developments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2: inserted, on 30 August 2019, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/200-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-no-2.md) of the Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order (No 2) 2019 (LI 2019/200).
+
+</details>
+
+|  |  |
+| --- | --- |
+| Minimum number of dwellings to be built: | 450 |
+
 Michael Webster,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -345,6 +383,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order (No 2) 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/200-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-no-2.md) (LI 2019/200)
 
 [Housing Accords and Special Housing Areas (Queenstown-Lakes) Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/140-housing-accords-and-special-housing-areas-queenstown-lakes-amendment-order-2019.md) (LI 2019/140)
 
