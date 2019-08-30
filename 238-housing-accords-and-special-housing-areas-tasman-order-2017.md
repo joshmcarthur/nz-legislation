@@ -10,9 +10,9 @@ gazetted: "2017-08-17"
 
 # Housing Accords and Special Housing Areas (Tasman) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/238-housing-accords-and-special-housing-areas-tasman-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/238-housing-accords-and-special-housing-areas-tasman-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/238-housing-accords-and-special-housing-areas-tasman-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/238/en/2019-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/238-housing-accords-and-special-housing-areas-tasman-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/238-housing-accords-and-special-housing-areas-tasman-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/238-housing-accords-and-special-housing-areas-tasman-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/238/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 May 2019
+**Version as at:** 30 August 2019
 
 Patsy Reddy, Governor-General
 
@@ -74,7 +74,13 @@ In this order, unless the context otherwise requires, **Act** means the [Housing
 
 (2) This clause is only a guide to the general scheme and effect of this order.
 
-(3) *See also* https://www.mbie.govt.nz/info-services/housing-property/housing-affordability/tasman-housing-accord for associated special housing area maps and drawings.
+(3) *See also* https://www.hud.govt.nz/residential-housing/housing-affordability/housing-accord/tasman-housing-accord for associated special housing area maps and drawings.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(3): amended, on 30 August 2019, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
 
 <a id="DLM7395707"></a>
 
@@ -317,5 +323,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Housing Accords and Special Housing Areas (Nelson and other Areas) Amendment Order 2019 (LI 2019/202): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md)
 
 [Housing Accords and Special Housing Areas (Tasman) Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/89-housing-accords-and-special-housing-areas-tasman-amendment-order-2019.md) (LI 2019/89)
