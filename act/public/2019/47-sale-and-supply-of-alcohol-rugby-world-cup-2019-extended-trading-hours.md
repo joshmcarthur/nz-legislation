@@ -9,7 +9,7 @@ assent: "2019-08-30"
 
 # Sale and Supply of Alcohol (Rugby World Cup 2019 Extended Trading Hours) Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/47/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/47/en/2019-08-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 August 2019
 
@@ -34,6 +34,10 @@ This Act comes into force on the day after the date on which it receives the Roy
 #### 3 Principal Act
 
 This Act amends the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) (the **principal Act**).
+
+2019-08-31
+
+[Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)
 
 <a id="LMS245679"></a>
 
@@ -134,7 +138,7 @@ After [section 45](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339516
 >
 > The last period of permitted trading hours for the premises ends at 22.00 NZDT.
 >
-> The premises can open 1 hour before the game (at 12.15 NZDT).
+> The premises can open 1 hour before the game (at 22.15 NZDT).
 >
 > However, as the game is to start no more than 2 hours after 22.00 NZDT, the premises can stay open after 22.00 NZDT until the game starts at or about 23.15 NZDT.
 >
@@ -225,6 +229,10 @@ After [Schedule 3](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3340105
 #### 6 Repeal of extended trading hours provisions
 
 [Sections 44(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339515), [45(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339516), [45A to 45G](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM6572701), and [50(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3951531), the cross-heading above [section 45A](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM6572701), and Schedule 4 are repealed on 4 November 2019.
+
+2019-11-04
+
+[Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)
 
 <a id="LMS245683"></a>
 
