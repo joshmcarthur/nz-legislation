@@ -10,7 +10,9 @@ gazetted: "2017-08-17"
 
 # Housing Accords and Special Housing Areas (Wellington) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/236-housing-accords-and-special-housing-areas-wellington-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/236-housing-accords-and-special-housing-areas-wellington-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/236-housing-accords-and-special-housing-areas-wellington-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/236/en/2017-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/236-housing-accords-and-special-housing-areas-wellington-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/236-housing-accords-and-special-housing-areas-wellington-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/236-housing-accords-and-special-housing-areas-wellington-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/236/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 August 2019
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 14th day of August 2017
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Housing and Urban Development.
 
 This order is made under [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md)—
 
@@ -73,7 +81,13 @@ In this order, unless the context otherwise requires,—
 
 (2) This clause is only a guide to the general scheme and effect of this order.
 
-(3) *See also* https://www.mbie.govt.nz/info-services/housing-property/housing-affordability/wellington-housing-accord for associated special housing area maps and plans.
+(3) *See also* https://www.hud.govt.nz/residential-housing/housing-affordability/housing-accord/wellington-housing-accord for associated special housing area maps and plans.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(3): amended, on 30 August 2019, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md) of the Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202).
+
+</details>
 
 <a id="DLM7400208"></a>
 
@@ -313,38 +327,24 @@ Together with all the land that is zoned Central Area in the Wellington City Dis
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7400299"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on the day after the date of its notification in the *Gazette*, declares 9 areas in the district of Wellington City Council to be special housing areas for the purposes of the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) (the **Act**).
-
-The land comprising each special housing area is severally described in *Part 1* of each schedule of the order. *See also* the Ministry of Business, Innovation, and Employment’s website for maps or plans of the special housing areas (*see [clause 5(3)](#DLM7400228)*).
-
-This order also specifies, for each special housing area, the criteria that a development in the special housing area must meet in order to be a qualifying development for the purposes of the Act. Those criteria, which are additional to the requirement under the Act that the development will be predominantly residential, relate to—
-
-- the maximum number of storeys that buildings in the development may have and the maximum height that they may be:
-- the minimum number of dwellings to be built.
-
-This order does not prescribe affordability criteria for any of the special housing areas.
-
-The overall effect of the order is that if a proposed development in a special housing area will be predominantly residential and meets the criteria specified for qualifying developments in that special housing area, applications for resource consents relating to the development can (but do not have to) be made under the Act instead of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264). Also, because Wellington City Council is a party to a housing accord under the Act, an applicant for a resource consent can request change to or a variation of the relevant plan or proposed plan in certain circumstances where that is associated with the resource consent application.
-
-The special housing areas declared by this order have been the subject of previous orders as follows:
-
-- the land described in each of *[Schedules 1](#DLM7400231), [3](#DLM7400233), [5](#DLM7400240), [7](#DLM7400236), and [8](#DLM7400238)* was severally declared to be a special housing area under the [Housing Accords and Special Housing Areas (Wellington) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/349-housing-accords-and-special-housing-areas-wellington-order-2014.md); and
-- the land described in *[Schedule 2](#DLM7400244)* comprises land declared to be a special housing area under the [Housing Accords and Special Housing Areas (Wellington—New June 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) and additional land not previously declared as a special housing area or a part of a special housing area; and
-- the land described in each of *[Schedules 4](#DLM7400247) and [6](#DLM7400249)* formed part of land that was severally declared to be a special housing area under the [Housing Accords and Special Housing Areas (Wellington) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/349-housing-accords-and-special-housing-areas-wellington-order-2014.md); and
-- the land described in *[Schedule 9](#DLM7400252)* was declared to be a special housing area under the [Housing Accords and Special Housing Areas (Wellington—New June 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md).
-
-The previous special housing areas were disestablished on 16 September 2016. *See* [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the Act for transitional provisions applying in respect of things done in relation to qualifying developments in those special housing areas before they were disestablished.
-
-*See also* the Wellington City Council’s website for more information about special housing areas in the district.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 August 2017.
 
-This order is administered by the Ministry of Housing and Urban Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Housing Accords and Special Housing Areas (Wellington) Order 2017 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Housing Accords and Special Housing Areas (Nelson and other Areas) Amendment Order 2019 (LI 2019/202): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md)
