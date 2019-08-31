@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 31 August 2019
 
 **Assent:** 20 December 1989
 
@@ -4475,6 +4475,18 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 
 (9) For the purpose of subsection (8), **netted balance** and **netting** have the meanings set out in [section 156L](#DLM3747436).
 
+(9A) Nothing in subsection (1) limits or prevents the exercise of any rights to enforce a security interest over collateral to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative if—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before the exercise of the rights, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the grantor) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing; and
+- (c) the rights are exercised after the specified time.
+
+(9B) *See* [sections 122A to 122E](#LMS253235) for definitions and other matters relating to subsection (9A).
+
 (10) Subsection (1) is subject to [section 139J(1) to (3)](#DLM5828740).
 
 1964 No 134 s 38V; 1986 No 131 s 10; 1989 No 11 [s 42](11-corporations-investigation-and-management-act-1989.md#DLM144948)
@@ -4494,7 +4506,178 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 - Section 122(8): amended, on 24 November 2009, by [section 5](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474033) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(8)(b)(i): amended, on 24 November 2009, by [section 5](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM1474033) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(9): inserted, on 21 August 2003, by [section 35(3)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202608) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(9A): inserted, on 31 August 2019, by [section 4](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158528) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 122(9B): inserted, on 31 August 2019, by [section 4](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158528) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 122(10): inserted, on 10 December 2013, by [section 5](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456814) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
+
+</details>
+
+<a id="LMS253235"></a>
+
+#### 122A Definitions of terms relating to qualifying derivatives
+
+(1) For the purposes of [sections 122(9A)](#DLM201245), [122B](#LMS253236), [122C](#LMS253238), [122D](#LMS253239), and [122E](#LMS253240),—
+
+**collateral** means any 1 or more of the following:
+
+- (a) a financial product:
+- (b) gold, silver, or platinum:
+- (c) a document of title, a chattel paper, an investment security, money, a negotiable instrument, or an intangible (with terms and expressions used in this paragraph having the same meanings as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999):
+- (d) if a person (an **intermediary**) maintains an account to which interests in property, or rights to payment or delivery of property, of a kind specified in any of paragraphs (a) to (c) may be credited or debited, the rights of a person in whose name the intermediary maintains the account, to the extent that those rights relate to the interests in that property or the rights to payment or delivery of that property:
+- (e) the proceeds of property of a kind specified in any of paragraphs (a) to (d)
+
+**default time** means the close of the day after the date on which the statutory management commenced
+
+**derivative** means a derivative within the meaning of [section 8(4)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013 (but disregarding any declaration referred to in section 8(5)(b) of that Act)
+
+**intermediated collateral** means collateral of the kind referred to in paragraph (d) of the definition of collateral in this subsection
+
+**overseas person** means—
+
+- (a) a natural person who is not ordinarily resident in New Zealand; or
+- (b) an entity (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) that is incorporated or established outside New Zealand
+
+**possession** includes possession within the meaning of [section 18](../1999/126-personal-property-securities-act-1999.md#DLM46194) of the Personal Property Securities Act 1999 (subject to [section 122B](#LMS253236) and regulations made under [section 173(1)(fc) and (fd)](#DLM202409))
+
+**proceeds** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999 but applied with all necessary modifications, including treating references to collateral in the definition in that section as references to property of a kind specified in any of paragraphs (a) to (d) of the definition of collateral in this subsection
+
+**qualifying counterparty** means—
+
+- (a) a registered bank; or
+- (b) the Accident Compensation Corporation (as continued by [section 259](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103134) of the Accident Compensation Act 2001); or
+- (c) the Guardians of New Zealand Superannuation established under [section 48](../2001/84-new-zealand-superannuation-act-2001.md#DLM114809) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (d) a specified operator; or
+- (e) any prescribed entity; or
+- (f) any other entity of a prescribed class
+
+**qualifying derivative**, in relation to enforcing a security interest over collateral, means a derivative to which both of the following apply:
+
+- (a) the derivative is subject to—
+  - (i) a netting agreement to which [sections 310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the Companies Act 1993 or [sections 255 to 263](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006 apply; or
+  - (ii) netting under the rules of a designated settlement system; and
+- (b) the enforcing counterparty’s interest in the collateral is evidenced in writing
+
+**security interest** has the same meaning as in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999
+
+**specified time** means—
+
+- (a) the default time; or
+- (b) an earlier or a later time specified by the Bank in a notice issued under [section 122C](#LMS253238).
+
+(2) For the purposes of the definition of overseas person, a natural person is **ordinarily resident in New Zealand** if that person—
+
+- (a) is domiciled in New Zealand; or
+- (b) is living in New Zealand and the place where that person usually lives, and has been living for the immediately preceding 12 months, is in New Zealand, whether or not that person has on occasions been away from New Zealand during that 12-month period.
+
+<details><summary>Amendment history</summary>
+
+- Section 122A: inserted, on 31 August 2019, by [section 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158553) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253236"></a>
+
+#### 122B Matters relating to possession or control of collateral
+
+(1) For the purposes of [section 122(9A)(b)](#DLM201245),—
+
+- (a) collateral must be taken not to be in the possession or under the control of the enforcing counterparty if,—
+  - (i) under the security interest, the grantor is free to deal with the collateral in the ordinary course of business until the enforcing counterparty’s interest in the collateral becomes fixed and enforceable; or
+  - (ii) regulations made under [section 173(1)(fc)](#DLM202409) so provide:
+- (b) intermediated collateral must be taken to be in the possession of the enforcing counterparty if that counterparty is the person in whose name the intermediary maintains the account:
+- (c) intermediated collateral must be taken to be under the control of the enforcing counterparty if subsection (3) applies:
+- (d) collateral must be taken to be in the possession or under the control of the enforcing counterparty if regulations made under [section 173(1)(fc)](#DLM202409) so provide.
+
+(2) Subsection (1)(a)(i) applies even if the enforcing counterparty’s interest in the collateral becomes fixed and enforceable before the enforcement of the security interest over that collateral.
+
+(3) For the purposes of subsection (1)(c), this subsection applies if—
+
+- (a) the intermediary is not the grantor (but may be the enforcing counterparty or any other person); and
+- (b) there is an agreement in force between the intermediary and 1 or more other persons, 1 of which is the enforcing counterparty or the grantor; and
+- (c) the agreement has 1 or more of the following effects:
+  - (i) the person in whose name the intermediary maintains the account is not able to transfer or otherwise deal with the collateral:
+  - (ii) the intermediary must not comply with instructions given by the grantor in relation to the collateral without seeking the consent of the enforcing counterparty (or a person who has agreed to act on the instructions of the enforcing counterparty):
+  - (iii) the intermediary must comply, or must comply in 1 or more specified circumstances, with instructions (including instructions to debit the account) given by the enforcing counterparty in relation to the collateral without seeking the consent of the grantor (or any person who has agreed to act on the instructions of the grantor).
+
+(4) Subsections (1)(a)(i), (b), and (c), (2), and (3) and the definition of possession in [section 122A(1)](#LMS253235) are subject to regulations made under [section 173(1)(fc) and (fd)](#DLM202409).
+
+(5) The fact that a grantor retains a right of 1 or more of the following kinds does not by itself stop [section 122(9A)(b)](#DLM201245) from being satisfied:
+
+- (a) a right to receive and withdraw income in relation to the collateral:
+- (b) a right to receive notices in relation to the collateral:
+- (c) a right to vote in relation to the collateral:
+- (d) a right to substitute other collateral that the parties agree is of equivalent value for the collateral:
+- (e) a right to withdraw excess collateral:
+- (f) a right to determine the value of collateral.
+
+<details><summary>Amendment history</summary>
+
+- Section 122B: inserted, on 31 August 2019, by [section 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158553) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253238"></a>
+
+#### 122C Bank may reduce or extend stay on exercise of rights to enforce security interest over collateral
+
+(1) This section and [section 122D](#LMS253239) apply for the purposes of [section 122(9A)](#DLM201245) in respect of a registered bank that is in statutory management (**A**).
+
+(2) The Reserve Bank may, before the default time, issue a notice that states that the rights referred to in [section 122(9A)](#DLM201245) may only be exercised on and after a time specified in the notice.
+
+(3) The time that is specified may be—
+
+- (a) before the default time; or
+- (b) after the default time if the Bank is satisfied of all of the matters set out in [section 122D](#LMS253239).
+
+(4) The notice may relate to all rights referred to in [section 122(9A)](#DLM201245) in respect of A’s property or to a class or classes of those rights.
+
+(5) Despite [section 140(2)(b)](#DLM201502), this section applies to an associated person or a subsidiary of a registered bank only if the associated person or subsidiary is itself a registered bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 122C: inserted, on 31 August 2019, by [section 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158553) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253239"></a>
+
+#### 122D Matters Bank must be satisfied of under section 122C(3)(b)
+
+The matters referred to in [section 122C(3)(b)](#LMS253238) are that—
+
+- (a) A is able to meet all of the following liabilities as and when those liabilities become due and payable:
+  - (i) A’s liabilities under all netting agreements to which [sections 310A to 310O](../1993/105-companies-act-1993.md#DLM322351) of the Companies Act 1993 or [sections 255 to 263](../2006/55-insolvency-act-2006.md#DLM387245) of the Insolvency Act 2006 apply:
+  - (ii) A’s liabilities in respect of security interests over collateral to the extent that the security interests secure payment or performance of obligations under or in relation to qualifying derivatives:
+  - (iii) A’s liabilities that are subject to netting under the rules of a designated settlement system; and
+- (b) A is able to pay its debts as they become due in the normal course of business; and
+- (c) either—
+  - (i) A complies with the minimum capital requirements (if any) to which it is subject under conditions imposed under [section 74](#DLM200360); or
+  - (ii) there are satisfactory arrangements in place to ensure that A meets all of its liabilities referred to in paragraph (a) as and when those liabilities become due and payable and those arrangements will remain in place until A complies with the requirements referred to in subparagraph (i) or the statutory management is terminated, whichever occurs first.
+
+<details><summary>Amendment history</summary>
+
+- Section 122D: inserted, on 31 August 2019, by [section 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158553) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253240"></a>
+
+#### 122E Publication and status of notice under section 122C
+
+(1) The Bank must, as soon as practicable,—
+
+- (a) publish any notice issued under [section 122C](#LMS253238) on an Internet site maintained by, or on behalf of, the Bank; and
+- (b) notify the issue of the notice in the *Gazette*.
+
+(2) The notice may take effect at any time after it is published under subsection (1)(a).
+
+(3) The notice is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(4) The notice cannot be varied or revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 122E: inserted, on 31 August 2019, by [section 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158553) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -4744,9 +4927,23 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 - (a) is over all or any part of the bank's or body corporate's (as the case may be) accounts receivable and inventory or all or any part of either of them; and
 - (b) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
-- (c) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the registered bank was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+- (c) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the registered bank was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+- (d) is not a security interest referred to in subsection (8).
 
 (7) In this section, **account receivable**, **inventory**, **new value**, **purchase money security interest**, **proceeds**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
+
+(8) For the purposes of subsection (6)(d), the security interest is a security interest over accounts receivable, inventory, or both to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before the exercise of rights to enforce the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the grantor) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+(9) Terms and expressions defined in [section 122A](#LMS253235) and used in subsection (8) have in that subsection the same meanings as in that section.
+
+(10) [Section 122B](#LMS253236) applies with all necessary modifications for the purposes of subsection (8)(b) (and those modifications include treating references to [section 122(9A)(b)](#DLM201245) as references to subsection (8)(b) of this section).
 
 1964 No 134 s 38AE(5)–(9); 1986 No 131 s 10; 1989 No 11 [s 51](11-corporations-investigation-and-management-act-1989.md#DLM144969)
 
@@ -4758,7 +4955,11 @@ notwithstanding the existence, or the terms and conditions, of any security over
 - Section 134(6): inserted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 134(6)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 134(6)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 134(6)(d): inserted, on 31 August 2019, by [section 6(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229559) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 134(7): inserted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 134(8): inserted, on 31 August 2019, by [section 6(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229559) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 134(9): inserted, on 31 August 2019, by [section 6(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229559) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 134(10): inserted, on 31 August 2019, by [section 6(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229559) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -8165,7 +8366,7 @@ An obligation or limitation imposed on a person by any other Act or instrument o
 
 #### 173 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) providing for such matters as are necessary to enable the Minister or the Bank to exercise any powers and functions conferred on the Minister or the Bank by this Act or by any regulations made for any of the purposes of this Act:
 - (b) providing for the granting, refusal, and revocation of consents, permissions, and exemptions in respect of any matters to which any regulations made under this Act relate; and authorising the imposition, variation, and revocation of conditions subject to which such consents, permissions, and exemptions may be granted:
@@ -8174,18 +8375,45 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (e) providing for the delegation of any of the powers or functions of the Minister (including the power of delegation) or the Bank under any such regulations:
 - (f) providing for and regulating the issue, registration, transfer, control, and redemption of any financial products issued by the Bank:
 - (fa) prescribing information for the purposes of [section 69(2A)(c)](#DLM200340):
+- (fb) prescribing entities and classes of entities for the purposes of the definition of qualifying counterparty in [section 122A](#LMS253235):
+- (fc) providing for when collateral must or must not be taken to be in the possession or under the control of a person for the purposes of [section 122(9A)(b)](#DLM201245) or any enactment that applies [section 122B](#LMS253236) (and those matters may be specified with reference to different kinds of collateral or any other circumstances):
+- (fd) providing that [section 122B(1)(a)(i), (b), or (c)](#LMS253236) does not apply to specified kinds of collateral or in any other specified circumstances:
 - (g) pescribing forms for the purposes of this Act or of any such regulations, in any case where a form is not prescribed by this Act:
 - (h) providing for and regulating the giving or service of notices for the purposes of this Act or of any such regulations, and the effect of such notices:
 - (i) prescribing fees to be charged by the Bank in respect of any matter under this Act:
 - (j) prescribing offences against any such regulations, and prescribing fines not exceeding in respect of any such offence $5,000 and, in the case of a continuing offence, $200 for every day on which the offence has continued:
 - (k) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
+(2) Regulations under subsection (1)(fb) to (fd) must be made on the recommendation of—
+
+- (a) the Minister; and
+- (b) the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+(3) The Ministers may make a recommendation under subsection (2) only if the Ministers have—
+
+- (a) had regard to the matters set out in subsection (4); and
+- (b) consulted the persons (or representatives of the persons) that the Ministers consider will be substantially affected by the regulations, and those persons have had the opportunity to comment to the Ministers.
+
+(4) The Ministers must have regard to the following under subsection (3)(a):
+
+- (a) the purposes of this Act, the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Corporations (Investigation and Management) Act 1989](11-corporations-investigation-and-management-act-1989.md#DLM144263), the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961), and the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640):
+- (b) the effect of the regulations on—
+  - (i) the maintenance of a sound and efficient financial system; and
+  - (ii) the creditors of qualifying counterparties; and
+  - (iii) the integrity of statutory management, corporate insolvency, and personal property securities law.
+
 1964 No 134 s 50; 1977 No 68 s 6
 
 <details><summary>Amendment history</summary>
 
-- Section 173(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 173(fa): inserted, on 4 September 2013, by [section 5](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560808) of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).
+- Section 173(1)(f): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 173(1)(fa): inserted, on 4 September 2013, by [section 5](../2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md#DLM5560808) of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).
+- Section 173(1)(fb): inserted, on 31 August 2019, by [section 7(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158554) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 173(1)(fc): inserted, on 31 August 2019, by [section 7(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158554) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 173(1)(fd): inserted, on 31 August 2019, by [section 7(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158554) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 173(2): inserted, on 31 August 2019, by [section 7(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158554) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 173(3): inserted, on 31 August 2019, by [section 7(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158554) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 173(4): inserted, on 31 August 2019, by [section 7(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158554) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -8652,6 +8880,31 @@ A requirement in this Act to have at least 4 meetings of the MPC each year does 
 (2) This clause does not limit any provision of this Act under which a person referred to in subclause (1) may be removed from office or under which that person otherwise ceases to hold office.
 
 (3) [Section 44(1)](#DLM200035) (as in force after the main commencement) is subject to subclause (1)(b).
+
+<a id="LMS253401"></a>
+
+## Part 2 Provision relating to Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 31 August 2019, by [section 8](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158555) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253400"></a>
+
+#### 13 Provision relating to enforcing security interest over collateral for qualifying derivative
+
+The amendments made by [subpart 1](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158556) of Part 1 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 apply to—
+
+- (a) a qualifying derivative entered into before the commencement of this clause if, on that commencement, any obligations remain under or in relation to the derivative (whether the obligations are contingent or otherwise); and
+- (b) a qualifying derivative entered into on or after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 31 August 2019, by [section 8](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158555) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM202463"></a>
 
@@ -9749,6 +10002,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 1](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158556)
 
 [Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65410) (2018 No 59)
 
