@@ -9,11 +9,19 @@ assent: "2019-06-17"
 
 # Insolvency Practitioners Regulation (Amendments) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/28/en/2019-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/28/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 August 2019
 
 **Assent:** 17 June 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1271,9 +1279,18 @@ The following heading and sections are inserted after [section 296](../1993/105-
 
 <a id="LMS25880"></a>
 
-#### 57 New Part 2 added to Schedule 1AA
+#### 57 New Part added to Schedule 1AA
 
-[Schedule 1AA](../1993/105-companies-act-1993.md#DLM7202218) is amended by adding the Part 2 set out in [Schedule 1](#LMS26011) of this Act.
+In [Schedule 1AA](../1993/105-companies-act-1993.md#DLM7202218),—
+
+- (a) insert the Part set out in [Schedule 1](#LMS26011) of this Act as the last part in [Schedule 1AA](../1993/105-companies-act-1993.md#DLM7202218); and
+- (b) make all necessary consequential amendments.
+
+<details><summary>Amendment history</summary>
+
+- Section 57: replaced, on 31 August 2019, by [section 12(2)](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229792) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM2921244"></a>
 
@@ -1323,17 +1340,25 @@ If not brought into force earlier by OIC (see section 2(2) and (3)).
 
 <a id="LMS12095"></a>
 
-#### 61 New sections 3A and 3B inserted
+#### 61 New section 3B inserted
 
-The following sections are inserted after [section 3](../1993/122-receiverships-act-1993.md#DLM327704):
+The following section is inserted after [section 3A](../1993/122-receiverships-act-1993.md#LMS254057):
 
 > #### 3A Transitional, savings, and related provisions
 >
-> The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+> *\[Repealed\]*
 >
 > #### 3B Act binds the Crown
 >
 > This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 61 heading: amended, on 31 August 2019, by [section 31(2)](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 61: amended, on 31 August 2019, by [section 31(3)](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 61: amended, on 31 August 2019, by [section 31(4)](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM3708703"></a>
 
@@ -1594,9 +1619,18 @@ The following section is inserted after [section 11](../1993/122-receiverships-a
 
 <a id="LMS12098"></a>
 
-#### 76 New Schedule 1AA inserted
+#### 76 New Part inserted in Schedule 1AA
 
-The Schedule 1AA set out in [Schedule 3](#LMS12083) of this Act is inserted as the first schedule to appear after the last section of the principal Act.
+In [Schedule 1AA](../1993/122-receiverships-act-1993.md#LMS254073),—
+
+- (a) insert the Part set out in [Schedule 3](#LMS12083) of this Act as the last part in [Schedule 1AA](../1993/122-receiverships-act-1993.md#LMS254073); and
+- (b) make all necessary consequential amendments.
+
+<details><summary>Amendment history</summary>
+
+- Section 76: replaced, on 31 August 2019, by [section 31(5)](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM3708719"></a>
 
@@ -1737,14 +1771,17 @@ The Schedule 1AA set out in [Schedule 3](#LMS12083) of this Act is inserted as t
 
 <a id="LMS12083"></a>
 
-## Schedule 3 New Schedule 1AA inserted
+## Schedule 3 New Part inserted in Schedule 1AA
 
 [s 76](#LMS12098)
 
-> ## Schedule 1AA Transitional, savings, and related provisions
->
-> s 3A
->
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: replaced, on 31 August 2019, by [section 31(6)](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 3: amended, on 31 August 2019, by [section 31(7)](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
 > ## Part 1 Provisions relating to Part 2 of Insolvency Practitioners Regulation (Amendments) Act 2019
 >
 > #### 1 Interpretation
@@ -1774,12 +1811,20 @@ The Schedule 1AA set out in [Schedule 3](#LMS12083) of this Act is inserted as t
 >
 > (3) However, the person is not eligible to be appointed as a receiver if the person is ineligible under any new provision for a reason that is not covered by the court order.
 
-**Legislative history**
+**Reprints notes**
 
-2019-05-29 Divided from Insolvency Practitioners Bill (Bill 141–3) as Bill 141–4A
+### 1 General
 
-2019-06-12 Third reading
+This is a reprint of the Insolvency Practitioners Regulation (Amendments) Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-06-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [sections 12](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229792), [31](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229869)
