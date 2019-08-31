@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 31 August 2019
 
 **Assent:** 4 October 2007
 
@@ -376,6 +376,18 @@ In this Act, unless the context otherwise requires,—
 (1) Anything that must or may be done by or to a person under this Act may be done by or to the person’s attorney or agent if it is within the attorney’s or agent’s authority.
 
 (2) This section applies subject to [sections 12](#DLM969119), [353](#DLM969624), and [359](#DLM969633).
+
+<a id="LMS253590"></a>
+
+#### 6A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS253649) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 31 August 2019, by [section 24](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229626) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM969112"></a>
 
@@ -2969,6 +2981,7 @@ A mortgagee in possession of mortgaged land is liable in damages to the followin
   - (i) is over all or any part of an individual’s, a company’s, or an overseas company’s accounts receivable and inventory or all or any part of either of them; and
   - (ii) is not a perfected purchase money security interest; and
   - (iii) is not a perfected security interest arising from a transfer of accounts receivable for new value; and
+  - (iv) is not a security interest referred to in subsection (7); and
 - (b) at the time when the mortgagee entered into possession,—
   - (i) in the case of a current mortgagor that is an individual, the individual was not a bankrupt; or
   - (ii) in the case of a current mortgagor that is a company, the company was not in liquidation; or
@@ -2977,7 +2990,9 @@ A mortgagee in possession of mortgaged land is liable in damages to the followin
 (2) A mortgagee in possession who receives income from or sells accounts receivable or inventory that are subject to the mortgage must apply the income, or the proceeds arising from the sale, as follows before applying the income, or the proceeds arising from the sale, in accordance with [section 152(1)(b) to (f)](#DLM969326) or [185(1)(b) to (f)](#DLM969368) (as the case may be):
 
 - (a) first, to the payment of all amounts (if any) referred to in [section 152(2)(a) to (d)](#DLM969326) or [185(2)](#DLM969368) (as the case may be), together with interest on those amounts at the agreed rate (if any) at which interest is payable on the principal amount secured by the mortgage:
-- (b) secondly, to the payment of amounts secured by any perfected purchase money security interest over the accounts receivable or inventory concerned, or any perfected security interest arising from a transfer of accounts receivable for new value over the accounts receivable concerned, to the extent that it has priority over the mortgagee’s mortgage and, in the case of the application of income, so far as payment is then due:
+- (b) secondly, to the payment of amounts secured by—
+  - (i) any perfected purchase money security interest over the accounts receivable or inventory concerned, or any perfected security interest arising from a transfer of accounts receivable for new value over the accounts receivable concerned, to the extent that it has priority over the mortgagee’s mortgage and, in the case of the application of income, so far as payment is then due; or
+  - (ii) any security interest referred to in subsection (7) that is over the accounts receivable or inventory concerned:
 - (c) thirdly, to the payment of preferential claims to the extent and in the order of priority specified in [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) (except [clauses 1(1)](../1993/105-companies-act-1993.md#DLM323546) and [2(1)(b)](../1993/105-companies-act-1993.md#DLM323547)) of the Companies Act 1993:
 - (d) fourthly, to the payment of all amounts (if any) referred to in [section 152(2)(e)](#DLM969326), together with interest on those amounts at the agreed rate (if any) at which interest is payable on the principal amount secured by the mortgage.
 
@@ -3005,7 +3020,30 @@ A mortgagee in possession of mortgaged land is liable in damages to the followin
 
 (6) This section is subject to [section 154](#DLM969330).
 
+(7) For the purposes of subsections (1)(a)(iv) and (2)(b)(ii), the security interest is a security interest over accounts receivable, inventory, or both to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before enforcement of the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the person who granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+(8) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subsection (7) have in that subsection the same meanings as in that section.
+
+(9) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (7)(b) (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (7)(b) of this section and treating references to the grantor as references to the person who granted the security interest).
+
 1952 No 51 [s 104PPA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 153(1)(a)(iv): inserted, on 31 August 2019, by [section 25(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229612) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 153(2)(b): replaced, on 31 August 2019, by [section 25(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229612) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 153(7): inserted, on 31 August 2019, by [section 25(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229612) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 153(8): inserted, on 31 August 2019, by [section 25(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229612) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 153(9): inserted, on 31 August 2019, by [section 25(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229612) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM969330"></a>
 
@@ -7195,7 +7233,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 2008-01-01
 
-[Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) [Agricultural and Pastoral Societies Act 1908](../1908/4A-agricultural-and-pastoral-societies-act-1908.md#DLM137365) [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md) [Contractual Mistakes Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) [Family Benefits (Home Ownership) Act 1964](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) [Forestry Encouragement Act 1962](../1962/20-farm-forestry-act-1962.md#DLM339607) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) [Innkeepers Act 1962](../1962/140-innkeepers-act-1962.md#DLM345307) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) [Insurance Law Reform Act 1985](../1985/117-insurance-law-reform-act-1985.md#DLM75977) [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) [Official Appointments and Documents Act 1919](../1919/18-official-appointments-and-documents-act-1919.md#DLM190782) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) [Protection of Personal and Property Rights Amendment Act 2007](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968896) [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Reserves and Other Lands Disposal Act 1958](../1958/108-reserves-and-other-lands-disposal-act-1958.md#DLM321075) [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) Trustee Companies Management Amendment Act 1978 [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+[Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) [Agricultural and Pastoral Societies Act 1908](../1908/4A-agricultural-and-pastoral-societies-act-1908.md#DLM137365) [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md) [Contractual Mistakes Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) [Family Benefits (Home Ownership) Act 1964](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) [Forestry Encouragement Act 1962](../1962/20-farm-forestry-act-1962.md#DLM339607) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) [Innkeepers Act 1962](../1962/140-innkeepers-act-1962.md#DLM345307) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Institute of Chartered Accountants of New Zealand Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) [Insurance Law Reform Act 1985](../1985/117-insurance-law-reform-act-1985.md#DLM75977) [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) [Land Transfer Amendment Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md) [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) [Official Appointments and Documents Act 1919](../1919/18-official-appointments-and-documents-act-1919.md#DLM190782) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) [Protection of Personal and Property Rights Amendment Act 2007](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968896) [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) [Public Trust Act 2001](../2001/100-public-trust-act-2001.md#DLM122998) [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Reserves and Other Lands Disposal Act 1958](../1958/108-reserves-and-other-lands-disposal-act-1958.md#DLM321075) [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
 (2) However, if [section 443(1)](../2006/55-insolvency-act-2006.md#DLM387849) of the Insolvency Act 2006 (which repeals the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) comes into force on or before 1 January 2008, all items in [Schedule 7](#DLM1435102) that relate to the Insolvency Act 1967 are repealed on 1 January 2008.
 
@@ -7339,6 +7377,43 @@ The levying of any distress for rent or other amounts payable under a lease of l
 #### 371 Transitional provision relating to Insolvency (Cross-border) Act 2006
 
 Until the commencement of [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006, references in this Act to an overseas company being liquidated under [section 342](../1993/105-companies-act-1993.md#DLM322879) of the Companies Act 1993 must be read as references to an overseas company whose assets in New Zealand are being liquidated under that section.
+
+<a id="LMS253649"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6A](#LMS253590)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 August 2019, by [section 26](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229623) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253648"></a>
+
+## Part 1 Provision relating to Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 August 2019, by [section 26](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229623) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253647"></a>
+
+#### 1 Provision relating to security interest over collateral for qualifying derivative
+
+The amendments made by [subpart 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229608) of Part 1 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 apply to—
+
+- (a) a qualifying derivative entered into before the commencement of this clause if, on that commencement, any obligations remain under or in relation to the derivative (whether the obligations are contingent or otherwise); and
+- (b) a qualifying derivative entered into on or after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 31 August 2019, by [section 26](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229623) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM969652"></a>
 
@@ -9225,6 +9300,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229608)
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 60](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36785)
 
