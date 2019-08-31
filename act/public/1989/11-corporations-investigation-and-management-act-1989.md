@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 31 August 2019
 
 **Assent:** 22 March 1989
 
@@ -85,6 +85,18 @@ This Act may be cited as the Corporations (Investigation and Management) Act 198
 - Section 2(1) **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(2)(b): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(2)(d): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+
+</details>
+
+<a id="LMS253541"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM145344) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 31 August 2019, by [section 15](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158567) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -822,6 +834,19 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 
 (9) For the purpose of subsection (8), **netted balance**, **netting**, and **rules** have the meanings set out in [section 156M](157-reserve-bank-of-new-zealand-act-1989.md#DLM202023) of the Reserve Bank of New Zealand Act 1989.
 
+(10) Nothing in subsection (1) limits or prevents the exercise of any rights to enforce a security interest over collateral to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative if—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before the exercise of the rights, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the corporation that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+(11) Terms and expressions defined in [section 122A](157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subsection (10) have in that subsection the same meanings as in that section.
+
+(12) [Section 122B](157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (10)(b) (and those modifications include treating references to [section 122(9A)(b)](157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (10)(b) of this section and treating references to the grantor as references to the corporation that granted the security interest).
+
 1964 No 134 s 38V; 1986 No 131 s 10
 
 <details><summary>Amendment history</summary>
@@ -840,6 +865,9 @@ The FMA shall not make a recommendation under [section 38](#DLM144942) in respec
 - Section 42(8A): inserted, on 10 December 2013, by [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860) of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).
 - Section 42(9): added, on 21 August 2003, by [section 48(1)](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM202699) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 42(9): amended, on 24 November 2009, by [section 13(2)](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 42(10): inserted, on 31 August 2019, by [section 16](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158568) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 42(11): inserted, on 31 August 2019, by [section 16](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158568) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 42(12): inserted, on 31 August 2019, by [section 16](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158568) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -1009,8 +1037,11 @@ notwithstanding the existence, or the terms and conditions, of any security over
 - (b) claims in respect of preferential payments made under [section 312](../1993/105-companies-act-1993.md#DLM322807) of the Companies Act 1993 (as applied by [section 55](#DLM144986)), in the case of—
   - (i) proceeds of an account receivable that is subject to a security interest that—
     - (A) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+    - (AB) is not a security interest referred to in subsection (8); and
     - (B) is not a security interest that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the time the corporation was declared to be subject to statutory management and that arises from the transfer of the account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); or
-  - (ii) proceeds of inventory that are subject to a security interest that is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999.
+  - (ii) proceeds of inventory that are subject to a security interest that—
+    - (A) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
+    - (B) is not a security interest referred to in subsection (8).
 
 (3) Where a statutory manager of a corporation sells or otherwise disposes of any property or assets of that corporation to any body corporate formed and registered pursuant to [section 50(2)(a)](#DLM144965), being property or assets subject to a security in favour of any other person, the property or those assets shall continue to be subject to that security.
 
@@ -1022,9 +1053,23 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 - (a) is over all or any part of the corporation's accounts receivable and inventory or all or any part of either of them; and
 - (b) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
-- (c) is not a security interest that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the time the corporation was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+- (c) is not a security interest that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the time the corporation was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+- (d) is not a security interest referred to in subsection (8).
 
 (7) In this section, **account receivable**, **inventory**, **new value**, **non-purchase money security interest**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
+
+(8) For the purposes of subsections (2)(b)(i)(AB) and (ii)(B) and (6)(d), the security interest is a security interest over accounts receivable, inventory, or both to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before the exercise of rights to enforce the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the corporation that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+(9) Terms and expressions defined in [section 122A](157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subsection (8) have in that subsection the same meanings as in that section.
+
+(10) [Section 122B](157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (8)(b) (and those modifications include treating references to [section 122(9A)(b)](157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (8)(b) of this section and treating references to the grantor as references to the corporation that granted the security interest).
 
 1964 No 134 s 38AE(5)–(9); 1986 No 131 s 10
 
@@ -1032,14 +1077,19 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 - Section 51(2): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(2)(b)(i): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 51(2)(b)(ii): substituted, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 51(2)(b)(i)(AB): inserted, on 31 August 2019, by [section 17(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229478) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(2)(b)(ii): replaced, on 31 August 2019, by [section 17(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229478) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 51(4): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(5): substituted, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(6): added, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 51(6): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 51(6)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 51(6)(c): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 51(6)(d): inserted, on 31 August 2019, by [section 17(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229478) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 51(7): added, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 51(8): inserted, on 31 August 2019, by [section 17(4)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229478) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(9): inserted, on 31 August 2019, by [section 17(4)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229478) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 51(10): inserted, on 31 August 2019, by [section 17(4)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229478) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -1510,7 +1560,13 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 #### 73 Repeal of Companies Special Investigations Act 1958
 
-The Acts specified in the [Schedule](#DLM145344) are hereby consequentially repealed.
+<details><summary>Amendment history</summary>
+
+- Section 73: repealed, on 31 August 2019, by [section 18(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158569) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM145342"></a>
 
@@ -1562,25 +1618,28 @@ The Acts specified in the [Schedule](#DLM145344) are hereby consequentially repe
 
 <a id="DLM145344"></a>
 
-## Schedule Enactments repealed
+## Schedule 1 Transitional, savings, and related provisions
 
-[s 73](#DLM145341)
+[s 2A](#LMS253541)
 
-<a id="DLM2736034"></a>
+<details><summary>Amendment history</summary>
 
-#### Companies Special Investigations Act 1958 (1958 No 23) (RS Vol 6, p 59)
+- Schedule 1: replaced, on 31 August 2019, by [section 18(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158569) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
-<a id="DLM2736033"></a>
+</details>
 
-#### Companies Special Investigations Amendment Act 1959 (1959 No 88) (RS Vol 6, p 78)
+<a id="LMS254396"></a>
 
-<a id="DLM2736032"></a>
+## Part 1 Provision relating to Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
 
-#### Companies Special Investigations Amendment Act 1963 (1963 No 34) (RS Vol 6, p 79)
+<a id="LMS254395"></a>
 
-<a id="DLM2736031"></a>
+#### 1 Provision relating to enforcing security interest over collateral for qualifying derivative
 
-#### Companies Special Investigations Amendment Act 1980 (1980 No 89)
+The amendments made by [subpart 3](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158570) of Part 1 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 apply to—
+
+- (a) a qualifying derivative entered into before the commencement of this clause if, on that commencement, any obligations remain under or in relation to the derivative (whether the obligations are contingent or otherwise); and
+- (b) a qualifying derivative entered into on or after the commencement of this clause.
 
 **Reprints notes**
 
@@ -1597,6 +1656,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 3](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158570)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 4](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962201)
 
