@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2019
+**Version as at:** 31 August 2019
 
 **Assent:** 28 September 1993
 
@@ -7829,6 +7829,38 @@ Corporations Act 2001 s 441B (Aust)
 
 </details>
 
+<a id="LMS253248"></a>
+
+#### 239ABMA Enforcement of security interest over collateral for qualifying derivative
+
+(1) Nothing in [sections 239ABC](#DLM321555), [239ABD](#DLM321556), [239ABE](#DLM321557), and [239ABG](#DLM321559) limits or prevents any person referred to in subsection (2) from enforcing a security interest over collateral to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative if—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before enforcement, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the secured creditor; or
+  - (ii) another person (who is not the company that granted the security interest) on behalf of the secured creditor, under the terms of an arrangement evidenced in writing.
+
+(2) The persons are—
+
+- (a) the secured creditor:
+- (b) a receiver or person appointed as mentioned in paragraph (a), (b), or (d) of the definition of enforce in [section 239ABK](#DLM321564) as that definition applies in relation to the security interest, or any of the security interests (even if appointed after the decision period).
+
+(3) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subsection (1) have in that subsection the same meanings as in that section.
+
+(4) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (1)(b), and those modifications include—
+
+- (a) treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (1)(b) of this section; and
+- (b) treating references to the enforcing counterparty as references to the secured creditor; and
+- (c) treating references to the grantor as references to the company that granted the security interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABMA: inserted, on 31 August 2019, by [section 10](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158560) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
 <a id="DLM321567"></a>
 
 #### 239ABN Charge over perishable property
@@ -15143,6 +15175,31 @@ This Act, as amended by [sections 20 to 27](../2017/12-regulatory-systems-commer
 - (a) applies to a bilateral netting agreement whether made before or after the commencement of [section 310D(2) and (3)](#DLM322373); but
 - (b) does not apply if the liquidation of the company began before the commencement of [section 310D(2) and (3)](#DLM322373).
 
+<a id="LMS253320"></a>
+
+## Part 2 Provision relating to Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 31 August 2019, by [section 11](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158561) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253319"></a>
+
+#### 5 Provision relating to enforcing security interest over collateral for qualifying derivative
+
+The amendments made by [subpart 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158563) of Part 1 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 apply to—
+
+- (a) a qualifying derivative entered into before the commencement of this clause if, on that commencement, any obligations remain under or in relation to the derivative (whether the obligations are contingent or otherwise); and
+- (b) a qualifying derivative entered into on or after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 31 August 2019, by [section 11](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158561) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
 <a id="DLM323288"></a>
 
 ## Schedule 1 Proceedings at meetings of shareholders
@@ -15921,14 +15978,38 @@ A liquidator of a company has power to—
   - (i) have priority over the claims of any person under a security interest to the extent that the security interest—
     - (A) is over all or any part of the company's accounts receivable and inventory or all or any part of either of them; and
     - (B) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
-    - (C) is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the commencement of the liquidation and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+    - (C) is not a security interest that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the commencement of the liquidation and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+    - (D) is not a security interest referred to in subclause (3A); and
   - (ii) must be paid accordingly out of any accounts receivable or inventory subject to that security interest (or their proceeds).
 
-(2) For the purposes of subclause (1)(b), the terms **account receivable**, **inventory**, **new value**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the Personal Property Securities Act 1999.
+(2) For the purposes of subclauses (1)(b) and (3A), the terms **account receivable**, **inventory**, **new value**, **proceeds**, **purchase money security interest**, and **security interest** have the same meanings as in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
 
 (3) To the extent that the claims to which subclause (1) applies are paid out of assets referred to in paragraph (b) of that subclause, the amount so paid is an unsecured debt due by the company to the secured party.
 
+(3A) For the purposes of subclause (1)(b)(i)(D), the security interest is a security interest over accounts receivable, inventory, or both to the extent that that security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before enforcement of the interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the company that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+(3B) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subclause (3A) have in that subclause the same meanings as in that section.
+
+(3C) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subclause (3A)(b) (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subclause (3A)(b) of this clause and treating references to the grantor as references to the company that granted the security interest).
+
 (4) Clause 9 of this schedule, as was in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continues to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 2(1)(b)(i)(D): inserted, on 31 August 2019, by [section 13(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 7 clause 2(2): amended, on 31 August 2019, by [section 13(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 7 clause 2(3A): inserted, on 31 August 2019, by [section 13(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 7 clause 2(3B): inserted, on 31 August 2019, by [section 13(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Schedule 7 clause 2(3C): inserted, on 31 August 2019, by [section 13(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158562) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM323554"></a>
 
@@ -16211,6 +16292,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [Part 1 subpart 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158563)
 
 Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [Part 1](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921214)
 
