@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2019-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2019
+**Version as at:** 31 August 2019
 
 **Assent:** 28 September 1993
 
@@ -164,6 +164,18 @@ whether or not the person appointed is empowered to sell any of the property in 
 - (b) in at least 1 issue of a newspaper circulating in the area in which is situated—
   - (i) the place of business in New Zealand of the grantor; or
   - (ii) if the grantor has more than 1 place of business in New Zealand, the principal place of business in New Zealand of the grantor.
+
+<a id="LMS254057"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS254073) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 31 August 2019, by [section 28](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS230189) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM327705"></a>
 
@@ -653,7 +665,8 @@ must report that fact to the Registrar.
 
 - (a) is over all or any part of the company's accounts receivable and inventory or all or any part of either of them; and
 - (b) is not a purchase money security interest that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999; and
-- (c) is not a security interest that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+- (c) is not a security interest that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+- (d) is not a security interest referred to in subsection (6).
 
 (2) A receiver to whom this section applies must apply accounts receivable and inventory that are subject to the security interest or their proceeds—
 
@@ -661,6 +674,7 @@ must report that fact to the Registrar.
 - (b) secondly, to pay the claims of any person who has—
   - (i) a purchase money security interest over all or any of those assets, that has been perfected at the time specified in [section 74](../1999/126-personal-property-securities-act-1999.md#DLM46737) of the Personal Property Securities Act 1999:
   - (ii) a security interest over all or any of those assets, that has been perfected under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+  - (iii) a security interest referred to in subsection (6) that is over all or any of those assets; and
 - (c) thirdly, to pay preferential claims to the extent and in the order of priority specified in [Schedule 7](105-companies-act-1993.md#DLM323545) (except [clauses 1(1)](105-companies-act-1993.md#DLM323546) and [2(1)(b)](105-companies-act-1993.md#DLM323547)) of the Companies Act 1993.
 
 (2A) The receiver must apply the accounts receivable and inventory as set out in subsection (2) before paying the claims of any person under a security interest, other than a security interest referred to in subsection (2)(b).
@@ -688,18 +702,36 @@ must report that fact to the Registrar.
 
 (5) The provisions of this section, as in force immediately before the commencement of the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), continue to apply in respect of a company whose property was subject to a floating charge that, before the commencement of that Act, became a fixed or specific charge.
 
+(6) For the purposes of subsections (1)(d) and (2)(b)(iii), the security interest is a security interest over accounts receivable, inventory, or both to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative and—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before enforcement of the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the company that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+(7) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in subsection (6) have in that subsection the same meanings as in that section.
+
+(8) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of subsection (6)(b) (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (6)(b) of this section and treating references to the grantor as references to the company that granted the security interest).
+
 <details><summary>Amendment history</summary>
 
 - Section 30(1): substituted, on 1 May 2002, by [section 5(1)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 30(1)(b): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(1)(c): amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(1)(d): inserted, on 31 August 2019, by [section 29(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 30(2): substituted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2)(b)(iii): inserted, on 31 August 2019, by [section 29(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 30(2A): inserted, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(2B): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 30(3)(d): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(3)(e): added, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(4): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 30(5): added, on 1 May 2002, by [section 5(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91098) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 30(6): inserted, on 31 August 2019, by [section 29(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(7): inserted, on 31 August 2019, by [section 29(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 30(8): inserted, on 31 August 2019, by [section 29(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229457) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -1111,7 +1143,7 @@ Subject to the [Personal Property Securities Act 1999](../1999/126-personal-prop
 
 (1) A receiver of any asset of a local authority is, as the circumstances and the context permit, affected by the restrictions and responsibilities which by law affect a receiver of a company or of an asset or property or rights of a company as if the local authority were a company.
 
-(2) The provisions of this Act are, in their application to a receiver of an asset of a local authority, subject to the modifications and exceptions set out in the [Schedule](#DLM327790).
+(2) The provisions of this Act are, in their application to a receiver of an asset of a local authority, subject to the modifications and exceptions set out in [Schedule 1](#DLM327790).
 
 (3) If the assets subject to a charge to which this section applies comprise rates or other revenues, then, for the purposes of this section, from the date of the appointment of the receiver and until such time as the appointment terminates,—
 
@@ -1229,15 +1261,52 @@ the power of disposition that a receiver of that local authority has in respect 
 
 </details>
 
+<a id="LMS254073"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 3A](#LMS254057)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 August 2019, by [section 30](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS230188) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS254072"></a>
+
+## Part 1 Provision relating to Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 August 2019, by [section 30](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS230188) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS254071"></a>
+
+#### 1 Provision relating to security interest over collateral for qualifying derivative
+
+The amendments made by [subpart 6](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229454) of Part 1 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 apply to—
+
+- (a) a qualifying derivative entered into before the commencement of this clause if, on that commencement, any obligations remain under or in relation to the derivative (whether the obligations are contingent or otherwise); and
+- (b) a qualifying derivative entered into on or after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 31 August 2019, by [section 30](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS230188) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
 <a id="DLM327790"></a>
 
-## Schedule Modifications and exceptions that apply in relation to receivers of assets of local authorities
+## Schedule 1 Modifications and exceptions that apply in relation to receivers of assets of local authorities
 
 [s 40C(2)](#DLM327781)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: added, on 1 July 2003, by [section 265](../2002/84-local-government-act-2002.md#DLM174091) of the Local Government Act 2002 (2002 No 84).
+- Schedule 1: added, on 1 July 2003, by [section 265](../2002/84-local-government-act-2002.md#DLM174091) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -1259,13 +1328,13 @@ Every reference to a director or the directors must be read as if it were a refe
 
 #### 3 References to liquidator
 
-Every reference to a liquidator, except the reference in [section 30(3)](#DLM327741), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
+Every reference to a liquidator, except the reference in [section 30(3)](#DLM327741), must be read as if it were a reference to a Commission appointed under [section 258F](../2002/84-local-government-act-2002.md#DLM4925976) of the Local Government Act 2002.
 
 1974 No 123 [s 122ZM(2)(b)](../1974/66-local-government-act-1974.md#DLM418725)
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 3: amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Schedule 1 clause 3: amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1273,13 +1342,13 @@ Every reference to a liquidator, except the reference in [section 30(3)](#DLM327
 
 #### 4 References to liquidation
 
-Every reference to a liquidation, except the references in [section 30(3)](#DLM327741), must be read as if it were a reference to a Commission appointed under section 258F of the Local Government Act 2002.
+Every reference to a liquidation, except the references in [section 30(3)](#DLM327741), must be read as if it were a reference to a Commission appointed under [section 258F](../2002/84-local-government-act-2002.md#DLM4925976) of the Local Government Act 2002.
 
 1974 No 123 [s 122ZM(2)(c)](../1974/66-local-government-act-1974.md#DLM418725)
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 4: amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Schedule 1 clause 4: amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
 
@@ -1419,6 +1488,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [sections 28–30](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS230189)
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 61](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36789)
 
