@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 31 August 2019
 
 **Assent:** 14 October 1999
 
@@ -690,6 +690,18 @@ Personal Property Security Act 1993 s 47 (Saskatchewan)
 (3) If an example and the provision to which it relates are inconsistent, the provision prevails.
 
 ### Application
+
+<a id="LMS253569"></a>
+
+#### 21A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS253544) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 31 August 2019, by [section 20](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158574) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM46207"></a>
 
@@ -2447,6 +2459,39 @@ Personal Property Security Act 1993 s 20(1) (Saskatchewan)
 
 </details>
 
+### Priority of interests under qualifying derivatives
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 August 2019, by [section 21](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158579) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253553"></a>
+
+#### 103B Priority of interests under qualifying derivatives
+
+(1) The security interest of a person (the **enforcing counterparty**) in collateral that is personal property, to the extent that the security interest secures payment or performance of an obligation under or in relation to a qualifying derivative, has priority over any security interest (including a purchase money security interest) in the same personal property if—
+
+- (a) the counterparties to the derivative are—
+  - (i) 2 qualifying counterparties; or
+  - (ii) a qualifying counterparty and an overseas person; and
+- (b) before the enforcement of the security interest, the collateral is transferred or otherwise dealt with so as to be in the possession or under the control of—
+  - (i) the enforcing counterparty; or
+  - (ii) another person (who is not the debtor that granted the security interest) on behalf of the enforcing counterparty, under the terms of an arrangement evidenced in writing.
+
+(2) Terms and expressions defined in [section 122A](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253235) of the Reserve Bank of New Zealand Act 1989 and used in this section (including the definitions of collateral and possession) have in this section the same meanings as in section 122A.
+
+(3) [Section 122B](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS253236) of the Reserve Bank of New Zealand Act 1989 applies with all necessary modifications for the purposes of this section (and those modifications include treating references to [section 122(9A)(b)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201245) of that Act as references to subsection (1)(b) of this section and treating references to the grantor as references to the debtor that granted the security interest).
+
+(4) This section overrides anything in this Act to the contrary (other than [section 103A](#DLM2589604)).
+
+<details><summary>Amendment history</summary>
+
+- Section 103B: inserted, on 31 August 2019, by [section 21](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158579) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
 <a id="DLM46789"></a>
 
 ## Part 9 Enforcement of security interests
@@ -3947,6 +3992,43 @@ During the transitional period,—
 - (b) priority between a prior security interest and a third party interest that arose on or after the commencement of this Act will be determined by this Act:
 - (c) priority between a security interest that is not a prior security interest and a prior third party interest will be determined by this Act.
 
+<a id="LMS253544"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 21A](#LMS253569)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 August 2019, by [section 22](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158580) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253543"></a>
+
+## Part 1 Provision relating to Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 August 2019, by [section 22](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158580) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS253542"></a>
+
+#### 1 Provision relating to security interest over collateral for qualifying derivative
+
+The amendments made by [subpart 4](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158581) of Part 1 of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 apply to—
+
+- (a) a qualifying derivative entered into before the commencement of this clause if, on that commencement, any obligations remain under or in relation to the derivative (whether the obligations are contingent or otherwise); and
+- (b) a qualifying derivative entered into on or after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 31 August 2019, by [section 22](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158580) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
 <a id="DLM47671"></a>
 
 ## Schedule 1 Acts amended
@@ -4424,6 +4506,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 4](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158581)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
