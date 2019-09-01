@@ -10,9 +10,9 @@ gazetted: "2004-03-18"
 
 # Criminal Investigations (Bodily Samples) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2019-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 September 2019
 
 Silvia Cartwright, Governor-General
 
@@ -1631,6 +1631,8 @@ If you do decide to give a bodily sample, it will be—
 - analysed on behalf of the Police to obtain a DNA profile; and
 - the DNA profile will be stored as a DNA profile databank maintained by or on behalf of the Police.
 
+The results of the analysis may result in you being charged with a criminal offence.
+
 ###### Are there any controls on use of information on a DNA profile databank?
 
 Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
@@ -1764,6 +1766,7 @@ I consent to give a bodily sample (please write “yes” or “no”)
 <details><summary>Amendment history</summary>
 
 - Schedule form 6 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 6: amended, on 1 September 2019, by [regulation 4](../2019/162-criminal-investigations-bodily-samples-amendment-regulations-2019.md#LMS231997) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2019 (LI 2019/162).
 - Schedule form 6: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 6: amended, on 4 February 2016, by [regulation 10(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671013) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 6: amended, on 4 February 2016, by [regulation 10(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671013) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -2911,6 +2914,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Criminal Investigations (Bodily Samples) Amendment Regulations 2019](../2019/162-criminal-investigations-bodily-samples-amendment-regulations-2019.md#LMS231990) (LI 2019/162)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 11](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS158764)
 
