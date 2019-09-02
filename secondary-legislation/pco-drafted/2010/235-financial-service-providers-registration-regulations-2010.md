@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Service Providers (Registration) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/235/en/2017-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/235/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2017
+**Version as at:** 2 September 2019
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce, makes the following regulations.
+Pursuant to [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Commerce, makes the following regulations.
 
 **Regulations**
 
@@ -56,7 +56,7 @@ In these regulations,—
 
 **FMA levies table** means the levies table in the [Schedule](../2012/121-financial-markets-authority-levies-regulations-2012.md#DLM4491364) of the Financial Markets Authority (Levies) Regulations 2012
 
-**New Zealand Business Number** means the number allocated to an entity under [section 14](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431564) of the New Zealand Business Number Act 2016
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501)
 
 **total managed assets** has the meaning given in [regulation 7](../2012/121-financial-markets-authority-levies-regulations-2012.md#DLM4491353) of the Financial Markets Authority (Levies) Regulations 2012.
 
@@ -65,6 +65,7 @@ In these regulations,—
 - Regulation 3: replaced, on 1 August 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) of the Financial Service Providers (Registration) Amendment Regulations 2012 (SR 2012/123).
 - Regulation 3 **corporate or public entity**: inserted, on 31 December 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) of the Financial Service Providers (Registration) Amendment Regulations 2017 (LI 2017/288).
 - Regulation 3 **New Zealand Business Number**: inserted, on 31 December 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) of the Financial Service Providers (Registration) Amendment Regulations 2017 (LI 2017/288).
+- Regulation 3 **New Zealand Business Number**: amended, on 2 September 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/170-financial-service-providers-registration-amendment-regulations-2019.md) of the Financial Service Providers (Registration) Amendment Regulations 2019 (LI 2019/170).
 
 </details>
 
@@ -461,6 +462,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Registration) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/170-financial-service-providers-registration-amendment-regulations-2019.md) (LI 2019/170)
 
 [Financial Service Providers (Registration) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) (LI 2017/288)
 
