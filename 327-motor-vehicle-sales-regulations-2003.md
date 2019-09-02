@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Motor Vehicle Sales Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/327/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 2 September 2019
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 144](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188943) of the Motor Vehicle Sales Act 2003, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 144](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188943) of the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -54,7 +54,17 @@ These regulations come into force on the commencement of the [Motor Vehicle Sale
 
 #### 3 Interpretation
 
-In these regulations, **Act** means the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103).
+In these regulations, unless the context otherwise requires,—
+
+**Act** means the [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188103)
+
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 2 September 2019, by [regulation 4](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230679) of the Motor Vehicle Sales Amendment Regulations 2019 (LI 2019/165).
+
+</details>
 
 ### Records of contracts for sale of motor vehicles
 
@@ -120,7 +130,41 @@ An application for registration as a motor vehicle trader made by a company must
 
 (3) The evidence produced must be acceptable to the Registrar.
 
-### Searches of register of motor vehicle traders and list of banned persons
+### Contents and searches of register of motor vehicle traders and list of banned persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 2 September 2019, by [regulation 5](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230680) of the Motor Vehicle Sales Amendment Regulations 2019 (LI 2019/165).
+
+</details>
+
+<a id="LMS247939"></a>
+
+#### 9A Contents of register and list of banned persons
+
+(1) For the purpose of [section 54(h)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188816) of the Act, the register must contain a motor vehicle trader’s New Zealand Business Number (if any).
+
+(2) For the purpose of [section 75(h)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188846) of the Act, the list of banned persons must contain a banned person’s New Zealand Business Number (if any).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9A: inserted, on 2 September 2019, by [regulation 6](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230683) of the Motor Vehicle Sales Amendment Regulations 2019 (LI 2019/165).
+
+</details>
+
+<a id="LMS247957"></a>
+
+#### 9B Search criteria
+
+(1) For the purpose of [section 57(e)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188820) of the Act, the register may be searched by reference to a motor vehicle trader’s New Zealand Business Number (if any).
+
+(2) For the purpose of [section 79(e)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188851) of the Act, the list of banned persons may be searched by reference to a banned person’s New Zealand Business Number (if any).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9B: inserted, on 2 September 2019, by [regulation 6](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230683) of the Motor Vehicle Sales Amendment Regulations 2019 (LI 2019/165).
+
+</details>
 
 <a id="DLM224878"></a>
 
@@ -224,29 +268,45 @@ The forms set out in [Schedule 3](#DLM224895) are the forms that must be used fo
 An application for registration as a motor vehicle trader made by an individual must contain the following information:
 
 - any alias used by the applicant; and
+- the applicant’s New Zealand Business Number (if any); and
 - the applicant's—
   - postal address; and
   - phone number; and
   - mobile phone number; and
+  - email address; and
   - driver licence number and country of issue; and
   - passport number and country of issue.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: amended, on 2 September 2019, by [regulation 7(1)](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230685) of the Motor Vehicle Sales Amendment Regulations 2019 (LI 2019/165).
+- Schedule 1 Part 1: amended, on 2 September 2019, by [regulation 7(2)](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230685) of the Motor Vehicle Sales Amendment Regulations 2019 (LI 2019/165).
+
+</details>
 
 <a id="DLM224889"></a>
 
 ### Part 2 Application for registration as motor vehicle trader by company
 
-An application for registration as a motor vehicle trader made by a company must contain the following information for each person concerned in the management of the company:
+<details><summary>Amendment history</summary>
 
-- any alias used by the person; and
-- whether or not the person is a director of the company; and
-- the person's—
-  - postal address; and
-  - phone number; and
-  - mobile phone number; and
-  - fax number; and
-  - email address; and
-  - driver licence number and country of issue; and
-  - passport number and country of issue.
+- Schedule 1 Part 2: replaced, on 2 September 2019, by [regulation 7(3)](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230685) of the Motor Vehicle Sales Amendment Regulations 2019 (LI 2019/165).
+
+</details>
+
+An application for registration as a motor vehicle trader made by a company must contain—
+
+- the company’s New Zealand Business Number (if any); and
+- the following information for each person concerned in the management of the company:
+  - any alias used by the person; and
+  - whether or not the person is a director of the company; and
+  - the person’s—
+    - postal address; and
+    - phone number; and
+    - mobile phone number; and
+    - email address; and
+    - driver licence number and country of issue; and
+    - passport number and country of issue.
 
 <a id="DLM224890"></a>
 
@@ -352,7 +412,7 @@ I, \[*full name and address of applicant*\], apply under [section 28](../../../a
 |  |  |  |
 | --- | --- | --- |
 | **Section** | **Description of offence** | **Infringement fee payable** |
-| [102](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188888) | Failing to take reasonable steps to ensure that a consumer complies with section 14(2) | $ |
+| [102](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188886) | Failing to take reasonable steps to ensure that a consumer complies with section 14(2) | $ |
 | [105(1)(a)](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md#DLM188890) | Entering any false information into a record of contracts for sale | $ |
 | 105(1)(b) | Falsifying any matter recorded in a record of contracts for sale | $ |
 | 105(1)(c) | Failing to comply with the requirements of section 21 (motor vehicle trader must keep record of contracts for sale) | $ |
@@ -439,6 +499,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Motor Vehicle Sales Amendment Regulations 2019](../2019/165-motor-vehicle-sales-amendment-regulations-2019.md#LMS230667) (LI 2019/165)
 
 [Motor Vehicle Sales (Fees) Amendment Regulations 2013](../2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md#DLM5186505) (SR 2013/220)
 
