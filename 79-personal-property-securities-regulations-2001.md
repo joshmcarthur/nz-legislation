@@ -10,9 +10,9 @@ gazetted: "2001-04-26"
 
 # Personal Property Securities Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 2 September 2019
 
 Silvia Cartwright, Governor-General
 
@@ -87,7 +87,7 @@ In these regulations, unless the context otherwise requires,—
 
 **nationality mark**, in relation to an aircraft, has the same meaning as in the Civil Aviation Rules
 
-**New Zealand Business Number** means the number allocated to an entity under [section 14](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431564) of the New Zealand Business Number Act 2016
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501)
 
 **registering party** means an authorised user who submits a financing statement or financing change statement for registration
 
@@ -109,6 +109,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **G2B agreement**: revoked, on 1 October 2018, by [regulation 4(1)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 3 **G2B user**: revoked, on 1 October 2018, by [regulation 4(1)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 3 **New Zealand Business Number**: inserted, on 1 October 2018, by [regulation 4(2)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 3 **New Zealand Business Number**: amended, on 2 September 2019, by [regulation 4](../2019/169-personal-property-securities-amendment-regulations-2019.md#LMS230653) of the Personal Property Securities Amendment Regulations 2019 (LI 2019/169).
 - Regulation 3 **registration number**: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Regulation 3 **user ID**: revoked, on 1 October 2018, by [regulation 4(1)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 3 **username**: inserted, on 1 October 2018, by [regulation 4(2)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
@@ -908,6 +909,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Personal Property Securities Amendment Regulations 2019](../2019/169-personal-property-securities-amendment-regulations-2019.md#LMS230645) (LI 2019/169)
 
 [Personal Property Securities Amendment Regulations 2018](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62980) (LI 2018/141)
 
