@@ -10,9 +10,9 @@ gazetted: "2014-02-27"
 
 # Auctioneers Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/55/en/2017-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/55/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2017
+**Version as at:** 2 September 2019
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 25](../../../act/public/2013/148-auctioneers-act-2013.md#DLM5788553) of the Auctioneers Act 2013, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 25](../../../act/public/2013/148-auctioneers-act-2013.md#DLM5788553) of the [Auctioneers Act 2013](../../../act/public/2013/148-auctioneers-act-2013.md#DLM5788503), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,11 +52,12 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Auctioneers Act 2013](../../../act/public/2013/148-auctioneers-act-2013.md#DLM5788503)
 
-**New Zealand Business Number** means the number allocated to an entity under [section 14](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431564) of the New Zealand Business Number Act 2016.
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 31 December 2017, by [regulation 4](../2017/286-auctioneers-amendment-regulations-2017.md#DLM7490513) of the Auctioneers Amendment Regulations 2017 (LI 2017/286).
+- Regulation 3 **New Zealand Business Number**: amended, on 2 September 2019, by [regulation 4](../2019/172-auctioneers-amendment-regulations-2019.md#LMS230199) of the Auctioneers Amendment Regulations 2019 (LI 2019/172).
 
 </details>
 
@@ -110,5 +111,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Auctioneers Amendment Regulations 2019](../2019/172-auctioneers-amendment-regulations-2019.md#LMS230191) (LI 2019/172)
 
 [Auctioneers Amendment Regulations 2017](../2017/286-auctioneers-amendment-regulations-2017.md#DLM7490505) (LI 2017/286)
