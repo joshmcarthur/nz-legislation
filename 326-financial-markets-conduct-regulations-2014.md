@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2019-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 June 2019
+**Version as at:** 2 September 2019
 
 Jerry Mateparae, Governor-General
 
@@ -265,7 +265,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **new product**, in relation to a convertible, means the financial product into which the convertible is or may be converted
 
-**New Zealand Business Number** means the number allocated to an entity under [section 14](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431564) of the New Zealand Business Number Act 2016
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501)
 
 **NZ IAS 34** means the financial reporting standard known as the New Zealand Equivalent to International Accounting Standard 34 (Interim Financial Reporting) that is in effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
 
@@ -444,6 +444,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **multi-fund investment option**: inserted, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **New Zealand Business Number**: inserted, on 31 December 2017, by [regulation 4](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490351) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 (LI 2017/287).
+- Regulation 5(1) **New Zealand Business Number**: amended, on 2 September 2019, by [regulation 4](../2019/171-financial-markets-conduct-new-zealand-business-numbers-amendment-regulations.md#LMS230531) of the Financial Markets Conduct (New Zealand Business Numbers) Amendment Regulations 2019 (LI 2019/171).
 - Regulation 5(1) **open status**: replaced, on 9 August 2017, by [regulation 4(2)](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383608) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
 - Regulation 5(1) **passport fund**: inserted, on 14 June 2019, by [regulation 4](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118573) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
 - Regulation 5(1) **passport rules**: inserted, on 14 June 2019, by [regulation 4](../2019/101-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2019.md#LMS118573) of the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019 (LI 2019/101).
@@ -10564,7 +10565,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 **life cycle stage**, in relation to a life cycle investment option, means—
 
 - (a) a stage during which an investor’s investment is allocated to a particular fund or funds in accordance with the option; or
-- (b) if [clause 24(4)](#DLM6293112) applies, a representative life cycle stage described in the PDS
+- (b) if [clause 24(4)](#DLM6294229) applies, a representative life cycle stage described in the PDS
 
 **managed investment products** means the managed investment products that are being offered under the PDS
 
@@ -10582,7 +10583,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 **relevant date** means,—
 
 - (a) in relation to information under [clause 53(1)](#DLM6294273) that is provided for the purposes of [regulations 37](#DLM6293136) and [40](#DLM6293139) (content of register entries when PDS is lodged), the last day of the most recent quarter before the date of the PDS; and
-- (b) in relation to a fund update or in relation to the information lodged under [clause 54](#DLM6294280) at the same time or before a fund update is lodged, the last day of the quarter or disclosure year or the balance date as at which the fund update is prepared (as identified under [regulation 57(d)](#DLM6294287))
+- (b) in relation to a fund update or in relation to the information lodged under [clause 54](#DLM6294280) at the same time or before a fund update is lodged, the last day of the quarter or disclosure year or the balance date as at which the fund update is prepared (as identified under [regulation 57(d)](#DLM6293186))
 
 **Example**
 
@@ -20157,6 +20158,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (New Zealand Business Numbers) Amendment Regulations 2019](../2019/171-financial-markets-conduct-new-zealand-business-numbers-amendment-regulations.md#LMS230523) (LI 2019/171)
 
 [Financial Markets Conduct Amendment Regulations 2019](../2019/104-financial-markets-conduct-amendment-regulations-2019.md#LMS146399) (LI 2019/104)
 
