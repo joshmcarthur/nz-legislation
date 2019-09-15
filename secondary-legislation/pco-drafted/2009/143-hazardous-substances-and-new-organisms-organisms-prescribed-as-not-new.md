@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/143/en/2014-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/143/en/2019-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2014
+**Version as at:** 15 September 2019
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 140(1)(ba)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385106) of the Hazardous Substances and New Organisms Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 140(1)(ba)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385106) of the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -58,17 +58,22 @@ The organisms in the [Schedule](#DLM2011207) are prescribed as not new organisms
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 7 August 2014, by [regulation 4](../2014/227-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md#DLM6178007) of the Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Amendment Regulations 2014 (LI 2014/227).
+- Schedule: replaced, on 15 September 2019, by [regulation 4](../2019/193-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md#LMS235811) of the Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Amendment Regulations 2019 (LI 2019/193).
 
 </details>
 
 |  |
 | --- |
 | *Acizzia solanicola* |
+| *Aridelus rufotestaceus* |
 | *Bactericera cockerelli* |
 | *Candidatus* Liberibacter solanacearum |
+| *Cybocephalus* sp. that has Landcare Research Systematics Collections Data accession numbers NZAC04212648 and NZAC04212649 |
 | *Frankliniella intonsa* |
-| *Macrotrachelia* sp |
+| *Harmonia axyridis* |
+| *Komagataeibacter xylinus* |
+| *Listeria virus P100* |
+| *Macrotrachelia* sp. |
 | *Nasonovia ribisnigri* |
 | *Orchamoplatus citri* |
 | The strain of the fungal organism *Puccinia myrsiphylli* that has the accession number DQ015697 in the United States National Center for Biotechnology Information GenBank |
@@ -97,4 +102,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Amendment Regulations 2014](../2014/227-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md#DLM6178012) (LI 2014/227)
+[Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Amendment Regulations 2019](../2019/193-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md#LMS235804) (LI 2019/193)
