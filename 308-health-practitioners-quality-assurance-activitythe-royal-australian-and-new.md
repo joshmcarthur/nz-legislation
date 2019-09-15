@@ -10,9 +10,23 @@ gazetted: "2014-09-18"
 
 # Health Practitioners (Quality Assurance Activity—The Royal Australian and New Zealand College of Radiologists Radiology Events Register) Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/308/en/2014-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/308/en/2019-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 54](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003, the Minister of Health, being satisfied of the matters set out in section 54(3) of that Act, gives the following notice.
+**Version as at:** 15 September 2019
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Health Practitioners (Quality Assurance Activity—The Royal Australian and New Zealand College of Radiologists Radiology Events Register) Notice 2014: revoked, on 15 September 2019, by [clause 3](#DLM6264606).
+
+</details>
+
+Pursuant to [section 54](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311), the Minister of Health, being satisfied of the matters set out in section 54(3) of that Act, gives the following notice.
 
 **Notice**
 
@@ -130,4 +144,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 18 September 2014.
 
-This notice is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health Practitioners (Quality Assurance Activity—The Royal Australian and New Zealand College of Radiologists Radiology Events Register) Notice 2014 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Health Practitioners (Quality Assurance Activity—The Royal Australian and New Zealand College of Radiologists Radiology Events Register) Notice 2014 (LI 2014/308): [clause 3](#DLM6264606)
