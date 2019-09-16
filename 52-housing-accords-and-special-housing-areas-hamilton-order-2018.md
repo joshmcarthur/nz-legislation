@@ -10,9 +10,9 @@ gazetted: "2018-04-04"
 
 # Housing Accords and Special Housing Areas (Hamilton) Order 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/52-housing-accords-and-special-housing-areas-hamilton-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/52-housing-accords-and-special-housing-areas-hamilton-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/52-housing-accords-and-special-housing-areas-hamilton-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/52/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/52-housing-accords-and-special-housing-areas-hamilton-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/52-housing-accords-and-special-housing-areas-hamilton-order-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/52-housing-accords-and-special-housing-areas-hamilton-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/52/en/2019-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2019
+**Version as at:** 16 September 2019
 
 Rt Hon Dame Sian Elias, Her Excellency the Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Housing Accords and Special Housing Areas (Hamilton) Order 2018: revoked, on 16 September 2019, by [clause 3](#LMS25170).
+
+</details>
 
 This order is made under [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md)—
 
@@ -304,3 +310,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Housing Accords and Special Housing Areas (Hamilton) Amendment Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/203-housing-accords-and-special-housing-areas-hamilton-amendment-order-2019.md) (LI 2019/203)
 
 Housing Accords and Special Housing Areas (Nelson and Other Areas) Amendment Order 2019 (LI 2019/202): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/202-housing-accords-and-special-housing-areas-nelson-and-other-areas-amendment.md)
+
+Housing Accords and Special Housing Areas (Hamilton) Order 2018 (LI 2018/52): [clause 3](#LMS25170)
