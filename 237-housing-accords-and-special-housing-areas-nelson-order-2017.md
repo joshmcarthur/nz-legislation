@@ -10,9 +10,9 @@ gazetted: "2017-08-17"
 
 # Housing Accords and Special Housing Areas (Nelson) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/237/en/2019-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/237-housing-accords-and-special-housing-areas-nelson-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/237/en/2019-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2019
+**Version as at:** 16 September 2019
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Housing and Urban Development.
+
+<details><summary>Amendment history</summary>
+
+- Housing Accords and Special Housing Areas (Nelson) Order 2017: revoked, on 16 September 2019, by [clause 3](#DLM7395449).
+
+</details>
 
 This order is made under [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md)—
 
@@ -765,3 +771,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Housing Accords and Special Housing Areas (Nelson) Amendment Order (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/243-housing-accords-and-special-housing-areas-nelson-amendment-order-no-2-2018.md) (LI 2018/243)
 
 [Housing Accords and Special Housing Areas (Nelson) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/62-housing-accords-and-special-housing-areas-nelson-amendment-order-2018.md) (LI 2018/62)
+
+Housing Accords and Special Housing Areas (Nelson) Order 2017 (LI 2017/237): [clause 3](#DLM7395449)
