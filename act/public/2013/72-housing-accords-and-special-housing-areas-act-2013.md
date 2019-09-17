@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Housing Accords and Special Housing Areas Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2019-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 17 September 2019
 
 **Assent:** 13 September 2013
 
@@ -338,49 +338,25 @@ This Act binds the Crown.
 
 #### 16 Process for establishing special housing areas
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare an area within a scheduled region or district to be a special housing area for the purposes of this Act.
-
-(2) Before making a recommendation under this section, the Minister must have regard to existing geographic boundaries, the relevant district plan, and any relevant proposed district plan to ensure that the boundaries of the proposed special housing area are clearly defined in the Order in Council and easily identifiable in practice.
-
-(3) The Minister must not recommend the making of an Order in Council under this section unless the Minister is satisfied that—
-
-- (a) adequate infrastructure to service qualifying developments in the proposed special housing area either exists or is likely to exist, having regard to relevant local planning documents, strategies, and policies, and any other relevant information; and
-- (b) there is evidence of demand to create qualifying developments in specific areas of the scheduled region or district; and
-- (c) there will be demand for residential housing in the proposed special housing area.
-
-(4) The Minister must not recommend the making of an Order in Council under this section where—
-
-- (a) the proposed special housing area will fall within the district of an accord territorial authority, unless—
-  - (i) the Minister's recommendation is made on the recommendation of the accord territorial authority under [section 17](#DLM5204783); or
-  - (ii) public notice of the intention to terminate the housing accord has been given in accordance with [section 13](#DLM5204776); or
-- (b) there is no housing accord between the Minister and the territorial authority for the district in which the proposed special housing area will fall, unless—
-  - (i) the territorial authority and the Minister have been parties to a housing accord and the accord has been terminated; or
-  - (ii) the Minister, after endeavouring to negotiate in good faith with the territorial authority in an attempt to conclude a housing accord, has been unable to reach an agreement with that territorial authority.
-
-(4A) For the purpose of defining the boundaries of a special housing area, an Order in Council under this section may incorporate a map, plan, or similar document prepared or issued by any person or body.
-
-(4B) [Sections 52 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 apply in relation to material incorporated under subsection (4A) as if it were incorporated under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-(5) The Minister has no obligation to recommend the making of an Order in Council under this section, even if the Minister is satisfied that all criteria for making a recommendation are met.
-
-(6) The chief executive must, as soon as practicable after an Order in Council is made under this section, notify each local authority in whose district or region the special housing area falls of the making of the Order in Council.
-
 <details><summary>Amendment history</summary>
 
-- Section 16(4A): inserted, on 15 September 2016, by [section 5](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949220) of the Housing Legislation Amendment Act 2016 (2016 No 41).
-- Section 16(4B): inserted, on 15 September 2016, by [section 5](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949220) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+- Section 16: repealed, on the close of 16 September 2019, by [section 3(1)](#DLM5204728).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5204783"></a>
 
 #### 17 Establishing special housing areas in district covered by housing accord
 
-(1) An accord territorial authority may, at any time, recommend to the Minister that 1 or more areas within the district of the accord territorial authority be established as special housing areas.
+<details><summary>Amendment history</summary>
 
-(2) An accord territorial authority, when recommending to the Minister that a special housing area be established, may recommend that the Order in Council declaring the special housing area prescribe 1 or more of the criteria referred to in [section 15(1) and (3)](#DLM5459821) for qualifying developments in the special housing area or a part of the special housing area (*see* section 15(7)).
+- Section 17: repealed, on the close of 16 September 2019, by [section 3(1)](#DLM5204728).
 
-(3) An accord territorial authority may also, at any time after a special housing area is declared, recommend to the Minister that an Order in Council be made prescribing 1 or more of the criteria referred to in [section 15(1) and (3)](#DLM5459821) for qualifying developments in the special housing area or part of the special housing area.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM5204785"></a>
 
@@ -1883,3 +1859,5 @@ Housing Legislation Amendment Act 2016 (2016 No 41): [Part 1](../2016/41-housing
 [Housing Accords and Special Housing Areas (Schedule 1) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/190-housing-accords-and-special-housing-areas-schedule-1-order-2014.md) (LI 2014/190)
 
 [Housing Accords and Special Housing Areas (Schedule 1) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) (SR 2013/493)
+
+Housing Accords and Special Housing Areas Act 2013 (2013 No 72): [section 3(1)](#DLM5204728)
