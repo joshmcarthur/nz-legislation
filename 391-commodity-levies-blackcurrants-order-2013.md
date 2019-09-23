@@ -10,9 +10,9 @@ gazetted: "2013-09-26"
 
 # Commodity Levies (Blackcurrants) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/391-commodity-levies-blackcurrants-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/391-commodity-levies-blackcurrants-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/391-commodity-levies-blackcurrants-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/391/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/391-commodity-levies-blackcurrants-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/391-commodity-levies-blackcurrants-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/391-commodity-levies-blackcurrants-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/391/en/2019-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 23 September 2019
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General makes the following order, acting—
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Blackcurrants) Order 2013: revoked, on the close of 22 September 2019, pursuant to [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
+
+Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries given in accordance with [sections 5](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227327) and [6](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227329) of that Act.
@@ -417,3 +423,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Subordinate Legislation (Confirmation and Validation) Act 2014 (2014 No 70): [section 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
