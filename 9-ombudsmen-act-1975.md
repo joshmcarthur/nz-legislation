@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2019-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 26 September 2019
 
 **Assent:** 26 June 1975
 
@@ -1229,6 +1229,8 @@ New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
 
 New Zealand Horticulture Export Authority
 
+New Zealand Infrastructure Commission/Te Waihanga
+
 New Zealand Lotteries Commission
 
 New Zealand Maori Arts and Crafts Institute
@@ -1521,6 +1523,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by [section 64(4)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
+- Schedule 1 Part 2 New Zealand Infrastructure Commission/Te Waihanga: inserted, on 26 September 2019, by [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617) of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51).
 - Schedule 1 Part 2 New Zealand Liquid Fuels Investment Limited: repealed, on 20 July 1990, by [section 4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987) of the State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
 - Schedule 1 Part 2 New Zealand Lotteries Commission: inserted, on 1 June 1987, by section 12 of the Gaming and Lotteries Amendment Act 1987 (1987 No 76).
 - Schedule 1 Part 2 New Zealand Naval Board: repealed, on 1 July 1993, by section 5(2)(c) of the Ombudsmen Amendment Act 1993 (1993 No 34).
@@ -1944,6 +1947,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617)
+
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
@@ -2156,7 +2161,7 @@ Education (Tertiary Reform) Amendment Act 2002 (2002 No 50): [section 59](https:
 
 Sport and Recreation New Zealand Act 2002 (2002 No 38): [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684)
 
-[Ombudsmen (Schedule 1) Order 2002](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171041) (SR 2002/385)
+[Ombudsmen (First Schedule) Order 2002](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171041) (SR 2002/385)
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
@@ -2270,7 +2275,7 @@ Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19): [section 34(1)](
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
-[Ombudsmen Act Schedule 1 Order 1993](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184886) (SR 1993/421)
+[Ombudsmen Act First Schedule Order 1993](../../../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md#DLM184886) (SR 1993/421)
 
 Retirement Income Act 1993 (1993 No 148): section 20
 
@@ -2360,7 +2365,7 @@ Finance Act 1990 (1990 No 20): [section 6](../1990/20-finance-act-1990.md#DLM203
 
 Tower Corporation Act 1990 (1990 No 2 (P)): [section 31(3)](../../private/1990/2-tower-corporation-act-1990.md#DLM114551)
 
-[Ombudsmen Act Schedule 1 Order 1989](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134792) (SR 1989/406)
+[Ombudsmen Act First Schedule Order 1989](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134792) (SR 1989/406)
 
 Acts and Regulations Publication Act 1989 (1989 No 142): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
 
