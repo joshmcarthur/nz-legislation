@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2019-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 26 September 2019
 
 **Assent:** 1 November 2007
 
@@ -44204,8 +44204,8 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 <details><summary>Amendment history</summary>
 
-- Section EX 55(4)(b): 6.44% is the deemed rate applying for the 2017–18 income year, on 22 June 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100).
-- Section EX 55(6)(c): 6.44% is the deemed rate applying for the 2017–18 income year, on 22 June 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100).
+- Section EX 55(4)(b): 5.86% is the deemed rate applying for the 2018–19 income year, on 26 September 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/204-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS232012) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019 (LI 2019/204).
+- Section EX 55(6)(c): 5.86% is the deemed rate applying for the 2018–19 income year, on 26 September 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/204-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS232012) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019 (LI 2019/204).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -133385,6 +133385,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019](../../../secondary-legislation/pco-drafted/2019/204-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS232007) (LI 2019/204)
+
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 43 to 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136929)
 
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
@@ -133408,8 +133410,6 @@ Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 58](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36781)
 
 Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): [Part 1](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505811)
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100): [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 2](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175213)
 
