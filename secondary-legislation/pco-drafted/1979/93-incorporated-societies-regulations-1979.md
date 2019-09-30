@@ -10,9 +10,9 @@ gazetted: "1979-04-06"
 
 # Incorporated Societies Regulations 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/93/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1979/93/en/2019-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 September 2019
 
 Keith Holyoake, Governor-General
 
@@ -46,9 +46,17 @@ Pursuant to the [Incorporated Societies Act 1908](https://github.com/joshmcarthu
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
+**Act** means the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)
+
+**New Zealand Business Number** means the number allocated to an entity under the [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431501).
 
 Expressions defined in the Act have the meanings so defined.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **New Zealand Business Number**: inserted, on 30 September 2019, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) of the Incorporated Societies Amendment Regulations 2019 (LI 2019/167).
+
+</details>
 
 <a id="DLM65770"></a>
 
@@ -74,12 +82,19 @@ The matters to be recorded in the register kept by the Registrar, in respect of 
 
 - (a) a distinctive registration number:
 - (b) the name of the society:
+- (ba) the New Zealand Business Number of the society:
 - (c) the date of registration of the society:
 - (d) the situation of the registered office of the society for the time being, and the date on which every notice of the situation of that office is given to the Registrar:
 - (e) the date on which any annual statement under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Act is delivered to the Registrar, and an indication of the end of the financial year of the society to which the statement relates:
 - (f) the fact of the dissolution of the society, and the date of any declaration of dissolution made under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Act:
 - (g) any revocation of a declaration of dissolution, and the date of the entry thereof in the register:
 - (h) the nature of any other document relating to the society lawfully lodged with the Registrar under the Act, and the date when it was so lodged.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(ba): inserted, on 30 September 2019, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) of the Incorporated Societies Amendment Regulations 2019 (LI 2019/167).
+
+</details>
 
 <a id="DLM65773"></a>
 
@@ -290,6 +305,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Incorporated Societies Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) (LI 2019/167)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
