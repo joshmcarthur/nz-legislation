@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2019-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2019-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2019
+**Version as at:** 30 September 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -205,7 +205,7 @@ See cl 9(2)
 | BNS2 | 279 | 247 | 3.60 | 4.00 | Special |
 | BNS3 | 114 | 93 | 3.60 | 4.00 | Special |
 |  |  |  | \*1.26 | \*1.40 | Special\* |
-| BNS7 | 40 | 34 | 2.70 | 3.00 | Special |
+| BNS7 | 40 | 34 | 3.60 | 4.00 | Special |
 | BNS8 | 20 | 16 | 3.60 | 4.00 | Special |
 | BNS10 |  | 10 | 1.50 | 3.00 | Special |
 | **Butterfish, greenbone** |  |  |  |  |  |
@@ -242,7 +242,7 @@ See cl 9(2)
 | CDL2 | 460 | 440 | 0.30 | 0.60 | Special |
 | CDL3 | 196 | 196 | 0.26 | 0.52 | Special |
 | CDL4 | 66 | 66 | 0.26 | 0.52 | Special |
-| CDL5 | 22 | 22 | 0.26 | 0.52 | None |
+| CDL5 | 22 | 22 | 0.27 | 0.30 | None |
 | CDL6 | 1 | 1 | 0.15 | 0.30 | None |
 | CDL7 | 39 | 39 | 0.15 | 0.30 | None |
 | CDL8 | 0 | 0 | 0.15 | 0.30 | None |
@@ -307,7 +307,7 @@ See cl 9(2)
 | ELE2 |  | 20 | 1.35 | 1.50 | Standard |
 | ELE3 | 1 285 | 1 150 | 1.50 | 1.65 | Standard |
 | ELE5 | 188.5 | 170 | 1.50 | 1.65 | Standard |
-| ELE7 |  | 90 | 1.50 | 1.65 | Standard |
+| ELE7 | 127 | 102 | 1.50 | 1.65 | Standard |
 | ELE10 |  | 10 | 0.84 | 1.67 | Standard |
 | **Blue (English) mackerel** |  |  |  |  |  |
 | EMA1 | 7 690 | 7 630 | 0.13 | 0.26 | Standard |
@@ -384,16 +384,16 @@ See cl 9(2)
 | GUR1 |  | 2 010 | 0.85 | 1.70 | Standard |
 | GUR2 |  | 610 | 0.85 | 1.70 | Standard |
 | GUR3 | 1 593 | 1 320 | 1.53 | 1.70 | Standard |
-| GUR7 | 1 065 | 975 | 1.53 | 1.70 | Standard |
+| GUR7 | 1 176 | 1 073 | 1.53 | 1.70 | Standard |
 | GUR8 |  | 510 | 0.85 | 1.70 | Standard |
 | GUR10 |  | 10 | 0.62 | 1.24 | Standard |
 | **Hake** |  |  |  |  |  |
 | HAK1 |  | 3 500 | 0.80 | 1.60 | Standard |
 | HAK4 | 1 818 | 1 800 | 0.80 | 1.60 | Standard |
-| HAK7 | 5 120 | 5 064 | 0.80 | 1.60 | Standard |
+| HAK7 | 2 300 | 2 272 | 0.80 | 1.60 | Standard |
 | HAK10 |  | 10 | 0.59 | 1.17 | Standard |
 | **Hoki** |  |  |  |  |  |
-| HOK1 | 151 540 | 150 000 | 0.45 | 0.90 | Special |
+| HOK1 | 116 190 | 115 000 | 0.45 | 0.90 | Special |
 | HOK10 |  | 10 | 0.45 | 0.90 | Standard |
 | **Horse mussel** |  |  |  |  |  |
 | HOR1 | 14 | 4 | 0.06 | 0.12 | Special |
@@ -420,12 +420,12 @@ See cl 9(2)
 | JDO1 | 423 | 354 | 3.53 | 3.92 | Standard |
 | JDO2 |  | 240 | 2.62 | 5.25 | Special |
 | JDO3 |  | 30 | 0.47 | 0.94 | Standard |
-| JDO7 | 226 | 209 | 4.73 | 5.25 | Special |
+| JDO7 | 247 | 230 | 4.73 | 5.25 | Special |
 | JDO10 |  | 10 | 2.62 | 5.25 | Standard |
 | **Jack mackerel** |  |  |  |  |  |
 | JMA1 |  | 10 000 | 0.12 | 0.24 | Special |
 | JMA3 | 9 000 | 8 780 | 0.08 | 0.09 | Standard |
-| JMA7 |  | 20 000 | 0.14 | 0.15 | Standard |
+| JMA7 |  | 20 000 | 0.18 | 0.20 | Special |
 | JMA10 |  | 10 | 0.08 | 0.15 | Standard |
 |  |  |  |  |  |  |
 | **Kahawai** |  |  |  |  |  |
@@ -452,7 +452,7 @@ See cl 9(2)
 | **Kingfish** |  |  |  |  |  |
 | KIN1 | 673 | 91 | 8.00 | 8.90 | Standard |
 | KIN2 | 170 | 63 | 8.00 | 8.90 | Standard |
-| KIN3 | 17 | 6 | 8.00 | 8.90 | Standard |
+| KIN3 | 17 | 6 | 4.00 | 4.45 | Standard |
 | KIN4 | 3 | 1 | 8.00 | 8.90 | Standard |
 | KIN7 | 41 | 15 | 8.00 | 8.90 | Special |
 | KIN8 | 92 | 45 | 8.00 | 8.90 | Special |
@@ -498,7 +498,7 @@ See cl 9(2)
 |  |  |  | \*0.56 | \*1.12 | Standard\* |
 | LIN5 | 4 834 | 4 735 | 1.20 | 2.38 | Special |
 | LIN6 | 8 590 | 8 505 | 1.20 | 2.38 | Special |
-| LIN7 | 3 144 | 3 080 | 2.14 | 2.38 | Special |
+| LIN7 | 3 458 | 3 387 | 2.14 | 2.38 | Special |
 | LIN10 |  | 10 | 0.85 | 1.69 | Standard |
 | **Mako shark** |  |  |  |  |  |
 | MAK1 | 276 | 200 | 0.08 | 0.15 | Standard |
@@ -539,8 +539,8 @@ See cl 9(2)
 | ORH2A | 512 | 488 | 2.50 | 5.00 | Standard |
 | ORH2B | 63 | 60 | 2.50 | 5.00 | Standard |
 | ORH3A | 186 | 177 | 2.50 | 5.00 | Standard |
-| ORH3B | 6 413 | 6 091 | 2.50 | 5.00 | Special |
-| ORH7A | 1 680 | 1 600 | 2.50 | 5.00 | Special |
+| ORH3B | 7 116 | 6 772 | 2.50 | 5.00 | Special |
+| ORH7A | 2 163 | 2 058 | 2.50 | 5.00 | Special |
 | ORH7B | 1 | 1 | 1.60 | 3.20 | Special |
 | ORH10 |  | 10 | 2.50 | 5.00 | Standard |
 | **Dredge oysters (except Foveaux Strait dredge oysters)** |  |  |  |  |  |
@@ -577,7 +577,7 @@ See cl 9(2)
 | PAU1 |  | 1 | 50.00 | 66.00 | Standard |
 | PAU2 |  | 100 | 50.00 | 66.00 | Standard |
 | PAU3 | 79.3 | 45.8 | 50.00 | 66.00 | Standard |
-| PAU4 | 204 | 196 | 50.00 | 66.00 | Standard |
+| PAU4 | 334 | 326 | 50.00 | 66.00 | Standard |
 | PAU5A |  | 148.983 | 50.00 | 66.00 | Standard |
 | PAU5B | 123 | 107 | 50.00 | 66.00 | Standard |
 | PAU5D | 134 | 89 | 50.00 | 66.00 | Standard |
@@ -660,8 +660,8 @@ See cl 9(2)
 | RBY2 | 435 | 433 | 0.25 | 0.28 | Standard |
 | RBY3 | 32 | 30 | 0.25 | 0.28 | Standard |
 | RBY4 | 19 | 18 | 0.25 | 0.28 | Standard |
-| RBY5 | 0 | 0 | 0.25 | 0.28 | Standard |
-| RBY6 | 0 | 0 | 0.25 | 0.28 | Standard |
+| RBY5 | 0 | 0 | 0.25 | 0.28 | None |
+| RBY6 | 0 | 0 | 0.25 | 0.28 | None |
 | RBY7 | 33 | 33 | 0.378 | 0.42 | None |
 | RBY8 | 6 | 6 | 0.25 | 0.28 | Standard |
 | RBY9 | 19 | 19 | 0.25 | 0.28 | Standard |
@@ -690,8 +690,8 @@ See cl 9(2)
 | RSK8 | 24 | 21 | 0.24 | 0.26 | Standard |
 | RSK10 | 0 | 0 | 0.15 | 0.30 | Standard |
 | **Red snapper** |  |  |  |  |  |
-| RSN1 | 140 | 124 | 2.05 | 4.09 | Standard |
-| RSN2 | 25 | 21 | 3.681 | 4.09 | Standard |
+| RSN1 | 80 | 64 | 2.05 | 4.09 | Standard |
+| RSN2 | 85 | 81 | 3.681 | 4.09 | Standard |
 | RSN10 | 4 | 1 | 2.05 | 4.09 | Standard |
 | **Surf clam—triangle shell** |  |  |  |  |  |
 | SAE1 | 9 | 9 | 0.51 | 1.02 | Special |
@@ -776,8 +776,8 @@ See cl 9(2)
 | **Gemfish** |  |  |  |  |  |
 | SKI1 | 218 | 210 | 0.75 | 1.50 | Standard |
 | SKI2 | 248 | 240 | 0.75 | 1.50 | Special |
-| SKI3 | 300 | 300 | 0.65 | 0.72 | Standard |
-| SKI7 | 300 | 300 | 0.65 | 0.72 | Standard |
+| SKI3 | 606 | 599 | 0.65 | 0.72 | Standard |
+| SKI7 | 606 | 599 | 0.65 | 0.72 | Standard |
 | SKI10 |  | 10 | 0.75 | 1.50 | Standard |
 | **Snapper** |  |  |  |  |  |
 | SNA1 | 8 050 | 4 500 | 7.20 | 8.00 | Special |
@@ -809,7 +809,7 @@ See cl 9(2)
 | SPO1 | 752.064 | 692 | 0.85 | 1.70 | Standard |
 | SPO2 | 130 | 108 | 2.70 | 3.00 | Special |
 | SPO3 | 710 | 600 | 0.85 | 1.70 | Standard |
-| SPO7 | 346 | 271 | 2.70 | 3.00 | Standard |
+| SPO7 | 373 | 298 | 2.70 | 3.00 | Standard |
 | SPO8 | 401 | 310 | 0.85 | 1.70 | Standard |
 | SPO10 |  | 10 | 1.35 | 2.70 | Standard |
 | **Sprat** |  |  |  |  |  |
@@ -856,19 +856,19 @@ See cl 9(2)
 | SUR10 | 0 | 0 | 0.85 | 1.70 | Standard |
 | **Silver warehou** |  |  |  |  |  |
 | SWA1 | 3 003 | 3 000 | 0.50 | 1.22 | Special |
-| SWA3 |  | 2 600 | 1.57 | 1.74 | Special |
-| SWA4 |  | 3 600 | 0.50 | 1.22 | Special |
+| SWA3 |  | 2 600 | 0.63 | 0.70 | Special |
+| SWA4 |  | 3 600 | 0.63 | 0.70 | Special |
 | SWA10 |  | 10 | 0.50 | 1.22 | Standard |
 | **Swordfish** |  |  |  |  |  |
 | SWO1 | 919 | 885 | 1.50 | 3.00 | None |
 | **Tarakihi** |  |  |  |  |  |
-| TAR1 | 1 390 | 1 097 | 3.15 | 3.50 | Special |
-| TAR2 | 1 823 | 1 500 | 3.15 | 3.50 | Special |
-| TAR3 | 1 174 | 1 040 | 2.25 | 2.50 | Special |
+| TAR1 | 1 333 | 1 045 | 3.15 | 3.50 | Special |
+| TAR2 | 1 658 | 1 350 | 3.15 | 3.50 | Special |
+| TAR3 | 1 060 | 936 | 2.25 | 2.50 | Special |
 | TAR4 |  | 300 | 0.83 | 0.84 | Standard |
 |  |  |  | \*0.53 | \*0.83 | Standard\* |
 | TAR5 |  | 140 | 0.42 | 0.83 | Standard |
-| TAR7 | 1 174 | 1 042 | 2.25 | 2.50 | Special |
+| TAR7 | 1 154 | 1 024 | 2.25 | 2.50 | Special |
 | TAR8 |  | 190 | 2.48 | 2.75 | Special |
 | TAR10 |  | 10 | 1.50 | 3.00 | Standard |
 | **Pacific bluefin tuna** |  |  |  |  |  |
@@ -934,6 +934,7 @@ See cl 9(2)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 September 2019, by [clause 5](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260922) (and see [clause 3](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260919) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2019 (LI 2019/238).
 - Schedule 1: amended, on 31 March 2019, by [clause 5](../2019/57-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS174988) (and see [clause 3](../2019/57-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS174986) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2019 (LI 2019/57).
 - Schedule 1: amended, on 30 September 2018, by [clause 5](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87950) (and see [clause 3](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87947) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2018 (LI 2018/187).
 - Schedule 1: amended, on 31 March 2018 (applies on and from 1 April 2018), by [clause 5](../2018/44-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS25142) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2018 (LI 2018/44).
@@ -1001,7 +1002,15 @@ See cl 9(2)
 |  | \>50% and ≤60% | 7.00 |  |
 |  | \>60% and ≤120% | 8.00 |  |
 |  | \>120% | 11.00 |  |
-| BNS7, BNS10 |  | ≤5% | Basic annual DVR |
+| BNS7 |  | ≤5% | Basic annual DVR |
+|  | \>5% and ≤10% | 5.00 |  |
+|  | \>10% and ≤20% | 6.00 |  |
+|  | \>20% and ≤30% | 7.00 |  |
+|  | \>30% and ≤40% | 8.00 |  |
+|  | \>40% and ≤50% | 9.00 |  |
+|  | \>50% and ≤60% | 10.00 |  |
+|  | \>60% | 11.00 |  |
+| BNS10 |  | ≤5% | Basic annual DVR |
 |  | \>5% and ≤10% | 4.00 |  |
 |  | \>10% and ≤20% | 5.00 |  |
 |  | \>20% and ≤30% | 6.00 |  |
@@ -1048,6 +1057,9 @@ See cl 9(2)
 | JMA1 |  | ≤10% | Basic annual DVR |
 |  | \>10% and ≤50% | 0.36 |  |
 |  | \>50% | 0.50 |  |
+| JMA7 |  | ≤5% | Basic annual DVR |
+|  | \>5% and ≤20% | 0.25 |  |
+|  | \>20% | 0.30 |  |
 | **Kingfish** |  |  |  |
 | KIN7, KIN8 |  | ≤20% | Basic annual DVR |
 |  | \>20% and ≤40% | 10.68 |  |
@@ -1143,12 +1155,12 @@ See cl 9(2)
 |  | \>60% and ≤80% | 5.40 |  |
 |  | \>80% | 6.00 |  |
 | **Silver warehou** |  |  |  |
-| SWA1, SWA4 |  | ≤10% | Basic annual DVR |
+| SWA1 |  | ≤10% | Basic annual DVR |
 |  | \>10% and ≤30% | 1.74 |  |
 |  | \>30% | 3.00 |  |
-| SWA3 |  | ≤10% | Basic annual DVR |
-|  | \>10% and ≤30% | 2.00 |  |
-|  | \>30% | 3.00 |  |
+| SWA3, SWA4 |  | ≤10% | Basic annual DVR |
+|  | \>10% and ≤30% | 1.00 |  |
+|  | \>30% | 2.00 |  |
 | **Tarakihi** |  |  |  |
 | TAR1, TAR2 |  | ≤10% | Basic annual DVR |
 |  | \>10% and ≤20% | 4.25 |  |
@@ -1173,8 +1185,11 @@ See cl 9(2)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 30 September 2019, by [clause 6(1)](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260923) (and see [clause 3](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260919) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2019 (LI 2019/238).
+- Schedule 2: amended, on 30 September 2019, by [clause 6(2)](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260923) (and see [clause 3](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260919) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2019 (LI 2019/238).
+- Schedule 2: amended, on 30 September 2019, by [clause 6(3)](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260923) (and see [clause 3](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260919) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2019 (LI 2019/238).
+- Schedule 2: amended, on 30 September 2019, by [clause 6(4)](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260923) (and see [clause 3](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260919) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2019 (LI 2019/238).
 - Schedule 2: amended, on 30 September 2018, by [clause 6(1)](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87951) (and see [clause 3](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87947) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2018 (LI 2018/187).
-- Schedule 2: amended, on 30 September 2018, by [clause 6(2)](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87951) (and see [clause 3](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87947) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2018 (LI 2018/187).
 - Schedule 2: amended, on 30 September 2018, by [clause 6(3)](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87951) (and see [clause 3](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87947) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2018 (LI 2018/187).
 - Schedule 2: amended, on 30 September 2018, by [clause 6(4)](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87951) (and see [clause 3](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87947) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2018 (LI 2018/187).
 - Schedule 2: amended, on 30 September 2018, by [clause 6(5)](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87951) (and see [clause 3](../2018/187-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS87947) for application) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2018 (LI 2018/187).
@@ -1222,6 +1237,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2019](../2019/238-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS260914) (LI 2019/238)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2019](../2019/57-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#LMS174981) (LI 2019/57)
 
