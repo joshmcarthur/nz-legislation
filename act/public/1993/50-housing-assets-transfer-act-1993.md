@@ -9,9 +9,9 @@ assent: "1993-06-25"
 
 # Housing Assets Transfer Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/50-housing-assets-transfer-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/50/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/50-housing-assets-transfer-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/50/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 1 October 2019
 
 **Assent:** 25 June 1993
 
@@ -23,11 +23,11 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Ministry of Housing and Urban Development.
 
-An Act to provide for the transfer of certain mortgages, land, and housing-related assets of the Crown to Housing New Zealand Corporation and to provide for related matters
+Title
 
 <details><summary>Amendment history</summary>
 
-- Title: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Title: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -45,15 +45,15 @@ An Act to provide for the transfer of certain mortgages, land, and housing-relat
 
 In this Act, unless the context otherwise requires,—
 
-**Corporation** means Housing New Zealand Corporation
-
 **housing assets** means—
 
 - (a) mortgages and other securities under the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) or the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) that secure the repayment of money lent, including charges under [section 21](../1938/17-native-housing-amendment-act-1938.md#DLM224949) of the Maori Housing Amendment Act 1938:
 - (b) land set apart under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) for the purposes of the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) and land in respect of which any of the powers conferred by [section 4(3)](../1938/17-native-housing-amendment-act-1938.md#DLM224618) of the Maori Housing Amendment Act 1938 have been exercised, being land owned by the Crown and that is subject to an agreement for sale or lease by the Crown under that Act:
 - (c) subleases of land granted by the Crown under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191):
 - (d) land that is subject to an agreement for sale under [section 16](../1955/51-housing-act-1955.md#DLM291099) of the Housing Act 1955 or a licence to occupy under [section 17](../1955/51-housing-act-1955.md#DLM291301) of that Act:
-- (e) mortgages, debentures, and other securities that secure the payment of money lent by or on behalf of the Crown pursuant to the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) or the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md)
+- (e) mortgages, debentures, and other securities that secure the payment of money lent by or on behalf of the Crown pursuant to the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039), the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md), or the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
+
+**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171)
 
 **Ministers** means the responsible Minister and the Minister of Finance
 
@@ -63,7 +63,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **Corporation**: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **Corporation**: repealed, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2 **housing assets** paragraph (e): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 2 **Kāinga Ora–Homes and Communities**: inserted, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -81,25 +83,29 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 <a id="DLM302567"></a>
 
-#### 5 Corporation may act as agent in management of certain housing assets
+#### 5 Kāinga Ora–Homes and Communities may act as agent in management of certain housing assets
 
-(1) The Corporation may act as agent for the Crown in the management of any housing assets referred to in paragraph (a) or paragraph (b) or paragraph (c) of [section 2](#DLM302553) on such terms and conditions and for such remuneration as may be agreed in writing from time to time between the Ministers and the Corporation and, for that purpose, may exercise the powers and functions conferred on the Crown or any other person by the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) and the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191).
+(1) Kāinga Ora–Homes and Communities may act as agent for the Crown in the management of any housing assets referred to in paragraph (a) or paragraph (b) or paragraph (c) of [section 2](#DLM302553) on such terms and conditions and for such remuneration as may be agreed in writing from time to time between the Ministers and Kāinga Ora–Homes and Communities and, for that purpose, may exercise the powers and functions conferred on the Crown or any other person by the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) and the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191).
 
-(2) A copy of any instrument of appointment under this section may be lodged with the Registrar-General of Land or Surveyor-General and shall, for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be conclusive evidence of the authority of the Corporation to exercise those powers and functions.
+(2) A copy of any instrument of appointment under this section may be lodged with the Registrar-General of Land or Surveyor-General and shall, for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be conclusive evidence of the authority of Kāinga Ora–Homes and Communities to exercise those powers and functions.
 
-(3) Without limiting subsection (1), the Corporation may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land that has been sold to that purchaser pursuant to the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191).
+(3) Without limiting subsection (1), Kāinga Ora–Homes and Communities may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land that has been sold to that purchaser pursuant to the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191).
 
 <details><summary>Amendment history</summary>
 
+- Section 5 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 5(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 5(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 5(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM302568"></a>
 
-#### 6 Transfer of housing assets to Corporation
+#### 6 Transfer of housing assets to Kāinga Ora–Homes and Communities
 
-(1) The Ministers may, at any time or times, prepare a list or lists specifying housing assets which, in the opinion of the Ministers, should be vested in the Corporation in accordance with this Act.
+(1) The Ministers may, at any time or times, prepare a list or lists specifying housing assets which, in the opinion of the Ministers, should be vested in Kāinga Ora–Homes and Communities in accordance with this Act.
 
 (2) Every list prepared under subsection (1) shall—
 
@@ -109,11 +115,20 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 (3) For the purposes of subsection (2)(a), a group or class of housing assets includes a group or class of such assets other than any particular asset or assets.
 
-(4) The Governor-General may, at any time or times, by Order in Council, vest in the Corporation on a date specified in the order the housing assets specified in the order, being assets set out in a list prepared under subsection (1) and which is referred to in the order.
+(4) The Governor-General may, at any time or times, by Order in Council, vest in Kāinga Ora–Homes and Communities on a date specified in the order the housing assets specified in the order, being assets set out in a list prepared under subsection (1) and which is referred to in the order.
 
-(5) Every Order in Council under this section shall specify the consideration payable or to be provided by the Corporation for the vesting of the housing assets.
+(5) Every Order in Council under this section shall specify the consideration payable or to be provided by Kāinga Ora–Homes and Communities for the vesting of the housing assets.
 
 1990 No 105 [s 6](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222671)
+
+<details><summary>Amendment history</summary>
+
+- Section 6 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 6(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 6(4): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 6(5): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM302569"></a>
 
@@ -121,63 +136,78 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 (1) Nothing in this Act—
 
-- (a) shall be regarded as placing the Crown, the Corporation, or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
+- (a) shall be regarded as placing the Crown, Kāinga Ora–Homes and Communities, or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
 - (b) shall be regarded as giving rise to a right for any person to terminate or cancel any contract or arrangement or to accelerate the performance of any obligation; or
-- (c) shall be regarded as placing the Crown, the Corporation, or any other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property or the disclosure of any information; or
+- (c) shall be regarded as placing the Crown, Kāinga Ora–Homes and Communities, or any other person in breach of any enactment or rule of law or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property or the disclosure of any information; or
 - (d) shall release any surety from any obligation; or
 - (e) shall invalidate or discharge any contract or security.
 
-(2) The Registrar-General of Land and all other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in the Corporation under this Act.
+(2) The Registrar-General of Land and all other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in Kāinga Ora–Homes and Communities under this Act.
 
-(3) A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the Corporation pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
+(3) A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in Kāinga Ora–Homes and Communities pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
 (4) The vesting of housing assets pursuant to this Act shall take effect notwithstanding any enactment or rule of law or agreement and, in particular, but without limitation, the vesting shall take effect notwithstanding any provision contained in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or any other enactment relating to land.
 
-(5) Where, by virtue of this Act, any land vests in the Corporation, the land shall vest in the Corporation for an estate in fee simple subject to and together with all agreements for sale, licences, leases, agreements to lease, and mortgages thereof, and to all trusts, reservations, encumbrances, and interests existing in respect of any part of that land immediately before the land vests in the Corporation.
+(5) Where, by virtue of this Act, any land vests in Kāinga Ora–Homes and Communities, the land shall vest in Kāinga Ora–Homes and Communities for an estate in fee simple subject to and together with all agreements for sale, licences, leases, agreements to lease, and mortgages thereof, and to all trusts, reservations, encumbrances, and interests existing in respect of any part of that land immediately before the land vests in Kāinga Ora–Homes and Communities.
 
-(6) Without limiting subsection (5), where by virtue of this Act any land vests in the Corporation and the land is at the time of vesting subject to any agreement for sale or licence, all the rights and obligations of the Crown under any such agreement or licence shall vest in the Corporation.
+(6) Without limiting subsection (5), where by virtue of this Act any land vests in Kāinga Ora–Homes and Communities and the land is at the time of vesting subject to any agreement for sale or licence, all the rights and obligations of the Crown under any such agreement or licence shall vest in Kāinga Ora–Homes and Communities.
 
-(7) All housing assets that are subject to the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) or the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) or the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) and that are vested in the Corporation pursuant to this Act shall cease to be subject to those Acts unless otherwise expressly provided by this Act or any other Act.
+(7) All housing assets that are subject to the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) or the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) or the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) and that are vested in Kāinga Ora–Homes and Communities pursuant to this Act shall cease to be subject to those Acts unless otherwise expressly provided by this Act or any other Act.
 
 1990 No 109 [s 7](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225503)
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 7(1)(c): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 7(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 7(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 7(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 7(5): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 7(6): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 7(7): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
 <a id="DLM302571"></a>
 
-#### 8 Title to housing assets vested in Corporation
+#### 8 Title to housing assets vested in Kāinga Ora–Homes and Communities
 
-(1) The Registrar-General of Land must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee, register the Corporation as the owner, in substitution for the Crown, of the estate or the interest of the Crown in—
+(1) The Registrar-General of Land must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee, register Kāinga Ora–Homes and Communities as the owner, in substitution for the Crown, of the estate or the interest of the Crown in—
 
-- (a) land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the Corporation pursuant to this Act; or
-- (b) land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) but for which no record of title has been issued and that is vested in the Corporation pursuant to this Act.
+- (a) land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in Kāinga Ora–Homes and Communities pursuant to this Act; or
+- (b) land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) but for which no record of title has been issued and that is vested in Kāinga Ora–Homes and Communities pursuant to this Act.
 
 (2) Every application under subsection (1) must—
 
-- (a) state that the land has been vested in the Corporation under this Act; and
+- (a) state that the land has been vested in Kāinga Ora–Homes and Communities under this Act; and
 - (b) contain a description of the land that is sufficient to identify it; and
 - (c) in the case of land that has not previously been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be accompanied by a certificate from the Surveyor-General in the form required by [section 9(1)](#DLM302572).
 
-(3) The Registrar-General of Land must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee, register the Corporation as owner, in substitution for the Crown, of the estate or interest of the Crown as mortgagee under any mortgage of land that is vested in the Corporation pursuant to this Act.
+(3) The Registrar-General of Land must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee, register Kāinga Ora–Homes and Communities as owner, in substitution for the Crown, of the estate or interest of the Crown as mortgagee under any mortgage of land that is vested in Kāinga Ora–Homes and Communities pursuant to this Act.
 
 (4) Any other person charged with the keeping of any books or registers must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee,—
 
-- (a) register the Corporation, in substitution for the Crown, as the mortgagee under any mortgage of land or as the holder of any other security, not being a mortgage or security registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the Corporation pursuant to this Act; and
+- (a) register Kāinga Ora–Homes and Communities, in substitution for the Crown, as the mortgagee under any mortgage of land or as the holder of any other security, not being a mortgage or security registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in Kāinga Ora–Homes and Communities pursuant to this Act; and
 - (b) make any entries in those books or registers necessary for that purpose.
 
 (5) Every application under subsection (3) or (4) must—
 
-- (a) state that the mortgage or security has been vested in the Corporation under this Act; and
+- (a) state that the mortgage or security has been vested in Kāinga Ora–Homes and Communities under this Act; and
 - (b) contain a description of the mortgage or security that is sufficient to identify it.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(1)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(2)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(3): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(4)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 8(5)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -185,7 +215,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 #### 9 Land certification
 
-(1) Before the Registrar-General of Land issues a record of title in respect of any land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the Corporation pursuant to this Act, the Registrar-General of Land must either receive under the hand of, or request from, the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts and reservations affecting it, and any other matters that the Registrar-General of Land considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in Kāinga Ora–Homes and Communities pursuant to this Act, the Registrar-General of Land must either receive under the hand of, or request from, the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts and reservations affecting it, and any other matters that the Registrar-General of Land considers appropriate.
 
 (2) A certificate in accordance with subsection (1) must be recorded by the Registrar-General of Land in the register and is conclusive evidence to the Registrar-General of Land of the matters required to be stated in it.
 
@@ -194,6 +224,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 <details><summary>Amendment history</summary>
 
 - Section 9(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 9(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
@@ -202,7 +233,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 #### 10 Certification of easements
 
-(1) Where land is vested in the Corporation pursuant to this Act subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under [section 9(1)](#DLM302572) a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
+(1) Where land is vested in Kāinga Ora–Homes and Communities pursuant to this Act subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under [section 9(1)](#DLM302572) a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
 
 (2) The Registrar-General of Land shall enter a memorial of the easement upon the relevant record of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
 
@@ -212,6 +243,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 10(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 10(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -223,7 +255,13 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 #### 11 Application of other Acts
 
-The enactments specified in the Schedule shall, with all necessary modifications, continue to apply in relation to housing assets vested in the Corporation under this Act and all agreements for sale, licences, leases, or agreements to lease to which any such assets are subject whether or not those assets remain vested in the Corporation.
+The enactments specified in the [Schedule](#DLM3413346) shall, with all necessary modifications, continue to apply in relation to housing assets vested in Kāinga Ora–Homes and Communities under this Act and all agreements for sale, licences, leases, or agreements to lease to which any such assets are subject whether or not those assets remain vested in Kāinga Ora–Homes and Communities.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM302577"></a>
 
@@ -231,13 +269,23 @@ The enactments specified in the Schedule shall, with all necessary modifications
 
 (1) Without limiting the foregoing provisions of this Act, every reference—
 
-- (a) in any memorandum of mortgage or other security granted under the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) or the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) that is vested in the Corporation under this Act:
-- (b) in any agreement for the sale of land entered into or any lease of land granted by the Crown pursuant to the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191), being land that is vested in the Corporation under this Act:
-- (c) where land leased to the Crown under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) is subject to a sublease granted by the Crown that is itself vested in the Corporation, in the lease or sublease of the land—
+- (a) in any memorandum of mortgage or other security granted under the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) or the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) that is vested in Kāinga Ora–Homes and Communities under this Act:
+- (b) in any agreement for the sale of land entered into or any lease of land granted by the Crown pursuant to the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191), being land that is vested in Kāinga Ora–Homes and Communities under this Act:
+- (c) where land leased to the Crown under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) is subject to a sublease granted by the Crown that is itself vested in Kāinga Ora–Homes and Communities, in the lease or sublease of the land—
 
-to the Crown, the Maori Land Board, the Board of Maori Affairs, the chief executive of the Iwi Transition Agency or the chief executive of the Ministry of Maori Development, as the case may be, shall be read and construed as a reference to the Corporation or to any person claiming by or through the Corporation.
+to the Crown, the Maori Land Board, the Board of Maori Affairs, the chief executive of the Iwi Transition Agency or the chief executive of the Ministry of Maori Development, as the case may be, shall be read and construed as a reference to Kāinga Ora–Homes and Communities or to any person claiming by or through Kāinga Ora–Homes and Communities.
 
-(2) Without limiting the foregoing provisions of this Act, every reference in any agreement for the sale of land entered into under [section 16](../1955/51-housing-act-1955.md#DLM291099) of the Housing Act 1955 or in any licence to occupy land granted under [section 17](../1955/51-housing-act-1955.md#DLM291301) of that Act, being land that is vested in the Corporation under this Act, to the Corporation shall be read and construed as a reference to the Corporation in its own right and not as an agent for the Crown or to any person claiming by or through the Corporation.
+(2) Without limiting the foregoing provisions of this Act, every reference in any agreement for the sale of land entered into under [section 16](../1955/51-housing-act-1955.md#DLM291099) of the Housing Act 1955 or in any licence to occupy land granted under [section 17](../1955/51-housing-act-1955.md#DLM291301) of that Act, being land that is vested in Kāinga Ora–Homes and Communities under this Act, to Kāinga Ora–Homes and Communities shall be read and construed as a reference to Kāinga Ora–Homes and Communities in its own right and not as an agent for the Crown or to any person claiming by or through Kāinga Ora–Homes and Communities.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 12(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 12(1)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 12(1)(c): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 12(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+
+</details>
 
 <a id="DLM302578"></a>
 
@@ -253,18 +301,22 @@ to the Crown, the Maori Land Board, the Board of Maori Affairs, the chief execut
 
 <a id="DLM302579"></a>
 
-#### 14 Corporation and others not liable for unpaid rates
+#### 14 Kāinga Ora–Homes and Communities and others not liable for unpaid rates
 
 (1) This section applies to—
 
-- (a) any land that is subject to an agreement for sale entered into under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) or an agreement for sale or licence entered into or granted under the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) and that is or was at any time vested in the Corporation under this Act:
-- (b) any land that is subject to a mortgage granted under either of those Acts where that mortgage is or was at any time vested in the Corporation under this Act.
+- (a) any land that is subject to an agreement for sale entered into under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) or an agreement for sale or licence entered into or granted under the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) and that is or was at any time vested in Kāinga Ora–Homes and Communities under this Act:
+- (b) any land that is subject to a mortgage granted under either of those Acts where that mortgage is or was at any time vested in Kāinga Ora–Homes and Communities under this Act.
 
-(2) Despite [section 62](../2002/6-local-government-rating-act-2002.md#DLM132720) of the Local Government (Rating) Act 2002, the Corporation as the owner or mortgagee of the land, or any subsequent owner or mortgagee of the land, is not liable for any unpaid rates and any penalties under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of that Act in respect of rates due and payable as at the 30 June immediately before the vesting in the Corporation of the land or mortgage.
+(2) Despite [section 62](../2002/6-local-government-rating-act-2002.md#DLM132720) of the Local Government (Rating) Act 2002, Kāinga Ora–Homes and Communities as the owner or mortgagee of the land, or any subsequent owner or mortgagee of the land, is not liable for any unpaid rates and any penalties under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of that Act in respect of rates due and payable as at the 30 June immediately before the vesting in Kāinga Ora–Homes and Communities of the land or mortgage.
 
 <details><summary>Amendment history</summary>
 
+- Section 14 heading: amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 14(1)(a): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 14(1)(b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 14(2): substituted, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(2): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
 
@@ -308,12 +360,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
 Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500)
-
-Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
